@@ -1,0 +1,282 @@
+{
+  "id": "meja-makan",
+  "judul": "Di meja makan",
+  "ringkasan": "Selera, alat makan, menuang, dan jamuan.",
+  "tataBahasa": [
+    {
+      "judul": "Menuang sampai penuh dengan 满",
+      "pola": "kata kerja + 满",
+      "isi": "满 setelah kata kerja berarti hasilnya penuh. Yang terisi menjadi pokok kalimat, isinya menyusul.",
+      "contoh": [
+        {
+          "hanzi": "桌子上摆满了菜。",
+          "pinyin": "Zhuōzi shang bǎi mǎn le cài.",
+          "arti": "Meja penuh dengan masakan."
+        },
+        {
+          "hanzi": "他给我倒满了茶。",
+          "pinyin": "Tā gěi wǒ dào mǎn le chá.",
+          "arti": "Dia menuangkan teh sampai penuh untuk saya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "宴会",
+      "pinyin": "yànhuì",
+      "arti": "perjamuan",
+      "contoh": {
+        "hanzi": "晚上有一个重要的宴会。",
+        "pinyin": "Wǎnshang yǒu yí gè zhòngyào de yànhuì.",
+        "arti": "Malam ini ada perjamuan penting."
+      },
+      "audio": "kata/5bb4-4f1a"
+    },
+    {
+      "hanzi": "用餐",
+      "pinyin": "yòngcān",
+      "arti": "bersantap",
+      "contoh": {
+        "hanzi": "请大家到二楼用餐。",
+        "pinyin": "Qǐng dàjiā dào èr lóu yòngcān.",
+        "arti": "Silakan bersantap di lantai dua."
+      }
+    },
+    {
+      "hanzi": "套餐",
+      "pinyin": "tàocān",
+      "arti": "paket makanan",
+      "contoh": {
+        "hanzi": "我要一份鸡肉套餐。",
+        "pinyin": "Wǒ yào yí fèn jīròu tàocān.",
+        "arti": "Saya pesan satu paket ayam."
+      }
+    },
+    {
+      "hanzi": "家常",
+      "pinyin": "jiācháng",
+      "arti": "sehari-hari di rumah; rumahan",
+      "contoh": {
+        "hanzi": "这些都是家常菜。",
+        "pinyin": "Zhèxiē dōu shì jiācháng cài.",
+        "arti": "Ini semua masakan rumahan."
+      },
+      "audio": "kata/5bb6-5e38"
+    },
+    {
+      "hanzi": "口感",
+      "pinyin": "kǒugǎn",
+      "arti": "tekstur di mulut",
+      "contoh": {
+        "hanzi": "这种面包口感很好。",
+        "pinyin": "Zhè zhǒng miànbāo kǒugǎn hěn hǎo.",
+        "arti": "Tekstur roti ini enak."
+      }
+    },
+    {
+      "hanzi": "品尝",
+      "pinyin": "pǐncháng",
+      "arti": "mencicipi",
+      "contoh": {
+        "hanzi": "欢迎品尝我们的新菜。",
+        "pinyin": "Huānyíng pǐncháng wǒmen de xīn cài.",
+        "arti": "Silakan mencicipi masakan baru kami."
+      },
+      "audio": "kata/54c1-5c1d"
+    },
+    {
+      "hanzi": "胃口",
+      "pinyin": "wèikǒu",
+      "arti": "nafsu makan",
+      "contoh": {
+        "hanzi": "他今天没有胃口。",
+        "pinyin": "Tā jīntiān méiyǒu wèikǒu.",
+        "arti": "Hari ini dia tidak punya nafsu makan."
+      }
+    },
+    {
+      "hanzi": "食欲",
+      "pinyin": "shíyù",
+      "arti": "selera makan",
+      "contoh": {
+        "hanzi": "运动以后食欲更好。",
+        "pinyin": "Yùndòng yǐhòu shíyù gèng hǎo.",
+        "arti": "Setelah berolahraga selera makan lebih baik."
+      },
+      "audio": "kata/98df-6b32"
+    },
+    {
+      "hanzi": "味觉",
+      "pinyin": "wèijué",
+      "arti": "indra pengecap",
+      "contoh": {
+        "hanzi": "感冒会影响味觉。",
+        "pinyin": "Gǎnmào huì yǐngxiǎng wèijué.",
+        "arti": "Flu memengaruhi indra pengecap."
+      }
+    },
+    {
+      "hanzi": "气味",
+      "pinyin": "qìwèi",
+      "arti": "bau",
+      "contoh": {
+        "hanzi": "房间里有一种奇怪的气味。",
+        "pinyin": "Fángjiān li yǒu yì zhǒng qíguài de qìwèi.",
+        "arti": "Di kamar ada bau aneh."
+      },
+      "audio": "kata/6c14-5473"
+    },
+    {
+      "hanzi": "酒水",
+      "pinyin": "jiǔshuǐ",
+      "arti": "minuman (keras dan ringan)",
+      "contoh": {
+        "hanzi": "酒水不包括在套餐里。",
+        "pinyin": "Jiǔshuǐ bù bāokuò zài tàocān li.",
+        "arti": "Minuman tidak termasuk dalam paket."
+      }
+    },
+    {
+      "hanzi": "酒精",
+      "pinyin": "jiǔjīng",
+      "arti": "alkohol",
+      "contoh": {
+        "hanzi": "这种饮料没有酒精。",
+        "pinyin": "Zhè zhǒng yǐnliào méiyǒu jiǔjīng.",
+        "arti": "Minuman ini tidak beralkohol."
+      },
+      "audio": "kata/9152-7cbe"
+    },
+    {
+      "hanzi": "饮用水",
+      "pinyin": "yǐnyòngshuǐ",
+      "arti": "air minum",
+      "contoh": {
+        "hanzi": "山里缺少饮用水。",
+        "pinyin": "Shān li quēshǎo yǐnyòng shuǐ.",
+        "arti": "Di gunung kekurangan air minum."
+      }
+    },
+    {
+      "hanzi": "饥饿",
+      "pinyin": "jī'è",
+      "arti": "lapar; kelaparan",
+      "contoh": {
+        "hanzi": "很多动物因为饥饿而死。",
+        "pinyin": "Hěn duō dòngwù yīnwèi jī'è ér sǐ.",
+        "arti": "Banyak hewan mati karena kelaparan."
+      },
+      "audio": "kata/9965-997f"
+    },
+    {
+      "hanzi": "电饭锅",
+      "pinyin": "diànfànguō",
+      "arti": "penanak nasi listrik",
+      "contoh": {
+        "hanzi": "我用电饭锅做米饭。",
+        "pinyin": "Wǒ yòng diànfànguō zuò mǐfàn.",
+        "arti": "Saya menanak nasi dengan penanak listrik."
+      }
+    },
+    {
+      "hanzi": "壶",
+      "pinyin": "hú",
+      "arti": "teko",
+      "contoh": {
+        "hanzi": "桌子上有一个茶壶。",
+        "pinyin": "Zhuōzi shang yǒu yí gè cháhú.",
+        "arti": "Di atas meja ada teko teh."
+      },
+      "audio": "suku/hu2"
+    },
+    {
+      "hanzi": "罐",
+      "pinyin": "guàn",
+      "arti": "kaleng; stoples",
+      "contoh": {
+        "hanzi": "他喝了一罐可乐。",
+        "pinyin": "Tā hē le yí guàn kělè.",
+        "arti": "Dia minum sekaleng kola."
+      },
+      "audio": "suku/guan4"
+    },
+    {
+      "hanzi": "盘",
+      "pinyin": "pán",
+      "arti": "piring (kata penggolong)",
+      "contoh": {
+        "hanzi": "我们点了三盘菜。",
+        "pinyin": "Wǒmen diǎn le sān pán cài.",
+        "arti": "Kami memesan tiga piring lauk."
+      },
+      "audio": "suku/pan2"
+    },
+    {
+      "hanzi": "盛",
+      "pinyin": "chéng",
+      "arti": "menyendok; mewadahi",
+      "contoh": {
+        "hanzi": "妈妈给我盛了一碗饭。",
+        "pinyin": "Māma gěi wǒ chéng le yì wǎn fàn.",
+        "arti": "Ibu menyendokkan semangkuk nasi untuk saya."
+      },
+      "audio": "suku/cheng2"
+    },
+    {
+      "hanzi": "端",
+      "pinyin": "duān",
+      "arti": "membawa dengan dua tangan; menghidangkan",
+      "contoh": {
+        "hanzi": "他端来了一碗汤。",
+        "pinyin": "Tā duān lái le yì wǎn tāng.",
+        "arti": "Dia membawakan semangkuk sup."
+      },
+      "audio": "suku/duan1"
+    },
+    {
+      "hanzi": "叉",
+      "pinyin": "chā",
+      "arti": "garpu; menusuk",
+      "contoh": {
+        "hanzi": "他用刀叉吃饭。",
+        "pinyin": "Tā yòng dāochā chī fàn.",
+        "arti": "Dia makan dengan pisau dan garpu."
+      },
+      "audio": "suku/cha1"
+    },
+    {
+      "hanzi": "夹",
+      "pinyin": "jiā",
+      "arti": "menjepit; mengambil dengan sumpit",
+      "contoh": {
+        "hanzi": "他给我夹了一块肉。",
+        "pinyin": "Tā gěi wǒ jiā le yí kuài ròu.",
+        "arti": "Dia mengambilkan sepotong daging untuk saya."
+      },
+      "audio": "suku/jia1"
+    },
+    {
+      "hanzi": "泡",
+      "pinyin": "pào",
+      "arti": "merendam; menyeduh",
+      "contoh": {
+        "hanzi": "爷爷在泡茶。",
+        "pinyin": "Yéye zài pào chá.",
+        "arti": "Kakek sedang menyeduh teh."
+      },
+      "audio": "suku/pao4"
+    },
+    {
+      "hanzi": "撒",
+      "pinyin": "sǎ",
+      "arti": "menaburkan",
+      "contoh": {
+        "hanzi": "在菜上撒一点儿盐。",
+        "pinyin": "Zài cài shang sǎ yìdiǎnr yán.",
+        "arti": "Taburkan sedikit garam di atas masakan."
+      },
+      "audio": "suku/sa3"
+    }
+  ]
+}

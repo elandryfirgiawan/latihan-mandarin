@@ -1,0 +1,280 @@
+{
+  "id": "muka-bumi",
+  "judul": "Benua, pulau, dan pegunungan",
+  "ringkasan": "Kutub, dataran tinggi, pantai, dan bentuk tanah.",
+  "tataBahasa": [
+    {
+      "judul": "Setempat dengan 地方 dìfāng",
+      "pola": "地方 dìfāng / dìfang",
+      "isi": "Dengan fang tanpa nada, 地方 berarti “tempat”. Dibaca dìfāng, artinya “daerah”, lawan dari pusat.",
+      "contoh": [
+        {
+          "hanzi": "这个地方很美。",
+          "pinyin": "Zhège dìfang hěn měi.",
+          "arti": "Tempat ini indah."
+        },
+        {
+          "hanzi": "这是地方政府的规定。",
+          "pinyin": "Zhè shì dìfāng zhèngfǔ de guīdìng.",
+          "arti": "Ini peraturan pemerintah daerah."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "北极",
+      "pinyin": "běijí",
+      "arti": "Kutub Utara",
+      "contoh": {
+        "hanzi": "北极非常冷。",
+        "pinyin": "Běijí fēicháng lěng.",
+        "arti": "Kutub Utara sangat dingin."
+      }
+    },
+    {
+      "hanzi": "南极洲",
+      "pinyin": "Nánjízhōu",
+      "arti": "Antarktika",
+      "contoh": {
+        "hanzi": "南极洲没有城市。",
+        "pinyin": "Nánjízhōu méiyǒu chéngshì.",
+        "arti": "Antarktika tidak punya kota."
+      }
+    },
+    {
+      "hanzi": "两极",
+      "pinyin": "liǎngjí",
+      "arti": "kedua kutub",
+      "contoh": {
+        "hanzi": "地球两极有很多冰。",
+        "pinyin": "Dìqiú liǎngjí yǒu hěn duō bīng.",
+        "arti": "Di kedua kutub Bumi ada banyak es."
+      },
+      "audio": "kata/4e24-6781"
+    },
+    {
+      "hanzi": "北美洲",
+      "pinyin": "Běiměizhōu",
+      "arti": "Amerika Utara",
+      "contoh": {
+        "hanzi": "美国在北美洲。",
+        "pinyin": "Měiguó zài Běiměizhōu.",
+        "arti": "Amerika Serikat terletak di Amerika Utara."
+      }
+    },
+    {
+      "hanzi": "南美洲",
+      "pinyin": "Nánměizhōu",
+      "arti": "Amerika Selatan",
+      "contoh": {
+        "hanzi": "他想去南美洲旅行。",
+        "pinyin": "Tā xiǎng qù Nánměizhōu lǚxíng.",
+        "arti": "Dia ingin berwisata ke Amerika Selatan."
+      }
+    },
+    {
+      "hanzi": "大洋洲",
+      "pinyin": "Dàyángzhōu",
+      "arti": "Oseania",
+      "contoh": {
+        "hanzi": "大洋洲有很多岛。",
+        "pinyin": "Dàyángzhōu yǒu hěn duō dǎo.",
+        "arti": "Oseania punya banyak pulau."
+      }
+    },
+    {
+      "hanzi": "州",
+      "pinyin": "zhōu",
+      "arti": "negara bagian; prefektur",
+      "contoh": {
+        "hanzi": "他住在美国的哪个州？",
+        "pinyin": "Tā zhù zài Měiguó de nǎge zhōu?",
+        "arti": "Dia tinggal di negara bagian mana di Amerika?"
+      },
+      "audio": "suku/zhou1"
+    },
+    {
+      "hanzi": "岛",
+      "pinyin": "dǎo",
+      "arti": "pulau",
+      "contoh": {
+        "hanzi": "这个岛上没有人住。",
+        "pinyin": "Zhège dǎo shang méiyǒu rén zhù.",
+        "arti": "Pulau ini tidak berpenghuni."
+      },
+      "audio": "suku/dao3"
+    },
+    {
+      "hanzi": "岸",
+      "pinyin": "àn",
+      "arti": "tepian; pantai",
+      "contoh": {
+        "hanzi": "船慢慢靠岸了。",
+        "pinyin": "Chuán mànmàn kào àn le.",
+        "arti": "Kapalnya perlahan merapat ke tepi."
+      },
+      "audio": "suku/an4"
+    },
+    {
+      "hanzi": "两岸",
+      "pinyin": "liǎng'àn",
+      "arti": "kedua tepi",
+      "contoh": {
+        "hanzi": "河两岸都是树。",
+        "pinyin": "Hé liǎng'àn dōu shì shù.",
+        "arti": "Kedua tepi sungai penuh pohon."
+      }
+    },
+    {
+      "hanzi": "海岸",
+      "pinyin": "hǎi'àn",
+      "arti": "garis pantai",
+      "contoh": {
+        "hanzi": "我们沿着海岸走。",
+        "pinyin": "Wǒmen yán zhe hǎi'àn zǒu.",
+        "arti": "Kami berjalan menyusuri garis pantai."
+      },
+      "audio": "kata/6d77-5cb8"
+    },
+    {
+      "hanzi": "沿海",
+      "pinyin": "yánhǎi",
+      "arti": "kawasan pesisir",
+      "contoh": {
+        "hanzi": "沿海城市经济很发达。",
+        "pinyin": "Yánhǎi chéngshì jīngjì hěn fādá.",
+        "arti": "Ekonomi kota-kota pesisir sangat maju."
+      },
+      "audio": "kata/6cbf-6d77"
+    },
+    {
+      "hanzi": "海面",
+      "pinyin": "hǎimiàn",
+      "arti": "permukaan laut",
+      "contoh": {
+        "hanzi": "海面上有几艘船。",
+        "pinyin": "Hǎimiàn shang yǒu jǐ sōu chuán.",
+        "arti": "Di permukaan laut ada beberapa kapal."
+      },
+      "audio": "kata/6d77-9762"
+    },
+    {
+      "hanzi": "海域",
+      "pinyin": "hǎiyù",
+      "arti": "perairan laut",
+      "contoh": {
+        "hanzi": "这片海域鱼很多。",
+        "pinyin": "Zhè piàn hǎiyù yú hěn duō.",
+        "arti": "Perairan ini banyak ikannya."
+      }
+    },
+    {
+      "hanzi": "海拔",
+      "pinyin": "hǎibá",
+      "arti": "ketinggian di atas laut",
+      "contoh": {
+        "hanzi": "这座山海拔三千米。",
+        "pinyin": "Zhè zuò shān hǎibá sān qiān mǐ.",
+        "arti": "Ketinggian gunung ini tiga ribu meter."
+      },
+      "audio": "kata/6d77-62d4"
+    },
+    {
+      "hanzi": "高原",
+      "pinyin": "gāoyuán",
+      "arti": "dataran tinggi",
+      "contoh": {
+        "hanzi": "高原上的天很蓝。",
+        "pinyin": "Gāoyuán shang de tiān hěn lán.",
+        "arti": "Langit di dataran tinggi biru sekali."
+      },
+      "audio": "kata/9ad8-539f"
+    },
+    {
+      "hanzi": "草原",
+      "pinyin": "cǎoyuán",
+      "arti": "padang rumput; stepa",
+      "contoh": {
+        "hanzi": "草原上有很多羊。",
+        "pinyin": "Cǎoyuán shang yǒu hěn duō yáng.",
+        "arti": "Di padang rumput ada banyak domba."
+      },
+      "audio": "kata/8349-539f"
+    },
+    {
+      "hanzi": "山顶",
+      "pinyin": "shāndǐng",
+      "arti": "puncak gunung",
+      "contoh": {
+        "hanzi": "我们在山顶看日出。",
+        "pinyin": "Wǒmen zài shāndǐng kàn rìchū.",
+        "arti": "Kami melihat matahari terbit di puncak gunung."
+      }
+    },
+    {
+      "hanzi": "山峰",
+      "pinyin": "shānfēng",
+      "arti": "puncak tinggi; gunung",
+      "contoh": {
+        "hanzi": "远处的山峰上有雪。",
+        "pinyin": "Yuǎnchù de shānfēng shang yǒu xuě.",
+        "arti": "Di puncak yang jauh itu ada salju."
+      },
+      "audio": "kata/5c71-5cf0"
+    },
+    {
+      "hanzi": "山坡",
+      "pinyin": "shānpō",
+      "arti": "lereng gunung",
+      "contoh": {
+        "hanzi": "山坡上种满了茶树。",
+        "pinyin": "Shānpō shang zhòng mǎn le cháshù.",
+        "arti": "Lereng gunung penuh pohon teh."
+      }
+    },
+    {
+      "hanzi": "坡",
+      "pinyin": "pō",
+      "arti": "tanjakan; lereng",
+      "contoh": {
+        "hanzi": "自行车很难上这个坡。",
+        "pinyin": "Zìxíngchē hěn nán shàng zhège pō.",
+        "arti": "Sepeda sulit menaiki tanjakan ini."
+      },
+      "audio": "suku/po1"
+    },
+    {
+      "hanzi": "地形",
+      "pinyin": "dìxíng",
+      "arti": "bentuk permukaan tanah",
+      "contoh": {
+        "hanzi": "这里的地形很复杂。",
+        "pinyin": "Zhèlǐ de dìxíng hěn fùzá.",
+        "arti": "Bentuk permukaan tanah di sini rumit."
+      },
+      "audio": "kata/5730-5f62"
+    },
+    {
+      "hanzi": "地质",
+      "pinyin": "dìzhì",
+      "arti": "geologi",
+      "contoh": {
+        "hanzi": "他是研究地质的。",
+        "pinyin": "Tā shì yánjiū dìzhì de.",
+        "arti": "Dia meneliti geologi."
+      },
+      "audio": "kata/5730-8d28"
+    },
+    {
+      "hanzi": "地域",
+      "pinyin": "dìyù",
+      "arti": "wilayah",
+      "contoh": {
+        "hanzi": "中国地域广大。",
+        "pinyin": "Zhōngguó dìyù guǎngdà.",
+        "arti": "Wilayah Tiongkok luas."
+      }
+    }
+  ]
+}

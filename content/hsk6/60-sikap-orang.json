@@ -1,0 +1,295 @@
+{
+  "id": "sikap-orang",
+  "judul": "Sikap terhadap orang lain",
+  "ringkasan": "Ceroboh, memuji, mengejek, menuduh, dan mendukung.",
+  "tataBahasa": [
+    {
+      "judul": "Terhadap dengan 对",
+      "pola": "对 + orang + sifat",
+      "isi": "Sikap terhadap orang disebut dengan 对 sebelum kata sifat.",
+      "contoh": [
+        {
+          "hanzi": "他对别人很周到。",
+          "pinyin": "Tā duì biérén hěn zhōudào.",
+          "arti": "Dia penuh perhatian terhadap orang lain."
+        },
+        {
+          "hanzi": "你别对孩子太严。",
+          "pinyin": "Nǐ bié duì háizi tài yán.",
+          "arti": "Jangan terlalu keras terhadap anak."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "马虎",
+      "pinyin": "mǎhu",
+      "arti": "ceroboh",
+      "contoh": {
+        "hanzi": "做作业不要马虎。",
+        "pinyin": "Zuò zuòyè búyào mǎhu.",
+        "arti": "Jangan ceroboh mengerjakan PR."
+      },
+      "audio": "kata/9a6c-864e"
+    },
+    {
+      "hanzi": "用心",
+      "pinyin": "yòngxīn",
+      "arti": "bersungguh-sungguh; niat",
+      "contoh": {
+        "hanzi": "他学习很用心。",
+        "pinyin": "Tā xuéxí hěn yòngxīn.",
+        "arti": "Dia belajar dengan sungguh-sungguh."
+      },
+      "audio": "kata/7528-5fc3"
+    },
+    {
+      "hanzi": "精心",
+      "pinyin": "jīngxīn",
+      "arti": "dengan penuh ketelitian",
+      "contoh": {
+        "hanzi": "妈妈精心准备了晚饭。",
+        "pinyin": "Māma jīngxīn zhǔnbèi le wǎnfàn.",
+        "arti": "Ibu menyiapkan makan malam dengan penuh ketelitian."
+      },
+      "audio": "kata/7cbe-5fc3"
+    },
+    {
+      "hanzi": "专注",
+      "pinyin": "zhuānzhù",
+      "arti": "fokus",
+      "contoh": {
+        "hanzi": "他专注地看书。",
+        "pinyin": "Tā zhuānzhù de kànshū.",
+        "arti": "Dia membaca dengan fokus."
+      }
+    },
+    {
+      "hanzi": "默默",
+      "pinyin": "mòmò",
+      "arti": "diam-diam; tanpa suara",
+      "contoh": {
+        "hanzi": "他默默地帮助别人。",
+        "pinyin": "Tā mòmò de bāngzhù biérén.",
+        "arti": "Dia diam-diam membantu orang lain."
+      },
+      "audio": "kata/9ed8-9ed8"
+    },
+    {
+      "hanzi": "偷偷",
+      "pinyin": "tōutōu",
+      "arti": "sembunyi-sembunyi",
+      "contoh": {
+        "hanzi": "他偷偷看了我的信。",
+        "pinyin": "Tā tōutōu kàn le wǒ de xìn.",
+        "arti": "Dia sembunyi-sembunyi membaca surat saya."
+      },
+      "audio": "kata/5077-5077"
+    },
+    {
+      "hanzi": "不耐烦",
+      "pinyin": "bú nàifán",
+      "arti": "tidak sabaran",
+      "contoh": {
+        "hanzi": "他等得不耐烦了。",
+        "pinyin": "Tā děng de búnàifán le.",
+        "arti": "Dia tidak sabar menunggu."
+      }
+    },
+    {
+      "hanzi": "不安",
+      "pinyin": "bù'ān",
+      "arti": "gelisah",
+      "contoh": {
+        "hanzi": "她心里很不安。",
+        "pinyin": "Tā xīnli hěn bù'ān.",
+        "arti": "Hatinya gelisah."
+      },
+      "audio": "kata/4e0d-5b89"
+    },
+    {
+      "hanzi": "可怜",
+      "pinyin": "kělián",
+      "arti": "kasihan; malang",
+      "contoh": {
+        "hanzi": "这只小猫真可怜。",
+        "pinyin": "Zhè zhī xiǎomāo zhēn kělián.",
+        "arti": "Anak kucing ini kasihan sekali."
+      },
+      "audio": "kata/53ef-601c"
+    },
+    {
+      "hanzi": "亲密",
+      "pinyin": "qīnmì",
+      "arti": "akrab; mesra",
+      "contoh": {
+        "hanzi": "她们是亲密的朋友。",
+        "pinyin": "Tāmen shì qīnmì de péngyou.",
+        "arti": "Mereka teman akrab."
+      },
+      "audio": "kata/4eb2-5bc6"
+    },
+    {
+      "hanzi": "清醒",
+      "pinyin": "qīngxǐng",
+      "arti": "sadar; jernih pikiran",
+      "contoh": {
+        "hanzi": "喝了咖啡，我清醒多了。",
+        "pinyin": "Hē le kāfēi, wǒ qīngxǐng duō le.",
+        "arti": "Setelah minum kopi, saya jauh lebih segar."
+      },
+      "audio": "kata/6e05-9192"
+    },
+    {
+      "hanzi": "自我",
+      "pinyin": "zìwǒ",
+      "arti": "diri sendiri; swa-",
+      "contoh": {
+        "hanzi": "请大家自我介绍一下。",
+        "pinyin": "Qǐng dàjiā zìwǒ jièshào yíxià.",
+        "arti": "Silakan memperkenalkan diri."
+      },
+      "audio": "kata/81ea-6211"
+    },
+    {
+      "hanzi": "夸",
+      "pinyin": "kuā",
+      "arti": "memuji (lisan)",
+      "contoh": {
+        "hanzi": "老师夸她聪明。",
+        "pinyin": "Lǎoshī kuā tā cōngming.",
+        "arti": "Guru memujinya pintar."
+      },
+      "audio": "suku/kua1"
+    },
+    {
+      "hanzi": "夸奖",
+      "pinyin": "kuājiǎng",
+      "arti": "menyanjung; pujian",
+      "contoh": {
+        "hanzi": "他得到了老师的夸奖。",
+        "pinyin": "Tā dédào le lǎoshī de kuājiǎng.",
+        "arti": "Dia mendapat pujian guru."
+      },
+      "audio": "kata/5938-5956"
+    },
+    {
+      "hanzi": "夸张",
+      "pinyin": "kuāzhāng",
+      "arti": "berlebihan; melebih-lebihkan",
+      "contoh": {
+        "hanzi": "他说得太夸张了。",
+        "pinyin": "Tā shuō de tài kuāzhāng le.",
+        "arti": "Dia terlalu melebih-lebihkan."
+      }
+    },
+    {
+      "hanzi": "赞赏",
+      "pinyin": "zànshǎng",
+      "arti": "mengapresiasi",
+      "contoh": {
+        "hanzi": "我很赞赏你的做法。",
+        "pinyin": "Wǒ hěn zànshǎng nǐ de zuòfǎ.",
+        "arti": "Saya mengapresiasi caramu."
+      },
+      "audio": "kata/8d5e-8d4f"
+    },
+    {
+      "hanzi": "赞同",
+      "pinyin": "zàntóng",
+      "arti": "sependapat",
+      "contoh": {
+        "hanzi": "我不赞同他的观点。",
+        "pinyin": "Wǒ bú zàntóng tā de guāndiǎn.",
+        "arti": "Saya tidak sependapat dengannya."
+      },
+      "audio": "kata/8d5e-540c"
+    },
+    {
+      "hanzi": "嘲笑",
+      "pinyin": "cháoxiào",
+      "arti": "mengejek",
+      "contoh": {
+        "hanzi": "不要嘲笑别人的缺点。",
+        "pinyin": "Búyào cháoxiào biérén de quēdiǎn.",
+        "arti": "Jangan mengejek kekurangan orang lain."
+      },
+      "audio": "kata/5632-7b11"
+    },
+    {
+      "hanzi": "指责",
+      "pinyin": "zhǐzé",
+      "arti": "menyalahkan; mengecam",
+      "contoh": {
+        "hanzi": "他指责我不负责任。",
+        "pinyin": "Tā zhǐzé wǒ bú fù zérèn.",
+        "arti": "Dia menyalahkan saya tidak bertanggung jawab."
+      }
+    },
+    {
+      "hanzi": "质疑",
+      "pinyin": "zhìyí",
+      "arti": "mempertanyakan (kebenaran)",
+      "contoh": {
+        "hanzi": "很多人质疑这个结果。",
+        "pinyin": "Hěn duō rén zhìyí zhège jiéguǒ.",
+        "arti": "Banyak orang mempertanyakan hasil ini."
+      }
+    },
+    {
+      "hanzi": "嫌",
+      "pinyin": "xián",
+      "arti": "tidak suka karena",
+      "contoh": {
+        "hanzi": "他嫌这里太吵。",
+        "pinyin": "Tā xián zhèlǐ tài chǎo.",
+        "arti": "Dia tidak suka karena di sini terlalu berisik."
+      },
+      "audio": "suku/xian2"
+    },
+    {
+      "hanzi": "在意",
+      "pinyin": "zàiyì",
+      "arti": "mengambil hati; peduli",
+      "contoh": {
+        "hanzi": "别在意他说的话。",
+        "pinyin": "Bié zàiyì tā shuō de huà.",
+        "arti": "Jangan ambil hati kata-katanya."
+      },
+      "audio": "kata/5728-610f"
+    },
+    {
+      "hanzi": "困扰",
+      "pinyin": "kùnrǎo",
+      "arti": "mengganggu pikiran",
+      "contoh": {
+        "hanzi": "这个问题一直困扰着我。",
+        "pinyin": "Zhège wèntí yìzhí kùnrǎo zhe wǒ.",
+        "arti": "Masalah ini terus mengganggu pikiran saya."
+      }
+    },
+    {
+      "hanzi": "为难",
+      "pinyin": "wéinán",
+      "arti": "serba salah; mempersulit",
+      "contoh": {
+        "hanzi": "你别为难他了。",
+        "pinyin": "Nǐ bié wéinán tā le.",
+        "arti": "Jangan mempersulit dia."
+      },
+      "audio": "kata/4e3a-96be"
+    },
+    {
+      "hanzi": "吓",
+      "pinyin": "xià",
+      "arti": "menakuti; mengagetkan",
+      "contoh": {
+        "hanzi": "你吓了我一跳。",
+        "pinyin": "Nǐ xià le wǒ yí tiào.",
+        "arti": "Kamu membuat saya kaget."
+      },
+      "audio": "suku/xia4"
+    }
+  ]
+}

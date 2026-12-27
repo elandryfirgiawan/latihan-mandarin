@@ -4,7 +4,7 @@ import '@fontsource-variable/source-sans-3';
 import './globals.css';
 import { Pesan } from '@/components/Suara';
 
-const deskripsi = 'Belajar bahasa Mandarin dari nol dalam bahasa Indonesia: pinyin, nada, menulis Hanzi, dan kosakata HSK 1 sampai 5. Gratis dan open source.';
+const deskripsi = 'Belajar bahasa Mandarin dari nol dalam bahasa Indonesia: pinyin, nada, menulis Hanzi, dan kosakata HSK 1 sampai 6. Gratis dan open source.';
 const host = process.env.VERCEL_PROJECT_PRODUCTION_URL;
 
 export const metadata: Metadata = {

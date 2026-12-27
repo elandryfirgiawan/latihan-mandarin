@@ -1,0 +1,289 @@
+{
+  "id": "alat-bahan",
+  "judul": "Mesin, alat, dan bahan",
+  "ringkasan": "Logam, semen, roda, pipa, dan korek api.",
+  "tataBahasa": [
+    {
+      "judul": "Terbuat dari dengan 由…制成",
+      "pola": "由 + bahan + 制成",
+      "isi": "由…制成 adalah bentuk resmi dari 用…做的.",
+      "contoh": [
+        {
+          "hanzi": "这个杯子由金属制成。",
+          "pinyin": "Zhège bēizi yóu jīnshǔ zhì chéng.",
+          "arti": "Gelas ini terbuat dari logam."
+        },
+        {
+          "hanzi": "桌子由木材制成。",
+          "pinyin": "Zhuōzi yóu mùcái zhì chéng.",
+          "arti": "Mejanya terbuat dari kayu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "机械",
+      "pinyin": "jīxiè",
+      "arti": "mesin; mekanis",
+      "contoh": {
+        "hanzi": "他是学机械的。",
+        "pinyin": "Tā shì xué jīxiè de.",
+        "arti": "Dia belajar teknik mesin."
+      },
+      "audio": "kata/673a-68b0"
+    },
+    {
+      "hanzi": "金属",
+      "pinyin": "jīnshǔ",
+      "arti": "logam",
+      "contoh": {
+        "hanzi": "这张桌子是金属做的。",
+        "pinyin": "Zhè zhāng zhuōzi shì jīnshǔ zuò de.",
+        "arti": "Meja ini terbuat dari logam."
+      },
+      "audio": "kata/91d1-5c5e"
+    },
+    {
+      "hanzi": "金子",
+      "pinyin": "jīnzi",
+      "arti": "emas",
+      "contoh": {
+        "hanzi": "这个戒指是金子做的。",
+        "pinyin": "Zhège jièzhi shì jīnzi zuò de.",
+        "arti": "Cincin ini terbuat dari emas."
+      }
+    },
+    {
+      "hanzi": "银",
+      "pinyin": "yín",
+      "arti": "perak",
+      "contoh": {
+        "hanzi": "这个碗是银的。",
+        "pinyin": "Zhège wǎn shì yín de.",
+        "arti": "Mangkuk ini dari perak."
+      },
+      "audio": "suku/yin2"
+    },
+    {
+      "hanzi": "铜",
+      "pinyin": "tóng",
+      "arti": "tembaga; perunggu",
+      "contoh": {
+        "hanzi": "这是一把铜壶。",
+        "pinyin": "Zhè shì yì bǎ tóng hú.",
+        "arti": "Ini teko tembaga."
+      },
+      "audio": "suku/tong2"
+    },
+    {
+      "hanzi": "水泥",
+      "pinyin": "shuǐní",
+      "arti": "semen",
+      "contoh": {
+        "hanzi": "路面是水泥的。",
+        "pinyin": "Lùmiàn shì shuǐní de.",
+        "arti": "Permukaan jalannya dari semen."
+      },
+      "audio": "kata/6c34-6ce5"
+    },
+    {
+      "hanzi": "砖",
+      "pinyin": "zhuān",
+      "arti": "batu bata",
+      "contoh": {
+        "hanzi": "这座房子是用红砖建的。",
+        "pinyin": "Zhè zuò fángzi shì yòng hóng zhuān jiàn de.",
+        "arti": "Rumah ini dibangun dari bata merah."
+      },
+      "audio": "suku/zhuan1"
+    },
+    {
+      "hanzi": "原料",
+      "pinyin": "yuánliào",
+      "arti": "bahan mentah",
+      "contoh": {
+        "hanzi": "面包的原料是面粉。",
+        "pinyin": "Miànbāo de yuánliào shì miànfěn.",
+        "arti": "Bahan mentah roti adalah tepung."
+      },
+      "audio": "kata/539f-6599"
+    },
+    {
+      "hanzi": "原材料",
+      "pinyin": "yuáncáiliào",
+      "arti": "bahan baku",
+      "contoh": {
+        "hanzi": "原材料的价格上涨了。",
+        "pinyin": "Yuáncáiliào de jiàgé shàngzhǎng le.",
+        "arti": "Harga bahan baku naik."
+      },
+      "audio": "kata/539f-6750-6599"
+    },
+    {
+      "hanzi": "料",
+      "pinyin": "liào",
+      "arti": "bahan; dugaan",
+      "contoh": {
+        "hanzi": "这件衣服的料很好。",
+        "pinyin": "Zhè jiàn yīfu de liào hěn hǎo.",
+        "arti": "Bahan baju ini bagus."
+      },
+      "audio": "suku/liao4"
+    },
+    {
+      "hanzi": "制品",
+      "pinyin": "zhìpǐn",
+      "arti": "barang olahan",
+      "contoh": {
+        "hanzi": "商店里有很多木制品。",
+        "pinyin": "Shāngdiàn li yǒu hěn duō mù zhìpǐn.",
+        "arti": "Di toko ada banyak barang dari kayu."
+      },
+      "audio": "kata/5236-54c1"
+    },
+    {
+      "hanzi": "型号",
+      "pinyin": "xínghào",
+      "arti": "tipe; nomor model",
+      "contoh": {
+        "hanzi": "你的手机是什么型号？",
+        "pinyin": "Nǐ de shǒujī shì shénme xínghào?",
+        "arti": "Ponselmu tipe apa?"
+      },
+      "audio": "kata/578b-53f7"
+    },
+    {
+      "hanzi": "性能",
+      "pinyin": "xìngnéng",
+      "arti": "kinerja (mesin)",
+      "contoh": {
+        "hanzi": "这辆车性能很好。",
+        "pinyin": "Zhè liàng chē xìngnéng hěn hǎo.",
+        "arti": "Kinerja mobil ini bagus."
+      },
+      "audio": "kata/6027-80fd"
+    },
+    {
+      "hanzi": "故障",
+      "pinyin": "gùzhàng",
+      "arti": "kerusakan mesin",
+      "contoh": {
+        "hanzi": "电梯出了故障。",
+        "pinyin": "Diàntī chū le gùzhàng.",
+        "arti": "Lift mengalami kerusakan."
+      },
+      "audio": "kata/6545-969c"
+    },
+    {
+      "hanzi": "修复",
+      "pinyin": "xiūfù",
+      "arti": "memulihkan; memperbaiki",
+      "contoh": {
+        "hanzi": "文物已经修复好了。",
+        "pinyin": "Wénwù yǐjīng xiūfù hǎo le.",
+        "arti": "Benda bersejarah itu sudah dipulihkan."
+      },
+      "audio": "kata/4fee-590d"
+    },
+    {
+      "hanzi": "管道",
+      "pinyin": "guǎndào",
+      "arti": "saluran pipa",
+      "contoh": {
+        "hanzi": "厨房的管道漏水了。",
+        "pinyin": "Chúfáng de guǎndào lòu shuǐ le.",
+        "arti": "Pipa dapurnya bocor."
+      },
+      "audio": "kata/7ba1-9053"
+    },
+    {
+      "hanzi": "轮子",
+      "pinyin": "lúnzi",
+      "arti": "roda",
+      "contoh": {
+        "hanzi": "箱子有四个轮子。",
+        "pinyin": "Xiāngzi yǒu sì gè lúnzi.",
+        "arti": "Koper ini punya empat roda."
+      },
+      "audio": "kata/8f6e-5b50"
+    },
+    {
+      "hanzi": "火柴",
+      "pinyin": "huǒchái",
+      "arti": "korek api",
+      "contoh": {
+        "hanzi": "他用火柴点灯。",
+        "pinyin": "Tā yòng huǒchái diǎn dēng.",
+        "arti": "Dia menyalakan lampu dengan korek api."
+      },
+      "audio": "kata/706b-67f4"
+    },
+    {
+      "hanzi": "棍",
+      "pinyin": "gùn",
+      "arti": "tongkat; pentungan",
+      "contoh": {
+        "hanzi": "老人手里拿着一根木棍。",
+        "pinyin": "Lǎorén shǒu li ná zhe yì gēn mù gùn.",
+        "arti": "Orang tua itu memegang tongkat kayu."
+      },
+      "audio": "suku/gun4"
+    },
+    {
+      "hanzi": "尺",
+      "pinyin": "chǐ",
+      "arti": "penggaris; satuan sepertiga meter",
+      "contoh": {
+        "hanzi": "请用尺量一量。",
+        "pinyin": "Qǐng yòng chǐ liáng yi liáng.",
+        "arti": "Ukurlah dengan penggaris."
+      },
+      "audio": "suku/chi3"
+    },
+    {
+      "hanzi": "模型",
+      "pinyin": "móxíng",
+      "arti": "model; miniatur",
+      "contoh": {
+        "hanzi": "他喜欢做飞机模型。",
+        "pinyin": "Tā xǐhuan zuò fēijī móxíng.",
+        "arti": "Dia suka membuat miniatur pesawat."
+      },
+      "audio": "kata/6a21-578b"
+    },
+    {
+      "hanzi": "备用",
+      "pinyin": "bèiyòng",
+      "arti": "cadangan",
+      "contoh": {
+        "hanzi": "我带了一把备用钥匙。",
+        "pinyin": "Wǒ dài le yì bǎ bèiyòng yàoshi.",
+        "arti": "Saya membawa kunci cadangan."
+      },
+      "audio": "kata/5907-7528"
+    },
+    {
+      "hanzi": "装备",
+      "pinyin": "zhuāngbèi",
+      "arti": "perlengkapan; melengkapi",
+      "contoh": {
+        "hanzi": "他们的装备很先进。",
+        "pinyin": "Tāmen de zhuāngbèi hěn xiānjìn.",
+        "arti": "Perlengkapan mereka canggih."
+      },
+      "audio": "kata/88c5-5907"
+    },
+    {
+      "hanzi": "配备",
+      "pinyin": "pèibèi",
+      "arti": "melengkapi dengan",
+      "contoh": {
+        "hanzi": "每个教室都配备了电脑。",
+        "pinyin": "Měi gè jiàoshì dōu pèibèi le diànnǎo.",
+        "arti": "Setiap kelas dilengkapi komputer."
+      },
+      "audio": "kata/914d-5907"
+    }
+  ]
+}

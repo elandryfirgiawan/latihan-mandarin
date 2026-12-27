@@ -1,0 +1,276 @@
+{
+  "id": "rencana-strategi",
+  "judul": "Rencana dan strategi",
+  "ringkasan": "Menyiapkan, menargetkan, menilai, dan memutuskan.",
+  "tataBahasa": [
+    {
+      "judul": "Menetapkan batas dengan 划 huà",
+      "pola": "划 huà / 划 huá",
+      "isi": "划 dibaca huà saat berarti “menetapkan batas” atau “merencanakan”. Dibaca huá, artinya “mendayung”.",
+      "contoh": [
+        {
+          "hanzi": "请划出重要的句子。",
+          "pinyin": "Qǐng huà chū zhòngyào de jùzi.",
+          "arti": "Tandai kalimat yang penting."
+        },
+        {
+          "hanzi": "我们在湖上划船。",
+          "pinyin": "Wǒmen zài hú shang huá chuán.",
+          "arti": "Kami mendayung perahu di danau."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "策划",
+      "pinyin": "cèhuà",
+      "arti": "merancang (acara)",
+      "contoh": {
+        "hanzi": "她负责策划这次活动。",
+        "pinyin": "Tā fùzé cèhuà zhè cì huódòng.",
+        "arti": "Dia bertugas merancang acara ini."
+      },
+      "audio": "kata/7b56-5212"
+    },
+    {
+      "hanzi": "策略",
+      "pinyin": "cèlüè",
+      "arti": "strategi",
+      "contoh": {
+        "hanzi": "我们需要新的市场策略。",
+        "pinyin": "Wǒmen xūyào xīn de shìchǎng cèlüè.",
+        "arti": "Kita perlu strategi pasar baru."
+      },
+      "audio": "kata/7b56-7565"
+    },
+    {
+      "hanzi": "筹备",
+      "pinyin": "chóubèi",
+      "arti": "mempersiapkan (acara besar)",
+      "contoh": {
+        "hanzi": "他们正在筹备婚礼。",
+        "pinyin": "Tāmen zhèngzài chóubèi hūnlǐ.",
+        "arti": "Mereka sedang mempersiapkan pesta pernikahan."
+      },
+      "audio": "kata/7b79-5907"
+    },
+    {
+      "hanzi": "规划",
+      "pinyin": "guīhuà",
+      "arti": "perencanaan jangka panjang",
+      "contoh": {
+        "hanzi": "城市建设需要规划。",
+        "pinyin": "Chéngshì jiànshè xūyào guīhuà.",
+        "arti": "Pembangunan kota memerlukan perencanaan."
+      },
+      "audio": "kata/89c4-5212"
+    },
+    {
+      "hanzi": "决策",
+      "pinyin": "juécè",
+      "arti": "pengambilan keputusan",
+      "contoh": {
+        "hanzi": "这是一个重要的决策。",
+        "pinyin": "Zhè shì yí gè zhòngyào de juécè.",
+        "arti": "Ini keputusan strategis yang penting."
+      },
+      "audio": "kata/51b3-7b56"
+    },
+    {
+      "hanzi": "方方面面",
+      "pinyin": "fāngfāngmiànmiàn",
+      "arti": "segala segi",
+      "contoh": {
+        "hanzi": "我们考虑了方方面面的问题。",
+        "pinyin": "Wǒmen kǎolǜ le fāngfāng-miànmiàn de wèntí.",
+        "arti": "Kami sudah mempertimbangkan masalah dari segala segi."
+      }
+    },
+    {
+      "hanzi": "设想",
+      "pinyin": "shèxiǎng",
+      "arti": "gagasan; membayangkan rencana",
+      "contoh": {
+        "hanzi": "这个设想很有意思。",
+        "pinyin": "Zhège shèxiǎng hěn yǒu yìsi.",
+        "arti": "Gagasan ini menarik."
+      },
+      "audio": "kata/8bbe-60f3"
+    },
+    {
+      "hanzi": "预定",
+      "pinyin": "yùdìng",
+      "arti": "memesan lebih dulu; menetapkan",
+      "contoh": {
+        "hanzi": "我预定了两张机票。",
+        "pinyin": "Wǒ yùdìng le liǎng zhāng jīpiào.",
+        "arti": "Saya memesan dua tiket pesawat."
+      },
+      "audio": "kata/9884-5b9a"
+    },
+    {
+      "hanzi": "预期",
+      "pinyin": "yùqī",
+      "arti": "yang diharapkan; ekspektasi",
+      "contoh": {
+        "hanzi": "结果比预期好。",
+        "pinyin": "Jiéguǒ bǐ yùqī hǎo.",
+        "arti": "Hasilnya lebih baik dari yang diharapkan."
+      },
+      "audio": "kata/9884-671f"
+    },
+    {
+      "hanzi": "预料",
+      "pinyin": "yùliào",
+      "arti": "menduga; memperkirakan",
+      "contoh": {
+        "hanzi": "没有人预料到这个结果。",
+        "pinyin": "Méiyǒu rén yùliào dào zhège jiéguǒ.",
+        "arti": "Tidak ada yang menduga hasil ini."
+      },
+      "audio": "kata/9884-6599"
+    },
+    {
+      "hanzi": "推测",
+      "pinyin": "tuīcè",
+      "arti": "menyimpulkan dugaan",
+      "contoh": {
+        "hanzi": "科学家推测那里有水。",
+        "pinyin": "Kēxuéjiā tuīcè nàlǐ yǒu shuǐ.",
+        "arti": "Ilmuwan menduga di sana ada air."
+      },
+      "audio": "kata/63a8-6d4b"
+    },
+    {
+      "hanzi": "假设",
+      "pinyin": "jiǎshè",
+      "arti": "mengandaikan; hipotesis",
+      "contoh": {
+        "hanzi": "假设你有一百万，你想做什么？",
+        "pinyin": "Jiǎshè nǐ yǒu yì bǎi wàn, nǐ xiǎng zuò shénme?",
+        "arti": "Andaikan kamu punya satu juta, apa yang ingin kamu lakukan?"
+      },
+      "audio": "kata/5047-8bbe"
+    },
+    {
+      "hanzi": "评估",
+      "pinyin": "pínggū",
+      "arti": "evaluasi; menaksir",
+      "contoh": {
+        "hanzi": "我们要评估一下风险。",
+        "pinyin": "Wǒmen yào pínggū yíxià fēngxiǎn.",
+        "arti": "Kita harus mengevaluasi risikonya."
+      },
+      "audio": "kata/8bc4-4f30"
+    },
+    {
+      "hanzi": "考核",
+      "pinyin": "kǎohé",
+      "arti": "menilai kinerja",
+      "contoh": {
+        "hanzi": "公司每年考核员工。",
+        "pinyin": "Gōngsī měi nián kǎohé yuángōng.",
+        "arti": "Perusahaan menilai pegawai setiap tahun."
+      },
+      "audio": "kata/8003-6838"
+    },
+    {
+      "hanzi": "考察",
+      "pinyin": "kǎochá",
+      "arti": "meninjau; studi lapangan",
+      "contoh": {
+        "hanzi": "他们去农村考察。",
+        "pinyin": "Tāmen qù nóngcūn kǎochá.",
+        "arti": "Mereka meninjau pedesaan."
+      },
+      "audio": "kata/8003-5bdf"
+    },
+    {
+      "hanzi": "优化",
+      "pinyin": "yōuhuà",
+      "arti": "mengoptimalkan",
+      "contoh": {
+        "hanzi": "我们要优化工作流程。",
+        "pinyin": "Wǒmen yào yōuhuà gōngzuò liúchéng.",
+        "arti": "Kita harus mengoptimalkan alur kerja."
+      }
+    },
+    {
+      "hanzi": "优先",
+      "pinyin": "yōuxiān",
+      "arti": "didahulukan; prioritas",
+      "contoh": {
+        "hanzi": "老人和孩子可以优先上车。",
+        "pinyin": "Lǎorén hé háizi kěyǐ yōuxiān shàng chē.",
+        "arti": "Lansia dan anak-anak didahulukan naik."
+      },
+      "audio": "kata/4f18-5148"
+    },
+    {
+      "hanzi": "首要",
+      "pinyin": "shǒuyào",
+      "arti": "paling utama",
+      "contoh": {
+        "hanzi": "安全是首要问题。",
+        "pinyin": "Ānquán shì shǒuyào wèntí.",
+        "arti": "Keselamatan adalah masalah utama."
+      },
+      "audio": "kata/9996-8981"
+    },
+    {
+      "hanzi": "重心",
+      "pinyin": "zhòngxīn",
+      "arti": "titik berat; pusat perhatian",
+      "contoh": {
+        "hanzi": "他把重心放在学习上。",
+        "pinyin": "Tā bǎ zhòngxīn fàng zài xuéxí shang.",
+        "arti": "Dia memusatkan perhatian pada belajar."
+      },
+      "audio": "kata/91cd-5fc3"
+    },
+    {
+      "hanzi": "要点",
+      "pinyin": "yàodiǎn",
+      "arti": "pokok-pokok",
+      "contoh": {
+        "hanzi": "请写下会议的要点。",
+        "pinyin": "Qǐng xiě xià huìyì de yàodiǎn.",
+        "arti": "Tuliskan pokok-pokok rapat."
+      },
+      "audio": "kata/8981-70b9"
+    },
+    {
+      "hanzi": "进度",
+      "pinyin": "jìndù",
+      "arti": "kemajuan kerja; progres",
+      "contoh": {
+        "hanzi": "工程的进度很快。",
+        "pinyin": "Gōngchéng de jìndù hěn kuài.",
+        "arti": "Progres proyeknya cepat."
+      }
+    },
+    {
+      "hanzi": "进展",
+      "pinyin": "jìnzhǎn",
+      "arti": "perkembangan (berjalan)",
+      "contoh": {
+        "hanzi": "谈判进展顺利。",
+        "pinyin": "Tánpàn jìnzhǎn shùnlì.",
+        "arti": "Perundingan berjalan lancar."
+      },
+      "audio": "kata/8fdb-5c55"
+    },
+    {
+      "hanzi": "可行",
+      "pinyin": "kěxíng",
+      "arti": "dapat dilaksanakan",
+      "contoh": {
+        "hanzi": "这个办法可行吗？",
+        "pinyin": "Zhège bànfǎ kěxíng ma?",
+        "arti": "Apakah cara ini dapat dilaksanakan?"
+      },
+      "audio": "kata/53ef-884c"
+    }
+  ]
+}

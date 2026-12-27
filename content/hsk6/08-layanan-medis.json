@@ -1,0 +1,269 @@
+{
+  "id": "layanan-medis",
+  "judul": "Dokter dan perawatan",
+  "ringkasan": "Poli rumah sakit, pertolongan pertama, dan pemulihan.",
+  "tataBahasa": [
+    {
+      "judul": "Setiap sekian waktu dengan 每隔",
+      "pola": "每隔 + jangka waktu",
+      "isi": "每隔 menyebut selang waktu yang berulang. 每隔一天 berarti “dua hari sekali”.",
+      "contoh": [
+        {
+          "hanzi": "每隔四个小时吃一次药。",
+          "pinyin": "Měi gé sì gè xiǎoshí chī yí cì yào.",
+          "arti": "Minum obat setiap empat jam."
+        },
+        {
+          "hanzi": "他每隔一周去一次医院。",
+          "pinyin": "Tā měi gé yì zhōu qù yí cì yīyuàn.",
+          "arti": "Dia ke rumah sakit dua minggu sekali."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "医药",
+      "pinyin": "yīyào",
+      "arti": "kedokteran dan obat-obatan",
+      "contoh": {
+        "hanzi": "他在一家医药公司上班。",
+        "pinyin": "Tā zài yì jiā yīyào gōngsī shàngbān.",
+        "arti": "Dia bekerja di perusahaan farmasi."
+      },
+      "audio": "kata/533b-836f"
+    },
+    {
+      "hanzi": "内科",
+      "pinyin": "nèikē",
+      "arti": "penyakit dalam (bagian)",
+      "contoh": {
+        "hanzi": "内科在三楼。",
+        "pinyin": "Nèikē zài sān lóu.",
+        "arti": "Bagian penyakit dalam di lantai tiga."
+      },
+      "audio": "kata/5185-79d1"
+    },
+    {
+      "hanzi": "外科",
+      "pinyin": "wàikē",
+      "arti": "bedah (bagian)",
+      "contoh": {
+        "hanzi": "他是外科医生。",
+        "pinyin": "Tā shì wàikē yīshēng.",
+        "arti": "Dia dokter bedah."
+      },
+      "audio": "kata/5916-79d1"
+    },
+    {
+      "hanzi": "儿科",
+      "pinyin": "érkē",
+      "arti": "bagian anak",
+      "contoh": {
+        "hanzi": "孩子发烧要去儿科。",
+        "pinyin": "Háizi fāshāo yào qù érkē.",
+        "arti": "Anak demam harus ke bagian anak."
+      }
+    },
+    {
+      "hanzi": "科",
+      "pinyin": "kē",
+      "arti": "bagian; bidang (akhiran)",
+      "contoh": {
+        "hanzi": "他学的是文科还是理科？",
+        "pinyin": "Tā xué de shì wénkē háishi lǐkē?",
+        "arti": "Dia mengambil bidang sosial atau sains?"
+      },
+      "audio": "suku/ke1"
+    },
+    {
+      "hanzi": "急救",
+      "pinyin": "jíjiù",
+      "arti": "pertolongan pertama",
+      "contoh": {
+        "hanzi": "每个人都应该学习急救。",
+        "pinyin": "Měi gè rén dōu yīnggāi xuéxí jíjiù.",
+        "arti": "Semua orang harus belajar pertolongan pertama."
+      }
+    },
+    {
+      "hanzi": "救命",
+      "pinyin": "jiùmìng",
+      "arti": "menyelamatkan nyawa; tolong",
+      "contoh": {
+        "hanzi": "他大声喊：“救命！”",
+        "pinyin": "Tā dàshēng hǎn: “Jiùmìng!”",
+        "arti": "Dia berteriak keras, “Tolong!”"
+      }
+    },
+    {
+      "hanzi": "按摩",
+      "pinyin": "ànmó",
+      "arti": "pijat; memijat",
+      "contoh": {
+        "hanzi": "下班以后我去按摩。",
+        "pinyin": "Xiàbān yǐhòu wǒ qù ànmó.",
+        "arti": "Sepulang kerja saya pergi pijat."
+      }
+    },
+    {
+      "hanzi": "保健",
+      "pinyin": "bǎojiàn",
+      "arti": "perawatan kesehatan",
+      "contoh": {
+        "hanzi": "爷爷很注意保健。",
+        "pinyin": "Yéye hěn zhùyì bǎojiàn.",
+        "arti": "Kakek sangat memperhatikan kesehatan."
+      },
+      "audio": "kata/4fdd-5065"
+    },
+    {
+      "hanzi": "康复",
+      "pinyin": "kāngfù",
+      "arti": "pulih kesehatannya",
+      "contoh": {
+        "hanzi": "祝你早日康复。",
+        "pinyin": "Zhù nǐ zǎorì kāngfù.",
+        "arti": "Semoga lekas pulih."
+      }
+    },
+    {
+      "hanzi": "防治",
+      "pinyin": "fángzhì",
+      "arti": "mencegah dan mengobati",
+      "contoh": {
+        "hanzi": "我们要做好疾病防治工作。",
+        "pinyin": "Wǒmen yào zuò hǎo jíbìng fángzhì gōngzuò.",
+        "arti": "Kita harus melakukan pencegahan dan pengobatan penyakit dengan baik."
+      },
+      "audio": "kata/9632-6cbb"
+    },
+    {
+      "hanzi": "免疫",
+      "pinyin": "miǎnyì",
+      "arti": "kekebalan; imun",
+      "contoh": {
+        "hanzi": "运动可以提高免疫力。",
+        "pinyin": "Yùndòng kěyǐ tígāo miǎnyì lì.",
+        "arti": "Olahraga bisa meningkatkan daya kebal."
+      }
+    },
+    {
+      "hanzi": "氧气",
+      "pinyin": "yǎngqì",
+      "arti": "oksigen",
+      "contoh": {
+        "hanzi": "高原上氧气很少。",
+        "pinyin": "Gāoyuán shang yǎngqì hěn shǎo.",
+        "arti": "Di dataran tinggi oksigennya sedikit."
+      },
+      "audio": "kata/6c27-6c14"
+    },
+    {
+      "hanzi": "轮椅",
+      "pinyin": "lúnyǐ",
+      "arti": "kursi roda",
+      "contoh": {
+        "hanzi": "他坐着轮椅出去了。",
+        "pinyin": "Tā zuò zhe lúnyǐ chūqù le.",
+        "arti": "Dia keluar dengan kursi roda."
+      }
+    },
+    {
+      "hanzi": "残疾",
+      "pinyin": "cánjí",
+      "arti": "cacat; disabilitas",
+      "contoh": {
+        "hanzi": "公共汽车上有残疾人座位。",
+        "pinyin": "Gōnggòng qìchē shang yǒu cánjí rén zuòwèi.",
+        "arti": "Di bus ada kursi untuk penyandang disabilitas."
+      },
+      "audio": "kata/6b8b-75be"
+    },
+    {
+      "hanzi": "盲人",
+      "pinyin": "mángrén",
+      "arti": "tunanetra",
+      "contoh": {
+        "hanzi": "他帮助盲人过马路。",
+        "pinyin": "Tā bāngzhù mángrén guò mǎlù.",
+        "arti": "Dia membantu tunanetra menyeberang jalan."
+      },
+      "audio": "kata/76f2-4eba"
+    },
+    {
+      "hanzi": "服用",
+      "pinyin": "fúyòng",
+      "arti": "meminum (obat)",
+      "contoh": {
+        "hanzi": "这种药每天服用三次。",
+        "pinyin": "Zhè zhǒng yào měi tiān fúyòng sān cì.",
+        "arti": "Obat ini diminum tiga kali sehari."
+      }
+    },
+    {
+      "hanzi": "服",
+      "pinyin": "fú",
+      "arti": "minum (obat); patuh",
+      "contoh": {
+        "hanzi": "饭后服药，一天两次。",
+        "pinyin": "Fànhòu fú yào, yì tiān liǎng cì.",
+        "arti": "Minum obat setelah makan, dua kali sehari."
+      },
+      "audio": "suku/fu2"
+    },
+    {
+      "hanzi": "检测",
+      "pinyin": "jiǎncè",
+      "arti": "mendeteksi; pengujian",
+      "contoh": {
+        "hanzi": "水的质量需要检测。",
+        "pinyin": "Shuǐ de zhìliàng xūyào jiǎncè.",
+        "arti": "Mutu airnya perlu diuji."
+      },
+      "audio": "kata/68c0-6d4b"
+    },
+    {
+      "hanzi": "监测",
+      "pinyin": "jiāncè",
+      "arti": "memantau",
+      "contoh": {
+        "hanzi": "这只手表能监测血压。",
+        "pinyin": "Zhè zhī shǒubiǎo néng jiāncè xuèyā.",
+        "arti": "Jam tangan ini bisa memantau tekanan darah."
+      }
+    },
+    {
+      "hanzi": "寿命",
+      "pinyin": "shòumìng",
+      "arti": "umur (panjangnya); usia pakai",
+      "contoh": {
+        "hanzi": "这种动物的寿命很长。",
+        "pinyin": "Zhè zhǒng dòngwù de shòumìng hěn cháng.",
+        "arti": "Umur hewan ini panjang."
+      },
+      "audio": "kata/5bff-547d"
+    },
+    {
+      "hanzi": "长寿",
+      "pinyin": "chángshòu",
+      "arti": "panjang umur",
+      "contoh": {
+        "hanzi": "祝爷爷健康长寿。",
+        "pinyin": "Zhù yéye jiànkāng chángshòu.",
+        "arti": "Semoga kakek sehat dan panjang umur."
+      },
+      "audio": "kata/957f-5bff"
+    },
+    {
+      "hanzi": "肥胖",
+      "pinyin": "féipàng",
+      "arti": "kegemukan",
+      "contoh": {
+        "hanzi": "肥胖会引起很多疾病。",
+        "pinyin": "Féipàng huì yǐnqǐ hěn duō jíbìng.",
+        "arti": "Kegemukan menyebabkan banyak penyakit."
+      }
+    }
+  ]
+}

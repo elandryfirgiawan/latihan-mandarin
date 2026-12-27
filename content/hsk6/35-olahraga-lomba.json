@@ -1,0 +1,278 @@
+{
+  "id": "olahraga-lomba",
+  "judul": "Olahraga dan perlombaan",
+  "ringkasan": "Medali, ski, senam, bola biliar, dan catur.",
+  "tataBahasa": [
+    {
+      "judul": "Menang dan kalah dengan 比",
+      "pola": "angka + 比 + angka",
+      "isi": "Skor pertandingan dibaca dengan 比 di antara kedua angka.",
+      "contoh": [
+        {
+          "hanzi": "我们三比一赢了。",
+          "pinyin": "Wǒmen sān bǐ yī yíng le.",
+          "arti": "Kami menang tiga lawan satu."
+        },
+        {
+          "hanzi": "现在是二比二。",
+          "pinyin": "Xiànzài shì èr bǐ èr.",
+          "arti": "Sekarang dua sama."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "金牌",
+      "pinyin": "jīnpái",
+      "arti": "medali emas",
+      "contoh": {
+        "hanzi": "他得了一块金牌。",
+        "pinyin": "Tā dé le yí kuài jīnpái.",
+        "arti": "Dia meraih medali emas."
+      },
+      "audio": "kata/91d1-724c"
+    },
+    {
+      "hanzi": "银牌",
+      "pinyin": "yínpái",
+      "arti": "medali perak",
+      "contoh": {
+        "hanzi": "我们队得了银牌。",
+        "pinyin": "Wǒmen duì dé le yínpái.",
+        "arti": "Tim kami meraih medali perak."
+      }
+    },
+    {
+      "hanzi": "铜牌",
+      "pinyin": "tóngpái",
+      "arti": "medali perunggu",
+      "contoh": {
+        "hanzi": "铜牌也很不容易。",
+        "pinyin": "Tóngpái yě hěn bù róngyì.",
+        "arti": "Medali perunggu pun tidak mudah."
+      }
+    },
+    {
+      "hanzi": "奖牌",
+      "pinyin": "jiǎngpái",
+      "arti": "medali",
+      "contoh": {
+        "hanzi": "他家里挂着很多奖牌。",
+        "pinyin": "Tā jiāli guà zhe hěn duō jiǎngpái.",
+        "arti": "Di rumahnya tergantung banyak medali."
+      }
+    },
+    {
+      "hanzi": "奖品",
+      "pinyin": "jiǎngpǐn",
+      "arti": "hadiah lomba",
+      "contoh": {
+        "hanzi": "奖品是一台电脑。",
+        "pinyin": "Jiǎngpǐn shì yì tái diànnǎo.",
+        "arti": "Hadiahnya sebuah komputer."
+      },
+      "audio": "kata/5956-54c1"
+    },
+    {
+      "hanzi": "亚军",
+      "pinyin": "yàjūn",
+      "arti": "juara kedua",
+      "contoh": {
+        "hanzi": "他是去年的亚军。",
+        "pinyin": "Tā shì qùnián de yàjūn.",
+        "arti": "Dia juara kedua tahun lalu."
+      },
+      "audio": "kata/4e9a-519b"
+    },
+    {
+      "hanzi": "季军",
+      "pinyin": "jìjūn",
+      "arti": "juara ketiga",
+      "contoh": {
+        "hanzi": "她得了游泳季军。",
+        "pinyin": "Tā dé le yóuyǒng jìjūn.",
+        "arti": "Dia meraih juara ketiga renang."
+      }
+    },
+    {
+      "hanzi": "竞赛",
+      "pinyin": "jìngsài",
+      "arti": "kompetisi",
+      "contoh": {
+        "hanzi": "她参加了数学竞赛。",
+        "pinyin": "Tā cānjiā le shùxué jìngsài.",
+        "arti": "Dia ikut kompetisi matematika."
+      },
+      "audio": "kata/7ade-8d5b"
+    },
+    {
+      "hanzi": "赛事",
+      "pinyin": "sàishì",
+      "arti": "ajang perlombaan",
+      "contoh": {
+        "hanzi": "这是世界最大的赛事。",
+        "pinyin": "Zhè shì shìjiè zuì dà de sàishì.",
+        "arti": "Ini ajang perlombaan terbesar di dunia."
+      }
+    },
+    {
+      "hanzi": "场馆",
+      "pinyin": "chǎngguǎn",
+      "arti": "gedung olahraga; arena",
+      "contoh": {
+        "hanzi": "新的体育场馆很漂亮。",
+        "pinyin": "Xīn de tǐyù chǎngguǎn hěn piàoliang.",
+        "arti": "Arena olahraga barunya bagus."
+      }
+    },
+    {
+      "hanzi": "滑雪",
+      "pinyin": "huáxuě",
+      "arti": "bermain ski",
+      "contoh": {
+        "hanzi": "冬天我们去滑雪。",
+        "pinyin": "Dōngtiān wǒmen qù huáxuě.",
+        "arti": "Musim dingin kami pergi bermain ski."
+      },
+      "audio": "kata/6ed1-96ea"
+    },
+    {
+      "hanzi": "滑冰",
+      "pinyin": "huábīng",
+      "arti": "bermain seluncur es",
+      "contoh": {
+        "hanzi": "湖上有人在滑冰。",
+        "pinyin": "Hú shang yǒu rén zài huábīng.",
+        "arti": "Di danau ada orang berseluncur es."
+      },
+      "audio": "kata/6ed1-51b0"
+    },
+    {
+      "hanzi": "滑行",
+      "pinyin": "huáxíng",
+      "arti": "meluncur",
+      "contoh": {
+        "hanzi": "飞机在跑道上滑行。",
+        "pinyin": "Fēijī zài pǎodào shang huáxíng.",
+        "arti": "Pesawat meluncur di landasan."
+      }
+    },
+    {
+      "hanzi": "跳水",
+      "pinyin": "tiàoshuǐ",
+      "arti": "loncat indah",
+      "contoh": {
+        "hanzi": "中国的跳水队很强。",
+        "pinyin": "Zhōngguó de tiàoshuǐ duì hěn qiáng.",
+        "arti": "Tim loncat indah Tiongkok kuat."
+      }
+    },
+    {
+      "hanzi": "体操",
+      "pinyin": "tǐcāo",
+      "arti": "senam",
+      "contoh": {
+        "hanzi": "她从小练体操。",
+        "pinyin": "Tā cóngxiǎo liàn tǐcāo.",
+        "arti": "Dia berlatih senam sejak kecil."
+      },
+      "audio": "kata/4f53-64cd"
+    },
+    {
+      "hanzi": "田径",
+      "pinyin": "tiánjìng",
+      "arti": "atletik",
+      "contoh": {
+        "hanzi": "他参加了田径比赛。",
+        "pinyin": "Tā cānjiā le tiánjìng bǐsài.",
+        "arti": "Dia ikut lomba atletik."
+      },
+      "audio": "kata/7530-5f84"
+    },
+    {
+      "hanzi": "棒球",
+      "pinyin": "bàngqiú",
+      "arti": "bisbol",
+      "contoh": {
+        "hanzi": "他每周打一次棒球。",
+        "pinyin": "Tā měi zhōu dǎ yí cì bàngqiú.",
+        "arti": "Dia bermain bisbol sekali seminggu."
+      },
+      "audio": "kata/68d2-7403"
+    },
+    {
+      "hanzi": "台球",
+      "pinyin": "táiqiú",
+      "arti": "biliar",
+      "contoh": {
+        "hanzi": "他们在打台球。",
+        "pinyin": "Tāmen zài dǎ táiqiú.",
+        "arti": "Mereka sedang bermain biliar."
+      }
+    },
+    {
+      "hanzi": "射击",
+      "pinyin": "shèjī",
+      "arti": "menembak (olahraga)",
+      "contoh": {
+        "hanzi": "她是射击运动员。",
+        "pinyin": "Tā shì shèjī yùndòngyuán.",
+        "arti": "Dia atlet menembak."
+      },
+      "audio": "kata/5c04-51fb"
+    },
+    {
+      "hanzi": "围棋",
+      "pinyin": "wéiqí",
+      "arti": "go (permainan papan)",
+      "contoh": {
+        "hanzi": "爷爷教我下围棋。",
+        "pinyin": "Yéye jiāo wǒ xià wéiqí.",
+        "arti": "Kakek mengajari saya bermain go."
+      },
+      "audio": "kata/56f4-68cb"
+    },
+    {
+      "hanzi": "象棋",
+      "pinyin": "xiàngqí",
+      "arti": "catur Tiongkok",
+      "contoh": {
+        "hanzi": "公园里有人在下象棋。",
+        "pinyin": "Gōngyuán li yǒu rén zài xià xiàngqí.",
+        "arti": "Di taman ada orang bermain catur Tiongkok."
+      }
+    },
+    {
+      "hanzi": "棋子",
+      "pinyin": "qízǐ",
+      "arti": "buah catur",
+      "contoh": {
+        "hanzi": "少了一个棋子。",
+        "pinyin": "Shǎo le yí gè qízǐ.",
+        "arti": "Kurang satu buah catur."
+      }
+    },
+    {
+      "hanzi": "击败",
+      "pinyin": "jībài",
+      "arti": "mengalahkan",
+      "contoh": {
+        "hanzi": "我们队击败了去年的冠军。",
+        "pinyin": "Wǒmen duì jībài le qùnián de guànjūn.",
+        "arti": "Tim kami mengalahkan juara tahun lalu."
+      }
+    },
+    {
+      "hanzi": "战胜",
+      "pinyin": "zhànshèng",
+      "arti": "menaklukkan; menang atas",
+      "contoh": {
+        "hanzi": "他战胜了疾病。",
+        "pinyin": "Tā zhànshèng le jíbìng.",
+        "arti": "Dia menaklukkan penyakitnya."
+      },
+      "audio": "kata/6218-80dc"
+    }
+  ]
+}

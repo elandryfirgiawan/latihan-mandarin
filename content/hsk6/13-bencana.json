@@ -1,0 +1,282 @@
+{
+  "id": "bencana",
+  "judul": "Bencana dan penyelamatan",
+  "ringkasan": "Banjir, kebakaran, korban, dan bantuan.",
+  "tataBahasa": [
+    {
+      "judul": "Meledak dengan 炸 zhà",
+      "pola": "炸 zhà / 炸 zhá",
+      "isi": "炸 dibaca zhà saat berarti “meledak”. Dibaca zhá, artinya “menggoreng dengan banyak minyak”.",
+      "contoh": [
+        {
+          "hanzi": "瓶子突然炸了。",
+          "pinyin": "Píngzi tūrán zhà le.",
+          "arti": "Botolnya tiba-tiba meledak."
+        },
+        {
+          "hanzi": "我爱吃炸鸡。",
+          "pinyin": "Wǒ ài chī zhájī.",
+          "arti": "Saya suka ayam goreng."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "灾",
+      "pinyin": "zāi",
+      "arti": "bencana (ringkas)",
+      "contoh": {
+        "hanzi": "今年没有大灾。",
+        "pinyin": "Jīnnián méiyǒu dà zāi.",
+        "arti": "Tahun ini tidak ada bencana besar."
+      },
+      "audio": "suku/zai1"
+    },
+    {
+      "hanzi": "灾害",
+      "pinyin": "zāihài",
+      "arti": "malapetaka alam",
+      "contoh": {
+        "hanzi": "暴雨造成了严重的灾害。",
+        "pinyin": "Bàoyǔ zàochéng le yánzhòng de zāihài.",
+        "arti": "Hujan deras menimbulkan bencana parah."
+      },
+      "audio": "kata/707e-5bb3"
+    },
+    {
+      "hanzi": "灾难",
+      "pinyin": "zāinàn",
+      "arti": "musibah; petaka",
+      "contoh": {
+        "hanzi": "这是一场可怕的灾难。",
+        "pinyin": "Zhè shì yì chǎng kěpà de zāinàn.",
+        "arti": "Ini musibah yang mengerikan."
+      },
+      "audio": "kata/707e-96be"
+    },
+    {
+      "hanzi": "灾区",
+      "pinyin": "zāiqū",
+      "arti": "daerah bencana",
+      "contoh": {
+        "hanzi": "很多医生去了灾区。",
+        "pinyin": "Hěn duō yīshēng qù le zāiqū.",
+        "arti": "Banyak dokter pergi ke daerah bencana."
+      }
+    },
+    {
+      "hanzi": "受灾",
+      "pinyin": "shòuzāi",
+      "arti": "terdampak bencana",
+      "contoh": {
+        "hanzi": "有三个村子受灾了。",
+        "pinyin": "Yǒu sān gè cūnzi shòuzāi le.",
+        "arti": "Ada tiga desa yang terdampak bencana."
+      }
+    },
+    {
+      "hanzi": "救灾",
+      "pinyin": "jiùzāi",
+      "arti": "penanggulangan bencana",
+      "contoh": {
+        "hanzi": "军人参加了救灾工作。",
+        "pinyin": "Jūnrén cānjiā le jiùzāi gōngzuò.",
+        "arti": "Tentara ikut dalam penanggulangan bencana."
+      },
+      "audio": "kata/6551-707e"
+    },
+    {
+      "hanzi": "洪水",
+      "pinyin": "hóngshuǐ",
+      "arti": "banjir",
+      "contoh": {
+        "hanzi": "洪水冲走了房屋。",
+        "pinyin": "Hóngshuǐ chōng zǒu le fángwū.",
+        "arti": "Banjir menghanyutkan rumah-rumah."
+      },
+      "audio": "kata/6d2a-6c34"
+    },
+    {
+      "hanzi": "旱灾",
+      "pinyin": "hànzāi",
+      "arti": "bencana kekeringan",
+      "contoh": {
+        "hanzi": "旱灾影响了农业。",
+        "pinyin": "Hànzāi yǐngxiǎng le nóngyè.",
+        "arti": "Bencana kekeringan memengaruhi pertanian."
+      },
+      "audio": "kata/65f1-707e"
+    },
+    {
+      "hanzi": "火灾",
+      "pinyin": "huǒzāi",
+      "arti": "kebakaran",
+      "contoh": {
+        "hanzi": "昨晚发生了火灾。",
+        "pinyin": "Zuówǎn fāshēng le huǒzāi.",
+        "arti": "Tadi malam terjadi kebakaran."
+      },
+      "audio": "kata/706b-707e"
+    },
+    {
+      "hanzi": "消防",
+      "pinyin": "xiāofáng",
+      "arti": "pemadam kebakaran",
+      "contoh": {
+        "hanzi": "消防员很快就到了。",
+        "pinyin": "Xiāofáng yuán hěn kuài jiù dào le.",
+        "arti": "Petugas pemadam kebakaran cepat tiba."
+      }
+    },
+    {
+      "hanzi": "扑灭",
+      "pinyin": "pūmiè",
+      "arti": "memadamkan",
+      "contoh": {
+        "hanzi": "大火终于被扑灭了。",
+        "pinyin": "Dàhuǒ zhōngyú bèi pūmiè le.",
+        "arti": "Api besar itu akhirnya padam."
+      },
+      "audio": "kata/6251-706d"
+    },
+    {
+      "hanzi": "灭",
+      "pinyin": "miè",
+      "arti": "padam; memusnahkan",
+      "contoh": {
+        "hanzi": "灯灭了，房间很黑。",
+        "pinyin": "Dēng miè le, fángjiān hěn hēi.",
+        "arti": "Lampunya padam, kamarnya gelap."
+      },
+      "audio": "suku/mie4"
+    },
+    {
+      "hanzi": "爆炸",
+      "pinyin": "bàozhà",
+      "arti": "meledak; ledakan",
+      "contoh": {
+        "hanzi": "工厂发生了爆炸。",
+        "pinyin": "Gōngchǎng fāshēng le bàozhà.",
+        "arti": "Terjadi ledakan di pabrik."
+      },
+      "audio": "kata/7206-70b8"
+    },
+    {
+      "hanzi": "爆发",
+      "pinyin": "bàofā",
+      "arti": "meletus; pecah",
+      "contoh": {
+        "hanzi": "战争突然爆发了。",
+        "pinyin": "Zhànzhēng tūrán bàofā le.",
+        "arti": "Perang tiba-tiba pecah."
+      },
+      "audio": "kata/7206-53d1"
+    },
+    {
+      "hanzi": "爆",
+      "pinyin": "bào",
+      "arti": "pecah meletus",
+      "contoh": {
+        "hanzi": "气球突然爆了。",
+        "pinyin": "Qìqiú tūrán bào le.",
+        "arti": "Balonnya tiba-tiba meletus."
+      },
+      "audio": "suku/bao4"
+    },
+    {
+      "hanzi": "淹没",
+      "pinyin": "yānmò",
+      "arti": "menenggelamkan; merendam",
+      "contoh": {
+        "hanzi": "洪水淹没了农田。",
+        "pinyin": "Hóngshuǐ yānmò le nóngtián.",
+        "arti": "Banjir merendam lahan pertanian."
+      },
+      "audio": "kata/6df9-6ca1"
+    },
+    {
+      "hanzi": "淹",
+      "pinyin": "yān",
+      "arti": "terendam",
+      "contoh": {
+        "hanzi": "一楼被水淹了。",
+        "pinyin": "Yī lóu bèi shuǐ yān le.",
+        "arti": "Lantai satu terendam air."
+      },
+      "audio": "suku/yan1"
+    },
+    {
+      "hanzi": "救助",
+      "pinyin": "jiùzhù",
+      "arti": "menolong dan membantu",
+      "contoh": {
+        "hanzi": "他们救助了很多动物。",
+        "pinyin": "Tāmen jiùzhù le hěn duō dòngwù.",
+        "arti": "Mereka menolong banyak hewan."
+      }
+    },
+    {
+      "hanzi": "救援",
+      "pinyin": "jiùyuán",
+      "arti": "operasi penyelamatan",
+      "contoh": {
+        "hanzi": "救援工作还在进行。",
+        "pinyin": "Jiùyuán gōngzuò hái zài jìnxíng.",
+        "arti": "Operasi penyelamatan masih berlangsung."
+      }
+    },
+    {
+      "hanzi": "求救",
+      "pinyin": "qiújiù",
+      "arti": "meminta pertolongan",
+      "contoh": {
+        "hanzi": "他打电话求救。",
+        "pinyin": "Tā dǎ diànhuà qiújiù.",
+        "arti": "Dia menelepon meminta pertolongan."
+      }
+    },
+    {
+      "hanzi": "伤亡",
+      "pinyin": "shāngwáng",
+      "arti": "korban luka dan tewas",
+      "contoh": {
+        "hanzi": "这次事故没有伤亡。",
+        "pinyin": "Zhè cì shìgù méiyǒu shāngwáng.",
+        "arti": "Kecelakaan ini tidak menimbulkan korban."
+      }
+    },
+    {
+      "hanzi": "伤员",
+      "pinyin": "shāngyuán",
+      "arti": "korban luka",
+      "contoh": {
+        "hanzi": "医生正在救助伤员。",
+        "pinyin": "Yīshēng zhèngzài jiùzhù shāngyuán.",
+        "arti": "Dokter sedang menolong korban luka."
+      },
+      "audio": "kata/4f24-5458"
+    },
+    {
+      "hanzi": "死亡",
+      "pinyin": "sǐwáng",
+      "arti": "kematian; meninggal",
+      "contoh": {
+        "hanzi": "这种病可能导致死亡。",
+        "pinyin": "Zhè zhǒng bìng kěnéng dǎozhì sǐwáng.",
+        "arti": "Penyakit ini bisa menyebabkan kematian."
+      },
+      "audio": "kata/6b7b-4ea1"
+    },
+    {
+      "hanzi": "重建",
+      "pinyin": "chóngjiàn",
+      "arti": "membangun kembali",
+      "contoh": {
+        "hanzi": "大家一起重建家园。",
+        "pinyin": "Dàjiā yìqǐ chóngjiàn jiāyuán.",
+        "arti": "Bersama-sama membangun kembali kampung halaman."
+      }
+    }
+  ]
+}

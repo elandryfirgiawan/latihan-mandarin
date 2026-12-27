@@ -1,0 +1,274 @@
+{
+  "id": "film-siaran",
+  "judul": "Film, siaran, dan media",
+  "ringkasan": "Pemeran utama, kamera, animasi, dan penyiar.",
+  "tataBahasa": [
+    {
+      "judul": "Baru saja mulai langsung dengan 一…就",
+      "pola": "一 + kejadian 1 + 就 + kejadian 2",
+      "isi": "一…就 berarti “begitu … langsung …”. Kejadian kedua mengikuti tanpa jeda.",
+      "contoh": [
+        {
+          "hanzi": "他一上台就不紧张了。",
+          "pinyin": "Tā yí shàngtái jiù bù jǐnzhāng le.",
+          "arti": "Begitu naik panggung, dia tidak gugup lagi."
+        },
+        {
+          "hanzi": "我一看字幕就明白了。",
+          "pinyin": "Wǒ yí kàn zìmù jiù míngbai le.",
+          "arti": "Begitu membaca teksnya, saya langsung mengerti."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "主演",
+      "pinyin": "zhǔyǎn",
+      "arti": "membintangi; pemain utama",
+      "contoh": {
+        "hanzi": "这部电影是谁主演的？",
+        "pinyin": "Zhè bù diànyǐng shì shéi zhǔyǎn de?",
+        "arti": "Siapa yang membintangi film ini?"
+      }
+    },
+    {
+      "hanzi": "主角",
+      "pinyin": "zhǔjué",
+      "arti": "tokoh utama",
+      "contoh": {
+        "hanzi": "故事的主角是一个孩子。",
+        "pinyin": "Gùshi de zhǔjué shì yí gè háizi.",
+        "arti": "Tokoh utama ceritanya seorang anak."
+      }
+    },
+    {
+      "hanzi": "扮演",
+      "pinyin": "bànyǎn",
+      "arti": "memerankan",
+      "contoh": {
+        "hanzi": "她扮演一位公主。",
+        "pinyin": "Tā bànyǎn yí wèi gōngzhǔ.",
+        "arti": "Dia memerankan seorang putri."
+      },
+      "audio": "kata/626e-6f14"
+    },
+    {
+      "hanzi": "出场",
+      "pinyin": "chūchǎng",
+      "arti": "tampil ke panggung",
+      "contoh": {
+        "hanzi": "他最后一个出场。",
+        "pinyin": "Tā zuìhòu yí gè chūchǎng.",
+        "arti": "Dia tampil terakhir."
+      }
+    },
+    {
+      "hanzi": "上台",
+      "pinyin": "shàngtái",
+      "arti": "naik panggung",
+      "contoh": {
+        "hanzi": "她上台前很紧张。",
+        "pinyin": "Tā shàngtái qián hěn jǐnzhāng.",
+        "arti": "Dia gugup sebelum naik panggung."
+      },
+      "audio": "kata/4e0a-53f0"
+    },
+    {
+      "hanzi": "排练",
+      "pinyin": "páiliàn",
+      "arti": "gladi; berlatih pentas",
+      "contoh": {
+        "hanzi": "我们每天排练节目。",
+        "pinyin": "Wǒmen měi tiān páiliàn jiémù.",
+        "arti": "Kami berlatih pentas setiap hari."
+      }
+    },
+    {
+      "hanzi": "动漫",
+      "pinyin": "dòngmàn",
+      "arti": "anime dan komik",
+      "contoh": {
+        "hanzi": "很多年轻人喜欢动漫。",
+        "pinyin": "Hěn duō niánqīng rén xǐhuan dòngmàn.",
+        "arti": "Banyak anak muda menyukai anime."
+      }
+    },
+    {
+      "hanzi": "漫画",
+      "pinyin": "mànhuà",
+      "arti": "komik",
+      "contoh": {
+        "hanzi": "弟弟在看漫画。",
+        "pinyin": "Dìdi zài kàn mànhuà.",
+        "arti": "Adik sedang membaca komik."
+      }
+    },
+    {
+      "hanzi": "科幻",
+      "pinyin": "kēhuàn",
+      "arti": "fiksi ilmiah",
+      "contoh": {
+        "hanzi": "我喜欢科幻电影。",
+        "pinyin": "Wǒ xǐhuan kēhuàn diànyǐng.",
+        "arti": "Saya suka film fiksi ilmiah."
+      }
+    },
+    {
+      "hanzi": "镜头",
+      "pinyin": "jìngtóu",
+      "arti": "lensa; adegan kamera",
+      "contoh": {
+        "hanzi": "这个镜头拍得很美。",
+        "pinyin": "Zhège jìngtóu pāi de hěn měi.",
+        "arti": "Adegan ini diambil dengan indah."
+      },
+      "audio": "kata/955c-5934"
+    },
+    {
+      "hanzi": "场景",
+      "pinyin": "chǎngjǐng",
+      "arti": "latar adegan",
+      "contoh": {
+        "hanzi": "这个场景让人感动。",
+        "pinyin": "Zhège chǎngjǐng ràng rén gǎndòng.",
+        "arti": "Adegan ini mengharukan."
+      }
+    },
+    {
+      "hanzi": "摄像",
+      "pinyin": "shèxiàng",
+      "arti": "merekam video",
+      "contoh": {
+        "hanzi": "他在婚礼上摄像。",
+        "pinyin": "Tā zài hūnlǐ shang shèxiàng.",
+        "arti": "Dia merekam video di pesta pernikahan."
+      }
+    },
+    {
+      "hanzi": "录像",
+      "pinyin": "lùxiàng",
+      "arti": "rekaman video",
+      "contoh": {
+        "hanzi": "警察看了商店的录像。",
+        "pinyin": "Jǐngchá kàn le shāngdiàn de lùxiàng.",
+        "arti": "Polisi melihat rekaman video toko."
+      },
+      "audio": "kata/5f55-50cf"
+    },
+    {
+      "hanzi": "录制",
+      "pinyin": "lùzhì",
+      "arti": "merekam (program)",
+      "contoh": {
+        "hanzi": "节目是昨天录制的。",
+        "pinyin": "Jiémù shì zuótiān lùzhì de.",
+        "arti": "Acaranya direkam kemarin."
+      }
+    },
+    {
+      "hanzi": "改编",
+      "pinyin": "gǎibiān",
+      "arti": "mengadaptasi",
+      "contoh": {
+        "hanzi": "这部电影改编自小说。",
+        "pinyin": "Zhè bù diànyǐng gǎibiān zì xiǎoshuō.",
+        "arti": "Film ini diadaptasi dari novel."
+      },
+      "audio": "kata/6539-7f16"
+    },
+    {
+      "hanzi": "字幕",
+      "pinyin": "zìmù",
+      "arti": "teks terjemahan (subtitle)",
+      "contoh": {
+        "hanzi": "这个电影有中文字幕。",
+        "pinyin": "Zhège diànyǐng yǒu Zhōngwén zìmù.",
+        "arti": "Film ini punya teks bahasa Mandarin."
+      }
+    },
+    {
+      "hanzi": "播",
+      "pinyin": "bō",
+      "arti": "menayangkan",
+      "contoh": {
+        "hanzi": "电视正在播新闻。",
+        "pinyin": "Diànshì zhèngzài bō xīnwén.",
+        "arti": "Televisi sedang menayangkan berita."
+      },
+      "audio": "suku/bo1"
+    },
+    {
+      "hanzi": "主播",
+      "pinyin": "zhǔbō",
+      "arti": "pembawa siaran",
+      "contoh": {
+        "hanzi": "她是有名的新闻主播。",
+        "pinyin": "Tā shì yǒumíng de xīnwén zhǔbō.",
+        "arti": "Dia pembawa berita ternama."
+      }
+    },
+    {
+      "hanzi": "频道",
+      "pinyin": "píndào",
+      "arti": "saluran televisi",
+      "contoh": {
+        "hanzi": "体育频道有足球比赛。",
+        "pinyin": "Tǐyù píndào yǒu zúqiú bǐsài.",
+        "arti": "Di saluran olahraga ada pertandingan sepak bola."
+      }
+    },
+    {
+      "hanzi": "报刊",
+      "pinyin": "bàokān",
+      "arti": "koran dan majalah",
+      "contoh": {
+        "hanzi": "他每天看报刊。",
+        "pinyin": "Tā měi tiān kàn bàokān.",
+        "arti": "Dia membaca koran dan majalah setiap hari."
+      },
+      "audio": "kata/62a5-520a"
+    },
+    {
+      "hanzi": "报社",
+      "pinyin": "bàoshè",
+      "arti": "kantor surat kabar",
+      "contoh": {
+        "hanzi": "她在报社当记者。",
+        "pinyin": "Tā zài bàoshè dāng jìzhě.",
+        "arti": "Dia wartawan di kantor surat kabar."
+      },
+      "audio": "kata/62a5-793e"
+    },
+    {
+      "hanzi": "访谈",
+      "pinyin": "fǎngtán",
+      "arti": "wawancara bincang-bincang",
+      "contoh": {
+        "hanzi": "我看了那位作家的访谈。",
+        "pinyin": "Wǒ kàn le nà wèi zuòjiā de fǎngtán.",
+        "arti": "Saya menonton wawancara penulis itu."
+      }
+    },
+    {
+      "hanzi": "新媒体",
+      "pinyin": "xīnméitǐ",
+      "arti": "media baru",
+      "contoh": {
+        "hanzi": "他从事新媒体工作。",
+        "pinyin": "Tā cóngshì xīn méitǐ gōngzuò.",
+        "arti": "Dia bekerja di media baru."
+      }
+    },
+    {
+      "hanzi": "多媒体",
+      "pinyin": "duōméitǐ",
+      "arti": "multimedia",
+      "contoh": {
+        "hanzi": "教室里有多媒体设备。",
+        "pinyin": "Jiàoshì li yǒu duōméitǐ shèbèi.",
+        "arti": "Di kelas ada peralatan multimedia."
+      }
+    }
+  ]
+}

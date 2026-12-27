@@ -1,0 +1,283 @@
+{
+  "id": "publik",
+  "judul": "Masyarakat dan khalayak umum",
+  "ringkasan": "Umum, amal, sukarela, massa, dan perkumpulan.",
+  "tataBahasa": [
+    {
+      "judul": "Secara bersamaan dengan 齐",
+      "pola": "齐 (sifat, kerja, keterangan)",
+      "isi": "齐 berarti “rapi” atau “lengkap”. Sebelum kata kerja, artinya “serempak”.",
+      "contoh": [
+        {
+          "hanzi": "大家齐声唱歌。",
+          "pinyin": "Dàjiā qíshēng chànggē.",
+          "arti": "Semua bernyanyi serempak."
+        },
+        {
+          "hanzi": "人到齐了，开始吧。",
+          "pinyin": "Rén dào qí le, kāishǐ ba.",
+          "arti": "Semua sudah lengkap, mari mulai."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "公众",
+      "pinyin": "gōngzhòng",
+      "arti": "publik",
+      "contoh": {
+        "hanzi": "公众很关心这件事。",
+        "pinyin": "Gōngzhòng hěn guānxīn zhè jiàn shì.",
+        "arti": "Publik memperhatikan hal ini."
+      }
+    },
+    {
+      "hanzi": "群众",
+      "pinyin": "qúnzhòng",
+      "arti": "massa; rakyat banyak",
+      "contoh": {
+        "hanzi": "群众的意见很重要。",
+        "pinyin": "Qúnzhòng de yìjiàn hěn zhòngyào.",
+        "arti": "Pendapat rakyat banyak itu penting."
+      },
+      "audio": "kata/7fa4-4f17"
+    },
+    {
+      "hanzi": "民众",
+      "pinyin": "mínzhòng",
+      "arti": "rakyat; masyarakat",
+      "contoh": {
+        "hanzi": "民众支持这项政策。",
+        "pinyin": "Mínzhòng zhīchí zhè xiàng zhèngcè.",
+        "arti": "Rakyat mendukung kebijakan ini."
+      },
+      "audio": "kata/6c11-4f17"
+    },
+    {
+      "hanzi": "众人",
+      "pinyin": "zhòngrén",
+      "arti": "orang banyak",
+      "contoh": {
+        "hanzi": "众人都笑了起来。",
+        "pinyin": "Zhòngrén dōu xiào le qǐlái.",
+        "arti": "Orang banyak itu tertawa."
+      },
+      "audio": "kata/4f17-4eba"
+    },
+    {
+      "hanzi": "大伙儿",
+      "pinyin": "dàhuǒr",
+      "arti": "semua orang (lisan)",
+      "contoh": {
+        "hanzi": "大伙儿一起干吧！",
+        "pinyin": "Dàhuǒr yìqǐ gàn ba!",
+        "arti": "Ayo kerjakan bersama-sama!"
+      },
+      "audio": "kata/5927-4f19-513f"
+    },
+    {
+      "hanzi": "公益",
+      "pinyin": "gōngyì",
+      "arti": "kepentingan umum; amal sosial",
+      "contoh": {
+        "hanzi": "他常参加公益活动。",
+        "pinyin": "Tā cháng cānjiā gōngyì huódòng.",
+        "arti": "Dia sering ikut kegiatan sosial."
+      }
+    },
+    {
+      "hanzi": "捐款",
+      "pinyin": "juānkuǎn",
+      "arti": "menyumbang uang",
+      "contoh": {
+        "hanzi": "大家为灾区捐款。",
+        "pinyin": "Dàjiā wèi zāiqū juānkuǎn.",
+        "arti": "Semua orang menyumbang untuk daerah bencana."
+      },
+      "audio": "kata/6350-6b3e"
+    },
+    {
+      "hanzi": "捐赠",
+      "pinyin": "juānzèng",
+      "arti": "mendonasikan",
+      "contoh": {
+        "hanzi": "他把书捐赠给了学校。",
+        "pinyin": "Tā bǎ shū juānzèng gěi le xuéxiào.",
+        "arti": "Dia mendonasikan buku ke sekolah."
+      },
+      "audio": "kata/6350-8d60"
+    },
+    {
+      "hanzi": "自愿",
+      "pinyin": "zìyuàn",
+      "arti": "sukarela",
+      "contoh": {
+        "hanzi": "参加活动是自愿的。",
+        "pinyin": "Cānjiā huódòng shì zìyuàn de.",
+        "arti": "Ikut kegiatan ini bersifat sukarela."
+      },
+      "audio": "kata/81ea-613f"
+    },
+    {
+      "hanzi": "奉献",
+      "pinyin": "fèngxiàn",
+      "arti": "mengabdikan diri",
+      "contoh": {
+        "hanzi": "他把一生奉献给了教育。",
+        "pinyin": "Tā bǎ yìshēng fèngxiàn gěi le jiàoyù.",
+        "arti": "Dia mengabdikan hidupnya untuk pendidikan."
+      },
+      "audio": "kata/5949-732e"
+    },
+    {
+      "hanzi": "互助",
+      "pinyin": "hùzhù",
+      "arti": "saling membantu",
+      "contoh": {
+        "hanzi": "邻居之间应该互助。",
+        "pinyin": "Línjū zhījiān yīnggāi hùzhù.",
+        "arti": "Antar tetangga harus saling membantu."
+      },
+      "audio": "kata/4e92-52a9"
+    },
+    {
+      "hanzi": "团结",
+      "pinyin": "tuánjié",
+      "arti": "bersatu; kompak",
+      "contoh": {
+        "hanzi": "我们班很团结。",
+        "pinyin": "Wǒmen bān hěn tuánjié.",
+        "arti": "Kelas kami kompak."
+      },
+      "audio": "kata/56e2-7ed3"
+    },
+    {
+      "hanzi": "团体",
+      "pinyin": "tuántǐ",
+      "arti": "kelompok; perkumpulan",
+      "contoh": {
+        "hanzi": "团体票比较便宜。",
+        "pinyin": "Tuántǐ piào bǐjiào piányi.",
+        "arti": "Tiket rombongan lebih murah."
+      },
+      "audio": "kata/56e2-4f53"
+    },
+    {
+      "hanzi": "协会",
+      "pinyin": "xiéhuì",
+      "arti": "asosiasi",
+      "contoh": {
+        "hanzi": "他参加了摄影协会。",
+        "pinyin": "Tā cānjiā le shèyǐng xiéhuì.",
+        "arti": "Dia ikut asosiasi fotografi."
+      },
+      "audio": "kata/534f-4f1a"
+    },
+    {
+      "hanzi": "俱乐部",
+      "pinyin": "jùlèbù",
+      "arti": "klub",
+      "contoh": {
+        "hanzi": "我们学校有足球俱乐部。",
+        "pinyin": "Wǒmen xuéxiào yǒu zúqiú jùlèbù.",
+        "arti": "Sekolah kami punya klub sepak bola."
+      },
+      "audio": "kata/4ff1-4e50-90e8"
+    },
+    {
+      "hanzi": "社",
+      "pinyin": "shè",
+      "arti": "perkumpulan; agen (akhiran)",
+      "contoh": {
+        "hanzi": "他参加了学校的诗社。",
+        "pinyin": "Tā cānjiā le xuéxiào de shīshè.",
+        "arti": "Dia ikut perkumpulan puisi di sekolah."
+      },
+      "audio": "suku/she4"
+    },
+    {
+      "hanzi": "个体",
+      "pinyin": "gètǐ",
+      "arti": "individu; perorangan",
+      "contoh": {
+        "hanzi": "每个个体都不一样。",
+        "pinyin": "Měi gè gètǐ dōu bù yíyàng.",
+        "arti": "Setiap individu berbeda."
+      },
+      "audio": "kata/4e2a-4f53"
+    },
+    {
+      "hanzi": "人家",
+      "pinyin": "rénjia",
+      "arti": "orang lain; mereka",
+      "contoh": {
+        "hanzi": "人家都来了，你怎么还不走？",
+        "pinyin": "Rénjia dōu lái le, nǐ zěnme hái bù zǒu?",
+        "arti": "Orang lain sudah datang, mengapa kamu belum berangkat?"
+      },
+      "audio": "kata/4eba-5bb6"
+    },
+    {
+      "hanzi": "人均",
+      "pinyin": "rénjūn",
+      "arti": "per kapita",
+      "contoh": {
+        "hanzi": "这里的人均收入很高。",
+        "pinyin": "Zhèlǐ de rénjūn shōurù hěn gāo.",
+        "arti": "Pendapatan per kapita di sini tinggi."
+      },
+      "audio": "kata/4eba-5747"
+    },
+    {
+      "hanzi": "未成年人",
+      "pinyin": "wèichéngniánrén",
+      "arti": "anak di bawah umur",
+      "contoh": {
+        "hanzi": "不能卖酒给未成年人。",
+        "pinyin": "Bù néng mài jiǔ gěi wèi chéngniánrén.",
+        "arti": "Dilarang menjual minuman keras kepada anak di bawah umur."
+      }
+    },
+    {
+      "hanzi": "少儿",
+      "pinyin": "shào'ér",
+      "arti": "anak dan remaja",
+      "contoh": {
+        "hanzi": "这是少儿节目。",
+        "pinyin": "Zhè shì shào'ér jiémù.",
+        "arti": "Ini acara anak-anak."
+      }
+    },
+    {
+      "hanzi": "人山人海",
+      "pinyin": "rénshān-rénhǎi",
+      "arti": "lautan manusia",
+      "contoh": {
+        "hanzi": "节日的广场人山人海。",
+        "pinyin": "Jiérì de guǎngchǎng rénshān-rénhǎi.",
+        "arti": "Alun-alun pada hari raya penuh lautan manusia."
+      }
+    },
+    {
+      "hanzi": "家家户户",
+      "pinyin": "jiājiāhùhù",
+      "arti": "setiap rumah",
+      "contoh": {
+        "hanzi": "过年时家家户户都很热闹。",
+        "pinyin": "Guònián shí jiājiā-hùhù dōu hěn rènao.",
+        "arti": "Saat tahun baru setiap rumah ramai."
+      }
+    },
+    {
+      "hanzi": "千家万户",
+      "pinyin": "qiānjiā-wànhù",
+      "arti": "ribuan rumah tangga",
+      "contoh": {
+        "hanzi": "网络走进了千家万户。",
+        "pinyin": "Wǎngluò zǒu jìn le qiānjiā-wànhù.",
+        "arti": "Internet masuk ke ribuan rumah tangga."
+      }
+    }
+  ]
+}

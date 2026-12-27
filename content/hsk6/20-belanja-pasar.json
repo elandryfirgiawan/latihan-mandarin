@@ -1,0 +1,270 @@
+{
+  "id": "belanja-pasar",
+  "judul": "Toko dan barang dagangan",
+  "ringkasan": "Faktur, garansi, laris, tawar harga, dan merek.",
+  "tataBahasa": [
+    {
+      "judul": "Barang siapa dengan 谁…谁",
+      "pola": "谁 + kalimat 1，谁 + kalimat 2",
+      "isi": "Kata tanya yang diulang tidak bertanya. Keduanya menunjuk orang atau hal yang sama.",
+      "contoh": [
+        {
+          "hanzi": "谁先到，谁先买。",
+          "pinyin": "Shéi xiān dào, shéi xiān mǎi.",
+          "arti": "Siapa datang dulu, dia membeli dulu."
+        },
+        {
+          "hanzi": "你要什么，我就买什么。",
+          "pinyin": "Nǐ yào shénme, wǒ jiù mǎi shénme.",
+          "arti": "Apa pun yang kamu mau, saya belikan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "百货",
+      "pinyin": "bǎihuò",
+      "arti": "barang serba ada",
+      "contoh": {
+        "hanzi": "他们在百货商店买东西。",
+        "pinyin": "Tāmen zài bǎihuò shāngdiàn mǎi dōngxi.",
+        "arti": "Mereka berbelanja di toko serba ada."
+      },
+      "audio": "kata/767e-8d27"
+    },
+    {
+      "hanzi": "店铺",
+      "pinyin": "diànpù",
+      "arti": "toko; kios",
+      "contoh": {
+        "hanzi": "这条街上有很多店铺。",
+        "pinyin": "Zhè tiáo jiē shang yǒu hěn duō diànpù.",
+        "arti": "Di jalan ini ada banyak toko."
+      }
+    },
+    {
+      "hanzi": "发票",
+      "pinyin": "fāpiào",
+      "arti": "faktur; nota resmi",
+      "contoh": {
+        "hanzi": "请给我开一张发票。",
+        "pinyin": "Qǐng gěi wǒ kāi yì zhāng fāpiào.",
+        "arti": "Tolong buatkan saya faktur."
+      },
+      "audio": "kata/53d1-7968"
+    },
+    {
+      "hanzi": "保修",
+      "pinyin": "bǎoxiū",
+      "arti": "garansi",
+      "contoh": {
+        "hanzi": "这台电脑保修三年。",
+        "pinyin": "Zhè tái diànnǎo bǎoxiū sān nián.",
+        "arti": "Komputer ini bergaransi tiga tahun."
+      }
+    },
+    {
+      "hanzi": "保管",
+      "pinyin": "bǎoguǎn",
+      "arti": "menyimpankan; menjaga",
+      "contoh": {
+        "hanzi": "行李由酒店保管。",
+        "pinyin": "Xíngli yóu jiǔdiàn bǎoguǎn.",
+        "arti": "Bagasi disimpankan oleh hotel."
+      },
+      "audio": "kata/4fdd-7ba1"
+    },
+    {
+      "hanzi": "畅销",
+      "pinyin": "chàngxiāo",
+      "arti": "laris",
+      "contoh": {
+        "hanzi": "这本书非常畅销。",
+        "pinyin": "Zhè běn shū fēicháng chàngxiāo.",
+        "arti": "Buku ini sangat laris."
+      },
+      "audio": "kata/7545-9500"
+    },
+    {
+      "hanzi": "现货",
+      "pinyin": "xiànhuò",
+      "arti": "barang siap kirim",
+      "contoh": {
+        "hanzi": "这款手机没有现货。",
+        "pinyin": "Zhè kuǎn shǒujī méiyǒu xiànhuò.",
+        "arti": "Stok ponsel model ini tidak tersedia."
+      }
+    },
+    {
+      "hanzi": "订单",
+      "pinyin": "dìngdān",
+      "arti": "pesanan (dokumen)",
+      "contoh": {
+        "hanzi": "我们收到了新订单。",
+        "pinyin": "Wǒmen shōudào le xīn dìngdān.",
+        "arti": "Kami menerima pesanan baru."
+      }
+    },
+    {
+      "hanzi": "下单",
+      "pinyin": "xiàdān",
+      "arti": "membuat pesanan",
+      "contoh": {
+        "hanzi": "下单以后三天就能收到。",
+        "pinyin": "Xiàdān yǐhòu sān tiān jiù néng shōudào.",
+        "arti": "Tiga hari setelah memesan, barangnya sampai."
+      }
+    },
+    {
+      "hanzi": "定价",
+      "pinyin": "dìngjià",
+      "arti": "menetapkan harga; harga jual",
+      "contoh": {
+        "hanzi": "这本书定价五十元。",
+        "pinyin": "Zhè běn shū dìngjià wǔshí yuán.",
+        "arti": "Harga buku ini ditetapkan lima puluh yuan."
+      },
+      "audio": "kata/5b9a-4ef7"
+    },
+    {
+      "hanzi": "定制",
+      "pinyin": "dìngzhì",
+      "arti": "membuat sesuai pesanan",
+      "contoh": {
+        "hanzi": "这件衣服是定制的。",
+        "pinyin": "Zhè jiàn yīfu shì dìngzhì de.",
+        "arti": "Baju ini dibuat khusus sesuai pesanan."
+      }
+    },
+    {
+      "hanzi": "性价比",
+      "pinyin": "xìngjiàbǐ",
+      "arti": "sepadan harga dan mutunya",
+      "contoh": {
+        "hanzi": "这台电视性价比很高。",
+        "pinyin": "Zhè tái diànshì xìngjiàbǐ hěn gāo.",
+        "arti": "Mutu televisi ini sangat sepadan dengan harganya."
+      }
+    },
+    {
+      "hanzi": "实惠",
+      "pinyin": "shíhuì",
+      "arti": "murah dan menguntungkan",
+      "contoh": {
+        "hanzi": "这家饭馆又好吃又实惠。",
+        "pinyin": "Zhè jiā fànguǎn yòu hǎochī yòu shíhuì.",
+        "arti": "Rumah makan ini enak dan murah."
+      },
+      "audio": "kata/5b9e-60e0"
+    },
+    {
+      "hanzi": "昂贵",
+      "pinyin": "ángguì",
+      "arti": "mahal sekali",
+      "contoh": {
+        "hanzi": "那块手表非常昂贵。",
+        "pinyin": "Nà kuài shǒubiǎo fēicháng ángguì.",
+        "arti": "Arloji itu sangat mahal."
+      },
+      "audio": "kata/6602-8d35"
+    },
+    {
+      "hanzi": "贵重",
+      "pinyin": "guìzhòng",
+      "arti": "berharga (barang)",
+      "contoh": {
+        "hanzi": "贵重物品请自己保管。",
+        "pinyin": "Guìzhòng wùpǐn qǐng zìjǐ bǎoguǎn.",
+        "arti": "Barang berharga harap disimpan sendiri."
+      },
+      "audio": "kata/8d35-91cd"
+    },
+    {
+      "hanzi": "免税",
+      "pinyin": "miǎnshuì",
+      "arti": "bebas pajak",
+      "contoh": {
+        "hanzi": "机场里有免税店。",
+        "pinyin": "Jīchǎng li yǒu miǎnshuìdiàn.",
+        "arti": "Di bandara ada toko bebas pajak."
+      }
+    },
+    {
+      "hanzi": "商标",
+      "pinyin": "shāngbiāo",
+      "arti": "merek dagang",
+      "contoh": {
+        "hanzi": "这个商标很有名。",
+        "pinyin": "Zhège shāngbiāo hěn yǒumíng.",
+        "arti": "Merek dagang ini terkenal."
+      },
+      "audio": "kata/5546-6807"
+    },
+    {
+      "hanzi": "国产",
+      "pinyin": "guóchǎn",
+      "arti": "buatan dalam negeri",
+      "contoh": {
+        "hanzi": "这是国产手机。",
+        "pinyin": "Zhè shì guóchǎn shǒujī.",
+        "arti": "Ini ponsel buatan dalam negeri."
+      },
+      "audio": "kata/56fd-4ea7"
+    },
+    {
+      "hanzi": "推销",
+      "pinyin": "tuīxiāo",
+      "arti": "menawarkan dagangan",
+      "contoh": {
+        "hanzi": "有人来家里推销商品。",
+        "pinyin": "Yǒu rén lái jiāli tuīxiāo shāngpǐn.",
+        "arti": "Ada orang datang menawarkan barang ke rumah."
+      },
+      "audio": "kata/63a8-9500"
+    },
+    {
+      "hanzi": "抽奖",
+      "pinyin": "chōujiǎng",
+      "arti": "undian berhadiah",
+      "contoh": {
+        "hanzi": "买东西可以参加抽奖。",
+        "pinyin": "Mǎi dōngxi kěyǐ cānjiā chōujiǎng.",
+        "arti": "Yang berbelanja bisa ikut undian berhadiah."
+      }
+    },
+    {
+      "hanzi": "券",
+      "pinyin": "quàn",
+      "arti": "kupon",
+      "contoh": {
+        "hanzi": "我有一张五十元的优惠券。",
+        "pinyin": "Wǒ yǒu yì zhāng wǔshí yuán de yōuhuìquàn.",
+        "arti": "Saya punya kupon diskon lima puluh yuan."
+      },
+      "audio": "suku/quan4"
+    },
+    {
+      "hanzi": "变质",
+      "pinyin": "biànzhì",
+      "arti": "rusak; basi",
+      "contoh": {
+        "hanzi": "这瓶牛奶已经变质了。",
+        "pinyin": "Zhè píng niúnǎi yǐjīng biànzhì le.",
+        "arti": "Susu botol ini sudah basi."
+      },
+      "audio": "kata/53d8-8d28"
+    },
+    {
+      "hanzi": "烂",
+      "pinyin": "làn",
+      "arti": "busuk; hancur",
+      "contoh": {
+        "hanzi": "这些苹果都烂了。",
+        "pinyin": "Zhèxiē píngguǒ dōu làn le.",
+        "arti": "Apel-apel ini sudah busuk."
+      },
+      "audio": "suku/lan4"
+    }
+  ]
+}

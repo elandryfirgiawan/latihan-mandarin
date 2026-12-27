@@ -1,0 +1,259 @@
+{
+  "id": "ungkapan-lanjut",
+  "judul": "Ungkapan dan seruan",
+  "ringkasan": "Seperti kembar, lancar selalu, sudah diketahui umum, dan wow.",
+  "tataBahasa": [
+    {
+      "judul": "Percuma dan bukan main dengan 别提多",
+      "pola": "别提多 + sifat + 了",
+      "isi": "别提多…了 berarti “jangan ditanya betapa …”, untuk menekankan sifat.",
+      "contoh": [
+        {
+          "hanzi": "他别提多高兴了。",
+          "pinyin": "Tā biétí duō gāoxìng le.",
+          "arti": "Jangan ditanya betapa senangnya dia."
+        },
+        {
+          "hanzi": "那儿的风景别提多美了。",
+          "pinyin": "Nàr de fēngjǐng biétí duō měi le.",
+          "arti": "Pemandangan di sana bukan main indahnya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "一模一样",
+      "pinyin": "yìmú-yíyàng",
+      "arti": "sama persis",
+      "contoh": {
+        "hanzi": "她们俩长得一模一样。",
+        "pinyin": "Tāmen liǎ zhǎng de yìmú-yíyàng.",
+        "arti": "Mereka berdua mirip sekali."
+      }
+    },
+    {
+      "hanzi": "一帆风顺",
+      "pinyin": "yìfān-fēngshùn",
+      "arti": "lancar tanpa hambatan",
+      "contoh": {
+        "hanzi": "祝你一帆风顺！",
+        "pinyin": "Zhù nǐ yìfān-fēngshùn!",
+        "arti": "Semoga semuanya lancar!"
+      },
+      "audio": "kata/4e00-5e06-98ce-987a"
+    },
+    {
+      "hanzi": "众所周知",
+      "pinyin": "zhòngsuǒzhōuzhī",
+      "arti": "seperti diketahui semua orang",
+      "contoh": {
+        "hanzi": "众所周知，抽烟对身体不好。",
+        "pinyin": "Zhòngsuǒzhōuzhī, chōuyān duì shēntǐ bù hǎo.",
+        "arti": "Seperti diketahui semua orang, merokok tidak baik bagi tubuh."
+      },
+      "audio": "kata/4f17-6240-5468-77e5"
+    },
+    {
+      "hanzi": "成千上万",
+      "pinyin": "chéngqiān-shàngwàn",
+      "arti": "beribu-ribu",
+      "contoh": {
+        "hanzi": "成千上万的人来看比赛。",
+        "pinyin": "Chéngqiān-shàngwàn de rén lái kàn bǐsài.",
+        "arti": "Beribu-ribu orang datang menonton pertandingan."
+      },
+      "audio": "kata/6210-5343-4e0a-4e07"
+    },
+    {
+      "hanzi": "至关重要",
+      "pinyin": "zhìguān-zhòngyào",
+      "arti": "teramat penting",
+      "contoh": {
+        "hanzi": "水对生命至关重要。",
+        "pinyin": "Shuǐ duì shēngmìng zhìguān-zhòngyào.",
+        "arti": "Air teramat penting bagi kehidupan."
+      }
+    },
+    {
+      "hanzi": "自言自语",
+      "pinyin": "zìyán-zìyǔ",
+      "arti": "berbicara sendiri",
+      "contoh": {
+        "hanzi": "奶奶常常自言自语。",
+        "pinyin": "Nǎinai chángcháng zìyán-zìyǔ.",
+        "arti": "Nenek sering berbicara sendiri."
+      },
+      "audio": "kata/81ea-8a00-81ea-8bed"
+    },
+    {
+      "hanzi": "衣食住行",
+      "pinyin": "yī-shí-zhù-xíng",
+      "arti": "kebutuhan sehari-hari",
+      "contoh": {
+        "hanzi": "衣食住行都要花钱。",
+        "pinyin": "Yī-shí-zhù-xíng dōu yào huā qián.",
+        "arti": "Kebutuhan sehari-hari semuanya perlu uang."
+      }
+    },
+    {
+      "hanzi": "下功夫",
+      "pinyin": "xià gōngfu",
+      "arti": "mencurahkan usaha",
+      "contoh": {
+        "hanzi": "学汉字要下功夫。",
+        "pinyin": "Xué Hànzì yào xià gōngfu.",
+        "arti": "Belajar aksara Mandarin perlu usaha keras."
+      }
+    },
+    {
+      "hanzi": "工夫",
+      "pinyin": "gōngfu",
+      "arti": "waktu; usaha",
+      "contoh": {
+        "hanzi": "我没有工夫看电视。",
+        "pinyin": "Wǒ méiyǒu gōngfu kàn diànshì.",
+        "arti": "Saya tidak punya waktu menonton televisi."
+      },
+      "audio": "kata/5de5-592b"
+    },
+    {
+      "hanzi": "无所谓",
+      "pinyin": "wúsuǒwèi",
+      "arti": "tidak masalah; masa bodoh",
+      "contoh": {
+        "hanzi": "去哪儿都无所谓。",
+        "pinyin": "Qù nǎr dōu wúsuǒwèi.",
+        "arti": "Pergi ke mana saja tidak masalah."
+      },
+      "audio": "kata/65e0-6240-8c13"
+    },
+    {
+      "hanzi": "看不起",
+      "pinyin": "kànbuqǐ",
+      "arti": "meremehkan",
+      "contoh": {
+        "hanzi": "不要看不起别人。",
+        "pinyin": "Búyào kànbuqǐ biérén.",
+        "arti": "Jangan meremehkan orang lain."
+      },
+      "audio": "kata/770b-4e0d-8d77"
+    },
+    {
+      "hanzi": "看得起",
+      "pinyin": "kàndeqǐ",
+      "arti": "menghargai",
+      "contoh": {
+        "hanzi": "谢谢你这么看得起我。",
+        "pinyin": "Xièxie nǐ zhème kàndeqǐ wǒ.",
+        "arti": "Terima kasih sudah begitu menghargai saya."
+      }
+    },
+    {
+      "hanzi": "得了",
+      "pinyin": "déle",
+      "arti": "cukup; jadilah",
+      "contoh": {
+        "hanzi": "得了，别生气了。",
+        "pinyin": "Déle, bié shēngqì le.",
+        "arti": "Sudah cukup, jangan marah lagi."
+      },
+      "audio": "kata/5f97-4e86"
+    },
+    {
+      "hanzi": "嘿",
+      "pinyin": "hēi",
+      "arti": "hei",
+      "contoh": {
+        "hanzi": "嘿，你去哪儿？",
+        "pinyin": "Hēi, nǐ qù nǎr?",
+        "arti": "Hei, kamu mau ke mana?"
+      },
+      "audio": "suku/hei1"
+    },
+    {
+      "hanzi": "哇",
+      "pinyin": "wā",
+      "arti": "wah",
+      "contoh": {
+        "hanzi": "哇，这里真美！",
+        "pinyin": "Wā, zhèlǐ zhēn měi!",
+        "arti": "Wah, indah sekali di sini!"
+      },
+      "audio": "suku/wa1"
+    },
+    {
+      "hanzi": "啦",
+      "pinyin": "la",
+      "arti": "partikel akhir (perpaduan 了 dan 啊)",
+      "contoh": {
+        "hanzi": "我回来啦！",
+        "pinyin": "Wǒ huílái la!",
+        "arti": "Aku sudah pulang!"
+      }
+    },
+    {
+      "hanzi": "嘛",
+      "pinyin": "ma",
+      "arti": "partikel akhir: kan sudah jelas",
+      "contoh": {
+        "hanzi": "别着急，慢慢来嘛。",
+        "pinyin": "Bié zháojí, mànmàn lái ma.",
+        "arti": "Jangan terburu-buru, pelan-pelan saja, kan."
+      }
+    },
+    {
+      "hanzi": "大都",
+      "pinyin": "dàdū",
+      "arti": "kebanyakan; sebagian besar",
+      "contoh": {
+        "hanzi": "客人大都走了。",
+        "pinyin": "Kèrén dàdū zǒu le.",
+        "arti": "Sebagian besar tamu sudah pergi."
+      },
+      "audio": "kata/5927-90fd"
+    },
+    {
+      "hanzi": "大致",
+      "pinyin": "dàzhì",
+      "arti": "garis besarnya; kurang lebih",
+      "contoh": {
+        "hanzi": "我大致明白了。",
+        "pinyin": "Wǒ dàzhì míngbai le.",
+        "arti": "Saya kurang lebih sudah mengerti."
+      },
+      "audio": "kata/5927-81f4"
+    },
+    {
+      "hanzi": "极为",
+      "pinyin": "jíwéi",
+      "arti": "teramat sangat",
+      "contoh": {
+        "hanzi": "这件事极为重要。",
+        "pinyin": "Zhè jiàn shì jíwéi zhòngyào.",
+        "arti": "Hal ini teramat penting."
+      }
+    },
+    {
+      "hanzi": "较为",
+      "pinyin": "jiàowéi",
+      "arti": "agak lebih",
+      "contoh": {
+        "hanzi": "这个办法较为简单。",
+        "pinyin": "Zhège bànfǎ jiàowéi jiǎndān.",
+        "arti": "Cara ini agak lebih sederhana."
+      }
+    },
+    {
+      "hanzi": "特",
+      "pinyin": "tè",
+      "arti": "luar biasa; amat (lisan)",
+      "contoh": {
+        "hanzi": "这个菜特好吃。",
+        "pinyin": "Zhège cài tè hǎochī.",
+        "arti": "Masakan ini enak luar biasa."
+      },
+      "audio": "suku/te4"
+    }
+  ]
+}

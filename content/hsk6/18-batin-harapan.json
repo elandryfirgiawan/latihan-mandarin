@@ -1,0 +1,298 @@
+{
+  "id": "batin-harapan",
+  "judul": "Hati, harapan, dan keyakinan",
+  "ringkasan": "Cita-cita, kepercayaan, kebanggaan, dan kenangan.",
+  "tataBahasa": [
+    {
+      "judul": "Demi dengan 为了",
+      "pola": "为了 + tujuan，kalimat",
+      "isi": "为了 di awal kalimat menyebut tujuan. Untuk sebab, pakai 因为.",
+      "contoh": [
+        {
+          "hanzi": "为了实现心愿，他每天努力。",
+          "pinyin": "Wèi le shíxiàn xīnyuàn, tā měi tiān nǔlì.",
+          "arti": "Demi mewujudkan harapannya, dia berusaha setiap hari."
+        },
+        {
+          "hanzi": "为了孩子，她换了工作。",
+          "pinyin": "Wèi le háizi, tā huàn le gōngzuò.",
+          "arti": "Demi anaknya, dia berganti pekerjaan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "心愿",
+      "pinyin": "xīnyuàn",
+      "arti": "harapan hati",
+      "contoh": {
+        "hanzi": "我的心愿是去中国留学。",
+        "pinyin": "Wǒ de xīnyuàn shì qù Zhōngguó liúxué.",
+        "arti": "Harapan saya adalah kuliah di Tiongkok."
+      },
+      "audio": "kata/5fc3-613f"
+    },
+    {
+      "hanzi": "心底",
+      "pinyin": "xīndǐ",
+      "arti": "lubuk hati",
+      "contoh": {
+        "hanzi": "我从心底感谢你。",
+        "pinyin": "Wǒ cóng xīndǐ gǎnxiè nǐ.",
+        "arti": "Saya berterima kasih dari lubuk hati."
+      }
+    },
+    {
+      "hanzi": "心灵",
+      "pinyin": "xīnlíng",
+      "arti": "jiwa; batin",
+      "contoh": {
+        "hanzi": "音乐能打动人的心灵。",
+        "pinyin": "Yīnyuè néng dǎdòng rén de xīnlíng.",
+        "arti": "Musik bisa menyentuh jiwa."
+      },
+      "audio": "kata/5fc3-7075"
+    },
+    {
+      "hanzi": "心目",
+      "pinyin": "xīnmù",
+      "arti": "benak; pandangan (hati)",
+      "contoh": {
+        "hanzi": "他是我心目中的英雄。",
+        "pinyin": "Tā shì wǒ xīnmù zhōng de yīngxióng.",
+        "arti": "Dia pahlawan di mata saya."
+      },
+      "audio": "kata/5fc3-76ee"
+    },
+    {
+      "hanzi": "心爱",
+      "pinyin": "xīn'ài",
+      "arti": "kesayangan",
+      "contoh": {
+        "hanzi": "这是她心爱的娃娃。",
+        "pinyin": "Zhè shì tā xīn'ài de wáwa.",
+        "arti": "Ini boneka kesayangannya."
+      },
+      "audio": "kata/5fc3-7231"
+    },
+    {
+      "hanzi": "信念",
+      "pinyin": "xìnniàn",
+      "arti": "keyakinan",
+      "contoh": {
+        "hanzi": "他有坚定的信念。",
+        "pinyin": "Tā yǒu jiāndìng de xìnniàn.",
+        "arti": "Dia punya keyakinan teguh."
+      },
+      "audio": "kata/4fe1-5ff5"
+    },
+    {
+      "hanzi": "信赖",
+      "pinyin": "xìnlài",
+      "arti": "mengandalkan; percaya penuh",
+      "contoh": {
+        "hanzi": "他是值得信赖的朋友。",
+        "pinyin": "Tā shì zhídé xìnlài de péngyou.",
+        "arti": "Dia teman yang patut dipercaya."
+      },
+      "audio": "kata/4fe1-8d56"
+    },
+    {
+      "hanzi": "崇拜",
+      "pinyin": "chóngbài",
+      "arti": "memuja; mengidolakan",
+      "contoh": {
+        "hanzi": "他从小就崇拜那位科学家。",
+        "pinyin": "Tā cóngxiǎo jiù chóngbài nà wèi kēxuéjiā.",
+        "arti": "Sejak kecil dia mengidolakan ilmuwan itu."
+      },
+      "audio": "kata/5d07-62dc"
+    },
+    {
+      "hanzi": "偶像",
+      "pinyin": "ǒuxiàng",
+      "arti": "idola",
+      "contoh": {
+        "hanzi": "这位歌手是我的偶像。",
+        "pinyin": "Zhè wèi gēshǒu shì wǒ de ǒuxiàng.",
+        "arti": "Penyanyi ini idola saya."
+      }
+    },
+    {
+      "hanzi": "佩服",
+      "pinyin": "pèifú",
+      "arti": "kagum; salut",
+      "contoh": {
+        "hanzi": "我很佩服他的勇气。",
+        "pinyin": "Wǒ hěn pèifú tā de yǒngqì.",
+        "arti": "Saya kagum pada keberaniannya."
+      },
+      "audio": "kata/4f69-670d"
+    },
+    {
+      "hanzi": "自豪",
+      "pinyin": "zìháo",
+      "arti": "bangga",
+      "contoh": {
+        "hanzi": "父母为他感到自豪。",
+        "pinyin": "Fùmǔ wèi tā gǎndào zìháo.",
+        "arti": "Orang tuanya bangga padanya."
+      },
+      "audio": "kata/81ea-8c6a"
+    },
+    {
+      "hanzi": "渴望",
+      "pinyin": "kěwàng",
+      "arti": "mendambakan",
+      "contoh": {
+        "hanzi": "他渴望成功。",
+        "pinyin": "Tā kěwàng chénggōng.",
+        "arti": "Dia mendambakan kesuksesan."
+      },
+      "audio": "kata/6e34-671b"
+    },
+    {
+      "hanzi": "盼望",
+      "pinyin": "pànwàng",
+      "arti": "menanti dengan harap",
+      "contoh": {
+        "hanzi": "孩子们盼望着过年。",
+        "pinyin": "Háizimen pànwàng zhe guònián.",
+        "arti": "Anak-anak menantikan tahun baru."
+      },
+      "audio": "kata/76fc-671b"
+    },
+    {
+      "hanzi": "期望",
+      "pinyin": "qīwàng",
+      "arti": "ekspektasi; berharap",
+      "contoh": {
+        "hanzi": "父母对他期望很高。",
+        "pinyin": "Fùmǔ duì tā qīwàng hěn gāo.",
+        "arti": "Orang tuanya berharap banyak padanya."
+      },
+      "audio": "kata/671f-671b"
+    },
+    {
+      "hanzi": "向往",
+      "pinyin": "xiàngwǎng",
+      "arti": "sangat menginginkan; merindukan (tempat)",
+      "contoh": {
+        "hanzi": "我一直向往大海。",
+        "pinyin": "Wǒ yìzhí xiàngwǎng dàhǎi.",
+        "arti": "Saya selalu merindukan laut."
+      },
+      "audio": "kata/5411-5f80"
+    },
+    {
+      "hanzi": "欲望",
+      "pinyin": "yùwàng",
+      "arti": "hasrat; nafsu",
+      "contoh": {
+        "hanzi": "人的欲望是无限的。",
+        "pinyin": "Rén de yùwàng shì wúxiàn de.",
+        "arti": "Hasrat manusia tidak terbatas."
+      },
+      "audio": "kata/6b32-671b"
+    },
+    {
+      "hanzi": "幻想",
+      "pinyin": "huànxiǎng",
+      "arti": "berkhayal; khayalan",
+      "contoh": {
+        "hanzi": "他幻想自己会飞。",
+        "pinyin": "Tā huànxiǎng zìjǐ huì fēi.",
+        "arti": "Dia berkhayal bisa terbang."
+      },
+      "audio": "kata/5e7b-60f3"
+    },
+    {
+      "hanzi": "感想",
+      "pinyin": "gǎnxiǎng",
+      "arti": "kesan dan pendapat",
+      "contoh": {
+        "hanzi": "请谈谈你的感想。",
+        "pinyin": "Qǐng tántan nǐ de gǎnxiǎng.",
+        "arti": "Ceritakan kesanmu."
+      },
+      "audio": "kata/611f-60f3"
+    },
+    {
+      "hanzi": "好感",
+      "pinyin": "hǎogǎn",
+      "arti": "kesan baik; rasa suka",
+      "contoh": {
+        "hanzi": "我对他很有好感。",
+        "pinyin": "Wǒ duì tā hěn yǒu hǎogǎn.",
+        "arti": "Saya punya kesan baik padanya."
+      },
+      "audio": "kata/597d-611f"
+    },
+    {
+      "hanzi": "关怀",
+      "pinyin": "guānhuái",
+      "arti": "perhatian yang hangat",
+      "contoh": {
+        "hanzi": "谢谢大家的关怀。",
+        "pinyin": "Xièxie dàjiā de guānhuái.",
+        "arti": "Terima kasih atas perhatian kalian."
+      },
+      "audio": "kata/5173-6000"
+    },
+    {
+      "hanzi": "关爱",
+      "pinyin": "guān'ài",
+      "arti": "memperhatikan dan menyayangi",
+      "contoh": {
+        "hanzi": "我们要关爱老人。",
+        "pinyin": "Wǒmen yào guān'ài lǎorén.",
+        "arti": "Kita harus memperhatikan dan menyayangi orang tua."
+      }
+    },
+    {
+      "hanzi": "祝福",
+      "pinyin": "zhùfú",
+      "arti": "doa restu; mendoakan",
+      "contoh": {
+        "hanzi": "请接受我的祝福。",
+        "pinyin": "Qǐng jiēshòu wǒ de zhùfú.",
+        "arti": "Terimalah doa restu saya."
+      },
+      "audio": "kata/795d-798f"
+    },
+    {
+      "hanzi": "祝愿",
+      "pinyin": "zhùyuàn",
+      "arti": "mengharapkan yang baik",
+      "contoh": {
+        "hanzi": "祝愿你们幸福。",
+        "pinyin": "Zhùyuàn nǐmen xìngfú.",
+        "arti": "Semoga kalian bahagia."
+      },
+      "audio": "kata/795d-613f"
+    },
+    {
+      "hanzi": "吉祥",
+      "pinyin": "jíxiáng",
+      "arti": "bertuah; pembawa keberuntungan",
+      "contoh": {
+        "hanzi": "红色代表吉祥。",
+        "pinyin": "Hóngsè dàibiǎo jíxiáng.",
+        "arti": "Merah melambangkan keberuntungan."
+      },
+      "audio": "kata/5409-7965"
+    },
+    {
+      "hanzi": "怀",
+      "pinyin": "huái",
+      "arti": "dada; mengandung (perasaan)",
+      "contoh": {
+        "hanzi": "她把孩子抱在怀里。",
+        "pinyin": "Tā bǎ háizi bào zài huái li.",
+        "arti": "Dia memeluk anaknya di dada."
+      },
+      "audio": "suku/huai2"
+    }
+  ]
+}

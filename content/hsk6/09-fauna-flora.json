@@ -1,0 +1,277 @@
+{
+  "id": "fauna-flora",
+  "judul": "Hewan, bunga, dan tanaman",
+  "ringkasan": "Serigala, singa, bunga krisan, padi, dan ladang.",
+  "tataBahasa": [
+    {
+      "judul": "Bukan … melainkan dengan 不是…而是",
+      "pola": "不是 A，而是 B",
+      "isi": "Pola ini membetulkan anggapan: yang benar B, bukan A.",
+      "contoh": [
+        {
+          "hanzi": "这不是狗，而是狼。",
+          "pinyin": "Zhè bú shì gǒu, ér shì láng.",
+          "arti": "Ini bukan anjing, melainkan serigala."
+        },
+        {
+          "hanzi": "他不是不想来，而是没时间。",
+          "pinyin": "Tā bú shì bù xiǎng lái, ér shì méi shíjiān.",
+          "arti": "Dia bukan tidak mau datang, melainkan tidak punya waktu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "狼",
+      "pinyin": "láng",
+      "arti": "serigala",
+      "contoh": {
+        "hanzi": "山上有狼。",
+        "pinyin": "Shān shang yǒu láng.",
+        "arti": "Di gunung ada serigala."
+      },
+      "audio": "suku/lang2"
+    },
+    {
+      "hanzi": "狮子",
+      "pinyin": "shīzi",
+      "arti": "singa",
+      "contoh": {
+        "hanzi": "动物园里有两头狮子。",
+        "pinyin": "Dòngwùyuán li yǒu liǎng tóu shīzi.",
+        "arti": "Di kebun binatang ada dua ekor singa."
+      },
+      "audio": "kata/72ee-5b50"
+    },
+    {
+      "hanzi": "鲨鱼",
+      "pinyin": "shāyú",
+      "arti": "hiu",
+      "contoh": {
+        "hanzi": "这片海里有鲨鱼。",
+        "pinyin": "Zhè piàn hǎi li yǒu shāyú.",
+        "arti": "Di laut ini ada hiu."
+      }
+    },
+    {
+      "hanzi": "老鼠",
+      "pinyin": "lǎoshǔ",
+      "arti": "tikus",
+      "contoh": {
+        "hanzi": "猫会抓老鼠。",
+        "pinyin": "Māo huì zhuā lǎoshǔ.",
+        "arti": "Kucing bisa menangkap tikus."
+      },
+      "audio": "kata/8001-9f20"
+    },
+    {
+      "hanzi": "蚂蚁",
+      "pinyin": "mǎyǐ",
+      "arti": "semut",
+      "contoh": {
+        "hanzi": "地上有很多蚂蚁。",
+        "pinyin": "Dì shang yǒu hěn duō mǎyǐ.",
+        "arti": "Di tanah ada banyak semut."
+      },
+      "audio": "kata/8682-8681"
+    },
+    {
+      "hanzi": "蜜蜂",
+      "pinyin": "mìfēng",
+      "arti": "lebah madu",
+      "contoh": {
+        "hanzi": "蜜蜂在花上飞来飞去。",
+        "pinyin": "Mìfēng zài huā shang fēi lái fēi qù.",
+        "arti": "Lebah terbang ke sana kemari di atas bunga."
+      },
+      "audio": "kata/871c-8702"
+    },
+    {
+      "hanzi": "乌龟",
+      "pinyin": "wūguī",
+      "arti": "kura-kura",
+      "contoh": {
+        "hanzi": "乌龟走得很慢。",
+        "pinyin": "Wūguī zǒu de hěn màn.",
+        "arti": "Kura-kura berjalan lambat."
+      }
+    },
+    {
+      "hanzi": "梅花",
+      "pinyin": "méihuā",
+      "arti": "bunga plum",
+      "contoh": {
+        "hanzi": "梅花在冬天开。",
+        "pinyin": "Méihuā zài dōngtiān kāi.",
+        "arti": "Bunga plum mekar pada musim dingin."
+      },
+      "audio": "kata/6885-82b1"
+    },
+    {
+      "hanzi": "菊花",
+      "pinyin": "júhuā",
+      "arti": "bunga krisan",
+      "contoh": {
+        "hanzi": "秋天菊花开了。",
+        "pinyin": "Qiūtiān júhuā kāi le.",
+        "arti": "Musim gugur bunga krisan mekar."
+      },
+      "audio": "kata/83ca-82b1"
+    },
+    {
+      "hanzi": "兰花",
+      "pinyin": "lánhuā",
+      "arti": "bunga anggrek",
+      "contoh": {
+        "hanzi": "爷爷种了一些兰花。",
+        "pinyin": "Yéye zhòng le yìxiē lánhuā.",
+        "arti": "Kakek menanam beberapa anggrek."
+      },
+      "audio": "kata/5170-82b1"
+    },
+    {
+      "hanzi": "花朵",
+      "pinyin": "huāduǒ",
+      "arti": "kuntum bunga",
+      "contoh": {
+        "hanzi": "树上开满了白色的花朵。",
+        "pinyin": "Shù shang kāi mǎn le báisè de huāduǒ.",
+        "arti": "Pohon itu penuh kuntum bunga putih."
+      },
+      "audio": "kata/82b1-6735"
+    },
+    {
+      "hanzi": "枝",
+      "pinyin": "zhī",
+      "arti": "ranting; tangkai (kata penggolong)",
+      "contoh": {
+        "hanzi": "她手里拿着一枝花。",
+        "pinyin": "Tā shǒu li ná zhe yì zhī huā.",
+        "arti": "Dia memegang setangkai bunga."
+      },
+      "audio": "suku/zhi1"
+    },
+    {
+      "hanzi": "株",
+      "pinyin": "zhū",
+      "arti": "kata penggolong untuk tanaman",
+      "contoh": {
+        "hanzi": "门前有一株大树。",
+        "pinyin": "Mén qián yǒu yì zhū dà shù.",
+        "arti": "Di depan pintu ada sebatang pohon besar."
+      },
+      "audio": "suku/zhu1"
+    },
+    {
+      "hanzi": "木材",
+      "pinyin": "mùcái",
+      "arti": "kayu bahan bangunan",
+      "contoh": {
+        "hanzi": "这种木材很硬。",
+        "pinyin": "Zhè zhǒng mùcái hěn yìng.",
+        "arti": "Kayu jenis ini keras."
+      },
+      "audio": "kata/6728-6750"
+    },
+    {
+      "hanzi": "野生",
+      "pinyin": "yěshēng",
+      "arti": "liar (hidup di alam)",
+      "contoh": {
+        "hanzi": "我们要保护野生动物。",
+        "pinyin": "Wǒmen yào bǎohù yěshēng dòngwù.",
+        "arti": "Kita harus melindungi satwa liar."
+      },
+      "audio": "kata/91ce-751f"
+    },
+    {
+      "hanzi": "野",
+      "pinyin": "yě",
+      "arti": "liar; bebas",
+      "contoh": {
+        "hanzi": "山上开着很多野花。",
+        "pinyin": "Shān shang kāi zhe hěn duō yěhuā.",
+        "arti": "Di gunung mekar banyak bunga liar."
+      },
+      "audio": "suku/ye3"
+    },
+    {
+      "hanzi": "繁殖",
+      "pinyin": "fánzhí",
+      "arti": "berkembang biak",
+      "contoh": {
+        "hanzi": "这种鱼繁殖得很快。",
+        "pinyin": "Zhè zhǒng yú fánzhí de hěn kuài.",
+        "arti": "Ikan ini berkembang biak dengan cepat."
+      },
+      "audio": "kata/7e41-6b96"
+    },
+    {
+      "hanzi": "水稻",
+      "pinyin": "shuǐdào",
+      "arti": "padi sawah",
+      "contoh": {
+        "hanzi": "南方人种水稻。",
+        "pinyin": "Nánfāng rén zhòng shuǐdào.",
+        "arti": "Orang selatan menanam padi."
+      },
+      "audio": "kata/6c34-7a3b"
+    },
+    {
+      "hanzi": "庄稼",
+      "pinyin": "zhuāngjia",
+      "arti": "tanaman pangan; hasil ladang",
+      "contoh": {
+        "hanzi": "今年的庄稼长得很好。",
+        "pinyin": "Jīnnián de zhuāngjia zhǎng de hěn hǎo.",
+        "arti": "Tanaman pangan tahun ini tumbuh baik."
+      },
+      "audio": "kata/5e84-7a3c"
+    },
+    {
+      "hanzi": "土壤",
+      "pinyin": "tǔrǎng",
+      "arti": "tanah (untuk tanaman)",
+      "contoh": {
+        "hanzi": "这里的土壤很适合种花。",
+        "pinyin": "Zhèlǐ de tǔrǎng hěn shìhé zhòng huā.",
+        "arti": "Tanah di sini cocok untuk menanam bunga."
+      },
+      "audio": "kata/571f-58e4"
+    },
+    {
+      "hanzi": "肥沃",
+      "pinyin": "féiwò",
+      "arti": "subur",
+      "contoh": {
+        "hanzi": "这片土地很肥沃。",
+        "pinyin": "Zhè piàn tǔdì hěn féiwò.",
+        "arti": "Tanah ini subur."
+      },
+      "audio": "kata/80a5-6c83"
+    },
+    {
+      "hanzi": "肥",
+      "pinyin": "féi",
+      "arti": "gemuk; berlemak; longgar",
+      "contoh": {
+        "hanzi": "这块肉太肥了。",
+        "pinyin": "Zhè kuài ròu tài féi le.",
+        "arti": "Daging ini terlalu berlemak."
+      },
+      "audio": "suku/fei2"
+    },
+    {
+      "hanzi": "粒",
+      "pinyin": "lì",
+      "arti": "butir (kata penggolong)",
+      "contoh": {
+        "hanzi": "碗里还有几粒米。",
+        "pinyin": "Wǎn li hái yǒu jǐ lì mǐ.",
+        "arti": "Di mangkuk masih ada beberapa butir nasi."
+      },
+      "audio": "suku/li4"
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "id": "rupa-lanjut",
+  "judul": "Bentuk dan ukuran benda",
+  "ringkasan": "Tegak, miring, transparan, bundar pipih, dan kokoh.",
+  "tataBahasa": [
+    {
+      "judul": "Berangsur menjadi dengan 起来 dan 下来",
+      "pola": "sifat + 起来 / 下来",
+      "isi": "起来 untuk sifat yang makin kuat atau terang, 下来 untuk yang mereda atau menggelap.",
+      "contoh": [
+        {
+          "hanzi": "天慢慢亮起来了。",
+          "pinyin": "Tiān mànmàn liàng qǐlái le.",
+          "arti": "Hari berangsur terang."
+        },
+        {
+          "hanzi": "房间安静下来了。",
+          "pinyin": "Fángjiān ānjìng xiàlái le.",
+          "arti": "Kamar menjadi tenang."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "竖",
+      "pinyin": "shù",
+      "arti": "tegak lurus; menegakkan",
+      "contoh": {
+        "hanzi": "把书竖着放。",
+        "pinyin": "Bǎ shū shù zhe fàng.",
+        "arti": "Letakkan bukunya tegak."
+      },
+      "audio": "suku/shu4"
+    },
+    {
+      "hanzi": "横",
+      "pinyin": "héng",
+      "arti": "melintang; mendatar",
+      "contoh": {
+        "hanzi": "路上横着一棵大树。",
+        "pinyin": "Lù shang héng zhe yì kē dà shù.",
+        "arti": "Sebatang pohon besar melintang di jalan."
+      },
+      "audio": "suku/heng2"
+    },
+    {
+      "hanzi": "歪",
+      "pinyin": "wāi",
+      "arti": "miring; tidak lurus",
+      "contoh": {
+        "hanzi": "这幅画挂歪了。",
+        "pinyin": "Zhè fú huà guà wāi le.",
+        "arti": "Lukisan ini tergantung miring."
+      },
+      "audio": "suku/wai1"
+    },
+    {
+      "hanzi": "弯曲",
+      "pinyin": "wānqū",
+      "arti": "berkelok; bengkok",
+      "contoh": {
+        "hanzi": "这条小路很弯曲。",
+        "pinyin": "Zhè tiáo xiǎolù hěn wānqū.",
+        "arti": "Jalan kecil ini berkelok."
+      },
+      "audio": "kata/5f2f-66f2"
+    },
+    {
+      "hanzi": "尖",
+      "pinyin": "jiān",
+      "arti": "runcing; ujung",
+      "contoh": {
+        "hanzi": "铅笔很尖。",
+        "pinyin": "Qiānbǐ hěn jiān.",
+        "arti": "Pensilnya runcing."
+      },
+      "audio": "suku/jian1"
+    },
+    {
+      "hanzi": "圈",
+      "pinyin": "quān",
+      "arti": "lingkaran; putaran",
+      "contoh": {
+        "hanzi": "他在名字上画了一个圈。",
+        "pinyin": "Tā zài míngzi shang huà le yí gè quān.",
+        "arti": "Dia melingkari namanya."
+      },
+      "audio": "suku/quan1"
+    },
+    {
+      "hanzi": "环",
+      "pinyin": "huán",
+      "arti": "gelang; lingkaran; tahap",
+      "contoh": {
+        "hanzi": "这是很重要的一环。",
+        "pinyin": "Zhè shì hěn zhòngyào de yì huán.",
+        "arti": "Ini satu mata rantai yang penting."
+      },
+      "audio": "suku/huan2"
+    },
+    {
+      "hanzi": "顶",
+      "pinyin": "dǐng",
+      "arti": "puncak; atap; menahan dengan kepala",
+      "contoh": {
+        "hanzi": "房子的顶是红色的。",
+        "pinyin": "Fángzi de dǐng shì hóngsè de.",
+        "arti": "Atap rumahnya merah."
+      },
+      "audio": "suku/ding3"
+    },
+    {
+      "hanzi": "透明",
+      "pinyin": "tòumíng",
+      "arti": "transparan",
+      "contoh": {
+        "hanzi": "这个杯子是透明的。",
+        "pinyin": "Zhège bēizi shì tòumíng de.",
+        "arti": "Gelas ini transparan."
+      },
+      "audio": "kata/900f-660e"
+    },
+    {
+      "hanzi": "透",
+      "pinyin": "tòu",
+      "arti": "tembus; benar-benar",
+      "contoh": {
+        "hanzi": "雨很大，我的衣服湿透了。",
+        "pinyin": "Yǔ hěn dà, wǒ de yīfu shī tòu le.",
+        "arti": "Hujannya deras, baju saya basah kuyup."
+      },
+      "audio": "suku/tou4"
+    },
+    {
+      "hanzi": "明亮",
+      "pinyin": "míngliàng",
+      "arti": "terang benderang",
+      "contoh": {
+        "hanzi": "教室里很明亮。",
+        "pinyin": "Jiàoshì li hěn míngliàng.",
+        "arti": "Kelasnya terang benderang."
+      },
+      "audio": "kata/660e-4eae"
+    },
+    {
+      "hanzi": "黑暗",
+      "pinyin": "hēi'àn",
+      "arti": "kegelapan; gelap gulita",
+      "contoh": {
+        "hanzi": "他在黑暗中走路。",
+        "pinyin": "Tā zài hēi'àn zhōng zǒulù.",
+        "arti": "Dia berjalan dalam kegelapan."
+      },
+      "audio": "kata/9ed1-6697"
+    },
+    {
+      "hanzi": "黄",
+      "pinyin": "huáng",
+      "arti": "kuning (sebagai kata sifat)",
+      "contoh": {
+        "hanzi": "秋天叶子黄了。",
+        "pinyin": "Qiūtiān yèzi huáng le.",
+        "arti": "Musim gugur daunnya menguning."
+      },
+      "audio": "suku/huang2"
+    },
+    {
+      "hanzi": "坚硬",
+      "pinyin": "jiānyìng",
+      "arti": "keras sekali",
+      "contoh": {
+        "hanzi": "这种石头非常坚硬。",
+        "pinyin": "Zhè zhǒng shítou fēicháng jiānyìng.",
+        "arti": "Batu ini sangat keras."
+      },
+      "audio": "kata/575a-786c"
+    },
+    {
+      "hanzi": "坚固",
+      "pinyin": "jiāngù",
+      "arti": "kokoh",
+      "contoh": {
+        "hanzi": "这座桥很坚固。",
+        "pinyin": "Zhè zuò qiáo hěn jiāngù.",
+        "arti": "Jembatan ini kokoh."
+      },
+      "audio": "kata/575a-56fa"
+    },
+    {
+      "hanzi": "结实",
+      "pinyin": "jiēshi",
+      "arti": "kuat; awet; tegap",
+      "contoh": {
+        "hanzi": "这张桌子很结实。",
+        "pinyin": "Zhè zhāng zhuōzi hěn jiēshi.",
+        "arti": "Meja ini kuat."
+      },
+      "audio": "kata/7ed3-5b9e"
+    },
+    {
+      "hanzi": "牢",
+      "pinyin": "láo",
+      "arti": "erat; kuat tertanam",
+      "contoh": {
+        "hanzi": "请拿牢，别掉了。",
+        "pinyin": "Qǐng ná láo, bié diào le.",
+        "arti": "Pegang erat, jangan sampai jatuh."
+      },
+      "audio": "suku/lao2"
+    },
+    {
+      "hanzi": "松",
+      "pinyin": "sōng",
+      "arti": "longgar; kendur",
+      "contoh": {
+        "hanzi": "这条裤子有点儿松。",
+        "pinyin": "Zhè tiáo kùzi yǒudiǎnr sōng.",
+        "arti": "Celana ini agak longgar."
+      },
+      "audio": "suku/song1"
+    },
+    {
+      "hanzi": "对称",
+      "pinyin": "duìchèn",
+      "arti": "simetris",
+      "contoh": {
+        "hanzi": "这座建筑左右对称。",
+        "pinyin": "Zhè zuò jiànzhù zuǒyòu duìchèn.",
+        "arti": "Bangunan ini simetris kiri dan kanan."
+      },
+      "audio": "kata/5bf9-79f0"
+    },
+    {
+      "hanzi": "均匀",
+      "pinyin": "jūnyún",
+      "arti": "merata; seimbang",
+      "contoh": {
+        "hanzi": "请把水果切得均匀一点儿。",
+        "pinyin": "Qǐng bǎ shuǐguǒ qiē de jūnyún yìdiǎnr.",
+        "arti": "Potonglah buahnya lebih merata."
+      },
+      "audio": "kata/5747-5300"
+    },
+    {
+      "hanzi": "体积",
+      "pinyin": "tǐjī",
+      "arti": "volume; ukuran",
+      "contoh": {
+        "hanzi": "这个箱子体积太大。",
+        "pinyin": "Zhège xiāngzi tǐjī tài dà.",
+        "arti": "Koper ini ukurannya terlalu besar."
+      },
+      "audio": "kata/4f53-79ef"
+    },
+    {
+      "hanzi": "尺寸",
+      "pinyin": "chǐcùn",
+      "arti": "ukuran (dimensi)",
+      "contoh": {
+        "hanzi": "请告诉我房间的尺寸。",
+        "pinyin": "Qǐng gàosu wǒ fángjiān de chǐcùn.",
+        "arti": "Tolong beri tahu ukuran kamarnya."
+      },
+      "audio": "kata/5c3a-5bf8"
+    },
+    {
+      "hanzi": "影子",
+      "pinyin": "yǐngzi",
+      "arti": "bayangan",
+      "contoh": {
+        "hanzi": "太阳下有我的影子。",
+        "pinyin": "Tàiyáng xià yǒu wǒ de yǐngzi.",
+        "arti": "Di bawah matahari ada bayangan saya."
+      },
+      "audio": "kata/5f71-5b50"
+    },
+    {
+      "hanzi": "皮",
+      "pinyin": "pí",
+      "arti": "kulit; kulit (bahan)",
+      "contoh": {
+        "hanzi": "这个包是皮的。",
+        "pinyin": "Zhège bāo shì pí de.",
+        "arti": "Tas ini dari kulit."
+      },
+      "audio": "suku/pi2"
+    }
+  ]
+}

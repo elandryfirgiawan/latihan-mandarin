@@ -1,0 +1,285 @@
+{
+  "id": "bagian-badan",
+  "judul": "Tubuh dan organ",
+  "ringkasan": "Leher, bahu, organ dalam, darah, dan pancaindra.",
+  "tataBahasa": [
+    {
+      "judul": "Menyayangi dengan 疼",
+      "pola": "疼 + orang",
+      "isi": "疼 yang berarti “sakit” juga dipakai untuk “sangat menyayangi”, biasanya dari orang tua kepada anak.",
+      "contoh": [
+        {
+          "hanzi": "奶奶最疼我。",
+          "pinyin": "Nǎinai zuì téng wǒ.",
+          "arti": "Nenek paling sayang kepada saya."
+        },
+        {
+          "hanzi": "父母都疼孩子。",
+          "pinyin": "Fùmǔ dōu téng háizi.",
+          "arti": "Semua orang tua menyayangi anaknya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "脖子",
+      "pinyin": "bózi",
+      "arti": "leher",
+      "contoh": {
+        "hanzi": "他的脖子很长。",
+        "pinyin": "Tā de bózi hěn cháng.",
+        "arti": "Lehernya panjang."
+      },
+      "audio": "kata/8116-5b50"
+    },
+    {
+      "hanzi": "肩膀",
+      "pinyin": "jiānbǎng",
+      "arti": "bahu",
+      "contoh": {
+        "hanzi": "我的肩膀有点儿疼。",
+        "pinyin": "Wǒ de jiānbǎng yǒudiǎnr téng.",
+        "arti": "Bahu saya agak sakit."
+      },
+      "audio": "kata/80a9-8180"
+    },
+    {
+      "hanzi": "颈椎",
+      "pinyin": "jǐngzhuī",
+      "arti": "tulang leher",
+      "contoh": {
+        "hanzi": "长时间低头对颈椎不好。",
+        "pinyin": "Cháng shíjiān dītóu duì jǐngzhuī bù hǎo.",
+        "arti": "Menunduk lama tidak baik untuk tulang leher."
+      }
+    },
+    {
+      "hanzi": "手臂",
+      "pinyin": "shǒubì",
+      "arti": "lengan (tubuh)",
+      "contoh": {
+        "hanzi": "他的手臂很有力。",
+        "pinyin": "Tā de shǒubì hěn yǒulì.",
+        "arti": "Lengannya kuat."
+      }
+    },
+    {
+      "hanzi": "胸",
+      "pinyin": "xiōng",
+      "arti": "dada",
+      "contoh": {
+        "hanzi": "他觉得胸有点儿疼。",
+        "pinyin": "Tā juéde xiōng yǒudiǎnr téng.",
+        "arti": "Dia merasa dadanya agak sakit."
+      },
+      "audio": "suku/xiong1"
+    },
+    {
+      "hanzi": "骨头",
+      "pinyin": "gǔtou",
+      "arti": "tulang",
+      "contoh": {
+        "hanzi": "小狗喜欢吃骨头。",
+        "pinyin": "Xiǎogǒu xǐhuan chī gǔtou.",
+        "arti": "Anjing kecil suka makan tulang."
+      },
+      "audio": "kata/9aa8-5934"
+    },
+    {
+      "hanzi": "舌头",
+      "pinyin": "shétou",
+      "arti": "lidah",
+      "contoh": {
+        "hanzi": "汤太热，我的舌头很疼。",
+        "pinyin": "Tāng tài rè, wǒ de shétou hěn téng.",
+        "arti": "Supnya terlalu panas, lidah saya sakit."
+      },
+      "audio": "kata/820c-5934"
+    },
+    {
+      "hanzi": "嗓子",
+      "pinyin": "sǎngzi",
+      "arti": "tenggorokan; suara",
+      "contoh": {
+        "hanzi": "我嗓子疼，不想说话。",
+        "pinyin": "Wǒ sǎngzi téng, bù xiǎng shuōhuà.",
+        "arti": "Tenggorokan saya sakit, tidak ingin bicara."
+      },
+      "audio": "kata/55d3-5b50"
+    },
+    {
+      "hanzi": "眉毛",
+      "pinyin": "méimao",
+      "arti": "alis",
+      "contoh": {
+        "hanzi": "她的眉毛又细又长。",
+        "pinyin": "Tā de méimao yòu xì yòu cháng.",
+        "arti": "Alisnya tipis dan panjang."
+      },
+      "audio": "kata/7709-6bdb"
+    },
+    {
+      "hanzi": "胡子",
+      "pinyin": "húzi",
+      "arti": "kumis; janggut",
+      "contoh": {
+        "hanzi": "爷爷有白胡子。",
+        "pinyin": "Yéye yǒu bái húzi.",
+        "arti": "Kakek berjanggut putih."
+      },
+      "audio": "kata/80e1-5b50"
+    },
+    {
+      "hanzi": "脑袋",
+      "pinyin": "nǎodai",
+      "arti": "kepala (lisan)",
+      "contoh": {
+        "hanzi": "他摸了摸孩子的脑袋。",
+        "pinyin": "Tā mō le mō háizi de nǎodai.",
+        "arti": "Dia mengusap kepala anak itu."
+      },
+      "audio": "kata/8111-888b"
+    },
+    {
+      "hanzi": "脑子",
+      "pinyin": "nǎozi",
+      "arti": "otak; pikiran",
+      "contoh": {
+        "hanzi": "他脑子很快。",
+        "pinyin": "Tā nǎozi hěn kuài.",
+        "arti": "Otaknya encer."
+      },
+      "audio": "kata/8111-5b50"
+    },
+    {
+      "hanzi": "面部",
+      "pinyin": "miànbù",
+      "arti": "bagian wajah",
+      "contoh": {
+        "hanzi": "他的面部受伤了。",
+        "pinyin": "Tā de miànbù shòushāng le.",
+        "arti": "Bagian wajahnya terluka."
+      }
+    },
+    {
+      "hanzi": "肺",
+      "pinyin": "fèi",
+      "arti": "paru-paru",
+      "contoh": {
+        "hanzi": "抽烟对肺不好。",
+        "pinyin": "Chōuyān duì fèi bù hǎo.",
+        "arti": "Merokok tidak baik untuk paru-paru."
+      },
+      "audio": "suku/fei4"
+    },
+    {
+      "hanzi": "肝",
+      "pinyin": "gān",
+      "arti": "hati (organ)",
+      "contoh": {
+        "hanzi": "喝酒太多会伤肝。",
+        "pinyin": "Hē jiǔ tài duō huì shāng gān.",
+        "arti": "Terlalu banyak minum alkohol merusak hati."
+      },
+      "audio": "suku/gan1"
+    },
+    {
+      "hanzi": "心脏",
+      "pinyin": "xīnzàng",
+      "arti": "jantung",
+      "contoh": {
+        "hanzi": "运动对心脏有好处。",
+        "pinyin": "Yùndòng duì xīnzàng yǒu hǎochù.",
+        "arti": "Olahraga baik untuk jantung."
+      },
+      "audio": "kata/5fc3-810f"
+    },
+    {
+      "hanzi": "血管",
+      "pinyin": "xuèguǎn",
+      "arti": "pembuluh darah",
+      "contoh": {
+        "hanzi": "老人的血管比较脆弱。",
+        "pinyin": "Lǎorén de xuèguǎn bǐjiào cuìruò.",
+        "arti": "Pembuluh darah orang tua lebih rapuh."
+      },
+      "audio": "kata/8840-7ba1"
+    },
+    {
+      "hanzi": "血液",
+      "pinyin": "xuèyè",
+      "arti": "darah (cairan tubuh)",
+      "contoh": {
+        "hanzi": "血液把氧气送到全身。",
+        "pinyin": "Xuèyè bǎ yǎngqì sòng dào quánshēn.",
+        "arti": "Darah membawa oksigen ke seluruh tubuh."
+      },
+      "audio": "kata/8840-6db2"
+    },
+    {
+      "hanzi": "血型",
+      "pinyin": "xuèxíng",
+      "arti": "golongan darah",
+      "contoh": {
+        "hanzi": "你是什么血型？",
+        "pinyin": "Nǐ shì shénme xuèxíng?",
+        "arti": "Golongan darahmu apa?"
+      }
+    },
+    {
+      "hanzi": "血压",
+      "pinyin": "xuèyā",
+      "arti": "tekanan darah",
+      "contoh": {
+        "hanzi": "护士在给他量血压。",
+        "pinyin": "Hùshi zài gěi tā liáng xuèyā.",
+        "arti": "Perawat sedang mengukur tekanan darahnya."
+      },
+      "audio": "kata/8840-538b"
+    },
+    {
+      "hanzi": "细胞",
+      "pinyin": "xìbāo",
+      "arti": "sel",
+      "contoh": {
+        "hanzi": "人的身体由细胞组成。",
+        "pinyin": "Rén de shēntǐ yóu xìbāo zǔchéng.",
+        "arti": "Tubuh manusia terdiri dari sel."
+      },
+      "audio": "kata/7ec6-80de"
+    },
+    {
+      "hanzi": "听觉",
+      "pinyin": "tīngjué",
+      "arti": "indra pendengaran",
+      "contoh": {
+        "hanzi": "狗的听觉非常好。",
+        "pinyin": "Gǒu de tīngjué fēicháng hǎo.",
+        "arti": "Pendengaran anjing sangat baik."
+      }
+    },
+    {
+      "hanzi": "视觉",
+      "pinyin": "shìjué",
+      "arti": "indra penglihatan",
+      "contoh": {
+        "hanzi": "这部电影有很强的视觉效果。",
+        "pinyin": "Zhè bù diànyǐng yǒu hěn qiáng de shìjué xiàoguǒ.",
+        "arti": "Film ini punya efek visual yang kuat."
+      },
+      "audio": "kata/89c6-89c9"
+    },
+    {
+      "hanzi": "视力",
+      "pinyin": "shìlì",
+      "arti": "daya lihat",
+      "contoh": {
+        "hanzi": "他的视力越来越差。",
+        "pinyin": "Tā de shìlì yuè lái yuè chà.",
+        "arti": "Daya lihatnya makin buruk."
+      },
+      "audio": "kata/89c6-529b"
+    }
+  ]
+}

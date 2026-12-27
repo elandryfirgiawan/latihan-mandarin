@@ -1,0 +1,295 @@
+{
+  "id": "hasil-guna",
+  "judul": "Hasil dan manfaat",
+  "ringkasan": "Khasiat, titik awal, garis akhir, dan ujian hidup.",
+  "tataBahasa": [
+    {
+      "judul": "Berakibat baik dengan 从而",
+      "pola": "kalimat 1，从而 + hasil",
+      "isi": "从而 menyambung tindakan dengan hasilnya: “sehingga dengan begitu”.",
+      "contoh": [
+        {
+          "hanzi": "他努力学习，从而取得了成功。",
+          "pinyin": "Tā nǔlì xuéxí, cóng'ér qǔdé le chénggōng.",
+          "arti": "Dia giat belajar, sehingga meraih kesuksesan."
+        },
+        {
+          "hanzi": "我们改进方法，从而节省了时间。",
+          "pinyin": "Wǒmen gǎijìn fāngfǎ, cóng'ér jiéshěng le shíjiān.",
+          "arti": "Kami memperbaiki cara kerja, sehingga menghemat waktu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "成效",
+      "pinyin": "chéngxiào",
+      "arti": "efektivitas; hasil nyata",
+      "contoh": {
+        "hanzi": "改革已经有了成效。",
+        "pinyin": "Gǎigé yǐjīng yǒu le chéngxiào.",
+        "arti": "Reformasi sudah membuahkan hasil."
+      },
+      "audio": "kata/6210-6548"
+    },
+    {
+      "hanzi": "效应",
+      "pinyin": "xiàoyìng",
+      "arti": "efek (gejala)",
+      "contoh": {
+        "hanzi": "这个广告有明星效应。",
+        "pinyin": "Zhège guǎnggào yǒu míngxīng xiàoyìng.",
+        "arti": "Iklan ini punya efek selebritas."
+      }
+    },
+    {
+      "hanzi": "功效",
+      "pinyin": "gōngxiào",
+      "arti": "khasiat",
+      "contoh": {
+        "hanzi": "这种茶有减肥的功效。",
+        "pinyin": "Zhè zhǒng chá yǒu jiǎnféi de gōngxiào.",
+        "arti": "Teh ini berkhasiat menurunkan berat badan."
+      },
+      "audio": "kata/529f-6548"
+    },
+    {
+      "hanzi": "用处",
+      "pinyin": "yòngchù",
+      "arti": "kegunaan (lisan)",
+      "contoh": {
+        "hanzi": "这个东西用处很大。",
+        "pinyin": "Zhège dōngxi yòngchù hěn dà.",
+        "arti": "Barang ini banyak gunanya."
+      },
+      "audio": "kata/7528-5904"
+    },
+    {
+      "hanzi": "益处",
+      "pinyin": "yìchù",
+      "arti": "faedah",
+      "contoh": {
+        "hanzi": "读书有很多益处。",
+        "pinyin": "Dúshū yǒu hěn duō yìchù.",
+        "arti": "Membaca banyak faedahnya."
+      }
+    },
+    {
+      "hanzi": "显著",
+      "pinyin": "xiǎnzhù",
+      "arti": "nyata; signifikan",
+      "contoh": {
+        "hanzi": "他的进步很显著。",
+        "pinyin": "Tā de jìnbù hěn xiǎnzhù.",
+        "arti": "Kemajuannya signifikan."
+      },
+      "audio": "kata/663e-8457"
+    },
+    {
+      "hanzi": "突破",
+      "pinyin": "tūpò",
+      "arti": "terobosan; menembus",
+      "contoh": {
+        "hanzi": "科学家取得了新的突破。",
+        "pinyin": "Kēxuéjiā qǔdé le xīn de tūpò.",
+        "arti": "Ilmuwan meraih terobosan baru."
+      },
+      "audio": "kata/7a81-7834"
+    },
+    {
+      "hanzi": "超越",
+      "pinyin": "chāoyuè",
+      "arti": "melampaui",
+      "contoh": {
+        "hanzi": "他想超越自己。",
+        "pinyin": "Tā xiǎng chāoyuè zìjǐ.",
+        "arti": "Dia ingin melampaui dirinya sendiri."
+      },
+      "audio": "kata/8d85-8d8a"
+    },
+    {
+      "hanzi": "起点",
+      "pinyin": "qǐdiǎn",
+      "arti": "titik awal",
+      "contoh": {
+        "hanzi": "这里是比赛的起点。",
+        "pinyin": "Zhèlǐ shì bǐsài de qǐdiǎn.",
+        "arti": "Di sini titik awal lomba."
+      },
+      "audio": "kata/8d77-70b9"
+    },
+    {
+      "hanzi": "终点",
+      "pinyin": "zhōngdiǎn",
+      "arti": "garis akhir; tujuan akhir",
+      "contoh": {
+        "hanzi": "他第一个跑到终点。",
+        "pinyin": "Tā dì yī gè pǎo dào zhōngdiǎn.",
+        "arti": "Dia yang pertama tiba di garis akhir."
+      },
+      "audio": "kata/7ec8-70b9"
+    },
+    {
+      "hanzi": "全程",
+      "pinyin": "quánchéng",
+      "arti": "seluruh perjalanan",
+      "contoh": {
+        "hanzi": "全程需要三个小时。",
+        "pinyin": "Quánchéng xūyào sān gè xiǎoshí.",
+        "arti": "Seluruh perjalanannya memakan tiga jam."
+      }
+    },
+    {
+      "hanzi": "初步",
+      "pinyin": "chūbù",
+      "arti": "tahap permulaan",
+      "contoh": {
+        "hanzi": "我们有了初步计划。",
+        "pinyin": "Wǒmen yǒu le chūbù jìhuà.",
+        "arti": "Kami sudah punya rencana awal."
+      },
+      "audio": "kata/521d-6b65"
+    },
+    {
+      "hanzi": "分期",
+      "pinyin": "fēnqī",
+      "arti": "bertahap; mencicil",
+      "contoh": {
+        "hanzi": "他分期付款买了手机。",
+        "pinyin": "Tā fēnqī fùkuǎn mǎi le shǒujī.",
+        "arti": "Dia membeli ponsel dengan mencicil."
+      },
+      "audio": "kata/5206-671f"
+    },
+    {
+      "hanzi": "定时",
+      "pinyin": "dìngshí",
+      "arti": "pada waktu yang ditetapkan",
+      "contoh": {
+        "hanzi": "请定时吃药。",
+        "pinyin": "Qǐng dìngshí chī yào.",
+        "arti": "Minumlah obat pada waktunya."
+      }
+    },
+    {
+      "hanzi": "截至",
+      "pinyin": "jiézhì",
+      "arti": "sampai dengan (tanggal)",
+      "contoh": {
+        "hanzi": "截至今天，已有三百人报名。",
+        "pinyin": "Jiézhì jīntiān, yǐ yǒu sān bǎi rén bàomíng.",
+        "arti": "Sampai hari ini sudah tiga ratus orang mendaftar."
+      }
+    },
+    {
+      "hanzi": "为止",
+      "pinyin": "wéizhǐ",
+      "arti": "sampai batas ini",
+      "contoh": {
+        "hanzi": "今天的课到此为止。",
+        "pinyin": "Jīntiān de kè dào cǐ wéizhǐ.",
+        "arti": "Pelajaran hari ini sampai di sini."
+      },
+      "audio": "kata/4e3a-6b62"
+    },
+    {
+      "hanzi": "考验",
+      "pinyin": "kǎoyàn",
+      "arti": "ujian (hidup); menguji",
+      "contoh": {
+        "hanzi": "这是对他的考验。",
+        "pinyin": "Zhè shì duì tā de kǎoyàn.",
+        "arti": "Ini ujian baginya."
+      },
+      "audio": "kata/8003-9a8c"
+    },
+    {
+      "hanzi": "教训",
+      "pinyin": "jiàoxùn",
+      "arti": "pelajaran pahit; memarahi",
+      "contoh": {
+        "hanzi": "这次失败是一个教训。",
+        "pinyin": "Zhè cì shībài shì yí gè jiàoxùn.",
+        "arti": "Kegagalan ini adalah pelajaran pahit."
+      },
+      "audio": "kata/6559-8bad"
+    },
+    {
+      "hanzi": "历经",
+      "pinyin": "lìjīng",
+      "arti": "mengalami (sepanjang masa)",
+      "contoh": {
+        "hanzi": "他历经困难才成功。",
+        "pinyin": "Tā lìjīng kùnnan cái chénggōng.",
+        "arti": "Dia melewati banyak kesulitan baru berhasil."
+      }
+    },
+    {
+      "hanzi": "遭遇",
+      "pinyin": "zāoyù",
+      "arti": "mengalami (nasib buruk)",
+      "contoh": {
+        "hanzi": "他遭遇了车祸。",
+        "pinyin": "Tā zāoyù le chēhuò.",
+        "arti": "Dia mengalami kecelakaan mobil."
+      },
+      "audio": "kata/906d-9047"
+    },
+    {
+      "hanzi": "遭受",
+      "pinyin": "zāoshòu",
+      "arti": "menderita (kerugian)",
+      "contoh": {
+        "hanzi": "农田遭受了洪水。",
+        "pinyin": "Nóngtián zāoshòu le hóngshuǐ.",
+        "arti": "Lahan pertanian diterjang banjir."
+      },
+      "audio": "kata/906d-53d7"
+    },
+    {
+      "hanzi": "遭到",
+      "pinyin": "zāodào",
+      "arti": "terkena (tindakan buruk)",
+      "contoh": {
+        "hanzi": "他的计划遭到了反对。",
+        "pinyin": "Tā de jìhuà zāodào le fǎnduì.",
+        "arti": "Rencananya mendapat tentangan."
+      },
+      "audio": "kata/906d-5230"
+    },
+    {
+      "hanzi": "落后",
+      "pinyin": "luòhòu",
+      "arti": "tertinggal",
+      "contoh": {
+        "hanzi": "我们队落后两分。",
+        "pinyin": "Wǒmen duì luòhòu liǎng fēn.",
+        "arti": "Tim kami tertinggal dua angka."
+      },
+      "audio": "kata/843d-540e"
+    },
+    {
+      "hanzi": "败",
+      "pinyin": "bài",
+      "arti": "kalah (ringkas)",
+      "contoh": {
+        "hanzi": "我们不怕败。",
+        "pinyin": "Wǒmen bú pà bài.",
+        "arti": "Kami tidak takut kalah."
+      },
+      "audio": "suku/bai4"
+    },
+    {
+      "hanzi": "耽误",
+      "pinyin": "dānwu",
+      "arti": "membuat terlambat; menyia-nyiakan",
+      "contoh": {
+        "hanzi": "别耽误我的时间。",
+        "pinyin": "Bié dānwu wǒ de shíjiān.",
+        "arti": "Jangan membuang waktu saya."
+      },
+      "audio": "kata/803d-8bef"
+    }
+  ]
+}
