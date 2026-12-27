@@ -13,7 +13,7 @@ export default function Tentang() {
       <p>Daftar kata dan pinyin mengikuti silabus HSK 3.0 terbitan 2025. Arti, contoh kalimat, dan penjelasan tata bahasa ditulis dengan bantuan AI dan belum diperiksa oleh penutur asli. Jika menemukan kesalahan, mohon <a href={`${REPO}/issues`}>laporkan di GitHub</a>.</p>
 
       <h2>Suara</h2>
-      <p>Tombol suara pada kata dan suku kata memutar rekaman manusia jika tersedia. Contoh kalimat, dan kata yang belum punya rekaman, dibacakan oleh suara Mandarin di perangkat Anda.</p>
+      <p>Tombol suara pada kata dan suku kata memutar rekaman manusia jika tersedia. Contoh kalimat, dan kata yang belum punya rekaman, dibacakan oleh suara Mandarin di perangkat Anda. Jika perangkat belum punya suara Mandarin, latihan menyimak memakai rekaman kata.</p>
 
       <h2 id="kontribusi">Ikut berkontribusi</h2>
       <p>Materi disimpan sebagai file JSON yang mudah diedit. Perbaikan arti, contoh kalimat, dan materi HSK 7–9 sangat diterima. Panduannya ada di <a href={`${REPO}/blob/main/CONTRIBUTING.md`}>CONTRIBUTING.md</a>.</p>
