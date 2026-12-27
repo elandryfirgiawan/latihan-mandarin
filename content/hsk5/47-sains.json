@@ -1,0 +1,273 @@
+{
+  "id": "sains",
+  "judul": "Ilmu pengetahuan",
+  "ringkasan": "Percobaan, fisika, kimia, energi, dan robot.",
+  "tataBahasa": [
+    {
+      "judul": "Setrum dan listrik dengan 电",
+      "pola": "电 (benda atau kerja)",
+      "isi": "电 berarti “listrik” atau “baterai”. Sebagai kata kerja, artinya “menyetrum”.",
+      "contoh": [
+        {
+          "hanzi": "手机没电了。",
+          "pinyin": "Shǒujī méi diàn le.",
+          "arti": "Baterai ponselnya habis."
+        },
+        {
+          "hanzi": "小心，别被电了。",
+          "pinyin": "Xiǎoxīn, bié bèi diàn le.",
+          "arti": "Hati-hati, jangan sampai tersetrum."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "实验",
+      "pinyin": "shíyàn",
+      "arti": "eksperimen",
+      "contoh": {
+        "hanzi": "我们做了一个有趣的实验。",
+        "pinyin": "Wǒmen zuò le yí gè yǒuqù de shíyàn.",
+        "arti": "Kami melakukan eksperimen menarik."
+      }
+    },
+    {
+      "hanzi": "实验室",
+      "pinyin": "shíyànshì",
+      "arti": "laboratorium",
+      "contoh": {
+        "hanzi": "他每天在实验室工作。",
+        "pinyin": "Tā měi tiān zài shíyànshì gōngzuò.",
+        "arti": "Dia bekerja di laboratorium setiap hari."
+      }
+    },
+    {
+      "hanzi": "试验",
+      "pinyin": "shìyàn",
+      "arti": "uji coba",
+      "contoh": {
+        "hanzi": "新技术还在试验。",
+        "pinyin": "Xīn jìshù hái zài shìyàn.",
+        "arti": "Teknologi baru itu masih diuji coba."
+      },
+      "audio": "kata/8bd5-9a8c"
+    },
+    {
+      "hanzi": "科研",
+      "pinyin": "kēyán",
+      "arti": "riset ilmiah",
+      "contoh": {
+        "hanzi": "她从事科研工作。",
+        "pinyin": "Tā cóngshì kēyán gōngzuò.",
+        "arti": "Dia bergerak di riset ilmiah."
+      },
+      "audio": "kata/79d1-7814"
+    },
+    {
+      "hanzi": "研发",
+      "pinyin": "yánfā",
+      "arti": "penelitian dan pengembangan",
+      "contoh": {
+        "hanzi": "公司在研发新产品。",
+        "pinyin": "Gōngsī zài yánfā xīn chǎnpǐn.",
+        "arti": "Perusahaan sedang mengembangkan produk baru."
+      }
+    },
+    {
+      "hanzi": "研制",
+      "pinyin": "yánzhì",
+      "arti": "meneliti dan membuat",
+      "contoh": {
+        "hanzi": "他们研制了一种新药。",
+        "pinyin": "Tāmen yánzhì le yì zhǒng xīn yào.",
+        "arti": "Mereka mengembangkan obat baru."
+      },
+      "audio": "kata/7814-5236"
+    },
+    {
+      "hanzi": "发明",
+      "pinyin": "fāmíng",
+      "arti": "menemukan (ciptaan baru); penemuan",
+      "contoh": {
+        "hanzi": "谁发明了电话？",
+        "pinyin": "Shéi fāmíng le diànhuà?",
+        "arti": "Siapa yang menemukan telepon?"
+      },
+      "audio": "kata/53d1-660e"
+    },
+    {
+      "hanzi": "高科技",
+      "pinyin": "gāokējì",
+      "arti": "teknologi tinggi",
+      "contoh": {
+        "hanzi": "这是一家高科技公司。",
+        "pinyin": "Zhè shì yì jiā gāokējì gōngsī.",
+        "arti": "Ini perusahaan teknologi tinggi."
+      }
+    },
+    {
+      "hanzi": "机器人",
+      "pinyin": "jīqìrén",
+      "arti": "robot",
+      "contoh": {
+        "hanzi": "机器人会打扫房间。",
+        "pinyin": "Jīqìrén huì dǎsǎo fángjiān.",
+        "arti": "Robot itu bisa membersihkan kamar."
+      }
+    },
+    {
+      "hanzi": "智能",
+      "pinyin": "zhìnéng",
+      "arti": "cerdas (teknologi)",
+      "contoh": {
+        "hanzi": "我买了一台智能电视。",
+        "pinyin": "Wǒ mǎi le yì tái zhìnéng diànshì.",
+        "arti": "Saya membeli televisi pintar."
+      },
+      "audio": "kata/667a-80fd"
+    },
+    {
+      "hanzi": "电动",
+      "pinyin": "diàndòng",
+      "arti": "bertenaga listrik",
+      "contoh": {
+        "hanzi": "他买了一把电动牙刷。",
+        "pinyin": "Tā mǎi le yì bǎ diàndòng yáshuā.",
+        "arti": "Dia membeli sikat gigi elektrik."
+      }
+    },
+    {
+      "hanzi": "物理",
+      "pinyin": "wùlǐ",
+      "arti": "fisika",
+      "contoh": {
+        "hanzi": "物理对我来说很难。",
+        "pinyin": "Wùlǐ duì wǒ lái shuō hěn nán.",
+        "arti": "Fisika sulit bagi saya."
+      },
+      "audio": "kata/7269-7406"
+    },
+    {
+      "hanzi": "化学",
+      "pinyin": "huàxué",
+      "arti": "kimia",
+      "contoh": {
+        "hanzi": "明天有化学考试。",
+        "pinyin": "Míngtiān yǒu huàxué kǎoshì.",
+        "arti": "Besok ada ujian kimia."
+      },
+      "audio": "kata/5316-5b66"
+    },
+    {
+      "hanzi": "生物",
+      "pinyin": "shēngwù",
+      "arti": "biologi; makhluk hidup",
+      "contoh": {
+        "hanzi": "海洋里有很多生物。",
+        "pinyin": "Hǎiyáng li yǒu hěn duō shēngwù.",
+        "arti": "Di samudra ada banyak makhluk hidup."
+      },
+      "audio": "kata/751f-7269"
+    },
+    {
+      "hanzi": "物质",
+      "pinyin": "wùzhì",
+      "arti": "materi; zat",
+      "contoh": {
+        "hanzi": "水是一种重要的物质。",
+        "pinyin": "Shuǐ shì yì zhǒng zhòngyào de wùzhì.",
+        "arti": "Air adalah zat yang penting."
+      },
+      "audio": "kata/7269-8d28"
+    },
+    {
+      "hanzi": "成分",
+      "pinyin": "chéngfèn",
+      "arti": "komponen; kandungan",
+      "contoh": {
+        "hanzi": "这种药的主要成分是什么？",
+        "pinyin": "Zhè zhǒng yào de zhǔyào chéngfèn shì shénme?",
+        "arti": "Apa kandungan utama obat ini?"
+      },
+      "audio": "kata/6210-5206"
+    },
+    {
+      "hanzi": "燃烧",
+      "pinyin": "ránshāo",
+      "arti": "terbakar; menyala",
+      "contoh": {
+        "hanzi": "木头容易燃烧。",
+        "pinyin": "Mùtou róngyì ránshāo.",
+        "arti": "Kayu mudah terbakar."
+      },
+      "audio": "kata/71c3-70e7"
+    },
+    {
+      "hanzi": "光线",
+      "pinyin": "guāngxiàn",
+      "arti": "cahaya; penerangan",
+      "contoh": {
+        "hanzi": "这里光线太暗。",
+        "pinyin": "Zhèlǐ guāngxiàn tài àn.",
+        "arti": "Di sini terlalu gelap."
+      },
+      "audio": "kata/5149-7ebf"
+    },
+    {
+      "hanzi": "数据",
+      "pinyin": "shùjù",
+      "arti": "data",
+      "contoh": {
+        "hanzi": "这些数据很重要。",
+        "pinyin": "Zhèxiē shùjù hěn zhòngyào.",
+        "arti": "Data ini penting."
+      },
+      "audio": "kata/6570-636e"
+    },
+    {
+      "hanzi": "计算",
+      "pinyin": "jìsuàn",
+      "arti": "menghitung; perhitungan",
+      "contoh": {
+        "hanzi": "请计算一下费用。",
+        "pinyin": "Qǐng jìsuàn yíxià fèiyong.",
+        "arti": "Tolong hitung biayanya."
+      },
+      "audio": "kata/8ba1-7b97"
+    },
+    {
+      "hanzi": "测",
+      "pinyin": "cè",
+      "arti": "mengukur; mengetes",
+      "contoh": {
+        "hanzi": "护士给我测体温。",
+        "pinyin": "Hùshi gěi wǒ cè tǐwēn.",
+        "arti": "Perawat mengukur suhu badan saya."
+      },
+      "audio": "suku/ce4"
+    },
+    {
+      "hanzi": "测试",
+      "pinyin": "cèshì",
+      "arti": "tes; menguji",
+      "contoh": {
+        "hanzi": "新软件正在测试。",
+        "pinyin": "Xīn ruǎnjiàn zhèngzài cèshì.",
+        "arti": "Perangkat lunak baru sedang diuji."
+      },
+      "audio": "kata/6d4b-8bd5"
+    },
+    {
+      "hanzi": "理论",
+      "pinyin": "lǐlùn",
+      "arti": "teori",
+      "contoh": {
+        "hanzi": "理论要跟实践结合。",
+        "pinyin": "Lǐlùn yào gēn shíjiàn jiéhé.",
+        "arti": "Teori harus dipadukan dengan praktik."
+      },
+      "audio": "kata/7406-8bba"
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "id": "administrasi",
+  "judul": "Urusan administrasi",
+  "ringkasan": "Tanda tangan, registrasi, prosedur, dan kedudukan.",
+  "tataBahasa": [
+    {
+      "judul": "Mengurus dan mengatur dengan 管",
+      "pola": "管 + benda / 不管 + pertanyaan",
+      "isi": "管 berarti “mengurus”. 不管 di awal kalimat berarti “tidak peduli”, biasanya diikuti 都.",
+      "contoh": [
+        {
+          "hanzi": "这件事谁管？",
+          "pinyin": "Zhè jiàn shì shéi guǎn?",
+          "arti": "Siapa yang mengurus hal ini?"
+        },
+        {
+          "hanzi": "不管多忙，他都锻炼。",
+          "pinyin": "Bùguǎn duō máng, tā dōu duànliàn.",
+          "arti": "Sesibuk apa pun, dia tetap berolahraga."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "手续",
+      "pinyin": "shǒuxù",
+      "arti": "prosedur; urusan surat",
+      "contoh": {
+        "hanzi": "出院手续已经办好了。",
+        "pinyin": "Chūyuàn shǒuxù yǐjīng bàn hǎo le.",
+        "arti": "Prosedur keluar rumah sakit sudah selesai."
+      },
+      "audio": "kata/624b-7eed"
+    },
+    {
+      "hanzi": "登记",
+      "pinyin": "dēngjì",
+      "arti": "mendaftarkan diri; mencatat",
+      "contoh": {
+        "hanzi": "请先在门口登记。",
+        "pinyin": "Qǐng xiān zài ménkǒu dēngjì.",
+        "arti": "Silakan mendaftar dulu di pintu masuk."
+      },
+      "audio": "kata/767b-8bb0"
+    },
+    {
+      "hanzi": "注册",
+      "pinyin": "zhùcè",
+      "arti": "registrasi",
+      "contoh": {
+        "hanzi": "新学生今天注册。",
+        "pinyin": "Xīn xuésheng jīntiān zhùcè.",
+        "arti": "Mahasiswa baru registrasi hari ini."
+      },
+      "audio": "kata/6ce8-518c"
+    },
+    {
+      "hanzi": "报到",
+      "pinyin": "bàodào",
+      "arti": "melapor kedatangan",
+      "contoh": {
+        "hanzi": "新员工周一报到。",
+        "pinyin": "Xīn yuángōng zhōu yī bàodào.",
+        "arti": "Pegawai baru melapor hari Senin."
+      },
+      "audio": "kata/62a5-5230"
+    },
+    {
+      "hanzi": "签",
+      "pinyin": "qiān",
+      "arti": "menandatangani (ringkas)",
+      "contoh": {
+        "hanzi": "请在这儿签一下。",
+        "pinyin": "Qǐng zài zhèr qiān yíxià.",
+        "arti": "Silakan tanda tangan di sini."
+      },
+      "audio": "suku/qian1"
+    },
+    {
+      "hanzi": "签名",
+      "pinyin": "qiānmíng",
+      "arti": "tanda tangan",
+      "contoh": {
+        "hanzi": "明星给球迷签名。",
+        "pinyin": "Míngxīng gěi qiúmí qiānmíng.",
+        "arti": "Bintang itu memberi tanda tangan kepada penggemar."
+      },
+      "audio": "kata/7b7e-540d"
+    },
+    {
+      "hanzi": "签字",
+      "pinyin": "qiānzì",
+      "arti": "membubuhkan tanda tangan",
+      "contoh": {
+        "hanzi": "经理还没签字。",
+        "pinyin": "Jīnglǐ hái méi qiānzì.",
+        "arti": "Manajer belum tanda tangan."
+      },
+      "audio": "kata/7b7e-5b57"
+    },
+    {
+      "hanzi": "填",
+      "pinyin": "tián",
+      "arti": "mengisi",
+      "contoh": {
+        "hanzi": "请把表填好。",
+        "pinyin": "Qǐng bǎ biǎo tián hǎo.",
+        "arti": "Isilah formulirnya."
+      },
+      "audio": "suku/tian2"
+    },
+    {
+      "hanzi": "提交",
+      "pinyin": "tíjiāo",
+      "arti": "menyerahkan (berkas)",
+      "contoh": {
+        "hanzi": "请在周五前提交申请。",
+        "pinyin": "Qǐng zài zhōu wǔ qián tíjiāo shēnqǐng.",
+        "arti": "Serahkan permohonan sebelum Jumat."
+      },
+      "audio": "kata/63d0-4ea4"
+    },
+    {
+      "hanzi": "证书",
+      "pinyin": "zhèngshū",
+      "arti": "sertifikat",
+      "contoh": {
+        "hanzi": "他拿到了汉语水平证书。",
+        "pinyin": "Tā ná dào le Hànyǔ shuǐpíng zhèngshū.",
+        "arti": "Dia mendapat sertifikat kemampuan bahasa Mandarin."
+      },
+      "audio": "kata/8bc1-4e66"
+    },
+    {
+      "hanzi": "资格",
+      "pinyin": "zīgé",
+      "arti": "kualifikasi; hak",
+      "contoh": {
+        "hanzi": "他没有参赛资格。",
+        "pinyin": "Tā méiyǒu cānsài zīgé.",
+        "arti": "Dia tidak punya hak ikut bertanding."
+      },
+      "audio": "kata/8d44-683c"
+    },
+    {
+      "hanzi": "身份",
+      "pinyin": "shēnfèn",
+      "arti": "identitas; status",
+      "contoh": {
+        "hanzi": "请证明您的身份。",
+        "pinyin": "Qǐng zhèngmíng nín de shēnfèn.",
+        "arti": "Mohon buktikan identitas Anda."
+      },
+      "audio": "kata/8eab-4efd"
+    },
+    {
+      "hanzi": "住址",
+      "pinyin": "zhùzhǐ",
+      "arti": "alamat tinggal",
+      "contoh": {
+        "hanzi": "请写下您的住址。",
+        "pinyin": "Qǐng xiě xià nín de zhùzhǐ.",
+        "arti": "Tuliskan alamat tinggal Anda."
+      }
+    },
+    {
+      "hanzi": "名片",
+      "pinyin": "míngpiàn",
+      "arti": "kartu nama",
+      "contoh": {
+        "hanzi": "这是我的名片。",
+        "pinyin": "Zhè shì wǒ de míngpiàn.",
+        "arti": "Ini kartu nama saya."
+      }
+    },
+    {
+      "hanzi": "名称",
+      "pinyin": "míngchēng",
+      "arti": "nama (benda, instansi)",
+      "contoh": {
+        "hanzi": "公司的名称是什么？",
+        "pinyin": "Gōngsī de míngchēng shì shénme?",
+        "arti": "Apa nama perusahaannya?"
+      },
+      "audio": "kata/540d-79f0"
+    },
+    {
+      "hanzi": "贵姓",
+      "pinyin": "guìxìng",
+      "arti": "nama marga Anda (sopan)",
+      "contoh": {
+        "hanzi": "请问您贵姓？",
+        "pinyin": "Qǐngwèn nín guìxìng?",
+        "arti": "Maaf, apa nama marga Anda?"
+      },
+      "audio": "kata/8d35-59d3"
+    },
+    {
+      "hanzi": "有限",
+      "pinyin": "yǒuxiàn",
+      "arti": "terbatas",
+      "contoh": {
+        "hanzi": "我们的时间有限。",
+        "pinyin": "Wǒmen de shíjiān yǒuxiàn.",
+        "arti": "Waktu kita terbatas."
+      },
+      "audio": "kata/6709-9650"
+    },
+    {
+      "hanzi": "无效",
+      "pinyin": "wúxiào",
+      "arti": "tidak berlaku",
+      "contoh": {
+        "hanzi": "这张票已经无效了。",
+        "pinyin": "Zhè zhāng piào yǐjīng wúxiào le.",
+        "arti": "Tiket ini sudah tidak berlaku."
+      },
+      "audio": "kata/65e0-6548"
+    },
+    {
+      "hanzi": "到期",
+      "pinyin": "dàoqī",
+      "arti": "jatuh tempo; habis masa berlaku",
+      "contoh": {
+        "hanzi": "我的签证下个月到期。",
+        "pinyin": "Wǒ de qiānzhèng xià gè yuè dàoqī.",
+        "arti": "Visa saya habis bulan depan."
+      },
+      "audio": "kata/5230-671f"
+    },
+    {
+      "hanzi": "领取",
+      "pinyin": "lǐngqǔ",
+      "arti": "mengambil (yang menjadi hak)",
+      "contoh": {
+        "hanzi": "请到二楼领取证书。",
+        "pinyin": "Qǐng dào èr lóu lǐngqǔ zhèngshū.",
+        "arti": "Silakan mengambil sertifikat di lantai dua."
+      }
+    },
+    {
+      "hanzi": "预约",
+      "pinyin": "yùyuē",
+      "arti": "membuat janji",
+      "contoh": {
+        "hanzi": "看牙要提前预约。",
+        "pinyin": "Kàn yá yào tíqián yùyuē.",
+        "arti": "Periksa gigi harus membuat janji dulu."
+      },
+      "audio": "kata/9884-7ea6"
+    },
+    {
+      "hanzi": "咨询",
+      "pinyin": "zīxún",
+      "arti": "berkonsultasi; menanyakan",
+      "contoh": {
+        "hanzi": "请打电话咨询。",
+        "pinyin": "Qǐng dǎ diànhuà zīxún.",
+        "arti": "Silakan bertanya lewat telepon."
+      },
+      "audio": "kata/54a8-8be2"
+    }
+  ]
+}

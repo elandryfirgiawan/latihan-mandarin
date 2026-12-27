@@ -1,0 +1,273 @@
+{
+  "id": "sosok",
+  "judul": "Sebutan untuk orang",
+  "ringkasan": "Nona, bos, rakyat, tetamu, dan orang tak dikenal.",
+  "tataBahasa": [
+    {
+      "judul": "Menjadi atau menganggap dengan 当 dāng dan dàng",
+      "pola": "当 dāng + profesi / 把 A 当 dàng B",
+      "isi": "当 dibaca dāng saat berarti “menjadi (profesi)”. Dibaca dàng, artinya “menganggap sebagai”.",
+      "contoh": [
+        {
+          "hanzi": "她想当医生。",
+          "pinyin": "Tā xiǎng dāng yīshēng.",
+          "arti": "Dia ingin menjadi dokter."
+        },
+        {
+          "hanzi": "我把他当好朋友。",
+          "pinyin": "Wǒ bǎ tā dàng hǎo péngyou.",
+          "arti": "Saya menganggapnya sahabat."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "小姐",
+      "pinyin": "xiǎojiě",
+      "arti": "nona",
+      "contoh": {
+        "hanzi": "小姐，您的包忘了！",
+        "pinyin": "Xiǎojiě, nín de bāo wàng le!",
+        "arti": "Nona, tas Anda ketinggalan!"
+      },
+      "audio": "kata/5c0f-59d0"
+    },
+    {
+      "hanzi": "大妈",
+      "pinyin": "dàmā",
+      "arti": "ibu setengah baya (sapaan)",
+      "contoh": {
+        "hanzi": "几位大妈在公园跳舞。",
+        "pinyin": "Jǐ wèi dàmā zài gōngyuán tiàowǔ.",
+        "arti": "Beberapa ibu menari di taman."
+      }
+    },
+    {
+      "hanzi": "大爷",
+      "pinyin": "dàye",
+      "arti": "bapak tua (sapaan)",
+      "contoh": {
+        "hanzi": "大爷，请您坐这儿。",
+        "pinyin": "Dàye, qǐng nín zuò zhèr.",
+        "arti": "Pak, silakan duduk di sini."
+      }
+    },
+    {
+      "hanzi": "男子",
+      "pinyin": "nánzǐ",
+      "arti": "laki-laki (berita)",
+      "contoh": {
+        "hanzi": "一名男子受了伤。",
+        "pinyin": "Yì míng nánzǐ shòu le shāng.",
+        "arti": "Seorang laki-laki terluka."
+      },
+      "audio": "kata/7537-5b50"
+    },
+    {
+      "hanzi": "女子",
+      "pinyin": "nǚzǐ",
+      "arti": "perempuan (berita)",
+      "contoh": {
+        "hanzi": "她参加了女子一百米比赛。",
+        "pinyin": "Tā cānjiā le nǚzǐ yì bǎi mǐ bǐsài.",
+        "arti": "Dia mengikuti lomba seratus meter putri."
+      },
+      "audio": "kata/5973-5b50"
+    },
+    {
+      "hanzi": "妇女",
+      "pinyin": "fùnǚ",
+      "arti": "kaum perempuan",
+      "contoh": {
+        "hanzi": "三月八日是妇女节。",
+        "pinyin": "Sān yuè bā rì shì Fùnǚ Jié.",
+        "arti": "Tanggal 8 Maret adalah Hari Perempuan."
+      },
+      "audio": "kata/5987-5973"
+    },
+    {
+      "hanzi": "成人",
+      "pinyin": "chéngrén",
+      "arti": "orang dewasa (resmi)",
+      "contoh": {
+        "hanzi": "成人票五十元。",
+        "pinyin": "Chéngrén piào wǔshí yuán.",
+        "arti": "Tiket dewasa lima puluh yuan."
+      },
+      "audio": "kata/6210-4eba"
+    },
+    {
+      "hanzi": "成年",
+      "pinyin": "chéngnián",
+      "arti": "mencapai usia dewasa",
+      "contoh": {
+        "hanzi": "他还没成年，不能开车。",
+        "pinyin": "Tā hái méi chéngnián, bù néng kāichē.",
+        "arti": "Dia belum dewasa, tidak boleh menyetir."
+      }
+    },
+    {
+      "hanzi": "老百姓",
+      "pinyin": "lǎobǎixìng",
+      "arti": "rakyat biasa",
+      "contoh": {
+        "hanzi": "老百姓的生活越来越好。",
+        "pinyin": "Lǎobǎixìng de shēnghuó yuè lái yuè hǎo.",
+        "arti": "Kehidupan rakyat makin baik."
+      },
+      "audio": "kata/8001-767e-59d3"
+    },
+    {
+      "hanzi": "人民",
+      "pinyin": "rénmín",
+      "arti": "rakyat",
+      "contoh": {
+        "hanzi": "人民的力量很大。",
+        "pinyin": "Rénmín de lìliàng hěn dà.",
+        "arti": "Kekuatan rakyat besar."
+      },
+      "audio": "kata/4eba-6c11"
+    },
+    {
+      "hanzi": "居民",
+      "pinyin": "jūmín",
+      "arti": "penduduk; warga",
+      "contoh": {
+        "hanzi": "这里的居民都很友好。",
+        "pinyin": "Zhèlǐ de jūmín dōu hěn yǒuhǎo.",
+        "arti": "Warga di sini ramah."
+      },
+      "audio": "kata/5c45-6c11"
+    },
+    {
+      "hanzi": "市民",
+      "pinyin": "shìmín",
+      "arti": "warga kota",
+      "contoh": {
+        "hanzi": "市民可以免费参观。",
+        "pinyin": "Shìmín kěyǐ miǎnfèi cānguān.",
+        "arti": "Warga kota bisa berkunjung gratis."
+      },
+      "audio": "kata/5e02-6c11"
+    },
+    {
+      "hanzi": "路人",
+      "pinyin": "lùrén",
+      "arti": "orang yang lewat",
+      "contoh": {
+        "hanzi": "他向路人问路。",
+        "pinyin": "Tā xiàng lùrén wèn lù.",
+        "arti": "Dia bertanya jalan kepada orang yang lewat."
+      }
+    },
+    {
+      "hanzi": "行人",
+      "pinyin": "xíngrén",
+      "arti": "pejalan kaki",
+      "contoh": {
+        "hanzi": "开车要注意行人。",
+        "pinyin": "Kāichē yào zhùyì xíngrén.",
+        "arti": "Mengemudi harus memperhatikan pejalan kaki."
+      },
+      "audio": "kata/884c-4eba"
+    },
+    {
+      "hanzi": "人群",
+      "pinyin": "rénqún",
+      "arti": "kerumunan orang",
+      "contoh": {
+        "hanzi": "人群中有人喊我。",
+        "pinyin": "Rénqún zhōng yǒu rén hǎn wǒ.",
+        "arti": "Ada yang memanggil saya dari kerumunan."
+      },
+      "audio": "kata/4eba-7fa4"
+    },
+    {
+      "hanzi": "主人",
+      "pinyin": "zhǔrén",
+      "arti": "tuan rumah; pemilik",
+      "contoh": {
+        "hanzi": "主人热情地招呼客人。",
+        "pinyin": "Zhǔrén rèqíng de zhāohu kèrén.",
+        "arti": "Tuan rumah menyambut tamu dengan hangat."
+      },
+      "audio": "kata/4e3b-4eba"
+    },
+    {
+      "hanzi": "嘉宾",
+      "pinyin": "jiābīn",
+      "arti": "tamu kehormatan",
+      "contoh": {
+        "hanzi": "今天的嘉宾是一位作家。",
+        "pinyin": "Jīntiān de jiābīn shì yí wèi zuòjiā.",
+        "arti": "Tamu kehormatan hari ini seorang penulis."
+      }
+    },
+    {
+      "hanzi": "熟人",
+      "pinyin": "shúrén",
+      "arti": "kenalan",
+      "contoh": {
+        "hanzi": "我在车上遇到一个熟人。",
+        "pinyin": "Wǒ zài chē shang yùdào yí gè shúrén.",
+        "arti": "Saya bertemu seorang kenalan di bus."
+      }
+    },
+    {
+      "hanzi": "他人",
+      "pinyin": "tārén",
+      "arti": "orang lain (resmi)",
+      "contoh": {
+        "hanzi": "请不要影响他人。",
+        "pinyin": "Qǐng búyào yǐngxiǎng tārén.",
+        "arti": "Mohon tidak mengganggu orang lain."
+      },
+      "audio": "kata/4ed6-4eba"
+    },
+    {
+      "hanzi": "本人",
+      "pinyin": "běnrén",
+      "arti": "diri sendiri; yang bersangkutan",
+      "contoh": {
+        "hanzi": "必须本人来办理。",
+        "pinyin": "Bìxū běnrén lái bànlǐ.",
+        "arti": "Yang bersangkutan harus datang sendiri."
+      },
+      "audio": "kata/672c-4eba"
+    },
+    {
+      "hanzi": "个人",
+      "pinyin": "gèrén",
+      "arti": "pribadi; perorangan",
+      "contoh": {
+        "hanzi": "这是我个人的看法。",
+        "pinyin": "Zhè shì wǒ gèrén de kànfǎ.",
+        "arti": "Ini pandangan pribadi saya."
+      },
+      "audio": "kata/4e2a-4eba"
+    },
+    {
+      "hanzi": "伙伴",
+      "pinyin": "huǒbàn",
+      "arti": "rekan; mitra",
+      "contoh": {
+        "hanzi": "他是我学习的好伙伴。",
+        "pinyin": "Tā shì wǒ xuéxí de hǎo huǒbàn.",
+        "arti": "Dia rekan belajar yang baik."
+      },
+      "audio": "kata/4f19-4f34"
+    },
+    {
+      "hanzi": "敌人",
+      "pinyin": "dírén",
+      "arti": "musuh",
+      "contoh": {
+        "hanzi": "时间不是我们的敌人。",
+        "pinyin": "Shíjiān bú shì wǒmen de dírén.",
+        "arti": "Waktu bukan musuh kita."
+      },
+      "audio": "kata/654c-4eba"
+    }
+  ]
+}

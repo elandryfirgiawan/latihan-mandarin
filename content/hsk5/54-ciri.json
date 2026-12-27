@@ -1,0 +1,285 @@
+{
+  "id": "ciri",
+  "judul": "Ciri dan keistimewaan",
+  "ringkasan": "Khusus, unik, modern, sempurna, dan luar biasa.",
+  "tataBahasa": [
+    {
+      "judul": "Kami dan yang ini dengan 本",
+      "pola": "本 + benda (resmi)",
+      "isi": "本 yang dikenal sebagai kata penggolong buku juga berarti “kami, yang ini” dalam bahasa resmi.",
+      "contoh": [
+        {
+          "hanzi": "本店今天休息。",
+          "pinyin": "Běn diàn jīntiān xiūxi.",
+          "arti": "Toko kami tutup hari ini."
+        },
+        {
+          "hanzi": "本次考试一共两个小时。",
+          "pinyin": "Běn cì kǎoshì yígòng liǎng gè xiǎoshí.",
+          "arti": "Ujian kali ini berlangsung dua jam."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "特色",
+      "pinyin": "tèsè",
+      "arti": "kekhasan",
+      "contoh": {
+        "hanzi": "这家饭馆很有特色。",
+        "pinyin": "Zhè jiā fànguǎn hěn yǒu tèsè.",
+        "arti": "Rumah makan ini punya kekhasan."
+      },
+      "audio": "kata/7279-8272"
+    },
+    {
+      "hanzi": "特征",
+      "pinyin": "tèzhēng",
+      "arti": "ciri pembeda",
+      "contoh": {
+        "hanzi": "这种花有什么特征？",
+        "pinyin": "Zhè zhǒng huā yǒu shénme tèzhēng?",
+        "arti": "Apa ciri bunga ini?"
+      },
+      "audio": "kata/7279-5f81"
+    },
+    {
+      "hanzi": "特殊",
+      "pinyin": "tèshū",
+      "arti": "khusus; luar biasa",
+      "contoh": {
+        "hanzi": "这是特殊情况。",
+        "pinyin": "Zhè shì tèshū qíngkuàng.",
+        "arti": "Ini keadaan khusus."
+      },
+      "audio": "kata/7279-6b8a"
+    },
+    {
+      "hanzi": "特有",
+      "pinyin": "tèyǒu",
+      "arti": "hanya ada di",
+      "contoh": {
+        "hanzi": "这是中国特有的动物。",
+        "pinyin": "Zhè shì Zhōngguó tèyǒu de dòngwù.",
+        "arti": "Ini hewan yang hanya ada di Tiongkok."
+      }
+    },
+    {
+      "hanzi": "独特",
+      "pinyin": "dútè",
+      "arti": "unik",
+      "contoh": {
+        "hanzi": "她的声音很独特。",
+        "pinyin": "Tā de shēngyīn hěn dútè.",
+        "arti": "Suaranya unik."
+      },
+      "audio": "kata/72ec-7279"
+    },
+    {
+      "hanzi": "新型",
+      "pinyin": "xīnxíng",
+      "arti": "jenis baru",
+      "contoh": {
+        "hanzi": "这是一种新型材料。",
+        "pinyin": "Zhè shì yì zhǒng xīnxíng cáiliào.",
+        "arti": "Ini bahan jenis baru."
+      },
+      "audio": "kata/65b0-578b"
+    },
+    {
+      "hanzi": "先进",
+      "pinyin": "xiānjìn",
+      "arti": "maju; mutakhir",
+      "contoh": {
+        "hanzi": "医院的设备很先进。",
+        "pinyin": "Yīyuàn de shèbèi hěn xiānjìn.",
+        "arti": "Peralatan rumah sakit ini mutakhir."
+      },
+      "audio": "kata/5148-8fdb"
+    },
+    {
+      "hanzi": "全新",
+      "pinyin": "quánxīn",
+      "arti": "serba baru",
+      "contoh": {
+        "hanzi": "我们开始了全新的生活。",
+        "pinyin": "Wǒmen kāishǐ le quánxīn de shēnghuó.",
+        "arti": "Kami memulai hidup yang serba baru."
+      }
+    },
+    {
+      "hanzi": "超级",
+      "pinyin": "chāojí",
+      "arti": "super",
+      "contoh": {
+        "hanzi": "他是超级明星。",
+        "pinyin": "Tā shì chāojí míngxīng.",
+        "arti": "Dia superbintang."
+      },
+      "audio": "kata/8d85-7ea7"
+    },
+    {
+      "hanzi": "超",
+      "pinyin": "chāo",
+      "arti": "melampaui; super (ringkas)",
+      "contoh": {
+        "hanzi": "这个蛋糕超好吃！",
+        "pinyin": "Zhège dàngāo chāo hǎochī!",
+        "arti": "Kue ini enak sekali!"
+      },
+      "audio": "suku/chao1"
+    },
+    {
+      "hanzi": "出色",
+      "pinyin": "chūsè",
+      "arti": "menonjol; gemilang",
+      "contoh": {
+        "hanzi": "他的工作很出色。",
+        "pinyin": "Tā de gōngzuò hěn chūsè.",
+        "arti": "Pekerjaannya gemilang."
+      },
+      "audio": "kata/51fa-8272"
+    },
+    {
+      "hanzi": "突出",
+      "pinyin": "tūchū",
+      "arti": "mencolok; menonjol",
+      "contoh": {
+        "hanzi": "她的成绩很突出。",
+        "pinyin": "Tā de chéngjì hěn tūchū.",
+        "arti": "Nilainya menonjol."
+      },
+      "audio": "kata/7a81-51fa"
+    },
+    {
+      "hanzi": "完美",
+      "pinyin": "wánměi",
+      "arti": "sempurna",
+      "contoh": {
+        "hanzi": "没有人是完美的。",
+        "pinyin": "Méiyǒu rén shì wánměi de.",
+        "arti": "Tidak ada orang yang sempurna."
+      }
+    },
+    {
+      "hanzi": "完整",
+      "pinyin": "wánzhěng",
+      "arti": "utuh; lengkap",
+      "contoh": {
+        "hanzi": "请说完整的句子。",
+        "pinyin": "Qǐng shuō wánzhěng de jùzi.",
+        "arti": "Ucapkan kalimat yang lengkap."
+      },
+      "audio": "kata/5b8c-6574"
+    },
+    {
+      "hanzi": "良好",
+      "pinyin": "liánghǎo",
+      "arti": "baik (resmi)",
+      "contoh": {
+        "hanzi": "他有良好的习惯。",
+        "pinyin": "Tā yǒu liánghǎo de xíguàn.",
+        "arti": "Dia punya kebiasaan baik."
+      },
+      "audio": "kata/826f-597d"
+    },
+    {
+      "hanzi": "优良",
+      "pinyin": "yōuliáng",
+      "arti": "bagus; unggul (mutu)",
+      "contoh": {
+        "hanzi": "这个品种很优良。",
+        "pinyin": "Zhège pǐnzhǒng hěn yōuliáng.",
+        "arti": "Varietas ini unggul."
+      },
+      "audio": "kata/4f18-826f"
+    },
+    {
+      "hanzi": "不良",
+      "pinyin": "bùliáng",
+      "arti": "tidak baik",
+      "contoh": {
+        "hanzi": "要改掉不良习惯。",
+        "pinyin": "Yào gǎi diào bùliáng xíguàn.",
+        "arti": "Kebiasaan buruk harus dihilangkan."
+      },
+      "audio": "kata/4e0d-826f"
+    },
+    {
+      "hanzi": "最佳",
+      "pinyin": "zuìjiā",
+      "arti": "terbaik",
+      "contoh": {
+        "hanzi": "他是最佳选手。",
+        "pinyin": "Tā shì zuìjiā xuǎnshǒu.",
+        "arti": "Dia peserta terbaik."
+      }
+    },
+    {
+      "hanzi": "伟大",
+      "pinyin": "wěidà",
+      "arti": "agung; besar",
+      "contoh": {
+        "hanzi": "母亲的爱最伟大。",
+        "pinyin": "Mǔqīn de ài zuì wěidà.",
+        "arti": "Cinta ibu paling agung."
+      },
+      "audio": "kata/4f1f-5927"
+    },
+    {
+      "hanzi": "神秘",
+      "pinyin": "shénmì",
+      "arti": "misterius",
+      "contoh": {
+        "hanzi": "这个地方很神秘。",
+        "pinyin": "Zhège dìfang hěn shénmì.",
+        "arti": "Tempat ini misterius."
+      },
+      "audio": "kata/795e-79d8"
+    },
+    {
+      "hanzi": "珍贵",
+      "pinyin": "zhēnguì",
+      "arti": "sangat berharga",
+      "contoh": {
+        "hanzi": "这是珍贵的礼物。",
+        "pinyin": "Zhè shì zhēnguì de lǐwù.",
+        "arti": "Ini hadiah yang sangat berharga."
+      },
+      "audio": "kata/73cd-8d35"
+    },
+    {
+      "hanzi": "宝贵",
+      "pinyin": "bǎoguì",
+      "arti": "berharga (waktu, pengalaman)",
+      "contoh": {
+        "hanzi": "时间比钱更宝贵。",
+        "pinyin": "Shíjiān bǐ qián gèng bǎoguì.",
+        "arti": "Waktu lebih berharga daripada uang."
+      },
+      "audio": "kata/5b9d-8d35"
+    },
+    {
+      "hanzi": "宝",
+      "pinyin": "bǎo",
+      "arti": "harta; pusaka",
+      "contoh": {
+        "hanzi": "健康是最大的宝。",
+        "pinyin": "Jiànkāng shì zuì dà de bǎo.",
+        "arti": "Kesehatan adalah harta terbesar."
+      },
+      "audio": "suku/bao3"
+    },
+    {
+      "hanzi": "丰富多彩",
+      "pinyin": "fēngfù-duōcǎi",
+      "arti": "beraneka ragam dan berwarna",
+      "contoh": {
+        "hanzi": "大学生活丰富多彩。",
+        "pinyin": "Dàxué shēnghuó fēngfù-duōcǎi.",
+        "arti": "Kehidupan kampus beraneka ragam."
+      }
+    }
+  ]
+}

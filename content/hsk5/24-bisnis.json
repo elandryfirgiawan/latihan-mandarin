@@ -1,0 +1,263 @@
+{
+  "id": "bisnis",
+  "judul": "Bisnis dan perusahaan",
+  "ringkasan": "Laba, modal, pelanggan, kontrak, dan kerja sama.",
+  "tataBahasa": [
+    {
+      "judul": "Hemat dan ekonomi dengan 经济",
+      "pola": "经济 (benda atau sifat)",
+      "isi": "经济 berarti “ekonomi”. Sebagai kata sifat, artinya “hemat, tidak boros”.",
+      "contoh": [
+        {
+          "hanzi": "坐地铁又快又经济。",
+          "pinyin": "Zuò dìtiě yòu kuài yòu jīngjì.",
+          "arti": "Naik MRT cepat dan hemat."
+        },
+        {
+          "hanzi": "今年的经济很好。",
+          "pinyin": "Jīnnián de jīngjì hěn hǎo.",
+          "arti": "Ekonomi tahun ini baik."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "企业",
+      "pinyin": "qǐyè",
+      "arti": "badan usaha",
+      "contoh": {
+        "hanzi": "这是一家国际企业。",
+        "pinyin": "Zhè shì yì jiā guójì qǐyè.",
+        "arti": "Ini perusahaan internasional."
+      },
+      "audio": "kata/4f01-4e1a"
+    },
+    {
+      "hanzi": "商业",
+      "pinyin": "shāngyè",
+      "arti": "perniagaan",
+      "contoh": {
+        "hanzi": "这里是城市的商业中心。",
+        "pinyin": "Zhèlǐ shì chéngshì de shāngyè zhōngxīn.",
+        "arti": "Ini pusat perniagaan kota."
+      },
+      "audio": "kata/5546-4e1a"
+    },
+    {
+      "hanzi": "商务",
+      "pinyin": "shāngwù",
+      "arti": "urusan bisnis",
+      "contoh": {
+        "hanzi": "他常常参加商务活动。",
+        "pinyin": "Tā chángcháng cānjiā shāngwù huódòng.",
+        "arti": "Dia sering mengikuti kegiatan bisnis."
+      }
+    },
+    {
+      "hanzi": "商人",
+      "pinyin": "shāngrén",
+      "arti": "pedagang; pebisnis",
+      "contoh": {
+        "hanzi": "他父亲是商人。",
+        "pinyin": "Tā fùqīn shì shāngrén.",
+        "arti": "Ayahnya pedagang."
+      },
+      "audio": "kata/5546-4eba"
+    },
+    {
+      "hanzi": "商家",
+      "pinyin": "shāngjiā",
+      "arti": "pihak penjual",
+      "contoh": {
+        "hanzi": "商家同意退钱。",
+        "pinyin": "Shāngjiā tóngyì tuì qián.",
+        "arti": "Penjual setuju mengembalikan uang."
+      }
+    },
+    {
+      "hanzi": "电商",
+      "pinyin": "diànshāng",
+      "arti": "perdagangan elektronik",
+      "contoh": {
+        "hanzi": "电商发展得很快。",
+        "pinyin": "Diànshāng fāzhǎn de hěn kuài.",
+        "arti": "Perdagangan elektronik berkembang cepat."
+      }
+    },
+    {
+      "hanzi": "创业",
+      "pinyin": "chuàngyè",
+      "arti": "merintis usaha",
+      "contoh": {
+        "hanzi": "他毕业后开始创业。",
+        "pinyin": "Tā bìyè hòu kāishǐ chuàngyè.",
+        "arti": "Setelah lulus dia mulai merintis usaha."
+      },
+      "audio": "kata/521b-4e1a"
+    },
+    {
+      "hanzi": "经营",
+      "pinyin": "jīngyíng",
+      "arti": "menjalankan usaha",
+      "contoh": {
+        "hanzi": "他们经营一家小饭馆。",
+        "pinyin": "Tāmen jīngyíng yì jiā xiǎo fànguǎn.",
+        "arti": "Mereka menjalankan rumah makan kecil."
+      },
+      "audio": "kata/7ecf-8425"
+    },
+    {
+      "hanzi": "开业",
+      "pinyin": "kāiyè",
+      "arti": "mulai buka usaha",
+      "contoh": {
+        "hanzi": "新店明天开业。",
+        "pinyin": "Xīn diàn míngtiān kāiyè.",
+        "arti": "Toko barunya dibuka besok."
+      }
+    },
+    {
+      "hanzi": "营业",
+      "pinyin": "yíngyè",
+      "arti": "buka melayani",
+      "contoh": {
+        "hanzi": "超市营业到晚上十点。",
+        "pinyin": "Chāoshì yíngyè dào wǎnshang shí diǎn.",
+        "arti": "Supermarket buka sampai pukul sepuluh malam."
+      },
+      "audio": "kata/8425-4e1a"
+    },
+    {
+      "hanzi": "买卖",
+      "pinyin": "mǎimai",
+      "arti": "jual beli",
+      "contoh": {
+        "hanzi": "他做水果买卖。",
+        "pinyin": "Tā zuò shuǐguǒ mǎimai.",
+        "arti": "Dia berjual beli buah."
+      },
+      "audio": "kata/4e70-5356"
+    },
+    {
+      "hanzi": "交易",
+      "pinyin": "jiāoyì",
+      "arti": "transaksi",
+      "contoh": {
+        "hanzi": "这次交易很顺利。",
+        "pinyin": "Zhè cì jiāoyì hěn shùnlì.",
+        "arti": "Transaksi ini lancar."
+      },
+      "audio": "kata/4ea4-6613"
+    },
+    {
+      "hanzi": "客户",
+      "pinyin": "kèhù",
+      "arti": "klien",
+      "contoh": {
+        "hanzi": "我下午要见客户。",
+        "pinyin": "Wǒ xiàwǔ yào jiàn kèhù.",
+        "arti": "Siang nanti saya bertemu klien."
+      }
+    },
+    {
+      "hanzi": "合同",
+      "pinyin": "hétóng",
+      "arti": "kontrak",
+      "contoh": {
+        "hanzi": "双方签了合同。",
+        "pinyin": "Shuāngfāng qiān le hétóng.",
+        "arti": "Kedua pihak menandatangani kontrak."
+      },
+      "audio": "kata/5408-540c"
+    },
+    {
+      "hanzi": "协议",
+      "pinyin": "xiéyì",
+      "arti": "perjanjian; kesepakatan",
+      "contoh": {
+        "hanzi": "他们达成了协议。",
+        "pinyin": "Tāmen dáchéng le xiéyì.",
+        "arti": "Mereka mencapai kesepakatan."
+      },
+      "audio": "kata/534f-8bae"
+    },
+    {
+      "hanzi": "签订",
+      "pinyin": "qiāndìng",
+      "arti": "menandatangani (perjanjian)",
+      "contoh": {
+        "hanzi": "两家公司签订了协议。",
+        "pinyin": "Liǎng jiā gōngsī qiāndìng le xiéyì.",
+        "arti": "Kedua perusahaan menandatangani perjanjian."
+      },
+      "audio": "kata/7b7e-8ba2"
+    },
+    {
+      "hanzi": "合作",
+      "pinyin": "hézuò",
+      "arti": "bekerja sama",
+      "contoh": {
+        "hanzi": "希望我们合作愉快！",
+        "pinyin": "Xīwàng wǒmen hézuò yúkuài!",
+        "arti": "Semoga kerja sama kita menyenangkan!"
+      },
+      "audio": "kata/5408-4f5c"
+    },
+    {
+      "hanzi": "联合",
+      "pinyin": "liánhé",
+      "arti": "bersama-sama; bergabung",
+      "contoh": {
+        "hanzi": "两所学校联合举办了比赛。",
+        "pinyin": "Liǎng suǒ xuéxiào liánhé jǔbàn le bǐsài.",
+        "arti": "Dua sekolah bersama-sama mengadakan lomba."
+      },
+      "audio": "kata/8054-5408"
+    },
+    {
+      "hanzi": "成本",
+      "pinyin": "chéngběn",
+      "arti": "biaya produksi",
+      "contoh": {
+        "hanzi": "我们要降低成本。",
+        "pinyin": "Wǒmen yào jiàngdī chéngběn.",
+        "arti": "Kita harus menurunkan biaya produksi."
+      },
+      "audio": "kata/6210-672c"
+    },
+    {
+      "hanzi": "利润",
+      "pinyin": "lìrùn",
+      "arti": "laba",
+      "contoh": {
+        "hanzi": "今年的利润增加了。",
+        "pinyin": "Jīnnián de lìrùn zēngjiā le.",
+        "arti": "Laba tahun ini bertambah."
+      },
+      "audio": "kata/5229-6da6"
+    },
+    {
+      "hanzi": "利益",
+      "pinyin": "lìyì",
+      "arti": "kepentingan; keuntungan",
+      "contoh": {
+        "hanzi": "不能只考虑个人利益。",
+        "pinyin": "Bù néng zhǐ kǎolǜ gèrén lìyì.",
+        "arti": "Tidak boleh hanya memikirkan kepentingan pribadi."
+      },
+      "audio": "kata/5229-76ca"
+    },
+    {
+      "hanzi": "风险",
+      "pinyin": "fēngxiǎn",
+      "arti": "risiko",
+      "contoh": {
+        "hanzi": "创业有很大的风险。",
+        "pinyin": "Chuàngyè yǒu hěn dà de fēngxiǎn.",
+        "arti": "Merintis usaha berisiko besar."
+      },
+      "audio": "kata/98ce-9669"
+    }
+  ]
+}

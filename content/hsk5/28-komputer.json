@@ -1,0 +1,271 @@
+{
+  "id": "komputer",
+  "judul": "Komputer dan perangkat",
+  "ringkasan": "Papan ketik, layar, baterai, unduh, dan salin.",
+  "tataBahasa": [
+    {
+      "judul": "Mengulang dari awal dengan 重 chóng",
+      "pola": "重 chóng + kata kerja",
+      "isi": "重 dibaca zhòng saat berarti “berat”. Dibaca chóng, artinya “ulang, sekali lagi”.",
+      "contoh": [
+        {
+          "hanzi": "电脑坏了，我要重写。",
+          "pinyin": "Diànnǎo huài le, wǒ yào chóng xiě.",
+          "arti": "Komputernya rusak, saya harus menulis ulang."
+        },
+        {
+          "hanzi": "请重做一遍。",
+          "pinyin": "Qǐng chóng zuò yí biàn.",
+          "arti": "Tolong kerjakan sekali lagi."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "键盘",
+      "pinyin": "jiànpán",
+      "arti": "papan ketik",
+      "contoh": {
+        "hanzi": "我的键盘有点儿脏。",
+        "pinyin": "Wǒ de jiànpán yǒudiǎnr zāng.",
+        "arti": "Papan ketik saya agak kotor."
+      },
+      "audio": "kata/952e-76d8"
+    },
+    {
+      "hanzi": "鼠标",
+      "pinyin": "shǔbiāo",
+      "arti": "tetikus; mouse",
+      "contoh": {
+        "hanzi": "鼠标没电了。",
+        "pinyin": "Shǔbiāo méi diàn le.",
+        "arti": "Baterai tetikusnya habis."
+      }
+    },
+    {
+      "hanzi": "屏幕",
+      "pinyin": "píngmù",
+      "arti": "layar",
+      "contoh": {
+        "hanzi": "手机屏幕碎了。",
+        "pinyin": "Shǒujī píngmù suì le.",
+        "arti": "Layar ponselnya pecah."
+      }
+    },
+    {
+      "hanzi": "计算机",
+      "pinyin": "jìsuànjī",
+      "arti": "komputer (istilah resmi)",
+      "contoh": {
+        "hanzi": "他学的是计算机专业。",
+        "pinyin": "Tā xué de shì jìsuànjī zhuānyè.",
+        "arti": "Dia mengambil jurusan komputer."
+      },
+      "audio": "kata/8ba1-7b97-673a"
+    },
+    {
+      "hanzi": "软件",
+      "pinyin": "ruǎnjiàn",
+      "arti": "perangkat lunak",
+      "contoh": {
+        "hanzi": "这个软件很好用。",
+        "pinyin": "Zhège ruǎnjiàn hěn hǎoyòng.",
+        "arti": "Perangkat lunak ini mudah dipakai."
+      },
+      "audio": "kata/8f6f-4ef6"
+    },
+    {
+      "hanzi": "硬件",
+      "pinyin": "yìngjiàn",
+      "arti": "perangkat keras",
+      "contoh": {
+        "hanzi": "电脑的硬件没有问题。",
+        "pinyin": "Diànnǎo de yìngjiàn méiyǒu wèntí.",
+        "arti": "Perangkat keras komputernya tidak bermasalah."
+      },
+      "audio": "kata/786c-4ef6"
+    },
+    {
+      "hanzi": "系统",
+      "pinyin": "xìtǒng",
+      "arti": "sistem",
+      "contoh": {
+        "hanzi": "系统正在更新。",
+        "pinyin": "Xìtǒng zhèngzài gēngxīn.",
+        "arti": "Sistem sedang diperbarui."
+      },
+      "audio": "kata/7cfb-7edf"
+    },
+    {
+      "hanzi": "程序",
+      "pinyin": "chéngxù",
+      "arti": "program; prosedur",
+      "contoh": {
+        "hanzi": "他会写电脑程序。",
+        "pinyin": "Tā huì xiě diànnǎo chéngxù.",
+        "arti": "Dia bisa menulis program komputer."
+      },
+      "audio": "kata/7a0b-5e8f"
+    },
+    {
+      "hanzi": "安装",
+      "pinyin": "ānzhuāng",
+      "arti": "memasang; menginstal",
+      "contoh": {
+        "hanzi": "请先安装这个软件。",
+        "pinyin": "Qǐng xiān ānzhuāng zhège ruǎnjiàn.",
+        "arti": "Instal dulu perangkat lunak ini."
+      },
+      "audio": "kata/5b89-88c5"
+    },
+    {
+      "hanzi": "下载",
+      "pinyin": "xiàzài",
+      "arti": "mengunduh",
+      "contoh": {
+        "hanzi": "我下载了几首歌。",
+        "pinyin": "Wǒ xiàzài le jǐ shǒu gē.",
+        "arti": "Saya mengunduh beberapa lagu."
+      }
+    },
+    {
+      "hanzi": "上传",
+      "pinyin": "shàngchuán",
+      "arti": "mengunggah",
+      "contoh": {
+        "hanzi": "照片已经上传了。",
+        "pinyin": "Zhàopiàn yǐjīng shàngchuán le.",
+        "arti": "Fotonya sudah diunggah."
+      }
+    },
+    {
+      "hanzi": "登录",
+      "pinyin": "dēnglù",
+      "arti": "masuk (akun)",
+      "contoh": {
+        "hanzi": "我登录不了我的账号。",
+        "pinyin": "Wǒ dēnglù bu liǎo wǒ de zhànghào.",
+        "arti": "Saya tidak bisa masuk ke akun saya."
+      }
+    },
+    {
+      "hanzi": "输入",
+      "pinyin": "shūrù",
+      "arti": "memasukkan (data)",
+      "contoh": {
+        "hanzi": "请输入密码。",
+        "pinyin": "Qǐng shūrù mìmǎ.",
+        "arti": "Masukkan kata sandi."
+      },
+      "audio": "kata/8f93-5165"
+    },
+    {
+      "hanzi": "复制",
+      "pinyin": "fùzhì",
+      "arti": "menyalin",
+      "contoh": {
+        "hanzi": "请复制这段文字。",
+        "pinyin": "Qǐng fùzhì zhè duàn wénzì.",
+        "arti": "Salinlah teks ini."
+      },
+      "audio": "kata/590d-5236"
+    },
+    {
+      "hanzi": "保存",
+      "pinyin": "bǎocún",
+      "arti": "menyimpan (data)",
+      "contoh": {
+        "hanzi": "别忘了保存文件。",
+        "pinyin": "Bié wàng le bǎocún wénjiàn.",
+        "arti": "Jangan lupa menyimpan dokumen."
+      },
+      "audio": "kata/4fdd-5b58"
+    },
+    {
+      "hanzi": "删",
+      "pinyin": "shān",
+      "arti": "menghapus (ringkas)",
+      "contoh": {
+        "hanzi": "这句话可以删。",
+        "pinyin": "Zhè jù huà kěyǐ shān.",
+        "arti": "Kalimat ini bisa dihapus."
+      },
+      "audio": "suku/shan1"
+    },
+    {
+      "hanzi": "删除",
+      "pinyin": "shānchú",
+      "arti": "menghapus (data)",
+      "contoh": {
+        "hanzi": "我不小心删除了照片。",
+        "pinyin": "Wǒ bù xiǎoxīn shānchú le zhàopiàn.",
+        "arti": "Saya tidak sengaja menghapus fotonya."
+      }
+    },
+    {
+      "hanzi": "设置",
+      "pinyin": "shèzhì",
+      "arti": "pengaturan; mengatur",
+      "contoh": {
+        "hanzi": "你可以在设置里改语言。",
+        "pinyin": "Nǐ kěyǐ zài shèzhì li gǎi yǔyán.",
+        "arti": "Kamu bisa mengubah bahasa di pengaturan."
+      },
+      "audio": "kata/8bbe-7f6e"
+    },
+    {
+      "hanzi": "键",
+      "pinyin": "jiàn",
+      "arti": "tombol",
+      "contoh": {
+        "hanzi": "请按这个键。",
+        "pinyin": "Qǐng àn zhège jiàn.",
+        "arti": "Tekan tombol ini."
+      },
+      "audio": "suku/jian4"
+    },
+    {
+      "hanzi": "电池",
+      "pinyin": "diànchí",
+      "arti": "baterai",
+      "contoh": {
+        "hanzi": "电池只能用三个小时。",
+        "pinyin": "Diànchí zhǐnéng yòng sān gè xiǎoshí.",
+        "arti": "Baterainya hanya tahan tiga jam."
+      },
+      "audio": "kata/7535-6c60"
+    },
+    {
+      "hanzi": "充电",
+      "pinyin": "chōngdiàn",
+      "arti": "mengisi daya",
+      "contoh": {
+        "hanzi": "手机正在充电。",
+        "pinyin": "Shǒujī zhèngzài chōngdiàn.",
+        "arti": "Ponselnya sedang diisi daya."
+      }
+    },
+    {
+      "hanzi": "电器",
+      "pinyin": "diànqì",
+      "arti": "alat listrik",
+      "contoh": {
+        "hanzi": "出门前要关好电器。",
+        "pinyin": "Chūmén qián yào guān hǎo diànqì.",
+        "arti": "Sebelum pergi matikan alat listrik."
+      },
+      "audio": "kata/7535-5668"
+    },
+    {
+      "hanzi": "家电",
+      "pinyin": "jiādiàn",
+      "arti": "peralatan listrik rumah",
+      "contoh": {
+        "hanzi": "家电都打折了。",
+        "pinyin": "Jiādiàn dōu dǎzhé le.",
+        "arti": "Peralatan listrik rumah semuanya diskon."
+      }
+    }
+  ]
+}

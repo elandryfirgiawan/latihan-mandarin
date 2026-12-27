@@ -1,0 +1,257 @@
+{
+  "id": "anggota-tubuh",
+  "judul": "Bagian tubuh dan gerak",
+  "ringkasan": "Pinggang, jari, otot, melempar, dan jatuh.",
+  "tataBahasa": [
+    {
+      "judul": "Tumit dan mengikuti dengan 跟",
+      "pola": "跟 (benda atau kerja)",
+      "isi": "Selain “dan” atau “dengan”, 跟 berarti “mengikuti dari belakang”. Sebagai kata benda, 跟 adalah tumit atau hak sepatu.",
+      "contoh": [
+        {
+          "hanzi": "请跟我来。",
+          "pinyin": "Qǐng gēn wǒ lái.",
+          "arti": "Silakan ikuti saya."
+        },
+        {
+          "hanzi": "我不喜欢高跟鞋。",
+          "pinyin": "Wǒ bù xǐhuan gāogēnxié.",
+          "arti": "Saya tidak suka sepatu hak tinggi."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "腰",
+      "pinyin": "yāo",
+      "arti": "pinggang",
+      "contoh": {
+        "hanzi": "坐久了腰疼。",
+        "pinyin": "Zuò jiǔ le yāo téng.",
+        "arti": "Pinggang sakit karena duduk lama."
+      },
+      "audio": "suku/yao1"
+    },
+    {
+      "hanzi": "胃",
+      "pinyin": "wèi",
+      "arti": "lambung",
+      "contoh": {
+        "hanzi": "他的胃一直不好。",
+        "pinyin": "Tā de wèi yìzhí bù hǎo.",
+        "arti": "Lambungnya memang kurang sehat."
+      },
+      "audio": "suku/wei4"
+    },
+    {
+      "hanzi": "手指",
+      "pinyin": "shǒuzhǐ",
+      "arti": "jari tangan",
+      "contoh": {
+        "hanzi": "他弹琴的手指很长。",
+        "pinyin": "Tā tán qín de shǒuzhǐ hěn cháng.",
+        "arti": "Jari-jarinya yang memainkan piano panjang."
+      },
+      "audio": "kata/624b-6307"
+    },
+    {
+      "hanzi": "牙齿",
+      "pinyin": "yáchǐ",
+      "arti": "gigi (resmi)",
+      "contoh": {
+        "hanzi": "糖吃多了对牙齿不好。",
+        "pinyin": "Táng chī duō le duì yáchǐ bù hǎo.",
+        "arti": "Terlalu banyak makan permen tidak baik untuk gigi."
+      },
+      "audio": "kata/7259-9f7f"
+    },
+    {
+      "hanzi": "嘴巴",
+      "pinyin": "zuǐba",
+      "arti": "mulut (percakapan)",
+      "contoh": {
+        "hanzi": "医生让我张开嘴巴。",
+        "pinyin": "Yīshēng ràng wǒ zhāng kāi zuǐba.",
+        "arti": "Dokter meminta saya membuka mulut."
+      },
+      "audio": "kata/5634-5df4"
+    },
+    {
+      "hanzi": "肌肉",
+      "pinyin": "jīròu",
+      "arti": "otot",
+      "contoh": {
+        "hanzi": "运动可以锻炼肌肉。",
+        "pinyin": "Yùndòng kěyǐ duànliàn jīròu.",
+        "arti": "Olahraga melatih otot."
+      },
+      "audio": "kata/808c-8089"
+    },
+    {
+      "hanzi": "大脑",
+      "pinyin": "dànǎo",
+      "arti": "otak",
+      "contoh": {
+        "hanzi": "睡眠可以让大脑休息。",
+        "pinyin": "Shuìmián kěyǐ ràng dànǎo xiūxi.",
+        "arti": "Tidur membuat otak beristirahat."
+      },
+      "audio": "kata/5927-8111"
+    },
+    {
+      "hanzi": "身材",
+      "pinyin": "shēncái",
+      "arti": "bentuk tubuh; postur",
+      "contoh": {
+        "hanzi": "她的身材很高大。",
+        "pinyin": "Tā de shēncái hěn gāodà.",
+        "arti": "Postur tubuhnya tinggi besar."
+      },
+      "audio": "kata/8eab-6750"
+    },
+    {
+      "hanzi": "姿势",
+      "pinyin": "zīshì",
+      "arti": "posisi tubuh; postur",
+      "contoh": {
+        "hanzi": "你坐的姿势不对。",
+        "pinyin": "Nǐ zuò de zīshì bú duì.",
+        "arti": "Posisi dudukmu salah."
+      },
+      "audio": "kata/59ff-52bf"
+    },
+    {
+      "hanzi": "体力",
+      "pinyin": "tǐlì",
+      "arti": "stamina",
+      "contoh": {
+        "hanzi": "爬山需要体力。",
+        "pinyin": "Pá shān xūyào tǐlì.",
+        "arti": "Mendaki gunung perlu stamina."
+      },
+      "audio": "kata/4f53-529b"
+    },
+    {
+      "hanzi": "用力",
+      "pinyin": "yònglì",
+      "arti": "mengerahkan tenaga",
+      "contoh": {
+        "hanzi": "请用力推门。",
+        "pinyin": "Qǐng yònglì tuī mén.",
+        "arti": "Doronglah pintunya kuat-kuat."
+      },
+      "audio": "kata/7528-529b"
+    },
+    {
+      "hanzi": "呼吸",
+      "pinyin": "hūxī",
+      "arti": "bernapas",
+      "contoh": {
+        "hanzi": "请慢慢呼吸。",
+        "pinyin": "Qǐng mànmàn hūxī.",
+        "arti": "Bernapaslah pelan-pelan."
+      },
+      "audio": "kata/547c-5438"
+    },
+    {
+      "hanzi": "摔",
+      "pinyin": "shuāi",
+      "arti": "terjatuh; membanting",
+      "contoh": {
+        "hanzi": "孩子摔了一下，没受伤。",
+        "pinyin": "Háizi shuāi le yíxià, méi shòushāng.",
+        "arti": "Anak itu terjatuh, tetapi tidak cedera."
+      },
+      "audio": "suku/shuai1"
+    },
+    {
+      "hanzi": "撞",
+      "pinyin": "zhuàng",
+      "arti": "menabrak",
+      "contoh": {
+        "hanzi": "我不小心撞到了门。",
+        "pinyin": "Wǒ bù xiǎoxīn zhuàng dào le mén.",
+        "arti": "Saya tidak sengaja menabrak pintu."
+      },
+      "audio": "suku/zhuang4"
+    },
+    {
+      "hanzi": "滑",
+      "pinyin": "huá",
+      "arti": "licin; meluncur",
+      "contoh": {
+        "hanzi": "下雪以后路很滑。",
+        "pinyin": "Xià xuě yǐhòu lù hěn huá.",
+        "arti": "Setelah turun salju jalan licin."
+      },
+      "audio": "suku/hua2"
+    },
+    {
+      "hanzi": "碰",
+      "pinyin": "pèng",
+      "arti": "menyentuh; bersenggolan",
+      "contoh": {
+        "hanzi": "别碰我的东西。",
+        "pinyin": "Bié pèng wǒ de dōngxi.",
+        "arti": "Jangan sentuh barang saya."
+      },
+      "audio": "suku/peng4"
+    },
+    {
+      "hanzi": "摸",
+      "pinyin": "mō",
+      "arti": "meraba; mengelus",
+      "contoh": {
+        "hanzi": "我轻轻摸了一下小狗。",
+        "pinyin": "Wǒ qīngqīng mō le yíxià xiǎo gǒu.",
+        "arti": "Saya mengelus anjing kecil itu pelan-pelan."
+      },
+      "audio": "suku/mo1"
+    },
+    {
+      "hanzi": "抓",
+      "pinyin": "zhuā",
+      "arti": "menangkap; menggenggam",
+      "contoh": {
+        "hanzi": "警察抓到了那个人。",
+        "pinyin": "Jǐngchá zhuā dào le nàge rén.",
+        "arti": "Polisi menangkap orang itu."
+      },
+      "audio": "suku/zhua1"
+    },
+    {
+      "hanzi": "握",
+      "pinyin": "wò",
+      "arti": "memegang erat",
+      "contoh": {
+        "hanzi": "他紧紧握着我的手。",
+        "pinyin": "Tā jǐnjǐn wò zhe wǒ de shǒu.",
+        "arti": "Dia memegang erat tangan saya."
+      },
+      "audio": "suku/wo4"
+    },
+    {
+      "hanzi": "握手",
+      "pinyin": "wòshǒu",
+      "arti": "berjabat tangan",
+      "contoh": {
+        "hanzi": "两位经理握手问好。",
+        "pinyin": "Liǎng wèi jīnglǐ wòshǒu wènhǎo.",
+        "arti": "Kedua manajer berjabat tangan dan saling menyapa."
+      },
+      "audio": "kata/63e1-624b"
+    },
+    {
+      "hanzi": "捡",
+      "pinyin": "jiǎn",
+      "arti": "memungut",
+      "contoh": {
+        "hanzi": "我在路上捡到一个钱包。",
+        "pinyin": "Wǒ zài lùshang jiǎn dào yí gè qiánbāo.",
+        "arti": "Saya memungut dompet di jalan."
+      },
+      "audio": "suku/jian3"
+    }
+  ]
+}

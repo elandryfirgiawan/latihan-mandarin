@@ -1,0 +1,299 @@
+{
+  "id": "analisis",
+  "judul": "Mengamati dan menganalisis",
+  "ringkasan": "Sudut pandang, bukti nyata, kesimpulan, dan logika.",
+  "tataBahasa": [
+    {
+      "judul": "Mengukur dan jumlah dengan 量",
+      "pola": "量 liáng / 量 liàng",
+      "isi": "量 dibaca liáng saat berarti “mengukur”. Dibaca liàng, artinya “banyaknya”, seperti pada 产量 dan 重量.",
+      "contoh": [
+        {
+          "hanzi": "护士给我量体温。",
+          "pinyin": "Hùshi gěi wǒ liáng tǐwēn.",
+          "arti": "Perawat mengukur suhu tubuh saya."
+        },
+        {
+          "hanzi": "他每天的工作量很大。",
+          "pinyin": "Tā měi tiān de gōngzuòliàng hěn dà.",
+          "arti": "Beban kerja hariannya besar."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "观察",
+      "pinyin": "guānchá",
+      "arti": "mengamati",
+      "contoh": {
+        "hanzi": "他仔细观察植物的变化。",
+        "pinyin": "Tā zǐxì guānchá zhíwù de biànhuà.",
+        "arti": "Dia mengamati perubahan tumbuhan dengan cermat."
+      },
+      "audio": "kata/89c2-5bdf"
+    },
+    {
+      "hanzi": "分析",
+      "pinyin": "fēnxī",
+      "arti": "menganalisis",
+      "contoh": {
+        "hanzi": "我们来分析一下原因。",
+        "pinyin": "Wǒmen lái fēnxī yíxià yuányīn.",
+        "arti": "Mari kita analisis penyebabnya."
+      },
+      "audio": "kata/5206-6790"
+    },
+    {
+      "hanzi": "调研",
+      "pinyin": "diàoyán",
+      "arti": "survei dan penelitian",
+      "contoh": {
+        "hanzi": "他们在做市场调研。",
+        "pinyin": "Tāmen zài zuò shìchǎng diàoyán.",
+        "arti": "Mereka sedang meneliti pasar."
+      }
+    },
+    {
+      "hanzi": "问卷",
+      "pinyin": "wènjuàn",
+      "arti": "kuesioner; angket",
+      "contoh": {
+        "hanzi": "请填写这份问卷。",
+        "pinyin": "Qǐng tiánxiě zhè fèn wènjuàn.",
+        "arti": "Silakan isi angket ini."
+      }
+    },
+    {
+      "hanzi": "收集",
+      "pinyin": "shōují",
+      "arti": "mengumpulkan; menghimpun",
+      "contoh": {
+        "hanzi": "我在收集资料。",
+        "pinyin": "Wǒ zài shōují zīliào.",
+        "arti": "Saya sedang mengumpulkan bahan."
+      },
+      "audio": "kata/6536-96c6"
+    },
+    {
+      "hanzi": "参考",
+      "pinyin": "cānkǎo",
+      "arti": "merujuk; referensi",
+      "contoh": {
+        "hanzi": "这本书可以参考。",
+        "pinyin": "Zhè běn shū kěyǐ cānkǎo.",
+        "arti": "Buku ini bisa dijadikan rujukan."
+      },
+      "audio": "kata/53c2-8003"
+    },
+    {
+      "hanzi": "观点",
+      "pinyin": "guāndiǎn",
+      "arti": "sudut pandang",
+      "contoh": {
+        "hanzi": "我同意你的观点。",
+        "pinyin": "Wǒ tóngyì nǐ de guāndiǎn.",
+        "arti": "Saya setuju dengan sudut pandangmu."
+      },
+      "audio": "kata/89c2-70b9"
+    },
+    {
+      "hanzi": "角度",
+      "pinyin": "jiǎodù",
+      "arti": "sudut",
+      "contoh": {
+        "hanzi": "换个角度想一想。",
+        "pinyin": "Huàn gè jiǎodù xiǎng yì xiǎng.",
+        "arti": "Coba pikirkan dari sudut lain."
+      },
+      "audio": "kata/89d2-5ea6"
+    },
+    {
+      "hanzi": "结论",
+      "pinyin": "jiélùn",
+      "arti": "simpulan",
+      "contoh": {
+        "hanzi": "你的结论是什么？",
+        "pinyin": "Nǐ de jiélùn shì shénme?",
+        "arti": "Apa simpulanmu?"
+      },
+      "audio": "kata/7ed3-8bba"
+    },
+    {
+      "hanzi": "理由",
+      "pinyin": "lǐyóu",
+      "arti": "alasan",
+      "contoh": {
+        "hanzi": "你迟到的理由是什么？",
+        "pinyin": "Nǐ chídào de lǐyóu shì shénme?",
+        "arti": "Apa alasanmu terlambat?"
+      },
+      "audio": "kata/7406-7531"
+    },
+    {
+      "hanzi": "道理",
+      "pinyin": "dàolǐ",
+      "arti": "kebenaran; alasan yang masuk akal",
+      "contoh": {
+        "hanzi": "你说得有道理。",
+        "pinyin": "Nǐ shuō de yǒu dàolǐ.",
+        "arti": "Yang kamu katakan masuk akal."
+      },
+      "audio": "kata/9053-7406"
+    },
+    {
+      "hanzi": "逻辑",
+      "pinyin": "luójí",
+      "arti": "logika",
+      "contoh": {
+        "hanzi": "这篇文章的逻辑很清楚。",
+        "pinyin": "Zhè piān wénzhāng de luójí hěn qīngchu.",
+        "arti": "Logika artikel ini jelas."
+      },
+      "audio": "kata/903b-8f91"
+    },
+    {
+      "hanzi": "事实",
+      "pinyin": "shìshí",
+      "arti": "fakta",
+      "contoh": {
+        "hanzi": "这是事实，不是故事。",
+        "pinyin": "Zhè shì shìshí, bú shì gùshi.",
+        "arti": "Ini fakta, bukan cerita."
+      },
+      "audio": "kata/4e8b-5b9e"
+    },
+    {
+      "hanzi": "现象",
+      "pinyin": "xiànxiàng",
+      "arti": "fenomena; gejala",
+      "contoh": {
+        "hanzi": "这是一种自然现象。",
+        "pinyin": "Zhè shì yì zhǒng zìrán xiànxiàng.",
+        "arti": "Ini fenomena alam."
+      },
+      "audio": "kata/73b0-8c61"
+    },
+    {
+      "hanzi": "规律",
+      "pinyin": "guīlǜ",
+      "arti": "pola; keteraturan",
+      "contoh": {
+        "hanzi": "他的生活很有规律。",
+        "pinyin": "Tā de shēnghuó hěn yǒu guīlǜ.",
+        "arti": "Hidupnya teratur."
+      },
+      "audio": "kata/89c4-5f8b"
+    },
+    {
+      "hanzi": "本质",
+      "pinyin": "běnzhì",
+      "arti": "hakikat",
+      "contoh": {
+        "hanzi": "我们要看到问题的本质。",
+        "pinyin": "Wǒmen yào kàn dào wèntí de běnzhì.",
+        "arti": "Kita harus melihat hakikat masalahnya."
+      },
+      "audio": "kata/672c-8d28"
+    },
+    {
+      "hanzi": "性质",
+      "pinyin": "xìngzhì",
+      "arti": "sifat; karakter (hal)",
+      "contoh": {
+        "hanzi": "这两件事性质不同。",
+        "pinyin": "Zhè liǎng jiàn shì xìngzhì bùtóng.",
+        "arti": "Sifat kedua hal ini berbeda."
+      },
+      "audio": "kata/6027-8d28"
+    },
+    {
+      "hanzi": "因素",
+      "pinyin": "yīnsù",
+      "arti": "faktor",
+      "contoh": {
+        "hanzi": "天气是重要的因素。",
+        "pinyin": "Tiānqì shì zhòngyào de yīnsù.",
+        "arti": "Cuaca adalah faktor penting."
+      },
+      "audio": "kata/56e0-7d20"
+    },
+    {
+      "hanzi": "细节",
+      "pinyin": "xìjié",
+      "arti": "detail",
+      "contoh": {
+        "hanzi": "请注意细节。",
+        "pinyin": "Qǐng zhùyì xìjié.",
+        "arti": "Perhatikan detailnya."
+      },
+      "audio": "kata/7ec6-8282"
+    },
+    {
+      "hanzi": "具体",
+      "pinyin": "jùtǐ",
+      "arti": "konkret; rinci",
+      "contoh": {
+        "hanzi": "请说得具体一点儿。",
+        "pinyin": "Qǐng shuō de jùtǐ yìdiǎnr.",
+        "arti": "Tolong jelaskan lebih rinci."
+      },
+      "audio": "kata/5177-4f53"
+    },
+    {
+      "hanzi": "客观",
+      "pinyin": "kèguān",
+      "arti": "objektif",
+      "contoh": {
+        "hanzi": "他的评价很客观。",
+        "pinyin": "Tā de píngjià hěn kèguān.",
+        "arti": "Penilaiannya objektif."
+      },
+      "audio": "kata/5ba2-89c2"
+    },
+    {
+      "hanzi": "主观",
+      "pinyin": "zhǔguān",
+      "arti": "subjektif",
+      "contoh": {
+        "hanzi": "这只是你的主观想法。",
+        "pinyin": "Zhè zhǐshì nǐ de zhǔguān xiǎngfǎ.",
+        "arti": "Ini hanya pemikiran subjektifmu."
+      },
+      "audio": "kata/4e3b-89c2"
+    },
+    {
+      "hanzi": "概念",
+      "pinyin": "gàiniàn",
+      "arti": "konsep",
+      "contoh": {
+        "hanzi": "我不理解这个概念。",
+        "pinyin": "Wǒ bù lǐjiě zhège gàiniàn.",
+        "arti": "Saya tidak memahami konsep ini."
+      },
+      "audio": "kata/6982-5ff5"
+    },
+    {
+      "hanzi": "综合",
+      "pinyin": "zōnghé",
+      "arti": "menyeluruh; memadukan",
+      "contoh": {
+        "hanzi": "我们要综合考虑。",
+        "pinyin": "Wǒmen yào zōnghé kǎolǜ.",
+        "arti": "Kita harus mempertimbangkan secara menyeluruh."
+      },
+      "audio": "kata/7efc-5408"
+    },
+    {
+      "hanzi": "预测",
+      "pinyin": "yùcè",
+      "arti": "memprediksi",
+      "contoh": {
+        "hanzi": "没人能预测比赛结果。",
+        "pinyin": "Méi rén néng yùcè bǐsài jiéguǒ.",
+        "arti": "Tidak ada yang bisa memprediksi hasil pertandingan."
+      },
+      "audio": "kata/9884-6d4b"
+    }
+  ]
+}

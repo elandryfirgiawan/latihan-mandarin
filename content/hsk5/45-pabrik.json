@@ -1,0 +1,268 @@
+{
+  "id": "pabrik",
+  "judul": "Industri dan produksi",
+  "ringkasan": "Pabrik, produk, mesin, pertanian, dan ekspor impor.",
+  "tataBahasa": [
+    {
+      "judul": "Ekspor dan pintu keluar dengan 出口",
+      "pola": "出口 (benda atau kerja)",
+      "isi": "出口 berarti “pintu keluar”. Dalam perdagangan, artinya “mengekspor”, kebalikan 进口.",
+      "contoh": [
+        {
+          "hanzi": "出口在左边。",
+          "pinyin": "Chūkǒu zài zuǒbian.",
+          "arti": "Pintu keluar ada di kiri."
+        },
+        {
+          "hanzi": "这些衣服出口到国外。",
+          "pinyin": "Zhèxiē yīfu chūkǒu dào guówài.",
+          "arti": "Pakaian ini diekspor ke luar negeri."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "工业",
+      "pinyin": "gōngyè",
+      "arti": "industri",
+      "contoh": {
+        "hanzi": "这个城市的工业很发达。",
+        "pinyin": "Zhège chéngshì de gōngyè hěn fādá.",
+        "arti": "Industri kota ini maju."
+      },
+      "audio": "kata/5de5-4e1a"
+    },
+    {
+      "hanzi": "农业",
+      "pinyin": "nóngyè",
+      "arti": "pertanian",
+      "contoh": {
+        "hanzi": "农业需要好的天气。",
+        "pinyin": "Nóngyè xūyào hǎo de tiānqì.",
+        "arti": "Pertanian memerlukan cuaca baik."
+      },
+      "audio": "kata/519c-4e1a"
+    },
+    {
+      "hanzi": "产业",
+      "pinyin": "chǎnyè",
+      "arti": "sektor usaha",
+      "contoh": {
+        "hanzi": "旅游是这里的主要产业。",
+        "pinyin": "Lǚyóu shì zhèlǐ de zhǔyào chǎnyè.",
+        "arti": "Pariwisata adalah sektor utama di sini."
+      },
+      "audio": "kata/4ea7-4e1a"
+    },
+    {
+      "hanzi": "行业",
+      "pinyin": "hángyè",
+      "arti": "bidang usaha",
+      "contoh": {
+        "hanzi": "这个行业竞争很激烈。",
+        "pinyin": "Zhège hángyè jìngzhēng hěn jīliè.",
+        "arti": "Persaingan di bidang ini sengit."
+      },
+      "audio": "kata/884c-4e1a"
+    },
+    {
+      "hanzi": "各行各业",
+      "pinyin": "gèháng-gèyè",
+      "arti": "segala bidang pekerjaan",
+      "contoh": {
+        "hanzi": "各行各业都需要人才。",
+        "pinyin": "Gèháng-gèyè dōu xūyào réncái.",
+        "arti": "Segala bidang memerlukan tenaga berbakat."
+      },
+      "audio": "kata/5404-884c-5404-4e1a"
+    },
+    {
+      "hanzi": "产品",
+      "pinyin": "chǎnpǐn",
+      "arti": "produk",
+      "contoh": {
+        "hanzi": "这是我们的新产品。",
+        "pinyin": "Zhè shì wǒmen de xīn chǎnpǐn.",
+        "arti": "Ini produk baru kami."
+      },
+      "audio": "kata/4ea7-54c1"
+    },
+    {
+      "hanzi": "产",
+      "pinyin": "chǎn",
+      "arti": "menghasilkan",
+      "contoh": {
+        "hanzi": "这个地方产茶。",
+        "pinyin": "Zhège dìfang chǎn chá.",
+        "arti": "Daerah ini menghasilkan teh."
+      },
+      "audio": "suku/chan3"
+    },
+    {
+      "hanzi": "产量",
+      "pinyin": "chǎnliàng",
+      "arti": "hasil produksi",
+      "contoh": {
+        "hanzi": "今年玉米的产量很高。",
+        "pinyin": "Jīnnián yùmǐ de chǎnliàng hěn gāo.",
+        "arti": "Hasil jagung tahun ini tinggi."
+      },
+      "audio": "kata/4ea7-91cf"
+    },
+    {
+      "hanzi": "生产",
+      "pinyin": "shēngchǎn",
+      "arti": "memproduksi",
+      "contoh": {
+        "hanzi": "这家工厂生产家具。",
+        "pinyin": "Zhè jiā gōngchǎng shēngchǎn jiājù.",
+        "arti": "Pabrik ini memproduksi perabot."
+      },
+      "audio": "kata/751f-4ea7"
+    },
+    {
+      "hanzi": "制造",
+      "pinyin": "zhìzào",
+      "arti": "membuat; memanufaktur",
+      "contoh": {
+        "hanzi": "这辆车是中国制造的。",
+        "pinyin": "Zhè liàng chē shì Zhōngguó zhìzào de.",
+        "arti": "Mobil ini buatan Tiongkok."
+      },
+      "audio": "kata/5236-9020"
+    },
+    {
+      "hanzi": "制作",
+      "pinyin": "zhìzuò",
+      "arti": "membuat (karya, makanan)",
+      "contoh": {
+        "hanzi": "她在制作生日蛋糕。",
+        "pinyin": "Tā zài zhìzuò shēngrì dàngāo.",
+        "arti": "Dia sedang membuat kue ulang tahun."
+      },
+      "audio": "kata/5236-4f5c"
+    },
+    {
+      "hanzi": "造",
+      "pinyin": "zào",
+      "arti": "membangun; menciptakan",
+      "contoh": {
+        "hanzi": "他们在河上造了一座桥。",
+        "pinyin": "Tāmen zài hé shang zào le yí zuò qiáo.",
+        "arti": "Mereka membangun jembatan di atas sungai."
+      },
+      "audio": "suku/zao4"
+    },
+    {
+      "hanzi": "加工",
+      "pinyin": "jiāgōng",
+      "arti": "mengolah",
+      "contoh": {
+        "hanzi": "水果在这里加工成果汁。",
+        "pinyin": "Shuǐguǒ zài zhèlǐ jiāgōng chéng guǒzhī.",
+        "arti": "Buah diolah menjadi jus di sini."
+      },
+      "audio": "kata/52a0-5de5"
+    },
+    {
+      "hanzi": "进口",
+      "pinyin": "jìnkǒu",
+      "arti": "impor; mengimpor",
+      "contoh": {
+        "hanzi": "这些都是进口水果。",
+        "pinyin": "Zhèxiē dōu shì jìnkǒu shuǐguǒ.",
+        "arti": "Ini semua buah impor."
+      },
+      "audio": "kata/8fdb-53e3"
+    },
+    {
+      "hanzi": "货物",
+      "pinyin": "huòwù",
+      "arti": "barang kiriman; kargo",
+      "contoh": {
+        "hanzi": "货物已经到了。",
+        "pinyin": "Huòwù yǐjīng dào le.",
+        "arti": "Barangnya sudah tiba."
+      },
+      "audio": "kata/8d27-7269"
+    },
+    {
+      "hanzi": "运输",
+      "pinyin": "yùnshū",
+      "arti": "pengangkutan",
+      "contoh": {
+        "hanzi": "火车运输比较便宜。",
+        "pinyin": "Huǒchē yùnshū bǐjiào piányi.",
+        "arti": "Pengangkutan dengan kereta lebih murah."
+      },
+      "audio": "kata/8fd0-8f93"
+    },
+    {
+      "hanzi": "运",
+      "pinyin": "yùn",
+      "arti": "mengangkut",
+      "contoh": {
+        "hanzi": "这些水果要运到北方。",
+        "pinyin": "Zhèxiē shuǐguǒ yào yùn dào běifāng.",
+        "arti": "Buah ini akan diangkut ke utara."
+      },
+      "audio": "suku/yun4"
+    },
+    {
+      "hanzi": "库",
+      "pinyin": "kù",
+      "arti": "gudang",
+      "contoh": {
+        "hanzi": "库里没有货了。",
+        "pinyin": "Kù li méiyǒu huò le.",
+        "arti": "Di gudang sudah tidak ada stok."
+      },
+      "audio": "suku/ku4"
+    },
+    {
+      "hanzi": "种类",
+      "pinyin": "zhǒnglèi",
+      "arti": "jenis; ragam",
+      "contoh": {
+        "hanzi": "这里的茶种类很多。",
+        "pinyin": "Zhèlǐ de chá zhǒnglèi hěn duō.",
+        "arti": "Ragam teh di sini banyak."
+      },
+      "audio": "kata/79cd-7c7b"
+    },
+    {
+      "hanzi": "品种",
+      "pinyin": "pǐnzhǒng",
+      "arti": "varietas",
+      "contoh": {
+        "hanzi": "这是新品种的葡萄。",
+        "pinyin": "Zhè shì xīn pǐnzhǒng de pútao.",
+        "arti": "Ini anggur varietas baru."
+      },
+      "audio": "kata/54c1-79cd"
+    },
+    {
+      "hanzi": "优质",
+      "pinyin": "yōuzhì",
+      "arti": "bermutu tinggi",
+      "contoh": {
+        "hanzi": "我们提供优质服务。",
+        "pinyin": "Wǒmen tígōng yōuzhì fúwù.",
+        "arti": "Kami menyediakan layanan bermutu tinggi."
+      },
+      "audio": "kata/4f18-8d28"
+    },
+    {
+      "hanzi": "特产",
+      "pinyin": "tèchǎn",
+      "arti": "produk khas daerah",
+      "contoh": {
+        "hanzi": "我带了一些家乡的特产。",
+        "pinyin": "Wǒ dài le yìxiē jiāxiāng de tèchǎn.",
+        "arti": "Saya membawa produk khas kampung halaman."
+      },
+      "audio": "kata/7279-4ea7"
+    }
+  ]
+}

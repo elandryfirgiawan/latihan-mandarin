@@ -1,0 +1,223 @@
+{
+  "id": "indra-gerak",
+  "judul": "Melihat, mendengar, dan merasakan",
+  "ringkasan": "Mengenali, mencicipi, tatapan, bunyi, dan catatan.",
+  "tataBahasa": [
+    {
+      "judul": "Sekali lihat dengan 一眼",
+      "pola": "kata kerja + 一眼",
+      "isi": "Kata kerja melihat dapat diikuti 一眼 untuk menyatakan “sekilas”.",
+      "contoh": [
+        {
+          "hanzi": "他看了一眼手机。",
+          "pinyin": "Tā kàn le yì yǎn shǒujī.",
+          "arti": "Dia melirik ponselnya."
+        },
+        {
+          "hanzi": "我一眼就认出了他。",
+          "pinyin": "Wǒ yì yǎn jiù rèn chū le tā.",
+          "arti": "Sekali lihat saya langsung mengenalinya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "认",
+      "pinyin": "rèn",
+      "arti": "mengenali; mengakui",
+      "contoh": {
+        "hanzi": "你变了，我没认出来。",
+        "pinyin": "Nǐ biàn le, wǒ méi rèn chūlái.",
+        "arti": "Kamu berubah, saya tidak mengenalimu."
+      },
+      "audio": "suku/ren4"
+    },
+    {
+      "hanzi": "品",
+      "pinyin": "pǐn",
+      "arti": "mencicipi; menilai rasa",
+      "contoh": {
+        "hanzi": "请品一下这种茶。",
+        "pinyin": "Qǐng pǐn yíxià zhè zhǒng chá.",
+        "arti": "Silakan cicipi teh ini."
+      },
+      "audio": "suku/pin3"
+    },
+    {
+      "hanzi": "领",
+      "pinyin": "lǐng",
+      "arti": "memimpin; mengambil jatah",
+      "contoh": {
+        "hanzi": "他领我们参观学校。",
+        "pinyin": "Tā lǐng wǒmen cānguān xuéxiào.",
+        "arti": "Dia memandu kami melihat-lihat sekolah."
+      },
+      "audio": "suku/ling3"
+    },
+    {
+      "hanzi": "亲",
+      "pinyin": "qīn",
+      "arti": "mencium; kandung",
+      "contoh": {
+        "hanzi": "妈妈亲了亲孩子。",
+        "pinyin": "Māma qīn le qīn háizi.",
+        "arti": "Ibu mencium anaknya."
+      },
+      "audio": "suku/qin1"
+    },
+    {
+      "hanzi": "反",
+      "pinyin": "fǎn",
+      "arti": "terbalik; menentang",
+      "contoh": {
+        "hanzi": "你的衣服穿反了。",
+        "pinyin": "Nǐ de yīfu chuān fǎn le.",
+        "arti": "Bajumu terbalik."
+      },
+      "audio": "suku/fan3"
+    },
+    {
+      "hanzi": "合",
+      "pinyin": "hé",
+      "arti": "menutup; menyatukan",
+      "contoh": {
+        "hanzi": "他合上了书。",
+        "pinyin": "Tā hé shàng le shū.",
+        "arti": "Dia menutup bukunya."
+      },
+      "audio": "suku/he2"
+    },
+    {
+      "hanzi": "超出",
+      "pinyin": "chāochū",
+      "arti": "melampaui batas",
+      "contoh": {
+        "hanzi": "费用超出了计划。",
+        "pinyin": "Fèiyong chāochū le jìhuà.",
+        "arti": "Biayanya melampaui rencana."
+      },
+      "audio": "kata/8d85-51fa"
+    },
+    {
+      "hanzi": "顺",
+      "pinyin": "shùn",
+      "arti": "searah; lancar",
+      "contoh": {
+        "hanzi": "顺着这条河走。",
+        "pinyin": "Shùn zhe zhè tiáo hé zǒu.",
+        "arti": "Berjalanlah menyusuri sungai ini."
+      },
+      "audio": "suku/shun4"
+    },
+    {
+      "hanzi": "安",
+      "pinyin": "ān",
+      "arti": "memasang; tenteram",
+      "contoh": {
+        "hanzi": "房间里安了空调。",
+        "pinyin": "Fángjiān li ān le kōngtiáo.",
+        "arti": "Di kamar dipasang AC."
+      },
+      "audio": "suku/an1"
+    },
+    {
+      "hanzi": "保",
+      "pinyin": "bǎo",
+      "arti": "menjamin; menjaga",
+      "contoh": {
+        "hanzi": "这个杯子能保温。",
+        "pinyin": "Zhège bēizi néng bǎowēn.",
+        "arti": "Gelas ini bisa menjaga suhu."
+      },
+      "audio": "suku/bao3"
+    },
+    {
+      "hanzi": "原",
+      "pinyin": "yuán",
+      "arti": "asli; semula",
+      "contoh": {
+        "hanzi": "这台电脑的原价是五千。",
+        "pinyin": "Zhè tái diànnǎo de yuánjià shì wǔ qiān.",
+        "arti": "Harga asli komputer ini lima ribu."
+      },
+      "audio": "suku/yuan2"
+    },
+    {
+      "hanzi": "原有",
+      "pinyin": "yuán yǒu",
+      "arti": "yang ada semula",
+      "contoh": {
+        "hanzi": "原有的计划改变了。",
+        "pinyin": "Yuán yǒu de jìhuà gǎibiàn le.",
+        "arti": "Rencana semula berubah."
+      }
+    },
+    {
+      "hanzi": "眼",
+      "pinyin": "yǎn",
+      "arti": "mata (ringkas); sekilas",
+      "contoh": {
+        "hanzi": "他看了我一眼。",
+        "pinyin": "Tā kàn le wǒ yì yǎn.",
+        "arti": "Dia melirik saya sekilas."
+      },
+      "audio": "suku/yan3"
+    },
+    {
+      "hanzi": "目光",
+      "pinyin": "mùguāng",
+      "arti": "pandangan mata",
+      "contoh": {
+        "hanzi": "她的目光很温暖。",
+        "pinyin": "Tā de mùguāng hěn wēnnuǎn.",
+        "arti": "Tatapannya hangat."
+      },
+      "audio": "kata/76ee-5149"
+    },
+    {
+      "hanzi": "脚步",
+      "pinyin": "jiǎobù",
+      "arti": "langkah kaki",
+      "contoh": {
+        "hanzi": "我听到了他的脚步声。",
+        "pinyin": "Wǒ tīngdào le tā de jiǎobù shēng.",
+        "arti": "Saya mendengar langkah kakinya."
+      },
+      "audio": "kata/811a-6b65"
+    },
+    {
+      "hanzi": "响声",
+      "pinyin": "xiǎngshēng",
+      "arti": "bunyi (keras)",
+      "contoh": {
+        "hanzi": "外面传来一阵响声。",
+        "pinyin": "Wàimiàn chuán lái yí zhèn xiǎngshēng.",
+        "arti": "Dari luar terdengar bunyi."
+      },
+      "audio": "kata/54cd-58f0"
+    },
+    {
+      "hanzi": "记载",
+      "pinyin": "jìzǎi",
+      "arti": "mencatat (dalam sejarah)",
+      "contoh": {
+        "hanzi": "这本书记载了当地的历史。",
+        "pinyin": "Zhè běn shū jìzǎi le dāngdì de lìshǐ.",
+        "arti": "Buku ini mencatat sejarah setempat."
+      },
+      "audio": "kata/8bb0-8f7d"
+    },
+    {
+      "hanzi": "纷纷",
+      "pinyin": "fēnfēn",
+      "arti": "berbondong-bondong; bergantian",
+      "contoh": {
+        "hanzi": "大家纷纷表示同意。",
+        "pinyin": "Dàjiā fēnfēn biǎoshì tóngyì.",
+        "arti": "Satu per satu semua menyatakan setuju."
+      },
+      "audio": "kata/7eb7-7eb7"
+    }
+  ]
+}

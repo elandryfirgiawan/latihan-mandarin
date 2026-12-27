@@ -1,0 +1,299 @@
+{
+  "id": "angka-besar",
+  "judul": "Jumlah dan ukuran",
+  "ringkasan": "Miliar, persentase, luas, tebal, dan statistik.",
+  "tataBahasa": [
+    {
+      "judul": "Menghitung dengan 数 shǔ",
+      "pola": "数 shǔ / 数 shù",
+      "isi": "数 dibaca shǔ saat berarti “menghitung satu per satu”. Dibaca shù, artinya “angka, jumlah”.",
+      "contoh": [
+        {
+          "hanzi": "请数一下有几个人。",
+          "pinyin": "Qǐng shǔ yíxià yǒu jǐ gè rén.",
+          "arti": "Tolong hitung ada berapa orang."
+        },
+        {
+          "hanzi": "人数不对。",
+          "pinyin": "Rénshù bú duì.",
+          "arti": "Jumlah orangnya tidak cocok."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "arti": "seratus juta",
+      "contoh": {
+        "hanzi": "中国有十四亿人口。",
+        "pinyin": "Zhōngguó yǒu shísì yì rénkǒu.",
+        "arti": "Penduduk Tiongkok 1,4 miliar."
+      },
+      "audio": "suku/yi4"
+    },
+    {
+      "hanzi": "总共",
+      "pinyin": "zǒnggòng",
+      "arti": "jumlah keseluruhan; seluruhnya",
+      "contoh": {
+        "hanzi": "总共花了五百块。",
+        "pinyin": "Zǒnggòng huā le wǔ bǎi kuài.",
+        "arti": "Seluruhnya habis lima ratus yuan."
+      },
+      "audio": "kata/603b-5171"
+    },
+    {
+      "hanzi": "总数",
+      "pinyin": "zǒngshù",
+      "arti": "angka total",
+      "contoh": {
+        "hanzi": "学生的总数是两千。",
+        "pinyin": "Xuésheng de zǒngshù shì liǎng qiān.",
+        "arti": "Total siswa dua ribu."
+      },
+      "audio": "kata/603b-6570"
+    },
+    {
+      "hanzi": "比例",
+      "pinyin": "bǐlì",
+      "arti": "perbandingan; proporsi",
+      "contoh": {
+        "hanzi": "女生的比例比较高。",
+        "pinyin": "Nǚshēng de bǐlì bǐjiào gāo.",
+        "arti": "Proporsi siswa perempuan lebih tinggi."
+      },
+      "audio": "kata/6bd4-4f8b"
+    },
+    {
+      "hanzi": "平均",
+      "pinyin": "píngjūn",
+      "arti": "rata-rata",
+      "contoh": {
+        "hanzi": "平均每人两个。",
+        "pinyin": "Píngjūn měi rén liǎng gè.",
+        "arti": "Rata-rata dua untuk tiap orang."
+      },
+      "audio": "kata/5e73-5747"
+    },
+    {
+      "hanzi": "统计",
+      "pinyin": "tǒngjì",
+      "arti": "statistik; mendata",
+      "contoh": {
+        "hanzi": "请统计一下人数。",
+        "pinyin": "Qǐng tǒngjì yíxià rénshù.",
+        "arti": "Tolong data jumlah orangnya."
+      },
+      "audio": "kata/7edf-8ba1"
+    },
+    {
+      "hanzi": "大多",
+      "pinyin": "dàduō",
+      "arti": "kebanyakan",
+      "contoh": {
+        "hanzi": "客人大多是年轻人。",
+        "pinyin": "Kèrén dàduō shì niánqīng rén.",
+        "arti": "Kebanyakan tamunya anak muda."
+      },
+      "audio": "kata/5927-591a"
+    },
+    {
+      "hanzi": "大批",
+      "pinyin": "dàpī",
+      "arti": "sejumlah besar; rombongan besar",
+      "contoh": {
+        "hanzi": "大批游客来到海边。",
+        "pinyin": "Dàpī yóukè lái dào hǎibiān.",
+        "arti": "Sejumlah besar wisatawan datang ke pantai."
+      },
+      "audio": "kata/5927-6279"
+    },
+    {
+      "hanzi": "众多",
+      "pinyin": "zhòngduō",
+      "arti": "sangat banyak (orang)",
+      "contoh": {
+        "hanzi": "这里景点众多。",
+        "pinyin": "Zhèlǐ jǐngdiǎn zhòngduō.",
+        "arti": "Objek wisata di sini sangat banyak."
+      },
+      "audio": "kata/4f17-591a"
+    },
+    {
+      "hanzi": "无数",
+      "pinyin": "wúshù",
+      "arti": "tak terhitung",
+      "contoh": {
+        "hanzi": "天上有无数的星星。",
+        "pinyin": "Tiānshàng yǒu wúshù de xīngxing.",
+        "arti": "Di langit ada bintang tak terhitung."
+      },
+      "audio": "kata/65e0-6570"
+    },
+    {
+      "hanzi": "无限",
+      "pinyin": "wúxiàn",
+      "arti": "tak terbatas",
+      "contoh": {
+        "hanzi": "年轻人有无限的可能。",
+        "pinyin": "Niánqīng rén yǒu wúxiàn de kěnéng.",
+        "arti": "Anak muda punya kemungkinan tak terbatas."
+      },
+      "audio": "kata/65e0-9650"
+    },
+    {
+      "hanzi": "足够",
+      "pinyin": "zúgòu",
+      "arti": "mencukupi",
+      "contoh": {
+        "hanzi": "我们有足够的时间。",
+        "pinyin": "Wǒmen yǒu zúgòu de shíjiān.",
+        "arti": "Kita punya waktu yang mencukupi."
+      }
+    },
+    {
+      "hanzi": "充足",
+      "pinyin": "chōngzú",
+      "arti": "memadai; berlimpah",
+      "contoh": {
+        "hanzi": "今天阳光充足。",
+        "pinyin": "Jīntiān yángguāng chōngzú.",
+        "arti": "Hari ini sinar matahari berlimpah."
+      },
+      "audio": "kata/5145-8db3"
+    },
+    {
+      "hanzi": "不足",
+      "pinyin": "bùzú",
+      "arti": "tidak memadai; kekurangan",
+      "contoh": {
+        "hanzi": "经验不足是他的问题。",
+        "pinyin": "Jīngyàn bùzú shì tā de wèntí.",
+        "arti": "Kurang pengalaman adalah masalahnya."
+      },
+      "audio": "kata/4e0d-8db3"
+    },
+    {
+      "hanzi": "厘米",
+      "pinyin": "límǐ",
+      "arti": "sentimeter",
+      "contoh": {
+        "hanzi": "这本书厚三厘米。",
+        "pinyin": "Zhè běn shū hòu sān límǐ.",
+        "arti": "Buku ini tebalnya tiga sentimeter."
+      },
+      "audio": "kata/5398-7c73"
+    },
+    {
+      "hanzi": "吨",
+      "pinyin": "dūn",
+      "arti": "ton",
+      "contoh": {
+        "hanzi": "这辆车能装五吨货。",
+        "pinyin": "Zhè liàng chē néng zhuāng wǔ dūn huò.",
+        "arti": "Mobil ini bisa memuat lima ton barang."
+      },
+      "audio": "suku/dun1"
+    },
+    {
+      "hanzi": "长度",
+      "pinyin": "chángdù",
+      "arti": "panjang (ukuran)",
+      "contoh": {
+        "hanzi": "裤子的长度正好。",
+        "pinyin": "Kùzi de chángdù zhènghǎo.",
+        "arti": "Panjang celananya pas."
+      },
+      "audio": "kata/957f-5ea6"
+    },
+    {
+      "hanzi": "宽度",
+      "pinyin": "kuāndù",
+      "arti": "lebar (ukuran)",
+      "contoh": {
+        "hanzi": "请量一下门的宽度。",
+        "pinyin": "Qǐng liáng yíxià mén de kuāndù.",
+        "arti": "Ukur lebar pintunya."
+      }
+    },
+    {
+      "hanzi": "高度",
+      "pinyin": "gāodù",
+      "arti": "tinggi (ukuran); sangat",
+      "contoh": {
+        "hanzi": "桌子的高度很合适。",
+        "pinyin": "Zhuōzi de gāodù hěn héshì.",
+        "arti": "Tinggi mejanya pas."
+      },
+      "audio": "kata/9ad8-5ea6"
+    },
+    {
+      "hanzi": "厚度",
+      "pinyin": "hòudù",
+      "arti": "ketebalan",
+      "contoh": {
+        "hanzi": "书的厚度没关系。",
+        "pinyin": "Shū de hòudù méi guānxi.",
+        "arti": "Ketebalan bukunya tidak masalah."
+      },
+      "audio": "kata/539a-5ea6"
+    },
+    {
+      "hanzi": "深度",
+      "pinyin": "shēndù",
+      "arti": "kedalaman",
+      "contoh": {
+        "hanzi": "这个湖的深度是二十米。",
+        "pinyin": "Zhège hú de shēndù shì èrshí mǐ.",
+        "arti": "Kedalaman danau ini dua puluh meter."
+      },
+      "audio": "kata/6df1-5ea6"
+    },
+    {
+      "hanzi": "重量",
+      "pinyin": "zhòngliàng",
+      "arti": "berat (ukuran)",
+      "contoh": {
+        "hanzi": "包裹的重量是三公斤。",
+        "pinyin": "Bāoguǒ de zhòngliàng shì sān gōngjīn.",
+        "arti": "Berat paketnya tiga kilogram."
+      },
+      "audio": "kata/91cd-91cf"
+    },
+    {
+      "hanzi": "面积",
+      "pinyin": "miànjī",
+      "arti": "luas area",
+      "contoh": {
+        "hanzi": "房子的面积不大。",
+        "pinyin": "Fángzi de miànjī bú dà.",
+        "arti": "Luas rumahnya tidak besar."
+      },
+      "audio": "kata/9762-79ef"
+    },
+    {
+      "hanzi": "规模",
+      "pinyin": "guīmó",
+      "arti": "skala",
+      "contoh": {
+        "hanzi": "这次活动规模很大。",
+        "pinyin": "Zhè cì huódòng guīmó hěn dà.",
+        "arti": "Skala acara ini besar."
+      },
+      "audio": "kata/89c4-6a21"
+    },
+    {
+      "hanzi": "度",
+      "pinyin": "dù",
+      "arti": "derajat; tingkat",
+      "contoh": {
+        "hanzi": "今天最高三十五度。",
+        "pinyin": "Jīntiān zuì gāo sānshíwǔ dù.",
+        "arti": "Suhu tertinggi hari ini 35 derajat."
+      },
+      "audio": "suku/du4"
+    }
+  ]
+}

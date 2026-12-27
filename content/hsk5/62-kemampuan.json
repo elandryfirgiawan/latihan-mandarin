@@ -1,0 +1,290 @@
+{
+  "id": "kemampuan",
+  "judul": "Kemampuan dan pengalaman",
+  "ringkasan": "Keterampilan, praktik, pengetahuan umum, dan kebijaksanaan.",
+  "tataBahasa": [
+    {
+      "judul": "Berbakat dan baru dengan 才",
+      "pola": "才 (benda atau keterangan)",
+      "isi": "才 sebagai kata benda berarti “bakat”, seperti pada 人才. Sebagai keterangan, artinya “baru, barulah”.",
+      "contoh": [
+        {
+          "hanzi": "他很有才。",
+          "pinyin": "Tā hěn yǒu cái.",
+          "arti": "Dia berbakat."
+        },
+        {
+          "hanzi": "我昨天才学会。",
+          "pinyin": "Wǒ zuótiān cái xué huì.",
+          "arti": "Saya baru bisa kemarin."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "技能",
+      "pinyin": "jìnéng",
+      "arti": "keterampilan",
+      "contoh": {
+        "hanzi": "做饭是一种生活技能。",
+        "pinyin": "Zuò fàn shì yì zhǒng shēnghuó jìnéng.",
+        "arti": "Memasak adalah keterampilan hidup."
+      },
+      "audio": "kata/6280-80fd"
+    },
+    {
+      "hanzi": "本领",
+      "pinyin": "běnlǐng",
+      "arti": "kecakapan; keahlian",
+      "contoh": {
+        "hanzi": "他学到了真本领。",
+        "pinyin": "Tā xué dào le zhēn běnlǐng.",
+        "arti": "Dia memperoleh keahlian sejati."
+      },
+      "audio": "kata/672c-9886"
+    },
+    {
+      "hanzi": "掌握",
+      "pinyin": "zhǎngwò",
+      "arti": "menguasai",
+      "contoh": {
+        "hanzi": "他掌握了三种语言。",
+        "pinyin": "Tā zhǎngwò le sān zhǒng yǔyán.",
+        "arti": "Dia menguasai tiga bahasa."
+      },
+      "audio": "kata/638c-63e1"
+    },
+    {
+      "hanzi": "熟练",
+      "pinyin": "shúliàn",
+      "arti": "terampil; lancar",
+      "contoh": {
+        "hanzi": "他熟练地打开了机器。",
+        "pinyin": "Tā shúliàn de dǎkāi le jīqì.",
+        "arti": "Dia menyalakan mesin dengan terampil."
+      },
+      "audio": "kata/719f-7ec3"
+    },
+    {
+      "hanzi": "实践",
+      "pinyin": "shíjiàn",
+      "arti": "praktik",
+      "contoh": {
+        "hanzi": "知识来自实践。",
+        "pinyin": "Zhīshi láizì shíjiàn.",
+        "arti": "Pengetahuan berasal dari praktik."
+      },
+      "audio": "kata/5b9e-8df5"
+    },
+    {
+      "hanzi": "常识",
+      "pinyin": "chángshí",
+      "arti": "pengetahuan umum",
+      "contoh": {
+        "hanzi": "这是基本的生活常识。",
+        "pinyin": "Zhè shì jīběn de shēnghuó chángshí.",
+        "arti": "Ini pengetahuan dasar sehari-hari."
+      },
+      "audio": "kata/5e38-8bc6"
+    },
+    {
+      "hanzi": "智慧",
+      "pinyin": "zhìhuì",
+      "arti": "kebijaksanaan",
+      "contoh": {
+        "hanzi": "老人的话充满智慧。",
+        "pinyin": "Lǎorén de huà chōngmǎn zhìhuì.",
+        "arti": "Kata-kata orang tua penuh kebijaksanaan."
+      },
+      "audio": "kata/667a-6167"
+    },
+    {
+      "hanzi": "思考",
+      "pinyin": "sīkǎo",
+      "arti": "merenung; berpikir",
+      "contoh": {
+        "hanzi": "学习时要多思考。",
+        "pinyin": "Xuéxí shí yào duō sīkǎo.",
+        "arti": "Saat belajar harus banyak berpikir."
+      },
+      "audio": "kata/601d-8003"
+    },
+    {
+      "hanzi": "思维",
+      "pinyin": "sīwéi",
+      "arti": "cara berpikir",
+      "contoh": {
+        "hanzi": "他的思维很灵活。",
+        "pinyin": "Tā de sīwéi hěn línghuó.",
+        "arti": "Cara berpikirnya luwes."
+      },
+      "audio": "kata/601d-7ef4"
+    },
+    {
+      "hanzi": "思想",
+      "pinyin": "sīxiǎng",
+      "arti": "gagasan; ideologi",
+      "contoh": {
+        "hanzi": "这本书影响了我的思想。",
+        "pinyin": "Zhè běn shū yǐngxiǎng le wǒ de sīxiǎng.",
+        "arti": "Buku ini memengaruhi pemikiran saya."
+      },
+      "audio": "kata/601d-60f3"
+    },
+    {
+      "hanzi": "观念",
+      "pinyin": "guānniàn",
+      "arti": "pandangan hidup; konsep",
+      "contoh": {
+        "hanzi": "两代人的观念不同。",
+        "pinyin": "Liǎng dài rén de guānniàn bùtóng.",
+        "arti": "Pandangan dua generasi berbeda."
+      },
+      "audio": "kata/89c2-5ff5"
+    },
+    {
+      "hanzi": "意识",
+      "pinyin": "yìshí",
+      "arti": "kesadaran; menyadari",
+      "contoh": {
+        "hanzi": "他意识到自己错了。",
+        "pinyin": "Tā yìshí dào zìjǐ cuò le.",
+        "arti": "Dia menyadari dirinya salah."
+      },
+      "audio": "kata/610f-8bc6"
+    },
+    {
+      "hanzi": "想象",
+      "pinyin": "xiǎngxiàng",
+      "arti": "membayangkan; imajinasi",
+      "contoh": {
+        "hanzi": "我不能想象没有手机的生活。",
+        "pinyin": "Wǒ bù néng xiǎngxiàng méiyǒu shǒujī de shēnghuó.",
+        "arti": "Saya tidak bisa membayangkan hidup tanpa ponsel."
+      },
+      "audio": "kata/60f3-8c61"
+    },
+    {
+      "hanzi": "记忆",
+      "pinyin": "jìyì",
+      "arti": "ingatan",
+      "contoh": {
+        "hanzi": "这是我最早的记忆。",
+        "pinyin": "Zhè shì wǒ zuì zǎo de jìyì.",
+        "arti": "Ini ingatan saya yang paling awal."
+      },
+      "audio": "kata/8bb0-5fc6"
+    },
+    {
+      "hanzi": "体会",
+      "pinyin": "tǐhuì",
+      "arti": "meresapi; pemahaman dari pengalaman",
+      "contoh": {
+        "hanzi": "当了妈妈我才体会到辛苦。",
+        "pinyin": "Dāng le māma wǒ cái tǐhuì dào xīnkǔ.",
+        "arti": "Setelah menjadi ibu, saya baru merasakan susah payahnya."
+      },
+      "audio": "kata/4f53-4f1a"
+    },
+    {
+      "hanzi": "体验",
+      "pinyin": "tǐyàn",
+      "arti": "merasakan langsung",
+      "contoh": {
+        "hanzi": "我想体验农村生活。",
+        "pinyin": "Wǒ xiǎng tǐyàn nóngcūn shēnghuó.",
+        "arti": "Saya ingin merasakan kehidupan desa."
+      },
+      "audio": "kata/4f53-9a8c"
+    },
+    {
+      "hanzi": "尝试",
+      "pinyin": "chángshì",
+      "arti": "percobaan; berusaha mencoba",
+      "contoh": {
+        "hanzi": "他尝试了很多方法。",
+        "pinyin": "Tā chángshì le hěn duō fāngfǎ.",
+        "arti": "Dia mencoba banyak cara."
+      },
+      "audio": "kata/5c1d-8bd5"
+    },
+    {
+      "hanzi": "接触",
+      "pinyin": "jiēchù",
+      "arti": "kontak; bersentuhan dengan",
+      "contoh": {
+        "hanzi": "我第一次接触汉语是在大学。",
+        "pinyin": "Wǒ dì yī cì jiēchù Hànyǔ shì zài dàxué.",
+        "arti": "Pertama kali saya mengenal bahasa Mandarin di universitas."
+      },
+      "audio": "kata/63a5-89e6"
+    },
+    {
+      "hanzi": "动手",
+      "pinyin": "dòngshǒu",
+      "arti": "turun tangan; mulai mengerjakan",
+      "contoh": {
+        "hanzi": "我们自己动手做饭吧。",
+        "pinyin": "Wǒmen zìjǐ dòngshǒu zuò fàn ba.",
+        "arti": "Mari kita masak sendiri."
+      },
+      "audio": "kata/52a8-624b"
+    },
+    {
+      "hanzi": "独立",
+      "pinyin": "dúlì",
+      "arti": "mandiri; merdeka",
+      "contoh": {
+        "hanzi": "她很早就独立生活了。",
+        "pinyin": "Tā hěn zǎo jiù dúlì shēnghuó le.",
+        "arti": "Dia sudah lama hidup mandiri."
+      },
+      "audio": "kata/72ec-7acb"
+    },
+    {
+      "hanzi": "年纪",
+      "pinyin": "niánjì",
+      "arti": "umur",
+      "contoh": {
+        "hanzi": "你多大年纪了？",
+        "pinyin": "Nǐ duō dà niánjì le?",
+        "arti": "Berapa umur Anda?"
+      },
+      "audio": "kata/5e74-7eaa"
+    },
+    {
+      "hanzi": "深刻",
+      "pinyin": "shēnkè",
+      "arti": "mendalam (kesan, pemahaman)",
+      "contoh": {
+        "hanzi": "这本书给我的印象很深刻。",
+        "pinyin": "Zhè běn shū gěi wǒ de yìnxiàng hěn shēnkè.",
+        "arti": "Buku ini memberi kesan mendalam."
+      },
+      "audio": "kata/6df1-523b"
+    },
+    {
+      "hanzi": "深入",
+      "pinyin": "shēnrù",
+      "arti": "masuk ke dalam; mendetail",
+      "contoh": {
+        "hanzi": "我们深入讨论了这个问题。",
+        "pinyin": "Wǒmen shēnrù tǎolùn le zhège wèntí.",
+        "arti": "Kami membahas masalah ini secara mendalam."
+      },
+      "audio": "kata/6df1-5165"
+    },
+    {
+      "hanzi": "进一步",
+      "pinyin": "jìnyíbù",
+      "arti": "lebih lanjut",
+      "contoh": {
+        "hanzi": "我们需要进一步了解情况。",
+        "pinyin": "Wǒmen xūyào jìnyíbù liǎojiě qíngkuàng.",
+        "arti": "Kita perlu memahami keadaan lebih lanjut."
+      },
+      "audio": "kata/8fdb-4e00-6b65"
+    }
+  ]
+}

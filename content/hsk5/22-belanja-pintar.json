@@ -1,0 +1,269 @@
+{
+  "id": "belanja-pintar",
+  "judul": "Belanja dan promosi",
+  "ringkasan": "Merek, diskon, mutu, tanggal kedaluwarsa, dan pengiriman.",
+  "tataBahasa": [
+    {
+      "judul": "Menawar dengan 能不能 … 一点儿",
+      "pola": "能不能 + sifat + 一点儿",
+      "isi": "Untuk meminta sesuatu sedikit berubah, misalnya harga, letakkan 一点儿 setelah kata sifat.",
+      "contoh": [
+        {
+          "hanzi": "能不能便宜一点儿？",
+          "pinyin": "Néng bu néng piányi yìdiǎnr?",
+          "arti": "Bisakah lebih murah sedikit?"
+        },
+        {
+          "hanzi": "能不能快一点儿？",
+          "pinyin": "Néng bu néng kuài yìdiǎnr?",
+          "arti": "Bisakah lebih cepat sedikit?"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "优惠",
+      "pinyin": "yōuhuì",
+      "arti": "potongan khusus; promo",
+      "contoh": {
+        "hanzi": "今天有什么优惠？",
+        "pinyin": "Jīntiān yǒu shénme yōuhuì?",
+        "arti": "Ada promo apa hari ini?"
+      },
+      "audio": "kata/4f18-60e0"
+    },
+    {
+      "hanzi": "折扣",
+      "pinyin": "zhékòu",
+      "arti": "diskon",
+      "contoh": {
+        "hanzi": "会员可以得到折扣。",
+        "pinyin": "Huìyuán kěyǐ dédào zhékòu.",
+        "arti": "Anggota bisa mendapat diskon."
+      }
+    },
+    {
+      "hanzi": "促销",
+      "pinyin": "cùxiāo",
+      "arti": "promosi penjualan",
+      "contoh": {
+        "hanzi": "商店正在搞促销。",
+        "pinyin": "Shāngdiàn zhèngzài gǎo cùxiāo.",
+        "arti": "Toko sedang mengadakan promosi."
+      }
+    },
+    {
+      "hanzi": "售价",
+      "pinyin": "shòujià",
+      "arti": "harga jual",
+      "contoh": {
+        "hanzi": "这台电脑售价三千元。",
+        "pinyin": "Zhè tái diànnǎo shòujià sān qiān yuán.",
+        "arti": "Harga jual komputer ini tiga ribu yuan."
+      }
+    },
+    {
+      "hanzi": "涨价",
+      "pinyin": "zhǎngjià",
+      "arti": "naik harga",
+      "contoh": {
+        "hanzi": "水果又涨价了。",
+        "pinyin": "Shuǐguǒ yòu zhǎngjià le.",
+        "arti": "Buah naik harga lagi."
+      },
+      "audio": "kata/6da8-4ef7"
+    },
+    {
+      "hanzi": "物价",
+      "pinyin": "wùjià",
+      "arti": "harga barang-barang",
+      "contoh": {
+        "hanzi": "这里的物价不高。",
+        "pinyin": "Zhèlǐ de wùjià bù gāo.",
+        "arti": "Harga barang di sini tidak tinggi."
+      },
+      "audio": "kata/7269-4ef7"
+    },
+    {
+      "hanzi": "出售",
+      "pinyin": "chūshòu",
+      "arti": "menjual (resmi)",
+      "contoh": {
+        "hanzi": "这套房子正在出售。",
+        "pinyin": "Zhè tào fángzi zhèngzài chūshòu.",
+        "arti": "Rumah ini sedang dijual."
+      },
+      "audio": "kata/51fa-552e"
+    },
+    {
+      "hanzi": "销售",
+      "pinyin": "xiāoshòu",
+      "arti": "penjualan; memasarkan",
+      "contoh": {
+        "hanzi": "他负责销售。",
+        "pinyin": "Tā fùzé xiāoshòu.",
+        "arti": "Dia menangani penjualan."
+      },
+      "audio": "kata/9500-552e"
+    },
+    {
+      "hanzi": "销量",
+      "pinyin": "xiāoliàng",
+      "arti": "angka penjualan",
+      "contoh": {
+        "hanzi": "新车的销量很好。",
+        "pinyin": "Xīn chē de xiāoliàng hěn hǎo.",
+        "arti": "Angka penjualan mobil baru itu bagus."
+      }
+    },
+    {
+      "hanzi": "消费",
+      "pinyin": "xiāofèi",
+      "arti": "konsumsi; membelanjakan",
+      "contoh": {
+        "hanzi": "年轻人喜欢在网上消费。",
+        "pinyin": "Niánqīng rén xǐhuan zài wǎngshàng xiāofèi.",
+        "arti": "Anak muda suka berbelanja di internet."
+      },
+      "audio": "kata/6d88-8d39"
+    },
+    {
+      "hanzi": "消费者",
+      "pinyin": "xiāofèizhě",
+      "arti": "konsumen",
+      "contoh": {
+        "hanzi": "我们要保护消费者的权利。",
+        "pinyin": "Wǒmen yào bǎohù xiāofèizhě de quánlì.",
+        "arti": "Kita harus melindungi hak konsumen."
+      }
+    },
+    {
+      "hanzi": "品牌",
+      "pinyin": "pǐnpái",
+      "arti": "merek dagang",
+      "contoh": {
+        "hanzi": "这个品牌很有名。",
+        "pinyin": "Zhège pǐnpái hěn yǒumíng.",
+        "arti": "Merek ini terkenal."
+      }
+    },
+    {
+      "hanzi": "名牌",
+      "pinyin": "míngpái",
+      "arti": "merek ternama",
+      "contoh": {
+        "hanzi": "他只买名牌。",
+        "pinyin": "Tā zhǐ mǎi míngpái.",
+        "arti": "Dia hanya membeli merek ternama."
+      },
+      "audio": "kata/540d-724c"
+    },
+    {
+      "hanzi": "品质",
+      "pinyin": "pǐnzhì",
+      "arti": "kualitas",
+      "contoh": {
+        "hanzi": "这种茶叶品质很好。",
+        "pinyin": "Zhè zhǒng cháyè pǐnzhì hěn hǎo.",
+        "arti": "Kualitas daun teh ini bagus."
+      },
+      "audio": "kata/54c1-8d28"
+    },
+    {
+      "hanzi": "高档",
+      "pinyin": "gāodàng",
+      "arti": "kelas atas; mewah",
+      "contoh": {
+        "hanzi": "这是一家高档餐厅。",
+        "pinyin": "Zhè shì yì jiā gāodàng cāntīng.",
+        "arti": "Ini restoran kelas atas."
+      },
+      "audio": "kata/9ad8-6863"
+    },
+    {
+      "hanzi": "二手",
+      "pinyin": "èrshǒu",
+      "arti": "bekas; tangan kedua",
+      "contoh": {
+        "hanzi": "我买了一辆二手车。",
+        "pinyin": "Wǒ mǎi le yí liàng èrshǒu chē.",
+        "arti": "Saya membeli mobil bekas."
+      }
+    },
+    {
+      "hanzi": "保质期",
+      "pinyin": "bǎozhìqī",
+      "arti": "masa kedaluwarsa",
+      "contoh": {
+        "hanzi": "买食品要看保质期。",
+        "pinyin": "Mǎi shípǐn yào kàn bǎozhìqī.",
+        "arti": "Membeli makanan harus melihat masa kedaluwarsanya."
+      }
+    },
+    {
+      "hanzi": "过期",
+      "pinyin": "guòqī",
+      "arti": "kedaluwarsa",
+      "contoh": {
+        "hanzi": "牛奶已经过期了。",
+        "pinyin": "Niúnǎi yǐjīng guòqī le.",
+        "arti": "Susunya sudah kedaluwarsa."
+      }
+    },
+    {
+      "hanzi": "退",
+      "pinyin": "tuì",
+      "arti": "mengembalikan; mundur",
+      "contoh": {
+        "hanzi": "这件衣服可以退吗？",
+        "pinyin": "Zhè jiàn yīfu kěyǐ tuì ma?",
+        "arti": "Bisakah baju ini dikembalikan?"
+      },
+      "audio": "suku/tui4"
+    },
+    {
+      "hanzi": "退还",
+      "pinyin": "tuìhuán",
+      "arti": "mengembalikan (uang, barang)",
+      "contoh": {
+        "hanzi": "商店退还了我的钱。",
+        "pinyin": "Shāngdiàn tuìhuán le wǒ de qián.",
+        "arti": "Toko mengembalikan uang saya."
+      },
+      "audio": "kata/9000-8fd8"
+    },
+    {
+      "hanzi": "包装",
+      "pinyin": "bāozhuāng",
+      "arti": "kemasan; mengemas",
+      "contoh": {
+        "hanzi": "礼物的包装很漂亮。",
+        "pinyin": "Lǐwù de bāozhuāng hěn piàoliang.",
+        "arti": "Kemasan hadiahnya cantik."
+      },
+      "audio": "kata/5305-88c5"
+    },
+    {
+      "hanzi": "包裹",
+      "pinyin": "bāoguǒ",
+      "arti": "paket",
+      "contoh": {
+        "hanzi": "门口有你的包裹。",
+        "pinyin": "Ménkǒu yǒu nǐ de bāoguǒ.",
+        "arti": "Ada paketmu di depan pintu."
+      },
+      "audio": "kata/5305-88f9"
+    },
+    {
+      "hanzi": "配送",
+      "pinyin": "pèisòng",
+      "arti": "mengantarkan (barang)",
+      "contoh": {
+        "hanzi": "今天下单，明天配送。",
+        "pinyin": "Jīntiān xià dān, míngtiān pèisòng.",
+        "arti": "Pesan hari ini, diantar besok."
+      }
+    }
+  ]
+}

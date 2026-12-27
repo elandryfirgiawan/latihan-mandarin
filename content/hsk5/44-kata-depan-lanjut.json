@@ -1,0 +1,326 @@
+{
+  "id": "kata-depan-lanjut",
+  "judul": "Kata tugas tulisan resmi",
+  "ringkasan": "Berdasarkan, sejak, berpegang pada, dan terletak pada.",
+  "tataBahasa": [
+    {
+      "judul": "Menjadi dan demi dengan 为 wéi dan wèi",
+      "pola": "为 wèi + tujuan / kata kerja + 为 wéi",
+      "isi": "为 dibaca wèi saat berarti “untuk, demi”. Dibaca wéi setelah kata kerja, artinya “menjadi, sebagai”.",
+      "contoh": [
+        {
+          "hanzi": "我为你高兴。",
+          "pinyin": "Wǒ wèi nǐ gāoxìng.",
+          "arti": "Saya ikut senang untukmu."
+        },
+        {
+          "hanzi": "大家选他为班长。",
+          "pinyin": "Dàjiā xuǎn tā wéi bānzhǎng.",
+          "arti": "Semua memilihnya sebagai ketua kelas."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "据",
+      "pinyin": "jù",
+      "arti": "menurut (sumber)",
+      "contoh": {
+        "hanzi": "据我了解，他已经结婚了。",
+        "pinyin": "Jù wǒ liǎojiě, tā yǐjīng jiéhūn le.",
+        "arti": "Setahu saya, dia sudah menikah."
+      }
+    },
+    {
+      "hanzi": "依据",
+      "pinyin": "yījù",
+      "arti": "berdasar; dasar",
+      "contoh": {
+        "hanzi": "依据规定，这里不能停车。",
+        "pinyin": "Yījù guīdìng, zhèlǐ bù néng tíngchē.",
+        "arti": "Berdasarkan peraturan, dilarang parkir di sini."
+      },
+      "audio": "kata/4f9d-636e"
+    },
+    {
+      "hanzi": "凭",
+      "pinyin": "píng",
+      "arti": "dengan mengandalkan; atas dasar",
+      "contoh": {
+        "hanzi": "凭票入场。",
+        "pinyin": "Píng piào rù chǎng.",
+        "arti": "Masuk dengan menunjukkan tiket."
+      },
+      "audio": "suku/ping2"
+    },
+    {
+      "hanzi": "凭借",
+      "pinyin": "píngjiè",
+      "arti": "berbekal",
+      "contoh": {
+        "hanzi": "他凭借努力获得了成功。",
+        "pinyin": "Tā píngjiè nǔlì huòdé le chénggōng.",
+        "arti": "Berbekal usaha keras, dia meraih kesuksesan."
+      }
+    },
+    {
+      "hanzi": "依靠",
+      "pinyin": "yīkào",
+      "arti": "bergantung pada",
+      "contoh": {
+        "hanzi": "他依靠自己的能力生活。",
+        "pinyin": "Tā yīkào zìjǐ de nénglì shēnghuó.",
+        "arti": "Dia hidup bergantung pada kemampuannya sendiri."
+      },
+      "audio": "kata/4f9d-9760"
+    },
+    {
+      "hanzi": "自从",
+      "pinyin": "zìcóng",
+      "arti": "semenjak",
+      "contoh": {
+        "hanzi": "自从搬家以后，我很少见到他。",
+        "pinyin": "Zìcóng bānjiā yǐhòu, wǒ hěn shǎo jiàn dào tā.",
+        "arti": "Semenjak pindah rumah, saya jarang bertemu dengannya."
+      },
+      "audio": "kata/81ea-4ece"
+    },
+    {
+      "hanzi": "至",
+      "pinyin": "zhì",
+      "arti": "hingga (tulisan)",
+      "contoh": {
+        "hanzi": "会议从九点至十一点。",
+        "pinyin": "Huìyì cóng jiǔ diǎn zhì shíyī diǎn.",
+        "arti": "Rapat dari pukul sembilan hingga sebelas."
+      },
+      "audio": "suku/zhi4"
+    },
+    {
+      "hanzi": "在于",
+      "pinyin": "zàiyú",
+      "arti": "terletak pada; bergantung pada",
+      "contoh": {
+        "hanzi": "问题在于我们没有时间。",
+        "pinyin": "Wèntí zàiyú wǒmen méiyǒu shíjiān.",
+        "arti": "Masalahnya terletak pada tidak adanya waktu."
+      },
+      "audio": "kata/5728-4e8e"
+    },
+    {
+      "hanzi": "等于",
+      "pinyin": "děngyú",
+      "arti": "sama dengan",
+      "contoh": {
+        "hanzi": "二加三等于五。",
+        "pinyin": "Èr jiā sān děngyú wǔ.",
+        "arti": "Dua tambah tiga sama dengan lima."
+      },
+      "audio": "kata/7b49-4e8e"
+    },
+    {
+      "hanzi": "大于",
+      "pinyin": "dàyú",
+      "arti": "lebih besar daripada",
+      "contoh": {
+        "hanzi": "他的作用大于我。",
+        "pinyin": "Tā de zuòyòng dàyú wǒ.",
+        "arti": "Perannya lebih besar daripada saya."
+      },
+      "audio": "kata/5927-4e8e"
+    },
+    {
+      "hanzi": "小于",
+      "pinyin": "xiǎoyú",
+      "arti": "lebih kecil daripada",
+      "contoh": {
+        "hanzi": "这个数小于十。",
+        "pinyin": "Zhège shù xiǎoyú shí.",
+        "arti": "Bilangan ini lebih kecil daripada sepuluh."
+      }
+    },
+    {
+      "hanzi": "属于",
+      "pinyin": "shǔyú",
+      "arti": "termasuk; milik",
+      "contoh": {
+        "hanzi": "这本书属于图书馆。",
+        "pinyin": "Zhè běn shū shǔyú túshūguǎn.",
+        "arti": "Buku ini milik perpustakaan."
+      },
+      "audio": "kata/5c5e-4e8e"
+    },
+    {
+      "hanzi": "处于",
+      "pinyin": "chǔyú",
+      "arti": "berada dalam (keadaan)",
+      "contoh": {
+        "hanzi": "他处于危险之中。",
+        "pinyin": "Tā chǔyú wēixiǎn zhīzhōng.",
+        "arti": "Dia berada dalam bahaya."
+      },
+      "audio": "kata/5904-4e8e"
+    },
+    {
+      "hanzi": "出自",
+      "pinyin": "chūzì",
+      "arti": "berasal dari (karya, sumber)",
+      "contoh": {
+        "hanzi": "这句话出自一首古诗。",
+        "pinyin": "Zhè jù huà chūzì yì shǒu gǔshī.",
+        "arti": "Kalimat ini berasal dari sebuah puisi kuno."
+      }
+    },
+    {
+      "hanzi": "有助于",
+      "pinyin": "yǒuzhùyú",
+      "arti": "membantu; berguna bagi",
+      "contoh": {
+        "hanzi": "散步有助于消化。",
+        "pinyin": "Sànbù yǒuzhùyú xiāohuà.",
+        "arti": "Berjalan santai membantu pencernaan."
+      }
+    },
+    {
+      "hanzi": "敢于",
+      "pinyin": "gǎnyú",
+      "arti": "berani (melakukan)",
+      "contoh": {
+        "hanzi": "他敢于提出不同的意见。",
+        "pinyin": "Tā gǎnyú tíchū bùtóng de yìjiàn.",
+        "arti": "Dia berani mengemukakan pendapat berbeda."
+      },
+      "audio": "kata/6562-4e8e"
+    },
+    {
+      "hanzi": "善于",
+      "pinyin": "shànyú",
+      "arti": "pandai dalam",
+      "contoh": {
+        "hanzi": "她善于跟人沟通。",
+        "pinyin": "Tā shànyú gēn rén gōutōng.",
+        "arti": "Dia pandai berkomunikasi dengan orang."
+      },
+      "audio": "kata/5584-4e8e"
+    },
+    {
+      "hanzi": "擅长",
+      "pinyin": "shàncháng",
+      "arti": "mahir",
+      "contoh": {
+        "hanzi": "他擅长画画。",
+        "pinyin": "Tā shàncháng huà huà.",
+        "arti": "Dia mahir melukis."
+      },
+      "audio": "kata/64c5-957f"
+    },
+    {
+      "hanzi": "替",
+      "pinyin": "tì",
+      "arti": "menggantikan; untuk (seseorang)",
+      "contoh": {
+        "hanzi": "我替你去吧。",
+        "pinyin": "Wǒ tì nǐ qù ba.",
+        "arti": "Biar saya yang pergi menggantikanmu."
+      },
+      "audio": "suku/ti4"
+    },
+    {
+      "hanzi": "同",
+      "pinyin": "tóng",
+      "arti": "sama; bersama",
+      "contoh": {
+        "hanzi": "我们同岁。",
+        "pinyin": "Wǒmen tóng suì.",
+        "arti": "Kami seumur."
+      },
+      "audio": "suku/tong2"
+    },
+    {
+      "hanzi": "所",
+      "pinyin": "suǒ",
+      "arti": "partikel penanda objek; kata penggolong gedung",
+      "contoh": {
+        "hanzi": "这是我所知道的。",
+        "pinyin": "Zhè shì wǒ suǒ zhīdào de.",
+        "arti": "Itulah yang saya ketahui."
+      },
+      "audio": "suku/suo3"
+    },
+    {
+      "hanzi": "其",
+      "pinyin": "qí",
+      "arti": "-nya; itu (tulisan)",
+      "contoh": {
+        "hanzi": "这本书及其作者都很有名。",
+        "pinyin": "Zhè běn shū jí qí zuòzhě dōu hěn yǒumíng.",
+        "arti": "Buku ini dan pengarangnya sama-sama terkenal."
+      },
+      "audio": "suku/qi2"
+    },
+    {
+      "hanzi": "其余",
+      "pinyin": "qíyú",
+      "arti": "sisanya; selebihnya",
+      "contoh": {
+        "hanzi": "其余的人在外面等。",
+        "pinyin": "Qíyú de rén zài wàimiàn děng.",
+        "arti": "Yang lainnya menunggu di luar."
+      },
+      "audio": "kata/5176-4f59"
+    },
+    {
+      "hanzi": "式",
+      "pinyin": "shì",
+      "arti": "gaya; tipe (akhiran)",
+      "contoh": {
+        "hanzi": "这是一座中式房子。",
+        "pinyin": "Zhè shì yí zuò zhōngshì fángzi.",
+        "arti": "Ini rumah bergaya Tiongkok."
+      },
+      "audio": "suku/shi4"
+    },
+    {
+      "hanzi": "视为",
+      "pinyin": "shìwéi",
+      "arti": "dipandang sebagai",
+      "contoh": {
+        "hanzi": "他把我视为朋友。",
+        "pinyin": "Tā bǎ wǒ shìwéi péngyou.",
+        "arti": "Dia memandang saya sebagai teman."
+      }
+    },
+    {
+      "hanzi": "当作",
+      "pinyin": "dàngzuò",
+      "arti": "menganggap sebagai",
+      "contoh": {
+        "hanzi": "她把我当作亲人。",
+        "pinyin": "Tā bǎ wǒ dàngzuò qīnrén.",
+        "arti": "Dia menganggap saya sebagai keluarga."
+      }
+    },
+    {
+      "hanzi": "当成",
+      "pinyin": "dàngchéng",
+      "arti": "mengira; memperlakukan sebagai",
+      "contoh": {
+        "hanzi": "别把我当成孩子。",
+        "pinyin": "Bié bǎ wǒ dàngchéng háizi.",
+        "arti": "Jangan perlakukan saya sebagai anak kecil."
+      }
+    },
+    {
+      "hanzi": "看作",
+      "pinyin": "kànzuò",
+      "arti": "melihat sebagai",
+      "contoh": {
+        "hanzi": "他把工作看作生命。",
+        "pinyin": "Tā bǎ gōngzuò kànzuò shēngmìng.",
+        "arti": "Dia melihat pekerjaan sebagai hidupnya."
+      },
+      "audio": "kata/770b-4f5c"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "id": "hewan-liar",
+  "judul": "Hewan dan tumbuhan",
+  "ringkasan": "Gajah, kera, kupu-kupu, benih, dan tumbuh.",
+  "tataBahasa": [
+    {
+      "judul": "Hebat dan keras kepala dengan 牛",
+      "pola": "orang + 真牛",
+      "isi": "Dalam percakapan santai, 牛 yang berarti “sapi” juga dipakai untuk memuji: “hebat sekali”.",
+      "contoh": [
+        {
+          "hanzi": "你考了一百分，真牛！",
+          "pinyin": "Nǐ kǎo le yì bǎi fēn, zhēn niú!",
+          "arti": "Kamu dapat nilai seratus, hebat!"
+        },
+        {
+          "hanzi": "他的技术很牛。",
+          "pinyin": "Tā de jìshù hěn niú.",
+          "arti": "Keterampilannya hebat."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "大象",
+      "pinyin": "dàxiàng",
+      "arti": "gajah",
+      "contoh": {
+        "hanzi": "大象的鼻子很长。",
+        "pinyin": "Dàxiàng de bízi hěn cháng.",
+        "arti": "Belalai gajah panjang."
+      }
+    },
+    {
+      "hanzi": "猴子",
+      "pinyin": "hóuzi",
+      "arti": "kera; monyet",
+      "contoh": {
+        "hanzi": "猴子喜欢吃香蕉。",
+        "pinyin": "Hóuzi xǐhuan chī xiāngjiāo.",
+        "arti": "Monyet suka makan pisang."
+      },
+      "audio": "kata/7334-5b50"
+    },
+    {
+      "hanzi": "兔子",
+      "pinyin": "tùzi",
+      "arti": "kelinci",
+      "contoh": {
+        "hanzi": "兔子的耳朵很长。",
+        "pinyin": "Tùzi de ěrduo hěn cháng.",
+        "arti": "Telinga kelinci panjang."
+      },
+      "audio": "kata/5154-5b50"
+    },
+    {
+      "hanzi": "猪",
+      "pinyin": "zhū",
+      "arti": "babi",
+      "contoh": {
+        "hanzi": "农民养了十头猪。",
+        "pinyin": "Nóngmín yǎng le shí tóu zhū.",
+        "arti": "Petani memelihara sepuluh ekor babi."
+      },
+      "audio": "suku/zhu1"
+    },
+    {
+      "hanzi": "鸭子",
+      "pinyin": "yāzi",
+      "arti": "bebek",
+      "contoh": {
+        "hanzi": "河里有几只鸭子。",
+        "pinyin": "Hé li yǒu jǐ zhī yāzi.",
+        "arti": "Di sungai ada beberapa ekor bebek."
+      },
+      "audio": "kata/9e2d-5b50"
+    },
+    {
+      "hanzi": "蛇",
+      "pinyin": "shé",
+      "arti": "ular",
+      "contoh": {
+        "hanzi": "我最怕蛇。",
+        "pinyin": "Wǒ zuì pà shé.",
+        "arti": "Saya paling takut ular."
+      },
+      "audio": "suku/she2"
+    },
+    {
+      "hanzi": "龙",
+      "pinyin": "lóng",
+      "arti": "naga",
+      "contoh": {
+        "hanzi": "龙是中国文化的象征。",
+        "pinyin": "Lóng shì Zhōngguó wénhuà de xiàngzhēng.",
+        "arti": "Naga adalah lambang budaya Tiongkok."
+      },
+      "audio": "suku/long2"
+    },
+    {
+      "hanzi": "昆虫",
+      "pinyin": "kūnchóng",
+      "arti": "serangga",
+      "contoh": {
+        "hanzi": "昆虫一般有六条腿。",
+        "pinyin": "Kūnchóng yìbān yǒu liù tiáo tuǐ.",
+        "arti": "Serangga umumnya punya enam kaki."
+      },
+      "audio": "kata/6606-866b"
+    },
+    {
+      "hanzi": "虫子",
+      "pinyin": "chóngzi",
+      "arti": "serangga kecil; ulat",
+      "contoh": {
+        "hanzi": "苹果里有一只虫子。",
+        "pinyin": "Píngguǒ li yǒu yì zhī chóngzi.",
+        "arti": "Di dalam apel ada seekor ulat."
+      },
+      "audio": "kata/866b-5b50"
+    },
+    {
+      "hanzi": "蝴蝶",
+      "pinyin": "húdié",
+      "arti": "kupu-kupu",
+      "contoh": {
+        "hanzi": "花上落着一只蝴蝶。",
+        "pinyin": "Huā shang luò zhe yì zhī húdié.",
+        "arti": "Seekor kupu-kupu hinggap di bunga."
+      },
+      "audio": "kata/8774-8776"
+    },
+    {
+      "hanzi": "宠物",
+      "pinyin": "chǒngwù",
+      "arti": "hewan peliharaan",
+      "contoh": {
+        "hanzi": "这个小区可以养宠物。",
+        "pinyin": "Zhège xiǎoqū kěyǐ yǎng chǒngwù.",
+        "arti": "Kompleks ini mengizinkan hewan peliharaan."
+      }
+    },
+    {
+      "hanzi": "翅膀",
+      "pinyin": "chìbǎng",
+      "arti": "sayap",
+      "contoh": {
+        "hanzi": "蝴蝶的翅膀很漂亮。",
+        "pinyin": "Húdié de chìbǎng hěn piàoliang.",
+        "arti": "Sayap kupu-kupu cantik."
+      },
+      "audio": "kata/7fc5-8180"
+    },
+    {
+      "hanzi": "尾巴",
+      "pinyin": "wěiba",
+      "arti": "ekor",
+      "contoh": {
+        "hanzi": "小狗高兴得摇尾巴。",
+        "pinyin": "Xiǎo gǒu gāoxìng de yáo wěiba.",
+        "arti": "Anjing kecil itu mengibaskan ekor karena senang."
+      },
+      "audio": "kata/5c3e-5df4"
+    },
+    {
+      "hanzi": "竹子",
+      "pinyin": "zhúzi",
+      "arti": "bambu",
+      "contoh": {
+        "hanzi": "大熊猫爱吃竹子。",
+        "pinyin": "Dàxióngmāo ài chī zhúzi.",
+        "arti": "Panda suka makan bambu."
+      },
+      "audio": "kata/7af9-5b50"
+    },
+    {
+      "hanzi": "玫瑰",
+      "pinyin": "méigui",
+      "arti": "mawar",
+      "contoh": {
+        "hanzi": "他送给女朋友一束玫瑰。",
+        "pinyin": "Tā sòng gěi nǚpéngyou yí shù méigui.",
+        "arti": "Dia memberi pacarnya seikat mawar."
+      },
+      "audio": "kata/73ab-7470"
+    },
+    {
+      "hanzi": "朵",
+      "pinyin": "duǒ",
+      "arti": "kuntum (kata penggolong)",
+      "contoh": {
+        "hanzi": "她头上戴着一朵花。",
+        "pinyin": "Tā tóu shang dài zhe yì duǒ huā.",
+        "arti": "Di kepalanya terpasang sekuntum bunga."
+      },
+      "audio": "suku/duo3"
+    },
+    {
+      "hanzi": "束",
+      "pinyin": "shù",
+      "arti": "ikat (kata penggolong)",
+      "contoh": {
+        "hanzi": "桌子上有一束鲜花。",
+        "pinyin": "Zhuōzi shang yǒu yí shù xiānhuā.",
+        "arti": "Di atas meja ada seikat bunga segar."
+      },
+      "audio": "suku/shu4"
+    },
+    {
+      "hanzi": "种子",
+      "pinyin": "zhǒngzi",
+      "arti": "benih",
+      "contoh": {
+        "hanzi": "春天把种子放进土里。",
+        "pinyin": "Chūntiān bǎ zhǒngzi fàng jìn tǔ li.",
+        "arti": "Musim semi, benih dimasukkan ke tanah."
+      },
+      "audio": "kata/79cd-5b50"
+    },
+    {
+      "hanzi": "种植",
+      "pinyin": "zhòngzhí",
+      "arti": "membudidayakan; menanam",
+      "contoh": {
+        "hanzi": "这里种植了很多茶树。",
+        "pinyin": "Zhèlǐ zhòngzhí le hěn duō cháshù.",
+        "arti": "Di sini dibudidayakan banyak pohon teh."
+      },
+      "audio": "kata/79cd-690d"
+    },
+    {
+      "hanzi": "果实",
+      "pinyin": "guǒshí",
+      "arti": "buah hasil tanaman",
+      "contoh": {
+        "hanzi": "秋天树上结满了果实。",
+        "pinyin": "Qiūtiān shù shang jiē mǎn le guǒshí.",
+        "arti": "Di musim gugur pohon penuh buah."
+      },
+      "audio": "kata/679c-5b9e"
+    },
+    {
+      "hanzi": "生长",
+      "pinyin": "shēngzhǎng",
+      "arti": "tumbuh (tanaman)",
+      "contoh": {
+        "hanzi": "这种植物生长得很快。",
+        "pinyin": "Zhè zhǒng zhíwù shēngzhǎng de hěn kuài.",
+        "arti": "Tumbuhan ini tumbuh cepat."
+      },
+      "audio": "kata/751f-957f"
+    },
+    {
+      "hanzi": "树木",
+      "pinyin": "shùmù",
+      "arti": "pepohonan",
+      "contoh": {
+        "hanzi": "山上的树木很多。",
+        "pinyin": "Shān shang de shùmù hěn duō.",
+        "arti": "Di gunung ada banyak pepohonan."
+      },
+      "audio": "kata/6811-6728"
+    }
+  ]
+}

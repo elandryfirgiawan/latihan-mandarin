@@ -1,0 +1,273 @@
+{
+  "id": "uang-bank",
+  "judul": "Uang dan perbankan",
+  "ringkasan": "Tabungan, kurs, pajak, ongkos, dan berhemat.",
+  "tataBahasa": [
+    {
+      "judul": "Menghitung uang dengan 笔",
+      "pola": "angka + 笔 + uang",
+      "isi": "笔 yang berarti “pena” juga kata penggolong untuk sejumlah uang atau transaksi.",
+      "contoh": [
+        {
+          "hanzi": "他存了一笔钱。",
+          "pinyin": "Tā cún le yì bǐ qián.",
+          "arti": "Dia menabung sejumlah uang."
+        },
+        {
+          "hanzi": "这笔生意很重要。",
+          "pinyin": "Zhè bǐ shēngyi hěn zhòngyào.",
+          "arti": "Transaksi ini penting."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "人民币",
+      "pinyin": "rénmínbì",
+      "arti": "renminbi (mata uang Tiongkok)",
+      "contoh": {
+        "hanzi": "我想换一千块人民币。",
+        "pinyin": "Wǒ xiǎng huàn yì qiān kuài rénmínbì.",
+        "arti": "Saya ingin menukar seribu yuan."
+      },
+      "audio": "kata/4eba-6c11-5e01"
+    },
+    {
+      "hanzi": "汇率",
+      "pinyin": "huìlǜ",
+      "arti": "kurs",
+      "contoh": {
+        "hanzi": "今天的汇率是多少？",
+        "pinyin": "Jīntiān de huìlǜ shì duōshao?",
+        "arti": "Berapa kurs hari ini?"
+      },
+      "audio": "kata/6c47-7387"
+    },
+    {
+      "hanzi": "存款",
+      "pinyin": "cúnkuǎn",
+      "arti": "tabungan; simpanan",
+      "contoh": {
+        "hanzi": "他有一些存款。",
+        "pinyin": "Tā yǒu yìxiē cúnkuǎn.",
+        "arti": "Dia punya sedikit tabungan."
+      },
+      "audio": "kata/5b58-6b3e"
+    },
+    {
+      "hanzi": "账户",
+      "pinyin": "zhànghù",
+      "arti": "rekening",
+      "contoh": {
+        "hanzi": "钱已经到您的账户了。",
+        "pinyin": "Qián yǐjīng dào nín de zhànghù le.",
+        "arti": "Uangnya sudah masuk ke rekening Anda."
+      }
+    },
+    {
+      "hanzi": "账号",
+      "pinyin": "zhànghào",
+      "arti": "nomor akun; nama akun",
+      "contoh": {
+        "hanzi": "我忘了我的账号。",
+        "pinyin": "Wǒ wàng le wǒ de zhànghào.",
+        "arti": "Saya lupa akun saya."
+      }
+    },
+    {
+      "hanzi": "充值",
+      "pinyin": "chōngzhí",
+      "arti": "isi ulang saldo",
+      "contoh": {
+        "hanzi": "我要给手机充值。",
+        "pinyin": "Wǒ yào gěi shǒujī chōngzhí.",
+        "arti": "Saya mau mengisi pulsa ponsel."
+      }
+    },
+    {
+      "hanzi": "话费",
+      "pinyin": "huàfèi",
+      "arti": "biaya telepon; pulsa",
+      "contoh": {
+        "hanzi": "这个月话费是五十元。",
+        "pinyin": "Zhège yuè huàfèi shì wǔshí yuán.",
+        "arti": "Biaya telepon bulan ini lima puluh yuan."
+      }
+    },
+    {
+      "hanzi": "运费",
+      "pinyin": "yùnfèi",
+      "arti": "ongkos kirim",
+      "contoh": {
+        "hanzi": "买两件就不收运费。",
+        "pinyin": "Mǎi liǎng jiàn jiù bù shōu yùnfèi.",
+        "arti": "Beli dua, ongkos kirimnya gratis."
+      }
+    },
+    {
+      "hanzi": "花费",
+      "pinyin": "huāfèi",
+      "arti": "pengeluaran; menghabiskan",
+      "contoh": {
+        "hanzi": "这次旅行花费不少。",
+        "pinyin": "Zhè cì lǚxíng huāfèi bù shǎo.",
+        "arti": "Perjalanan ini menghabiskan cukup banyak uang."
+      },
+      "audio": "kata/82b1-8d39"
+    },
+    {
+      "hanzi": "节省",
+      "pinyin": "jiéshěng",
+      "arti": "menghemat (waktu, uang)",
+      "contoh": {
+        "hanzi": "坐地铁能节省时间。",
+        "pinyin": "Zuò dìtiě néng jiéshěng shíjiān.",
+        "arti": "Naik MRT bisa menghemat waktu."
+      },
+      "audio": "kata/8282-7701"
+    },
+    {
+      "hanzi": "挣",
+      "pinyin": "zhèng",
+      "arti": "mencari nafkah; memperoleh uang",
+      "contoh": {
+        "hanzi": "他自己挣学费。",
+        "pinyin": "Tā zìjǐ zhèng xuéfèi.",
+        "arti": "Dia mencari sendiri uang kuliahnya."
+      },
+      "audio": "suku/zheng4"
+    },
+    {
+      "hanzi": "欠",
+      "pinyin": "qiàn",
+      "arti": "berutang",
+      "contoh": {
+        "hanzi": "我还欠他一百块。",
+        "pinyin": "Wǒ hái qiàn tā yì bǎi kuài.",
+        "arti": "Saya masih berutang seratus yuan padanya."
+      },
+      "audio": "suku/qian4"
+    },
+    {
+      "hanzi": "赔",
+      "pinyin": "péi",
+      "arti": "mengganti rugi",
+      "contoh": {
+        "hanzi": "弄坏了要赔。",
+        "pinyin": "Nòng huài le yào péi.",
+        "arti": "Kalau rusak harus diganti."
+      },
+      "audio": "suku/pei2"
+    },
+    {
+      "hanzi": "亏",
+      "pinyin": "kuī",
+      "arti": "merugi",
+      "contoh": {
+        "hanzi": "他做生意亏了钱。",
+        "pinyin": "Tā zuò shēngyi kuī le qián.",
+        "arti": "Dia rugi dalam berdagang."
+      },
+      "audio": "suku/kui1"
+    },
+    {
+      "hanzi": "捐",
+      "pinyin": "juān",
+      "arti": "menyumbang",
+      "contoh": {
+        "hanzi": "她把旧衣服捐了。",
+        "pinyin": "Tā bǎ jiù yīfu juān le.",
+        "arti": "Dia menyumbangkan baju lamanya."
+      },
+      "audio": "suku/juan1"
+    },
+    {
+      "hanzi": "税",
+      "pinyin": "shuì",
+      "arti": "pajak",
+      "contoh": {
+        "hanzi": "买房子要交税。",
+        "pinyin": "Mǎi fángzi yào jiāo shuì.",
+        "arti": "Membeli rumah harus membayar pajak."
+      },
+      "audio": "suku/shui4"
+    },
+    {
+      "hanzi": "保险",
+      "pinyin": "bǎoxiǎn",
+      "arti": "asuransi",
+      "contoh": {
+        "hanzi": "我给车买了保险。",
+        "pinyin": "Wǒ gěi chē mǎi le bǎoxiǎn.",
+        "arti": "Saya membeli asuransi untuk mobil."
+      },
+      "audio": "kata/4fdd-9669"
+    },
+    {
+      "hanzi": "黄金",
+      "pinyin": "huángjīn",
+      "arti": "emas",
+      "contoh": {
+        "hanzi": "黄金的价格上涨了。",
+        "pinyin": "Huángjīn de jiàgé shàngzhǎng le.",
+        "arti": "Harga emas naik."
+      },
+      "audio": "kata/9ec4-91d1"
+    },
+    {
+      "hanzi": "压岁钱",
+      "pinyin": "yāsuìqián",
+      "arti": "uang angpau untuk anak",
+      "contoh": {
+        "hanzi": "孩子们都在等压岁钱。",
+        "pinyin": "Háizimen dōu zài děng yāsuìqián.",
+        "arti": "Anak-anak menunggu uang angpau."
+      }
+    },
+    {
+      "hanzi": "富",
+      "pinyin": "fù",
+      "arti": "kaya",
+      "contoh": {
+        "hanzi": "他们家很富。",
+        "pinyin": "Tāmen jiā hěn fù.",
+        "arti": "Keluarga mereka kaya."
+      },
+      "audio": "suku/fu4"
+    },
+    {
+      "hanzi": "富有",
+      "pinyin": "fùyǒu",
+      "arti": "kaya raya; penuh dengan",
+      "contoh": {
+        "hanzi": "他是个富有的商人。",
+        "pinyin": "Tā shì gè fùyǒu de shāngrén.",
+        "arti": "Dia pedagang kaya raya."
+      },
+      "audio": "kata/5bcc-6709"
+    },
+    {
+      "hanzi": "穷",
+      "pinyin": "qióng",
+      "arti": "miskin",
+      "contoh": {
+        "hanzi": "他小时候家里很穷。",
+        "pinyin": "Tā xiǎo shíhou jiāli hěn qióng.",
+        "arti": "Waktu kecil keluarganya miskin."
+      },
+      "audio": "suku/qiong2"
+    },
+    {
+      "hanzi": "资金",
+      "pinyin": "zījīn",
+      "arti": "dana; modal",
+      "contoh": {
+        "hanzi": "公司缺少资金。",
+        "pinyin": "Gōngsī quēshǎo zījīn.",
+        "arti": "Perusahaan kekurangan dana."
+      },
+      "audio": "kata/8d44-91d1"
+    }
+  ]
+}

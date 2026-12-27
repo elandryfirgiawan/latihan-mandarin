@@ -1,0 +1,276 @@
+{
+  "id": "pertandingan",
+  "judul": "Pertandingan",
+  "ringkasan": "Final, juara, wasit, rekor, dan kerja keras.",
+  "tataBahasa": [
+    {
+      "judul": "Tim dan antrean dengan 队",
+      "pola": "队 (benda) / 排队",
+      "isi": "队 berarti “tim” dan juga “antrean”.",
+      "contoh": [
+        {
+          "hanzi": "我们队赢了。",
+          "pinyin": "Wǒmen duì yíng le.",
+          "arti": "Tim kami menang."
+        },
+        {
+          "hanzi": "买票要排队。",
+          "pinyin": "Mǎi piào yào páiduì.",
+          "arti": "Membeli tiket harus antre."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "决赛",
+      "pinyin": "juésài",
+      "arti": "babak final",
+      "contoh": {
+        "hanzi": "我们进入了决赛。",
+        "pinyin": "Wǒmen jìnrù le juésài.",
+        "arti": "Kami masuk ke babak final."
+      },
+      "audio": "kata/51b3-8d5b"
+    },
+    {
+      "hanzi": "冠军",
+      "pinyin": "guànjūn",
+      "arti": "juara pertama",
+      "contoh": {
+        "hanzi": "她得了世界冠军。",
+        "pinyin": "Tā dé le shìjiè guànjūn.",
+        "arti": "Dia menjadi juara dunia."
+      },
+      "audio": "kata/51a0-519b"
+    },
+    {
+      "hanzi": "选手",
+      "pinyin": "xuǎnshǒu",
+      "arti": "peserta lomba",
+      "contoh": {
+        "hanzi": "选手们都准备好了。",
+        "pinyin": "Xuǎnshǒumen dōu zhǔnbèi hǎo le.",
+        "arti": "Para peserta sudah siap."
+      },
+      "audio": "kata/9009-624b"
+    },
+    {
+      "hanzi": "对手",
+      "pinyin": "duìshǒu",
+      "arti": "lawan tanding",
+      "contoh": {
+        "hanzi": "今天的对手很强。",
+        "pinyin": "Jīntiān de duìshǒu hěn qiáng.",
+        "arti": "Lawan hari ini kuat."
+      },
+      "audio": "kata/5bf9-624b"
+    },
+    {
+      "hanzi": "队伍",
+      "pinyin": "duìwu",
+      "arti": "barisan; pasukan",
+      "contoh": {
+        "hanzi": "我们的队伍很整齐。",
+        "pinyin": "Wǒmen de duìwu hěn zhěngqí.",
+        "arti": "Barisan kami rapi."
+      },
+      "audio": "kata/961f-4f0d"
+    },
+    {
+      "hanzi": "裁判",
+      "pinyin": "cáipàn",
+      "arti": "wasit",
+      "contoh": {
+        "hanzi": "球迷对裁判不满。",
+        "pinyin": "Qiúmí duì cáipàn bùmǎn.",
+        "arti": "Penggemar tidak puas dengan wasit."
+      },
+      "audio": "kata/88c1-5224"
+    },
+    {
+      "hanzi": "比分",
+      "pinyin": "bǐfēn",
+      "arti": "skor pertandingan",
+      "contoh": {
+        "hanzi": "现在的比分是二比一。",
+        "pinyin": "Xiànzài de bǐfēn shì èr bǐ yī.",
+        "arti": "Skor sekarang dua satu."
+      },
+      "audio": "kata/6bd4-5206"
+    },
+    {
+      "hanzi": "胜",
+      "pinyin": "shèng",
+      "arti": "menang (ringkas)",
+      "contoh": {
+        "hanzi": "这场比赛我们胜了。",
+        "pinyin": "Zhè chǎng bǐsài wǒmen shèng le.",
+        "arti": "Pertandingan ini kami menangkan."
+      },
+      "audio": "suku/sheng4"
+    },
+    {
+      "hanzi": "胜利",
+      "pinyin": "shènglì",
+      "arti": "kemenangan",
+      "contoh": {
+        "hanzi": "胜利属于努力的人。",
+        "pinyin": "Shènglì shǔyú nǔlì de rén.",
+        "arti": "Kemenangan milik orang yang berusaha."
+      },
+      "audio": "kata/80dc-5229"
+    },
+    {
+      "hanzi": "领先",
+      "pinyin": "lǐngxiān",
+      "arti": "memimpin; unggul",
+      "contoh": {
+        "hanzi": "我们队领先两分。",
+        "pinyin": "Wǒmen duì lǐngxiān liǎng fēn.",
+        "arti": "Tim kami unggul dua angka."
+      },
+      "audio": "kata/9886-5148"
+    },
+    {
+      "hanzi": "纪录",
+      "pinyin": "jìlù",
+      "arti": "rekor",
+      "contoh": {
+        "hanzi": "他打破了世界纪录。",
+        "pinyin": "Tā dǎpò le shìjiè jìlù.",
+        "arti": "Dia memecahkan rekor dunia."
+      }
+    },
+    {
+      "hanzi": "打破",
+      "pinyin": "dǎpò",
+      "arti": "memecahkan (rekor, kebiasaan)",
+      "contoh": {
+        "hanzi": "谁打破了玻璃？",
+        "pinyin": "Shéi dǎpò le bōli?",
+        "arti": "Siapa yang memecahkan kaca?"
+      },
+      "audio": "kata/6253-7834"
+    },
+    {
+      "hanzi": "跑道",
+      "pinyin": "pǎodào",
+      "arti": "lintasan lari; landasan pacu",
+      "contoh": {
+        "hanzi": "运动员站在跑道上。",
+        "pinyin": "Yùndòngyuán zhàn zài pǎodào shang.",
+        "arti": "Atlet berdiri di lintasan."
+      },
+      "audio": "kata/8dd1-9053"
+    },
+    {
+      "hanzi": "跳高",
+      "pinyin": "tiàogāo",
+      "arti": "lompat tinggi",
+      "contoh": {
+        "hanzi": "他参加了跳高比赛。",
+        "pinyin": "Tā cānjiā le tiàogāo bǐsài.",
+        "arti": "Dia mengikuti lomba lompat tinggi."
+      },
+      "audio": "kata/8df3-9ad8"
+    },
+    {
+      "hanzi": "跳远",
+      "pinyin": "tiàoyuǎn",
+      "arti": "lompat jauh",
+      "contoh": {
+        "hanzi": "跳远是我最喜欢的运动。",
+        "pinyin": "Tiàoyuǎn shì wǒ zuì xǐhuan de yùndòng.",
+        "arti": "Lompat jauh olahraga favorit saya."
+      },
+      "audio": "kata/8df3-8fdc"
+    },
+    {
+      "hanzi": "赛场",
+      "pinyin": "sàichǎng",
+      "arti": "arena pertandingan",
+      "contoh": {
+        "hanzi": "赛场上掌声不断。",
+        "pinyin": "Sàichǎng shang zhǎngshēng búduàn.",
+        "arti": "Di arena tepuk tangan tak henti-henti."
+      }
+    },
+    {
+      "hanzi": "训练",
+      "pinyin": "xùnliàn",
+      "arti": "berlatih; melatih",
+      "contoh": {
+        "hanzi": "队员们每天训练三个小时。",
+        "pinyin": "Duìyuánmen měi tiān xùnliàn sān gè xiǎoshí.",
+        "arti": "Para anggota tim berlatih tiga jam setiap hari."
+      },
+      "audio": "kata/8bad-7ec3"
+    },
+    {
+      "hanzi": "实力",
+      "pinyin": "shílì",
+      "arti": "kekuatan nyata",
+      "contoh": {
+        "hanzi": "两个队的实力差不多。",
+        "pinyin": "Liǎng gè duì de shílì chàbuduō.",
+        "arti": "Kekuatan kedua tim hampir sama."
+      },
+      "audio": "kata/5b9e-529b"
+    },
+    {
+      "hanzi": "激烈",
+      "pinyin": "jīliè",
+      "arti": "sengit",
+      "contoh": {
+        "hanzi": "昨晚的比赛很激烈。",
+        "pinyin": "Zuówǎn de bǐsài hěn jīliè.",
+        "arti": "Pertandingan semalam sengit."
+      },
+      "audio": "kata/6fc0-70c8"
+    },
+    {
+      "hanzi": "汗水",
+      "pinyin": "hànshuǐ",
+      "arti": "keringat (kiasan: jerih payah)",
+      "contoh": {
+        "hanzi": "成功需要汗水。",
+        "pinyin": "Chénggōng xūyào hànshuǐ.",
+        "arti": "Kesuksesan perlu kerja keras."
+      }
+    },
+    {
+      "hanzi": "派",
+      "pinyin": "pài",
+      "arti": "mengutus; menugaskan",
+      "contoh": {
+        "hanzi": "学校派他去参赛。",
+        "pinyin": "Xuéxiào pài tā qù cānsài.",
+        "arti": "Sekolah mengutusnya ikut bertanding."
+      },
+      "audio": "suku/pai4"
+    },
+    {
+      "hanzi": "挑战",
+      "pinyin": "tiǎozhàn",
+      "arti": "tantangan; menantang",
+      "contoh": {
+        "hanzi": "这是一个很大的挑战。",
+        "pinyin": "Zhè shì yí gè hěn dà de tiǎozhàn.",
+        "arti": "Ini tantangan besar."
+      },
+      "audio": "kata/6311-6218"
+    },
+    {
+      "hanzi": "失误",
+      "pinyin": "shīwù",
+      "arti": "kekeliruan; kesalahan teknis",
+      "contoh": {
+        "hanzi": "比赛中他出现了失误。",
+        "pinyin": "Bǐsài zhōng tā chūxiàn le shīwù.",
+        "arti": "Dia melakukan kekeliruan saat bertanding."
+      },
+      "audio": "kata/5931-8bef"
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "id": "seruan-singkat",
+  "judul": "Seruan dan kata percakapan",
+  "ringkasan": "Aduh, oh, gawat, dan kata santai lainnya.",
+  "tataBahasa": [
+    {
+      "judul": "Menyapa di telepon dan memberi makan dengan 喂",
+      "pola": "喂 wéi / 喂 wèi",
+      "isi": "喂 dibaca wéi untuk “halo” di telepon. Dibaca wèi, artinya “hei” atau “memberi makan”.",
+      "contoh": [
+        {
+          "hanzi": "喂，请问李老师在吗？",
+          "pinyin": "Wéi, qǐngwèn Lǐ lǎoshī zài ma?",
+          "arti": "Halo, apakah Guru Li ada?"
+        },
+        {
+          "hanzi": "我每天早上喂猫。",
+          "pinyin": "Wǒ měi tiān zǎoshang wèi māo.",
+          "arti": "Saya memberi makan kucing setiap pagi."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "哎",
+      "pinyin": "āi",
+      "arti": "hei; aduh (memanggil)",
+      "contoh": {
+        "hanzi": "哎，你去哪儿？",
+        "pinyin": "Āi, nǐ qù nǎr?",
+        "arti": "Hei, kamu mau ke mana?"
+      },
+      "audio": "suku/ai1"
+    },
+    {
+      "hanzi": "哎呀",
+      "pinyin": "āiyā",
+      "arti": "aduh; astaga",
+      "contoh": {
+        "hanzi": "哎呀，我忘了带钥匙！",
+        "pinyin": "Āiyā, wǒ wàng le dài yàoshi!",
+        "arti": "Aduh, saya lupa membawa kunci!"
+      },
+      "audio": "kata/54ce-5440"
+    },
+    {
+      "hanzi": "唉",
+      "pinyin": "ài",
+      "arti": "hah (menghela napas)",
+      "contoh": {
+        "hanzi": "唉，又下雨了。",
+        "pinyin": "Ài, yòu xià yǔ le.",
+        "arti": "Hah, hujan lagi."
+      },
+      "audio": "suku/ai4"
+    },
+    {
+      "hanzi": "哦",
+      "pinyin": "ò",
+      "arti": "oh (baru paham)",
+      "contoh": {
+        "hanzi": "哦，原来是这样。",
+        "pinyin": "Ò, yuánlái shì zhèyàng.",
+        "arti": "Oh, ternyata begitu."
+      },
+      "audio": "suku/o4"
+    },
+    {
+      "hanzi": "哈",
+      "pinyin": "hā",
+      "arti": "ha (tawa)",
+      "contoh": {
+        "hanzi": "哈，我猜对了！",
+        "pinyin": "Hā, wǒ cāi duì le!",
+        "arti": "Ha, tebakan saya benar!"
+      },
+      "audio": "suku/ha1"
+    },
+    {
+      "hanzi": "呀",
+      "pinyin": "ya",
+      "arti": "partikel seru (ragam dari 啊)",
+      "contoh": {
+        "hanzi": "你怎么不早说呀！",
+        "pinyin": "Nǐ zěnme bù zǎo shuō ya!",
+        "arti": "Kenapa kamu tidak bilang dari tadi!"
+      }
+    },
+    {
+      "hanzi": "糟",
+      "pinyin": "zāo",
+      "arti": "buruk; gawat",
+      "contoh": {
+        "hanzi": "糟了，要迟到了！",
+        "pinyin": "Zāo le, yào chídào le!",
+        "arti": "Gawat, bisa terlambat!"
+      },
+      "audio": "suku/zao1"
+    },
+    {
+      "hanzi": "糟糕",
+      "pinyin": "zāogāo",
+      "arti": "celaka; parah",
+      "contoh": {
+        "hanzi": "真糟糕，车坏了。",
+        "pinyin": "Zhēn zāogāo, chē huài le.",
+        "arti": "Celaka, mobilnya rusak."
+      },
+      "audio": "kata/7cdf-7cd5"
+    },
+    {
+      "hanzi": "不得了",
+      "pinyin": "bùdéliǎo",
+      "arti": "luar biasa; bukan main",
+      "contoh": {
+        "hanzi": "他高兴得不得了。",
+        "pinyin": "Tā gāoxìng de bùdéliǎo.",
+        "arti": "Dia bukan main senangnya."
+      },
+      "audio": "kata/4e0d-5f97-4e86"
+    },
+    {
+      "hanzi": "了不起",
+      "pinyin": "liǎobuqǐ",
+      "arti": "hebat; mengagumkan",
+      "contoh": {
+        "hanzi": "你真了不起！",
+        "pinyin": "Nǐ zhēn liǎobuqǐ!",
+        "arti": "Kamu sungguh hebat!"
+      },
+      "audio": "kata/4e86-4e0d-8d77"
+    },
+    {
+      "hanzi": "不要紧",
+      "pinyin": "búyàojǐn",
+      "arti": "tidak apa-apa",
+      "contoh": {
+        "hanzi": "不要紧，我自己来。",
+        "pinyin": "Búyàojǐn, wǒ zìjǐ lái.",
+        "arti": "Tidak apa-apa, biar saya sendiri."
+      },
+      "audio": "kata/4e0d-8981-7d27"
+    },
+    {
+      "hanzi": "没法儿",
+      "pinyin": "méifǎr",
+      "arti": "tidak ada cara; mustahil",
+      "contoh": {
+        "hanzi": "这么吵，没法儿睡。",
+        "pinyin": "Zhème chǎo, méifǎr shuì.",
+        "arti": "Seberisik ini, mustahil bisa tidur."
+      }
+    },
+    {
+      "hanzi": "怪",
+      "pinyin": "guài",
+      "arti": "cukup; aneh",
+      "contoh": {
+        "hanzi": "这个人有点儿怪。",
+        "pinyin": "Zhège rén yǒudiǎnr guài.",
+        "arti": "Orang ini agak aneh."
+      },
+      "audio": "suku/guai4"
+    },
+    {
+      "hanzi": "搞",
+      "pinyin": "gǎo",
+      "arti": "mengerjakan; membuat (santai)",
+      "contoh": {
+        "hanzi": "你在搞什么？",
+        "pinyin": "Nǐ zài gǎo shénme?",
+        "arti": "Kamu sedang apa?"
+      },
+      "audio": "suku/gao3"
+    },
+    {
+      "hanzi": "反正",
+      "pinyin": "fǎnzhèng",
+      "arti": "toh; bagaimanapun",
+      "contoh": {
+        "hanzi": "反正明天放假，晚点儿睡吧。",
+        "pinyin": "Fǎnzhèng míngtiān fàngjià, wǎn diǎnr shuì ba.",
+        "arti": "Toh besok libur, tidur agak malam saja."
+      },
+      "audio": "kata/53cd-6b63"
+    },
+    {
+      "hanzi": "说不定",
+      "pinyin": "shuōbudìng",
+      "arti": "bisa jadi",
+      "contoh": {
+        "hanzi": "说不定他已经到了。",
+        "pinyin": "Shuōbudìng tā yǐjīng dào le.",
+        "arti": "Bisa jadi dia sudah sampai."
+      },
+      "audio": "kata/8bf4-4e0d-5b9a"
+    },
+    {
+      "hanzi": "要不",
+      "pinyin": "yàobù",
+      "arti": "kalau tidak; bagaimana kalau",
+      "contoh": {
+        "hanzi": "要不我们明天再去？",
+        "pinyin": "Yàobù wǒmen míngtiān zài qù?",
+        "arti": "Bagaimana kalau kita pergi besok saja?"
+      },
+      "audio": "kata/8981-4e0d"
+    },
+    {
+      "hanzi": "改天",
+      "pinyin": "gǎitiān",
+      "arti": "lain hari",
+      "contoh": {
+        "hanzi": "改天我请你吃饭。",
+        "pinyin": "Gǎitiān wǒ qǐng nǐ chī fàn.",
+        "arti": "Lain hari saya traktir kamu makan."
+      }
+    },
+    {
+      "hanzi": "似的",
+      "pinyin": "shìde",
+      "arti": "seolah-olah; seperti",
+      "contoh": {
+        "hanzi": "他高兴得像孩子似的。",
+        "pinyin": "Tā gāoxìng de xiàng háizi shìde.",
+        "arti": "Dia senang seperti anak kecil."
+      },
+      "audio": "kata/4f3c-7684"
+    },
+    {
+      "hanzi": "亲爱",
+      "pinyin": "qīn'ài",
+      "arti": "tersayang; tercinta",
+      "contoh": {
+        "hanzi": "亲爱的妈妈，生日快乐！",
+        "pinyin": "Qīn'ài de māma, shēngrì kuàilè!",
+        "arti": "Ibu tersayang, selamat ulang tahun!"
+      },
+      "audio": "kata/4eb2-7231"
+    },
+    {
+      "hanzi": "光临",
+      "pinyin": "guānglín",
+      "arti": "berkunjung (sopan)",
+      "contoh": {
+        "hanzi": "欢迎光临！",
+        "pinyin": "Huānyíng guānglín!",
+        "arti": "Selamat datang!"
+      },
+      "audio": "kata/5149-4e34"
+    }
+  ]
+}

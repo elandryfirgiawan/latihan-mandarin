@@ -1,0 +1,250 @@
+{
+  "id": "busana",
+  "judul": "Busana dan perhiasan",
+  "ringkasan": "Jas, dasi, jins, syal, dan berdandan.",
+  "tataBahasa": [
+    {
+      "judul": "Menghitung benda panjang dengan 条",
+      "pola": "angka + 条 + benda",
+      "isi": "条 dipakai untuk benda yang panjang dan lentur seperti celana dan jalan, juga untuk berita atau pesan.",
+      "contoh": [
+        {
+          "hanzi": "我收到了一条短信。",
+          "pinyin": "Wǒ shōudào le yì tiáo duǎnxìn.",
+          "arti": "Saya menerima sebuah pesan singkat."
+        },
+        {
+          "hanzi": "这条裙子很漂亮。",
+          "pinyin": "Zhè tiáo qúnzi hěn piàoliang.",
+          "arti": "Rok ini cantik."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "服装",
+      "pinyin": "fúzhuāng",
+      "arti": "busana",
+      "contoh": {
+        "hanzi": "她在服装公司工作。",
+        "pinyin": "Tā zài fúzhuāng gōngsī gōngzuò.",
+        "arti": "Dia bekerja di perusahaan busana."
+      },
+      "audio": "kata/670d-88c5"
+    },
+    {
+      "hanzi": "西装",
+      "pinyin": "xīzhuāng",
+      "arti": "setelan jas",
+      "contoh": {
+        "hanzi": "面试那天他穿了西装。",
+        "pinyin": "Miànshì nà tiān tā chuān le xīzhuāng.",
+        "arti": "Pada hari wawancara dia memakai jas."
+      }
+    },
+    {
+      "hanzi": "领带",
+      "pinyin": "lǐngdài",
+      "arti": "dasi",
+      "contoh": {
+        "hanzi": "这条领带很配你的西装。",
+        "pinyin": "Zhè tiáo lǐngdài hěn pèi nǐ de xīzhuāng.",
+        "arti": "Dasi ini cocok dengan jasmu."
+      }
+    },
+    {
+      "hanzi": "牛仔裤",
+      "pinyin": "niúzǎikù",
+      "arti": "celana jins",
+      "contoh": {
+        "hanzi": "年轻人爱穿牛仔裤。",
+        "pinyin": "Niánqīng rén ài chuān niúzǎikù.",
+        "arti": "Anak muda suka memakai celana jins."
+      }
+    },
+    {
+      "hanzi": "围巾",
+      "pinyin": "wéijīn",
+      "arti": "syal",
+      "contoh": {
+        "hanzi": "她围着一条红围巾。",
+        "pinyin": "Tā wéi zhe yì tiáo hóng wéijīn.",
+        "arti": "Dia memakai syal merah."
+      },
+      "audio": "kata/56f4-5dfe"
+    },
+    {
+      "hanzi": "手套",
+      "pinyin": "shǒutào",
+      "arti": "sarung tangan",
+      "contoh": {
+        "hanzi": "天冷，戴上手套吧。",
+        "pinyin": "Tiān lěng, dài shàng shǒutào ba.",
+        "arti": "Udara dingin, pakailah sarung tangan."
+      },
+      "audio": "kata/624b-5957"
+    },
+    {
+      "hanzi": "拖鞋",
+      "pinyin": "tuōxié",
+      "arti": "sandal rumah",
+      "contoh": {
+        "hanzi": "进屋请换拖鞋。",
+        "pinyin": "Jìn wū qǐng huàn tuōxié.",
+        "arti": "Masuk rumah harap ganti sandal."
+      }
+    },
+    {
+      "hanzi": "打扮",
+      "pinyin": "dǎban",
+      "arti": "berdandan; dandanan",
+      "contoh": {
+        "hanzi": "她出门前要打扮一下。",
+        "pinyin": "Tā chūmén qián yào dǎban yíxià.",
+        "arti": "Dia berdandan dulu sebelum keluar."
+      },
+      "audio": "kata/6253-626e"
+    },
+    {
+      "hanzi": "样式",
+      "pinyin": "yàngshì",
+      "arti": "model; gaya",
+      "contoh": {
+        "hanzi": "这种样式今年很流行。",
+        "pinyin": "Zhè zhǒng yàngshì jīnnián hěn liúxíng.",
+        "arti": "Model ini populer tahun ini."
+      }
+    },
+    {
+      "hanzi": "彩色",
+      "pinyin": "cǎisè",
+      "arti": "berwarna-warni",
+      "contoh": {
+        "hanzi": "孩子喜欢彩色的铅笔。",
+        "pinyin": "Háizi xǐhuan cǎisè de qiānbǐ.",
+        "arti": "Anak-anak suka pensil warna."
+      },
+      "audio": "kata/5f69-8272"
+    },
+    {
+      "hanzi": "色彩",
+      "pinyin": "sècǎi",
+      "arti": "corak warna; nuansa",
+      "contoh": {
+        "hanzi": "这幅画色彩很丰富。",
+        "pinyin": "Zhè fú huà sècǎi hěn fēngfù.",
+        "arti": "Lukisan ini kaya warna."
+      },
+      "audio": "kata/8272-5f69"
+    },
+    {
+      "hanzi": "灰色",
+      "pinyin": "huīsè",
+      "arti": "abu-abu",
+      "contoh": {
+        "hanzi": "他买了一件灰色的外套。",
+        "pinyin": "Tā mǎi le yí jiàn huīsè de wàitào.",
+        "arti": "Dia membeli jaket abu-abu."
+      }
+    },
+    {
+      "hanzi": "灰",
+      "pinyin": "huī",
+      "arti": "debu; kelabu",
+      "contoh": {
+        "hanzi": "桌子上都是灰。",
+        "pinyin": "Zhuōzi shang dōu shì huī.",
+        "arti": "Mejanya penuh debu."
+      },
+      "audio": "suku/hui1"
+    },
+    {
+      "hanzi": "紫",
+      "pinyin": "zǐ",
+      "arti": "ungu",
+      "contoh": {
+        "hanzi": "紫葡萄比较甜。",
+        "pinyin": "Zǐ pútao bǐjiào tián.",
+        "arti": "Anggur ungu lebih manis."
+      },
+      "audio": "suku/zi3"
+    },
+    {
+      "hanzi": "青",
+      "pinyin": "qīng",
+      "arti": "hijau kebiruan",
+      "contoh": {
+        "hanzi": "山是青的，水是绿的。",
+        "pinyin": "Shān shì qīng de, shuǐ shì lǜ de.",
+        "arti": "Gunungnya kebiruan, airnya hijau."
+      },
+      "audio": "suku/qing1"
+    },
+    {
+      "hanzi": "五颜六色",
+      "pinyin": "wǔyán-liùsè",
+      "arti": "beraneka warna",
+      "contoh": {
+        "hanzi": "花园里开满了五颜六色的花。",
+        "pinyin": "Huāyuán li kāi mǎn le wǔyán-liùsè de huā.",
+        "arti": "Taman penuh bunga beraneka warna."
+      }
+    },
+    {
+      "hanzi": "宽",
+      "pinyin": "kuān",
+      "arti": "lebar",
+      "contoh": {
+        "hanzi": "这条裤子太宽了。",
+        "pinyin": "Zhè tiáo kùzi tài kuān le.",
+        "arti": "Celana ini terlalu lebar."
+      },
+      "audio": "suku/kuan1"
+    },
+    {
+      "hanzi": "窄",
+      "pinyin": "zhǎi",
+      "arti": "sempit",
+      "contoh": {
+        "hanzi": "这双鞋有点儿窄。",
+        "pinyin": "Zhè shuāng xié yǒudiǎnr zhǎi.",
+        "arti": "Sepatu ini agak sempit."
+      },
+      "audio": "suku/zhai3"
+    },
+    {
+      "hanzi": "薄",
+      "pinyin": "báo",
+      "arti": "tipis",
+      "contoh": {
+        "hanzi": "他穿得太薄了。",
+        "pinyin": "Tā chuān de tài báo le.",
+        "arti": "Pakaiannya terlalu tipis."
+      },
+      "audio": "suku/bao2"
+    },
+    {
+      "hanzi": "配",
+      "pinyin": "pèi",
+      "arti": "serasi; memadukan",
+      "contoh": {
+        "hanzi": "白衬衫配黑裤子很好看。",
+        "pinyin": "Bái chènshān pèi hēi kùzi hěn hǎokàn.",
+        "arti": "Kemeja putih dipadu celana hitam terlihat bagus."
+      },
+      "audio": "suku/pei4"
+    },
+    {
+      "hanzi": "优美",
+      "pinyin": "yōuměi",
+      "arti": "elok; anggun",
+      "contoh": {
+        "hanzi": "她跳舞的动作很优美。",
+        "pinyin": "Tā tiàowǔ de dòngzuò hěn yōuměi.",
+        "arti": "Gerakan tarinya anggun."
+      },
+      "audio": "kata/4f18-7f8e"
+    }
+  ]
+}

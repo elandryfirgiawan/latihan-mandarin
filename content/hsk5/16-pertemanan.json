@@ -1,0 +1,263 @@
+{
+  "id": "pertemanan",
+  "judul": "Berhubungan dengan orang lain",
+  "ringkasan": "Bergaul, percaya, membujuk, bertengkar, dan membantu.",
+  "tataBahasa": [
+    {
+      "judul": "Bahkan dengan 连…都",
+      "pola": "连 + benda + 都/也 + kata kerja",
+      "isi": "连 menonjolkan contoh yang paling tidak terduga: “bahkan … pun”.",
+      "contoh": [
+        {
+          "hanzi": "他连朋友的生日都忘了。",
+          "pinyin": "Tā lián péngyou de shēngrì dōu wàng le.",
+          "arti": "Ulang tahun temannya pun dia lupa."
+        },
+        {
+          "hanzi": "我连他的名字也不知道。",
+          "pinyin": "Wǒ lián tā de míngzi yě bù zhīdào.",
+          "arti": "Namanya pun saya tidak tahu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "相处",
+      "pinyin": "xiāngchǔ",
+      "arti": "bergaul; hidup rukun",
+      "contoh": {
+        "hanzi": "他很容易相处。",
+        "pinyin": "Tā hěn róngyì xiāngchǔ.",
+        "arti": "Dia mudah diajak bergaul."
+      }
+    },
+    {
+      "hanzi": "交往",
+      "pinyin": "jiāowǎng",
+      "arti": "berhubungan; bergaul akrab",
+      "contoh": {
+        "hanzi": "他们交往半年了。",
+        "pinyin": "Tāmen jiāowǎng bàn nián le.",
+        "arti": "Mereka sudah berhubungan setengah tahun."
+      },
+      "audio": "kata/4ea4-5f80"
+    },
+    {
+      "hanzi": "沟通",
+      "pinyin": "gōutōng",
+      "arti": "berkomunikasi",
+      "contoh": {
+        "hanzi": "父母要多跟孩子沟通。",
+        "pinyin": "Fùmǔ yào duō gēn háizi gōutōng.",
+        "arti": "Orang tua harus banyak berkomunikasi dengan anak."
+      },
+      "audio": "kata/6c9f-901a"
+    },
+    {
+      "hanzi": "信任",
+      "pinyin": "xìnrèn",
+      "arti": "memercayai; kepercayaan",
+      "contoh": {
+        "hanzi": "谢谢你信任我。",
+        "pinyin": "Xièxie nǐ xìnrèn wǒ.",
+        "arti": "Terima kasih sudah memercayai saya."
+      },
+      "audio": "kata/4fe1-4efb"
+    },
+    {
+      "hanzi": "分享",
+      "pinyin": "fēnxiǎng",
+      "arti": "berbagi",
+      "contoh": {
+        "hanzi": "她喜欢跟大家分享照片。",
+        "pinyin": "Tā xǐhuan gēn dàjiā fēnxiǎng zhàopiàn.",
+        "arti": "Dia suka berbagi foto dengan semua orang."
+      }
+    },
+    {
+      "hanzi": "陪伴",
+      "pinyin": "péibàn",
+      "arti": "mendampingi",
+      "contoh": {
+        "hanzi": "老人需要儿女的陪伴。",
+        "pinyin": "Lǎorén xūyào érnǚ de péibàn.",
+        "arti": "Orang tua perlu didampingi anak-anaknya."
+      }
+    },
+    {
+      "hanzi": "拥抱",
+      "pinyin": "yōngbào",
+      "arti": "berpelukan; memeluk",
+      "contoh": {
+        "hanzi": "他们高兴地拥抱在一起。",
+        "pinyin": "Tāmen gāoxìng de yōngbào zài yìqǐ.",
+        "arti": "Mereka berpelukan dengan gembira."
+      },
+      "audio": "kata/62e5-62b1"
+    },
+    {
+      "hanzi": "告别",
+      "pinyin": "gàobié",
+      "arti": "berpamitan",
+      "contoh": {
+        "hanzi": "他跟朋友们告别了。",
+        "pinyin": "Tā gēn péngyoumen gàobié le.",
+        "arti": "Dia berpamitan dengan teman-temannya."
+      },
+      "audio": "kata/544a-522b"
+    },
+    {
+      "hanzi": "看望",
+      "pinyin": "kànwàng",
+      "arti": "menjenguk",
+      "contoh": {
+        "hanzi": "周末我去看望外婆。",
+        "pinyin": "Zhōumò wǒ qù kànwàng wàipó.",
+        "arti": "Akhir pekan saya menjenguk nenek."
+      },
+      "audio": "kata/770b-671b"
+    },
+    {
+      "hanzi": "尊敬",
+      "pinyin": "zūnjìng",
+      "arti": "menghormati (yang lebih tua)",
+      "contoh": {
+        "hanzi": "我们都很尊敬老师。",
+        "pinyin": "Wǒmen dōu hěn zūnjìng lǎoshī.",
+        "arti": "Kami semua menghormati guru."
+      },
+      "audio": "kata/5c0a-656c"
+    },
+    {
+      "hanzi": "称赞",
+      "pinyin": "chēngzàn",
+      "arti": "menyanjung; memuji",
+      "contoh": {
+        "hanzi": "大家都称赞他的作品。",
+        "pinyin": "Dàjiā dōu chēngzàn tā de zuòpǐn.",
+        "arti": "Semua orang memuji karyanya."
+      },
+      "audio": "kata/79f0-8d5e"
+    },
+    {
+      "hanzi": "恭喜",
+      "pinyin": "gōngxǐ",
+      "arti": "mengucapkan selamat",
+      "contoh": {
+        "hanzi": "恭喜你找到新工作！",
+        "pinyin": "Gōngxǐ nǐ zhǎo dào xīn gōngzuò!",
+        "arti": "Selamat, kamu dapat pekerjaan baru!"
+      }
+    },
+    {
+      "hanzi": "劝",
+      "pinyin": "quàn",
+      "arti": "menasihati; membujuk",
+      "contoh": {
+        "hanzi": "我劝他早点儿休息。",
+        "pinyin": "Wǒ quàn tā zǎo diǎnr xiūxi.",
+        "arti": "Saya menasihatinya agar istirahat lebih awal."
+      },
+      "audio": "suku/quan4"
+    },
+    {
+      "hanzi": "说服",
+      "pinyin": "shuōfú",
+      "arti": "meyakinkan",
+      "contoh": {
+        "hanzi": "我终于说服了爸爸。",
+        "pinyin": "Wǒ zhōngyú shuōfú le bàba.",
+        "arti": "Akhirnya saya berhasil meyakinkan Ayah."
+      },
+      "audio": "kata/8bf4-670d"
+    },
+    {
+      "hanzi": "催",
+      "pinyin": "cuī",
+      "arti": "mendesak agar cepat",
+      "contoh": {
+        "hanzi": "别催，我马上来。",
+        "pinyin": "Bié cuī, wǒ mǎshàng lái.",
+        "arti": "Jangan mendesak, saya segera datang."
+      },
+      "audio": "suku/cui1"
+    },
+    {
+      "hanzi": "骗",
+      "pinyin": "piàn",
+      "arti": "menipu",
+      "contoh": {
+        "hanzi": "他从来不骗人。",
+        "pinyin": "Tā cónglái bú piàn rén.",
+        "arti": "Dia tidak pernah menipu orang."
+      },
+      "audio": "suku/pian4"
+    },
+    {
+      "hanzi": "骂",
+      "pinyin": "mà",
+      "arti": "memaki; memarahi",
+      "contoh": {
+        "hanzi": "别骂孩子，好好说。",
+        "pinyin": "Bié mà háizi, hǎohǎo shuō.",
+        "arti": "Jangan memarahi anak, bicaralah baik-baik."
+      },
+      "audio": "suku/ma4"
+    },
+    {
+      "hanzi": "吵",
+      "pinyin": "chǎo",
+      "arti": "berisik; bertengkar",
+      "contoh": {
+        "hanzi": "外面太吵了，睡不着。",
+        "pinyin": "Wàimiàn tài chǎo le, shuì bu zháo.",
+        "arti": "Di luar terlalu berisik, tidak bisa tidur."
+      },
+      "audio": "suku/chao3"
+    },
+    {
+      "hanzi": "闹",
+      "pinyin": "nào",
+      "arti": "ribut; rewel",
+      "contoh": {
+        "hanzi": "孩子又哭又闹。",
+        "pinyin": "Háizi yòu kū yòu nào.",
+        "arti": "Anak itu menangis dan rewel."
+      },
+      "audio": "suku/nao4"
+    },
+    {
+      "hanzi": "打断",
+      "pinyin": "dǎduàn",
+      "arti": "menyela",
+      "contoh": {
+        "hanzi": "请不要打断我的话。",
+        "pinyin": "Qǐng búyào dǎduàn wǒ de huà.",
+        "arti": "Tolong jangan menyela pembicaraan saya."
+      }
+    },
+    {
+      "hanzi": "伤害",
+      "pinyin": "shānghài",
+      "arti": "menyakiti",
+      "contoh": {
+        "hanzi": "他的话伤害了我。",
+        "pinyin": "Tā de huà shānghài le wǒ.",
+        "arti": "Kata-katanya menyakiti saya."
+      },
+      "audio": "kata/4f24-5bb3"
+    },
+    {
+      "hanzi": "陌生",
+      "pinyin": "mòshēng",
+      "arti": "asing; tak dikenal",
+      "contoh": {
+        "hanzi": "别跟陌生人走。",
+        "pinyin": "Bié gēn mòshēng rén zǒu.",
+        "arti": "Jangan ikut orang asing."
+      },
+      "audio": "kata/964c-751f"
+    }
+  ]
+}

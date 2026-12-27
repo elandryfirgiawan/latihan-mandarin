@@ -1,0 +1,288 @@
+{
+  "id": "perguruan-tinggi",
+  "judul": "Dunia kuliah",
+  "ringkasan": "Skripsi, SKS, gelar, bahan ajar, dan diterima masuk.",
+  "tataBahasa": [
+    {
+      "judul": "Belajar dan memimpin dengan 带",
+      "pola": "带 + orang + kata kerja",
+      "isi": "带 berarti “membawa”. Dengan orang sebagai objek, artinya “memandu” atau “membimbing”.",
+      "contoh": [
+        {
+          "hanzi": "老师带我们做实验。",
+          "pinyin": "Lǎoshī dài wǒmen zuò shíyàn.",
+          "arti": "Guru membimbing kami melakukan eksperimen."
+        },
+        {
+          "hanzi": "我带你去图书馆。",
+          "pinyin": "Wǒ dài nǐ qù túshūguǎn.",
+          "arti": "Saya antar kamu ke perpustakaan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "论文",
+      "pinyin": "lùnwén",
+      "arti": "makalah; skripsi",
+      "contoh": {
+        "hanzi": "我的论文还没写完。",
+        "pinyin": "Wǒ de lùnwén hái méi xiě wán.",
+        "arti": "Skripsi saya belum selesai."
+      },
+      "audio": "kata/8bba-6587"
+    },
+    {
+      "hanzi": "学术",
+      "pinyin": "xuéshù",
+      "arti": "akademis",
+      "contoh": {
+        "hanzi": "这是一篇学术文章。",
+        "pinyin": "Zhè shì yì piān xuéshù wénzhāng.",
+        "arti": "Ini artikel akademis."
+      },
+      "audio": "kata/5b66-672f"
+    },
+    {
+      "hanzi": "学者",
+      "pinyin": "xuézhě",
+      "arti": "cendekiawan",
+      "contoh": {
+        "hanzi": "他是有名的学者。",
+        "pinyin": "Tā shì yǒumíng de xuézhě.",
+        "arti": "Dia cendekiawan terkenal."
+      },
+      "audio": "kata/5b66-8005"
+    },
+    {
+      "hanzi": "学科",
+      "pinyin": "xuékē",
+      "arti": "bidang studi",
+      "contoh": {
+        "hanzi": "你最喜欢哪个学科？",
+        "pinyin": "Nǐ zuì xǐhuan nǎge xuékē?",
+        "arti": "Bidang studi mana yang paling kamu suka?"
+      },
+      "audio": "kata/5b66-79d1"
+    },
+    {
+      "hanzi": "学分",
+      "pinyin": "xuéfēn",
+      "arti": "SKS",
+      "contoh": {
+        "hanzi": "毕业需要一百二十个学分。",
+        "pinyin": "Bìyè xūyào yì bǎi èrshí gè xuéfēn.",
+        "arti": "Untuk lulus perlu seratus dua puluh SKS."
+      }
+    },
+    {
+      "hanzi": "学历",
+      "pinyin": "xuélì",
+      "arti": "jenjang pendidikan terakhir",
+      "contoh": {
+        "hanzi": "这个工作要求本科学历。",
+        "pinyin": "Zhège gōngzuò yāoqiú běnkē xuélì.",
+        "arti": "Pekerjaan ini mensyaratkan pendidikan S1."
+      },
+      "audio": "kata/5b66-5386"
+    },
+    {
+      "hanzi": "学年",
+      "pinyin": "xuénián",
+      "arti": "tahun ajaran",
+      "contoh": {
+        "hanzi": "新学年九月开始。",
+        "pinyin": "Xīn xuénián jiǔ yuè kāishǐ.",
+        "arti": "Tahun ajaran baru mulai September."
+      },
+      "audio": "kata/5b66-5e74"
+    },
+    {
+      "hanzi": "教材",
+      "pinyin": "jiàocái",
+      "arti": "bahan ajar",
+      "contoh": {
+        "hanzi": "这本教材很实用。",
+        "pinyin": "Zhè běn jiàocái hěn shíyòng.",
+        "arti": "Bahan ajar ini praktis."
+      },
+      "audio": "kata/6559-6750"
+    },
+    {
+      "hanzi": "单元",
+      "pinyin": "dānyuán",
+      "arti": "unit; bab",
+      "contoh": {
+        "hanzi": "今天学第三单元。",
+        "pinyin": "Jīntiān xué dì sān dānyuán.",
+        "arti": "Hari ini belajar unit ketiga."
+      },
+      "audio": "kata/5355-5143"
+    },
+    {
+      "hanzi": "讲座",
+      "pinyin": "jiǎngzuò",
+      "arti": "ceramah; seminar",
+      "contoh": {
+        "hanzi": "下午有一个历史讲座。",
+        "pinyin": "Xiàwǔ yǒu yí gè lìshǐ jiǎngzuò.",
+        "arti": "Siang ini ada seminar sejarah."
+      },
+      "audio": "kata/8bb2-5ea7"
+    },
+    {
+      "hanzi": "录取",
+      "pinyin": "lùqǔ",
+      "arti": "menerima (calon siswa)",
+      "contoh": {
+        "hanzi": "他被北京大学录取了。",
+        "pinyin": "Tā bèi Běijīng Dàxué lùqǔ le.",
+        "arti": "Dia diterima di Universitas Peking."
+      },
+      "audio": "kata/5f55-53d6"
+    },
+    {
+      "hanzi": "系",
+      "pinyin": "xì",
+      "arti": "jurusan; departemen",
+      "contoh": {
+        "hanzi": "他是中文系的学生。",
+        "pinyin": "Tā shì Zhōngwén xì de xuésheng.",
+        "arti": "Dia mahasiswa jurusan bahasa Mandarin."
+      },
+      "audio": "suku/xi4"
+    },
+    {
+      "hanzi": "及格",
+      "pinyin": "jígé",
+      "arti": "lulus ujian",
+      "contoh": {
+        "hanzi": "这次考试我及格了。",
+        "pinyin": "Zhè cì kǎoshì wǒ jígé le.",
+        "arti": "Ujian kali ini saya lulus."
+      },
+      "audio": "kata/53ca-683c"
+    },
+    {
+      "hanzi": "试卷",
+      "pinyin": "shìjuàn",
+      "arti": "lembar ujian",
+      "contoh": {
+        "hanzi": "老师正在改试卷。",
+        "pinyin": "Lǎoshī zhèngzài gǎi shìjuàn.",
+        "arti": "Guru sedang memeriksa lembar ujian."
+      },
+      "audio": "kata/8bd5-5377"
+    },
+    {
+      "hanzi": "题目",
+      "pinyin": "tímù",
+      "arti": "soal; judul",
+      "contoh": {
+        "hanzi": "这个题目太难了。",
+        "pinyin": "Zhège tímù tài nán le.",
+        "arti": "Soal ini terlalu sulit."
+      },
+      "audio": "kata/9898-76ee"
+    },
+    {
+      "hanzi": "提问",
+      "pinyin": "tíwèn",
+      "arti": "mengajukan pertanyaan",
+      "contoh": {
+        "hanzi": "老师喜欢学生提问。",
+        "pinyin": "Lǎoshī xǐhuan xuésheng tíwèn.",
+        "arti": "Guru senang siswa bertanya."
+      },
+      "audio": "kata/63d0-95ee"
+    },
+    {
+      "hanzi": "请教",
+      "pinyin": "qǐngjiào",
+      "arti": "meminta petunjuk",
+      "contoh": {
+        "hanzi": "我想向您请教一个问题。",
+        "pinyin": "Wǒ xiǎng xiàng nín qǐngjiào yí gè wèntí.",
+        "arti": "Saya ingin meminta petunjuk Anda tentang satu hal."
+      },
+      "audio": "kata/8bf7-6559"
+    },
+    {
+      "hanzi": "指导",
+      "pinyin": "zhǐdǎo",
+      "arti": "membimbing",
+      "contoh": {
+        "hanzi": "教授指导我写论文。",
+        "pinyin": "Jiàoshòu zhǐdǎo wǒ xiě lùnwén.",
+        "arti": "Profesor membimbing saya menulis skripsi."
+      },
+      "audio": "kata/6307-5bfc"
+    },
+    {
+      "hanzi": "培养",
+      "pinyin": "péiyǎng",
+      "arti": "membina; mengembangkan",
+      "contoh": {
+        "hanzi": "要培养孩子的兴趣。",
+        "pinyin": "Yào péiyǎng háizi de xìngqù.",
+        "arti": "Minat anak perlu dikembangkan."
+      },
+      "audio": "kata/57f9-517b"
+    },
+    {
+      "hanzi": "语文",
+      "pinyin": "yǔwén",
+      "arti": "pelajaran bahasa (Mandarin)",
+      "contoh": {
+        "hanzi": "语文老师很幽默。",
+        "pinyin": "Yǔwén lǎoshī hěn yōumò.",
+        "arti": "Guru bahasa kami humoris."
+      },
+      "audio": "kata/8bed-6587"
+    },
+    {
+      "hanzi": "哲学",
+      "pinyin": "zhéxué",
+      "arti": "filsafat",
+      "contoh": {
+        "hanzi": "他对哲学很有研究。",
+        "pinyin": "Tā duì zhéxué hěn yǒu yánjiū.",
+        "arti": "Dia mendalami filsafat."
+      },
+      "audio": "kata/54f2-5b66"
+    },
+    {
+      "hanzi": "初级",
+      "pinyin": "chūjí",
+      "arti": "tingkat dasar",
+      "contoh": {
+        "hanzi": "我在初级班学汉语。",
+        "pinyin": "Wǒ zài chūjí bān xué Hànyǔ.",
+        "arti": "Saya belajar Mandarin di kelas dasar."
+      },
+      "audio": "kata/521d-7ea7"
+    },
+    {
+      "hanzi": "中级",
+      "pinyin": "zhōngjí",
+      "arti": "tingkat menengah",
+      "contoh": {
+        "hanzi": "他的汉语是中级水平。",
+        "pinyin": "Tā de Hànyǔ shì zhōngjí shuǐpíng.",
+        "arti": "Bahasa Mandarinnya tingkat menengah."
+      }
+    },
+    {
+      "hanzi": "高级",
+      "pinyin": "gāojí",
+      "arti": "tingkat lanjut; bermutu tinggi",
+      "contoh": {
+        "hanzi": "高级课程比较难。",
+        "pinyin": "Gāojí kèchéng bǐjiào nán.",
+        "arti": "Kelas tingkat lanjut lebih sulit."
+      },
+      "audio": "kata/9ad8-7ea7"
+    }
+  ]
+}
