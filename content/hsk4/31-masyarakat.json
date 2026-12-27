@@ -1,0 +1,243 @@
+{
+  "id": "masyarakat",
+  "judul": "Masyarakat dan kegiatan",
+  "ringkasan": "Menyelenggarakan acara, kelompok, dan dunia internasional.",
+  "tataBahasa": [
+    {
+      "judul": "各 dan 每",
+      "pola": "各 + benda, 每 + kata penggolong + benda + 都",
+      "isi": "每 memandang semua anggota sebagai satu kelompok dan biasanya diikuti 都. 各 menekankan bahwa tiap anggota berbeda.",
+      "contoh": [
+        {
+          "hanzi": "每个人都要参加。",
+          "pinyin": "Měi gè rén dōu yào cānjiā.",
+          "arti": "Setiap orang harus ikut."
+        },
+        {
+          "hanzi": "各国有各国的文化。",
+          "pinyin": "Gè guó yǒu gè guó de wénhuà.",
+          "arti": "Tiap negara punya budaya masing-masing."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "活动",
+      "pinyin": "huódòng",
+      "arti": "kegiatan; bergerak",
+      "contoh": {
+        "hanzi": "周末学校有活动。",
+        "pinyin": "Zhōumò xuéxiào yǒu huódòng.",
+        "arti": "Akhir pekan sekolah ada kegiatan."
+      },
+      "audio": "kata/6d3b-52a8"
+    },
+    {
+      "hanzi": "举办",
+      "pinyin": "jǔbàn",
+      "arti": "menyelenggarakan",
+      "contoh": {
+        "hanzi": "学校要举办运动会。",
+        "pinyin": "Xuéxiào yào jǔbàn yùndònghuì.",
+        "arti": "Sekolah akan menyelenggarakan pekan olahraga."
+      },
+      "audio": "kata/4e3e-529e"
+    },
+    {
+      "hanzi": "举行",
+      "pinyin": "jǔxíng",
+      "arti": "mengadakan (acara resmi)",
+      "contoh": {
+        "hanzi": "会议在北京举行。",
+        "pinyin": "Huìyì zài Běijīng jǔxíng.",
+        "arti": "Konferensi diadakan di Beijing."
+      },
+      "audio": "kata/4e3e-884c"
+    },
+    {
+      "hanzi": "加入",
+      "pinyin": "jiārù",
+      "arti": "bergabung",
+      "contoh": {
+        "hanzi": "我想加入你们的球队。",
+        "pinyin": "Wǒ xiǎng jiārù nǐmen de qiúduì.",
+        "arti": "Saya ingin bergabung dengan tim kalian."
+      },
+      "audio": "kata/52a0-5165"
+    },
+    {
+      "hanzi": "会员",
+      "pinyin": "huìyuán",
+      "arti": "anggota (klub)",
+      "contoh": {
+        "hanzi": "会员买东西打八折。",
+        "pinyin": "Huìyuán mǎi dōngxi dǎ bā zhé.",
+        "arti": "Anggota mendapat diskon dua puluh persen."
+      },
+      "audio": "kata/4f1a-5458"
+    },
+    {
+      "hanzi": "小组",
+      "pinyin": "xiǎozǔ",
+      "arti": "kelompok kecil",
+      "contoh": {
+        "hanzi": "我们小组有四个人。",
+        "pinyin": "Wǒmen xiǎozǔ yǒu sì gè rén.",
+        "arti": "Kelompok kami ada empat orang."
+      },
+      "audio": "kata/5c0f-7ec4"
+    },
+    {
+      "hanzi": "组",
+      "pinyin": "zǔ",
+      "arti": "grup; membentuk",
+      "contoh": {
+        "hanzi": "老师把我们分成三组。",
+        "pinyin": "Lǎoshī bǎ wǒmen fēnchéng sān zǔ.",
+        "arti": "Guru membagi kami menjadi tiga grup."
+      },
+      "audio": "suku/zu3"
+    },
+    {
+      "hanzi": "各",
+      "pinyin": "gè",
+      "arti": "masing-masing; tiap",
+      "contoh": {
+        "hanzi": "各国文化都不同。",
+        "pinyin": "Gè guó wénhuà dōu bùtóng.",
+        "arti": "Budaya tiap negara berbeda."
+      },
+      "audio": "suku/ge4"
+    },
+    {
+      "hanzi": "各个",
+      "pinyin": "gègè",
+      "arti": "setiap (satu per satu)",
+      "contoh": {
+        "hanzi": "各个部门都要参加。",
+        "pinyin": "Gègè bùmén dōu yào cānjiā.",
+        "arti": "Setiap departemen harus ikut."
+      }
+    },
+    {
+      "hanzi": "各种",
+      "pinyin": "gèzhǒng",
+      "arti": "berbagai macam",
+      "contoh": {
+        "hanzi": "商店里有各种水果。",
+        "pinyin": "Shāngdiàn li yǒu gèzhǒng shuǐguǒ.",
+        "arti": "Di toko ada berbagai macam buah."
+      },
+      "audio": "kata/5404-79cd"
+    },
+    {
+      "hanzi": "各地",
+      "pinyin": "gèdì",
+      "arti": "berbagai tempat",
+      "contoh": {
+        "hanzi": "他们来自世界各地。",
+        "pinyin": "Tāmen láizì shìjiè gèdì.",
+        "arti": "Mereka berasal dari berbagai penjuru dunia."
+      }
+    },
+    {
+      "hanzi": "民族",
+      "pinyin": "mínzú",
+      "arti": "suku bangsa",
+      "contoh": {
+        "hanzi": "中国有五十六个民族。",
+        "pinyin": "Zhōngguó yǒu wǔshíliù gè mínzú.",
+        "arti": "Tiongkok punya lima puluh enam suku bangsa."
+      },
+      "audio": "kata/6c11-65cf"
+    },
+    {
+      "hanzi": "国际",
+      "pinyin": "guójì",
+      "arti": "internasional",
+      "contoh": {
+        "hanzi": "这是一个国际机场。",
+        "pinyin": "Zhè shì yí gè guójì jīchǎng.",
+        "arti": "Ini bandara internasional."
+      },
+      "audio": "kata/56fd-9645"
+    },
+    {
+      "hanzi": "全球",
+      "pinyin": "quánqiú",
+      "arti": "seluruh dunia; global",
+      "contoh": {
+        "hanzi": "这是一个全球问题。",
+        "pinyin": "Zhè shì yí gè quánqiú wèntí.",
+        "arti": "Ini masalah global."
+      }
+    },
+    {
+      "hanzi": "社会",
+      "pinyin": "shèhuì",
+      "arti": "masyarakat",
+      "contoh": {
+        "hanzi": "社会需要这样的人。",
+        "pinyin": "Shèhuì xūyào zhèyàng de rén.",
+        "arti": "Masyarakat membutuhkan orang seperti ini."
+      },
+      "audio": "kata/793e-4f1a"
+    },
+    {
+      "hanzi": "公共",
+      "pinyin": "gōnggòng",
+      "arti": "umum; publik",
+      "contoh": {
+        "hanzi": "请坐公共汽车去。",
+        "pinyin": "Qǐng zuò gōnggòng qìchē qù.",
+        "arti": "Silakan pergi naik bus umum."
+      },
+      "audio": "kata/516c-5171"
+    },
+    {
+      "hanzi": "流行",
+      "pinyin": "liúxíng",
+      "arti": "populer; tren",
+      "contoh": {
+        "hanzi": "这个歌现在很流行。",
+        "pinyin": "Zhège gē xiànzài hěn liúxíng.",
+        "arti": "Lagu ini sedang populer."
+      },
+      "audio": "kata/6d41-884c"
+    },
+    {
+      "hanzi": "热闹",
+      "pinyin": "rènao",
+      "arti": "ramai; meriah",
+      "contoh": {
+        "hanzi": "节日的街道很热闹。",
+        "pinyin": "Jiérì de jiēdào hěn rènao.",
+        "arti": "Jalanan ramai saat hari raya."
+      },
+      "audio": "kata/70ed-95f9"
+    },
+    {
+      "hanzi": "特点",
+      "pinyin": "tèdiǎn",
+      "arti": "ciri khas",
+      "contoh": {
+        "hanzi": "每个城市都有自己的特点。",
+        "pinyin": "Měi gè chéngshì dōu yǒu zìjǐ de tèdiǎn.",
+        "arti": "Setiap kota punya ciri khas sendiri."
+      },
+      "audio": "kata/7279-70b9"
+    },
+    {
+      "hanzi": "著名",
+      "pinyin": "zhùmíng",
+      "arti": "ternama",
+      "contoh": {
+        "hanzi": "他是著名的作家。",
+        "pinyin": "Tā shì zhùmíng de zuòjiā.",
+        "arti": "Dia penulis ternama."
+      },
+      "audio": "kata/8457-540d"
+    }
+  ]
+}

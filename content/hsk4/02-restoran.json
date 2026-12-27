@@ -1,0 +1,258 @@
+{
+  "id": "restoran",
+  "judul": "Makan di luar",
+  "ringkasan": "Sarapan sampai makan malam, camilan, dan membayar.",
+  "tataBahasa": [
+    {
+      "judul": "Mencoba sebentar dengan mengulang kata kerja",
+      "pola": "kata kerja + kata kerja",
+      "isi": "Mengulang kata kerja membuatnya terdengar ringan: mencoba atau melakukan sebentar. Pengulangan kedua diucapkan dengan nada netral.",
+      "contoh": [
+        {
+          "hanzi": "你尝尝这个汤。",
+          "pinyin": "Nǐ cháng chang zhège tāng.",
+          "arti": "Coba cicipi sup ini."
+        },
+        {
+          "hanzi": "我们聚聚吧。",
+          "pinyin": "Wǒmen jù ju ba.",
+          "arti": "Mari kita kumpul-kumpul."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "餐厅",
+      "pinyin": "cāntīng",
+      "arti": "restoran; ruang makan",
+      "contoh": {
+        "hanzi": "这家餐厅晚上人很多。",
+        "pinyin": "Zhè jiā cāntīng wǎnshang rén hěn duō.",
+        "arti": "Restoran ini ramai pada malam hari."
+      },
+      "audio": "kata/9910-5385"
+    },
+    {
+      "hanzi": "早餐",
+      "pinyin": "zǎocān",
+      "arti": "sarapan (resmi)",
+      "contoh": {
+        "hanzi": "酒店有免费早餐。",
+        "pinyin": "Jiǔdiàn yǒu miǎnfèi zǎocān.",
+        "arti": "Hotel menyediakan sarapan gratis."
+      }
+    },
+    {
+      "hanzi": "午餐",
+      "pinyin": "wǔcān",
+      "arti": "makan siang (resmi)",
+      "contoh": {
+        "hanzi": "午餐时间是十二点。",
+        "pinyin": "Wǔcān shíjiān shì shí'èr diǎn.",
+        "arti": "Waktu makan siang pukul dua belas."
+      }
+    },
+    {
+      "hanzi": "晚餐",
+      "pinyin": "wǎncān",
+      "arti": "makan malam (resmi)",
+      "contoh": {
+        "hanzi": "我们一起吃晚餐吧。",
+        "pinyin": "Wǒmen yìqǐ chī wǎncān ba.",
+        "arti": "Mari kita makan malam bersama."
+      },
+      "audio": "kata/665a-9910"
+    },
+    {
+      "hanzi": "中餐",
+      "pinyin": "zhōngcān",
+      "arti": "masakan Tiongkok",
+      "contoh": {
+        "hanzi": "你更喜欢中餐吗？",
+        "pinyin": "Nǐ gèng xǐhuan zhōngcān ma?",
+        "arti": "Apakah kamu lebih suka masakan Tiongkok?"
+      },
+      "audio": "kata/4e2d-9910"
+    },
+    {
+      "hanzi": "快餐",
+      "pinyin": "kuàicān",
+      "arti": "makanan cepat saji",
+      "contoh": {
+        "hanzi": "常吃快餐对身体不好。",
+        "pinyin": "Cháng chī kuàicān duì shēntǐ bù hǎo.",
+        "arti": "Sering makan makanan cepat saji tidak baik untuk tubuh."
+      },
+      "audio": "kata/5feb-9910"
+    },
+    {
+      "hanzi": "美食",
+      "pinyin": "měishí",
+      "arti": "makanan lezat; kuliner",
+      "contoh": {
+        "hanzi": "这个城市有很多美食。",
+        "pinyin": "Zhège chéngshì yǒu hěn duō měishí.",
+        "arti": "Kota ini punya banyak kuliner lezat."
+      }
+    },
+    {
+      "hanzi": "小吃",
+      "pinyin": "xiǎochī",
+      "arti": "jajanan",
+      "contoh": {
+        "hanzi": "我想尝尝这里的小吃。",
+        "pinyin": "Wǒ xiǎng cháng chang zhèlǐ de xiǎochī.",
+        "arti": "Saya ingin mencicipi jajanan di sini."
+      }
+    },
+    {
+      "hanzi": "零食",
+      "pinyin": "língshí",
+      "arti": "camilan",
+      "contoh": {
+        "hanzi": "少吃零食，多吃水果。",
+        "pinyin": "Shǎo chī língshí, duō chī shuǐguǒ.",
+        "arti": "Kurangi camilan, perbanyak buah."
+      }
+    },
+    {
+      "hanzi": "食品",
+      "pinyin": "shípǐn",
+      "arti": "produk makanan",
+      "contoh": {
+        "hanzi": "超市的食品很新鲜。",
+        "pinyin": "Chāoshì de shípǐn hěn xīnxiān.",
+        "arti": "Produk makanan di supermarket itu segar."
+      },
+      "audio": "kata/98df-54c1"
+    },
+    {
+      "hanzi": "食物",
+      "pinyin": "shíwù",
+      "arti": "makanan",
+      "contoh": {
+        "hanzi": "冰箱里没有食物了。",
+        "pinyin": "Bīngxiāng li méiyǒu shíwù le.",
+        "arti": "Di kulkas sudah tidak ada makanan."
+      },
+      "audio": "kata/98df-7269"
+    },
+    {
+      "hanzi": "食堂",
+      "pinyin": "shítáng",
+      "arti": "kantin",
+      "contoh": {
+        "hanzi": "我中午在学校食堂吃饭。",
+        "pinyin": "Wǒ zhōngwǔ zài xuéxiào shítáng chī fàn.",
+        "arti": "Siang hari saya makan di kantin sekolah."
+      },
+      "audio": "kata/98df-5802"
+    },
+    {
+      "hanzi": "果汁",
+      "pinyin": "guǒzhī",
+      "arti": "jus buah",
+      "contoh": {
+        "hanzi": "请给我一杯果汁。",
+        "pinyin": "Qǐng gěi wǒ yì bēi guǒzhī.",
+        "arti": "Tolong beri saya segelas jus buah."
+      }
+    },
+    {
+      "hanzi": "汽水",
+      "pinyin": "qìshuǐ",
+      "arti": "minuman bersoda",
+      "contoh": {
+        "hanzi": "别喝太多汽水。",
+        "pinyin": "Bié hē tài duō qìshuǐ.",
+        "arti": "Jangan terlalu banyak minum soda."
+      },
+      "audio": "kata/6c7d-6c34"
+    },
+    {
+      "hanzi": "白酒",
+      "pinyin": "báijiǔ",
+      "arti": "arak putih",
+      "contoh": {
+        "hanzi": "白酒的味道很辣。",
+        "pinyin": "Báijiǔ de wèidào hěn là.",
+        "arti": "Arak putih rasanya keras menyengat."
+      },
+      "audio": "kata/767d-9152"
+    },
+    {
+      "hanzi": "酸奶",
+      "pinyin": "suānnǎi",
+      "arti": "yoghurt",
+      "contoh": {
+        "hanzi": "我早上喝一杯酸奶。",
+        "pinyin": "Wǒ zǎoshang hē yì bēi suānnǎi.",
+        "arti": "Pagi hari saya minum segelas yoghurt."
+      }
+    },
+    {
+      "hanzi": "茶叶",
+      "pinyin": "cháyè",
+      "arti": "daun teh",
+      "contoh": {
+        "hanzi": "这种茶叶很贵。",
+        "pinyin": "Zhè zhǒng cháyè hěn guì.",
+        "arti": "Daun teh jenis ini mahal."
+      },
+      "audio": "kata/8336-53f6"
+    },
+    {
+      "hanzi": "干杯",
+      "pinyin": "gānbēi",
+      "arti": "bersulang",
+      "contoh": {
+        "hanzi": "为了我们的友谊，干杯！",
+        "pinyin": "Wèile wǒmen de yǒuyì, gānbēi!",
+        "arti": "Demi persahabatan kita, bersulang!"
+      },
+      "audio": "kata/5e72-676f"
+    },
+    {
+      "hanzi": "聚",
+      "pinyin": "jù",
+      "arti": "berkumpul",
+      "contoh": {
+        "hanzi": "我们好久没聚了。",
+        "pinyin": "Wǒmen hǎojiǔ méi jù le.",
+        "arti": "Kita sudah lama tidak berkumpul."
+      }
+    },
+    {
+      "hanzi": "聚餐",
+      "pinyin": "jùcān",
+      "arti": "makan bersama",
+      "contoh": {
+        "hanzi": "同事们周五晚上聚餐。",
+        "pinyin": "Tóngshìmen zhōu wǔ wǎnshang jùcān.",
+        "arti": "Rekan-rekan kerja makan bersama Jumat malam."
+      }
+    },
+    {
+      "hanzi": "结账",
+      "pinyin": "jiézhàng",
+      "arti": "membayar tagihan",
+      "contoh": {
+        "hanzi": "服务员，结账！",
+        "pinyin": "Fúwùyuán, jiézhàng!",
+        "arti": "Permisi, minta tagihannya!"
+      }
+    },
+    {
+      "hanzi": "排队",
+      "pinyin": "páiduì",
+      "arti": "mengantre",
+      "contoh": {
+        "hanzi": "很多人在门口排队。",
+        "pinyin": "Hěn duō rén zài ménkǒu páiduì.",
+        "arti": "Banyak orang mengantre di depan pintu."
+      },
+      "audio": "kata/6392-961f"
+    }
+  ]
+}

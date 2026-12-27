@@ -1,0 +1,254 @@
+{
+  "id": "berkas",
+  "judul": "Formulir dan dokumen",
+  "ringkasan": "Mengisi, mencetak, menyalin, dan memenuhi syarat.",
+  "tataBahasa": [
+    {
+      "judul": "Mengisi dan menulis dengan 上 dan 好",
+      "pola": "kata kerja + 上 / 好",
+      "isi": "上 setelah kata kerja berarti menempelkan atau menambahkan, 好 berarti sudah selesai dan siap.",
+      "contoh": [
+        {
+          "hanzi": "请写上日期。",
+          "pinyin": "Qǐng xiě shàng rìqī.",
+          "arti": "Tuliskan tanggalnya."
+        },
+        {
+          "hanzi": "材料准备好了。",
+          "pinyin": "Cáiliào zhǔnbèi hǎo le.",
+          "arti": "Berkasnya sudah siap."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "表",
+      "pinyin": "biǎo",
+      "arti": "jam tangan; lembar isian",
+      "contoh": {
+        "hanzi": "请看一下这张表。",
+        "pinyin": "Qǐng kàn yíxià zhè zhāng biǎo.",
+        "arti": "Silakan lihat lembar ini."
+      },
+      "audio": "suku/biao3"
+    },
+    {
+      "hanzi": "表格",
+      "pinyin": "biǎogé",
+      "arti": "formulir; tabel",
+      "contoh": {
+        "hanzi": "我不会填写这个表格。",
+        "pinyin": "Wǒ bú huì tiánxiě zhège biǎogé.",
+        "arti": "Saya tidak tahu cara mengisi formulir ini."
+      }
+    },
+    {
+      "hanzi": "填写",
+      "pinyin": "tiánxiě",
+      "arti": "mengisi (formulir)",
+      "contoh": {
+        "hanzi": "请用黑笔填写。",
+        "pinyin": "Qǐng yòng hēi bǐ tiánxiě.",
+        "arti": "Harap isi dengan pena hitam."
+      },
+      "audio": "kata/586b-5199"
+    },
+    {
+      "hanzi": "文件",
+      "pinyin": "wénjiàn",
+      "arti": "dokumen; berkas",
+      "contoh": {
+        "hanzi": "文件在经理的办公室。",
+        "pinyin": "Wénjiàn zài jīnglǐ de bàngōngshì.",
+        "arti": "Dokumennya ada di kantor manajer."
+      },
+      "audio": "kata/6587-4ef6"
+    },
+    {
+      "hanzi": "证",
+      "pinyin": "zhèng",
+      "arti": "kartu; surat tanda",
+      "contoh": {
+        "hanzi": "进图书馆要带学生证。",
+        "pinyin": "Jìn túshūguǎn yào dài xuéshēng zhèng.",
+        "arti": "Masuk perpustakaan harus membawa kartu pelajar."
+      },
+      "audio": "suku/zheng4"
+    },
+    {
+      "hanzi": "证件",
+      "pinyin": "zhèngjiàn",
+      "arti": "surat identitas",
+      "contoh": {
+        "hanzi": "请给我看一下您的证件。",
+        "pinyin": "Qǐng gěi wǒ kàn yíxià nín de zhèngjiàn.",
+        "arti": "Tolong perlihatkan surat identitas Anda."
+      },
+      "audio": "kata/8bc1-4ef6"
+    },
+    {
+      "hanzi": "证明",
+      "pinyin": "zhèngmíng",
+      "arti": "membuktikan; surat keterangan",
+      "contoh": {
+        "hanzi": "时间会证明一切。",
+        "pinyin": "Shíjiān huì zhèngmíng yíqiè.",
+        "arti": "Waktu akan membuktikan semuanya."
+      },
+      "audio": "kata/8bc1-660e"
+    },
+    {
+      "hanzi": "材料",
+      "pinyin": "cáiliào",
+      "arti": "bahan; berkas persyaratan",
+      "contoh": {
+        "hanzi": "报名需要哪些材料？",
+        "pinyin": "Bàomíng xūyào nǎxiē cáiliào?",
+        "arti": "Berkas apa saja yang diperlukan untuk mendaftar?"
+      },
+      "audio": "kata/6750-6599"
+    },
+    {
+      "hanzi": "资料",
+      "pinyin": "zīliào",
+      "arti": "data; bahan informasi",
+      "contoh": {
+        "hanzi": "我在网上找资料。",
+        "pinyin": "Wǒ zài wǎngshàng zhǎo zīliào.",
+        "arti": "Saya mencari bahan di internet."
+      },
+      "audio": "kata/8d44-6599"
+    },
+    {
+      "hanzi": "复印",
+      "pinyin": "fùyìn",
+      "arti": "memfotokopi",
+      "contoh": {
+        "hanzi": "请复印两份。",
+        "pinyin": "Qǐng fùyìn liǎng fèn.",
+        "arti": "Tolong fotokopi dua rangkap."
+      },
+      "audio": "kata/590d-5370"
+    },
+    {
+      "hanzi": "打印",
+      "pinyin": "dǎyìn",
+      "arti": "mencetak",
+      "contoh": {
+        "hanzi": "我要打印这篇文章。",
+        "pinyin": "Wǒ yào dǎyìn zhè piān wénzhāng.",
+        "arti": "Saya mau mencetak artikel ini."
+      }
+    },
+    {
+      "hanzi": "打印机",
+      "pinyin": "dǎyìnjī",
+      "arti": "printer",
+      "contoh": {
+        "hanzi": "打印机又坏了。",
+        "pinyin": "Dǎyìnjī yòu huài le.",
+        "arti": "Printernya rusak lagi."
+      }
+    },
+    {
+      "hanzi": "份",
+      "pinyin": "fèn",
+      "arti": "rangkap; porsi (kata penggolong)",
+      "contoh": {
+        "hanzi": "我想要一份早餐。",
+        "pinyin": "Wǒ xiǎng yào yí fèn zǎocān.",
+        "arti": "Saya mau satu porsi sarapan."
+      },
+      "audio": "suku/fen4"
+    },
+    {
+      "hanzi": "日期",
+      "pinyin": "rìqī",
+      "arti": "tanggal",
+      "contoh": {
+        "hanzi": "请写上今天的日期。",
+        "pinyin": "Qǐng xiě shàng jīntiān de rìqī.",
+        "arti": "Tuliskan tanggal hari ini."
+      },
+      "audio": "kata/65e5-671f"
+    },
+    {
+      "hanzi": "申请",
+      "pinyin": "shēnqǐng",
+      "arti": "mengajukan permohonan",
+      "contoh": {
+        "hanzi": "我想申请奖学金。",
+        "pinyin": "Wǒ xiǎng shēnqǐng jiǎngxuéjīn.",
+        "arti": "Saya ingin mengajukan beasiswa."
+      },
+      "audio": "kata/7533-8bf7"
+    },
+    {
+      "hanzi": "正式",
+      "pinyin": "zhèngshì",
+      "arti": "resmi; formal",
+      "contoh": {
+        "hanzi": "他明天正式上班。",
+        "pinyin": "Tā míngtiān zhèngshì shàngbān.",
+        "arti": "Dia resmi mulai bekerja besok."
+      },
+      "audio": "kata/6b63-5f0f"
+    },
+    {
+      "hanzi": "合格",
+      "pinyin": "hégé",
+      "arti": "lulus syarat",
+      "contoh": {
+        "hanzi": "他的体检合格了。",
+        "pinyin": "Tā de tǐjiǎn hégé le.",
+        "arti": "Dia lulus pemeriksaan kesehatan."
+      },
+      "audio": "kata/5408-683c"
+    },
+    {
+      "hanzi": "条件",
+      "pinyin": "tiáojiàn",
+      "arti": "syarat; kondisi",
+      "contoh": {
+        "hanzi": "这里的条件很好。",
+        "pinyin": "Zhèlǐ de tiáojiàn hěn hǎo.",
+        "arti": "Kondisi di sini baik."
+      },
+      "audio": "kata/6761-4ef6"
+    },
+    {
+      "hanzi": "符合",
+      "pinyin": "fúhé",
+      "arti": "memenuhi; sesuai dengan",
+      "contoh": {
+        "hanzi": "你符合我们的要求。",
+        "pinyin": "Nǐ fúhé wǒmen de yāoqiú.",
+        "arti": "Kamu memenuhi persyaratan kami."
+      },
+      "audio": "kata/7b26-5408"
+    },
+    {
+      "hanzi": "规定",
+      "pinyin": "guīdìng",
+      "arti": "peraturan; menetapkan",
+      "contoh": {
+        "hanzi": "这是学校的规定。",
+        "pinyin": "Zhè shì xuéxiào de guīdìng.",
+        "arti": "Ini peraturan sekolah."
+      },
+      "audio": "kata/89c4-5b9a"
+    },
+    {
+      "hanzi": "标准",
+      "pinyin": "biāozhǔn",
+      "arti": "standar; baku",
+      "contoh": {
+        "hanzi": "她的普通话很标准。",
+        "pinyin": "Tā de pǔtōnghuà hěn biāozhǔn.",
+        "arti": "Bahasa Mandarinnya baku."
+      },
+      "audio": "kata/6807-51c6"
+    }
+  ]
+}

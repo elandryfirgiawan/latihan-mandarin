@@ -1,0 +1,252 @@
+{
+  "id": "toko",
+  "judul": "Harga dan potongan",
+  "ringkasan": "Pasar, diskon, pelanggan, dan belanja daring.",
+  "tataBahasa": [
+    {
+      "judul": "Menyebut diskon dengan 打…折",
+      "pola": "打 + angka + 折",
+      "isi": "Angka pada 折 menyebut bagian harga yang dibayar, bukan potongannya. 打八折 berarti membayar 80 persen, jadi potongannya 20 persen.",
+      "contoh": [
+        {
+          "hanzi": "这件外套打七折。",
+          "pinyin": "Zhè jiàn wàitào dǎ qī zhé.",
+          "arti": "Jaket ini diskon tiga puluh persen."
+        },
+        {
+          "hanzi": "今天所有商品打九折。",
+          "pinyin": "Jīntiān suǒyǒu shāngpǐn dǎ jiǔ zhé.",
+          "arti": "Hari ini semua barang diskon sepuluh persen."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "市场",
+      "pinyin": "shìchǎng",
+      "arti": "pasar",
+      "contoh": {
+        "hanzi": "我去市场买菜。",
+        "pinyin": "Wǒ qù shìchǎng mǎi cài.",
+        "arti": "Saya ke pasar membeli sayur."
+      },
+      "audio": "kata/5e02-573a"
+    },
+    {
+      "hanzi": "价格",
+      "pinyin": "jiàgé",
+      "arti": "harga",
+      "contoh": {
+        "hanzi": "这辆车的价格很高。",
+        "pinyin": "Zhè liàng chē de jiàgé hěn gāo.",
+        "arti": "Harga mobil ini tinggi."
+      },
+      "audio": "kata/4ef7-683c"
+    },
+    {
+      "hanzi": "价钱",
+      "pinyin": "jiàqián",
+      "arti": "harga (percakapan)",
+      "contoh": {
+        "hanzi": "这件衣服价钱不贵。",
+        "pinyin": "Zhè jiàn yīfu jiàqián bú guì.",
+        "arti": "Harga baju ini tidak mahal."
+      },
+      "audio": "kata/4ef7-94b1"
+    },
+    {
+      "hanzi": "高价",
+      "pinyin": "gāojià",
+      "arti": "harga tinggi",
+      "contoh": {
+        "hanzi": "他高价买了一张票。",
+        "pinyin": "Tā gāojià mǎi le yì zhāng piào.",
+        "arti": "Dia membeli tiket dengan harga tinggi."
+      }
+    },
+    {
+      "hanzi": "低价",
+      "pinyin": "dījià",
+      "arti": "harga rendah",
+      "contoh": {
+        "hanzi": "这是低价买来的。",
+        "pinyin": "Zhè shì dījià mǎi lái de.",
+        "arti": "Ini dibeli dengan harga rendah."
+      }
+    },
+    {
+      "hanzi": "降价",
+      "pinyin": "jiàngjià",
+      "arti": "menurunkan harga",
+      "contoh": {
+        "hanzi": "手机降价了。",
+        "pinyin": "Shǒujī jiàngjià le.",
+        "arti": "Harga ponselnya turun."
+      },
+      "audio": "kata/964d-4ef7"
+    },
+    {
+      "hanzi": "打折",
+      "pinyin": "dǎzhé",
+      "arti": "memberi diskon",
+      "contoh": {
+        "hanzi": "这家店今天打折。",
+        "pinyin": "Zhè jiā diàn jīntiān dǎzhé.",
+        "arti": "Toko ini memberi diskon hari ini."
+      }
+    },
+    {
+      "hanzi": "购买",
+      "pinyin": "gòumǎi",
+      "arti": "membeli (resmi)",
+      "contoh": {
+        "hanzi": "您可以在网站上购买。",
+        "pinyin": "Nín kěyǐ zài wǎngzhàn shang gòumǎi.",
+        "arti": "Anda bisa membelinya di situs web."
+      },
+      "audio": "kata/8d2d-4e70"
+    },
+    {
+      "hanzi": "购物",
+      "pinyin": "gòuwù",
+      "arti": "berbelanja",
+      "contoh": {
+        "hanzi": "妈妈喜欢周末去购物。",
+        "pinyin": "Māma xǐhuan zhōumò qù gòuwù.",
+        "arti": "Ibu suka berbelanja di akhir pekan."
+      }
+    },
+    {
+      "hanzi": "网购",
+      "pinyin": "wǎnggòu",
+      "arti": "belanja daring",
+      "contoh": {
+        "hanzi": "年轻人都喜欢网购。",
+        "pinyin": "Niánqīng rén dōu xǐhuan wǎnggòu.",
+        "arti": "Anak muda suka belanja daring."
+      }
+    },
+    {
+      "hanzi": "逛",
+      "pinyin": "guàng",
+      "arti": "berjalan-jalan melihat-lihat",
+      "contoh": {
+        "hanzi": "我们去逛街吧。",
+        "pinyin": "Wǒmen qù guàng jiē ba.",
+        "arti": "Ayo kita jalan-jalan ke pertokoan."
+      },
+      "audio": "suku/guang4"
+    },
+    {
+      "hanzi": "顾客",
+      "pinyin": "gùkè",
+      "arti": "pelanggan",
+      "contoh": {
+        "hanzi": "店里顾客很多。",
+        "pinyin": "Diàn li gùkè hěn duō.",
+        "arti": "Pelanggan di toko itu banyak."
+      },
+      "audio": "kata/987e-5ba2"
+    },
+    {
+      "hanzi": "商品",
+      "pinyin": "shāngpǐn",
+      "arti": "barang dagangan",
+      "contoh": {
+        "hanzi": "这里的商品很便宜。",
+        "pinyin": "Zhèlǐ de shāngpǐn hěn piányi.",
+        "arti": "Barang di sini murah."
+      },
+      "audio": "kata/5546-54c1"
+    },
+    {
+      "hanzi": "货",
+      "pinyin": "huò",
+      "arti": "barang; stok",
+      "contoh": {
+        "hanzi": "这种鞋没有货了。",
+        "pinyin": "Zhè zhǒng xié méiyǒu huò le.",
+        "arti": "Stok sepatu ini sudah habis."
+      },
+      "audio": "suku/huo4"
+    },
+    {
+      "hanzi": "生意",
+      "pinyin": "shēngyi",
+      "arti": "usaha dagang; bisnis",
+      "contoh": {
+        "hanzi": "他家的生意很好。",
+        "pinyin": "Tā jiā de shēngyi hěn hǎo.",
+        "arti": "Usaha keluarganya laris."
+      },
+      "audio": "kata/751f-610f"
+    },
+    {
+      "hanzi": "省",
+      "pinyin": "shěng",
+      "arti": "menghemat; provinsi",
+      "contoh": {
+        "hanzi": "网购可以省钱。",
+        "pinyin": "Wǎnggòu kěyǐ shěng qián.",
+        "arti": "Belanja daring bisa menghemat uang."
+      },
+      "audio": "suku/sheng3"
+    },
+    {
+      "hanzi": "免费",
+      "pinyin": "miǎnfèi",
+      "arti": "gratis",
+      "contoh": {
+        "hanzi": "这个公园是免费的。",
+        "pinyin": "Zhège gōngyuán shì miǎnfèi de.",
+        "arti": "Taman ini gratis."
+      },
+      "audio": "kata/514d-8d39"
+    },
+    {
+      "hanzi": "广告",
+      "pinyin": "guǎnggào",
+      "arti": "iklan",
+      "contoh": {
+        "hanzi": "电视上的广告太多了。",
+        "pinyin": "Diànshì shang de guǎnggào tài duō le.",
+        "arti": "Iklan di televisi terlalu banyak."
+      },
+      "audio": "kata/5e7f-544a"
+    },
+    {
+      "hanzi": "现金",
+      "pinyin": "xiànjīn",
+      "arti": "uang tunai",
+      "contoh": {
+        "hanzi": "我身上没带现金。",
+        "pinyin": "Wǒ shēnshang méi dài xiànjīn.",
+        "arti": "Saya tidak membawa uang tunai."
+      },
+      "audio": "kata/73b0-91d1"
+    },
+    {
+      "hanzi": "零钱",
+      "pinyin": "língqián",
+      "arti": "uang kecil; kembalian",
+      "contoh": {
+        "hanzi": "你有零钱吗？",
+        "pinyin": "Nǐ yǒu língqián ma?",
+        "arti": "Kamu punya uang kecil?"
+      },
+      "audio": "kata/96f6-94b1"
+    },
+    {
+      "hanzi": "值",
+      "pinyin": "zhí",
+      "arti": "bernilai; seharga",
+      "contoh": {
+        "hanzi": "这块表值一千块。",
+        "pinyin": "Zhè kuài biǎo zhí yì qiān kuài.",
+        "arti": "Jam tangan ini seharga seribu yuan."
+      },
+      "audio": "suku/zhi2"
+    }
+  ]
+}

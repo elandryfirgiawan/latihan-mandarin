@@ -1,0 +1,241 @@
+{
+  "id": "usia",
+  "judul": "Usia dan jati diri",
+  "ringkasan": "Setengah baya, lansia, laki-laki, perempuan, dan kartu identitas.",
+  "tataBahasa": [
+    {
+      "judul": "Menghitung bagian dengan 分之",
+      "pola": "angka bawah + 分之 + angka atas",
+      "isi": "Pecahan dan persen disebut mulai dari penyebutnya. “Dua puluh persen” menjadi 百分之二十, secara harfiah “dari seratus bagian, dua puluh”.",
+      "contoh": [
+        {
+          "hanzi": "三分之一的人是女性。",
+          "pinyin": "Sān fēn zhī yī de rén shì nǚxìng.",
+          "arti": "Sepertiga orangnya perempuan."
+        },
+        {
+          "hanzi": "百分之二十",
+          "pinyin": "bǎi fēn zhī èrshí",
+          "arti": "dua puluh persen"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "中年",
+      "pinyin": "zhōngnián",
+      "arti": "setengah baya",
+      "contoh": {
+        "hanzi": "他是一位中年教师。",
+        "pinyin": "Tā shì yí wèi zhōngnián jiàoshī.",
+        "arti": "Dia guru setengah baya."
+      },
+      "audio": "kata/4e2d-5e74"
+    },
+    {
+      "hanzi": "老年",
+      "pinyin": "lǎonián",
+      "arti": "usia lanjut",
+      "contoh": {
+        "hanzi": "老年生活也可以很丰富。",
+        "pinyin": "Lǎonián shēnghuó yě kěyǐ hěn fēngfù.",
+        "arti": "Kehidupan di usia lanjut pun bisa kaya kegiatan."
+      },
+      "audio": "kata/8001-5e74"
+    },
+    {
+      "hanzi": "年龄",
+      "pinyin": "niánlíng",
+      "arti": "usia",
+      "contoh": {
+        "hanzi": "请写上姓名和年龄。",
+        "pinyin": "Qǐng xiě shàng xìngmíng hé niánlíng.",
+        "arti": "Tuliskan nama dan usia."
+      },
+      "audio": "kata/5e74-9f84"
+    },
+    {
+      "hanzi": "男士",
+      "pinyin": "nánshì",
+      "arti": "tuan; bapak (sopan)",
+      "contoh": {
+        "hanzi": "这位男士是谁？",
+        "pinyin": "Zhè wèi nánshì shì shéi?",
+        "arti": "Siapa bapak ini?"
+      }
+    },
+    {
+      "hanzi": "男性",
+      "pinyin": "nánxìng",
+      "arti": "laki-laki (resmi)",
+      "contoh": {
+        "hanzi": "公司里男性比较多。",
+        "pinyin": "Gōngsī li nánxìng bǐjiào duō.",
+        "arti": "Di perusahaan laki-laki lebih banyak."
+      },
+      "audio": "kata/7537-6027"
+    },
+    {
+      "hanzi": "女性",
+      "pinyin": "nǚxìng",
+      "arti": "perempuan (resmi)",
+      "contoh": {
+        "hanzi": "她是一位成功的女性。",
+        "pinyin": "Tā shì yí wèi chénggōng de nǚxìng.",
+        "arti": "Dia perempuan yang sukses."
+      },
+      "audio": "kata/5973-6027"
+    },
+    {
+      "hanzi": "性别",
+      "pinyin": "xìngbié",
+      "arti": "jenis kelamin",
+      "contoh": {
+        "hanzi": "表上要写性别。",
+        "pinyin": "Biǎo shang yào xiě xìngbié.",
+        "arti": "Di formulir harus ditulis jenis kelamin."
+      },
+      "audio": "kata/6027-522b"
+    },
+    {
+      "hanzi": "姑娘",
+      "pinyin": "gūniang",
+      "arti": "gadis",
+      "contoh": {
+        "hanzi": "那个姑娘很热情。",
+        "pinyin": "Nàge gūniang hěn rèqíng.",
+        "arti": "Gadis itu ramah."
+      },
+      "audio": "kata/59d1-5a18"
+    },
+    {
+      "hanzi": "小伙子",
+      "pinyin": "xiǎohuǒzi",
+      "arti": "pemuda (percakapan)",
+      "contoh": {
+        "hanzi": "这个小伙子真有礼貌。",
+        "pinyin": "Zhège xiǎohuǒzi zhēn yǒu lǐmào.",
+        "arti": "Pemuda ini sopan sekali."
+      },
+      "audio": "kata/5c0f-4f19-5b50"
+    },
+    {
+      "hanzi": "师傅",
+      "pinyin": "shīfu",
+      "arti": "sapaan untuk tukang atau sopir",
+      "contoh": {
+        "hanzi": "师傅，请在前面停车。",
+        "pinyin": "Shīfu, qǐng zài qiánmiàn tíngchē.",
+        "arti": "Pak, tolong berhenti di depan."
+      },
+      "audio": "kata/5e08-5085"
+    },
+    {
+      "hanzi": "网友",
+      "pinyin": "wǎngyǒu",
+      "arti": "teman daring; warganet",
+      "contoh": {
+        "hanzi": "网友们都喜欢这个视频。",
+        "pinyin": "Wǎngyǒumen dōu xǐhuan zhège shìpín.",
+        "arti": "Warganet menyukai video ini."
+      }
+    },
+    {
+      "hanzi": "身",
+      "pinyin": "shēn",
+      "arti": "badan; tubuh",
+      "contoh": {
+        "hanzi": "他转过身来。",
+        "pinyin": "Tā zhuǎn guò shēn lái.",
+        "arti": "Dia membalikkan badan."
+      },
+      "audio": "suku/shen1"
+    },
+    {
+      "hanzi": "身份证",
+      "pinyin": "shēnfènzhèng",
+      "arti": "kartu identitas; KTP",
+      "contoh": {
+        "hanzi": "请带上您的身份证。",
+        "pinyin": "Qǐng dài shàng nín de shēnfènzhèng.",
+        "arti": "Harap bawa kartu identitas Anda."
+      }
+    },
+    {
+      "hanzi": "人生",
+      "pinyin": "rénshēng",
+      "arti": "kehidupan manusia",
+      "contoh": {
+        "hanzi": "人生中有很多选择。",
+        "pinyin": "Rénshēng zhōng yǒu hěn duō xuǎnzé.",
+        "arti": "Dalam kehidupan ada banyak pilihan."
+      },
+      "audio": "kata/4eba-751f"
+    },
+    {
+      "hanzi": "一生",
+      "pinyin": "yìshēng",
+      "arti": "seumur hidup",
+      "contoh": {
+        "hanzi": "他一生都在教书。",
+        "pinyin": "Tā yìshēng dōu zài jiāo shū.",
+        "arti": "Seumur hidupnya dia mengajar."
+      },
+      "audio": "kata/4e00-751f"
+    },
+    {
+      "hanzi": "人数",
+      "pinyin": "rénshù",
+      "arti": "jumlah orang",
+      "contoh": {
+        "hanzi": "参加的人数是多少？",
+        "pinyin": "Cānjiā de rénshù shì duōshao?",
+        "arti": "Berapa jumlah peserta?"
+      }
+    },
+    {
+      "hanzi": "人员",
+      "pinyin": "rényuán",
+      "arti": "personel; staf",
+      "contoh": {
+        "hanzi": "工作人员会帮助您。",
+        "pinyin": "Gōngzuò rényuán huì bāngzhù nín.",
+        "arti": "Staf akan membantu Anda."
+      },
+      "audio": "kata/4eba-5458"
+    },
+    {
+      "hanzi": "生",
+      "pinyin": "shēng",
+      "arti": "melahirkan; mentah",
+      "contoh": {
+        "hanzi": "她生了一个女儿。",
+        "pinyin": "Tā shēng le yí gè nǚ'ér.",
+        "arti": "Dia melahirkan seorang anak perempuan."
+      },
+      "audio": "suku/sheng1"
+    },
+    {
+      "hanzi": "性",
+      "pinyin": "xìng",
+      "arti": "sifat (akhiran)",
+      "contoh": {
+        "hanzi": "安全性非常重要。",
+        "pinyin": "Ānquán xìng fēicháng zhòngyào.",
+        "arti": "Segi keamanan sangat penting."
+      },
+      "audio": "suku/xing4"
+    },
+    {
+      "hanzi": "各位",
+      "pinyin": "gèwèi",
+      "arti": "saudara-saudari sekalian",
+      "contoh": {
+        "hanzi": "各位老师，早上好！",
+        "pinyin": "Gèwèi lǎoshī, zǎoshang hǎo!",
+        "arti": "Bapak dan Ibu guru sekalian, selamat pagi!"
+      }
+    }
+  ]
+}

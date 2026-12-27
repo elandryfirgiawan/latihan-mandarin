@@ -1,0 +1,254 @@
+{
+  "id": "profesi",
+  "judul": "Profesi dan tempat kerja",
+  "ringkasan": "Pengacara, wartawan, pabrik, melamar, dan lembur.",
+  "tataBahasa": [
+    {
+      "judul": "Kata kerja yang tidak bisa diikuti objek",
+      "pola": "出差, 加班, 毕业, 见面",
+      "isi": "Kata kerja ini sudah mengandung objek di dalamnya, jadi tempat atau orangnya diletakkan di depan dengan 从, 去, atau 跟.",
+      "contoh": [
+        {
+          "hanzi": "他从北京大学毕业。",
+          "pinyin": "Tā cóng Běijīng Dàxué bìyè.",
+          "arti": "Dia lulus dari Universitas Peking."
+        },
+        {
+          "hanzi": "我跟经理见面。",
+          "pinyin": "Wǒ gēn jīnglǐ jiànmiàn.",
+          "arti": "Saya bertemu dengan manajer."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "职业",
+      "pinyin": "zhíyè",
+      "arti": "profesi",
+      "contoh": {
+        "hanzi": "你的职业是什么？",
+        "pinyin": "Nǐ de zhíyè shì shénme?",
+        "arti": "Apa profesimu?"
+      },
+      "audio": "kata/804c-4e1a"
+    },
+    {
+      "hanzi": "工人",
+      "pinyin": "gōngrén",
+      "arti": "buruh; pekerja",
+      "contoh": {
+        "hanzi": "工厂里有五百个工人。",
+        "pinyin": "Gōngchǎng li yǒu wǔ bǎi gè gōngrén.",
+        "arti": "Di pabrik ada lima ratus pekerja."
+      },
+      "audio": "kata/5de5-4eba"
+    },
+    {
+      "hanzi": "律师",
+      "pinyin": "lǜshī",
+      "arti": "pengacara",
+      "contoh": {
+        "hanzi": "他想当律师。",
+        "pinyin": "Tā xiǎng dāng lǜshī.",
+        "arti": "Dia ingin menjadi pengacara."
+      },
+      "audio": "kata/5f8b-5e08"
+    },
+    {
+      "hanzi": "警察",
+      "pinyin": "jǐngchá",
+      "arti": "polisi",
+      "contoh": {
+        "hanzi": "有问题可以找警察。",
+        "pinyin": "Yǒu wèntí kěyǐ zhǎo jǐngchá.",
+        "arti": "Kalau ada masalah bisa mencari polisi."
+      },
+      "audio": "kata/8b66-5bdf"
+    },
+    {
+      "hanzi": "记者",
+      "pinyin": "jìzhě",
+      "arti": "wartawan",
+      "contoh": {
+        "hanzi": "记者问了他很多问题。",
+        "pinyin": "Jìzhě wèn le tā hěn duō wèntí.",
+        "arti": "Wartawan mengajukan banyak pertanyaan kepadanya."
+      },
+      "audio": "kata/8bb0-8005"
+    },
+    {
+      "hanzi": "作家",
+      "pinyin": "zuòjiā",
+      "arti": "penulis; sastrawan",
+      "contoh": {
+        "hanzi": "她是我最喜欢的作家。",
+        "pinyin": "Tā shì wǒ zuì xǐhuan de zuòjiā.",
+        "arti": "Dia penulis favorit saya."
+      },
+      "audio": "kata/4f5c-5bb6"
+    },
+    {
+      "hanzi": "教师",
+      "pinyin": "jiàoshī",
+      "arti": "guru (resmi)",
+      "contoh": {
+        "hanzi": "我母亲是中学教师。",
+        "pinyin": "Wǒ mǔqīn shì zhōngxué jiàoshī.",
+        "arti": "Ibu saya guru sekolah menengah."
+      },
+      "audio": "kata/6559-5e08"
+    },
+    {
+      "hanzi": "教授",
+      "pinyin": "jiàoshòu",
+      "arti": "profesor",
+      "contoh": {
+        "hanzi": "教授正在讲课。",
+        "pinyin": "Jiàoshòu zhèngzài jiǎng kè.",
+        "arti": "Profesor sedang memberi kuliah."
+      },
+      "audio": "kata/6559-6388"
+    },
+    {
+      "hanzi": "演员",
+      "pinyin": "yǎnyuán",
+      "arti": "aktor; aktris",
+      "contoh": {
+        "hanzi": "这个演员演得很好。",
+        "pinyin": "Zhège yǎnyuán yǎn de hěn hǎo.",
+        "arti": "Aktor ini berakting dengan bagus."
+      },
+      "audio": "kata/6f14-5458"
+    },
+    {
+      "hanzi": "工厂",
+      "pinyin": "gōngchǎng",
+      "arti": "pabrik",
+      "contoh": {
+        "hanzi": "他在一家工厂上班。",
+        "pinyin": "Tā zài yì jiā gōngchǎng shàngbān.",
+        "arti": "Dia bekerja di sebuah pabrik."
+      },
+      "audio": "kata/5de5-5382"
+    },
+    {
+      "hanzi": "厂",
+      "pinyin": "chǎng",
+      "arti": "pabrik (ringkas)",
+      "contoh": {
+        "hanzi": "我们厂有三个食堂。",
+        "pinyin": "Wǒmen chǎng yǒu sān gè shítáng.",
+        "arti": "Pabrik kami punya tiga kantin."
+      },
+      "audio": "suku/chang3"
+    },
+    {
+      "hanzi": "单位",
+      "pinyin": "dānwèi",
+      "arti": "instansi; satuan",
+      "contoh": {
+        "hanzi": "你在哪个单位工作？",
+        "pinyin": "Nǐ zài nǎge dānwèi gōngzuò?",
+        "arti": "Kamu bekerja di instansi mana?"
+      },
+      "audio": "kata/5355-4f4d"
+    },
+    {
+      "hanzi": "部门",
+      "pinyin": "bùmén",
+      "arti": "departemen",
+      "contoh": {
+        "hanzi": "我们部门有八个人。",
+        "pinyin": "Wǒmen bùmén yǒu bā gè rén.",
+        "arti": "Departemen kami ada delapan orang."
+      },
+      "audio": "kata/90e8-95e8"
+    },
+    {
+      "hanzi": "院长",
+      "pinyin": "yuànzhǎng",
+      "arti": "direktur rumah sakit; dekan",
+      "contoh": {
+        "hanzi": "院长同意了我的申请。",
+        "pinyin": "Yuànzhǎng tóngyì le wǒ de shēnqǐng.",
+        "arti": "Dekan menyetujui permohonan saya."
+      },
+      "audio": "kata/9662-957f"
+    },
+    {
+      "hanzi": "负责",
+      "pinyin": "fùzé",
+      "arti": "bertanggung jawab atas",
+      "contoh": {
+        "hanzi": "谁负责这件事？",
+        "pinyin": "Shéi fùzé zhè jiàn shì?",
+        "arti": "Siapa yang bertanggung jawab atas hal ini?"
+      },
+      "audio": "kata/8d1f-8d23"
+    },
+    {
+      "hanzi": "负责人",
+      "pinyin": "fùzérén",
+      "arti": "penanggung jawab",
+      "contoh": {
+        "hanzi": "他是这里的负责人。",
+        "pinyin": "Tā shì zhèlǐ de fùzérén.",
+        "arti": "Dia penanggung jawab di sini."
+      }
+    },
+    {
+      "hanzi": "加班",
+      "pinyin": "jiābān",
+      "arti": "lembur",
+      "contoh": {
+        "hanzi": "爸爸今天又加班。",
+        "pinyin": "Bàba jīntiān yòu jiābān.",
+        "arti": "Hari ini Ayah lembur lagi."
+      },
+      "audio": "kata/52a0-73ed"
+    },
+    {
+      "hanzi": "出差",
+      "pinyin": "chūchāi",
+      "arti": "dinas ke luar kota",
+      "contoh": {
+        "hanzi": "经理去上海出差了。",
+        "pinyin": "Jīnglǐ qù Shànghǎi chūchāi le.",
+        "arti": "Manajer sedang dinas ke Shanghai."
+      },
+      "audio": "kata/51fa-5dee"
+    },
+    {
+      "hanzi": "打工",
+      "pinyin": "dǎgōng",
+      "arti": "bekerja paruh waktu",
+      "contoh": {
+        "hanzi": "他假期在餐厅打工。",
+        "pinyin": "Tā jiàqī zài cāntīng dǎgōng.",
+        "arti": "Saat liburan dia bekerja paruh waktu di restoran."
+      }
+    },
+    {
+      "hanzi": "招聘",
+      "pinyin": "zhāopìn",
+      "arti": "merekrut",
+      "contoh": {
+        "hanzi": "我们公司正在招聘。",
+        "pinyin": "Wǒmen gōngsī zhèngzài zhāopìn.",
+        "arti": "Perusahaan kami sedang merekrut."
+      },
+      "audio": "kata/62db-8058"
+    },
+    {
+      "hanzi": "应聘",
+      "pinyin": "yìngpìn",
+      "arti": "melamar kerja",
+      "contoh": {
+        "hanzi": "我想应聘这个工作。",
+        "pinyin": "Wǒ xiǎng yìngpìn zhège gōngzuò.",
+        "arti": "Saya ingin melamar pekerjaan ini."
+      }
+    }
+  ]
+}

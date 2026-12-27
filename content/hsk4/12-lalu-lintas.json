@@ -1,0 +1,238 @@
+{
+  "id": "lalu-lintas",
+  "judul": "Lalu lintas",
+  "ringkasan": "Jalan tol, macet, parkir, dan jarak.",
+  "tataBahasa": [
+    {
+      "judul": "Menyebut jarak dan ukuran",
+      "pola": "有 + angka + satuan + sifat",
+      "isi": "有 sebelum ukuran berarti “mencapai”. Tambahkan 多 untuk “lebih”.",
+      "contoh": [
+        {
+          "hanzi": "这座桥有两公里长。",
+          "pinyin": "Zhè zuò qiáo yǒu liǎng gōnglǐ cháng.",
+          "arti": "Jembatan ini panjangnya dua kilometer."
+        },
+        {
+          "hanzi": "离市区有十多公里。",
+          "pinyin": "Lí shìqū yǒu shí duō gōnglǐ.",
+          "arti": "Jaraknya dari pusat kota sepuluh kilometer lebih."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "交通",
+      "pinyin": "jiāotōng",
+      "arti": "lalu lintas; transportasi",
+      "contoh": {
+        "hanzi": "这里的交通很方便。",
+        "pinyin": "Zhèlǐ de jiāotōng hěn fāngbiàn.",
+        "arti": "Transportasi di sini mudah."
+      },
+      "audio": "kata/4ea4-901a"
+    },
+    {
+      "hanzi": "道路",
+      "pinyin": "dàolù",
+      "arti": "jalan (tulisan)",
+      "contoh": {
+        "hanzi": "前面的道路正在修。",
+        "pinyin": "Qiánmiàn de dàolù zhèngzài xiū.",
+        "arti": "Jalan di depan sedang diperbaiki."
+      },
+      "audio": "kata/9053-8def"
+    },
+    {
+      "hanzi": "公路",
+      "pinyin": "gōnglù",
+      "arti": "jalan raya antarkota",
+      "contoh": {
+        "hanzi": "公路两边都是树。",
+        "pinyin": "Gōnglù liǎngbiān dōu shì shù.",
+        "arti": "Di kedua sisi jalan raya ada pohon."
+      },
+      "audio": "kata/516c-8def"
+    },
+    {
+      "hanzi": "街道",
+      "pinyin": "jiēdào",
+      "arti": "jalan kota",
+      "contoh": {
+        "hanzi": "这条街道很干净。",
+        "pinyin": "Zhè tiáo jiēdào hěn gānjìng.",
+        "arti": "Jalan ini bersih."
+      },
+      "audio": "kata/8857-9053"
+    },
+    {
+      "hanzi": "高速",
+      "pinyin": "gāosù",
+      "arti": "berkecepatan tinggi; jalan tol",
+      "contoh": {
+        "hanzi": "走高速更快。",
+        "pinyin": "Zǒu gāosù gèng kuài.",
+        "arti": "Lewat tol lebih cepat."
+      },
+      "audio": "kata/9ad8-901f"
+    },
+    {
+      "hanzi": "堵车",
+      "pinyin": "dǔchē",
+      "arti": "macet",
+      "contoh": {
+        "hanzi": "对不起，路上堵车了。",
+        "pinyin": "Duìbuqǐ, lùshang dǔchē le.",
+        "arti": "Maaf, di jalan macet."
+      }
+    },
+    {
+      "hanzi": "车速",
+      "pinyin": "chēsù",
+      "arti": "kecepatan kendaraan",
+      "contoh": {
+        "hanzi": "请注意车速。",
+        "pinyin": "Qǐng zhùyì chēsù.",
+        "arti": "Harap perhatikan kecepatan kendaraan."
+      }
+    },
+    {
+      "hanzi": "车位",
+      "pinyin": "chēwèi",
+      "arti": "tempat parkir (satu mobil)",
+      "contoh": {
+        "hanzi": "这里没有车位了。",
+        "pinyin": "Zhèlǐ méiyǒu chēwèi le.",
+        "arti": "Di sini sudah tidak ada tempat parkir kosong."
+      }
+    },
+    {
+      "hanzi": "停车",
+      "pinyin": "tíngchē",
+      "arti": "memarkir; menghentikan mobil",
+      "contoh": {
+        "hanzi": "这里禁止停车。",
+        "pinyin": "Zhèlǐ jìnzhǐ tíngchē.",
+        "arti": "Dilarang parkir di sini."
+      }
+    },
+    {
+      "hanzi": "停车场",
+      "pinyin": "tíngchēchǎng",
+      "arti": "lahan parkir",
+      "contoh": {
+        "hanzi": "停车场在商场下面。",
+        "pinyin": "Tíngchēchǎng zài shāngchǎng xiàmiàn.",
+        "arti": "Lahan parkirnya di bawah mal."
+      }
+    },
+    {
+      "hanzi": "加油站",
+      "pinyin": "jiāyóuzhàn",
+      "arti": "SPBU",
+      "contoh": {
+        "hanzi": "附近有加油站吗？",
+        "pinyin": "Fùjìn yǒu jiāyóuzhàn ma?",
+        "arti": "Apakah ada SPBU di sekitar sini?"
+      }
+    },
+    {
+      "hanzi": "加油",
+      "pinyin": "jiāyóu",
+      "arti": "mengisi bensin; semangat",
+      "contoh": {
+        "hanzi": "比赛加油！",
+        "pinyin": "Bǐsài jiāyóu!",
+        "arti": "Semangat bertanding!"
+      },
+      "audio": "kata/52a0-6cb9"
+    },
+    {
+      "hanzi": "交警",
+      "pinyin": "jiāojǐng",
+      "arti": "polisi lalu lintas",
+      "contoh": {
+        "hanzi": "交警让我们停车。",
+        "pinyin": "Jiāojǐng ràng wǒmen tíngchē.",
+        "arti": "Polisi lalu lintas meminta kami berhenti."
+      }
+    },
+    {
+      "hanzi": "十字路口",
+      "pinyin": "shízì lùkǒu",
+      "arti": "perempatan",
+      "contoh": {
+        "hanzi": "在十字路口往左走。",
+        "pinyin": "Zài shízì lùkǒu wǎng zuǒ zǒu.",
+        "arti": "Di perempatan, jalan ke kiri."
+      }
+    },
+    {
+      "hanzi": "桥",
+      "pinyin": "qiáo",
+      "arti": "jembatan",
+      "contoh": {
+        "hanzi": "过了桥就到了。",
+        "pinyin": "Guò le qiáo jiù dào le.",
+        "arti": "Setelah melewati jembatan, langsung sampai."
+      },
+      "audio": "suku/qiao2"
+    },
+    {
+      "hanzi": "公里",
+      "pinyin": "gōnglǐ",
+      "arti": "kilometer",
+      "contoh": {
+        "hanzi": "离这儿还有两公里。",
+        "pinyin": "Lí zhèr hái yǒu liǎng gōnglǐ.",
+        "arti": "Masih dua kilometer dari sini."
+      },
+      "audio": "kata/516c-91cc"
+    },
+    {
+      "hanzi": "距离",
+      "pinyin": "jùlí",
+      "arti": "jarak",
+      "contoh": {
+        "hanzi": "两个城市的距离不远。",
+        "pinyin": "Liǎng gè chéngshì de jùlí bù yuǎn.",
+        "arti": "Jarak kedua kota itu tidak jauh."
+      },
+      "audio": "kata/8ddd-79bb"
+    },
+    {
+      "hanzi": "对面",
+      "pinyin": "duìmiàn",
+      "arti": "seberang",
+      "contoh": {
+        "hanzi": "银行在学校对面。",
+        "pinyin": "Yínháng zài xuéxiào duìmiàn.",
+        "arti": "Bank ada di seberang sekolah."
+      },
+      "audio": "kata/5bf9-9762"
+    },
+    {
+      "hanzi": "出口",
+      "pinyin": "chūkǒu",
+      "arti": "pintu keluar; ekspor",
+      "contoh": {
+        "hanzi": "地铁出口在哪儿？",
+        "pinyin": "Dìtiě chūkǒu zài nǎr?",
+        "arti": "Di mana pintu keluar MRT?"
+      },
+      "audio": "kata/51fa-53e3"
+    },
+    {
+      "hanzi": "入口",
+      "pinyin": "rùkǒu",
+      "arti": "pintu masuk",
+      "contoh": {
+        "hanzi": "公园的入口在南边。",
+        "pinyin": "Gōngyuán de rùkǒu zài nánbian.",
+        "arti": "Pintu masuk taman ada di sebelah selatan."
+      },
+      "audio": "kata/5165-53e3"
+    }
+  ]
+}

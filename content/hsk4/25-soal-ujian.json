@@ -1,0 +1,250 @@
+{
+  "id": "soal-ujian",
+  "judul": "Ujian dan jawaban",
+  "ringkasan": "Mendaftar, ujian tertulis, wawancara, dan nilai.",
+  "tataBahasa": [
+    {
+      "judul": "Sudah keluar atau ketahuan dengan 出来",
+      "pola": "kata kerja + 出来 / 不出来",
+      "isi": "出来 setelah kata kerja bisa berarti menghasilkan atau mengenali sesuatu.",
+      "contoh": [
+        {
+          "hanzi": "我想出来了！",
+          "pinyin": "Wǒ xiǎng chūlái le!",
+          "arti": "Saya sudah menemukan jawabannya!"
+        },
+        {
+          "hanzi": "你听得出来是谁吗？",
+          "pinyin": "Nǐ tīng de chūlái shì shéi ma?",
+          "arti": "Kamu bisa mengenali suara siapa ini?"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "报名",
+      "pinyin": "bàomíng",
+      "arti": "mendaftar",
+      "contoh": {
+        "hanzi": "我报名参加了比赛。",
+        "pinyin": "Wǒ bàomíng cānjiā le bǐsài.",
+        "arti": "Saya mendaftar ikut pertandingan."
+      },
+      "audio": "kata/62a5-540d"
+    },
+    {
+      "hanzi": "考生",
+      "pinyin": "kǎoshēng",
+      "arti": "peserta ujian",
+      "contoh": {
+        "hanzi": "考生已经进教室了。",
+        "pinyin": "Kǎoshēng yǐjīng jìn jiàoshì le.",
+        "arti": "Peserta ujian sudah masuk kelas."
+      }
+    },
+    {
+      "hanzi": "笔试",
+      "pinyin": "bǐshì",
+      "arti": "ujian tertulis",
+      "contoh": {
+        "hanzi": "笔试在上午。",
+        "pinyin": "Bǐshì zài shàngwǔ.",
+        "arti": "Ujian tertulisnya pagi hari."
+      },
+      "audio": "kata/7b14-8bd5"
+    },
+    {
+      "hanzi": "面试",
+      "pinyin": "miànshì",
+      "arti": "wawancara",
+      "contoh": {
+        "hanzi": "我明天有一个面试。",
+        "pinyin": "Wǒ míngtiān yǒu yí gè miànshì.",
+        "arti": "Besok saya ada wawancara."
+      }
+    },
+    {
+      "hanzi": "试题",
+      "pinyin": "shìtí",
+      "arti": "soal ujian",
+      "contoh": {
+        "hanzi": "今年的试题不难。",
+        "pinyin": "Jīnnián de shìtí bù nán.",
+        "arti": "Soal ujian tahun ini tidak sulit."
+      }
+    },
+    {
+      "hanzi": "答",
+      "pinyin": "dá",
+      "arti": "menjawab (ringkas)",
+      "contoh": {
+        "hanzi": "这个问题我答不出来。",
+        "pinyin": "Zhège wèntí wǒ dá bu chūlái.",
+        "arti": "Saya tidak bisa menjawab pertanyaan ini."
+      },
+      "audio": "suku/da2"
+    },
+    {
+      "hanzi": "答案",
+      "pinyin": "dá'àn",
+      "arti": "jawaban; kunci jawaban",
+      "contoh": {
+        "hanzi": "你的答案是对的。",
+        "pinyin": "Nǐ de dá'àn shì duì de.",
+        "arti": "Jawabanmu benar."
+      },
+      "audio": "kata/7b54-6848"
+    },
+    {
+      "hanzi": "分数",
+      "pinyin": "fēnshù",
+      "arti": "skor; nilai",
+      "contoh": {
+        "hanzi": "他的分数最高。",
+        "pinyin": "Tā de fēnshù zuì gāo.",
+        "arti": "Skornya paling tinggi."
+      },
+      "audio": "kata/5206-6570"
+    },
+    {
+      "hanzi": "错误",
+      "pinyin": "cuòwù",
+      "arti": "kesalahan; keliru",
+      "contoh": {
+        "hanzi": "这句话有一个错误。",
+        "pinyin": "Zhè jù huà yǒu yí gè cuòwù.",
+        "arti": "Kalimat ini ada satu kesalahan."
+      },
+      "audio": "kata/9519-8bef"
+    },
+    {
+      "hanzi": "正确",
+      "pinyin": "zhèngquè",
+      "arti": "benar; tepat",
+      "contoh": {
+        "hanzi": "请选择正确的答案。",
+        "pinyin": "Qǐng xuǎnzé zhèngquè de dá'àn.",
+        "arti": "Pilihlah jawaban yang benar."
+      },
+      "audio": "kata/6b63-786e"
+    },
+    {
+      "hanzi": "准确",
+      "pinyin": "zhǔnquè",
+      "arti": "akurat",
+      "contoh": {
+        "hanzi": "你的翻译很准确。",
+        "pinyin": "Nǐ de fānyì hěn zhǔnquè.",
+        "arti": "Terjemahanmu akurat."
+      },
+      "audio": "kata/51c6-786e"
+    },
+    {
+      "hanzi": "听力",
+      "pinyin": "tīnglì",
+      "arti": "kemampuan mendengar",
+      "contoh": {
+        "hanzi": "我的听力不太好。",
+        "pinyin": "Wǒ de tīnglì bú tài hǎo.",
+        "arti": "Kemampuan mendengar saya kurang baik."
+      }
+    },
+    {
+      "hanzi": "口语",
+      "pinyin": "kǒuyǔ",
+      "arti": "kemampuan berbicara; bahasa lisan",
+      "contoh": {
+        "hanzi": "我每天练习口语。",
+        "pinyin": "Wǒ měi tiān liànxí kǒuyǔ.",
+        "arti": "Saya berlatih berbicara setiap hari."
+      },
+      "audio": "kata/53e3-8bed"
+    },
+    {
+      "hanzi": "阅读",
+      "pinyin": "yuèdú",
+      "arti": "membaca; kemampuan membaca",
+      "contoh": {
+        "hanzi": "多阅读可以提高水平。",
+        "pinyin": "Duō yuèdú kěyǐ tígāo shuǐpíng.",
+        "arti": "Banyak membaca bisa meningkatkan kemampuan."
+      },
+      "audio": "kata/9605-8bfb"
+    },
+    {
+      "hanzi": "语法",
+      "pinyin": "yǔfǎ",
+      "arti": "tata bahasa",
+      "contoh": {
+        "hanzi": "汉语语法不太难。",
+        "pinyin": "Hànyǔ yǔfǎ bú tài nán.",
+        "arti": "Tata bahasa Mandarin tidak terlalu sulit."
+      },
+      "audio": "kata/8bed-6cd5"
+    },
+    {
+      "hanzi": "作文",
+      "pinyin": "zuòwén",
+      "arti": "karangan",
+      "contoh": {
+        "hanzi": "她的作文写得很好。",
+        "pinyin": "Tā de zuòwén xiě de hěn hǎo.",
+        "arti": "Karangannya bagus."
+      },
+      "audio": "kata/4f5c-6587"
+    },
+    {
+      "hanzi": "词语",
+      "pinyin": "cíyǔ",
+      "arti": "kosakata; kata",
+      "contoh": {
+        "hanzi": "请用这些词语写句子。",
+        "pinyin": "Qǐng yòng zhèxiē cíyǔ xiě jùzi.",
+        "arti": "Buatlah kalimat dengan kata-kata ini."
+      }
+    },
+    {
+      "hanzi": "期中",
+      "pinyin": "qīzhōng",
+      "arti": "tengah semester",
+      "contoh": {
+        "hanzi": "期中考试结束了。",
+        "pinyin": "Qīzhōng kǎoshì jiéshù le.",
+        "arti": "Ujian tengah semester sudah selesai."
+      }
+    },
+    {
+      "hanzi": "期末",
+      "pinyin": "qīmò",
+      "arti": "akhir semester",
+      "contoh": {
+        "hanzi": "期末我们都很忙。",
+        "pinyin": "Qīmò wǒmen dōu hěn máng.",
+        "arti": "Akhir semester kami semua sibuk."
+      }
+    },
+    {
+      "hanzi": "预习",
+      "pinyin": "yùxí",
+      "arti": "mempelajari lebih dulu",
+      "contoh": {
+        "hanzi": "上课前要预习。",
+        "pinyin": "Shàngkè qián yào yùxí.",
+        "arti": "Sebelum kelas harus mempelajari bahan lebih dulu."
+      },
+      "audio": "kata/9884-4e60"
+    },
+    {
+      "hanzi": "功课",
+      "pinyin": "gōngkè",
+      "arti": "pelajaran; tugas sekolah",
+      "contoh": {
+        "hanzi": "你的功课做完了吗？",
+        "pinyin": "Nǐ de gōngkè zuò wán le ma?",
+        "arti": "Tugas sekolahmu sudah selesai?"
+      },
+      "audio": "kata/529f-8bfe"
+    }
+  ]
+}

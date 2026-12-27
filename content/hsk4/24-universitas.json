@@ -1,0 +1,253 @@
+{
+  "id": "universitas",
+  "judul": "Dari sekolah ke universitas",
+  "ringkasan": "Ujian masuk, jurusan, gelar, dan liburan sekolah.",
+  "tataBahasa": [
+    {
+      "judul": "Sudah berapa lama",
+      "pola": "kata kerja + 了 + lama + 了",
+      "isi": "Dua 了 berarti kegiatannya sudah berjalan sekian lama dan masih berlangsung. Dengan satu 了 saja, kegiatannya sudah selesai.",
+      "contoh": [
+        {
+          "hanzi": "我学了两年汉语了。",
+          "pinyin": "Wǒ xué le liǎng nián Hànyǔ le.",
+          "arti": "Saya sudah dua tahun belajar Mandarin (masih berlanjut)."
+        },
+        {
+          "hanzi": "我学了两年汉语。",
+          "pinyin": "Wǒ xué le liǎng nián Hànyǔ.",
+          "arti": "Saya pernah belajar Mandarin selama dua tahun."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "高考",
+      "pinyin": "gāokǎo",
+      "arti": "ujian masuk universitas (Tiongkok)",
+      "contoh": {
+        "hanzi": "他今年参加高考。",
+        "pinyin": "Tā jīnnián cānjiā gāokǎo.",
+        "arti": "Tahun ini dia mengikuti ujian masuk universitas."
+      },
+      "audio": "kata/9ad8-8003"
+    },
+    {
+      "hanzi": "报考",
+      "pinyin": "bàokǎo",
+      "arti": "mendaftar ujian ke",
+      "contoh": {
+        "hanzi": "他想报考北京大学。",
+        "pinyin": "Tā xiǎng bàokǎo Běijīng Dàxué.",
+        "arti": "Dia ingin mendaftar ke Universitas Peking."
+      },
+      "audio": "kata/62a5-8003"
+    },
+    {
+      "hanzi": "本科",
+      "pinyin": "běnkē",
+      "arti": "S1; program sarjana",
+      "contoh": {
+        "hanzi": "本科一般读四年。",
+        "pinyin": "Běnkē yìbān dú sì nián.",
+        "arti": "Program sarjana biasanya empat tahun."
+      }
+    },
+    {
+      "hanzi": "硕士",
+      "pinyin": "shuòshì",
+      "arti": "S2; magister",
+      "contoh": {
+        "hanzi": "她是硕士。",
+        "pinyin": "Tā shì shuòshì.",
+        "arti": "Dia bergelar magister."
+      }
+    },
+    {
+      "hanzi": "博士",
+      "pinyin": "bóshì",
+      "arti": "S3; doktor",
+      "contoh": {
+        "hanzi": "哥哥在读博士。",
+        "pinyin": "Gēge zài dú bóshì.",
+        "arti": "Kakak sedang kuliah doktoral."
+      },
+      "audio": "kata/535a-58eb"
+    },
+    {
+      "hanzi": "研究生",
+      "pinyin": "yánjiūshēng",
+      "arti": "mahasiswa pascasarjana",
+      "contoh": {
+        "hanzi": "他考上了研究生。",
+        "pinyin": "Tā kǎo shàng le yánjiūshēng.",
+        "arti": "Dia diterima di program pascasarjana."
+      },
+      "audio": "kata/7814-7a76-751f"
+    },
+    {
+      "hanzi": "研究",
+      "pinyin": "yánjiū",
+      "arti": "meneliti; penelitian",
+      "contoh": {
+        "hanzi": "他研究中国历史。",
+        "pinyin": "Tā yánjiū Zhōngguó lìshǐ.",
+        "arti": "Dia meneliti sejarah Tiongkok."
+      },
+      "audio": "kata/7814-7a76"
+    },
+    {
+      "hanzi": "毕业",
+      "pinyin": "bìyè",
+      "arti": "lulus; tamat",
+      "contoh": {
+        "hanzi": "你什么时候毕业？",
+        "pinyin": "Nǐ shénme shíhou bìyè?",
+        "arti": "Kapan kamu lulus?"
+      },
+      "audio": "kata/6bd5-4e1a"
+    },
+    {
+      "hanzi": "毕业生",
+      "pinyin": "bìyèshēng",
+      "arti": "lulusan",
+      "contoh": {
+        "hanzi": "今年毕业生很多。",
+        "pinyin": "Jīnnián bìyèshēng hěn duō.",
+        "arti": "Lulusan tahun ini banyak."
+      }
+    },
+    {
+      "hanzi": "专业",
+      "pinyin": "zhuānyè",
+      "arti": "jurusan; profesional",
+      "contoh": {
+        "hanzi": "你的专业是什么？",
+        "pinyin": "Nǐ de zhuānyè shì shénme?",
+        "arti": "Apa jurusanmu?"
+      },
+      "audio": "kata/4e13-4e1a"
+    },
+    {
+      "hanzi": "学院",
+      "pinyin": "xuéyuàn",
+      "arti": "fakultas; institut",
+      "contoh": {
+        "hanzi": "我们学院有两千名学生。",
+        "pinyin": "Wǒmen xuéyuàn yǒu liǎng qiān míng xuésheng.",
+        "arti": "Fakultas kami punya dua ribu mahasiswa."
+      },
+      "audio": "kata/5b66-9662"
+    },
+    {
+      "hanzi": "入学",
+      "pinyin": "rùxué",
+      "arti": "masuk sekolah",
+      "contoh": {
+        "hanzi": "孩子六岁入学。",
+        "pinyin": "Háizi liù suì rùxué.",
+        "arti": "Anak masuk sekolah pada usia enam tahun."
+      },
+      "audio": "kata/5165-5b66"
+    },
+    {
+      "hanzi": "学费",
+      "pinyin": "xuéfèi",
+      "arti": "uang kuliah; uang sekolah",
+      "contoh": {
+        "hanzi": "这个学校的学费很高。",
+        "pinyin": "Zhège xuéxiào de xuéfèi hěn gāo.",
+        "arti": "Uang sekolah di sekolah ini tinggi."
+      },
+      "audio": "kata/5b66-8d39"
+    },
+    {
+      "hanzi": "奖学金",
+      "pinyin": "jiǎngxuéjīn",
+      "arti": "beasiswa",
+      "contoh": {
+        "hanzi": "她得到了奖学金。",
+        "pinyin": "Tā dédào le jiǎngxuéjīn.",
+        "arti": "Dia mendapat beasiswa."
+      },
+      "audio": "kata/5956-5b66-91d1"
+    },
+    {
+      "hanzi": "教育",
+      "pinyin": "jiàoyù",
+      "arti": "pendidikan; mendidik",
+      "contoh": {
+        "hanzi": "父母很重视孩子的教育。",
+        "pinyin": "Fùmǔ hěn zhòngshì háizi de jiàoyù.",
+        "arti": "Orang tua sangat mementingkan pendidikan anak."
+      },
+      "audio": "kata/6559-80b2"
+    },
+    {
+      "hanzi": "教学",
+      "pinyin": "jiàoxué",
+      "arti": "pengajaran",
+      "contoh": {
+        "hanzi": "这位老师的教学方法很好。",
+        "pinyin": "Zhè wèi lǎoshī de jiàoxué fāngfǎ hěn hǎo.",
+        "arti": "Metode pengajaran guru ini bagus."
+      },
+      "audio": "kata/6559-5b66"
+    },
+    {
+      "hanzi": "课程",
+      "pinyin": "kèchéng",
+      "arti": "mata kuliah; kurikulum",
+      "contoh": {
+        "hanzi": "这个课程很有意思。",
+        "pinyin": "Zhège kèchéng hěn yǒu yìsi.",
+        "arti": "Mata kuliah ini menarik."
+      },
+      "audio": "kata/8bfe-7a0b"
+    },
+    {
+      "hanzi": "课堂",
+      "pinyin": "kètáng",
+      "arti": "ruang kelas; suasana kelas",
+      "contoh": {
+        "hanzi": "课堂上不能玩手机。",
+        "pinyin": "Kètáng shang bù néng wán shǒujī.",
+        "arti": "Di kelas tidak boleh bermain ponsel."
+      },
+      "audio": "kata/8bfe-5802"
+    },
+    {
+      "hanzi": "寒假",
+      "pinyin": "hánjià",
+      "arti": "liburan musim dingin",
+      "contoh": {
+        "hanzi": "寒假有三个星期。",
+        "pinyin": "Hánjià yǒu sān gè xīngqī.",
+        "arti": "Liburan musim dingin tiga minggu."
+      },
+      "audio": "kata/5bd2-5047"
+    },
+    {
+      "hanzi": "暑假",
+      "pinyin": "shǔjià",
+      "arti": "liburan musim panas",
+      "contoh": {
+        "hanzi": "暑假我要回老家。",
+        "pinyin": "Shǔjià wǒ yào huí lǎojiā.",
+        "arti": "Liburan musim panas saya mau pulang ke kampung."
+      },
+      "audio": "kata/6691-5047"
+    },
+    {
+      "hanzi": "师生",
+      "pinyin": "shīshēng",
+      "arti": "guru dan murid",
+      "contoh": {
+        "hanzi": "师生关系很友好。",
+        "pinyin": "Shīshēng guānxì hěn yǒuhǎo.",
+        "arti": "Hubungan guru dan murid akrab."
+      }
+    }
+  ]
+}

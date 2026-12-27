@@ -1,0 +1,240 @@
+{
+  "id": "barang-pribadi",
+  "judul": "Pakaian dan barang pribadi",
+  "ringkasan": "Topi, kacamata, handuk, dan kunci.",
+  "tataBahasa": [
+    {
+      "judul": "穿 dan 戴",
+      "pola": "穿 + pakaian, 戴 + aksesori",
+      "isi": "Baju, celana, dan sepatu memakai 穿. Topi, kacamata, dan jam tangan memakai 戴. Untuk melepasnya, pakaian memakai 脱.",
+      "contoh": [
+        {
+          "hanzi": "他戴着眼镜。",
+          "pinyin": "Tā dài zhe yǎnjìng.",
+          "arti": "Dia memakai kacamata."
+        },
+        {
+          "hanzi": "她穿着毛衣。",
+          "pinyin": "Tā chuān zhe máoyī.",
+          "arti": "Dia memakai sweter."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "毛衣",
+      "pinyin": "máoyī",
+      "arti": "baju wol; sweter",
+      "contoh": {
+        "hanzi": "天冷了，穿上毛衣吧。",
+        "pinyin": "Tiān lěng le, chuān shàng máoyī ba.",
+        "arti": "Udara dingin, pakailah sweter."
+      }
+    },
+    {
+      "hanzi": "外套",
+      "pinyin": "wàitào",
+      "arti": "jaket",
+      "contoh": {
+        "hanzi": "他的外套是黑色的。",
+        "pinyin": "Tā de wàitào shì hēisè de.",
+        "arti": "Jaketnya berwarna hitam."
+      }
+    },
+    {
+      "hanzi": "皮鞋",
+      "pinyin": "píxié",
+      "arti": "sepatu kulit",
+      "contoh": {
+        "hanzi": "上班要穿皮鞋。",
+        "pinyin": "Shàngbān yào chuān píxié.",
+        "arti": "Saat bekerja harus memakai sepatu kulit."
+      }
+    },
+    {
+      "hanzi": "袜子",
+      "pinyin": "wàzi",
+      "arti": "kaus kaki",
+      "contoh": {
+        "hanzi": "我买了三双袜子。",
+        "pinyin": "Wǒ mǎi le sān shuāng wàzi.",
+        "arti": "Saya membeli tiga pasang kaus kaki."
+      },
+      "audio": "kata/889c-5b50"
+    },
+    {
+      "hanzi": "帽子",
+      "pinyin": "màozi",
+      "arti": "topi",
+      "contoh": {
+        "hanzi": "这个帽子很适合你。",
+        "pinyin": "Zhège màozi hěn shìhé nǐ.",
+        "arti": "Topi ini cocok untukmu."
+      },
+      "audio": "kata/5e3d-5b50"
+    },
+    {
+      "hanzi": "眼镜",
+      "pinyin": "yǎnjìng",
+      "arti": "kacamata",
+      "contoh": {
+        "hanzi": "我看书的时候戴眼镜。",
+        "pinyin": "Wǒ kàn shū de shíhou dài yǎnjìng.",
+        "arti": "Saya memakai kacamata saat membaca."
+      },
+      "audio": "kata/773c-955c"
+    },
+    {
+      "hanzi": "戴",
+      "pinyin": "dài",
+      "arti": "memakai (aksesori)",
+      "contoh": {
+        "hanzi": "外面冷，戴上帽子。",
+        "pinyin": "Wàimiàn lěng, dài shàng màozi.",
+        "arti": "Di luar dingin, pakai topimu."
+      },
+      "audio": "suku/dai4"
+    },
+    {
+      "hanzi": "脱",
+      "pinyin": "tuō",
+      "arti": "melepas (pakaian)",
+      "contoh": {
+        "hanzi": "请在门口脱鞋。",
+        "pinyin": "Qǐng zài ménkǒu tuō xié.",
+        "arti": "Mohon lepas sepatu di depan pintu."
+      },
+      "audio": "suku/tuo1"
+    },
+    {
+      "hanzi": "镜子",
+      "pinyin": "jìngzi",
+      "arti": "cermin",
+      "contoh": {
+        "hanzi": "她在照镜子。",
+        "pinyin": "Tā zài zhào jìngzi.",
+        "arti": "Dia sedang bercermin."
+      },
+      "audio": "kata/955c-5b50"
+    },
+    {
+      "hanzi": "毛巾",
+      "pinyin": "máojīn",
+      "arti": "handuk",
+      "contoh": {
+        "hanzi": "请给我一条干净的毛巾。",
+        "pinyin": "Qǐng gěi wǒ yì tiáo gānjìng de máojīn.",
+        "arti": "Tolong beri saya handuk bersih."
+      },
+      "audio": "kata/6bdb-5dfe"
+    },
+    {
+      "hanzi": "牙膏",
+      "pinyin": "yágāo",
+      "arti": "pasta gigi",
+      "contoh": {
+        "hanzi": "牙膏用完了。",
+        "pinyin": "Yágāo yòng wán le.",
+        "arti": "Pasta giginya habis."
+      },
+      "audio": "kata/7259-818f"
+    },
+    {
+      "hanzi": "纸巾",
+      "pinyin": "zhǐjīn",
+      "arti": "tisu",
+      "contoh": {
+        "hanzi": "你有纸巾吗？",
+        "pinyin": "Nǐ yǒu zhǐjīn ma?",
+        "arti": "Kamu punya tisu?"
+      }
+    },
+    {
+      "hanzi": "袋子",
+      "pinyin": "dàizi",
+      "arti": "kantong; tas belanja",
+      "contoh": {
+        "hanzi": "您需要袋子吗？",
+        "pinyin": "Nín xūyào dàizi ma?",
+        "arti": "Anda perlu kantong?"
+      }
+    },
+    {
+      "hanzi": "盒子",
+      "pinyin": "hézi",
+      "arti": "kotak kecil; dus",
+      "contoh": {
+        "hanzi": "盒子里是什么？",
+        "pinyin": "Hézi li shì shénme?",
+        "arti": "Apa isi kotak itu?"
+      }
+    },
+    {
+      "hanzi": "背包",
+      "pinyin": "bēibāo",
+      "arti": "ransel",
+      "contoh": {
+        "hanzi": "我的背包很重。",
+        "pinyin": "Wǒ de bēibāo hěn zhòng.",
+        "arti": "Ransel saya berat."
+      },
+      "audio": "kata/80cc-5305"
+    },
+    {
+      "hanzi": "钥匙",
+      "pinyin": "yàoshi",
+      "arti": "kunci",
+      "contoh": {
+        "hanzi": "我找不到钥匙了。",
+        "pinyin": "Wǒ zhǎo bu dào yàoshi le.",
+        "arti": "Saya tidak bisa menemukan kunci."
+      },
+      "audio": "kata/94a5-5319"
+    },
+    {
+      "hanzi": "塑料",
+      "pinyin": "sùliào",
+      "arti": "plastik",
+      "contoh": {
+        "hanzi": "少用塑料袋。",
+        "pinyin": "Shǎo yòng sùliào dài.",
+        "arti": "Kurangi memakai kantong plastik."
+      },
+      "audio": "kata/5851-6599"
+    },
+    {
+      "hanzi": "样子",
+      "pinyin": "yàngzi",
+      "arti": "rupa; bentuk",
+      "contoh": {
+        "hanzi": "这双鞋的样子很好看。",
+        "pinyin": "Zhè shuāng xié de yàngzi hěn hǎokàn.",
+        "arti": "Model sepatu ini bagus."
+      },
+      "audio": "kata/6837-5b50"
+    },
+    {
+      "hanzi": "帅",
+      "pinyin": "shuài",
+      "arti": "tampan; keren",
+      "contoh": {
+        "hanzi": "你哥哥真帅！",
+        "pinyin": "Nǐ gēge zhēn shuài!",
+        "arti": "Kakakmu tampan sekali!"
+      },
+      "audio": "suku/shuai4"
+    },
+    {
+      "hanzi": "厚",
+      "pinyin": "hòu",
+      "arti": "tebal",
+      "contoh": {
+        "hanzi": "这本书很厚。",
+        "pinyin": "Zhè běn shū hěn hòu.",
+        "arti": "Buku ini tebal."
+      },
+      "audio": "suku/hou4"
+    }
+  ]
+}

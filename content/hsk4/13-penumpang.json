@@ -1,0 +1,246 @@
+{
+  "id": "penumpang",
+  "judul": "Naik kendaraan umum",
+  "ringkasan": "Kereta, penerbangan, transit, dan tertinggal.",
+  "tataBahasa": [
+    {
+      "judul": "Sempat dan tidak sempat",
+      "pola": "来得及 / 来不及 + kata kerja",
+      "isi": "来得及 berarti waktunya masih cukup, 来不及 berarti sudah tidak cukup. Keduanya bisa diikuti kata kerja.",
+      "contoh": [
+        {
+          "hanzi": "我来不及吃早饭。",
+          "pinyin": "Wǒ láibují chī zǎofàn.",
+          "arti": "Saya tidak sempat sarapan."
+        },
+        {
+          "hanzi": "现在走还来得及。",
+          "pinyin": "Xiànzài zǒu hái láidejí.",
+          "arti": "Kalau pergi sekarang masih sempat."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "动车",
+      "pinyin": "dòngchē",
+      "arti": "kereta cepat (kelas D)",
+      "contoh": {
+        "hanzi": "坐动车要两个小时。",
+        "pinyin": "Zuò dòngchē yào liǎng gè xiǎoshí.",
+        "arti": "Naik kereta cepat perlu dua jam."
+      }
+    },
+    {
+      "hanzi": "大巴",
+      "pinyin": "dàbā",
+      "arti": "bus besar",
+      "contoh": {
+        "hanzi": "我们坐大巴去机场。",
+        "pinyin": "Wǒmen zuò dàbā qù jīchǎng.",
+        "arti": "Kami naik bus besar ke bandara."
+      }
+    },
+    {
+      "hanzi": "电动车",
+      "pinyin": "diàndòngchē",
+      "arti": "kendaraan listrik; sepeda listrik",
+      "contoh": {
+        "hanzi": "他骑电动车上班。",
+        "pinyin": "Tā qí diàndòngchē shàngbān.",
+        "arti": "Dia naik sepeda listrik ke kantor."
+      }
+    },
+    {
+      "hanzi": "航班",
+      "pinyin": "hángbān",
+      "arti": "penerbangan",
+      "contoh": {
+        "hanzi": "我们的航班晚点了。",
+        "pinyin": "Wǒmen de hángbān wǎndiǎn le.",
+        "arti": "Penerbangan kami terlambat."
+      },
+      "audio": "kata/822a-73ed"
+    },
+    {
+      "hanzi": "登机",
+      "pinyin": "dēngjī",
+      "arti": "naik ke pesawat",
+      "contoh": {
+        "hanzi": "请准备登机。",
+        "pinyin": "Qǐng zhǔnbèi dēngjī.",
+        "arti": "Harap bersiap naik ke pesawat."
+      }
+    },
+    {
+      "hanzi": "降落",
+      "pinyin": "jiàngluò",
+      "arti": "mendarat",
+      "contoh": {
+        "hanzi": "飞机已经降落了。",
+        "pinyin": "Fēijī yǐjīng jiàngluò le.",
+        "arti": "Pesawatnya sudah mendarat."
+      },
+      "audio": "kata/964d-843d"
+    },
+    {
+      "hanzi": "转机",
+      "pinyin": "zhuǎnjī",
+      "arti": "transit pesawat",
+      "contoh": {
+        "hanzi": "我要在北京转机。",
+        "pinyin": "Wǒ yào zài Běijīng zhuǎnjī.",
+        "arti": "Saya harus transit di Beijing."
+      }
+    },
+    {
+      "hanzi": "安检",
+      "pinyin": "ānjiǎn",
+      "arti": "pemeriksaan keamanan",
+      "contoh": {
+        "hanzi": "进地铁站要安检。",
+        "pinyin": "Jìn dìtiězhàn yào ānjiǎn.",
+        "arti": "Masuk stasiun MRT harus melewati pemeriksaan keamanan."
+      }
+    },
+    {
+      "hanzi": "乘",
+      "pinyin": "chéng",
+      "arti": "naik (kendaraan); dikali",
+      "contoh": {
+        "hanzi": "三乘二是六。",
+        "pinyin": "Sān chéng èr shì liù.",
+        "arti": "Tiga dikali dua sama dengan enam."
+      },
+      "audio": "suku/cheng2"
+    },
+    {
+      "hanzi": "乘坐",
+      "pinyin": "chéngzuò",
+      "arti": "menumpang (kendaraan)",
+      "contoh": {
+        "hanzi": "欢迎乘坐本次航班。",
+        "pinyin": "Huānyíng chéngzuò běn cì hángbān.",
+        "arti": "Selamat datang di penerbangan ini."
+      }
+    },
+    {
+      "hanzi": "乘客",
+      "pinyin": "chéngkè",
+      "arti": "penumpang kendaraan",
+      "contoh": {
+        "hanzi": "车上有五十位乘客。",
+        "pinyin": "Chē shang yǒu wǔshí wèi chéngkè.",
+        "arti": "Di bus ada lima puluh penumpang."
+      },
+      "audio": "kata/4e58-5ba2"
+    },
+    {
+      "hanzi": "换乘",
+      "pinyin": "huànchéng",
+      "arti": "pindah kendaraan",
+      "contoh": {
+        "hanzi": "我们在下一站换乘。",
+        "pinyin": "Wǒmen zài xià yí zhàn huànchéng.",
+        "arti": "Kita pindah kereta di stasiun berikutnya."
+      }
+    },
+    {
+      "hanzi": "座位",
+      "pinyin": "zuòwèi",
+      "arti": "tempat duduk",
+      "contoh": {
+        "hanzi": "这个座位有人吗？",
+        "pinyin": "Zhège zuòwèi yǒu rén ma?",
+        "arti": "Apakah tempat duduk ini ada orangnya?"
+      },
+      "audio": "kata/5ea7-4f4d"
+    },
+    {
+      "hanzi": "出行",
+      "pinyin": "chūxíng",
+      "arti": "bepergian ke luar",
+      "contoh": {
+        "hanzi": "下雨天出行要小心。",
+        "pinyin": "Xià yǔ tiān chūxíng yào xiǎoxīn.",
+        "arti": "Hati-hati bepergian saat hujan."
+      }
+    },
+    {
+      "hanzi": "赶",
+      "pinyin": "gǎn",
+      "arti": "mengejar; bergegas",
+      "contoh": {
+        "hanzi": "我要赶火车。",
+        "pinyin": "Wǒ yào gǎn huǒchē.",
+        "arti": "Saya harus mengejar kereta."
+      },
+      "audio": "suku/gan3"
+    },
+    {
+      "hanzi": "赶上",
+      "pinyin": "gǎnshàng",
+      "arti": "sempat mengejar; menyusul",
+      "contoh": {
+        "hanzi": "我没赶上飞机。",
+        "pinyin": "Wǒ méi gǎnshàng fēijī.",
+        "arti": "Saya ketinggalan pesawat."
+      },
+      "audio": "kata/8d76-4e0a"
+    },
+    {
+      "hanzi": "来得及",
+      "pinyin": "láidejí",
+      "arti": "masih sempat",
+      "contoh": {
+        "hanzi": "别急，还来得及。",
+        "pinyin": "Bié jí, hái láidejí.",
+        "arti": "Jangan buru-buru, masih sempat."
+      },
+      "audio": "kata/6765-5f97-53ca"
+    },
+    {
+      "hanzi": "来不及",
+      "pinyin": "láibují",
+      "arti": "tidak sempat",
+      "contoh": {
+        "hanzi": "快走，来不及了！",
+        "pinyin": "Kuài zǒu, láibují le!",
+        "arti": "Cepat jalan, sudah tidak sempat!"
+      },
+      "audio": "kata/6765-4e0d-53ca"
+    },
+    {
+      "hanzi": "错过",
+      "pinyin": "cuòguò",
+      "arti": "melewatkan",
+      "contoh": {
+        "hanzi": "我错过了最后一班地铁。",
+        "pinyin": "Wǒ cuòguò le zuìhòu yì bān dìtiě.",
+        "arti": "Saya melewatkan MRT terakhir."
+      }
+    },
+    {
+      "hanzi": "售票员",
+      "pinyin": "shòupiàoyuán",
+      "arti": "petugas penjual tiket",
+      "contoh": {
+        "hanzi": "你可以问一下售票员。",
+        "pinyin": "Nǐ kěyǐ wèn yíxià shòupiàoyuán.",
+        "arti": "Kamu bisa bertanya kepada petugas tiket."
+      }
+    },
+    {
+      "hanzi": "趟",
+      "pinyin": "tàng",
+      "arti": "kali (perjalanan pergi pulang)",
+      "contoh": {
+        "hanzi": "我去了一趟超市。",
+        "pinyin": "Wǒ qù le yí tàng chāoshì.",
+        "arti": "Saya pergi ke supermarket sebentar."
+      },
+      "audio": "suku/tang4"
+    }
+  ]
+}

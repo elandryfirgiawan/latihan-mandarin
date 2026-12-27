@@ -1,0 +1,265 @@
+{
+  "id": "dapur",
+  "judul": "Dapur dan rasa masakan",
+  "ringkasan": "Bumbu, rasa asam dan pedas, serta bahan makanan.",
+  "tataBahasa": [
+    {
+      "judul": "Menyebut sebagian contoh dengan 等",
+      "pola": "A, B 等",
+      "isi": "等 yang sudah Anda kenal sebagai “menunggu” juga dipakai di akhir daftar dengan arti “dan lain-lain”. Benda dalam daftar dipisahkan dengan tanda koma khusus (、).",
+      "contoh": [
+        {
+          "hanzi": "我买了盐、油等东西。",
+          "pinyin": "Wǒ mǎi le yán, yóu děng dōngxi.",
+          "arti": "Saya membeli garam, minyak, dan lain-lain."
+        },
+        {
+          "hanzi": "他会做馒头、月饼等。",
+          "pinyin": "Tā huì zuò mántou, yuèbing děng.",
+          "arti": "Dia bisa membuat mantou, kue bulan, dan lain-lain."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "厨房",
+      "pinyin": "chúfáng",
+      "arti": "dapur",
+      "contoh": {
+        "hanzi": "妈妈在厨房做饭。",
+        "pinyin": "Māma zài chúfáng zuò fàn.",
+        "arti": "Ibu memasak di dapur."
+      },
+      "audio": "kata/53a8-623f"
+    },
+    {
+      "hanzi": "厨师",
+      "pinyin": "chúshī",
+      "arti": "koki",
+      "contoh": {
+        "hanzi": "他是一位有名的厨师。",
+        "pinyin": "Tā shì yí wèi yǒumíng de chúshī.",
+        "arti": "Dia koki terkenal."
+      },
+      "audio": "kata/53a8-5e08"
+    },
+    {
+      "hanzi": "盐",
+      "pinyin": "yán",
+      "arti": "garam",
+      "contoh": {
+        "hanzi": "汤里再放点儿盐。",
+        "pinyin": "Tāng li zài fàng diǎnr yán.",
+        "arti": "Tambahkan sedikit garam ke dalam sup."
+      },
+      "audio": "suku/yan2"
+    },
+    {
+      "hanzi": "油",
+      "pinyin": "yóu",
+      "arti": "minyak",
+      "contoh": {
+        "hanzi": "这个菜油太多了。",
+        "pinyin": "Zhège cài yóu tài duō le.",
+        "arti": "Masakan ini terlalu banyak minyak."
+      },
+      "audio": "suku/you2"
+    },
+    {
+      "hanzi": "酸",
+      "pinyin": "suān",
+      "arti": "asam",
+      "contoh": {
+        "hanzi": "这个苹果有点儿酸。",
+        "pinyin": "Zhège píngguǒ yǒudiǎnr suān.",
+        "arti": "Apel ini agak asam."
+      },
+      "audio": "suku/suan1"
+    },
+    {
+      "hanzi": "辣",
+      "pinyin": "là",
+      "arti": "pedas",
+      "contoh": {
+        "hanzi": "你能吃辣吗？",
+        "pinyin": "Nǐ néng chī là ma?",
+        "arti": "Kamu bisa makan pedas?"
+      },
+      "audio": "suku/la4"
+    },
+    {
+      "hanzi": "苦",
+      "pinyin": "kǔ",
+      "arti": "pahit",
+      "contoh": {
+        "hanzi": "这种药很苦。",
+        "pinyin": "Zhè zhǒng yào hěn kǔ.",
+        "arti": "Obat ini pahit."
+      },
+      "audio": "suku/ku3"
+    },
+    {
+      "hanzi": "咸",
+      "pinyin": "xián",
+      "arti": "asin",
+      "contoh": {
+        "hanzi": "这碗面太咸了。",
+        "pinyin": "Zhè wǎn miàn tài xián le.",
+        "arti": "Mi ini terlalu asin."
+      },
+      "audio": "suku/xian2"
+    },
+    {
+      "hanzi": "香",
+      "pinyin": "xiāng",
+      "arti": "harum; sedap",
+      "contoh": {
+        "hanzi": "厨房里真香！",
+        "pinyin": "Chúfáng li zhēn xiāng!",
+        "arti": "Dapur harum sekali!"
+      },
+      "audio": "suku/xiang1"
+    },
+    {
+      "hanzi": "鲜",
+      "pinyin": "xiān",
+      "arti": "segar dan gurih",
+      "contoh": {
+        "hanzi": "鱼汤很鲜。",
+        "pinyin": "Yú tāng hěn xiān.",
+        "arti": "Sup ikannya gurih segar."
+      },
+      "audio": "suku/xian1"
+    },
+    {
+      "hanzi": "味",
+      "pinyin": "wèi",
+      "arti": "rasa; bau",
+      "contoh": {
+        "hanzi": "这个菜有点儿苦味。",
+        "pinyin": "Zhège cài yǒudiǎnr kǔ wèi.",
+        "arti": "Masakan ini ada sedikit rasa pahitnya."
+      },
+      "audio": "suku/wei4"
+    },
+    {
+      "hanzi": "味道",
+      "pinyin": "wèidào",
+      "arti": "cita rasa",
+      "contoh": {
+        "hanzi": "这家饭馆的菜味道很好。",
+        "pinyin": "Zhè jiā fànguǎn de cài wèidào hěn hǎo.",
+        "arti": "Masakan rumah makan ini enak rasanya."
+      },
+      "audio": "kata/5473-9053"
+    },
+    {
+      "hanzi": "汤",
+      "pinyin": "tāng",
+      "arti": "sup",
+      "contoh": {
+        "hanzi": "我想喝鸡汤。",
+        "pinyin": "Wǒ xiǎng hē jītāng.",
+        "arti": "Saya ingin makan sup ayam."
+      },
+      "audio": "suku/tang1"
+    },
+    {
+      "hanzi": "烤",
+      "pinyin": "kǎo",
+      "arti": "memanggang; membakar",
+      "contoh": {
+        "hanzi": "我们周末烤肉吧。",
+        "pinyin": "Wǒmen zhōumò kǎo ròu ba.",
+        "arti": "Akhir pekan kita bakar daging, yuk."
+      },
+      "audio": "suku/kao3"
+    },
+    {
+      "hanzi": "熟",
+      "pinyin": "shú",
+      "arti": "matang; akrab",
+      "contoh": {
+        "hanzi": "肉还没熟。",
+        "pinyin": "Ròu hái méi shú.",
+        "arti": "Dagingnya belum matang."
+      },
+      "audio": "suku/shu2"
+    },
+    {
+      "hanzi": "饼干",
+      "pinyin": "bǐnggān",
+      "arti": "biskuit",
+      "contoh": {
+        "hanzi": "孩子在吃饼干。",
+        "pinyin": "Háizi zài chī bǐnggān.",
+        "arti": "Anak itu sedang makan biskuit."
+      },
+      "audio": "kata/997c-5e72"
+    },
+    {
+      "hanzi": "馒头",
+      "pinyin": "mántou",
+      "arti": "mantou (roti kukus)",
+      "contoh": {
+        "hanzi": "北方人早上常吃馒头。",
+        "pinyin": "Běifāng rén zǎoshang cháng chī mántou.",
+        "arti": "Orang utara sering makan mantou di pagi hari."
+      },
+      "audio": "kata/9992-5934"
+    },
+    {
+      "hanzi": "月饼",
+      "pinyin": "yuèbing",
+      "arti": "kue bulan",
+      "contoh": {
+        "hanzi": "他送给我一盒月饼。",
+        "pinyin": "Tā sòng gěi wǒ yì hé yuèbing.",
+        "arti": "Dia memberi saya sekotak kue bulan."
+      }
+    },
+    {
+      "hanzi": "巧克力",
+      "pinyin": "qiǎokèlì",
+      "arti": "cokelat",
+      "contoh": {
+        "hanzi": "我最喜欢吃巧克力蛋糕。",
+        "pinyin": "Wǒ zuì xǐhuan chī qiǎokèlì dàngāo.",
+        "arti": "Saya paling suka kue cokelat."
+      }
+    },
+    {
+      "hanzi": "葡萄",
+      "pinyin": "pútao",
+      "arti": "anggur (buah)",
+      "contoh": {
+        "hanzi": "葡萄洗干净了吗？",
+        "pinyin": "Pútao xǐ gānjìng le ma?",
+        "arti": "Anggurnya sudah dicuci bersih?"
+      },
+      "audio": "kata/8461-8404"
+    },
+    {
+      "hanzi": "葡萄酒",
+      "pinyin": "pútaojiǔ",
+      "arti": "minuman anggur; wine",
+      "contoh": {
+        "hanzi": "他送了我一瓶葡萄酒。",
+        "pinyin": "Tā sòng le wǒ yì píng pútaojiǔ.",
+        "arti": "Dia memberi saya sebotol wine."
+      }
+    },
+    {
+      "hanzi": "西红柿",
+      "pinyin": "xīhóngshì",
+      "arti": "tomat",
+      "contoh": {
+        "hanzi": "我会做西红柿鸡蛋面。",
+        "pinyin": "Wǒ huì zuò xīhóngshì jīdàn miàn.",
+        "arti": "Saya bisa membuat mi tomat telur."
+      },
+      "audio": "kata/897f-7ea2-67ff"
+    }
+  ]
+}

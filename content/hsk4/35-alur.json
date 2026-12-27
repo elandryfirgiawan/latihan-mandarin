@@ -1,0 +1,255 @@
+{
+  "id": "alur",
+  "judul": "Alur cerita",
+  "ringkasan": "Pertama-tama, tiba-tiba, ternyata, dan akhirnya.",
+  "tataBahasa": [
+    {
+      "judul": "Tidak pernah dengan 从来",
+      "pola": "从来 + 不 / 没",
+      "isi": "从来不 menyebut kebiasaan yang tidak pernah dilakukan. 从来没…过 menyebut pengalaman yang belum pernah dialami.",
+      "contoh": [
+        {
+          "hanzi": "他从来不迟到。",
+          "pinyin": "Tā cónglái bù chídào.",
+          "arti": "Dia tidak pernah terlambat."
+        },
+        {
+          "hanzi": "我从来没见过大海。",
+          "pinyin": "Wǒ cónglái méi jiàn guo dà hǎi.",
+          "arti": "Saya belum pernah melihat laut."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "首先",
+      "pinyin": "shǒuxiān",
+      "arti": "pertama-tama",
+      "contoh": {
+        "hanzi": "首先，我介绍一下自己。",
+        "pinyin": "Shǒuxiān, wǒ jièshào yíxià zìjǐ.",
+        "arti": "Pertama-tama, saya memperkenalkan diri."
+      },
+      "audio": "kata/9996-5148"
+    },
+    {
+      "hanzi": "其次",
+      "pinyin": "qícì",
+      "arti": "kedua; berikutnya",
+      "contoh": {
+        "hanzi": "首先要努力，其次要有方法。",
+        "pinyin": "Shǒuxiān yào nǔlì, qícì yào yǒu fāngfǎ.",
+        "arti": "Pertama harus rajin, kedua harus punya metode."
+      },
+      "audio": "kata/5176-6b21"
+    },
+    {
+      "hanzi": "接着",
+      "pinyin": "jiēzhe",
+      "arti": "disusul; lalu meneruskan",
+      "contoh": {
+        "hanzi": "他喝了水，接着说。",
+        "pinyin": "Tā hē le shuǐ, jiēzhe shuō.",
+        "arti": "Dia minum, lalu meneruskan bicara."
+      },
+      "audio": "kata/63a5-7740"
+    },
+    {
+      "hanzi": "最终",
+      "pinyin": "zuìzhōng",
+      "arti": "pada akhirnya",
+      "contoh": {
+        "hanzi": "最终他们同意了。",
+        "pinyin": "Zuìzhōng tāmen tóngyì le.",
+        "arti": "Pada akhirnya mereka setuju."
+      }
+    },
+    {
+      "hanzi": "同时",
+      "pinyin": "tóngshí",
+      "arti": "pada saat yang sama",
+      "contoh": {
+        "hanzi": "他们俩同时到了。",
+        "pinyin": "Tāmen liǎ tóngshí dào le.",
+        "arti": "Mereka berdua tiba bersamaan."
+      },
+      "audio": "kata/540c-65f6"
+    },
+    {
+      "hanzi": "随着",
+      "pinyin": "suízhe",
+      "arti": "seiring dengan",
+      "contoh": {
+        "hanzi": "随着经济的发展，生活变好了。",
+        "pinyin": "Suízhe jīngjì de fāzhǎn, shēnghuó biàn hǎo le.",
+        "arti": "Seiring perkembangan ekonomi, kehidupan membaik."
+      },
+      "audio": "kata/968f-7740"
+    },
+    {
+      "hanzi": "忽然",
+      "pinyin": "hūrán",
+      "arti": "mendadak",
+      "contoh": {
+        "hanzi": "灯忽然亮了。",
+        "pinyin": "Dēng hūrán liàng le.",
+        "arti": "Lampunya mendadak menyala."
+      },
+      "audio": "kata/5ffd-7136"
+    },
+    {
+      "hanzi": "从此",
+      "pinyin": "cóngcǐ",
+      "arti": "sejak itu",
+      "contoh": {
+        "hanzi": "从此我们成了好朋友。",
+        "pinyin": "Cóngcǐ wǒmen chéng le hǎo péngyou.",
+        "arti": "Sejak itu kami menjadi teman baik."
+      },
+      "audio": "kata/4ece-6b64"
+    },
+    {
+      "hanzi": "从来",
+      "pinyin": "cónglái",
+      "arti": "dari dulu (biasanya dengan tidak)",
+      "contoh": {
+        "hanzi": "我从来没去过那儿。",
+        "pinyin": "Wǒ cónglái méi qù guo nàr.",
+        "arti": "Saya belum pernah sama sekali ke sana."
+      },
+      "audio": "kata/4ece-6765"
+    },
+    {
+      "hanzi": "于是",
+      "pinyin": "yúshì",
+      "arti": "maka; lalu",
+      "contoh": {
+        "hanzi": "我饿了，于是去买了面包。",
+        "pinyin": "Wǒ è le, yúshì qù mǎi le miànbāo.",
+        "arti": "Saya lapar, maka saya pergi membeli roti."
+      },
+      "audio": "kata/4e8e-662f"
+    },
+    {
+      "hanzi": "原来",
+      "pinyin": "yuánlái",
+      "arti": "ternyata; semula",
+      "contoh": {
+        "hanzi": "原来是你啊！",
+        "pinyin": "Yuánlái shì nǐ a!",
+        "arti": "Ternyata kamu!"
+      },
+      "audio": "kata/539f-6765"
+    },
+    {
+      "hanzi": "本来",
+      "pinyin": "běnlái",
+      "arti": "tadinya; pada mulanya",
+      "contoh": {
+        "hanzi": "我本来想去，后来病了。",
+        "pinyin": "Wǒ běnlái xiǎng qù, hòulái bìng le.",
+        "arti": "Tadinya saya ingin pergi, lalu jatuh sakit."
+      },
+      "audio": "kata/672c-6765"
+    },
+    {
+      "hanzi": "已",
+      "pinyin": "yǐ",
+      "arti": "sudah (tulisan)",
+      "contoh": {
+        "hanzi": "会议已结束。",
+        "pinyin": "Huìyì yǐ jiéshù.",
+        "arti": "Rapat telah berakhir."
+      },
+      "audio": "suku/yi3"
+    },
+    {
+      "hanzi": "将",
+      "pinyin": "jiāng",
+      "arti": "akan (tulisan)",
+      "contoh": {
+        "hanzi": "飞机将在九点起飞。",
+        "pinyin": "Fēijī jiāng zài jiǔ diǎn qǐfēi.",
+        "arti": "Pesawat akan lepas landas pukul sembilan."
+      },
+      "audio": "suku/jiang1"
+    },
+    {
+      "hanzi": "将要",
+      "pinyin": "jiāngyào",
+      "arti": "hendak; sebentar lagi",
+      "contoh": {
+        "hanzi": "他们将要离开这里。",
+        "pinyin": "Tāmen jiāngyào líkāi zhèlǐ.",
+        "arti": "Mereka hendak meninggalkan tempat ini."
+      },
+      "audio": "kata/5c06-8981"
+    },
+    {
+      "hanzi": "永远",
+      "pinyin": "yǒngyuǎn",
+      "arti": "selamanya",
+      "contoh": {
+        "hanzi": "我永远爱你。",
+        "pinyin": "Wǒ yǒngyuǎn ài nǐ.",
+        "arti": "Aku mencintaimu selamanya."
+      },
+      "audio": "kata/6c38-8fdc"
+    },
+    {
+      "hanzi": "偶尔",
+      "pinyin": "ǒu'ěr",
+      "arti": "sesekali",
+      "contoh": {
+        "hanzi": "我偶尔喝咖啡。",
+        "pinyin": "Wǒ ǒu'ěr hē kāfēi.",
+        "arti": "Saya sesekali minum kopi."
+      },
+      "audio": "kata/5076-5c14"
+    },
+    {
+      "hanzi": "往往",
+      "pinyin": "wǎngwǎng",
+      "arti": "kerap kali",
+      "contoh": {
+        "hanzi": "成功往往需要时间。",
+        "pinyin": "Chénggōng wǎngwǎng xūyào shíjiān.",
+        "arti": "Kesuksesan kerap kali perlu waktu."
+      },
+      "audio": "kata/5f80-5f80"
+    },
+    {
+      "hanzi": "老是",
+      "pinyin": "lǎoshì",
+      "arti": "melulu; terus saja",
+      "contoh": {
+        "hanzi": "你怎么老是忘记？",
+        "pinyin": "Nǐ zěnme lǎoshì wàngjì?",
+        "arti": "Kenapa kamu lupa melulu?"
+      },
+      "audio": "kata/8001-662f"
+    },
+    {
+      "hanzi": "不断",
+      "pinyin": "búduàn",
+      "arti": "tanpa henti",
+      "contoh": {
+        "hanzi": "他的水平不断提高。",
+        "pinyin": "Tā de shuǐpíng búduàn tígāo.",
+        "arti": "Kemampuannya terus meningkat."
+      },
+      "audio": "kata/4e0d-65ad"
+    },
+    {
+      "hanzi": "再次",
+      "pinyin": "zàicì",
+      "arti": "sekali lagi (resmi)",
+      "contoh": {
+        "hanzi": "再次感谢大家！",
+        "pinyin": "Zàicì gǎnxiè dàjiā!",
+        "arti": "Sekali lagi terima kasih semuanya!"
+      }
+    }
+  ]
+}

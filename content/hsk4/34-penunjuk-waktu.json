@@ -1,0 +1,255 @@
+{
+  "id": "penunjuk-waktu",
+  "judul": "Menunjuk waktu",
+  "ringkasan": "Sebelum, sesudah, saat itu, tepat waktu, dan kelak.",
+  "tataBahasa": [
+    {
+      "judul": "按时, 准时, dan 及时",
+      "pola": "按时 = sesuai jadwal, 准时 = tepat waktu, 及时 = tidak terlambat",
+      "isi": "按时 dipakai untuk mengikuti jadwal, 准时 untuk tiba atau mulai tepat pada waktunya, dan 及时 untuk sesuatu yang terjadi selagi dibutuhkan.",
+      "contoh": [
+        {
+          "hanzi": "他每天按时睡觉。",
+          "pinyin": "Tā měi tiān ànshí shuìjiào.",
+          "arti": "Dia tidur sesuai jadwal setiap hari."
+        },
+        {
+          "hanzi": "雨下得很及时。",
+          "pinyin": "Yǔ xià de hěn jíshí.",
+          "arti": "Hujannya turun di saat yang dibutuhkan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "早晨",
+      "pinyin": "zǎochen",
+      "arti": "pagi-pagi",
+      "contoh": {
+        "hanzi": "早晨的空气很新鲜。",
+        "pinyin": "Zǎochen de kōngqì hěn xīnxiān.",
+        "arti": "Udara pagi segar."
+      },
+      "audio": "kata/65e9-6668"
+    },
+    {
+      "hanzi": "月份",
+      "pinyin": "yuèfèn",
+      "arti": "bulan (dalam kalender)",
+      "contoh": {
+        "hanzi": "你是几月份出生的？",
+        "pinyin": "Nǐ shì jǐ yuèfèn chūshēng de?",
+        "arti": "Kamu lahir bulan apa?"
+      },
+      "audio": "kata/6708-4efd"
+    },
+    {
+      "hanzi": "期",
+      "pinyin": "qī",
+      "arti": "masa; edisi",
+      "contoh": {
+        "hanzi": "这期杂志很有意思。",
+        "pinyin": "Zhè qī zázhì hěn yǒu yìsi.",
+        "arti": "Edisi majalah ini menarik."
+      },
+      "audio": "suku/qi1"
+    },
+    {
+      "hanzi": "世纪",
+      "pinyin": "shìjì",
+      "arti": "abad",
+      "contoh": {
+        "hanzi": "这座桥是上个世纪的。",
+        "pinyin": "Zhè zuò qiáo shì shàng gè shìjì de.",
+        "arti": "Jembatan ini dari abad lalu."
+      },
+      "audio": "kata/4e16-7eaa"
+    },
+    {
+      "hanzi": "年底",
+      "pinyin": "niándǐ",
+      "arti": "akhir tahun",
+      "contoh": {
+        "hanzi": "年底大家都很忙。",
+        "pinyin": "Niándǐ dàjiā dōu hěn máng.",
+        "arti": "Akhir tahun semua orang sibuk."
+      }
+    },
+    {
+      "hanzi": "日子",
+      "pinyin": "rìzi",
+      "arti": "hari; kehidupan sehari-hari",
+      "contoh": {
+        "hanzi": "今天是个好日子。",
+        "pinyin": "Jīntiān shì gè hǎo rìzi.",
+        "arti": "Hari ini hari yang baik."
+      },
+      "audio": "kata/65e5-5b50"
+    },
+    {
+      "hanzi": "日常",
+      "pinyin": "rìcháng",
+      "arti": "keseharian; harian",
+      "contoh": {
+        "hanzi": "这些是日常用语。",
+        "pinyin": "Zhèxiē shì rìcháng yòngyǔ.",
+        "arti": "Ini ungkapan sehari-hari."
+      },
+      "audio": "kata/65e5-5e38"
+    },
+    {
+      "hanzi": "平常",
+      "pinyin": "píngcháng",
+      "arti": "lazim; biasanya",
+      "contoh": {
+        "hanzi": "他平常不吃早饭。",
+        "pinyin": "Tā píngcháng bù chī zǎofàn.",
+        "arti": "Biasanya dia tidak sarapan."
+      },
+      "audio": "kata/5e73-5e38"
+    },
+    {
+      "hanzi": "今后",
+      "pinyin": "jīnhòu",
+      "arti": "mulai sekarang",
+      "contoh": {
+        "hanzi": "今后我会更努力。",
+        "pinyin": "Jīnhòu wǒ huì gèng nǔlì.",
+        "arti": "Mulai sekarang saya akan lebih giat."
+      },
+      "audio": "kata/4eca-540e"
+    },
+    {
+      "hanzi": "将来",
+      "pinyin": "jiānglái",
+      "arti": "masa depan; kelak",
+      "contoh": {
+        "hanzi": "将来你想做什么？",
+        "pinyin": "Jiānglái nǐ xiǎng zuò shénme?",
+        "arti": "Kelak kamu ingin menjadi apa?"
+      },
+      "audio": "kata/5c06-6765"
+    },
+    {
+      "hanzi": "目前",
+      "pinyin": "mùqián",
+      "arti": "saat ini",
+      "contoh": {
+        "hanzi": "目前我没有工作。",
+        "pinyin": "Mùqián wǒ méiyǒu gōngzuò.",
+        "arti": "Saat ini saya tidak bekerja."
+      },
+      "audio": "kata/76ee-524d"
+    },
+    {
+      "hanzi": "暂时",
+      "pinyin": "zànshí",
+      "arti": "untuk sementara",
+      "contoh": {
+        "hanzi": "我暂时住在朋友家。",
+        "pinyin": "Wǒ zànshí zhù zài péngyou jiā.",
+        "arti": "Untuk sementara saya tinggal di rumah teman."
+      },
+      "audio": "kata/6682-65f6"
+    },
+    {
+      "hanzi": "当时",
+      "pinyin": "dāngshí",
+      "arti": "waktu itu",
+      "contoh": {
+        "hanzi": "当时我很紧张。",
+        "pinyin": "Dāngshí wǒ hěn jǐnzhāng.",
+        "arti": "Waktu itu saya gugup."
+      },
+      "audio": "kata/5f53-65f6"
+    },
+    {
+      "hanzi": "之前",
+      "pinyin": "zhīqián",
+      "arti": "sebelum (resmi)",
+      "contoh": {
+        "hanzi": "睡觉之前别喝咖啡。",
+        "pinyin": "Shuìjiào zhīqián bié hē kāfēi.",
+        "arti": "Jangan minum kopi sebelum tidur."
+      },
+      "audio": "kata/4e4b-524d"
+    },
+    {
+      "hanzi": "之后",
+      "pinyin": "zhīhòu",
+      "arti": "sesudah (resmi)",
+      "contoh": {
+        "hanzi": "毕业之后我想当老师。",
+        "pinyin": "Bìyè zhīhòu wǒ xiǎng dāng lǎoshī.",
+        "arti": "Sesudah lulus saya ingin menjadi guru."
+      },
+      "audio": "kata/4e4b-540e"
+    },
+    {
+      "hanzi": "之间",
+      "pinyin": "zhījiān",
+      "arti": "di antara",
+      "contoh": {
+        "hanzi": "朋友之间要互相帮助。",
+        "pinyin": "Péngyou zhījiān yào hùxiāng bāngzhù.",
+        "arti": "Di antara teman harus saling membantu."
+      }
+    },
+    {
+      "hanzi": "之中",
+      "pinyin": "zhīzhōng",
+      "arti": "di tengah-tengah (kelompok, keadaan)",
+      "contoh": {
+        "hanzi": "学生之中他最高。",
+        "pinyin": "Xuésheng zhīzhōng tā zuì gāo.",
+        "arti": "Di antara para siswa, dia paling tinggi."
+      },
+      "audio": "kata/4e4b-4e2d"
+    },
+    {
+      "hanzi": "末",
+      "pinyin": "mò",
+      "arti": "ujung; penghujung",
+      "contoh": {
+        "hanzi": "他六月末回来。",
+        "pinyin": "Tā liù yuè mò huílái.",
+        "arti": "Dia kembali di penghujung Juni."
+      },
+      "audio": "suku/mo4"
+    },
+    {
+      "hanzi": "按时",
+      "pinyin": "ànshí",
+      "arti": "sesuai jadwal",
+      "contoh": {
+        "hanzi": "请按时吃药。",
+        "pinyin": "Qǐng ànshí chī yào.",
+        "arti": "Minumlah obat sesuai jadwal."
+      },
+      "audio": "kata/6309-65f6"
+    },
+    {
+      "hanzi": "准时",
+      "pinyin": "zhǔnshí",
+      "arti": "tepat waktu",
+      "contoh": {
+        "hanzi": "火车准时到了。",
+        "pinyin": "Huǒchē zhǔnshí dào le.",
+        "arti": "Kereta tiba tepat waktu."
+      },
+      "audio": "kata/51c6-65f6"
+    },
+    {
+      "hanzi": "及时",
+      "pinyin": "jíshí",
+      "arti": "pada saat yang diperlukan",
+      "contoh": {
+        "hanzi": "你来得很及时。",
+        "pinyin": "Nǐ lái de hěn jíshí.",
+        "arti": "Kamu datang pada saat yang tepat."
+      },
+      "audio": "kata/53ca-65f6"
+    }
+  ]
+}

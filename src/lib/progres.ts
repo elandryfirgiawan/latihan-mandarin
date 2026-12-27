@@ -12,6 +12,7 @@ export type Progres = { kartu: Record<string, Kartu>; kuis: Record<string, numbe
 
 const KOSONG: Progres = { kartu: {}, kuis: {}, dasar: {} };
 let cache: Progres | null = null;
+let bisaSimpan = true;
 const pendengar = new Set<() => void>();
 
 function baca(): Progres {
@@ -24,11 +25,19 @@ function baca(): Progres {
   return cache!;
 }
 
+/** Baca ulang dari penyimpanan sebelum menulis, supaya progres dari tab lain tidak tertimpa. */
+function terbaru(): Progres {
+  if (bisaSimpan) cache = null;
+  return baca();
+}
+
 function simpan(p: Progres) {
   cache = p;
   try {
     localStorage.setItem(KUNCI, JSON.stringify(p));
+    bisaSimpan = true;
   } catch {
+    bisaSimpan = false;
     // Mode privat atau penyimpanan penuh: progres tetap berlaku sampai halaman ditutup.
   }
   pendengar.forEach((f) => f());
@@ -52,18 +61,18 @@ function langganan(f: () => void) {
 export const useProgres = () => useSyncExternalStore(langganan, baca, () => KOSONG);
 
 export function nilaiKartu(hanzi: string, ingat: boolean) {
-  const p = baca();
+  const p = terbaru();
   const kotak = ingat ? Math.min((p.kartu[hanzi]?.kotak ?? 0) + 1, JEDA.length - 1) : 0;
   simpan({ ...p, kartu: { ...p.kartu, [hanzi]: { kotak, jatuhTempo: Date.now() + JEDA[kotak] * HARI } } });
 }
 
 export function simpanKuis(id: string, persen: number) {
-  const p = baca();
+  const p = terbaru();
   simpan({ ...p, kuis: { ...p.kuis, [id]: Math.max(persen, p.kuis[id] ?? 0) } });
 }
 
 export function tandaiDasar(id: string, selesai: boolean) {
-  const p = baca();
+  const p = terbaru();
   simpan({ ...p, dasar: { ...p.dasar, [id]: selesai } });
 }
 

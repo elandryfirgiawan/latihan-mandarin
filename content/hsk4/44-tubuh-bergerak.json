@@ -1,0 +1,275 @@
+{
+  "id": "tubuh-bergerak",
+  "judul": "Gerakan tangan dan tubuh",
+  "ringkasan": "Mendorong, menarik, jatuh, berbalik, dan mengangguk.",
+  "tataBahasa": [
+    {
+      "judul": "Tetap di suatu tempat",
+      "pola": "kata kerja + 在 + tempat",
+      "isi": "Untuk kata seperti 待, 留, 放, dan 掉, tempatnya diletakkan setelah kata kerja dengan 在.",
+      "contoh": [
+        {
+          "hanzi": "钥匙掉在车里了。",
+          "pinyin": "Yàoshi diào zài chē li le.",
+          "arti": "Kuncinya jatuh di mobil."
+        },
+        {
+          "hanzi": "你待在家里吧。",
+          "pinyin": "Nǐ dāi zài jiāli ba.",
+          "arti": "Kamu di rumah saja."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "推",
+      "pinyin": "tuī",
+      "arti": "mendorong",
+      "contoh": {
+        "hanzi": "请推门。",
+        "pinyin": "Qǐng tuī mén.",
+        "arti": "Dorong pintunya."
+      },
+      "audio": "suku/tui1"
+    },
+    {
+      "hanzi": "拉",
+      "pinyin": "lā",
+      "arti": "menarik",
+      "contoh": {
+        "hanzi": "这个门要拉，不要推。",
+        "pinyin": "Zhège mén yào lā, búyào tuī.",
+        "arti": "Pintu ini ditarik, jangan didorong."
+      },
+      "audio": "suku/la1"
+    },
+    {
+      "hanzi": "背",
+      "pinyin": "bēi",
+      "arti": "menggendong di punggung",
+      "contoh": {
+        "hanzi": "他背着书包去上学。",
+        "pinyin": "Tā bēi zhe shūbāo qù shàngxué.",
+        "arti": "Dia menggendong tas ke sekolah."
+      },
+      "audio": "suku/bei1"
+    },
+    {
+      "hanzi": "掉",
+      "pinyin": "diào",
+      "arti": "jatuh; terlepas",
+      "contoh": {
+        "hanzi": "我的手机掉在地上了。",
+        "pinyin": "Wǒ de shǒujī diào zài dì shang le.",
+        "arti": "Ponsel saya jatuh ke lantai."
+      },
+      "audio": "suku/diao4"
+    },
+    {
+      "hanzi": "倒",
+      "pinyin": "dào",
+      "arti": "menuang; terbalik",
+      "contoh": {
+        "hanzi": "请给我倒一杯水。",
+        "pinyin": "Qǐng gěi wǒ dào yì bēi shuǐ.",
+        "arti": "Tolong tuangkan segelas air untuk saya."
+      },
+      "audio": "suku/dao4"
+    },
+    {
+      "hanzi": "喊",
+      "pinyin": "hǎn",
+      "arti": "berteriak",
+      "contoh": {
+        "hanzi": "有人在外面喊你。",
+        "pinyin": "Yǒu rén zài wàimiàn hǎn nǐ.",
+        "arti": "Ada yang berteriak memanggilmu di luar."
+      },
+      "audio": "suku/han3"
+    },
+    {
+      "hanzi": "闻",
+      "pinyin": "wén",
+      "arti": "mencium (bau)",
+      "contoh": {
+        "hanzi": "你闻，花真香。",
+        "pinyin": "Nǐ wén, huā zhēn xiāng.",
+        "arti": "Coba cium, bunganya harum."
+      },
+      "audio": "suku/wen2"
+    },
+    {
+      "hanzi": "响",
+      "pinyin": "xiǎng",
+      "arti": "berbunyi; nyaring",
+      "contoh": {
+        "hanzi": "电话响了。",
+        "pinyin": "Diànhuà xiǎng le.",
+        "arti": "Teleponnya berbunyi."
+      },
+      "audio": "suku/xiang3"
+    },
+    {
+      "hanzi": "转",
+      "pinyin": "zhuǎn",
+      "arti": "berbelok; berbalik",
+      "contoh": {
+        "hanzi": "前面往右转。",
+        "pinyin": "Qiánmiàn wǎng yòu zhuǎn.",
+        "arti": "Di depan belok kanan."
+      },
+      "audio": "suku/zhuan3"
+    },
+    {
+      "hanzi": "流",
+      "pinyin": "liú",
+      "arti": "mengalir",
+      "contoh": {
+        "hanzi": "河水流得很快。",
+        "pinyin": "Héshuǐ liú de hěn kuài.",
+        "arti": "Air sungai mengalir deras."
+      },
+      "audio": "suku/liu2"
+    },
+    {
+      "hanzi": "落",
+      "pinyin": "luò",
+      "arti": "gugur; turun",
+      "contoh": {
+        "hanzi": "叶子落了一地。",
+        "pinyin": "Yèzi luò le yí dì.",
+        "arti": "Daun berguguran di mana-mana."
+      },
+      "audio": "suku/luo4"
+    },
+    {
+      "hanzi": "留",
+      "pinyin": "liú",
+      "arti": "tinggal; menyisakan",
+      "contoh": {
+        "hanzi": "你留在这儿等我。",
+        "pinyin": "Nǐ liú zài zhèr děng wǒ.",
+        "arti": "Kamu tinggal di sini menunggu saya."
+      },
+      "audio": "suku/liu2"
+    },
+    {
+      "hanzi": "留下",
+      "pinyin": "liúxia",
+      "arti": "meninggalkan (pesan, kesan)",
+      "contoh": {
+        "hanzi": "请留下您的电话号码。",
+        "pinyin": "Qǐng liúxia nín de diànhuà hàomǎ.",
+        "arti": "Mohon tinggalkan nomor telepon Anda."
+      }
+    },
+    {
+      "hanzi": "取",
+      "pinyin": "qǔ",
+      "arti": "mengambil",
+      "contoh": {
+        "hanzi": "我去银行取钱。",
+        "pinyin": "Wǒ qù yínháng qǔ qián.",
+        "arti": "Saya ke bank mengambil uang."
+      },
+      "audio": "suku/qu3"
+    },
+    {
+      "hanzi": "交",
+      "pinyin": "jiāo",
+      "arti": "menyerahkan",
+      "contoh": {
+        "hanzi": "请明天交作业。",
+        "pinyin": "Qǐng míngtiān jiāo zuòyè.",
+        "arti": "Kumpulkan tugasnya besok."
+      },
+      "audio": "suku/jiao1"
+    },
+    {
+      "hanzi": "进入",
+      "pinyin": "jìnrù",
+      "arti": "memasuki",
+      "contoh": {
+        "hanzi": "请不要进入这个房间。",
+        "pinyin": "Qǐng búyào jìnrù zhège fángjiān.",
+        "arti": "Jangan memasuki ruangan ini."
+      },
+      "audio": "kata/8fdb-5165"
+    },
+    {
+      "hanzi": "入",
+      "pinyin": "rù",
+      "arti": "masuk (tulisan)",
+      "contoh": {
+        "hanzi": "他今年入大学。",
+        "pinyin": "Tā jīnnián rù dàxué.",
+        "arti": "Tahun ini dia masuk universitas."
+      },
+      "audio": "suku/ru4"
+    },
+    {
+      "hanzi": "远离",
+      "pinyin": "yuǎnlí",
+      "arti": "menjauhi",
+      "contoh": {
+        "hanzi": "请远离火。",
+        "pinyin": "Qǐng yuǎnlí huǒ.",
+        "arti": "Jauhilah api."
+      }
+    },
+    {
+      "hanzi": "抬头",
+      "pinyin": "táitóu",
+      "arti": "mendongak",
+      "contoh": {
+        "hanzi": "他抬头看星星。",
+        "pinyin": "Tā táitóu kàn xīngxing.",
+        "arti": "Dia mendongak melihat bintang."
+      }
+    },
+    {
+      "hanzi": "点头",
+      "pinyin": "diǎntóu",
+      "arti": "mengangguk",
+      "contoh": {
+        "hanzi": "她点头表示同意。",
+        "pinyin": "Tā diǎntóu biǎoshì tóngyì.",
+        "arti": "Dia mengangguk tanda setuju."
+      }
+    },
+    {
+      "hanzi": "路过",
+      "pinyin": "lùguò",
+      "arti": "lewat",
+      "contoh": {
+        "hanzi": "我每天路过这家店。",
+        "pinyin": "Wǒ měi tiān lùguò zhè jiā diàn.",
+        "arti": "Setiap hari saya lewat toko ini."
+      },
+      "audio": "kata/8def-8fc7"
+    },
+    {
+      "hanzi": "剩",
+      "pinyin": "shèng",
+      "arti": "tersisa",
+      "contoh": {
+        "hanzi": "只剩一个面包了。",
+        "pinyin": "Zhǐ shèng yí gè miànbāo le.",
+        "arti": "Tinggal tersisa satu roti."
+      },
+      "audio": "suku/sheng4"
+    },
+    {
+      "hanzi": "待",
+      "pinyin": "dāi",
+      "arti": "berada; berdiam",
+      "contoh": {
+        "hanzi": "我周末喜欢待在家里。",
+        "pinyin": "Wǒ zhōumò xǐhuan dāi zài jiāli.",
+        "arti": "Akhir pekan saya suka berdiam di rumah."
+      },
+      "audio": "suku/dai1"
+    }
+  ]
+}
