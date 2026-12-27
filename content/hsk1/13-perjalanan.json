@@ -1,0 +1,222 @@
+{
+  "id": "perjalanan",
+  "judul": "Pekerjaan dan perjalanan",
+  "ringkasan": "Kantor, kendaraan, pergi, datang, dan pulang.",
+  "tataBahasa": [
+    {
+      "judul": "Cara dulu, tujuan kemudian",
+      "pola": "subjek + 坐 + kendaraan + 去 / 回 + tempat",
+      "isi": "Kejadian disebut sesuai urutannya: naik kendaraan dulu, baru pergi. Bahasa Indonesia biasanya menyebut kendaraan di akhir.",
+      "contoh": [
+        {
+          "hanzi": "我坐火车回家。",
+          "pinyin": "Wǒ zuò huǒchē huí jiā.",
+          "arti": "Saya pulang naik kereta api."
+        },
+        {
+          "hanzi": "他开车上班。",
+          "pinyin": "Tā kāichē shàngbān.",
+          "arti": "Dia menyetir ke tempat kerja."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "工作",
+      "pinyin": "gōngzuò",
+      "arti": "bekerja; pekerjaan",
+      "contoh": {
+        "hanzi": "你做什么工作？",
+        "pinyin": "Nǐ zuò shénme gōngzuò?",
+        "arti": "Apa pekerjaanmu?"
+      },
+      "audio": "kata/5de5-4f5c"
+    },
+    {
+      "hanzi": "公司",
+      "pinyin": "gōngsī",
+      "arti": "perusahaan",
+      "contoh": {
+        "hanzi": "我们公司有一百个人。",
+        "pinyin": "Wǒmen gōngsī yǒu yì bǎi gè rén.",
+        "arti": "Perusahaan kami punya seratus orang."
+      },
+      "audio": "kata/516c-53f8"
+    },
+    {
+      "hanzi": "上班",
+      "pinyin": "shàngbān",
+      "arti": "masuk kerja",
+      "contoh": {
+        "hanzi": "爸爸八点上班。",
+        "pinyin": "Bàba bā diǎn shàngbān.",
+        "arti": "Ayah masuk kerja pukul delapan."
+      },
+      "audio": "kata/4e0a-73ed"
+    },
+    {
+      "hanzi": "下班",
+      "pinyin": "xiàbān",
+      "arti": "pulang kerja",
+      "contoh": {
+        "hanzi": "你几点下班？",
+        "pinyin": "Nǐ jǐ diǎn xiàbān?",
+        "arti": "Kamu pulang kerja pukul berapa?"
+      },
+      "audio": "kata/4e0b-73ed"
+    },
+    {
+      "hanzi": "医生",
+      "pinyin": "yīshēng",
+      "arti": "dokter",
+      "contoh": {
+        "hanzi": "医生很忙。",
+        "pinyin": "Yīshēng hěn máng.",
+        "arti": "Dokter itu sibuk."
+      },
+      "audio": "kata/533b-751f"
+    },
+    {
+      "hanzi": "忙",
+      "pinyin": "máng",
+      "arti": "sibuk",
+      "contoh": {
+        "hanzi": "我今天很忙。",
+        "pinyin": "Wǒ jīntiān hěn máng.",
+        "arti": "Hari ini saya sibuk."
+      },
+      "audio": "suku/mang2"
+    },
+    {
+      "hanzi": "车",
+      "pinyin": "chē",
+      "arti": "kendaraan; mobil",
+      "contoh": {
+        "hanzi": "我的车在那边。",
+        "pinyin": "Wǒ de chē zài nàbiān.",
+        "arti": "Mobil saya di sebelah sana."
+      },
+      "audio": "suku/che1"
+    },
+    {
+      "hanzi": "开",
+      "pinyin": "kāi",
+      "arti": "membuka; menyalakan; menyetir",
+      "contoh": {
+        "hanzi": "书店九点开。",
+        "pinyin": "Shūdiàn jiǔ diǎn kāi.",
+        "arti": "Toko buku buka pukul sembilan."
+      },
+      "audio": "suku/kai1"
+    },
+    {
+      "hanzi": "开车",
+      "pinyin": "kāichē",
+      "arti": "menyetir mobil",
+      "contoh": {
+        "hanzi": "他开车上班。",
+        "pinyin": "Tā kāichē shàngbān.",
+        "arti": "Dia menyetir ke tempat kerja."
+      }
+    },
+    {
+      "hanzi": "出租车",
+      "pinyin": "chūzūchē",
+      "arti": "taksi",
+      "contoh": {
+        "hanzi": "我们坐出租车去吧。",
+        "pinyin": "Wǒmen zuò chūzūchē qù ba.",
+        "arti": "Kita naik taksi saja."
+      }
+    },
+    {
+      "hanzi": "火车",
+      "pinyin": "huǒchē",
+      "arti": "kereta api",
+      "contoh": {
+        "hanzi": "我坐火车回家。",
+        "pinyin": "Wǒ zuò huǒchē huí jiā.",
+        "arti": "Saya pulang naik kereta api."
+      },
+      "audio": "kata/706b-8f66"
+    },
+    {
+      "hanzi": "飞机",
+      "pinyin": "fēijī",
+      "arti": "pesawat terbang",
+      "contoh": {
+        "hanzi": "飞机几点到？",
+        "pinyin": "Fēijī jǐ diǎn dào?",
+        "arti": "Pesawat tiba pukul berapa?"
+      },
+      "audio": "kata/98de-673a"
+    },
+    {
+      "hanzi": "坐",
+      "pinyin": "zuò",
+      "arti": "duduk; naik (kendaraan)",
+      "contoh": {
+        "hanzi": "请坐！",
+        "pinyin": "Qǐng zuò!",
+        "arti": "Silakan duduk!"
+      },
+      "audio": "suku/zuo4"
+    },
+    {
+      "hanzi": "去",
+      "pinyin": "qù",
+      "arti": "pergi",
+      "contoh": {
+        "hanzi": "你想去哪里？",
+        "pinyin": "Nǐ xiǎng qù nǎlǐ?",
+        "arti": "Kamu ingin pergi ke mana?"
+      },
+      "audio": "suku/qu4"
+    },
+    {
+      "hanzi": "来",
+      "pinyin": "lái",
+      "arti": "datang",
+      "contoh": {
+        "hanzi": "他明天来我家。",
+        "pinyin": "Tā míngtiān lái wǒ jiā.",
+        "arti": "Besok dia datang ke rumah saya."
+      },
+      "audio": "suku/lai2"
+    },
+    {
+      "hanzi": "到",
+      "pinyin": "dào",
+      "arti": "tiba; sampai",
+      "contoh": {
+        "hanzi": "我到家了。",
+        "pinyin": "Wǒ dào jiā le.",
+        "arti": "Saya sudah sampai di rumah."
+      },
+      "audio": "suku/dao4"
+    },
+    {
+      "hanzi": "回",
+      "pinyin": "huí",
+      "arti": "kembali; pulang",
+      "contoh": {
+        "hanzi": "你什么时候回国？",
+        "pinyin": "Nǐ shénme shíhou huí guó?",
+        "arti": "Kapan kamu pulang ke negaramu?"
+      },
+      "audio": "suku/hui2"
+    },
+    {
+      "hanzi": "饭店",
+      "pinyin": "fàndiàn",
+      "arti": "restoran; hotel",
+      "contoh": {
+        "hanzi": "这个饭店的菜很好吃。",
+        "pinyin": "Zhège fàndiàn de cài hěn hǎochī.",
+        "arti": "Masakan restoran ini enak."
+      },
+      "audio": "kata/996d-5e97"
+    }
+  ]
+}

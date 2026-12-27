@@ -1,0 +1,245 @@
+{
+  "id": "keluarga",
+  "judul": "Keluarga dan hewan peliharaan",
+  "ringkasan": "Anggota keluarga, dan cara berkata punya atau tidak punya.",
+  "tataBahasa": [
+    {
+      "judul": "Punya dan tidak punya",
+      "pola": "A + 有 / 没有 + B",
+      "isi": "有 (yǒu) berarti punya atau ada. Bentuk negatifnya selalu 没有 (méiyǒu), tidak pernah 不有.",
+      "contoh": [
+        {
+          "hanzi": "我有一个哥哥。",
+          "pinyin": "Wǒ yǒu yí gè gēge.",
+          "arti": "Saya punya satu kakak laki-laki."
+        },
+        {
+          "hanzi": "我没有弟弟。",
+          "pinyin": "Wǒ méiyǒu dìdi.",
+          "arti": "Saya tidak punya adik laki-laki."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "家",
+      "pinyin": "jiā",
+      "arti": "rumah; keluarga",
+      "contoh": {
+        "hanzi": "我家有五口人。",
+        "pinyin": "Wǒ jiā yǒu wǔ kǒu rén.",
+        "arti": "Keluarga saya terdiri dari lima orang."
+      },
+      "audio": "suku/jia1"
+    },
+    {
+      "hanzi": "家人",
+      "pinyin": "jiārén",
+      "arti": "anggota keluarga",
+      "contoh": {
+        "hanzi": "我爱我的家人。",
+        "pinyin": "Wǒ ài wǒ de jiārén.",
+        "arti": "Saya sayang keluarga saya."
+      }
+    },
+    {
+      "hanzi": "爸爸",
+      "pinyin": "bàba",
+      "arti": "ayah",
+      "contoh": {
+        "hanzi": "我爸爸在公司工作。",
+        "pinyin": "Wǒ bàba zài gōngsī gōngzuò.",
+        "arti": "Ayah saya bekerja di perusahaan."
+      },
+      "audio": "kata/7238-7238"
+    },
+    {
+      "hanzi": "妈妈",
+      "pinyin": "māma",
+      "arti": "ibu",
+      "contoh": {
+        "hanzi": "妈妈在做饭。",
+        "pinyin": "Māma zài zuò fàn.",
+        "arti": "Ibu sedang memasak."
+      },
+      "audio": "kata/5988-5988"
+    },
+    {
+      "hanzi": "哥哥",
+      "pinyin": "gēge",
+      "arti": "kakak laki-laki",
+      "contoh": {
+        "hanzi": "我哥哥是大学生。",
+        "pinyin": "Wǒ gēge shì dàxuéshēng.",
+        "arti": "Kakak laki-laki saya mahasiswa."
+      },
+      "audio": "kata/54e5-54e5"
+    },
+    {
+      "hanzi": "姐姐",
+      "pinyin": "jiějie",
+      "arti": "kakak perempuan",
+      "contoh": {
+        "hanzi": "姐姐很漂亮。",
+        "pinyin": "Jiějie hěn piàoliang.",
+        "arti": "Kakak perempuan cantik."
+      },
+      "audio": "kata/59d0-59d0"
+    },
+    {
+      "hanzi": "弟弟",
+      "pinyin": "dìdi",
+      "arti": "adik laki-laki",
+      "contoh": {
+        "hanzi": "弟弟今年六岁。",
+        "pinyin": "Dìdi jīnnián liù suì.",
+        "arti": "Adik laki-laki tahun ini enam tahun."
+      },
+      "audio": "kata/5f1f-5f1f"
+    },
+    {
+      "hanzi": "妹妹",
+      "pinyin": "mèimei",
+      "arti": "adik perempuan",
+      "contoh": {
+        "hanzi": "我有两个妹妹。",
+        "pinyin": "Wǒ yǒu liǎng gè mèimei.",
+        "arti": "Saya punya dua adik perempuan."
+      },
+      "audio": "kata/59b9-59b9"
+    },
+    {
+      "hanzi": "孩子",
+      "pinyin": "háizi",
+      "arti": "anak",
+      "contoh": {
+        "hanzi": "他们有三个孩子。",
+        "pinyin": "Tāmen yǒu sān gè háizi.",
+        "arti": "Mereka punya tiga anak."
+      },
+      "audio": "kata/5b69-5b50"
+    },
+    {
+      "hanzi": "儿子",
+      "pinyin": "érzi",
+      "arti": "anak laki-laki",
+      "contoh": {
+        "hanzi": "她儿子上小学。",
+        "pinyin": "Tā érzi shàng xiǎoxué.",
+        "arti": "Anak laki-lakinya bersekolah di SD."
+      },
+      "audio": "kata/513f-5b50"
+    },
+    {
+      "hanzi": "女儿",
+      "pinyin": "nǚ'ér",
+      "arti": "anak perempuan",
+      "contoh": {
+        "hanzi": "我女儿喜欢唱歌。",
+        "pinyin": "Wǒ nǚ'ér xǐhuan chànggē.",
+        "arti": "Anak perempuan saya suka bernyanyi."
+      },
+      "audio": "kata/5973-513f"
+    },
+    {
+      "hanzi": "爱",
+      "pinyin": "ài",
+      "arti": "mencintai; suka sekali",
+      "contoh": {
+        "hanzi": "妈妈，我爱你！",
+        "pinyin": "Māma, wǒ ài nǐ!",
+        "arti": "Ibu, aku sayang Ibu!"
+      },
+      "audio": "suku/ai4"
+    },
+    {
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "arti": "punya; ada",
+      "contoh": {
+        "hanzi": "我有一个哥哥。",
+        "pinyin": "Wǒ yǒu yí gè gēge.",
+        "arti": "Saya punya satu kakak laki-laki."
+      },
+      "audio": "suku/you3"
+    },
+    {
+      "hanzi": "没有",
+      "pinyin": "méiyǒu",
+      "arti": "tidak punya; tidak ada; belum",
+      "contoh": {
+        "hanzi": "我没有弟弟。",
+        "pinyin": "Wǒ méiyǒu dìdi.",
+        "arti": "Saya tidak punya adik laki-laki."
+      },
+      "audio": "kata/6ca1-6709"
+    },
+    {
+      "hanzi": "和",
+      "pinyin": "hé",
+      "arti": "dan; dengan",
+      "contoh": {
+        "hanzi": "我和妹妹都是学生。",
+        "pinyin": "Wǒ hé mèimei dōu shì xuéshēng.",
+        "arti": "Saya dan adik perempuan saya sama-sama pelajar."
+      },
+      "audio": "suku/he2"
+    },
+    {
+      "hanzi": "也",
+      "pinyin": "yě",
+      "arti": "juga",
+      "contoh": {
+        "hanzi": "我也喜欢猫。",
+        "pinyin": "Wǒ yě xǐhuan māo.",
+        "arti": "Saya juga suka kucing."
+      },
+      "audio": "suku/ye3"
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "arti": "semua",
+      "contoh": {
+        "hanzi": "我们都爱妈妈。",
+        "pinyin": "Wǒmen dōu ài māma.",
+        "arti": "Kami semua sayang Ibu."
+      },
+      "audio": "suku/dou1"
+    },
+    {
+      "hanzi": "狗",
+      "pinyin": "gǒu",
+      "arti": "anjing",
+      "contoh": {
+        "hanzi": "他家有一只狗。",
+        "pinyin": "Tā jiā yǒu yì zhī gǒu.",
+        "arti": "Di rumahnya ada seekor anjing."
+      },
+      "audio": "suku/gou3"
+    },
+    {
+      "hanzi": "猫",
+      "pinyin": "māo",
+      "arti": "kucing",
+      "contoh": {
+        "hanzi": "小猫在椅子上。",
+        "pinyin": "Xiǎo māo zài yǐzi shang.",
+        "arti": "Anak kucing ada di atas kursi."
+      },
+      "audio": "suku/mao1"
+    },
+    {
+      "hanzi": "只",
+      "pinyin": "zhī",
+      "arti": "kata penggolong untuk hewan (ekor)",
+      "contoh": {
+        "hanzi": "我有两只猫。",
+        "pinyin": "Wǒ yǒu liǎng zhī māo.",
+        "arti": "Saya punya dua ekor kucing."
+      },
+      "audio": "suku/zhi1"
+    }
+  ]
+}

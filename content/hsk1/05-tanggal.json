@@ -1,0 +1,245 @@
+{
+  "id": "tanggal",
+  "judul": "Hari dan tanggal",
+  "ringkasan": "Kemarin, hari ini, besok, nama hari, dan umur.",
+  "tataBahasa": [
+    {
+      "judul": "Urutan dari besar ke kecil",
+      "pola": "tahun + bulan + tanggal + hari",
+      "isi": "Waktu ditulis dari satuan terbesar. Keterangan waktu diletakkan sebelum kata kerja, bisa di awal kalimat atau sesudah subjek.",
+      "contoh": [
+        {
+          "hanzi": "九月十号星期天",
+          "pinyin": "jiǔ yuè shí hào xīngqītiān",
+          "arti": "Minggu, 10 September"
+        },
+        {
+          "hanzi": "我明天去。",
+          "pinyin": "Wǒ míngtiān qù.",
+          "arti": "Saya pergi besok."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "年",
+      "pinyin": "nián",
+      "arti": "tahun",
+      "contoh": {
+        "hanzi": "一年有十二个月。",
+        "pinyin": "Yì nián yǒu shí'èr gè yuè.",
+        "arti": "Satu tahun ada dua belas bulan."
+      },
+      "audio": "suku/nian2"
+    },
+    {
+      "hanzi": "月",
+      "pinyin": "yuè",
+      "arti": "bulan",
+      "contoh": {
+        "hanzi": "现在是九月。",
+        "pinyin": "Xiànzài shì jiǔ yuè.",
+        "arti": "Sekarang bulan September."
+      },
+      "audio": "suku/yue4"
+    },
+    {
+      "hanzi": "日",
+      "pinyin": "rì",
+      "arti": "hari; tanggal (tulisan)",
+      "contoh": {
+        "hanzi": "十月一日我们不上班。",
+        "pinyin": "Shí yuè yī rì wǒmen bú shàngbān.",
+        "arti": "Tanggal 1 Oktober kami tidak bekerja."
+      },
+      "audio": "suku/ri4"
+    },
+    {
+      "hanzi": "号",
+      "pinyin": "hào",
+      "arti": "tanggal; nomor",
+      "contoh": {
+        "hanzi": "今天几号？",
+        "pinyin": "Jīntiān jǐ hào?",
+        "arti": "Hari ini tanggal berapa?"
+      },
+      "audio": "suku/hao4"
+    },
+    {
+      "hanzi": "今年",
+      "pinyin": "jīnnián",
+      "arti": "tahun ini",
+      "contoh": {
+        "hanzi": "我今年二十岁。",
+        "pinyin": "Wǒ jīnnián èrshí suì.",
+        "arti": "Tahun ini saya dua puluh tahun."
+      },
+      "audio": "kata/4eca-5e74"
+    },
+    {
+      "hanzi": "去年",
+      "pinyin": "qùnián",
+      "arti": "tahun lalu",
+      "contoh": {
+        "hanzi": "他去年去了中国。",
+        "pinyin": "Tā qùnián qù le Zhōngguó.",
+        "arti": "Tahun lalu dia pergi ke Tiongkok."
+      },
+      "audio": "kata/53bb-5e74"
+    },
+    {
+      "hanzi": "明年",
+      "pinyin": "míngnián",
+      "arti": "tahun depan",
+      "contoh": {
+        "hanzi": "我明年上大学。",
+        "pinyin": "Wǒ míngnián shàng dàxué.",
+        "arti": "Tahun depan saya masuk universitas."
+      },
+      "audio": "kata/660e-5e74"
+    },
+    {
+      "hanzi": "今天",
+      "pinyin": "jīntiān",
+      "arti": "hari ini",
+      "contoh": {
+        "hanzi": "今天星期三。",
+        "pinyin": "Jīntiān xīngqīsān.",
+        "arti": "Hari ini hari Rabu."
+      },
+      "audio": "kata/4eca-5929"
+    },
+    {
+      "hanzi": "昨天",
+      "pinyin": "zuótiān",
+      "arti": "kemarin",
+      "contoh": {
+        "hanzi": "昨天很冷。",
+        "pinyin": "Zuótiān hěn lěng.",
+        "arti": "Kemarin dingin."
+      },
+      "audio": "kata/6628-5929"
+    },
+    {
+      "hanzi": "明天",
+      "pinyin": "míngtiān",
+      "arti": "besok",
+      "contoh": {
+        "hanzi": "我们明天见！",
+        "pinyin": "Wǒmen míngtiān jiàn!",
+        "arti": "Sampai jumpa besok!"
+      },
+      "audio": "kata/660e-5929"
+    },
+    {
+      "hanzi": "天",
+      "pinyin": "tiān",
+      "arti": "hari; langit",
+      "contoh": {
+        "hanzi": "我在中国住了三天。",
+        "pinyin": "Wǒ zài Zhōngguó zhù le sān tiān.",
+        "arti": "Saya tinggal di Tiongkok selama tiga hari."
+      },
+      "audio": "suku/tian1"
+    },
+    {
+      "hanzi": "星期",
+      "pinyin": "xīngqī",
+      "arti": "minggu; hari ke- (nama hari)",
+      "contoh": {
+        "hanzi": "今天星期几？",
+        "pinyin": "Jīntiān xīngqī jǐ?",
+        "arti": "Hari ini hari apa?"
+      },
+      "audio": "kata/661f-671f"
+    },
+    {
+      "hanzi": "星期日",
+      "pinyin": "xīngqīrì",
+      "arti": "hari Minggu (lebih formal)",
+      "contoh": {
+        "hanzi": "星期日学校没有课。",
+        "pinyin": "Xīngqīrì xuéxiào méiyǒu kè.",
+        "arti": "Hari Minggu sekolah tidak ada pelajaran."
+      },
+      "audio": "kata/661f-671f-65e5"
+    },
+    {
+      "hanzi": "星期天",
+      "pinyin": "xīngqītiān",
+      "arti": "hari Minggu (percakapan)",
+      "contoh": {
+        "hanzi": "星期天我在家休息。",
+        "pinyin": "Xīngqītiān wǒ zài jiā xiūxi.",
+        "arti": "Hari Minggu saya beristirahat di rumah."
+      }
+    },
+    {
+      "hanzi": "岁",
+      "pinyin": "suì",
+      "arti": "tahun (umur)",
+      "contoh": {
+        "hanzi": "你儿子几岁？",
+        "pinyin": "Nǐ érzi jǐ suì?",
+        "arti": "Anak laki-lakimu umur berapa?"
+      },
+      "audio": "suku/sui4"
+    },
+    {
+      "hanzi": "时候",
+      "pinyin": "shíhou",
+      "arti": "saat; ketika",
+      "contoh": {
+        "hanzi": "你什么时候来？",
+        "pinyin": "Nǐ shénme shíhou lái?",
+        "arti": "Kapan kamu datang?"
+      },
+      "audio": "kata/65f6-5019"
+    },
+    {
+      "hanzi": "时间",
+      "pinyin": "shíjiān",
+      "arti": "waktu",
+      "contoh": {
+        "hanzi": "我今天没有时间。",
+        "pinyin": "Wǒ jīntiān méiyǒu shíjiān.",
+        "arti": "Hari ini saya tidak punya waktu."
+      },
+      "audio": "kata/65f6-95f4"
+    },
+    {
+      "hanzi": "现在",
+      "pinyin": "xiànzài",
+      "arti": "sekarang",
+      "contoh": {
+        "hanzi": "现在几点？",
+        "pinyin": "Xiànzài jǐ diǎn?",
+        "arti": "Sekarang pukul berapa?"
+      },
+      "audio": "kata/73b0-5728"
+    },
+    {
+      "hanzi": "前",
+      "pinyin": "qián",
+      "arti": "sebelum; depan; yang lalu",
+      "contoh": {
+        "hanzi": "他三天前来了。",
+        "pinyin": "Tā sān tiān qián lái le.",
+        "arti": "Dia datang tiga hari yang lalu."
+      },
+      "audio": "suku/qian2"
+    },
+    {
+      "hanzi": "后",
+      "pinyin": "hòu",
+      "arti": "setelah; belakang",
+      "contoh": {
+        "hanzi": "下课后我们去玩。",
+        "pinyin": "Xiàkè hòu wǒmen qù wán.",
+        "arti": "Setelah pelajaran selesai kita pergi bermain."
+      },
+      "audio": "suku/hou4"
+    }
+  ]
+}

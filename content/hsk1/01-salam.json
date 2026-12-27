@@ -1,0 +1,243 @@
+{
+  "id": "salam",
+  "judul": "Salam dan perkenalan",
+  "ringkasan": "Menyapa, berterima kasih, meminta maaf, dan menyebutkan nama.",
+  "tataBahasa": [
+    {
+      "judul": "Kalimat “adalah” dengan 是",
+      "pola": "A + 是 + B",
+      "isi": "是 (shì) menghubungkan dua kata benda, seperti “adalah”. Dalam bahasa Indonesia kata ini sering dihilangkan, tetapi dalam bahasa Mandarin harus ada.",
+      "contoh": [
+        {
+          "hanzi": "我是学生。",
+          "pinyin": "Wǒ shì xuéshēng.",
+          "arti": "Saya pelajar."
+        },
+        {
+          "hanzi": "她是汉语老师。",
+          "pinyin": "Tā shì Hànyǔ lǎoshī.",
+          "arti": "Dia guru bahasa Mandarin."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "你好",
+      "pinyin": "nǐ hǎo",
+      "arti": "halo",
+      "contoh": {
+        "hanzi": "你好，我是老师。",
+        "pinyin": "Nǐ hǎo, wǒ shì lǎoshī.",
+        "arti": "Halo, saya guru."
+      }
+    },
+    {
+      "hanzi": "再见",
+      "pinyin": "zàijiàn",
+      "arti": "sampai jumpa",
+      "contoh": {
+        "hanzi": "老师，再见！",
+        "pinyin": "Lǎoshī, zàijiàn!",
+        "arti": "Sampai jumpa, Guru!"
+      },
+      "audio": "kata/518d-89c1"
+    },
+    {
+      "hanzi": "谢谢",
+      "pinyin": "xièxie",
+      "arti": "terima kasih",
+      "contoh": {
+        "hanzi": "谢谢你！",
+        "pinyin": "Xièxie nǐ!",
+        "arti": "Terima kasih!"
+      },
+      "audio": "kata/8c22-8c22"
+    },
+    {
+      "hanzi": "不客气",
+      "pinyin": "bú kèqi",
+      "arti": "sama-sama; jangan sungkan",
+      "contoh": {
+        "hanzi": "不客气，再见！",
+        "pinyin": "Bú kèqi, zàijiàn!",
+        "arti": "Sama-sama, sampai jumpa!"
+      }
+    },
+    {
+      "hanzi": "对不起",
+      "pinyin": "duìbuqǐ",
+      "arti": "maaf",
+      "contoh": {
+        "hanzi": "对不起，我不知道。",
+        "pinyin": "Duìbuqǐ, wǒ bù zhīdào.",
+        "arti": "Maaf, saya tidak tahu."
+      },
+      "audio": "kata/5bf9-4e0d-8d77"
+    },
+    {
+      "hanzi": "没关系",
+      "pinyin": "méi guānxi",
+      "arti": "tidak apa-apa (menjawab maaf)",
+      "contoh": {
+        "hanzi": "没关系，请坐。",
+        "pinyin": "Méi guānxi, qǐng zuò.",
+        "arti": "Tidak apa-apa, silakan duduk."
+      },
+      "audio": "kata/6ca1-5173-7cfb"
+    },
+    {
+      "hanzi": "没事",
+      "pinyin": "méishì",
+      "arti": "tidak apa-apa; tidak ada masalah",
+      "contoh": {
+        "hanzi": "我没事，谢谢。",
+        "pinyin": "Wǒ méishì, xièxie.",
+        "arti": "Saya tidak apa-apa, terima kasih."
+      }
+    },
+    {
+      "hanzi": "请",
+      "pinyin": "qǐng",
+      "arti": "silakan; tolong; mengundang",
+      "contoh": {
+        "hanzi": "请喝茶。",
+        "pinyin": "Qǐng hē chá.",
+        "arti": "Silakan minum teh."
+      },
+      "audio": "suku/qing3"
+    },
+    {
+      "hanzi": "请问",
+      "pinyin": "qǐngwèn",
+      "arti": "permisi, numpang tanya",
+      "contoh": {
+        "hanzi": "请问，你叫什么名字？",
+        "pinyin": "Qǐngwèn, nǐ jiào shénme míngzi?",
+        "arti": "Permisi, siapa nama Anda?"
+      },
+      "audio": "kata/8bf7-95ee"
+    },
+    {
+      "hanzi": "喂",
+      "pinyin": "wèi",
+      "arti": "halo (di telepon)",
+      "contoh": {
+        "hanzi": "喂，你好！",
+        "pinyin": "Wèi, nǐ hǎo!",
+        "arti": "Halo!"
+      },
+      "audio": "suku/wei4"
+    },
+    {
+      "hanzi": "您",
+      "pinyin": "nín",
+      "arti": "Anda (sopan)",
+      "contoh": {
+        "hanzi": "您好，请坐。",
+        "pinyin": "Nín hǎo, qǐng zuò.",
+        "arti": "Halo, silakan duduk."
+      },
+      "audio": "suku/nin2"
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "arti": "kamu",
+      "contoh": {
+        "hanzi": "你是学生吗？",
+        "pinyin": "Nǐ shì xuéshēng ma?",
+        "arti": "Apakah kamu pelajar?"
+      },
+      "audio": "suku/ni3"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "arti": "saya; aku",
+      "contoh": {
+        "hanzi": "我是学生。",
+        "pinyin": "Wǒ shì xuéshēng.",
+        "arti": "Saya pelajar."
+      },
+      "audio": "suku/wo3"
+    },
+    {
+      "hanzi": "是",
+      "pinyin": "shì",
+      "arti": "adalah",
+      "contoh": {
+        "hanzi": "他是我同学。",
+        "pinyin": "Tā shì wǒ tóngxué.",
+        "arti": "Dia teman sekelas saya."
+      },
+      "audio": "suku/shi4"
+    },
+    {
+      "hanzi": "叫",
+      "pinyin": "jiào",
+      "arti": "bernama; memanggil",
+      "contoh": {
+        "hanzi": "我叫小雪。",
+        "pinyin": "Wǒ jiào Xiǎoxuě.",
+        "arti": "Nama saya Xiaoxue."
+      },
+      "audio": "suku/jiao4"
+    },
+    {
+      "hanzi": "名字",
+      "pinyin": "míngzi",
+      "arti": "nama",
+      "contoh": {
+        "hanzi": "你的名字很好听。",
+        "pinyin": "Nǐ de míngzi hěn hǎotīng.",
+        "arti": "Namamu enak didengar."
+      },
+      "audio": "kata/540d-5b57"
+    },
+    {
+      "hanzi": "先生",
+      "pinyin": "xiānsheng",
+      "arti": "tuan; bapak",
+      "contoh": {
+        "hanzi": "先生，请问您去哪儿？",
+        "pinyin": "Xiānsheng, qǐngwèn nín qù nǎr?",
+        "arti": "Permisi Pak, Anda mau ke mana?"
+      },
+      "audio": "kata/5148-751f"
+    },
+    {
+      "hanzi": "女士",
+      "pinyin": "nǚshì",
+      "arti": "nyonya; ibu; wanita (sopan)",
+      "contoh": {
+        "hanzi": "这个女士是医生。",
+        "pinyin": "Zhège nǚshì shì yīshēng.",
+        "arti": "Ibu ini dokter."
+      },
+      "audio": "kata/5973-58eb"
+    },
+    {
+      "hanzi": "老师",
+      "pinyin": "lǎoshī",
+      "arti": "guru",
+      "contoh": {
+        "hanzi": "她是汉语老师。",
+        "pinyin": "Tā shì Hànyǔ lǎoshī.",
+        "arti": "Dia guru bahasa Mandarin."
+      },
+      "audio": "kata/8001-5e08"
+    },
+    {
+      "hanzi": "同学",
+      "pinyin": "tóngxué",
+      "arti": "teman sekelas",
+      "contoh": {
+        "hanzi": "我的同学都很高兴。",
+        "pinyin": "Wǒ de tóngxué dōu hěn gāoxìng.",
+        "arti": "Teman-teman sekelas saya semua senang."
+      },
+      "audio": "kata/540c-5b66"
+    }
+  ]
+}

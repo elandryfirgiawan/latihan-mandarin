@@ -1,0 +1,221 @@
+{
+  "id": "penunjuk",
+  "judul": "Ini, itu, dan di mana",
+  "ringkasan": "Menunjuk benda dan bertanya tempat.",
+  "tataBahasa": [
+    {
+      "judul": "这, 那, dan 哪",
+      "pola": "这 / 那 / 哪 + kata penggolong + benda",
+      "isi": "这 berarti ini, 那 berarti itu, dan 哪 berarti yang mana. Berbeda dari bahasa Indonesia, kata penunjuk diletakkan sebelum benda. 那 (nà) dan 哪 (nǎ) hanya berbeda nada.",
+      "contoh": [
+        {
+          "hanzi": "这个人",
+          "pinyin": "zhège rén",
+          "arti": "orang ini"
+        },
+        {
+          "hanzi": "哪个人？",
+          "pinyin": "Nǎge rén?",
+          "arti": "Orang yang mana?"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "arti": "di; berada di; sedang",
+      "contoh": {
+        "hanzi": "他在学校。",
+        "pinyin": "Tā zài xuéxiào.",
+        "arti": "Dia di sekolah."
+      },
+      "audio": "suku/zai4"
+    },
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "arti": "ini",
+      "contoh": {
+        "hanzi": "这是什么？",
+        "pinyin": "Zhè shì shénme?",
+        "arti": "Ini apa?"
+      },
+      "audio": "suku/zhe4"
+    },
+    {
+      "hanzi": "这个",
+      "pinyin": "zhège",
+      "arti": "yang ini",
+      "contoh": {
+        "hanzi": "我喜欢这个。",
+        "pinyin": "Wǒ xǐhuan zhège.",
+        "arti": "Saya suka yang ini."
+      },
+      "audio": "kata/8fd9-4e2a"
+    },
+    {
+      "hanzi": "这些",
+      "pinyin": "zhèxiē",
+      "arti": "ini (jamak)",
+      "contoh": {
+        "hanzi": "这些书都是我的。",
+        "pinyin": "Zhèxiē shū dōu shì wǒ de.",
+        "arti": "Buku-buku ini semua milik saya."
+      },
+      "audio": "kata/8fd9-4e9b"
+    },
+    {
+      "hanzi": "这里",
+      "pinyin": "zhèlǐ",
+      "arti": "di sini",
+      "contoh": {
+        "hanzi": "我在这里工作。",
+        "pinyin": "Wǒ zài zhèlǐ gōngzuò.",
+        "arti": "Saya bekerja di sini."
+      },
+      "audio": "kata/8fd9-91cc"
+    },
+    {
+      "hanzi": "这儿",
+      "pinyin": "zhèr",
+      "arti": "di sini (percakapan)",
+      "contoh": {
+        "hanzi": "你来这儿坐吧。",
+        "pinyin": "Nǐ lái zhèr zuò ba.",
+        "arti": "Duduklah di sini."
+      }
+    },
+    {
+      "hanzi": "这边",
+      "pinyin": "zhèbiān",
+      "arti": "sebelah sini",
+      "contoh": {
+        "hanzi": "请来这边。",
+        "pinyin": "Qǐng lái zhèbiān.",
+        "arti": "Silakan ke sebelah sini."
+      },
+      "audio": "kata/8fd9-8fb9"
+    },
+    {
+      "hanzi": "那",
+      "pinyin": "nà",
+      "arti": "itu; kalau begitu",
+      "contoh": {
+        "hanzi": "那是我的车。",
+        "pinyin": "Nà shì wǒ de chē.",
+        "arti": "Itu mobil saya."
+      },
+      "audio": "suku/na4"
+    },
+    {
+      "hanzi": "那个",
+      "pinyin": "nàge",
+      "arti": "yang itu",
+      "contoh": {
+        "hanzi": "那个人是谁？",
+        "pinyin": "Nàge rén shì shéi?",
+        "arti": "Orang itu siapa?"
+      },
+      "audio": "kata/90a3-4e2a"
+    },
+    {
+      "hanzi": "那些",
+      "pinyin": "nàxiē",
+      "arti": "itu (jamak)",
+      "contoh": {
+        "hanzi": "那些苹果很便宜。",
+        "pinyin": "Nàxiē píngguǒ hěn piányi.",
+        "arti": "Apel-apel itu murah."
+      },
+      "audio": "kata/90a3-4e9b"
+    },
+    {
+      "hanzi": "那里",
+      "pinyin": "nàlǐ",
+      "arti": "di sana",
+      "contoh": {
+        "hanzi": "医院在那里。",
+        "pinyin": "Yīyuàn zài nàlǐ.",
+        "arti": "Rumah sakit ada di sana."
+      },
+      "audio": "kata/90a3-91cc"
+    },
+    {
+      "hanzi": "那儿",
+      "pinyin": "nàr",
+      "arti": "di sana (percakapan)",
+      "contoh": {
+        "hanzi": "那儿有一个商店。",
+        "pinyin": "Nàr yǒu yí gè shāngdiàn.",
+        "arti": "Di sana ada sebuah toko."
+      }
+    },
+    {
+      "hanzi": "那边",
+      "pinyin": "nàbiān",
+      "arti": "sebelah sana",
+      "contoh": {
+        "hanzi": "他们在那边吃饭。",
+        "pinyin": "Tāmen zài nàbiān chī fàn.",
+        "arti": "Mereka makan di sebelah sana."
+      },
+      "audio": "kata/90a3-8fb9"
+    },
+    {
+      "hanzi": "哪",
+      "pinyin": "nǎ",
+      "arti": "yang mana",
+      "contoh": {
+        "hanzi": "你是哪国人？",
+        "pinyin": "Nǐ shì nǎ guó rén?",
+        "arti": "Kamu orang negara mana?"
+      },
+      "audio": "suku/na3"
+    },
+    {
+      "hanzi": "哪个",
+      "pinyin": "nǎge",
+      "arti": "yang mana (satu)",
+      "contoh": {
+        "hanzi": "你要哪个？",
+        "pinyin": "Nǐ yào nǎge?",
+        "arti": "Kamu mau yang mana?"
+      },
+      "audio": "kata/54ea-4e2a"
+    },
+    {
+      "hanzi": "哪些",
+      "pinyin": "nǎxiē",
+      "arti": "yang mana saja",
+      "contoh": {
+        "hanzi": "你认识哪些字？",
+        "pinyin": "Nǐ rènshi nǎxiē zì?",
+        "arti": "Huruf mana saja yang kamu kenal?"
+      },
+      "audio": "kata/54ea-4e9b"
+    },
+    {
+      "hanzi": "哪里",
+      "pinyin": "nǎlǐ",
+      "arti": "di mana",
+      "contoh": {
+        "hanzi": "你住在哪里？",
+        "pinyin": "Nǐ zhù zài nǎlǐ?",
+        "arti": "Kamu tinggal di mana?"
+      },
+      "audio": "kata/54ea-91cc"
+    },
+    {
+      "hanzi": "哪儿",
+      "pinyin": "nǎr",
+      "arti": "di mana (percakapan)",
+      "contoh": {
+        "hanzi": "你的车在哪儿？",
+        "pinyin": "Nǐ de chē zài nǎr?",
+        "arti": "Mobilmu di mana?"
+      }
+    }
+  ]
+}

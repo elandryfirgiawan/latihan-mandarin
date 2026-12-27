@@ -1,0 +1,245 @@
+{
+  "id": "belanja",
+  "judul": "Belanja dan uang",
+  "ringkasan": "Bertanya harga, membeli, dan menolak dengan sopan.",
+  "tataBahasa": [
+    {
+      "judul": "Terlalu dengan 太…了",
+      "pola": "太 + kata sifat + 了",
+      "isi": "Pola ini berarti “terlalu …” atau “… sekali”. Kalimat ini berguna saat menawar harga.",
+      "contoh": [
+        {
+          "hanzi": "太贵了！",
+          "pinyin": "Tài guì le!",
+          "arti": "Mahal sekali!"
+        },
+        {
+          "hanzi": "太好了！",
+          "pinyin": "Tài hǎo le!",
+          "arti": "Bagus sekali!"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "买",
+      "pinyin": "mǎi",
+      "arti": "membeli",
+      "contoh": {
+        "hanzi": "我去超市买水果。",
+        "pinyin": "Wǒ qù chāoshì mǎi shuǐguǒ.",
+        "arti": "Saya ke supermarket membeli buah."
+      },
+      "audio": "suku/mai3"
+    },
+    {
+      "hanzi": "卖",
+      "pinyin": "mài",
+      "arti": "menjual",
+      "contoh": {
+        "hanzi": "这个店卖衣服。",
+        "pinyin": "Zhège diàn mài yīfu.",
+        "arti": "Toko ini menjual pakaian."
+      },
+      "audio": "suku/mai4"
+    },
+    {
+      "hanzi": "钱",
+      "pinyin": "qián",
+      "arti": "uang",
+      "contoh": {
+        "hanzi": "我没有钱。",
+        "pinyin": "Wǒ méiyǒu qián.",
+        "arti": "Saya tidak punya uang."
+      },
+      "audio": "suku/qian2"
+    },
+    {
+      "hanzi": "元",
+      "pinyin": "yuán",
+      "arti": "yuan (tulisan)",
+      "contoh": {
+        "hanzi": "这本书二十元。",
+        "pinyin": "Zhè běn shū èrshí yuán.",
+        "arti": "Buku ini dua puluh yuan."
+      },
+      "audio": "suku/yuan2"
+    },
+    {
+      "hanzi": "块",
+      "pinyin": "kuài",
+      "arti": "yuan (percakapan); potong",
+      "contoh": {
+        "hanzi": "一个面包五块钱。",
+        "pinyin": "Yí gè miànbāo wǔ kuài qián.",
+        "arti": "Satu roti lima yuan."
+      },
+      "audio": "suku/kuai4"
+    },
+    {
+      "hanzi": "贵",
+      "pinyin": "guì",
+      "arti": "mahal",
+      "contoh": {
+        "hanzi": "太贵了！",
+        "pinyin": "Tài guì le!",
+        "arti": "Mahal sekali!"
+      },
+      "audio": "suku/gui4"
+    },
+    {
+      "hanzi": "便宜",
+      "pinyin": "piányi",
+      "arti": "murah",
+      "contoh": {
+        "hanzi": "这里的东西很便宜。",
+        "pinyin": "Zhèlǐ de dōngxi hěn piányi.",
+        "arti": "Barang-barang di sini murah."
+      },
+      "audio": "kata/4fbf-5b9c"
+    },
+    {
+      "hanzi": "店",
+      "pinyin": "diàn",
+      "arti": "toko",
+      "contoh": {
+        "hanzi": "那个店很大。",
+        "pinyin": "Nàge diàn hěn dà.",
+        "arti": "Toko itu besar."
+      },
+      "audio": "suku/dian4"
+    },
+    {
+      "hanzi": "商店",
+      "pinyin": "shāngdiàn",
+      "arti": "toko",
+      "contoh": {
+        "hanzi": "商店几点开？",
+        "pinyin": "Shāngdiàn jǐ diǎn kāi?",
+        "arti": "Toko buka pukul berapa?"
+      },
+      "audio": "kata/5546-5e97"
+    },
+    {
+      "hanzi": "超市",
+      "pinyin": "chāoshì",
+      "arti": "supermarket",
+      "contoh": {
+        "hanzi": "超市里人很多。",
+        "pinyin": "Chāoshì li rén hěn duō.",
+        "arti": "Di supermarket banyak orang."
+      }
+    },
+    {
+      "hanzi": "书店",
+      "pinyin": "shūdiàn",
+      "arti": "toko buku",
+      "contoh": {
+        "hanzi": "我在书店买书。",
+        "pinyin": "Wǒ zài shūdiàn mǎi shū.",
+        "arti": "Saya membeli buku di toko buku."
+      },
+      "audio": "kata/4e66-5e97"
+    },
+    {
+      "hanzi": "东西",
+      "pinyin": "dōngxi",
+      "arti": "barang; sesuatu",
+      "contoh": {
+        "hanzi": "你想买什么东西？",
+        "pinyin": "Nǐ xiǎng mǎi shénme dōngxi?",
+        "arti": "Kamu ingin membeli barang apa?"
+      },
+      "audio": "kata/4e1c-897f"
+    },
+    {
+      "hanzi": "衣服",
+      "pinyin": "yīfu",
+      "arti": "pakaian; baju",
+      "contoh": {
+        "hanzi": "这件衣服很漂亮。",
+        "pinyin": "Zhè jiàn yīfu hěn piàoliang.",
+        "arti": "Baju ini cantik."
+      },
+      "audio": "kata/8863-670d"
+    },
+    {
+      "hanzi": "穿",
+      "pinyin": "chuān",
+      "arti": "memakai (pakaian)",
+      "contoh": {
+        "hanzi": "她今天穿新衣服。",
+        "pinyin": "Tā jīntiān chuān xīn yīfu.",
+        "arti": "Hari ini dia memakai baju baru."
+      },
+      "audio": "suku/chuan1"
+    },
+    {
+      "hanzi": "件",
+      "pinyin": "jiàn",
+      "arti": "kata penggolong untuk baju dan urusan",
+      "contoh": {
+        "hanzi": "我买了两件衣服。",
+        "pinyin": "Wǒ mǎi le liǎng jiàn yīfu.",
+        "arti": "Saya membeli dua potong baju."
+      },
+      "audio": "suku/jian4"
+    },
+    {
+      "hanzi": "新",
+      "pinyin": "xīn",
+      "arti": "baru",
+      "contoh": {
+        "hanzi": "这是我的新手机。",
+        "pinyin": "Zhè shì wǒ de xīn shǒujī.",
+        "arti": "Ini ponsel baru saya."
+      },
+      "audio": "suku/xin1"
+    },
+    {
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "arti": "memberi; untuk",
+      "contoh": {
+        "hanzi": "妈妈给我五十块钱。",
+        "pinyin": "Māma gěi wǒ wǔshí kuài qián.",
+        "arti": "Ibu memberi saya lima puluh yuan."
+      },
+      "audio": "suku/gei3"
+    },
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "arti": "mau; perlu",
+      "contoh": {
+        "hanzi": "我要这个。",
+        "pinyin": "Wǒ yào zhège.",
+        "arti": "Saya mau yang ini."
+      },
+      "audio": "suku/yao4"
+    },
+    {
+      "hanzi": "不要",
+      "pinyin": "búyào",
+      "arti": "jangan; tidak mau",
+      "contoh": {
+        "hanzi": "不要说话！",
+        "pinyin": "Búyào shuōhuà!",
+        "arti": "Jangan berbicara!"
+      },
+      "audio": "kata/4e0d-8981"
+    },
+    {
+      "hanzi": "找",
+      "pinyin": "zhǎo",
+      "arti": "mencari; memberi kembalian",
+      "contoh": {
+        "hanzi": "你在找什么？",
+        "pinyin": "Nǐ zài zhǎo shénme?",
+        "arti": "Kamu sedang mencari apa?"
+      },
+      "audio": "suku/zhao3"
+    }
+  ]
+}

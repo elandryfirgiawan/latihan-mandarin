@@ -1,0 +1,263 @@
+{
+  "id": "angka",
+  "judul": "Angka dan menghitung",
+  "ringkasan": "Nol sampai ribuan, bertanya berapa, dan kata penggolong 个.",
+  "tataBahasa": [
+    {
+      "judul": "Angka, kata penggolong, benda",
+      "pola": "angka + kata penggolong + benda",
+      "isi": "Seperti “tiga buah apel” dan “dua ekor kucing”, benda dihitung dengan kata penggolong, dan dalam bahasa Mandarin kata ini wajib. Yang paling umum adalah 个. Jumlah dua memakai 两, bukan 二.",
+      "contoh": [
+        {
+          "hanzi": "三个苹果",
+          "pinyin": "sān gè píngguǒ",
+          "arti": "tiga buah apel"
+        },
+        {
+          "hanzi": "两只猫",
+          "pinyin": "liǎng zhī māo",
+          "arti": "dua ekor kucing"
+        }
+      ]
+    },
+    {
+      "judul": "Menyusun angka",
+      "pola": "二十三 = 2 × 10 + 3",
+      "isi": "Angka 11 sampai 99 cukup digabung dari 1 sampai 10. Sebelas adalah “sepuluh satu”, dua puluh adalah “dua sepuluh”.",
+      "contoh": [
+        {
+          "hanzi": "十一",
+          "pinyin": "shíyī",
+          "arti": "sebelas"
+        },
+        {
+          "hanzi": "二十三",
+          "pinyin": "èrshísān",
+          "arti": "dua puluh tiga"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "零",
+      "pinyin": "líng",
+      "arti": "nol",
+      "contoh": {
+        "hanzi": "现在是零点。",
+        "pinyin": "Xiànzài shì líng diǎn.",
+        "arti": "Sekarang pukul dua belas malam (pukul nol)."
+      },
+      "audio": "suku/ling2"
+    },
+    {
+      "hanzi": "一",
+      "pinyin": "yī",
+      "arti": "satu",
+      "contoh": {
+        "hanzi": "我有一个问题。",
+        "pinyin": "Wǒ yǒu yí gè wèntí.",
+        "arti": "Saya punya satu pertanyaan."
+      },
+      "audio": "suku/yi1"
+    },
+    {
+      "hanzi": "二",
+      "pinyin": "èr",
+      "arti": "dua (angka)",
+      "contoh": {
+        "hanzi": "今天是二月二号。",
+        "pinyin": "Jīntiān shì èr yuè èr hào.",
+        "arti": "Hari ini tanggal 2 Februari."
+      },
+      "audio": "suku/er4"
+    },
+    {
+      "hanzi": "三",
+      "pinyin": "sān",
+      "arti": "tiga",
+      "contoh": {
+        "hanzi": "我买三个苹果。",
+        "pinyin": "Wǒ mǎi sān gè píngguǒ.",
+        "arti": "Saya membeli tiga apel."
+      },
+      "audio": "suku/san1"
+    },
+    {
+      "hanzi": "四",
+      "pinyin": "sì",
+      "arti": "empat",
+      "contoh": {
+        "hanzi": "我们家有四个人。",
+        "pinyin": "Wǒmen jiā yǒu sì gè rén.",
+        "arti": "Keluarga kami ada empat orang."
+      },
+      "audio": "suku/si4"
+    },
+    {
+      "hanzi": "五",
+      "pinyin": "wǔ",
+      "arti": "lima",
+      "contoh": {
+        "hanzi": "这里有五本书。",
+        "pinyin": "Zhèlǐ yǒu wǔ běn shū.",
+        "arti": "Di sini ada lima buku."
+      },
+      "audio": "suku/wu3"
+    },
+    {
+      "hanzi": "六",
+      "pinyin": "liù",
+      "arti": "enam",
+      "contoh": {
+        "hanzi": "我六点起床。",
+        "pinyin": "Wǒ liù diǎn qǐchuáng.",
+        "arti": "Saya bangun pukul enam."
+      },
+      "audio": "suku/liu4"
+    },
+    {
+      "hanzi": "七",
+      "pinyin": "qī",
+      "arti": "tujuh",
+      "contoh": {
+        "hanzi": "一个星期有七天。",
+        "pinyin": "Yí gè xīngqī yǒu qī tiān.",
+        "arti": "Satu minggu ada tujuh hari."
+      },
+      "audio": "suku/qi1"
+    },
+    {
+      "hanzi": "八",
+      "pinyin": "bā",
+      "arti": "delapan",
+      "contoh": {
+        "hanzi": "我们八点上课。",
+        "pinyin": "Wǒmen bā diǎn shàngkè.",
+        "arti": "Kami mulai belajar pukul delapan."
+      },
+      "audio": "suku/ba1"
+    },
+    {
+      "hanzi": "九",
+      "pinyin": "jiǔ",
+      "arti": "sembilan",
+      "contoh": {
+        "hanzi": "我女儿九岁。",
+        "pinyin": "Wǒ nǚ'ér jiǔ suì.",
+        "arti": "Anak perempuan saya sembilan tahun."
+      },
+      "audio": "suku/jiu3"
+    },
+    {
+      "hanzi": "十",
+      "pinyin": "shí",
+      "arti": "sepuluh",
+      "contoh": {
+        "hanzi": "他买了十个包子。",
+        "pinyin": "Tā mǎi le shí gè bāozi.",
+        "arti": "Dia membeli sepuluh bakpao."
+      },
+      "audio": "suku/shi2"
+    },
+    {
+      "hanzi": "百",
+      "pinyin": "bǎi",
+      "arti": "ratus",
+      "contoh": {
+        "hanzi": "这件衣服三百块。",
+        "pinyin": "Zhè jiàn yīfu sān bǎi kuài.",
+        "arti": "Baju ini tiga ratus yuan."
+      },
+      "audio": "suku/bai3"
+    },
+    {
+      "hanzi": "千",
+      "pinyin": "qiān",
+      "arti": "ribu",
+      "contoh": {
+        "hanzi": "这个手机两千块。",
+        "pinyin": "Zhège shǒujī liǎng qiān kuài.",
+        "arti": "Ponsel ini dua ribu yuan."
+      },
+      "audio": "suku/qian1"
+    },
+    {
+      "hanzi": "两",
+      "pinyin": "liǎng",
+      "arti": "dua (untuk menghitung benda)",
+      "contoh": {
+        "hanzi": "我有两本书。",
+        "pinyin": "Wǒ yǒu liǎng běn shū.",
+        "arti": "Saya punya dua buku."
+      },
+      "audio": "suku/liang3"
+    },
+    {
+      "hanzi": "半",
+      "pinyin": "bàn",
+      "arti": "setengah",
+      "contoh": {
+        "hanzi": "现在八点半。",
+        "pinyin": "Xiànzài bā diǎn bàn.",
+        "arti": "Sekarang pukul setengah sembilan."
+      },
+      "audio": "suku/ban4"
+    },
+    {
+      "hanzi": "一半",
+      "pinyin": "yíbàn",
+      "arti": "separuh",
+      "contoh": {
+        "hanzi": "我吃了一半。",
+        "pinyin": "Wǒ chī le yíbàn.",
+        "arti": "Saya sudah makan separuhnya."
+      },
+      "audio": "kata/4e00-534a"
+    },
+    {
+      "hanzi": "第",
+      "pinyin": "dì",
+      "arti": "awalan urutan (ke-)",
+      "contoh": {
+        "hanzi": "今天是第一天。",
+        "pinyin": "Jīntiān shì dì yī tiān.",
+        "arti": "Hari ini hari pertama."
+      },
+      "audio": "suku/di4"
+    },
+    {
+      "hanzi": "几",
+      "pinyin": "jǐ",
+      "arti": "berapa (jumlah kecil)",
+      "contoh": {
+        "hanzi": "你家有几口人？",
+        "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+        "arti": "Keluargamu ada berapa orang?"
+      },
+      "audio": "suku/ji3"
+    },
+    {
+      "hanzi": "多少",
+      "pinyin": "duōshao",
+      "arti": "berapa (jumlah bebas)",
+      "contoh": {
+        "hanzi": "这个多少钱？",
+        "pinyin": "Zhège duōshao qián?",
+        "arti": "Ini berapa harganya?"
+      },
+      "audio": "kata/591a-5c11"
+    },
+    {
+      "hanzi": "个",
+      "pinyin": "gè",
+      "arti": "kata penggolong umum (buah, orang)",
+      "contoh": {
+        "hanzi": "我有三个朋友。",
+        "pinyin": "Wǒ yǒu sān gè péngyou.",
+        "arti": "Saya punya tiga teman."
+      },
+      "audio": "suku/ge4"
+    }
+  ]
+}

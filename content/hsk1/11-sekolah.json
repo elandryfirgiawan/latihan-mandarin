@@ -1,0 +1,255 @@
+{
+  "id": "sekolah",
+  "judul": "Sekolah dan belajar",
+  "ringkasan": "Jenjang sekolah, pelajaran, membaca, dan menulis.",
+  "tataBahasa": [
+    {
+      "judul": "Sedang melakukan sesuatu",
+      "pola": "subjek + 在 + kata kerja",
+      "isi": "在 sebelum kata kerja berarti sedang. 正在 menekankan bahwa kegiatan itu berlangsung tepat saat ini.",
+      "contoh": [
+        {
+          "hanzi": "我在学汉语。",
+          "pinyin": "Wǒ zài xué Hànyǔ.",
+          "arti": "Saya sedang belajar bahasa Mandarin."
+        },
+        {
+          "hanzi": "他正在吃饭。",
+          "pinyin": "Tā zhèngzài chī fàn.",
+          "arti": "Dia sedang makan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "学",
+      "pinyin": "xué",
+      "arti": "belajar",
+      "contoh": {
+        "hanzi": "我在学汉语。",
+        "pinyin": "Wǒ zài xué Hànyǔ.",
+        "arti": "Saya sedang belajar bahasa Mandarin."
+      },
+      "audio": "suku/xue2"
+    },
+    {
+      "hanzi": "学习",
+      "pinyin": "xuéxí",
+      "arti": "belajar",
+      "contoh": {
+        "hanzi": "他喜欢学习。",
+        "pinyin": "Tā xǐhuan xuéxí.",
+        "arti": "Dia suka belajar."
+      },
+      "audio": "kata/5b66-4e60"
+    },
+    {
+      "hanzi": "学生",
+      "pinyin": "xuéshēng",
+      "arti": "murid; pelajar",
+      "contoh": {
+        "hanzi": "这个学生很好。",
+        "pinyin": "Zhège xuéshēng hěn hǎo.",
+        "arti": "Murid ini baik."
+      },
+      "audio": "kata/5b66-751f"
+    },
+    {
+      "hanzi": "学校",
+      "pinyin": "xuéxiào",
+      "arti": "sekolah",
+      "contoh": {
+        "hanzi": "我们学校很大。",
+        "pinyin": "Wǒmen xuéxiào hěn dà.",
+        "arti": "Sekolah kami besar."
+      },
+      "audio": "kata/5b66-6821"
+    },
+    {
+      "hanzi": "小学",
+      "pinyin": "xiǎoxué",
+      "arti": "sekolah dasar",
+      "contoh": {
+        "hanzi": "那边有一个小学。",
+        "pinyin": "Nàbiān yǒu yí gè xiǎoxué.",
+        "arti": "Di sebelah sana ada sebuah SD."
+      },
+      "audio": "kata/5c0f-5b66"
+    },
+    {
+      "hanzi": "小学生",
+      "pinyin": "xiǎoxuéshēng",
+      "arti": "murid SD",
+      "contoh": {
+        "hanzi": "我弟弟是小学生。",
+        "pinyin": "Wǒ dìdi shì xiǎoxuéshēng.",
+        "arti": "Adik laki-laki saya murid SD."
+      },
+      "audio": "kata/5c0f-5b66-751f"
+    },
+    {
+      "hanzi": "中学",
+      "pinyin": "zhōngxué",
+      "arti": "sekolah menengah",
+      "contoh": {
+        "hanzi": "她在中学工作。",
+        "pinyin": "Tā zài zhōngxué gōngzuò.",
+        "arti": "Dia bekerja di sekolah menengah."
+      },
+      "audio": "kata/4e2d-5b66"
+    },
+    {
+      "hanzi": "中学生",
+      "pinyin": "zhōngxuéshēng",
+      "arti": "murid sekolah menengah",
+      "contoh": {
+        "hanzi": "他们都是中学生。",
+        "pinyin": "Tāmen dōu shì zhōngxuéshēng.",
+        "arti": "Mereka semua murid sekolah menengah."
+      }
+    },
+    {
+      "hanzi": "大学",
+      "pinyin": "dàxué",
+      "arti": "universitas",
+      "contoh": {
+        "hanzi": "我想上大学。",
+        "pinyin": "Wǒ xiǎng shàng dàxué.",
+        "arti": "Saya ingin masuk universitas."
+      },
+      "audio": "kata/5927-5b66"
+    },
+    {
+      "hanzi": "大学生",
+      "pinyin": "dàxuéshēng",
+      "arti": "mahasiswa",
+      "contoh": {
+        "hanzi": "姐姐是大学生。",
+        "pinyin": "Jiějie shì dàxuéshēng.",
+        "arti": "Kakak perempuan mahasiswi."
+      }
+    },
+    {
+      "hanzi": "上学",
+      "pinyin": "shàngxué",
+      "arti": "pergi ke sekolah; bersekolah",
+      "contoh": {
+        "hanzi": "孩子们七点上学。",
+        "pinyin": "Háizimen qī diǎn shàngxué.",
+        "arti": "Anak-anak berangkat sekolah pukul tujuh."
+      },
+      "audio": "kata/4e0a-5b66"
+    },
+    {
+      "hanzi": "上课",
+      "pinyin": "shàngkè",
+      "arti": "mengikuti pelajaran; mulai kelas",
+      "contoh": {
+        "hanzi": "现在上课！",
+        "pinyin": "Xiànzài shàngkè!",
+        "arti": "Sekarang pelajaran dimulai!"
+      },
+      "audio": "kata/4e0a-8bfe"
+    },
+    {
+      "hanzi": "下课",
+      "pinyin": "xiàkè",
+      "arti": "selesai pelajaran",
+      "contoh": {
+        "hanzi": "我们四点下课。",
+        "pinyin": "Wǒmen sì diǎn xiàkè.",
+        "arti": "Pelajaran kami selesai pukul empat."
+      },
+      "audio": "kata/4e0b-8bfe"
+    },
+    {
+      "hanzi": "课",
+      "pinyin": "kè",
+      "arti": "pelajaran; kelas",
+      "contoh": {
+        "hanzi": "今天有汉语课。",
+        "pinyin": "Jīntiān yǒu Hànyǔ kè.",
+        "arti": "Hari ini ada pelajaran bahasa Mandarin."
+      },
+      "audio": "suku/ke4"
+    },
+    {
+      "hanzi": "书",
+      "pinyin": "shū",
+      "arti": "buku",
+      "contoh": {
+        "hanzi": "这本书很好看。",
+        "pinyin": "Zhè běn shū hěn hǎokàn.",
+        "arti": "Buku ini bagus."
+      },
+      "audio": "suku/shu1"
+    },
+    {
+      "hanzi": "读",
+      "pinyin": "dú",
+      "arti": "membaca (dengan suara)",
+      "contoh": {
+        "hanzi": "请大家读一下。",
+        "pinyin": "Qǐng dàjiā dú yíxià.",
+        "arti": "Silakan semuanya membaca."
+      },
+      "audio": "suku/du2"
+    },
+    {
+      "hanzi": "读书",
+      "pinyin": "dúshū",
+      "arti": "membaca buku; bersekolah",
+      "contoh": {
+        "hanzi": "弟弟爱读书。",
+        "pinyin": "Dìdi ài dúshū.",
+        "arti": "Adik laki-laki gemar membaca."
+      },
+      "audio": "kata/8bfb-4e66"
+    },
+    {
+      "hanzi": "写",
+      "pinyin": "xiě",
+      "arti": "menulis",
+      "contoh": {
+        "hanzi": "我会写汉字。",
+        "pinyin": "Wǒ huì xiě Hànzì.",
+        "arti": "Saya bisa menulis Hanzi."
+      },
+      "audio": "suku/xie3"
+    },
+    {
+      "hanzi": "字",
+      "pinyin": "zì",
+      "arti": "huruf; aksara",
+      "contoh": {
+        "hanzi": "这个字怎么读？",
+        "pinyin": "Zhège zì zěnme dú?",
+        "arti": "Huruf ini bagaimana membacanya?"
+      },
+      "audio": "suku/zi4"
+    },
+    {
+      "hanzi": "问",
+      "pinyin": "wèn",
+      "arti": "bertanya",
+      "contoh": {
+        "hanzi": "学生问老师。",
+        "pinyin": "Xuéshēng wèn lǎoshī.",
+        "arti": "Murid bertanya kepada guru."
+      },
+      "audio": "suku/wen4"
+    },
+    {
+      "hanzi": "问题",
+      "pinyin": "wèntí",
+      "arti": "pertanyaan; masalah",
+      "contoh": {
+        "hanzi": "我有一个问题。",
+        "pinyin": "Wǒ yǒu yí gè wèntí.",
+        "arti": "Saya punya satu pertanyaan."
+      },
+      "audio": "kata/95ee-9898"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "id": "partikel",
+  "judul": "Kata kecil yang penting",
+  "ringkasan": "Partikel tanya, ajakan, dan kata jumlah yang tidak pasti.",
+  "tataBahasa": [
+    {
+      "judul": "Kalimat tanya dengan 吗 dan 呢",
+      "pola": "kalimat + 吗？ · subjek + 呢？",
+      "isi": "Tambahkan 吗 di akhir kalimat biasa untuk membuat pertanyaan ya atau tidak. 呢 dipakai untuk bertanya balik. Jangan memakai 吗 jika sudah ada kata tanya seperti 什么 atau 谁.",
+      "contoh": [
+        {
+          "hanzi": "你是学生吗？",
+          "pinyin": "Nǐ shì xuéshēng ma?",
+          "arti": "Apakah kamu pelajar?"
+        },
+        {
+          "hanzi": "我很好，你呢？",
+          "pinyin": "Wǒ hěn hǎo, nǐ ne?",
+          "arti": "Saya baik, kamu bagaimana?"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "arti": "partikel tanya ya atau tidak",
+      "contoh": {
+        "hanzi": "你好吗？",
+        "pinyin": "Nǐ hǎo ma?",
+        "arti": "Apa kabar?"
+      }
+    },
+    {
+      "hanzi": "呢",
+      "pinyin": "ne",
+      "arti": "partikel tanya balik; bagaimana dengan",
+      "contoh": {
+        "hanzi": "我很好，你呢？",
+        "pinyin": "Wǒ hěn hǎo, nǐ ne?",
+        "arti": "Saya baik, kamu bagaimana?"
+      }
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "arti": "partikel ajakan atau dugaan",
+      "contoh": {
+        "hanzi": "我们回家吧。",
+        "pinyin": "Wǒmen huí jiā ba.",
+        "arti": "Ayo kita pulang."
+      }
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "hái",
+      "arti": "masih; juga",
+      "contoh": {
+        "hanzi": "他还在睡觉。",
+        "pinyin": "Tā hái zài shuìjiào.",
+        "arti": "Dia masih tidur."
+      },
+      "audio": "suku/hai2"
+    },
+    {
+      "hanzi": "对",
+      "pinyin": "duì",
+      "arti": "benar; terhadap",
+      "contoh": {
+        "hanzi": "对，我是学生。",
+        "pinyin": "Duì, wǒ shì xuéshēng.",
+        "arti": "Benar, saya pelajar."
+      },
+      "audio": "suku/dui4"
+    },
+    {
+      "hanzi": "些",
+      "pinyin": "xiē",
+      "arti": "beberapa (menandai jamak)",
+      "contoh": {
+        "hanzi": "我想买些水果。",
+        "pinyin": "Wǒ xiǎng mǎi xiē shuǐguǒ.",
+        "arti": "Saya ingin membeli beberapa buah."
+      },
+      "audio": "suku/xie1"
+    },
+    {
+      "hanzi": "一些",
+      "pinyin": "yìxiē",
+      "arti": "beberapa; sejumlah",
+      "contoh": {
+        "hanzi": "我有一些问题。",
+        "pinyin": "Wǒ yǒu yìxiē wèntí.",
+        "arti": "Saya punya beberapa pertanyaan."
+      },
+      "audio": "kata/4e00-4e9b"
+    },
+    {
+      "hanzi": "有些",
+      "pinyin": "yǒuxiē",
+      "arti": "sebagian; beberapa",
+      "contoh": {
+        "hanzi": "有些字我不认识。",
+        "pinyin": "Yǒuxiē zì wǒ bú rènshi.",
+        "arti": "Sebagian huruf tidak saya kenal."
+      },
+      "audio": "kata/6709-4e9b"
+    },
+    {
+      "hanzi": "有的",
+      "pinyin": "yǒude",
+      "arti": "ada yang; sebagian",
+      "contoh": {
+        "hanzi": "有的人喜欢喝茶。",
+        "pinyin": "Yǒude rén xǐhuan hē chá.",
+        "arti": "Ada orang yang suka minum teh."
+      },
+      "audio": "kata/6709-7684"
+    },
+    {
+      "hanzi": "一点儿",
+      "pinyin": "yìdiǎnr",
+      "arti": "sedikit",
+      "contoh": {
+        "hanzi": "我会说一点儿汉语。",
+        "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
+        "arti": "Saya bisa sedikit berbahasa Mandarin."
+      },
+      "audio": "kata/4e00-70b9-513f"
+    },
+    {
+      "hanzi": "有点儿",
+      "pinyin": "yǒudiǎnr",
+      "arti": "agak (kurang menyenangkan)",
+      "contoh": {
+        "hanzi": "这个有点儿贵。",
+        "pinyin": "Zhège yǒudiǎnr guì.",
+        "arti": "Ini agak mahal."
+      },
+      "audio": "kata/6709-70b9-513f"
+    },
+    {
+      "hanzi": "一下",
+      "pinyin": "yíxià",
+      "arti": "sebentar; sekali",
+      "contoh": {
+        "hanzi": "请看一下。",
+        "pinyin": "Qǐng kàn yíxià.",
+        "arti": "Tolong lihat sebentar."
+      },
+      "audio": "kata/4e00-4e0b"
+    }
+  ]
+}

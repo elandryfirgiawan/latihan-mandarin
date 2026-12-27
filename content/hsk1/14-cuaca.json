@@ -1,0 +1,222 @@
+{
+  "id": "cuaca",
+  "judul": "Cuaca dan kesehatan",
+  "ringkasan": "Panas, dingin, hujan, sakit, dan kata penguat.",
+  "tataBahasa": [
+    {
+      "judul": "Kata sifat memakai 很, bukan 是",
+      "pola": "subjek + 很 + kata sifat",
+      "isi": "Sebelum kata sifat jangan memakai 是. Gunakan 很, yang di sini sering tidak benar-benar berarti “sangat”. Untuk menyangkal, ganti 很 dengan 不.",
+      "contoh": [
+        {
+          "hanzi": "今天很冷。",
+          "pinyin": "Jīntiān hěn lěng.",
+          "arti": "Hari ini dingin."
+        },
+        {
+          "hanzi": "今天不冷。",
+          "pinyin": "Jīntiān bù lěng.",
+          "arti": "Hari ini tidak dingin."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "天气",
+      "pinyin": "tiānqì",
+      "arti": "cuaca",
+      "contoh": {
+        "hanzi": "今天天气很好。",
+        "pinyin": "Jīntiān tiānqì hěn hǎo.",
+        "arti": "Cuaca hari ini bagus."
+      },
+      "audio": "kata/5929-6c14"
+    },
+    {
+      "hanzi": "冷",
+      "pinyin": "lěng",
+      "arti": "dingin",
+      "contoh": {
+        "hanzi": "今天非常冷。",
+        "pinyin": "Jīntiān fēicháng lěng.",
+        "arti": "Hari ini sangat dingin."
+      },
+      "audio": "suku/leng3"
+    },
+    {
+      "hanzi": "热",
+      "pinyin": "rè",
+      "arti": "panas",
+      "contoh": {
+        "hanzi": "昨天太热了。",
+        "pinyin": "Zuótiān tài rè le.",
+        "arti": "Kemarin panas sekali."
+      },
+      "audio": "suku/re4"
+    },
+    {
+      "hanzi": "雨",
+      "pinyin": "yǔ",
+      "arti": "hujan",
+      "contoh": {
+        "hanzi": "昨天的雨很大。",
+        "pinyin": "Zuótiān de yǔ hěn dà.",
+        "arti": "Hujan kemarin deras."
+      },
+      "audio": "suku/yu3"
+    },
+    {
+      "hanzi": "下雨",
+      "pinyin": "xià yǔ",
+      "arti": "turun hujan",
+      "contoh": {
+        "hanzi": "外边在下雨。",
+        "pinyin": "Wàibian zài xià yǔ.",
+        "arti": "Di luar sedang hujan."
+      }
+    },
+    {
+      "hanzi": "雪",
+      "pinyin": "xuě",
+      "arti": "salju",
+      "contoh": {
+        "hanzi": "我喜欢雪。",
+        "pinyin": "Wǒ xǐhuan xuě.",
+        "arti": "Saya suka salju."
+      },
+      "audio": "suku/xue3"
+    },
+    {
+      "hanzi": "病",
+      "pinyin": "bìng",
+      "arti": "sakit; penyakit",
+      "contoh": {
+        "hanzi": "他病了。",
+        "pinyin": "Tā bìng le.",
+        "arti": "Dia sakit."
+      },
+      "audio": "suku/bing4"
+    },
+    {
+      "hanzi": "生病",
+      "pinyin": "shēngbìng",
+      "arti": "jatuh sakit",
+      "contoh": {
+        "hanzi": "妹妹生病了。",
+        "pinyin": "Mèimei shēngbìng le.",
+        "arti": "Adik perempuan jatuh sakit."
+      },
+      "audio": "kata/751f-75c5"
+    },
+    {
+      "hanzi": "看病",
+      "pinyin": "kànbìng",
+      "arti": "berobat; memeriksa pasien",
+      "contoh": {
+        "hanzi": "我去医院看病。",
+        "pinyin": "Wǒ qù yīyuàn kànbìng.",
+        "arti": "Saya berobat ke rumah sakit."
+      },
+      "audio": "kata/770b-75c5"
+    },
+    {
+      "hanzi": "医院",
+      "pinyin": "yīyuàn",
+      "arti": "rumah sakit",
+      "contoh": {
+        "hanzi": "她在医院工作。",
+        "pinyin": "Tā zài yīyuàn gōngzuò.",
+        "arti": "Dia bekerja di rumah sakit."
+      },
+      "audio": "kata/533b-9662"
+    },
+    {
+      "hanzi": "很",
+      "pinyin": "hěn",
+      "arti": "sangat (sering hanya penghubung)",
+      "contoh": {
+        "hanzi": "我很好。",
+        "pinyin": "Wǒ hěn hǎo.",
+        "arti": "Saya baik."
+      },
+      "audio": "suku/hen3"
+    },
+    {
+      "hanzi": "太",
+      "pinyin": "tài",
+      "arti": "terlalu; sekali",
+      "contoh": {
+        "hanzi": "太好了！",
+        "pinyin": "Tài hǎo le!",
+        "arti": "Bagus sekali!"
+      },
+      "audio": "suku/tai4"
+    },
+    {
+      "hanzi": "非常",
+      "pinyin": "fēicháng",
+      "arti": "sangat; amat",
+      "contoh": {
+        "hanzi": "老师非常忙。",
+        "pinyin": "Lǎoshī fēicháng máng.",
+        "arti": "Guru sangat sibuk."
+      },
+      "audio": "kata/975e-5e38"
+    },
+    {
+      "hanzi": "真",
+      "pinyin": "zhēn",
+      "arti": "sungguh; benar-benar",
+      "contoh": {
+        "hanzi": "你真漂亮！",
+        "pinyin": "Nǐ zhēn piàoliang!",
+        "arti": "Kamu sungguh cantik!"
+      },
+      "audio": "suku/zhen1"
+    },
+    {
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "arti": "baik; bagus",
+      "contoh": {
+        "hanzi": "他是一个好人。",
+        "pinyin": "Tā shì yí gè hǎo rén.",
+        "arti": "Dia orang baik."
+      },
+      "audio": "suku/hao3"
+    },
+    {
+      "hanzi": "不",
+      "pinyin": "bù",
+      "arti": "tidak; bukan",
+      "contoh": {
+        "hanzi": "我不是老师。",
+        "pinyin": "Wǒ bú shì lǎoshī.",
+        "arti": "Saya bukan guru."
+      },
+      "audio": "suku/bu4"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "arti": "penanda selesai atau perubahan",
+      "contoh": {
+        "hanzi": "他去学校了。",
+        "pinyin": "Tā qù xuéxiào le.",
+        "arti": "Dia sudah pergi ke sekolah."
+      }
+    },
+    {
+      "hanzi": "怎么样",
+      "pinyin": "zěnmeyàng",
+      "arti": "bagaimana (keadaannya)",
+      "contoh": {
+        "hanzi": "明天天气怎么样？",
+        "pinyin": "Míngtiān tiānqì zěnmeyàng?",
+        "arti": "Bagaimana cuaca besok?"
+      },
+      "audio": "kata/600e-4e48-6837"
+    }
+  ]
+}
