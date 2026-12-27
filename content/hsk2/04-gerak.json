@@ -1,0 +1,230 @@
+{
+  "id": "gerak",
+  "judul": "Arah gerakan",
+  "ringkasan": "Masuk, keluar, naik, turun, mendekat, dan menjauh.",
+  "tataBahasa": [
+    {
+      "judul": "Arah gerakan dengan 来 dan 去",
+      "pola": "kata gerak + 来 / 去",
+      "isi": "来 berarti gerakan menuju pembicara, 去 berarti menjauhi pembicara. Jadi 进来 diucapkan orang yang sudah di dalam, dan 进去 diucapkan orang yang masih di luar.",
+      "contoh": [
+        {
+          "hanzi": "请进来。",
+          "pinyin": "Qǐng jìnlái.",
+          "arti": "Silakan masuk (pembicara di dalam)."
+        },
+        {
+          "hanzi": "他进去了。",
+          "pinyin": "Tā jìnqù le.",
+          "arti": "Dia sudah masuk (pembicara di luar)."
+        }
+      ]
+    },
+    {
+      "judul": "Pernah dengan 过",
+      "pola": "kata kerja + 过",
+      "isi": "过 (guo, nada netral) sesudah kata kerja berarti pernah. Bentuk negatifnya memakai 没, bukan 不.",
+      "contoh": [
+        {
+          "hanzi": "我去过中国。",
+          "pinyin": "Wǒ qù guo Zhōngguó.",
+          "arti": "Saya pernah ke Tiongkok."
+        },
+        {
+          "hanzi": "我没吃过饺子。",
+          "pinyin": "Wǒ méi chī guo jiǎozi.",
+          "arti": "Saya belum pernah makan pangsit."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "出",
+      "pinyin": "chū",
+      "arti": "keluar",
+      "contoh": {
+        "hanzi": "他从家里出了门。",
+        "pinyin": "Tā cóng jiā li chū le mén.",
+        "arti": "Dia keluar dari rumah."
+      },
+      "audio": "suku/chu1"
+    },
+    {
+      "hanzi": "进",
+      "pinyin": "jìn",
+      "arti": "masuk",
+      "contoh": {
+        "hanzi": "请进！",
+        "pinyin": "Qǐng jìn!",
+        "arti": "Silakan masuk!"
+      },
+      "audio": "suku/jin4"
+    },
+    {
+      "hanzi": "过",
+      "pinyin": "guò",
+      "arti": "lewat; merayakan; (dibaca guo) pernah",
+      "contoh": {
+        "hanzi": "我没去过中国。",
+        "pinyin": "Wǒ méi qù guo Zhōngguó.",
+        "arti": "Saya belum pernah ke Tiongkok."
+      },
+      "audio": "suku/guo4"
+    },
+    {
+      "hanzi": "出门",
+      "pinyin": "chūmén",
+      "arti": "keluar rumah",
+      "contoh": {
+        "hanzi": "我八点出门。",
+        "pinyin": "Wǒ bā diǎn chūmén.",
+        "arti": "Saya keluar rumah pukul delapan."
+      },
+      "audio": "kata/51fa-95e8"
+    },
+    {
+      "hanzi": "回来",
+      "pinyin": "huílái",
+      "arti": "kembali ke sini",
+      "contoh": {
+        "hanzi": "妈妈回来了。",
+        "pinyin": "Māma huílái le.",
+        "arti": "Ibu sudah pulang."
+      },
+      "audio": "kata/56de-6765"
+    },
+    {
+      "hanzi": "回去",
+      "pinyin": "huíqù",
+      "arti": "kembali ke sana",
+      "contoh": {
+        "hanzi": "太晚了，我要回去了。",
+        "pinyin": "Tài wǎn le, wǒ yào huíqù le.",
+        "arti": "Sudah larut, saya mau pulang."
+      },
+      "audio": "kata/56de-53bb"
+    },
+    {
+      "hanzi": "出来",
+      "pinyin": "chūlái",
+      "arti": "keluar ke sini",
+      "contoh": {
+        "hanzi": "他从房间出来了。",
+        "pinyin": "Tā cóng fángjiān chūlái le.",
+        "arti": "Dia keluar dari kamar."
+      },
+      "audio": "kata/51fa-6765"
+    },
+    {
+      "hanzi": "出去",
+      "pinyin": "chūqù",
+      "arti": "keluar ke sana",
+      "contoh": {
+        "hanzi": "他们出去玩了。",
+        "pinyin": "Tāmen chūqù wán le.",
+        "arti": "Mereka pergi keluar bermain."
+      },
+      "audio": "kata/51fa-53bb"
+    },
+    {
+      "hanzi": "进来",
+      "pinyin": "jìnlái",
+      "arti": "masuk ke sini",
+      "contoh": {
+        "hanzi": "老师进来了。",
+        "pinyin": "Lǎoshī jìnlái le.",
+        "arti": "Guru sudah masuk."
+      },
+      "audio": "kata/8fdb-6765"
+    },
+    {
+      "hanzi": "进去",
+      "pinyin": "jìnqù",
+      "arti": "masuk ke sana",
+      "contoh": {
+        "hanzi": "我们可以进去吗？",
+        "pinyin": "Wǒmen kěyǐ jìnqù ma?",
+        "arti": "Bolehkah kami masuk?"
+      },
+      "audio": "kata/8fdb-53bb"
+    },
+    {
+      "hanzi": "过来",
+      "pinyin": "guòlái",
+      "arti": "datang ke sini",
+      "contoh": {
+        "hanzi": "你过来看一下。",
+        "pinyin": "Nǐ guòlái kàn yíxià.",
+        "arti": "Coba ke sini dan lihat."
+      },
+      "audio": "kata/8fc7-6765"
+    },
+    {
+      "hanzi": "过去",
+      "pinyin": "guòqù",
+      "arti": "pergi ke sana",
+      "contoh": {
+        "hanzi": "我现在就过去。",
+        "pinyin": "Wǒ xiànzài jiù guòqù.",
+        "arti": "Saya ke sana sekarang juga."
+      },
+      "audio": "kata/8fc7-53bb"
+    },
+    {
+      "hanzi": "上来",
+      "pinyin": "shànglái",
+      "arti": "naik ke sini",
+      "contoh": {
+        "hanzi": "你快上来吧！",
+        "pinyin": "Nǐ kuài shànglái ba!",
+        "arti": "Cepat naik ke sini!"
+      },
+      "audio": "kata/4e0a-6765"
+    },
+    {
+      "hanzi": "上去",
+      "pinyin": "shàngqù",
+      "arti": "naik ke sana",
+      "contoh": {
+        "hanzi": "我们走路上去。",
+        "pinyin": "Wǒmen zǒulù shàngqù.",
+        "arti": "Kita naik dengan berjalan kaki."
+      },
+      "audio": "kata/4e0a-53bb"
+    },
+    {
+      "hanzi": "下来",
+      "pinyin": "xiàlái",
+      "arti": "turun ke sini",
+      "contoh": {
+        "hanzi": "小猫不想下来。",
+        "pinyin": "Xiǎo māo bù xiǎng xiàlái.",
+        "arti": "Anak kucing itu tidak mau turun."
+      },
+      "audio": "kata/4e0b-6765"
+    },
+    {
+      "hanzi": "下去",
+      "pinyin": "xiàqù",
+      "arti": "turun ke sana",
+      "contoh": {
+        "hanzi": "他从楼上走下去了。",
+        "pinyin": "Tā cóng lóu shàng zǒu xiàqù le.",
+        "arti": "Dia berjalan turun dari lantai atas."
+      },
+      "audio": "kata/4e0b-53bb"
+    },
+    {
+      "hanzi": "起来",
+      "pinyin": "qǐlái",
+      "arti": "bangun; bangkit",
+      "contoh": {
+        "hanzi": "你快起来，八点了！",
+        "pinyin": "Nǐ kuài qǐlái, bā diǎn le!",
+        "arti": "Cepat bangun, sudah pukul delapan!"
+      },
+      "audio": "kata/8d77-6765"
+    }
+  ]
+}

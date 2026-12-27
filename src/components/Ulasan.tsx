@@ -24,7 +24,7 @@ export function Ulasan({ kata }: { kata: Kata[] }) {
       {tempo.length ? <SesiKartu kata={tempo} /> : (
         <div className="panel tengah">
           <h2>{dipelajari ? 'Tidak ada kartu untuk diulang sekarang' : 'Belum ada kata untuk diulang'}</h2>
-          <p>{dipelajari ? 'Kembali lagi besok, atau pelajari kata baru.' : 'Buka satu pelajaran HSK 1 dan coba tab Kartu. Kata yang Anda pelajari akan muncul di sini.'}</p>
+          <p>{dipelajari ? 'Kembali lagi besok, atau pelajari kata baru.' : 'Buka satu pelajaran dan coba tab Kartu. Kata yang Anda pelajari akan muncul di sini.'}</p>
           <div className="aksi"><Link className="tombol utama" href="/hsk1">Buka HSK 1</Link></div>
         </div>
       )}
