@@ -1,0 +1,274 @@
+{
+  "id": "ungkapan",
+  "judul": "Mengungkapkan dengan bahasa",
+  "ringkasan": "Pelafalan, kosakata, nada bicara, dan menyampaikan.",
+  "tataBahasa": [
+    {
+      "judul": "Ungkapan empat aksara",
+      "pola": "ungkapan empat aksara",
+      "isi": "Banyak ungkapan Mandarin terdiri dari empat aksara dan dipakai utuh, sering sebagai predikat atau keterangan dengan 地.",
+      "contoh": [
+        {
+          "hanzi": "他一心一意地学习。",
+          "pinyin": "Tā yìxīn-yíyì de xuéxí.",
+          "arti": "Dia belajar dengan sepenuh hati."
+        },
+        {
+          "hanzi": "商店里有各种各样的衣服。",
+          "pinyin": "Shāngdiàn li yǒu gèzhǒng-gèyàng de yīfu.",
+          "arti": "Di toko ada berbagai macam baju."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "拼音",
+      "pinyin": "pīnyīn",
+      "arti": "pinyin",
+      "contoh": {
+        "hanzi": "请写出这个字的拼音。",
+        "pinyin": "Qǐng xiě chū zhège zì de pīnyīn.",
+        "arti": "Tuliskan pinyin huruf ini."
+      }
+    },
+    {
+      "hanzi": "字母",
+      "pinyin": "zìmǔ",
+      "arti": "huruf alfabet",
+      "contoh": {
+        "hanzi": "这个字母怎么读？",
+        "pinyin": "Zhège zìmǔ zěnme dú?",
+        "arti": "Bagaimana membaca huruf ini?"
+      },
+      "audio": "kata/5b57-6bcd"
+    },
+    {
+      "hanzi": "词汇",
+      "pinyin": "cíhuì",
+      "arti": "perbendaharaan kata",
+      "contoh": {
+        "hanzi": "他的词汇量很大。",
+        "pinyin": "Tā de cíhuì liàng hěn dà.",
+        "arti": "Perbendaharaan katanya banyak."
+      },
+      "audio": "kata/8bcd-6c47"
+    },
+    {
+      "hanzi": "发音",
+      "pinyin": "fāyīn",
+      "arti": "pelafalan",
+      "contoh": {
+        "hanzi": "你的发音很标准。",
+        "pinyin": "Nǐ de fāyīn hěn biāozhǔn.",
+        "arti": "Pelafalanmu baku."
+      }
+    },
+    {
+      "hanzi": "读音",
+      "pinyin": "dúyīn",
+      "arti": "bunyi baca (huruf)",
+      "contoh": {
+        "hanzi": "这个字有两个读音。",
+        "pinyin": "Zhège zì yǒu liǎng gè dúyīn.",
+        "arti": "Huruf ini punya dua bunyi."
+      }
+    },
+    {
+      "hanzi": "语气",
+      "pinyin": "yǔqì",
+      "arti": "nada bicara",
+      "contoh": {
+        "hanzi": "他说话的语气很客气。",
+        "pinyin": "Tā shuōhuà de yǔqì hěn kèqi.",
+        "arti": "Nada bicaranya sopan."
+      },
+      "audio": "kata/8bed-6c14"
+    },
+    {
+      "hanzi": "用法",
+      "pinyin": "yòngfǎ",
+      "arti": "cara pemakaian",
+      "contoh": {
+        "hanzi": "我不懂这个词的用法。",
+        "pinyin": "Wǒ bù dǒng zhège cí de yòngfǎ.",
+        "arti": "Saya tidak mengerti cara memakai kata ini."
+      },
+      "audio": "kata/7528-6cd5"
+    },
+    {
+      "hanzi": "表达",
+      "pinyin": "biǎodá",
+      "arti": "mengungkapkan",
+      "contoh": {
+        "hanzi": "我想表达我的感谢。",
+        "pinyin": "Wǒ xiǎng biǎodá wǒ de gǎnxiè.",
+        "arti": "Saya ingin mengungkapkan rasa terima kasih."
+      },
+      "audio": "kata/8868-8fbe"
+    },
+    {
+      "hanzi": "描述",
+      "pinyin": "miáoshù",
+      "arti": "menggambarkan (dengan kata)",
+      "contoh": {
+        "hanzi": "请描述一下你的家乡。",
+        "pinyin": "Qǐng miáoshù yíxià nǐ de jiāxiāng.",
+        "arti": "Gambarkan kampung halamanmu."
+      },
+      "audio": "kata/63cf-8ff0"
+    },
+    {
+      "hanzi": "形容",
+      "pinyin": "xíngróng",
+      "arti": "melukiskan; memerikan",
+      "contoh": {
+        "hanzi": "我很难形容那种感觉。",
+        "pinyin": "Wǒ hěn nán xíngróng nà zhǒng gǎnjué.",
+        "arti": "Sulit bagi saya melukiskan perasaan itu."
+      },
+      "audio": "kata/5f62-5bb9"
+    },
+    {
+      "hanzi": "讲述",
+      "pinyin": "jiǎngshù",
+      "arti": "mengisahkan",
+      "contoh": {
+        "hanzi": "他讲述了自己的经历。",
+        "pinyin": "Tā jiǎngshù le zìjǐ de jīnglì.",
+        "arti": "Dia mengisahkan pengalamannya."
+      },
+      "audio": "kata/8bb2-8ff0"
+    },
+    {
+      "hanzi": "概括",
+      "pinyin": "gàikuò",
+      "arti": "meringkas",
+      "contoh": {
+        "hanzi": "请用一句话概括这段话。",
+        "pinyin": "Qǐng yòng yí jù huà gàikuò zhè duàn huà.",
+        "arti": "Ringkaslah paragraf ini dalam satu kalimat."
+      },
+      "audio": "kata/6982-62ec"
+    },
+    {
+      "hanzi": "比喻",
+      "pinyin": "bǐyù",
+      "arti": "perumpamaan",
+      "contoh": {
+        "hanzi": "他用了一个有趣的比喻。",
+        "pinyin": "Tā yòng le yí gè yǒuqù de bǐyù.",
+        "arti": "Dia memakai perumpamaan yang menarik."
+      },
+      "audio": "kata/6bd4-55bb"
+    },
+    {
+      "hanzi": "演讲",
+      "pinyin": "yǎnjiǎng",
+      "arti": "pidato; berpidato",
+      "contoh": {
+        "hanzi": "她的演讲很感人。",
+        "pinyin": "Tā de yǎnjiǎng hěn gǎnrén.",
+        "arti": "Pidatonya mengharukan."
+      },
+      "audio": "kata/6f14-8bb2"
+    },
+    {
+      "hanzi": "谈话",
+      "pinyin": "tánhuà",
+      "arti": "percakapan; berbincang",
+      "contoh": {
+        "hanzi": "他们的谈话很愉快。",
+        "pinyin": "Tāmen de tánhuà hěn yúkuài.",
+        "arti": "Percakapan mereka menyenangkan."
+      },
+      "audio": "kata/8c08-8bdd"
+    },
+    {
+      "hanzi": "写作",
+      "pinyin": "xiězuò",
+      "arti": "menulis (karangan)",
+      "contoh": {
+        "hanzi": "他从小喜欢写作。",
+        "pinyin": "Tā cóng xiǎo xǐhuan xiězuò.",
+        "arti": "Sejak kecil dia suka menulis."
+      },
+      "audio": "kata/5199-4f5c"
+    },
+    {
+      "hanzi": "称",
+      "pinyin": "chēng",
+      "arti": "menyebut; menimbang",
+      "contoh": {
+        "hanzi": "大家都称他为老师。",
+        "pinyin": "Dàjiā dōu chēng tā wéi lǎoshī.",
+        "arti": "Semua orang menyebutnya guru."
+      },
+      "audio": "suku/cheng1"
+    },
+    {
+      "hanzi": "称为",
+      "pinyin": "chēngwéi",
+      "arti": "disebut sebagai",
+      "contoh": {
+        "hanzi": "北京也被称为古城。",
+        "pinyin": "Běijīng yě bèi chēngwéi gǔchéng.",
+        "arti": "Beijing juga disebut kota kuno."
+      }
+    },
+    {
+      "hanzi": "念",
+      "pinyin": "niàn",
+      "arti": "membaca nyaring",
+      "contoh": {
+        "hanzi": "请把课文念一遍。",
+        "pinyin": "Qǐng bǎ kèwén niàn yí biàn.",
+        "arti": "Bacalah teksnya dengan nyaring."
+      },
+      "audio": "suku/nian4"
+    },
+    {
+      "hanzi": "沉默",
+      "pinyin": "chénmò",
+      "arti": "diam; membisu",
+      "contoh": {
+        "hanzi": "他沉默了很久。",
+        "pinyin": "Tā chénmò le hěn jiǔ.",
+        "arti": "Dia lama terdiam."
+      },
+      "audio": "kata/6c89-9ed8"
+    },
+    {
+      "hanzi": "提起",
+      "pinyin": "tíqǐ",
+      "arti": "menyinggung; mengungkit",
+      "contoh": {
+        "hanzi": "别再提起这件事了。",
+        "pinyin": "Bié zài tíqǐ zhè jiàn shì le.",
+        "arti": "Jangan ungkit hal ini lagi."
+      }
+    },
+    {
+      "hanzi": "强调",
+      "pinyin": "qiángdiào",
+      "arti": "menekankan",
+      "contoh": {
+        "hanzi": "老师强调了安全的重要性。",
+        "pinyin": "Lǎoshī qiángdiào le ānquán de zhòngyào xìng.",
+        "arti": "Guru menekankan pentingnya keselamatan."
+      },
+      "audio": "kata/5f3a-8c03"
+    },
+    {
+      "hanzi": "某",
+      "pinyin": "mǒu",
+      "arti": "suatu; seseorang",
+      "contoh": {
+        "hanzi": "某天他突然来了。",
+        "pinyin": "Mǒu tiān tā tūrán lái le.",
+        "arti": "Suatu hari dia tiba-tiba datang."
+      },
+      "audio": "suku/mou3"
+    }
+  ]
+}

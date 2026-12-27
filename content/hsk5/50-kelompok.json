@@ -1,0 +1,287 @@
+{
+  "id": "kelompok",
+  "judul": "Kelompok dan khalayak",
+  "ringkasan": "Kerumunan, kolektif, berpartisipasi, dan masing-masing.",
+  "tataBahasa": [
+    {
+      "judul": "Kelompok kerja dengan 组",
+      "pola": "组 (benda atau penggolong)",
+      "isi": "组 berarti “kelompok kecil” dan dipakai pula untuk menghitung kelompok atau pasangan benda.",
+      "contoh": [
+        {
+          "hanzi": "我们分成三组。",
+          "pinyin": "Wǒmen fēn chéng sān zǔ.",
+          "arti": "Kita dibagi menjadi tiga kelompok."
+        },
+        {
+          "hanzi": "第一组先说。",
+          "pinyin": "Dì yī zǔ xiān shuō.",
+          "arti": "Kelompok pertama bicara dahulu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "群",
+      "pinyin": "qún",
+      "arti": "kawanan; kelompok",
+      "contoh": {
+        "hanzi": "前面有一群学生。",
+        "pinyin": "Qiánmiàn yǒu yì qún xuésheng.",
+        "arti": "Di depan ada sekelompok siswa."
+      },
+      "audio": "suku/qun2"
+    },
+    {
+      "hanzi": "群体",
+      "pinyin": "qúntǐ",
+      "arti": "kelompok sosial",
+      "contoh": {
+        "hanzi": "老年人是一个特殊的群体。",
+        "pinyin": "Lǎonián rén shì yí gè tèshū de qúntǐ.",
+        "arti": "Lansia adalah kelompok khusus."
+      },
+      "audio": "kata/7fa4-4f53"
+    },
+    {
+      "hanzi": "团",
+      "pinyin": "tuán",
+      "arti": "kelompok; rombongan",
+      "contoh": {
+        "hanzi": "我们参加了一个旅游团。",
+        "pinyin": "Wǒmen cānjiā le yí gè lǚyóu tuán.",
+        "arti": "Kami mengikuti rombongan wisata."
+      },
+      "audio": "suku/tuan2"
+    },
+    {
+      "hanzi": "集体",
+      "pinyin": "jítǐ",
+      "arti": "kolektif; bersama",
+      "contoh": {
+        "hanzi": "这是集体的决定。",
+        "pinyin": "Zhè shì jítǐ de juédìng.",
+        "arti": "Ini keputusan bersama."
+      },
+      "audio": "kata/96c6-4f53"
+    },
+    {
+      "hanzi": "大众",
+      "pinyin": "dàzhòng",
+      "arti": "khalayak; massa",
+      "contoh": {
+        "hanzi": "这种车很受大众欢迎。",
+        "pinyin": "Zhè zhǒng chē hěn shòu dàzhòng huānyíng.",
+        "arti": "Mobil ini digemari khalayak."
+      },
+      "audio": "kata/5927-4f17"
+    },
+    {
+      "hanzi": "广大",
+      "pinyin": "guǎngdà",
+      "arti": "luas (khalayak)",
+      "contoh": {
+        "hanzi": "感谢广大观众的支持。",
+        "pinyin": "Gǎnxiè guǎngdà guānzhòng de zhīchí.",
+        "arti": "Terima kasih atas dukungan para penonton."
+      },
+      "audio": "kata/5e7f-5927"
+    },
+    {
+      "hanzi": "全体",
+      "pinyin": "quántǐ",
+      "arti": "seluruh anggota",
+      "contoh": {
+        "hanzi": "全体员工都参加了。",
+        "pinyin": "Quántǐ yuángōng dōu cānjiā le.",
+        "arti": "Seluruh pegawai ikut."
+      },
+      "audio": "kata/5168-4f53"
+    },
+    {
+      "hanzi": "双方",
+      "pinyin": "shuāngfāng",
+      "arti": "kedua belah pihak",
+      "contoh": {
+        "hanzi": "双方都很满意。",
+        "pinyin": "Shuāngfāng dōu hěn mǎnyì.",
+        "arti": "Kedua belah pihak puas."
+      },
+      "audio": "kata/53cc-65b9"
+    },
+    {
+      "hanzi": "彼此",
+      "pinyin": "bǐcǐ",
+      "arti": "satu dengan lainnya",
+      "contoh": {
+        "hanzi": "他们彼此信任。",
+        "pinyin": "Tāmen bǐcǐ xìnrèn.",
+        "arti": "Mereka saling percaya."
+      },
+      "audio": "kata/5f7c-6b64"
+    },
+    {
+      "hanzi": "各自",
+      "pinyin": "gèzì",
+      "arti": "masing-masing sendiri",
+      "contoh": {
+        "hanzi": "大家各自回家了。",
+        "pinyin": "Dàjiā gèzì huí jiā le.",
+        "arti": "Semua pulang ke rumah masing-masing."
+      },
+      "audio": "kata/5404-81ea"
+    },
+    {
+      "hanzi": "个别",
+      "pinyin": "gèbié",
+      "arti": "segelintir; satu per satu",
+      "contoh": {
+        "hanzi": "个别学生没来。",
+        "pinyin": "Gèbié xuésheng méi lái.",
+        "arti": "Ada segelintir siswa yang tidak datang."
+      },
+      "audio": "kata/4e2a-522b"
+    },
+    {
+      "hanzi": "分别",
+      "pinyin": "fēnbié",
+      "arti": "secara terpisah; berpisah",
+      "contoh": {
+        "hanzi": "他们分别去了不同的城市。",
+        "pinyin": "Tāmen fēnbié qù le bùtóng de chéngshì.",
+        "arti": "Mereka masing-masing pergi ke kota yang berbeda."
+      },
+      "audio": "kata/5206-522b"
+    },
+    {
+      "hanzi": "私人",
+      "pinyin": "sīrén",
+      "arti": "milik pribadi",
+      "contoh": {
+        "hanzi": "这是私人医院。",
+        "pinyin": "Zhè shì sīrén yīyuàn.",
+        "arti": "Ini rumah sakit swasta."
+      },
+      "audio": "kata/79c1-4eba"
+    },
+    {
+      "hanzi": "自身",
+      "pinyin": "zìshēn",
+      "arti": "diri; dirinya sendiri",
+      "contoh": {
+        "hanzi": "要注意自身安全。",
+        "pinyin": "Yào zhùyì zìshēn ānquán.",
+        "arti": "Perhatikan keselamatan diri sendiri."
+      },
+      "audio": "kata/81ea-8eab"
+    },
+    {
+      "hanzi": "当中",
+      "pinyin": "dāngzhōng",
+      "arti": "di antara; di tengah",
+      "contoh": {
+        "hanzi": "他们当中谁最高？",
+        "pinyin": "Tāmen dāngzhōng shéi zuì gāo?",
+        "arti": "Siapa yang paling tinggi di antara mereka?"
+      },
+      "audio": "kata/5f53-4e2d"
+    },
+    {
+      "hanzi": "在场",
+      "pinyin": "zàichǎng",
+      "arti": "hadir di tempat",
+      "contoh": {
+        "hanzi": "在场的人都笑了。",
+        "pinyin": "Zàichǎng de rén dōu xiào le.",
+        "arti": "Semua yang hadir tertawa."
+      }
+    },
+    {
+      "hanzi": "在内",
+      "pinyin": "zàinèi",
+      "arti": "termasuk di dalamnya",
+      "contoh": {
+        "hanzi": "包括我在内，一共十个人。",
+        "pinyin": "Bāokuò wǒ zàinèi, yígòng shí gè rén.",
+        "arti": "Termasuk saya, semuanya sepuluh orang."
+      }
+    },
+    {
+      "hanzi": "参与",
+      "pinyin": "cānyù",
+      "arti": "berpartisipasi",
+      "contoh": {
+        "hanzi": "欢迎大家积极参与。",
+        "pinyin": "Huānyíng dàjiā jījí cānyù.",
+        "arti": "Silakan berpartisipasi dengan aktif."
+      },
+      "audio": "kata/53c2-4e0e"
+    },
+    {
+      "hanzi": "集合",
+      "pinyin": "jíhé",
+      "arti": "berkumpul (di satu titik)",
+      "contoh": {
+        "hanzi": "我们八点在门口集合。",
+        "pinyin": "Wǒmen bā diǎn zài ménkǒu jíhé.",
+        "arti": "Kita berkumpul pukul delapan di depan pintu."
+      },
+      "audio": "kata/96c6-5408"
+    },
+    {
+      "hanzi": "人际",
+      "pinyin": "rénjì",
+      "arti": "antarmanusia",
+      "contoh": {
+        "hanzi": "他的人际关系很好。",
+        "pinyin": "Tā de rénjì guānxì hěn hǎo.",
+        "arti": "Hubungan sosialnya baik."
+      }
+    },
+    {
+      "hanzi": "人物",
+      "pinyin": "rénwù",
+      "arti": "tokoh; figur",
+      "contoh": {
+        "hanzi": "他是历史上的重要人物。",
+        "pinyin": "Tā shì lìshǐ shang de zhòngyào rénwù.",
+        "arti": "Dia tokoh penting dalam sejarah."
+      },
+      "audio": "kata/4eba-7269"
+    },
+    {
+      "hanzi": "碰见",
+      "pinyin": "pèngjiàn",
+      "arti": "berpapasan dengan",
+      "contoh": {
+        "hanzi": "我在超市碰见了老师。",
+        "pinyin": "Wǒ zài chāoshì pèngjiàn le lǎoshī.",
+        "arti": "Saya berpapasan dengan guru di supermarket."
+      },
+      "audio": "kata/78b0-89c1"
+    },
+    {
+      "hanzi": "接待",
+      "pinyin": "jiēdài",
+      "arti": "menerima tamu",
+      "contoh": {
+        "hanzi": "秘书接待了客人。",
+        "pinyin": "Mìshū jiēdài le kèrén.",
+        "arti": "Sekretaris menerima tamu."
+      },
+      "audio": "kata/63a5-5f85"
+    },
+    {
+      "hanzi": "伙",
+      "pinyin": "huǒ",
+      "arti": "rombongan (kata penggolong)",
+      "contoh": {
+        "hanzi": "一伙人走了进来。",
+        "pinyin": "Yì huǒ rén zǒu le jìnlái.",
+        "arti": "Serombongan orang masuk."
+      },
+      "audio": "suku/huo3"
+    }
+  ]
+}

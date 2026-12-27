@@ -3,25 +3,32 @@ import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import type { Kata } from '@/lib/tipe';
 import { hapusProgres, useProgres } from '@/lib/progres';
+import { useSemuaKata } from '@/lib/kata';
+import { GagalMuat } from './GagalMuat';
 import { SesiKartu } from './Kartu';
 
-export function Ulasan({ kata }: { kata: Kata[] }) {
+export function Ulasan({ total }: { total: number }) {
   const { kartu } = useProgres();
+  const adaTempo = Object.values(kartu).some((k) => k.jatuhTempo <= Date.now());
+  const { kata, gagal, muat } = useSemuaKata(adaTempo);
   // Daftar dibekukan saat halaman dibuka supaya kartu tidak hilang di tengah sesi.
   const [tempo, setTempo] = useState<Kata[] | null>(null);
+  const [siap, setSiap] = useState(false);
   const [yakin, setYakin] = useState(false);
+  useEffect(() => setSiap(true), []); // Progres baru terbaca di browser, bukan di HTML statis.
   useEffect(() => {
-    if (tempo === null) setTempo(kata.filter((k) => kartu[k.hanzi] && kartu[k.hanzi].jatuhTempo <= Date.now()));
+    if (tempo === null && kata) setTempo(kata.filter((k) => kartu[k.hanzi] && kartu[k.hanzi].jatuhTempo <= Date.now()));
   }, [kartu, kata, tempo]);
 
   const dipelajari = Object.keys(kartu).length;
   const kuat = Object.values(kartu).filter((k) => k.kotak >= 3).length;
-  if (tempo === null) return null;
+  if (!siap) return null;
+  if (tempo === null && adaTempo) return gagal ? <GagalMuat ulang={muat} /> : <p role="status">Memuat kartu…</p>;
 
   return (
     <>
-      <p>Anda sudah mempelajari {dipelajari} dari {kata.length} kata, dan {kuat} di antaranya sudah kuat di ingatan.</p>
-      {tempo.length ? <SesiKartu kata={tempo} /> : (
+      <p>Anda sudah mempelajari {dipelajari} dari {total} kata, dan {kuat} di antaranya sudah kuat di ingatan.</p>
+      {tempo?.length ? <SesiKartu kata={tempo} /> : (
         <div className="panel tengah">
           <h2>{dipelajari ? 'Tidak ada kartu untuk diulang sekarang' : 'Belum ada kata untuk diulang'}</h2>
           <p>{dipelajari ? 'Kembali lagi besok, atau pelajari kata baru.' : 'Buka satu pelajaran dan coba tab Kartu. Kata yang Anda pelajari akan muncul di sini.'}</p>

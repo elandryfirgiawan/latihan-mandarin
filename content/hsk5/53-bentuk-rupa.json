@@ -1,0 +1,290 @@
+{
+  "id": "bentuk-rupa",
+  "judul": "Bentuk dan penampilan benda",
+  "ringkasan": "Bundar, miring, keras, lembut, dan rapi.",
+  "tataBahasa": [
+    {
+      "judul": "Berubah warna dengan 发",
+      "pola": "发 + warna",
+      "isi": "发 di depan warna atau rasa berarti “menjadi agak”.",
+      "contoh": [
+        {
+          "hanzi": "他的脸有点儿发红。",
+          "pinyin": "Tā de liǎn yǒudiǎnr fā hóng.",
+          "arti": "Wajahnya agak memerah."
+        },
+        {
+          "hanzi": "这张纸发黄了。",
+          "pinyin": "Zhè zhāng zhǐ fā huáng le.",
+          "arti": "Kertas ini menguning."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "形状",
+      "pinyin": "xíngzhuàng",
+      "arti": "bentuk",
+      "contoh": {
+        "hanzi": "这块石头的形状很特别。",
+        "pinyin": "Zhè kuài shítou de xíngzhuàng hěn tèbié.",
+        "arti": "Bentuk batu ini istimewa."
+      },
+      "audio": "kata/5f62-72b6"
+    },
+    {
+      "hanzi": "外形",
+      "pinyin": "wàixíng",
+      "arti": "bentuk luar",
+      "contoh": {
+        "hanzi": "这辆车的外形很漂亮。",
+        "pinyin": "Zhè liàng chē de wàixíng hěn piàoliang.",
+        "arti": "Bentuk luar mobil ini cantik."
+      },
+      "audio": "kata/5916-5f62"
+    },
+    {
+      "hanzi": "外观",
+      "pinyin": "wàiguān",
+      "arti": "tampilan luar",
+      "contoh": {
+        "hanzi": "新手机的外观变了。",
+        "pinyin": "Xīn shǒujī de wàiguān biàn le.",
+        "arti": "Tampilan ponsel baru berubah."
+      },
+      "audio": "kata/5916-89c2"
+    },
+    {
+      "hanzi": "表面",
+      "pinyin": "biǎomiàn",
+      "arti": "permukaan",
+      "contoh": {
+        "hanzi": "桌子的表面很光。",
+        "pinyin": "Zhuōzi de biǎomiàn hěn guāng.",
+        "arti": "Permukaan mejanya halus."
+      },
+      "audio": "kata/8868-9762"
+    },
+    {
+      "hanzi": "圆",
+      "pinyin": "yuán",
+      "arti": "bundar",
+      "contoh": {
+        "hanzi": "今晚的月亮很圆。",
+        "pinyin": "Jīnwǎn de yuèliang hěn yuán.",
+        "arti": "Bulan malam ini bundar."
+      },
+      "audio": "suku/yuan2"
+    },
+    {
+      "hanzi": "直",
+      "pinyin": "zhí",
+      "arti": "lurus",
+      "contoh": {
+        "hanzi": "这条路很直。",
+        "pinyin": "Zhè tiáo lù hěn zhí.",
+        "arti": "Jalan ini lurus."
+      },
+      "audio": "suku/zhi2"
+    },
+    {
+      "hanzi": "斜",
+      "pinyin": "xié",
+      "arti": "miring; serong",
+      "contoh": {
+        "hanzi": "超市在银行斜对面。",
+        "pinyin": "Chāoshì zài yínháng xié duìmiàn.",
+        "arti": "Supermarketnya serong di seberang bank."
+      },
+      "audio": "suku/xie2"
+    },
+    {
+      "hanzi": "平",
+      "pinyin": "píng",
+      "arti": "datar; seri",
+      "contoh": {
+        "hanzi": "这块地不平。",
+        "pinyin": "Zhè kuài dì bù píng.",
+        "arti": "Tanah ini tidak datar."
+      },
+      "audio": "suku/ping2"
+    },
+    {
+      "hanzi": "硬",
+      "pinyin": "yìng",
+      "arti": "keras",
+      "contoh": {
+        "hanzi": "这个面包太硬了。",
+        "pinyin": "Zhège miànbāo tài yìng le.",
+        "arti": "Roti ini terlalu keras."
+      },
+      "audio": "suku/ying4"
+    },
+    {
+      "hanzi": "软",
+      "pinyin": "ruǎn",
+      "arti": "lembut; lunak",
+      "contoh": {
+        "hanzi": "床很软，很舒服。",
+        "pinyin": "Chuáng hěn ruǎn, hěn shūfu.",
+        "arti": "Kasurnya empuk dan nyaman."
+      },
+      "audio": "suku/ruan3"
+    },
+    {
+      "hanzi": "浅",
+      "pinyin": "qiǎn",
+      "arti": "dangkal; muda (warna)",
+      "contoh": {
+        "hanzi": "这条河很浅。",
+        "pinyin": "Zhè tiáo hé hěn qiǎn.",
+        "arti": "Sungai ini dangkal."
+      },
+      "audio": "suku/qian3"
+    },
+    {
+      "hanzi": "暗",
+      "pinyin": "àn",
+      "arti": "gelap; redup",
+      "contoh": {
+        "hanzi": "房间里太暗了。",
+        "pinyin": "Fángjiān li tài àn le.",
+        "arti": "Kamarnya terlalu gelap."
+      },
+      "audio": "suku/an4"
+    },
+    {
+      "hanzi": "黑",
+      "pinyin": "hēi",
+      "arti": "hitam (sebagai kata sifat); gelap",
+      "contoh": {
+        "hanzi": "天黑了，回家吧。",
+        "pinyin": "Tiān hēi le, huí jiā ba.",
+        "arti": "Hari sudah gelap, mari pulang."
+      },
+      "audio": "suku/hei1"
+    },
+    {
+      "hanzi": "白",
+      "pinyin": "bái",
+      "arti": "putih (sebagai kata sifat); sia-sia",
+      "contoh": {
+        "hanzi": "下雪了，外面一片白。",
+        "pinyin": "Xià xuě le, wàimiàn yí piàn bái.",
+        "arti": "Salju turun, di luar serba putih."
+      },
+      "audio": "suku/bai2"
+    },
+    {
+      "hanzi": "红",
+      "pinyin": "hóng",
+      "arti": "merah (sebagai kata sifat); populer",
+      "contoh": {
+        "hanzi": "她的脸红了。",
+        "pinyin": "Tā de liǎn hóng le.",
+        "arti": "Wajahnya memerah."
+      },
+      "audio": "suku/hong2"
+    },
+    {
+      "hanzi": "高大",
+      "pinyin": "gāodà",
+      "arti": "tinggi besar",
+      "contoh": {
+        "hanzi": "门前有一棵高大的树。",
+        "pinyin": "Mén qián yǒu yì kē gāodà de shù.",
+        "arti": "Di depan pintu ada pohon tinggi besar."
+      },
+      "audio": "kata/9ad8-5927"
+    },
+    {
+      "hanzi": "巨大",
+      "pinyin": "jùdà",
+      "arti": "raksasa; sangat besar",
+      "contoh": {
+        "hanzi": "这里发生了巨大的变化。",
+        "pinyin": "Zhèlǐ fāshēng le jùdà de biànhuà.",
+        "arti": "Di sini terjadi perubahan sangat besar."
+      },
+      "audio": "kata/5de8-5927"
+    },
+    {
+      "hanzi": "大型",
+      "pinyin": "dàxíng",
+      "arti": "berskala besar",
+      "contoh": {
+        "hanzi": "这是一个大型商场。",
+        "pinyin": "Zhè shì yí gè dàxíng shāngchǎng.",
+        "arti": "Ini mal berskala besar."
+      },
+      "audio": "kata/5927-578b"
+    },
+    {
+      "hanzi": "小型",
+      "pinyin": "xiǎoxíng",
+      "arti": "berskala kecil",
+      "contoh": {
+        "hanzi": "他开了一家小型工厂。",
+        "pinyin": "Tā kāi le yì jiā xiǎoxíng gōngchǎng.",
+        "arti": "Dia membuka pabrik kecil."
+      },
+      "audio": "kata/5c0f-578b"
+    },
+    {
+      "hanzi": "整齐",
+      "pinyin": "zhěngqí",
+      "arti": "rapi",
+      "contoh": {
+        "hanzi": "书放得很整齐。",
+        "pinyin": "Shū fàng de hěn zhěngqí.",
+        "arti": "Bukunya tertata rapi."
+      },
+      "audio": "kata/6574-9f50"
+    },
+    {
+      "hanzi": "模糊",
+      "pinyin": "móhu",
+      "arti": "buram; samar",
+      "contoh": {
+        "hanzi": "照片有点儿模糊。",
+        "pinyin": "Zhàopiàn yǒudiǎnr móhu.",
+        "arti": "Fotonya agak buram."
+      },
+      "audio": "kata/6a21-7cca"
+    },
+    {
+      "hanzi": "碎",
+      "pinyin": "suì",
+      "arti": "pecah berkeping",
+      "contoh": {
+        "hanzi": "碗掉在地上碎了。",
+        "pinyin": "Wǎn diào zài dì shang suì le.",
+        "arti": "Mangkuknya jatuh dan pecah."
+      },
+      "audio": "suku/sui4"
+    },
+    {
+      "hanzi": "静",
+      "pinyin": "jìng",
+      "arti": "hening",
+      "contoh": {
+        "hanzi": "夜里很静。",
+        "pinyin": "Yèli hěn jìng.",
+        "arti": "Malam hari hening."
+      },
+      "audio": "suku/jing4"
+    },
+    {
+      "hanzi": "舒适",
+      "pinyin": "shūshì",
+      "arti": "nyaman",
+      "contoh": {
+        "hanzi": "这里的环境很舒适。",
+        "pinyin": "Zhèlǐ de huánjìng hěn shūshì.",
+        "arti": "Lingkungan di sini nyaman."
+      },
+      "audio": "kata/8212-9002"
+    }
+  ]
+}

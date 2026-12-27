@@ -1,0 +1,274 @@
+{
+  "id": "rumah-sakit",
+  "judul": "Di rumah sakit",
+  "ringkasan": "Mendaftar, gawat darurat, operasi, dan obat.",
+  "tataBahasa": [
+    {
+      "judul": "Berhari-hari atau berkali-kali dengan 好几",
+      "pola": "好几 + kata penggolong",
+      "isi": "好几 menekankan bahwa jumlahnya terasa banyak, meskipun tidak disebutkan tepat.",
+      "contoh": [
+        {
+          "hanzi": "他住院住了好几天。",
+          "pinyin": "Tā zhùyuàn zhù le hǎojǐ tiān.",
+          "arti": "Dia dirawat inap berhari-hari."
+        },
+        {
+          "hanzi": "我去了好几次医院。",
+          "pinyin": "Wǒ qù le hǎojǐ cì yīyuàn.",
+          "arti": "Saya sudah berkali-kali ke rumah sakit."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "挂号",
+      "pinyin": "guàhào",
+      "arti": "mendaftar berobat",
+      "contoh": {
+        "hanzi": "看病要先挂号。",
+        "pinyin": "Kànbìng yào xiān guàhào.",
+        "arti": "Berobat harus mendaftar dulu."
+      },
+      "audio": "kata/6302-53f7"
+    },
+    {
+      "hanzi": "门诊",
+      "pinyin": "ménzhěn",
+      "arti": "rawat jalan; poliklinik",
+      "contoh": {
+        "hanzi": "门诊下午五点结束。",
+        "pinyin": "Ménzhěn xiàwǔ wǔ diǎn jiéshù.",
+        "arti": "Poliklinik tutup pukul lima sore."
+      },
+      "audio": "kata/95e8-8bca"
+    },
+    {
+      "hanzi": "急诊",
+      "pinyin": "jízhěn",
+      "arti": "gawat darurat",
+      "contoh": {
+        "hanzi": "晚上只能看急诊。",
+        "pinyin": "Wǎnshang zhǐnéng kàn jízhěn.",
+        "arti": "Malam hari hanya bisa ke unit gawat darurat."
+      }
+    },
+    {
+      "hanzi": "诊断",
+      "pinyin": "zhěnduàn",
+      "arti": "mendiagnosis; diagnosis",
+      "contoh": {
+        "hanzi": "医生的诊断很准确。",
+        "pinyin": "Yīshēng de zhěnduàn hěn zhǔnquè.",
+        "arti": "Diagnosis dokter akurat."
+      },
+      "audio": "kata/8bca-65ad"
+    },
+    {
+      "hanzi": "治疗",
+      "pinyin": "zhìliáo",
+      "arti": "pengobatan; mengobati",
+      "contoh": {
+        "hanzi": "他正在接受治疗。",
+        "pinyin": "Tā zhèngzài jiēshòu zhìliáo.",
+        "arti": "Dia sedang menjalani pengobatan."
+      },
+      "audio": "kata/6cbb-7597"
+    },
+    {
+      "hanzi": "治",
+      "pinyin": "zhì",
+      "arti": "mengobati (ringkas)",
+      "contoh": {
+        "hanzi": "这种病能治好。",
+        "pinyin": "Zhè zhǒng bìng néng zhì hǎo.",
+        "arti": "Penyakit ini bisa disembuhkan."
+      },
+      "audio": "suku/zhi4"
+    },
+    {
+      "hanzi": "手术",
+      "pinyin": "shǒushù",
+      "arti": "operasi",
+      "contoh": {
+        "hanzi": "手术很顺利。",
+        "pinyin": "Shǒushù hěn shùnlì.",
+        "arti": "Operasinya lancar."
+      },
+      "audio": "kata/624b-672f"
+    },
+    {
+      "hanzi": "病房",
+      "pinyin": "bìngfáng",
+      "arti": "ruang rawat",
+      "contoh": {
+        "hanzi": "病房里要安静。",
+        "pinyin": "Bìngfáng li yào ānjìng.",
+        "arti": "Di ruang rawat harus tenang."
+      },
+      "audio": "kata/75c5-623f"
+    },
+    {
+      "hanzi": "病情",
+      "pinyin": "bìngqíng",
+      "arti": "kondisi penyakit",
+      "contoh": {
+        "hanzi": "他的病情好转了。",
+        "pinyin": "Tā de bìngqíng hǎozhuǎn le.",
+        "arti": "Kondisi penyakitnya membaik."
+      },
+      "audio": "kata/75c5-60c5"
+    },
+    {
+      "hanzi": "疾病",
+      "pinyin": "jíbìng",
+      "arti": "penyakit (resmi)",
+      "contoh": {
+        "hanzi": "吸烟会引起很多疾病。",
+        "pinyin": "Xī yān huì yǐnqǐ hěn duō jíbìng.",
+        "arti": "Merokok menyebabkan banyak penyakit."
+      },
+      "audio": "kata/75be-75c5"
+    },
+    {
+      "hanzi": "流感",
+      "pinyin": "liúgǎn",
+      "arti": "influenza",
+      "contoh": {
+        "hanzi": "冬天容易得流感。",
+        "pinyin": "Dōngtiān róngyì dé liúgǎn.",
+        "arti": "Di musim dingin mudah terkena influenza."
+      }
+    },
+    {
+      "hanzi": "着凉",
+      "pinyin": "zháoliáng",
+      "arti": "masuk angin; kedinginan",
+      "contoh": {
+        "hanzi": "多穿点儿，别着凉。",
+        "pinyin": "Duō chuān diǎnr, bié zháoliáng.",
+        "arti": "Pakai baju lebih tebal, jangan sampai masuk angin."
+      },
+      "audio": "kata/7740-51c9"
+    },
+    {
+      "hanzi": "过敏",
+      "pinyin": "guòmǐn",
+      "arti": "alergi",
+      "contoh": {
+        "hanzi": "春天很多人会过敏。",
+        "pinyin": "Chūntiān hěn duō rén huì guòmǐn.",
+        "arti": "Di musim semi banyak orang kena alergi."
+      }
+    },
+    {
+      "hanzi": "疼痛",
+      "pinyin": "téngtòng",
+      "arti": "rasa sakit",
+      "contoh": {
+        "hanzi": "这种药可以减轻疼痛。",
+        "pinyin": "Zhè zhǒng yào kěyǐ jiǎnqīng téngtòng.",
+        "arti": "Obat ini bisa meredakan rasa sakit."
+      }
+    },
+    {
+      "hanzi": "药物",
+      "pinyin": "yàowù",
+      "arti": "obat-obatan",
+      "contoh": {
+        "hanzi": "有些药物不能一起吃。",
+        "pinyin": "Yǒuxiē yàowù bù néng yìqǐ chī.",
+        "arti": "Ada obat yang tidak boleh diminum bersamaan."
+      },
+      "audio": "kata/836f-7269"
+    },
+    {
+      "hanzi": "药品",
+      "pinyin": "yàopǐn",
+      "arti": "produk obat",
+      "contoh": {
+        "hanzi": "药品要放在凉快的地方。",
+        "pinyin": "Yàopǐn yào fàng zài liángkuai de dìfang.",
+        "arti": "Obat harus disimpan di tempat sejuk."
+      },
+      "audio": "kata/836f-54c1"
+    },
+    {
+      "hanzi": "中药",
+      "pinyin": "zhōngyào",
+      "arti": "obat tradisional Tiongkok",
+      "contoh": {
+        "hanzi": "中药一般比较苦。",
+        "pinyin": "Zhōngyào yìbān bǐjiào kǔ.",
+        "arti": "Obat tradisional Tiongkok umumnya pahit."
+      },
+      "audio": "kata/4e2d-836f"
+    },
+    {
+      "hanzi": "中医",
+      "pinyin": "zhōngyī",
+      "arti": "pengobatan tradisional Tiongkok",
+      "contoh": {
+        "hanzi": "他在大学学中医。",
+        "pinyin": "Tā zài dàxué xué zhōngyī.",
+        "arti": "Dia belajar pengobatan Tiongkok di universitas."
+      },
+      "audio": "kata/4e2d-533b"
+    },
+    {
+      "hanzi": "医疗",
+      "pinyin": "yīliáo",
+      "arti": "layanan medis",
+      "contoh": {
+        "hanzi": "农村的医疗条件改善了。",
+        "pinyin": "Nóngcūn de yīliáo tiáojiàn gǎishàn le.",
+        "arti": "Kondisi layanan medis di desa membaik."
+      },
+      "audio": "kata/533b-7597"
+    },
+    {
+      "hanzi": "医学",
+      "pinyin": "yīxué",
+      "arti": "ilmu kedokteran",
+      "contoh": {
+        "hanzi": "她是医学专家。",
+        "pinyin": "Tā shì yīxué zhuānjiā.",
+        "arti": "Dia ahli kedokteran."
+      },
+      "audio": "kata/533b-5b66"
+    },
+    {
+      "hanzi": "抢救",
+      "pinyin": "qiǎngjiù",
+      "arti": "menyelamatkan (nyawa)",
+      "contoh": {
+        "hanzi": "医生正在抢救病人。",
+        "pinyin": "Yīshēng zhèngzài qiǎngjiù bìngrén.",
+        "arti": "Dokter sedang menyelamatkan pasien."
+      },
+      "audio": "kata/62a2-6551"
+    },
+    {
+      "hanzi": "救护车",
+      "pinyin": "jiùhùchē",
+      "arti": "ambulans",
+      "contoh": {
+        "hanzi": "快叫救护车！",
+        "pinyin": "Kuài jiào jiùhùchē!",
+        "arti": "Cepat panggil ambulans!"
+      }
+    },
+    {
+      "hanzi": "救",
+      "pinyin": "jiù",
+      "arti": "menolong; menyelamatkan",
+      "contoh": {
+        "hanzi": "他救了一个孩子。",
+        "pinyin": "Tā jiù le yí gè háizi.",
+        "arti": "Dia menyelamatkan seorang anak."
+      },
+      "audio": "suku/jiu4"
+    }
+  ]
+}

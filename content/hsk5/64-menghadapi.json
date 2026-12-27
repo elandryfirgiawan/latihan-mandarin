@@ -1,0 +1,322 @@
+{
+  "id": "menghadapi",
+  "judul": "Menghadapi keadaan",
+  "ringkasan": "Kondisi nyata, tekanan, darurat, dan mengakui.",
+  "tataBahasa": [
+    {
+      "judul": "Mengenai dan terkait dengan 关",
+      "pola": "关 + kata / 不关…的事",
+      "isi": "关 tidak hanya “menutup”. Dalam 不关…的事, artinya “bukan urusan …”.",
+      "contoh": [
+        {
+          "hanzi": "这不关你的事。",
+          "pinyin": "Zhè bù guān nǐ de shì.",
+          "arti": "Ini bukan urusanmu."
+        },
+        {
+          "hanzi": "请把门关上。",
+          "pinyin": "Qǐng bǎ mén guān shàng.",
+          "arti": "Tolong tutup pintunya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "现实",
+      "pinyin": "xiànshí",
+      "arti": "kenyataan; realistis",
+      "contoh": {
+        "hanzi": "梦想和现实不一样。",
+        "pinyin": "Mèngxiǎng hé xiànshí bù yíyàng.",
+        "arti": "Impian dan kenyataan berbeda."
+      },
+      "audio": "kata/73b0-5b9e"
+    },
+    {
+      "hanzi": "现状",
+      "pinyin": "xiànzhuàng",
+      "arti": "kondisi sekarang",
+      "contoh": {
+        "hanzi": "他对现状很满意。",
+        "pinyin": "Tā duì xiànzhuàng hěn mǎnyì.",
+        "arti": "Dia puas dengan kondisi sekarang."
+      },
+      "audio": "kata/73b0-72b6"
+    },
+    {
+      "hanzi": "状况",
+      "pinyin": "zhuàngkuàng",
+      "arti": "keadaan (kesehatan, ekonomi)",
+      "contoh": {
+        "hanzi": "他的身体状况很好。",
+        "pinyin": "Tā de shēntǐ zhuàngkuàng hěn hǎo.",
+        "arti": "Keadaan tubuhnya baik."
+      },
+      "audio": "kata/72b6-51b5"
+    },
+    {
+      "hanzi": "形势",
+      "pinyin": "xíngshì",
+      "arti": "situasi (politik, ekonomi)",
+      "contoh": {
+        "hanzi": "就业形势越来越好。",
+        "pinyin": "Jiùyè xíngshì yuè lái yuè hǎo.",
+        "arti": "Situasi lapangan kerja makin baik."
+      },
+      "audio": "kata/5f62-52bf"
+    },
+    {
+      "hanzi": "趋势",
+      "pinyin": "qūshì",
+      "arti": "tren; kecenderungan",
+      "contoh": {
+        "hanzi": "网购是发展趋势。",
+        "pinyin": "Wǎnggòu shì fāzhǎn qūshì.",
+        "arti": "Belanja daring adalah tren perkembangan."
+      },
+      "audio": "kata/8d8b-52bf"
+    },
+    {
+      "hanzi": "情景",
+      "pinyin": "qíngjǐng",
+      "arti": "adegan; suasana",
+      "contoh": {
+        "hanzi": "我还记得当时的情景。",
+        "pinyin": "Wǒ hái jìde dāngshí de qíngjǐng.",
+        "arti": "Saya masih ingat suasana waktu itu."
+      },
+      "audio": "kata/60c5-666f"
+    },
+    {
+      "hanzi": "现场",
+      "pinyin": "xiànchǎng",
+      "arti": "tempat kejadian; lokasi langsung",
+      "contoh": {
+        "hanzi": "记者赶到了现场。",
+        "pinyin": "Jìzhě gǎn dào le xiànchǎng.",
+        "arti": "Wartawan bergegas ke lokasi."
+      },
+      "audio": "kata/73b0-573a"
+    },
+    {
+      "hanzi": "面临",
+      "pinyin": "miànlín",
+      "arti": "dihadapkan pada",
+      "contoh": {
+        "hanzi": "他面临着新的选择。",
+        "pinyin": "Tā miànlín zhe xīn de xuǎnzé.",
+        "arti": "Dia dihadapkan pada pilihan baru."
+      },
+      "audio": "kata/9762-4e34"
+    },
+    {
+      "hanzi": "应对",
+      "pinyin": "yìngduì",
+      "arti": "menanggapi; menghadapi",
+      "contoh": {
+        "hanzi": "我们要冷静应对。",
+        "pinyin": "Wǒmen yào lěngjìng yìngduì.",
+        "arti": "Kita harus menghadapinya dengan tenang."
+      }
+    },
+    {
+      "hanzi": "反应",
+      "pinyin": "fǎnyìng",
+      "arti": "reaksi; bereaksi",
+      "contoh": {
+        "hanzi": "他的反应很快。",
+        "pinyin": "Tā de fǎnyìng hěn kuài.",
+        "arti": "Reaksinya cepat."
+      },
+      "audio": "kata/53cd-5e94"
+    },
+    {
+      "hanzi": "紧急",
+      "pinyin": "jǐnjí",
+      "arti": "darurat",
+      "contoh": {
+        "hanzi": "现在情况紧急。",
+        "pinyin": "Xiànzài qíngkuàng jǐnjí.",
+        "arti": "Sekarang keadaannya darurat."
+      },
+      "audio": "kata/7d27-6025"
+    },
+    {
+      "hanzi": "意外",
+      "pinyin": "yìwài",
+      "arti": "di luar dugaan; kecelakaan",
+      "contoh": {
+        "hanzi": "这个结果很意外。",
+        "pinyin": "Zhège jiéguǒ hěn yìwài.",
+        "arti": "Hasil ini di luar dugaan."
+      },
+      "audio": "kata/610f-5916"
+    },
+    {
+      "hanzi": "损失",
+      "pinyin": "sǔnshī",
+      "arti": "kerugian",
+      "contoh": {
+        "hanzi": "这次损失不大。",
+        "pinyin": "Zhè cì sǔnshī bú dà.",
+        "arti": "Kerugian kali ini tidak besar."
+      },
+      "audio": "kata/635f-5931"
+    },
+    {
+      "hanzi": "负担",
+      "pinyin": "fùdān",
+      "arti": "beban",
+      "contoh": {
+        "hanzi": "孩子的学习负担很重。",
+        "pinyin": "Háizi de xuéxí fùdān hěn zhòng.",
+        "arti": "Beban belajar anak berat."
+      },
+      "audio": "kata/8d1f-62c5"
+    },
+    {
+      "hanzi": "承担",
+      "pinyin": "chéngdān",
+      "arti": "memikul (tanggung jawab)",
+      "contoh": {
+        "hanzi": "我来承担责任。",
+        "pinyin": "Wǒ lái chéngdān zérèn.",
+        "arti": "Saya yang memikul tanggung jawabnya."
+      },
+      "audio": "kata/627f-62c5"
+    },
+    {
+      "hanzi": "承受",
+      "pinyin": "chéngshòu",
+      "arti": "menahan; menanggung",
+      "contoh": {
+        "hanzi": "他承受着很大的压力。",
+        "pinyin": "Tā chéngshòu zhe hěn dà de yālì.",
+        "arti": "Dia menanggung tekanan besar."
+      },
+      "audio": "kata/627f-53d7"
+    },
+    {
+      "hanzi": "忍",
+      "pinyin": "rěn",
+      "arti": "menahan diri; bersabar",
+      "contoh": {
+        "hanzi": "我忍不住哭了。",
+        "pinyin": "Wǒ rěn bu zhù kū le.",
+        "arti": "Saya tidak bisa menahan tangis."
+      },
+      "audio": "suku/ren3"
+    },
+    {
+      "hanzi": "承认",
+      "pinyin": "chéngrèn",
+      "arti": "mengakui",
+      "contoh": {
+        "hanzi": "他承认了错误。",
+        "pinyin": "Tā chéngrèn le cuòwù.",
+        "arti": "Dia mengakui kesalahannya."
+      },
+      "audio": "kata/627f-8ba4"
+    },
+    {
+      "hanzi": "否认",
+      "pinyin": "fǒurèn",
+      "arti": "menyangkal",
+      "contoh": {
+        "hanzi": "他否认说过这句话。",
+        "pinyin": "Tā fǒurèn shuō guo zhè jù huà.",
+        "arti": "Dia menyangkal pernah berkata begitu."
+      },
+      "audio": "kata/5426-8ba4"
+    },
+    {
+      "hanzi": "否定",
+      "pinyin": "fǒudìng",
+      "arti": "menolak; menyatakan tidak",
+      "contoh": {
+        "hanzi": "别急着否定别人。",
+        "pinyin": "Bié jí zhe fǒudìng biérén.",
+        "arti": "Jangan buru-buru menyalahkan orang lain."
+      },
+      "audio": "kata/5426-5b9a"
+    },
+    {
+      "hanzi": "赞成",
+      "pinyin": "zànchéng",
+      "arti": "menyetujui (pendapat)",
+      "contoh": {
+        "hanzi": "我赞成你的意见。",
+        "pinyin": "Wǒ zànchéng nǐ de yìjiàn.",
+        "arti": "Saya menyetujui pendapatmu."
+      },
+      "audio": "kata/8d5e-6210"
+    },
+    {
+      "hanzi": "忽视",
+      "pinyin": "hūshì",
+      "arti": "mengabaikan",
+      "contoh": {
+        "hanzi": "不要忽视小问题。",
+        "pinyin": "Búyào hūshì xiǎo wèntí.",
+        "arti": "Jangan mengabaikan masalah kecil."
+      },
+      "audio": "kata/5ffd-89c6"
+    },
+    {
+      "hanzi": "难度",
+      "pinyin": "nándù",
+      "arti": "tingkat kesulitan",
+      "contoh": {
+        "hanzi": "这次考试难度很大。",
+        "pinyin": "Zhè cì kǎoshì nándù hěn dà.",
+        "arti": "Ujian kali ini tingkat kesulitannya tinggi."
+      },
+      "audio": "kata/96be-5ea6"
+    },
+    {
+      "hanzi": "难以",
+      "pinyin": "nányǐ",
+      "arti": "sukar untuk",
+      "contoh": {
+        "hanzi": "这件事让人难以相信。",
+        "pinyin": "Zhè jiàn shì ràng rén nányǐ xiāngxìn.",
+        "arti": "Hal ini sukar dipercaya."
+      },
+      "audio": "kata/96be-4ee5"
+    },
+    {
+      "hanzi": "难得",
+      "pinyin": "nándé",
+      "arti": "langka; jarang didapat",
+      "contoh": {
+        "hanzi": "这是难得的机会。",
+        "pinyin": "Zhè shì nándé de jīhuì.",
+        "arti": "Ini kesempatan langka."
+      },
+      "audio": "kata/96be-5f97"
+    },
+    {
+      "hanzi": "弱",
+      "pinyin": "ruò",
+      "arti": "lemah",
+      "contoh": {
+        "hanzi": "她身体很弱。",
+        "pinyin": "Tā shēntǐ hěn ruò.",
+        "arti": "Tubuhnya lemah."
+      },
+      "audio": "suku/ruo4"
+    },
+    {
+      "hanzi": "去世",
+      "pinyin": "qùshì",
+      "arti": "meninggal dunia",
+      "contoh": {
+        "hanzi": "他爷爷去年去世了。",
+        "pinyin": "Tā yéye qùnián qùshì le.",
+        "arti": "Kakeknya meninggal tahun lalu."
+      },
+      "audio": "kata/53bb-4e16"
+    }
+  ]
+}

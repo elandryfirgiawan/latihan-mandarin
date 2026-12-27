@@ -1,0 +1,279 @@
+{
+  "id": "lingkungan-hidup",
+  "judul": "Manusia dan sumber daya",
+  "ringkasan": "Umat manusia, penduduk, daur ulang, dan bertahan hidup.",
+  "tataBahasa": [
+    {
+      "judul": "Kosong dan luang dengan 空",
+      "pola": "空 kōng / 空 kòng",
+      "isi": "空 dibaca kōng saat berarti “kosong” atau “sia-sia”. Dibaca kòng, artinya “waktu luang”.",
+      "contoh": [
+        {
+          "hanzi": "这个瓶子是空的。",
+          "pinyin": "Zhège píngzi shì kōng de.",
+          "arti": "Botol ini kosong."
+        },
+        {
+          "hanzi": "你明天有空吗？",
+          "pinyin": "Nǐ míngtiān yǒu kòng ma?",
+          "arti": "Besok kamu ada waktu?"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "人类",
+      "pinyin": "rénlèi",
+      "arti": "umat manusia",
+      "contoh": {
+        "hanzi": "人类离不开水。",
+        "pinyin": "Rénlèi lí bu kāi shuǐ.",
+        "arti": "Umat manusia tidak bisa lepas dari air."
+      },
+      "audio": "kata/4eba-7c7b"
+    },
+    {
+      "hanzi": "人口",
+      "pinyin": "rénkǒu",
+      "arti": "jumlah penduduk",
+      "contoh": {
+        "hanzi": "这个城市的人口超过千万。",
+        "pinyin": "Zhège chéngshì de rénkǒu chāoguò qiānwàn.",
+        "arti": "Penduduk kota ini lebih dari sepuluh juta."
+      },
+      "audio": "kata/4eba-53e3"
+    },
+    {
+      "hanzi": "资源",
+      "pinyin": "zīyuán",
+      "arti": "sumber daya",
+      "contoh": {
+        "hanzi": "水资源非常宝贵。",
+        "pinyin": "Shuǐ zīyuán fēicháng bǎoguì.",
+        "arti": "Sumber daya air sangat berharga."
+      },
+      "audio": "kata/8d44-6e90"
+    },
+    {
+      "hanzi": "生存",
+      "pinyin": "shēngcún",
+      "arti": "bertahan hidup",
+      "contoh": {
+        "hanzi": "动物需要生存的空间。",
+        "pinyin": "Dòngwù xūyào shēngcún de kōngjiān.",
+        "arti": "Hewan memerlukan ruang untuk bertahan hidup."
+      },
+      "audio": "kata/751f-5b58"
+    },
+    {
+      "hanzi": "回收",
+      "pinyin": "huíshōu",
+      "arti": "mendaur ulang; menarik kembali",
+      "contoh": {
+        "hanzi": "旧手机可以回收。",
+        "pinyin": "Jiù shǒujī kěyǐ huíshōu.",
+        "arti": "Ponsel lama bisa didaur ulang."
+      },
+      "audio": "kata/56de-6536"
+    },
+    {
+      "hanzi": "分类",
+      "pinyin": "fēnlèi",
+      "arti": "menggolongkan; memilah",
+      "contoh": {
+        "hanzi": "垃圾要分类。",
+        "pinyin": "Lājī yào fēnlèi.",
+        "arti": "Sampah harus dipilah."
+      },
+      "audio": "kata/5206-7c7b"
+    },
+    {
+      "hanzi": "利用",
+      "pinyin": "lìyòng",
+      "arti": "memanfaatkan",
+      "contoh": {
+        "hanzi": "我利用假期学习。",
+        "pinyin": "Wǒ lìyòng jiàqī xuéxí.",
+        "arti": "Saya memanfaatkan liburan untuk belajar."
+      },
+      "audio": "kata/5229-7528"
+    },
+    {
+      "hanzi": "食用",
+      "pinyin": "shíyòng",
+      "arti": "untuk dimakan; mengonsumsi",
+      "contoh": {
+        "hanzi": "这种果实可以食用。",
+        "pinyin": "Zhè zhǒng guǒshí kěyǐ shíyòng.",
+        "arti": "Buah ini bisa dimakan."
+      },
+      "audio": "kata/98df-7528"
+    },
+    {
+      "hanzi": "人工",
+      "pinyin": "réngōng",
+      "arti": "buatan manusia",
+      "contoh": {
+        "hanzi": "这是一个人工湖。",
+        "pinyin": "Zhè shì yí gè réngōng hú.",
+        "arti": "Ini danau buatan."
+      },
+      "audio": "kata/4eba-5de5"
+    },
+    {
+      "hanzi": "人力",
+      "pinyin": "rénlì",
+      "arti": "tenaga manusia",
+      "contoh": {
+        "hanzi": "机器人可以节省人力。",
+        "pinyin": "Jīqìrén kěyǐ jiéshěng rénlì.",
+        "arti": "Robot bisa menghemat tenaga manusia."
+      },
+      "audio": "kata/4eba-529b"
+    },
+    {
+      "hanzi": "人才",
+      "pinyin": "réncái",
+      "arti": "orang berbakat",
+      "contoh": {
+        "hanzi": "公司需要优秀的人才。",
+        "pinyin": "Gōngsī xūyào yōuxiù de réncái.",
+        "arti": "Perusahaan perlu orang-orang berbakat."
+      },
+      "audio": "kata/4eba-624d"
+    },
+    {
+      "hanzi": "劳动",
+      "pinyin": "láodòng",
+      "arti": "kerja; tenaga kerja",
+      "contoh": {
+        "hanzi": "劳动让生活更美好。",
+        "pinyin": "Láodòng ràng shēnghuó gèng měihǎo.",
+        "arti": "Kerja membuat hidup lebih indah."
+      },
+      "audio": "kata/52b3-52a8"
+    },
+    {
+      "hanzi": "保持",
+      "pinyin": "bǎochí",
+      "arti": "mempertahankan; menjaga",
+      "contoh": {
+        "hanzi": "请保持安静。",
+        "pinyin": "Qǐng bǎochí ānjìng.",
+        "arti": "Mohon jaga ketenangan."
+      },
+      "audio": "kata/4fdd-6301"
+    },
+    {
+      "hanzi": "保留",
+      "pinyin": "bǎoliú",
+      "arti": "menyimpan; mempertahankan",
+      "contoh": {
+        "hanzi": "他保留着旧照片。",
+        "pinyin": "Tā bǎoliú zhe jiù zhàopiàn.",
+        "arti": "Dia masih menyimpan foto-foto lama."
+      },
+      "audio": "kata/4fdd-7559"
+    },
+    {
+      "hanzi": "爱护",
+      "pinyin": "àihù",
+      "arti": "merawat dengan sayang",
+      "contoh": {
+        "hanzi": "我们要爱护动物。",
+        "pinyin": "Wǒmen yào àihù dòngwù.",
+        "arti": "Kita harus menyayangi hewan."
+      },
+      "audio": "kata/7231-62a4"
+    },
+    {
+      "hanzi": "提倡",
+      "pinyin": "tíchàng",
+      "arti": "menganjurkan",
+      "contoh": {
+        "hanzi": "学校提倡节约用水。",
+        "pinyin": "Xuéxiào tíchàng jiéyuē yòng shuǐ.",
+        "arti": "Sekolah menganjurkan hemat air."
+      },
+      "audio": "kata/63d0-5021"
+    },
+    {
+      "hanzi": "消失",
+      "pinyin": "xiāoshī",
+      "arti": "menghilang",
+      "contoh": {
+        "hanzi": "太阳消失在山后。",
+        "pinyin": "Tàiyáng xiāoshī zài shān hòu.",
+        "arti": "Matahari menghilang di balik gunung."
+      },
+      "audio": "kata/6d88-5931"
+    },
+    {
+      "hanzi": "存在",
+      "pinyin": "cúnzài",
+      "arti": "ada; berada",
+      "contoh": {
+        "hanzi": "这个问题一直存在。",
+        "pinyin": "Zhège wèntí yìzhí cúnzài.",
+        "arti": "Masalah ini selalu ada."
+      },
+      "audio": "kata/5b58-5728"
+    },
+    {
+      "hanzi": "存放",
+      "pinyin": "cúnfàng",
+      "arti": "menitipkan; menaruh",
+      "contoh": {
+        "hanzi": "行李可以存放在这里。",
+        "pinyin": "Xíngli kěyǐ cúnfàng zài zhèlǐ.",
+        "arti": "Bagasi bisa dititipkan di sini."
+      },
+      "audio": "kata/5b58-653e"
+    },
+    {
+      "hanzi": "浇",
+      "pinyin": "jiāo",
+      "arti": "menyiram",
+      "contoh": {
+        "hanzi": "我每天给花浇水。",
+        "pinyin": "Wǒ měi tiān gěi huā jiāo shuǐ.",
+        "arti": "Saya menyiram bunga setiap hari."
+      },
+      "audio": "suku/jiao1"
+    },
+    {
+      "hanzi": "晒",
+      "pinyin": "shài",
+      "arti": "menjemur; berjemur",
+      "contoh": {
+        "hanzi": "把被子拿出去晒晒。",
+        "pinyin": "Bǎ bèizi ná chūqù shài shai.",
+        "arti": "Jemurlah selimutnya di luar."
+      },
+      "audio": "suku/shai4"
+    },
+    {
+      "hanzi": "烧",
+      "pinyin": "shāo",
+      "arti": "membakar; memasak; demam",
+      "contoh": {
+        "hanzi": "水烧好了，喝茶吧。",
+        "pinyin": "Shuǐ shāo hǎo le, hē chá ba.",
+        "arti": "Airnya sudah matang, mari minum teh."
+      },
+      "audio": "suku/shao1"
+    },
+    {
+      "hanzi": "开水",
+      "pinyin": "kāishuǐ",
+      "arti": "air mendidih; air matang",
+      "contoh": {
+        "hanzi": "小心，这是开水。",
+        "pinyin": "Xiǎoxīn, zhè shì kāishuǐ.",
+        "arti": "Hati-hati, ini air mendidih."
+      },
+      "audio": "kata/5f00-6c34"
+    }
+  ]
+}

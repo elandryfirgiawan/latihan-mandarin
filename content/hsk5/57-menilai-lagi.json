@@ -1,0 +1,310 @@
+{
+  "id": "menilai-lagi",
+  "judul": "Jelas atau meragukan",
+  "ringkasan": "Nyata, dapat dipercaya, serupa, dan bertentangan.",
+  "tataBahasa": [
+    {
+      "judul": "Sebenarnya bagaimana dengan 究竟",
+      "pola": "究竟 + pertanyaan",
+      "isi": "究竟 mempertegas pertanyaan: “sebenarnya …?”. Sebagai kata benda, artinya “duduk perkaranya”.",
+      "contoh": [
+        {
+          "hanzi": "究竟谁对谁错？",
+          "pinyin": "Jiūjìng shéi duì shéi cuò?",
+          "arti": "Sebenarnya siapa benar siapa salah?"
+        },
+        {
+          "hanzi": "大家都想知道个究竟。",
+          "pinyin": "Dàjiā dōu xiǎng zhīdào gè jiūjìng.",
+          "arti": "Semua ingin tahu duduk perkaranya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "明显",
+      "pinyin": "míngxiǎn",
+      "arti": "kentara",
+      "contoh": {
+        "hanzi": "你的汉语明显提高了。",
+        "pinyin": "Nǐ de Hànyǔ míngxiǎn tígāo le.",
+        "arti": "Bahasa Mandarinmu kentara meningkat."
+      },
+      "audio": "kata/660e-663e"
+    },
+    {
+      "hanzi": "明确",
+      "pinyin": "míngquè",
+      "arti": "jelas; tegas",
+      "contoh": {
+        "hanzi": "他有明确的目标。",
+        "pinyin": "Tā yǒu míngquè de mùbiāo.",
+        "arti": "Dia punya target yang jelas."
+      },
+      "audio": "kata/660e-786e"
+    },
+    {
+      "hanzi": "显然",
+      "pinyin": "xiǎnrán",
+      "arti": "jelas sekali",
+      "contoh": {
+        "hanzi": "他显然不高兴。",
+        "pinyin": "Tā xiǎnrán bù gāoxìng.",
+        "arti": "Jelas sekali dia tidak senang."
+      },
+      "audio": "kata/663e-7136"
+    },
+    {
+      "hanzi": "显得",
+      "pinyin": "xiǎnde",
+      "arti": "tampak; terkesan",
+      "contoh": {
+        "hanzi": "她今天显得很累。",
+        "pinyin": "Tā jīntiān xiǎnde hěn lèi.",
+        "arti": "Dia tampak lelah hari ini."
+      },
+      "audio": "kata/663e-5f97"
+    },
+    {
+      "hanzi": "显示",
+      "pinyin": "xiǎnshì",
+      "arti": "menampilkan; menunjukkan",
+      "contoh": {
+        "hanzi": "屏幕上显示着时间。",
+        "pinyin": "Píngmù shang xiǎnshì zhe shíjiān.",
+        "arti": "Di layar ditampilkan waktu."
+      },
+      "audio": "kata/663e-793a"
+    },
+    {
+      "hanzi": "表明",
+      "pinyin": "biǎomíng",
+      "arti": "menandakan; menyatakan jelas",
+      "contoh": {
+        "hanzi": "调查表明，多数人支持。",
+        "pinyin": "Diàochá biǎomíng, duōshù rén zhīchí.",
+        "arti": "Survei menunjukkan mayoritas mendukung."
+      },
+      "audio": "kata/8868-660e"
+    },
+    {
+      "hanzi": "真实",
+      "pinyin": "zhēnshí",
+      "arti": "nyata; asli",
+      "contoh": {
+        "hanzi": "这是一个真实的故事。",
+        "pinyin": "Zhè shì yí gè zhēnshí de gùshi.",
+        "arti": "Ini kisah nyata."
+      },
+      "audio": "kata/771f-5b9e"
+    },
+    {
+      "hanzi": "可靠",
+      "pinyin": "kěkào",
+      "arti": "dapat diandalkan",
+      "contoh": {
+        "hanzi": "这个消息可靠吗？",
+        "pinyin": "Zhège xiāoxi kěkào ma?",
+        "arti": "Apakah kabar ini dapat dipercaya?"
+      },
+      "audio": "kata/53ef-9760"
+    },
+    {
+      "hanzi": "合理",
+      "pinyin": "hélǐ",
+      "arti": "masuk akal; wajar",
+      "contoh": {
+        "hanzi": "这个价格很合理。",
+        "pinyin": "Zhège jiàgé hěn hélǐ.",
+        "arti": "Harga ini wajar."
+      },
+      "audio": "kata/5408-7406"
+    },
+    {
+      "hanzi": "公平",
+      "pinyin": "gōngpíng",
+      "arti": "adil",
+      "contoh": {
+        "hanzi": "这样做不公平。",
+        "pinyin": "Zhèyàng zuò bù gōngpíng.",
+        "arti": "Melakukan ini tidak adil."
+      },
+      "audio": "kata/516c-5e73"
+    },
+    {
+      "hanzi": "适当",
+      "pinyin": "shìdàng",
+      "arti": "secukupnya; tepat",
+      "contoh": {
+        "hanzi": "要适当休息。",
+        "pinyin": "Yào shìdàng xiūxi.",
+        "arti": "Beristirahatlah secukupnya."
+      },
+      "audio": "kata/9002-5f53"
+    },
+    {
+      "hanzi": "确定",
+      "pinyin": "quèdìng",
+      "arti": "memastikan; pasti",
+      "contoh": {
+        "hanzi": "时间还没确定。",
+        "pinyin": "Shíjiān hái méi quèdìng.",
+        "arti": "Waktunya belum pasti."
+      },
+      "audio": "kata/786e-5b9a"
+    },
+    {
+      "hanzi": "确认",
+      "pinyin": "quèrèn",
+      "arti": "mengonfirmasi",
+      "contoh": {
+        "hanzi": "请确认您的姓名。",
+        "pinyin": "Qǐng quèrèn nín de xìngmíng.",
+        "arti": "Mohon konfirmasi nama Anda."
+      },
+      "audio": "kata/786e-8ba4"
+    },
+    {
+      "hanzi": "确保",
+      "pinyin": "quèbǎo",
+      "arti": "memastikan (terjamin)",
+      "contoh": {
+        "hanzi": "我们要确保安全。",
+        "pinyin": "Wǒmen yào quèbǎo ānquán.",
+        "arti": "Kita harus memastikan keamanan."
+      },
+      "audio": "kata/786e-4fdd"
+    },
+    {
+      "hanzi": "疑问",
+      "pinyin": "yíwèn",
+      "arti": "tanda tanya; keraguan",
+      "contoh": {
+        "hanzi": "你还有什么疑问？",
+        "pinyin": "Nǐ hái yǒu shénme yíwèn?",
+        "arti": "Masih ada yang ingin ditanyakan?"
+      },
+      "audio": "kata/7591-95ee"
+    },
+    {
+      "hanzi": "矛盾",
+      "pinyin": "máodùn",
+      "arti": "pertentangan; bertolak belakang",
+      "contoh": {
+        "hanzi": "他们之间有矛盾。",
+        "pinyin": "Tāmen zhījiān yǒu máodùn.",
+        "arti": "Di antara mereka ada pertentangan."
+      },
+      "audio": "kata/77db-76fe"
+    },
+    {
+      "hanzi": "差别",
+      "pinyin": "chābié",
+      "arti": "beda",
+      "contoh": {
+        "hanzi": "两个颜色差别不大。",
+        "pinyin": "Liǎng gè yánsè chābié bú dà.",
+        "arti": "Kedua warna tidak jauh berbeda."
+      },
+      "audio": "kata/5dee-522b"
+    },
+    {
+      "hanzi": "差距",
+      "pinyin": "chājù",
+      "arti": "kesenjangan; selisih",
+      "contoh": {
+        "hanzi": "我们跟第一名还有差距。",
+        "pinyin": "Wǒmen gēn dì yī míng hái yǒu chājù.",
+        "arti": "Kami masih berjarak dari juara pertama."
+      },
+      "audio": "kata/5dee-8ddd"
+    },
+    {
+      "hanzi": "对比",
+      "pinyin": "duìbǐ",
+      "arti": "membandingkan; kontras",
+      "contoh": {
+        "hanzi": "对比一下这两张照片。",
+        "pinyin": "Duìbǐ yíxià zhè liǎng zhāng zhàopiàn.",
+        "arti": "Bandingkan kedua foto ini."
+      },
+      "audio": "kata/5bf9-6bd4"
+    },
+    {
+      "hanzi": "类似",
+      "pinyin": "lèisì",
+      "arti": "serupa",
+      "contoh": {
+        "hanzi": "我也遇到过类似的问题。",
+        "pinyin": "Wǒ yě yùdào guo lèisì de wèntí.",
+        "arti": "Saya juga pernah menghadapi masalah serupa."
+      },
+      "audio": "kata/7c7b-4f3c"
+    },
+    {
+      "hanzi": "相似",
+      "pinyin": "xiāngsì",
+      "arti": "mirip",
+      "contoh": {
+        "hanzi": "他们俩性格相似。",
+        "pinyin": "Tāmen liǎ xìnggé xiāngsì.",
+        "arti": "Sifat mereka berdua mirip."
+      },
+      "audio": "kata/76f8-4f3c"
+    },
+    {
+      "hanzi": "相关",
+      "pinyin": "xiāngguān",
+      "arti": "terkait",
+      "contoh": {
+        "hanzi": "请准备相关材料。",
+        "pinyin": "Qǐng zhǔnbèi xiāngguān cáiliào.",
+        "arti": "Siapkan bahan terkait."
+      },
+      "audio": "kata/76f8-5173"
+    },
+    {
+      "hanzi": "相对",
+      "pinyin": "xiāngduì",
+      "arti": "relatif; berhadapan",
+      "contoh": {
+        "hanzi": "这里相对安静。",
+        "pinyin": "Zhèlǐ xiāngduì ānjìng.",
+        "arti": "Di sini relatif tenang."
+      },
+      "audio": "kata/76f8-5bf9"
+    },
+    {
+      "hanzi": "无关",
+      "pinyin": "wúguān",
+      "arti": "tidak ada hubungannya",
+      "contoh": {
+        "hanzi": "这件事跟你无关。",
+        "pinyin": "Zhè jiàn shì gēn nǐ wúguān.",
+        "arti": "Hal ini tidak ada hubungannya denganmu."
+      }
+    },
+    {
+      "hanzi": "一致",
+      "pinyin": "yízhì",
+      "arti": "sepakat; seragam",
+      "contoh": {
+        "hanzi": "大家的看法一致。",
+        "pinyin": "Dàjiā de kànfǎ yízhì.",
+        "arti": "Pandangan semua orang sepakat."
+      },
+      "audio": "kata/4e00-81f4"
+    },
+    {
+      "hanzi": "不符",
+      "pinyin": "bùfú",
+      "arti": "tidak sesuai",
+      "contoh": {
+        "hanzi": "你说的与事实不符。",
+        "pinyin": "Nǐ shuō de yǔ shìshí bùfú.",
+        "arti": "Yang kamu katakan tidak sesuai fakta."
+      }
+    }
+  ]
+}

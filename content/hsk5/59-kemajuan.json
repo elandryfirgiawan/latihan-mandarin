@@ -1,0 +1,311 @@
+{
+  "id": "kemajuan",
+  "judul": "Kemajuan dan perubahan",
+  "ringkasan": "Memperbaiki, memperluas, meningkat, dan berkurang.",
+  "tataBahasa": [
+    {
+      "judul": "Berangsur-angsur dengan 一天比一天",
+      "pola": "一天比一天 + sifat",
+      "isi": "Pola ini menyatakan perubahan yang terus bertambah dari hari ke hari.",
+      "contoh": [
+        {
+          "hanzi": "天气一天比一天冷。",
+          "pinyin": "Tiānqì yì tiān bǐ yì tiān lěng.",
+          "arti": "Cuaca makin hari makin dingin."
+        },
+        {
+          "hanzi": "他的汉语一天比一天好。",
+          "pinyin": "Tā de Hànyǔ yì tiān bǐ yì tiān hǎo.",
+          "arti": "Bahasa Mandarinnya makin hari makin baik."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "进步",
+      "pinyin": "jìnbù",
+      "arti": "kemajuan; maju",
+      "contoh": {
+        "hanzi": "你的进步很大。",
+        "pinyin": "Nǐ de jìnbù hěn dà.",
+        "arti": "Kemajuanmu besar."
+      },
+      "audio": "kata/8fdb-6b65"
+    },
+    {
+      "hanzi": "改进",
+      "pinyin": "gǎijìn",
+      "arti": "menyempurnakan",
+      "contoh": {
+        "hanzi": "我们要改进工作方法。",
+        "pinyin": "Wǒmen yào gǎijìn gōngzuò fāngfǎ.",
+        "arti": "Kita harus menyempurnakan cara kerja."
+      },
+      "audio": "kata/6539-8fdb"
+    },
+    {
+      "hanzi": "改善",
+      "pinyin": "gǎishàn",
+      "arti": "memperbaiki (kondisi)",
+      "contoh": {
+        "hanzi": "他们的生活改善了。",
+        "pinyin": "Tāmen de shēnghuó gǎishàn le.",
+        "arti": "Kehidupan mereka membaik."
+      },
+      "audio": "kata/6539-5584"
+    },
+    {
+      "hanzi": "改正",
+      "pinyin": "gǎizhèng",
+      "arti": "membetulkan (kesalahan)",
+      "contoh": {
+        "hanzi": "请改正这些错误。",
+        "pinyin": "Qǐng gǎizhèng zhèxiē cuòwù.",
+        "arti": "Betulkan kesalahan-kesalahan ini."
+      },
+      "audio": "kata/6539-6b63"
+    },
+    {
+      "hanzi": "修改",
+      "pinyin": "xiūgǎi",
+      "arti": "merevisi",
+      "contoh": {
+        "hanzi": "论文还需要修改。",
+        "pinyin": "Lùnwén hái xūyào xiūgǎi.",
+        "arti": "Skripsinya masih perlu direvisi."
+      },
+      "audio": "kata/4fee-6539"
+    },
+    {
+      "hanzi": "完善",
+      "pinyin": "wánshàn",
+      "arti": "melengkapi; lengkap sempurna",
+      "contoh": {
+        "hanzi": "我们要完善服务。",
+        "pinyin": "Wǒmen yào wánshàn fúwù.",
+        "arti": "Kita harus menyempurnakan layanan."
+      },
+      "audio": "kata/5b8c-5584"
+    },
+    {
+      "hanzi": "更新",
+      "pinyin": "gēngxīn",
+      "arti": "memperbarui",
+      "contoh": {
+        "hanzi": "网站每天更新。",
+        "pinyin": "Wǎngzhàn měi tiān gēngxīn.",
+        "arti": "Situsnya diperbarui setiap hari."
+      },
+      "audio": "kata/66f4-65b0"
+    },
+    {
+      "hanzi": "创新",
+      "pinyin": "chuàngxīn",
+      "arti": "berinovasi; inovasi",
+      "contoh": {
+        "hanzi": "科技需要创新。",
+        "pinyin": "Kējì xūyào chuàngxīn.",
+        "arti": "Teknologi memerlukan inovasi."
+      },
+      "audio": "kata/521b-65b0"
+    },
+    {
+      "hanzi": "升",
+      "pinyin": "shēng",
+      "arti": "naik; menaikkan",
+      "contoh": {
+        "hanzi": "太阳升起来了。",
+        "pinyin": "Tàiyáng shēng qǐlái le.",
+        "arti": "Matahari sudah terbit."
+      },
+      "audio": "suku/sheng1"
+    },
+    {
+      "hanzi": "升级",
+      "pinyin": "shēngjí",
+      "arti": "naik tingkat; peningkatan versi",
+      "contoh": {
+        "hanzi": "手机系统该升级了。",
+        "pinyin": "Shǒujī xìtǒng gāi shēngjí le.",
+        "arti": "Sistem ponselnya sudah waktunya ditingkatkan."
+      }
+    },
+    {
+      "hanzi": "上升",
+      "pinyin": "shàngshēng",
+      "arti": "menanjak; naik",
+      "contoh": {
+        "hanzi": "气温在慢慢上升。",
+        "pinyin": "Qìwēn zài mànmàn shàngshēng.",
+        "arti": "Suhu perlahan naik."
+      },
+      "audio": "kata/4e0a-5347"
+    },
+    {
+      "hanzi": "上涨",
+      "pinyin": "shàngzhǎng",
+      "arti": "meningkat (harga, air)",
+      "contoh": {
+        "hanzi": "河水上涨了。",
+        "pinyin": "Héshuǐ shàngzhǎng le.",
+        "arti": "Air sungai naik."
+      },
+      "audio": "kata/4e0a-6da8"
+    },
+    {
+      "hanzi": "涨",
+      "pinyin": "zhǎng",
+      "arti": "naik (harga; ringkas)",
+      "contoh": {
+        "hanzi": "房租又涨了。",
+        "pinyin": "Fángzū yòu zhǎng le.",
+        "arti": "Sewa rumah naik lagi."
+      },
+      "audio": "suku/zhang3"
+    },
+    {
+      "hanzi": "提升",
+      "pinyin": "tíshēng",
+      "arti": "menaikkan (mutu, jabatan)",
+      "contoh": {
+        "hanzi": "他想提升自己的能力。",
+        "pinyin": "Tā xiǎng tíshēng zìjǐ de nénglì.",
+        "arti": "Dia ingin meningkatkan kemampuannya."
+      },
+      "audio": "kata/63d0-5347"
+    },
+    {
+      "hanzi": "增",
+      "pinyin": "zēng",
+      "arti": "menambah (ringkas)",
+      "contoh": {
+        "hanzi": "公司今年增人了。",
+        "pinyin": "Gōngsī jīnnián zēng rén le.",
+        "arti": "Perusahaan menambah orang tahun ini."
+      },
+      "audio": "suku/zeng1"
+    },
+    {
+      "hanzi": "增强",
+      "pinyin": "zēngqiáng",
+      "arti": "memperkuat (daya, percaya diri)",
+      "contoh": {
+        "hanzi": "锻炼能增强体力。",
+        "pinyin": "Duànliàn néng zēngqiáng tǐlì.",
+        "arti": "Berolahraga bisa memperkuat stamina."
+      },
+      "audio": "kata/589e-5f3a"
+    },
+    {
+      "hanzi": "增进",
+      "pinyin": "zēngjìn",
+      "arti": "mempererat; meningkatkan (hubungan)",
+      "contoh": {
+        "hanzi": "旅行增进了我们的友谊。",
+        "pinyin": "Lǚxíng zēngjìn le wǒmen de yǒuyì.",
+        "arti": "Perjalanan itu mempererat persahabatan kami."
+      },
+      "audio": "kata/589e-8fdb"
+    },
+    {
+      "hanzi": "扩大",
+      "pinyin": "kuòdà",
+      "arti": "memperluas",
+      "contoh": {
+        "hanzi": "公司扩大了规模。",
+        "pinyin": "Gōngsī kuòdà le guīmó.",
+        "arti": "Perusahaan memperluas skalanya."
+      },
+      "audio": "kata/6269-5927"
+    },
+    {
+      "hanzi": "缩小",
+      "pinyin": "suōxiǎo",
+      "arti": "memperkecil",
+      "contoh": {
+        "hanzi": "请把图片缩小。",
+        "pinyin": "Qǐng bǎ túpiàn suōxiǎo.",
+        "arti": "Tolong perkecil gambarnya."
+      },
+      "audio": "kata/7f29-5c0f"
+    },
+    {
+      "hanzi": "缩短",
+      "pinyin": "suōduǎn",
+      "arti": "mempersingkat",
+      "contoh": {
+        "hanzi": "高铁缩短了旅行时间。",
+        "pinyin": "Gāotiě suōduǎn le lǚxíng shíjiān.",
+        "arti": "Kereta cepat mempersingkat waktu perjalanan."
+      },
+      "audio": "kata/7f29-77ed"
+    },
+    {
+      "hanzi": "加速",
+      "pinyin": "jiāsù",
+      "arti": "mempercepat laju",
+      "contoh": {
+        "hanzi": "汽车开始加速。",
+        "pinyin": "Qìchē kāishǐ jiāsù.",
+        "arti": "Mobil mulai melaju lebih cepat."
+      },
+      "audio": "kata/52a0-901f"
+    },
+    {
+      "hanzi": "加深",
+      "pinyin": "jiāshēn",
+      "arti": "memperdalam",
+      "contoh": {
+        "hanzi": "这件事加深了他们的误会。",
+        "pinyin": "Zhè jiàn shì jiāshēn le tāmen de wùhuì.",
+        "arti": "Hal ini memperdalam kesalahpahaman mereka."
+      },
+      "audio": "kata/52a0-6df1"
+    },
+    {
+      "hanzi": "转变",
+      "pinyin": "zhuǎnbiàn",
+      "arti": "beralih; peralihan",
+      "contoh": {
+        "hanzi": "他的态度转变了。",
+        "pinyin": "Tā de tàidù zhuǎnbiàn le.",
+        "arti": "Sikapnya beralih."
+      },
+      "audio": "kata/8f6c-53d8"
+    },
+    {
+      "hanzi": "变动",
+      "pinyin": "biàndòng",
+      "arti": "perubahan (jadwal, posisi)",
+      "contoh": {
+        "hanzi": "计划有一点儿变动。",
+        "pinyin": "Jìhuà yǒu yìdiǎnr biàndòng.",
+        "arti": "Ada sedikit perubahan rencana."
+      },
+      "audio": "kata/53d8-52a8"
+    },
+    {
+      "hanzi": "好转",
+      "pinyin": "hǎozhuǎn",
+      "arti": "membaik",
+      "contoh": {
+        "hanzi": "天气终于好转了。",
+        "pinyin": "Tiānqì zhōngyú hǎozhuǎn le.",
+        "arti": "Cuaca akhirnya membaik."
+      },
+      "audio": "kata/597d-8f6c"
+    },
+    {
+      "hanzi": "化",
+      "pinyin": "huà",
+      "arti": "meleleh; menjadi (akhiran)",
+      "contoh": {
+        "hanzi": "冰激凌化了。",
+        "pinyin": "Bīngjīlíng huà le.",
+        "arti": "Es krimnya meleleh."
+      },
+      "audio": "suku/hua4"
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "id": "penggerak",
+  "judul": "Mendorong dan menghasilkan",
+  "ringkasan": "Memicu, membawa, menyebabkan, dan memengaruhi.",
+  "tataBahasa": [
+    {
+      "judul": "Menyebabkan perasaan dengan 令人",
+      "pola": "令人 + perasaan",
+      "isi": "令人 berarti “membuat orang (merasa)” dan lazim dalam bahasa tulis.",
+      "contoh": [
+        {
+          "hanzi": "这个结果令人满意。",
+          "pinyin": "Zhège jiéguǒ lìng rén mǎnyì.",
+          "arti": "Hasil ini memuaskan."
+        },
+        {
+          "hanzi": "他的话令人感动。",
+          "pinyin": "Tā de huà lìng rén gǎndòng.",
+          "arti": "Kata-katanya mengharukan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "推动",
+      "pinyin": "tuīdòng",
+      "arti": "menggerakkan; memajukan",
+      "contoh": {
+        "hanzi": "科技推动社会进步。",
+        "pinyin": "Kējì tuīdòng shèhuì jìnbù.",
+        "arti": "Teknologi memajukan masyarakat."
+      },
+      "audio": "kata/63a8-52a8"
+    },
+    {
+      "hanzi": "推进",
+      "pinyin": "tuījìn",
+      "arti": "mendorong maju",
+      "contoh": {
+        "hanzi": "项目推进得很顺利。",
+        "pinyin": "Xiàngmù tuījìn de hěn shùnlì.",
+        "arti": "Proyek berjalan maju dengan lancar."
+      },
+      "audio": "kata/63a8-8fdb"
+    },
+    {
+      "hanzi": "推广",
+      "pinyin": "tuīguǎng",
+      "arti": "menyebarluaskan",
+      "contoh": {
+        "hanzi": "这个方法值得推广。",
+        "pinyin": "Zhège fāngfǎ zhídé tuīguǎng.",
+        "arti": "Metode ini layak disebarluaskan."
+      },
+      "audio": "kata/63a8-5e7f"
+    },
+    {
+      "hanzi": "推荐",
+      "pinyin": "tuījiàn",
+      "arti": "merekomendasikan",
+      "contoh": {
+        "hanzi": "你能推荐一本书吗？",
+        "pinyin": "Nǐ néng tuījiàn yì běn shū ma?",
+        "arti": "Bisakah kamu merekomendasikan sebuah buku?"
+      },
+      "audio": "kata/63a8-8350"
+    },
+    {
+      "hanzi": "促进",
+      "pinyin": "cùjìn",
+      "arti": "memacu (perkembangan)",
+      "contoh": {
+        "hanzi": "旅游促进了经济发展。",
+        "pinyin": "Lǚyóu cùjìn le jīngjì fāzhǎn.",
+        "arti": "Pariwisata memacu perkembangan ekonomi."
+      },
+      "audio": "kata/4fc3-8fdb"
+    },
+    {
+      "hanzi": "促使",
+      "pinyin": "cùshǐ",
+      "arti": "mendorong (seseorang berbuat)",
+      "contoh": {
+        "hanzi": "什么促使你学汉语？",
+        "pinyin": "Shénme cùshǐ nǐ xué Hànyǔ?",
+        "arti": "Apa yang mendorongmu belajar Mandarin?"
+      },
+      "audio": "kata/4fc3-4f7f"
+    },
+    {
+      "hanzi": "带动",
+      "pinyin": "dàidòng",
+      "arti": "menarik serta; memicu gerak",
+      "contoh": {
+        "hanzi": "一个人带动了全班。",
+        "pinyin": "Yí gè rén dàidòng le quán bān.",
+        "arti": "Satu orang menggerakkan seluruh kelas."
+      },
+      "audio": "kata/5e26-52a8"
+    },
+    {
+      "hanzi": "导致",
+      "pinyin": "dǎozhì",
+      "arti": "mengakibatkan",
+      "contoh": {
+        "hanzi": "粗心导致了失败。",
+        "pinyin": "Cūxīn dǎozhì le shībài.",
+        "arti": "Kecerobohan mengakibatkan kegagalan."
+      },
+      "audio": "kata/5bfc-81f4"
+    },
+    {
+      "hanzi": "造成",
+      "pinyin": "zàochéng",
+      "arti": "menimbulkan (akibat buruk)",
+      "contoh": {
+        "hanzi": "暴雨造成了交通事故。",
+        "pinyin": "Bàoyǔ zàochéng le jiāotōng shìgù.",
+        "arti": "Hujan deras menimbulkan kecelakaan lalu lintas."
+      }
+    },
+    {
+      "hanzi": "刺激",
+      "pinyin": "cìjī",
+      "arti": "merangsang; menegangkan",
+      "contoh": {
+        "hanzi": "这个游戏很刺激。",
+        "pinyin": "Zhège yóuxì hěn cìjī.",
+        "arti": "Permainan ini menegangkan."
+      },
+      "audio": "kata/523a-6fc0"
+    },
+    {
+      "hanzi": "令",
+      "pinyin": "lìng",
+      "arti": "membuat (merasa)",
+      "contoh": {
+        "hanzi": "这个消息令人吃惊。",
+        "pinyin": "Zhège xiāoxi lìng rén chījīng.",
+        "arti": "Kabar ini mengejutkan."
+      },
+      "audio": "suku/ling4"
+    },
+    {
+      "hanzi": "形成",
+      "pinyin": "xíngchéng",
+      "arti": "terbentuk",
+      "contoh": {
+        "hanzi": "他形成了早起的习惯。",
+        "pinyin": "Tā xíngchéng le zǎo qǐ de xíguàn.",
+        "arti": "Kebiasaan bangun paginya sudah terbentuk."
+      },
+      "audio": "kata/5f62-6210"
+    },
+    {
+      "hanzi": "创造",
+      "pinyin": "chuàngzào",
+      "arti": "menciptakan",
+      "contoh": {
+        "hanzi": "劳动创造了美好的生活。",
+        "pinyin": "Láodòng chuàngzào le měihǎo de shēnghuó.",
+        "arti": "Kerja menciptakan kehidupan yang indah."
+      },
+      "audio": "kata/521b-9020"
+    },
+    {
+      "hanzi": "发挥",
+      "pinyin": "fāhuī",
+      "arti": "mengerahkan (kemampuan)",
+      "contoh": {
+        "hanzi": "他在比赛中发挥得很好。",
+        "pinyin": "Tā zài bǐsài zhōng fāhuī de hěn hǎo.",
+        "arti": "Dia tampil baik dalam pertandingan."
+      },
+      "audio": "kata/53d1-6325"
+    },
+    {
+      "hanzi": "发起",
+      "pinyin": "fāqǐ",
+      "arti": "memprakarsai",
+      "contoh": {
+        "hanzi": "他发起了这次活动。",
+        "pinyin": "Tā fāqǐ le zhè cì huódòng.",
+        "arti": "Dia memprakarsai kegiatan ini."
+      },
+      "audio": "kata/53d1-8d77"
+    },
+    {
+      "hanzi": "发表",
+      "pinyin": "fābiǎo",
+      "arti": "menerbitkan; mengutarakan",
+      "contoh": {
+        "hanzi": "他发表了一篇文章。",
+        "pinyin": "Tā fābiǎo le yì piān wénzhāng.",
+        "arti": "Dia menerbitkan sebuah artikel."
+      },
+      "audio": "kata/53d1-8868"
+    },
+    {
+      "hanzi": "开展",
+      "pinyin": "kāizhǎn",
+      "arti": "melancarkan; menggelar",
+      "contoh": {
+        "hanzi": "学校开展了读书活动。",
+        "pinyin": "Xuéxiào kāizhǎn le dúshū huódòng.",
+        "arti": "Sekolah menggelar kegiatan membaca."
+      },
+      "audio": "kata/5f00-5c55"
+    },
+    {
+      "hanzi": "展开",
+      "pinyin": "zhǎnkāi",
+      "arti": "membentangkan; memulai (diskusi)",
+      "contoh": {
+        "hanzi": "大家展开了讨论。",
+        "pinyin": "Dàjiā zhǎnkāi le tǎolùn.",
+        "arti": "Semua memulai diskusi."
+      },
+      "audio": "kata/5c55-5f00"
+    },
+    {
+      "hanzi": "展示",
+      "pinyin": "zhǎnshì",
+      "arti": "memperlihatkan",
+      "contoh": {
+        "hanzi": "请展示一下你的作品。",
+        "pinyin": "Qǐng zhǎnshì yíxià nǐ de zuòpǐn.",
+        "arti": "Perlihatkan karyamu."
+      }
+    },
+    {
+      "hanzi": "展现",
+      "pinyin": "zhǎnxiàn",
+      "arti": "memancarkan; menampilkan",
+      "contoh": {
+        "hanzi": "这部电影展现了农村生活。",
+        "pinyin": "Zhè bù diànyǐng zhǎnxiàn le nóngcūn shēnghuó.",
+        "arti": "Film ini menampilkan kehidupan desa."
+      },
+      "audio": "kata/5c55-73b0"
+    },
+    {
+      "hanzi": "体现",
+      "pinyin": "tǐxiàn",
+      "arti": "mewujudkan; tecermin",
+      "contoh": {
+        "hanzi": "这体现了他的能力。",
+        "pinyin": "Zhè tǐxiàn le tā de nénglì.",
+        "arti": "Ini mencerminkan kemampuannya."
+      },
+      "audio": "kata/4f53-73b0"
+    },
+    {
+      "hanzi": "开发",
+      "pinyin": "kāifā",
+      "arti": "mengembangkan; membuka (lahan)",
+      "contoh": {
+        "hanzi": "他们开发了一个新软件。",
+        "pinyin": "Tāmen kāifā le yí gè xīn ruǎnjiàn.",
+        "arti": "Mereka mengembangkan perangkat lunak baru."
+      },
+      "audio": "kata/5f00-53d1"
+    },
+    {
+      "hanzi": "引进",
+      "pinyin": "yǐnjìn",
+      "arti": "mendatangkan (dari luar)",
+      "contoh": {
+        "hanzi": "公司引进了新技术。",
+        "pinyin": "Gōngsī yǐnjìn le xīn jìshù.",
+        "arti": "Perusahaan mendatangkan teknologi baru."
+      },
+      "audio": "kata/5f15-8fdb"
+    },
+    {
+      "hanzi": "普及",
+      "pinyin": "pǔjí",
+      "arti": "memasyarakatkan; merata",
+      "contoh": {
+        "hanzi": "智能手机已经普及了。",
+        "pinyin": "Zhìnéng shǒujī yǐjīng pǔjí le.",
+        "arti": "Ponsel pintar sudah merata."
+      },
+      "audio": "kata/666e-53ca"
+    },
+    {
+      "hanzi": "后果",
+      "pinyin": "hòuguǒ",
+      "arti": "akibat (buruk)",
+      "contoh": {
+        "hanzi": "你想过后果吗？",
+        "pinyin": "Nǐ xiǎng guo hòuguǒ ma?",
+        "arti": "Pernahkah kamu memikirkan akibatnya?"
+      },
+      "audio": "kata/540e-679c"
+    }
+  ]
+}

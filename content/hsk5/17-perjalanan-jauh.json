@@ -1,0 +1,260 @@
+{
+  "id": "perjalanan-jauh",
+  "judul": "Perjalanan jauh",
+  "ringkasan": "Agen perjalanan, bea cukai, penerbangan, dan tiba di tujuan.",
+  "tataBahasa": [
+    {
+      "judul": "Menghitung keberangkatan dengan 班",
+      "pola": "angka + 班 + kendaraan",
+      "isi": "班 menjadi kata penggolong untuk kendaraan yang berangkat menurut jadwal.",
+      "contoh": [
+        {
+          "hanzi": "下一班飞机几点起飞？",
+          "pinyin": "Xià yì bān fēijī jǐ diǎn qǐfēi?",
+          "arti": "Penerbangan berikutnya berangkat jam berapa?"
+        },
+        {
+          "hanzi": "我坐最后一班车回家。",
+          "pinyin": "Wǒ zuò zuìhòu yì bān chē huí jiā.",
+          "arti": "Saya pulang naik bus terakhir."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "旅行社",
+      "pinyin": "lǚxíngshè",
+      "arti": "agen perjalanan",
+      "contoh": {
+        "hanzi": "我们通过旅行社订了票。",
+        "pinyin": "Wǒmen tōngguò lǚxíngshè dìng le piào.",
+        "arti": "Kami memesan tiket melalui agen perjalanan."
+      }
+    },
+    {
+      "hanzi": "行程",
+      "pinyin": "xíngchéng",
+      "arti": "rencana perjalanan",
+      "contoh": {
+        "hanzi": "导游介绍了今天的行程。",
+        "pinyin": "Dǎoyóu jièshào le jīntiān de xíngchéng.",
+        "arti": "Pemandu menjelaskan rencana perjalanan hari ini."
+      },
+      "audio": "kata/884c-7a0b"
+    },
+    {
+      "hanzi": "游览",
+      "pinyin": "yóulǎn",
+      "arti": "berkeliling melihat-lihat (tempat wisata)",
+      "contoh": {
+        "hanzi": "我们游览了三个景点。",
+        "pinyin": "Wǒmen yóulǎn le sān gè jǐngdiǎn.",
+        "arti": "Kami mengunjungi tiga objek wisata."
+      },
+      "audio": "kata/6e38-89c8"
+    },
+    {
+      "hanzi": "长途",
+      "pinyin": "chángtú",
+      "arti": "jarak jauh",
+      "contoh": {
+        "hanzi": "长途旅行很累。",
+        "pinyin": "Chángtú lǚxíng hěn lèi.",
+        "arti": "Perjalanan jauh melelahkan."
+      },
+      "audio": "kata/957f-9014"
+    },
+    {
+      "hanzi": "往返",
+      "pinyin": "wǎngfǎn",
+      "arti": "pulang pergi",
+      "contoh": {
+        "hanzi": "我要一张往返票。",
+        "pinyin": "Wǒ yào yì zhāng wǎngfǎn piào.",
+        "arti": "Saya mau tiket pulang pergi."
+      },
+      "audio": "kata/5f80-8fd4"
+    },
+    {
+      "hanzi": "预订",
+      "pinyin": "yùdìng",
+      "arti": "memesan di muka",
+      "contoh": {
+        "hanzi": "房间已经预订好了。",
+        "pinyin": "Fángjiān yǐjīng yùdìng hǎo le.",
+        "arti": "Kamarnya sudah dipesan."
+      },
+      "audio": "kata/9884-8ba2"
+    },
+    {
+      "hanzi": "住宿",
+      "pinyin": "zhùsù",
+      "arti": "penginapan; menginap",
+      "contoh": {
+        "hanzi": "学校提供住宿。",
+        "pinyin": "Xuéxiào tígōng zhùsù.",
+        "arti": "Sekolah menyediakan tempat menginap."
+      }
+    },
+    {
+      "hanzi": "海关",
+      "pinyin": "hǎiguān",
+      "arti": "bea cukai",
+      "contoh": {
+        "hanzi": "过海关要检查行李。",
+        "pinyin": "Guò hǎiguān yào jiǎnchá xíngli.",
+        "arti": "Melewati bea cukai, bagasi diperiksa."
+      },
+      "audio": "kata/6d77-5173"
+    },
+    {
+      "hanzi": "飞行",
+      "pinyin": "fēixíng",
+      "arti": "terbang",
+      "contoh": {
+        "hanzi": "飞行时间是五个小时。",
+        "pinyin": "Fēixíng shíjiān shì wǔ gè xiǎoshí.",
+        "arti": "Waktu terbangnya lima jam."
+      },
+      "audio": "kata/98de-884c"
+    },
+    {
+      "hanzi": "飞行员",
+      "pinyin": "fēixíngyuán",
+      "arti": "pilot",
+      "contoh": {
+        "hanzi": "他从小想当飞行员。",
+        "pinyin": "Tā cóng xiǎo xiǎng dāng fēixíngyuán.",
+        "arti": "Sejak kecil dia ingin menjadi pilot."
+      }
+    },
+    {
+      "hanzi": "乘务员",
+      "pinyin": "chéngwùyuán",
+      "arti": "pramugari; awak kabin",
+      "contoh": {
+        "hanzi": "乘务员给我们送来了饮料。",
+        "pinyin": "Chéngwùyuán gěi wǒmen sòng lái le yǐnliào.",
+        "arti": "Awak kabin mengantarkan minuman kepada kami."
+      },
+      "audio": "kata/4e58-52a1-5458"
+    },
+    {
+      "hanzi": "到达",
+      "pinyin": "dàodá",
+      "arti": "tiba di",
+      "contoh": {
+        "hanzi": "火车几点到达北京？",
+        "pinyin": "Huǒchē jǐ diǎn dàodá Běijīng?",
+        "arti": "Pukul berapa kereta tiba di Beijing?"
+      },
+      "audio": "kata/5230-8fbe"
+    },
+    {
+      "hanzi": "前往",
+      "pinyin": "qiánwǎng",
+      "arti": "menuju ke",
+      "contoh": {
+        "hanzi": "他们明天前往上海。",
+        "pinyin": "Tāmen míngtiān qiánwǎng Shànghǎi.",
+        "arti": "Besok mereka menuju ke Shanghai."
+      },
+      "audio": "kata/524d-5f80"
+    },
+    {
+      "hanzi": "返回",
+      "pinyin": "fǎnhuí",
+      "arti": "kembali ke",
+      "contoh": {
+        "hanzi": "我们下午返回学校。",
+        "pinyin": "Wǒmen xiàwǔ fǎnhuí xuéxiào.",
+        "arti": "Kami kembali ke sekolah siang nanti."
+      },
+      "audio": "kata/8fd4-56de"
+    },
+    {
+      "hanzi": "停留",
+      "pinyin": "tíngliú",
+      "arti": "singgah; berhenti sebentar",
+      "contoh": {
+        "hanzi": "飞机在这里停留一个小时。",
+        "pinyin": "Fēijī zài zhèlǐ tíngliú yí gè xiǎoshí.",
+        "arti": "Pesawat singgah di sini satu jam."
+      },
+      "audio": "kata/505c-7559"
+    },
+    {
+      "hanzi": "时差",
+      "pinyin": "shíchā",
+      "arti": "perbedaan waktu",
+      "contoh": {
+        "hanzi": "两个国家有六个小时的时差。",
+        "pinyin": "Liǎng gè guójiā yǒu liù gè xiǎoshí de shíchā.",
+        "arti": "Kedua negara berbeda waktu enam jam."
+      }
+    },
+    {
+      "hanzi": "迷路",
+      "pinyin": "mílù",
+      "arti": "tersesat",
+      "contoh": {
+        "hanzi": "别担心，我不会迷路。",
+        "pinyin": "Bié dānxīn, wǒ bú huì mílù.",
+        "arti": "Jangan khawatir, saya tidak akan tersesat."
+      }
+    },
+    {
+      "hanzi": "一路",
+      "pinyin": "yílù",
+      "arti": "sepanjang jalan",
+      "contoh": {
+        "hanzi": "一路上我们聊得很开心。",
+        "pinyin": "Yílù shang wǒmen liáo de hěn kāixīn.",
+        "arti": "Sepanjang jalan kami mengobrol dengan gembira."
+      }
+    },
+    {
+      "hanzi": "一路顺风",
+      "pinyin": "yílù-shùnfēng",
+      "arti": "selamat jalan",
+      "contoh": {
+        "hanzi": "祝你一路顺风！",
+        "pinyin": "Zhù nǐ yílù-shùnfēng!",
+        "arti": "Selamat jalan!"
+      },
+      "audio": "kata/4e00-8def-987a-98ce"
+    },
+    {
+      "hanzi": "平安",
+      "pinyin": "píng'ān",
+      "arti": "selamat; aman sentosa",
+      "contoh": {
+        "hanzi": "到了给我发个平安短信。",
+        "pinyin": "Dào le gěi wǒ fā gè píng'ān duǎnxìn.",
+        "arti": "Kalau sudah sampai, kabari saya bahwa kamu selamat."
+      },
+      "audio": "kata/5e73-5b89"
+    },
+    {
+      "hanzi": "欧洲",
+      "pinyin": "Ōuzhōu",
+      "arti": "Eropa",
+      "contoh": {
+        "hanzi": "我打算去欧洲旅行。",
+        "pinyin": "Wǒ dǎsuàn qù Ōuzhōu lǚxíng.",
+        "arti": "Saya berencana bepergian ke Eropa."
+      }
+    },
+    {
+      "hanzi": "非洲",
+      "pinyin": "Fēizhōu",
+      "arti": "Afrika",
+      "contoh": {
+        "hanzi": "非洲有很多大象。",
+        "pinyin": "Fēizhōu yǒu hěn duō dàxiàng.",
+        "arti": "Di Afrika ada banyak gajah."
+      }
+    }
+  ]
+}

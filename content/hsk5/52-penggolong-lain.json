@@ -1,0 +1,277 @@
+{
+  "id": "penggolong-lain",
+  "judul": "Kata penggolong dan pengelompokan",
+  "ringkasan": "Batang, butir, tingkat, set, dan urutan A atau B.",
+  "tataBahasa": [
+    {
+      "judul": "Menghitung kejadian dengan 起",
+      "pola": "angka + 起 + kejadian",
+      "isi": "起 menjadi kata penggolong untuk kejadian, terutama kecelakaan dan perkara.",
+      "contoh": [
+        {
+          "hanzi": "昨天发生了一起事故。",
+          "pinyin": "Zuótiān fāshēng le yì qǐ shìgù.",
+          "arti": "Kemarin terjadi satu kecelakaan."
+        },
+        {
+          "hanzi": "这起事故很严重。",
+          "pinyin": "Zhè qǐ shìgù hěn yánzhòng.",
+          "arti": "Kecelakaan ini parah."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "根",
+      "pinyin": "gēn",
+      "arti": "batang (kata penggolong); akar",
+      "contoh": {
+        "hanzi": "桌子上有一根香蕉。",
+        "pinyin": "Zhuōzi shang yǒu yì gēn xiāngjiāo.",
+        "arti": "Di atas meja ada sebuah pisang."
+      },
+      "audio": "suku/gen1"
+    },
+    {
+      "hanzi": "颗",
+      "pinyin": "kē",
+      "arti": "butir (kata penggolong)",
+      "contoh": {
+        "hanzi": "他掉了一颗牙。",
+        "pinyin": "Tā diào le yì kē yá.",
+        "arti": "Sebuah giginya tanggal."
+      },
+      "audio": "suku/ke1"
+    },
+    {
+      "hanzi": "支",
+      "pinyin": "zhī",
+      "arti": "kata penggolong untuk pena atau lagu",
+      "contoh": {
+        "hanzi": "我买了两支铅笔。",
+        "pinyin": "Wǒ mǎi le liǎng zhī qiānbǐ.",
+        "arti": "Saya membeli dua batang pensil."
+      },
+      "audio": "suku/zhi1"
+    },
+    {
+      "hanzi": "册",
+      "pinyin": "cè",
+      "arti": "jilid (kata penggolong)",
+      "contoh": {
+        "hanzi": "这套书一共三册。",
+        "pinyin": "Zhè tào shū yígòng sān cè.",
+        "arti": "Seri buku ini semuanya tiga jilid."
+      },
+      "audio": "suku/ce4"
+    },
+    {
+      "hanzi": "套",
+      "pinyin": "tào",
+      "arti": "set; perangkat",
+      "contoh": {
+        "hanzi": "我租了一套房子。",
+        "pinyin": "Wǒ zū le yí tào fángzi.",
+        "arti": "Saya menyewa sebuah rumah."
+      },
+      "audio": "suku/tao4"
+    },
+    {
+      "hanzi": "副",
+      "pinyin": "fù",
+      "arti": "sepasang (kata penggolong); wakil",
+      "contoh": {
+        "hanzi": "他戴着一副眼镜。",
+        "pinyin": "Tā dài zhe yí fù yǎnjìng.",
+        "arti": "Dia memakai kacamata."
+      },
+      "audio": "suku/fu4"
+    },
+    {
+      "hanzi": "匹",
+      "pinyin": "pǐ",
+      "arti": "ekor (kuda); kata penggolong kain",
+      "contoh": {
+        "hanzi": "草地上有三匹马。",
+        "pinyin": "Cǎodì shang yǒu sān pǐ mǎ.",
+        "arti": "Di padang rumput ada tiga ekor kuda."
+      },
+      "audio": "suku/pi3"
+    },
+    {
+      "hanzi": "架",
+      "pinyin": "jià",
+      "arti": "unit (pesawat, piano); rak",
+      "contoh": {
+        "hanzi": "机场停着几架飞机。",
+        "pinyin": "Jīchǎng tíng zhe jǐ jià fēijī.",
+        "arti": "Di bandara terparkir beberapa pesawat."
+      },
+      "audio": "suku/jia4"
+    },
+    {
+      "hanzi": "批",
+      "pinyin": "pī",
+      "arti": "gelombang; partai (kata penggolong)",
+      "contoh": {
+        "hanzi": "这批货明天到。",
+        "pinyin": "Zhè pī huò míngtiān dào.",
+        "arti": "Kiriman barang ini tiba besok."
+      },
+      "audio": "suku/pi1"
+    },
+    {
+      "hanzi": "阵",
+      "pinyin": "zhèn",
+      "arti": "sebentar; kata penggolong hujan atau angin",
+      "contoh": {
+        "hanzi": "刚才下了一阵雨。",
+        "pinyin": "Gāngcái xià le yí zhèn yǔ.",
+        "arti": "Tadi turun hujan sebentar."
+      },
+      "audio": "suku/zhen4"
+    },
+    {
+      "hanzi": "届",
+      "pinyin": "jiè",
+      "arti": "angkatan; penyelenggaraan ke-",
+      "contoh": {
+        "hanzi": "这是第三届运动会。",
+        "pinyin": "Zhè shì dì sān jiè yùndònghuì.",
+        "arti": "Ini pekan olahraga ketiga."
+      },
+      "audio": "suku/jie4"
+    },
+    {
+      "hanzi": "级",
+      "pinyin": "jí",
+      "arti": "tingkat; kelas",
+      "contoh": {
+        "hanzi": "他通过了汉语四级考试。",
+        "pinyin": "Tā tōngguò le Hànyǔ sì jí kǎoshì.",
+        "arti": "Dia lulus ujian bahasa Mandarin tingkat empat."
+      },
+      "audio": "suku/ji2"
+    },
+    {
+      "hanzi": "集",
+      "pinyin": "jí",
+      "arti": "episode; mengumpulkan",
+      "contoh": {
+        "hanzi": "这个电视剧有三十集。",
+        "pinyin": "Zhège diànshìjù yǒu sānshí jí.",
+        "arti": "Serial ini punya tiga puluh episode."
+      },
+      "audio": "suku/ji2"
+    },
+    {
+      "hanzi": "类",
+      "pinyin": "lèi",
+      "arti": "macam; golongan",
+      "contoh": {
+        "hanzi": "我喜欢看这类书。",
+        "pinyin": "Wǒ xǐhuan kàn zhè lèi shū.",
+        "arti": "Saya suka membaca buku semacam ini."
+      },
+      "audio": "suku/lei4"
+    },
+    {
+      "hanzi": "类型",
+      "pinyin": "lèixíng",
+      "arti": "tipe",
+      "contoh": {
+        "hanzi": "你喜欢什么类型的电影？",
+        "pinyin": "Nǐ xǐhuan shénme lèixíng de diànyǐng?",
+        "arti": "Kamu suka film tipe apa?"
+      },
+      "audio": "kata/7c7b-578b"
+    },
+    {
+      "hanzi": "甲",
+      "pinyin": "jiǎ",
+      "arti": "yang pertama; A",
+      "contoh": {
+        "hanzi": "甲队赢了乙队。",
+        "pinyin": "Jiǎ duì yíng le yǐ duì.",
+        "arti": "Tim A menang atas tim B."
+      },
+      "audio": "suku/jia3"
+    },
+    {
+      "hanzi": "乙",
+      "pinyin": "yǐ",
+      "arti": "yang kedua; B",
+      "contoh": {
+        "hanzi": "我在乙班。",
+        "pinyin": "Wǒ zài yǐ bān.",
+        "arti": "Saya di kelas B."
+      },
+      "audio": "suku/yi3"
+    },
+    {
+      "hanzi": "单",
+      "pinyin": "dān",
+      "arti": "tunggal; ganjil; lembar catatan",
+      "contoh": {
+        "hanzi": "我想要一个单人间。",
+        "pinyin": "Wǒ xiǎng yào yí gè dānrénjiān.",
+        "arti": "Saya mau kamar untuk satu orang."
+      },
+      "audio": "suku/dan1"
+    },
+    {
+      "hanzi": "单一",
+      "pinyin": "dānyī",
+      "arti": "hanya satu macam",
+      "contoh": {
+        "hanzi": "饮食不要太单一。",
+        "pinyin": "Yǐnshí búyào tài dānyī.",
+        "arti": "Jangan makan yang itu-itu saja."
+      }
+    },
+    {
+      "hanzi": "唯一",
+      "pinyin": "wéiyī",
+      "arti": "satu-satunya",
+      "contoh": {
+        "hanzi": "他是我唯一的朋友。",
+        "pinyin": "Tā shì wǒ wéiyī de péngyou.",
+        "arti": "Dia satu-satunya teman saya."
+      }
+    },
+    {
+      "hanzi": "同一",
+      "pinyin": "tóngyī",
+      "arti": "yang sama; satu",
+      "contoh": {
+        "hanzi": "我们住在同一个小区。",
+        "pinyin": "Wǒmen zhù zài tóngyī gè xiǎoqū.",
+        "arti": "Kami tinggal di kompleks yang sama."
+      },
+      "audio": "kata/540c-4e00"
+    },
+    {
+      "hanzi": "齐",
+      "pinyin": "qí",
+      "arti": "rapi; lengkap",
+      "contoh": {
+        "hanzi": "人都到齐了。",
+        "pinyin": "Rén dōu dào qí le.",
+        "arti": "Semua orang sudah lengkap."
+      },
+      "audio": "suku/qi2"
+    },
+    {
+      "hanzi": "排列",
+      "pinyin": "páiliè",
+      "arti": "menyusun berurutan",
+      "contoh": {
+        "hanzi": "请按大小排列。",
+        "pinyin": "Qǐng àn dàxiǎo páiliè.",
+        "arti": "Susunlah menurut ukuran."
+      },
+      "audio": "kata/6392-5217"
+    }
+  ]
+}

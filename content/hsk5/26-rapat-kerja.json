@@ -1,0 +1,277 @@
+{
+  "id": "rapat-kerja",
+  "judul": "Rapat dan tim",
+  "ringkasan": "Laporan, jadwal, membagi tugas, dan persetujuan.",
+  "tataBahasa": [
+    {
+      "judul": "Membahas soal dengan 就",
+      "pola": "就 + topik + kata kerja",
+      "isi": "Dalam bahasa resmi, 就 di depan topik berarti “mengenai”.",
+      "contoh": [
+        {
+          "hanzi": "大家就这个问题进行了讨论。",
+          "pinyin": "Dàjiā jiù zhège wèntí jìnxíng le tǎolùn.",
+          "arti": "Semua berdiskusi mengenai masalah ini."
+        },
+        {
+          "hanzi": "他就工作计划说了几句。",
+          "pinyin": "Tā jiù gōngzuò jìhuà shuō le jǐ jù.",
+          "arti": "Dia berbicara sedikit mengenai rencana kerja."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "召开",
+      "pinyin": "zhàokāi",
+      "arti": "menyelenggarakan (rapat)",
+      "contoh": {
+        "hanzi": "公司下午召开会议。",
+        "pinyin": "Gōngsī xiàwǔ zhàokāi huìyì.",
+        "arti": "Perusahaan mengadakan rapat siang ini."
+      },
+      "audio": "kata/53ec-5f00"
+    },
+    {
+      "hanzi": "出席",
+      "pinyin": "chūxí",
+      "arti": "hadir (acara resmi)",
+      "contoh": {
+        "hanzi": "校长出席了晚会。",
+        "pinyin": "Xiàozhǎng chūxí le wǎnhuì.",
+        "arti": "Kepala sekolah menghadiri acara malam itu."
+      },
+      "audio": "kata/51fa-5e2d"
+    },
+    {
+      "hanzi": "主持",
+      "pinyin": "zhǔchí",
+      "arti": "memandu acara; memimpin",
+      "contoh": {
+        "hanzi": "今天的会议由我主持。",
+        "pinyin": "Jīntiān de huìyì yóu wǒ zhǔchí.",
+        "arti": "Rapat hari ini saya pimpin."
+      },
+      "audio": "kata/4e3b-6301"
+    },
+    {
+      "hanzi": "发言",
+      "pinyin": "fāyán",
+      "arti": "menyampaikan pendapat",
+      "contoh": {
+        "hanzi": "请大家积极发言。",
+        "pinyin": "Qǐng dàjiā jījí fāyán.",
+        "arti": "Silakan aktif menyampaikan pendapat."
+      },
+      "audio": "kata/53d1-8a00"
+    },
+    {
+      "hanzi": "讲话",
+      "pinyin": "jiǎnghuà",
+      "arti": "berpidato; berbicara",
+      "contoh": {
+        "hanzi": "经理在会上讲话。",
+        "pinyin": "Jīnglǐ zài huì shang jiǎnghuà.",
+        "arti": "Manajer berpidato dalam rapat."
+      },
+      "audio": "kata/8bb2-8bdd"
+    },
+    {
+      "hanzi": "报告",
+      "pinyin": "bàogào",
+      "arti": "laporan; melaporkan",
+      "contoh": {
+        "hanzi": "我正在写报告。",
+        "pinyin": "Wǒ zhèngzài xiě bàogào.",
+        "arti": "Saya sedang menulis laporan."
+      },
+      "audio": "kata/62a5-544a"
+    },
+    {
+      "hanzi": "记录",
+      "pinyin": "jìlù",
+      "arti": "mencatat; catatan",
+      "contoh": {
+        "hanzi": "请记录会议内容。",
+        "pinyin": "Qǐng jìlù huìyì nèiróng.",
+        "arti": "Tolong catat isi rapat."
+      },
+      "audio": "kata/8bb0-5f55"
+    },
+    {
+      "hanzi": "方案",
+      "pinyin": "fāng'àn",
+      "arti": "rancangan rencana",
+      "contoh": {
+        "hanzi": "我们有两个方案。",
+        "pinyin": "Wǒmen yǒu liǎng gè fāng'àn.",
+        "arti": "Kita punya dua rancangan."
+      },
+      "audio": "kata/65b9-6848"
+    },
+    {
+      "hanzi": "项目",
+      "pinyin": "xiàngmù",
+      "arti": "proyek",
+      "contoh": {
+        "hanzi": "这个项目明年完成。",
+        "pinyin": "Zhège xiàngmù míngnián wánchéng.",
+        "arti": "Proyek ini selesai tahun depan."
+      },
+      "audio": "kata/9879-76ee"
+    },
+    {
+      "hanzi": "团队",
+      "pinyin": "tuánduì",
+      "arti": "tim",
+      "contoh": {
+        "hanzi": "我们的团队很年轻。",
+        "pinyin": "Wǒmen de tuánduì hěn niánqīng.",
+        "arti": "Tim kami muda."
+      }
+    },
+    {
+      "hanzi": "成员",
+      "pinyin": "chéngyuán",
+      "arti": "anggota",
+      "contoh": {
+        "hanzi": "团队有六名成员。",
+        "pinyin": "Tuánduì yǒu liù míng chéngyuán.",
+        "arti": "Tim ini punya enam anggota."
+      },
+      "audio": "kata/6210-5458"
+    },
+    {
+      "hanzi": "分配",
+      "pinyin": "fēnpèi",
+      "arti": "membagikan (tugas, dana)",
+      "contoh": {
+        "hanzi": "经理分配了任务。",
+        "pinyin": "Jīnglǐ fēnpèi le rènwu.",
+        "arti": "Manajer membagikan tugas."
+      },
+      "audio": "kata/5206-914d"
+    },
+    {
+      "hanzi": "配合",
+      "pinyin": "pèihé",
+      "arti": "bekerja selaras",
+      "contoh": {
+        "hanzi": "请大家配合一下。",
+        "pinyin": "Qǐng dàjiā pèihé yíxià.",
+        "arti": "Mohon kerja samanya."
+      },
+      "audio": "kata/914d-5408"
+    },
+    {
+      "hanzi": "担任",
+      "pinyin": "dānrèn",
+      "arti": "menjabat sebagai",
+      "contoh": {
+        "hanzi": "他担任球队的队长。",
+        "pinyin": "Tā dānrèn qiúduì de duìzhǎng.",
+        "arti": "Dia menjabat kapten tim."
+      },
+      "audio": "kata/62c5-4efb"
+    },
+    {
+      "hanzi": "从事",
+      "pinyin": "cóngshì",
+      "arti": "bergerak di bidang",
+      "contoh": {
+        "hanzi": "她从事教育工作。",
+        "pinyin": "Tā cóngshì jiàoyù gōngzuò.",
+        "arti": "Dia bergerak di bidang pendidikan."
+      },
+      "audio": "kata/4ece-4e8b"
+    },
+    {
+      "hanzi": "业务",
+      "pinyin": "yèwù",
+      "arti": "urusan pekerjaan; bisnis",
+      "contoh": {
+        "hanzi": "他对业务很熟悉。",
+        "pinyin": "Tā duì yèwù hěn shúxi.",
+        "arti": "Dia menguasai urusan pekerjaannya."
+      },
+      "audio": "kata/4e1a-52a1"
+    },
+    {
+      "hanzi": "批准",
+      "pinyin": "pīzhǔn",
+      "arti": "menyetujui (atasan)",
+      "contoh": {
+        "hanzi": "领导批准了我的申请。",
+        "pinyin": "Lǐngdǎo pīzhǔn le wǒ de shēnqǐng.",
+        "arti": "Atasan menyetujui permohonan saya."
+      },
+      "audio": "kata/6279-51c6"
+    },
+    {
+      "hanzi": "执行",
+      "pinyin": "zhíxíng",
+      "arti": "menjalankan (perintah, rencana)",
+      "contoh": {
+        "hanzi": "我们要按计划执行。",
+        "pinyin": "Wǒmen yào àn jìhuà zhíxíng.",
+        "arti": "Kita harus menjalankannya sesuai rencana."
+      },
+      "audio": "kata/6267-884c"
+    },
+    {
+      "hanzi": "处理",
+      "pinyin": "chǔlǐ",
+      "arti": "menangani",
+      "contoh": {
+        "hanzi": "这件事我来处理。",
+        "pinyin": "Zhè jiàn shì wǒ lái chǔlǐ.",
+        "arti": "Biar saya yang menangani hal ini."
+      },
+      "audio": "kata/5904-7406"
+    },
+    {
+      "hanzi": "忙碌",
+      "pinyin": "mánglù",
+      "arti": "sibuk (tulisan)",
+      "contoh": {
+        "hanzi": "忙碌的一天结束了。",
+        "pinyin": "Mánglù de yì tiān jiéshù le.",
+        "arti": "Hari yang sibuk telah usai."
+      },
+      "audio": "kata/5fd9-788c"
+    },
+    {
+      "hanzi": "效率",
+      "pinyin": "xiàolǜ",
+      "arti": "efisiensi",
+      "contoh": {
+        "hanzi": "早上工作效率最高。",
+        "pinyin": "Zǎoshang gōngzuò xiàolǜ zuì gāo.",
+        "arti": "Efisiensi kerja paling tinggi di pagi hari."
+      },
+      "audio": "kata/6548-7387"
+    },
+    {
+      "hanzi": "高效",
+      "pinyin": "gāoxiào",
+      "arti": "efisien",
+      "contoh": {
+        "hanzi": "这是一个高效的方法。",
+        "pinyin": "Zhè shì yí gè gāoxiào de fāngfǎ.",
+        "arti": "Ini metode yang efisien."
+      }
+    },
+    {
+      "hanzi": "转告",
+      "pinyin": "zhuǎngào",
+      "arti": "menyampaikan pesan",
+      "contoh": {
+        "hanzi": "请转告他明天开会。",
+        "pinyin": "Qǐng zhuǎngào tā míngtiān kāihuì.",
+        "arti": "Tolong sampaikan kepadanya besok ada rapat."
+      },
+      "audio": "kata/8f6c-544a"
+    }
+  ]
+}

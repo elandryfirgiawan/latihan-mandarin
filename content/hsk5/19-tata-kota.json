@@ -1,0 +1,263 @@
+{
+  "id": "tata-kota",
+  "judul": "Kota dan desa",
+  "ringkasan": "Museum, alun-alun, gang, provinsi, dan kampung.",
+  "tataBahasa": [
+    {
+      "judul": "Ke arah dengan 往",
+      "pola": "往 + arah + kata kerja",
+      "isi": "往 menunjukkan arah gerak dan diletakkan sebelum kata kerja.",
+      "contoh": [
+        {
+          "hanzi": "往前走就到广场了。",
+          "pinyin": "Wǎng qián zǒu jiù dào guǎngchǎng le.",
+          "arti": "Jalan lurus ke depan, sampai di alun-alun."
+        },
+        {
+          "hanzi": "往左走，不要往右走。",
+          "pinyin": "Wǎng zuǒ zǒu, búyào wǎng yòu zǒu.",
+          "arti": "Jalan ke kiri, jangan ke kanan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "博物馆",
+      "pinyin": "bówùguǎn",
+      "arti": "museum",
+      "contoh": {
+        "hanzi": "博物馆星期一不开门。",
+        "pinyin": "Bówùguǎn xīngqīyī bù kāimén.",
+        "arti": "Museum tutup hari Senin."
+      },
+      "audio": "kata/535a-7269-9986"
+    },
+    {
+      "hanzi": "广场",
+      "pinyin": "guǎngchǎng",
+      "arti": "alun-alun",
+      "contoh": {
+        "hanzi": "很多人在广场上跳舞。",
+        "pinyin": "Hěn duō rén zài guǎngchǎng shang tiàowǔ.",
+        "arti": "Banyak orang menari di alun-alun."
+      },
+      "audio": "kata/5e7f-573a"
+    },
+    {
+      "hanzi": "大厦",
+      "pinyin": "dàshà",
+      "arti": "gedung tinggi",
+      "contoh": {
+        "hanzi": "他在那座大厦里工作。",
+        "pinyin": "Tā zài nà zuò dàshà li gōngzuò.",
+        "arti": "Dia bekerja di gedung tinggi itu."
+      },
+      "audio": "kata/5927-53a6"
+    },
+    {
+      "hanzi": "便利店",
+      "pinyin": "biànlìdiàn",
+      "arti": "toko serba ada kecil; minimarket",
+      "contoh": {
+        "hanzi": "楼下有一家便利店。",
+        "pinyin": "Lóuxià yǒu yì jiā biànlìdiàn.",
+        "arti": "Di bawah ada minimarket."
+      }
+    },
+    {
+      "hanzi": "邮局",
+      "pinyin": "yóujú",
+      "arti": "kantor pos",
+      "contoh": {
+        "hanzi": "我去邮局寄信。",
+        "pinyin": "Wǒ qù yóujú jì xìn.",
+        "arti": "Saya ke kantor pos mengirim surat."
+      },
+      "audio": "kata/90ae-5c40"
+    },
+    {
+      "hanzi": "派出所",
+      "pinyin": "pàichūsuǒ",
+      "arti": "kantor polisi setempat",
+      "contoh": {
+        "hanzi": "他去派出所办身份证。",
+        "pinyin": "Tā qù pàichūsuǒ bàn shēnfènzhèng.",
+        "arti": "Dia ke kantor polisi mengurus KTP."
+      },
+      "audio": "kata/6d3e-51fa-6240"
+    },
+    {
+      "hanzi": "幼儿园",
+      "pinyin": "yòu'éryuán",
+      "arti": "taman kanak-kanak",
+      "contoh": {
+        "hanzi": "女儿明年上幼儿园。",
+        "pinyin": "Nǚ'ér míngnián shàng yòu'éryuán.",
+        "arti": "Tahun depan putri saya masuk TK."
+      },
+      "audio": "kata/5e7c-513f-56ed"
+    },
+    {
+      "hanzi": "胡同",
+      "pinyin": "hútòng",
+      "arti": "gang (kota tua Beijing)",
+      "contoh": {
+        "hanzi": "老北京的胡同很有特色。",
+        "pinyin": "Lǎo Běijīng de hútòng hěn yǒu tèsè.",
+        "arti": "Gang di Beijing lama punya ciri khas."
+      },
+      "audio": "kata/80e1-540c"
+    },
+    {
+      "hanzi": "社区",
+      "pinyin": "shèqū",
+      "arti": "komunitas lingkungan",
+      "contoh": {
+        "hanzi": "社区里有很多活动。",
+        "pinyin": "Shèqū li yǒu hěn duō huódòng.",
+        "arti": "Di lingkungan ini ada banyak kegiatan."
+      }
+    },
+    {
+      "hanzi": "中心",
+      "pinyin": "zhōngxīn",
+      "arti": "pusat",
+      "contoh": {
+        "hanzi": "公司在城市中心。",
+        "pinyin": "Gōngsī zài chéngshì zhōngxīn.",
+        "arti": "Perusahaannya di pusat kota."
+      },
+      "audio": "kata/4e2d-5fc3"
+    },
+    {
+      "hanzi": "城区",
+      "pinyin": "chéngqū",
+      "arti": "kawasan perkotaan",
+      "contoh": {
+        "hanzi": "城区的空气没有山区好。",
+        "pinyin": "Chéngqū de kōngqì méiyǒu shānqū hǎo.",
+        "arti": "Udara di perkotaan tidak sebagus di pegunungan."
+      }
+    },
+    {
+      "hanzi": "山区",
+      "pinyin": "shānqū",
+      "arti": "daerah pegunungan",
+      "contoh": {
+        "hanzi": "山区的孩子上学很远。",
+        "pinyin": "Shānqū de háizi shàngxué hěn yuǎn.",
+        "arti": "Anak-anak di pegunungan bersekolah jauh."
+      },
+      "audio": "kata/5c71-533a"
+    },
+    {
+      "hanzi": "省份",
+      "pinyin": "shěngfèn",
+      "arti": "provinsi",
+      "contoh": {
+        "hanzi": "中国有很多省份。",
+        "pinyin": "Zhōngguó yǒu hěn duō shěngfèn.",
+        "arti": "Tiongkok punya banyak provinsi."
+      }
+    },
+    {
+      "hanzi": "省会",
+      "pinyin": "shěnghuì",
+      "arti": "ibu kota provinsi",
+      "contoh": {
+        "hanzi": "这个城市是省会。",
+        "pinyin": "Zhège chéngshì shì shěnghuì.",
+        "arti": "Kota ini ibu kota provinsi."
+      },
+      "audio": "kata/7701-4f1a"
+    },
+    {
+      "hanzi": "县",
+      "pinyin": "xiàn",
+      "arti": "kabupaten",
+      "contoh": {
+        "hanzi": "我老家在一个小县。",
+        "pinyin": "Wǒ lǎojiā zài yí gè xiǎo xiàn.",
+        "arti": "Kampung saya di sebuah kabupaten kecil."
+      },
+      "audio": "suku/xian4"
+    },
+    {
+      "hanzi": "乡",
+      "pinyin": "xiāng",
+      "arti": "desa; kecamatan",
+      "contoh": {
+        "hanzi": "他回乡过年。",
+        "pinyin": "Tā huí xiāng guònián.",
+        "arti": "Dia pulang ke desa merayakan tahun baru."
+      },
+      "audio": "suku/xiang1"
+    },
+    {
+      "hanzi": "乡村",
+      "pinyin": "xiāngcūn",
+      "arti": "perdesaan",
+      "contoh": {
+        "hanzi": "我喜欢乡村的生活。",
+        "pinyin": "Wǒ xǐhuan xiāngcūn de shēnghuó.",
+        "arti": "Saya suka kehidupan perdesaan."
+      },
+      "audio": "kata/4e61-6751"
+    },
+    {
+      "hanzi": "故乡",
+      "pinyin": "gùxiāng",
+      "arti": "tanah kelahiran",
+      "contoh": {
+        "hanzi": "他离开故乡二十年了。",
+        "pinyin": "Tā líkāi gùxiāng èrshí nián le.",
+        "arti": "Dia meninggalkan tanah kelahirannya dua puluh tahun lalu."
+      },
+      "audio": "kata/6545-4e61"
+    },
+    {
+      "hanzi": "本地",
+      "pinyin": "běndì",
+      "arti": "setempat; lokal",
+      "contoh": {
+        "hanzi": "他不是本地人。",
+        "pinyin": "Tā bú shì běndì rén.",
+        "arti": "Dia bukan orang setempat."
+      }
+    },
+    {
+      "hanzi": "当地",
+      "pinyin": "dāngdì",
+      "arti": "di tempat itu; lokal",
+      "contoh": {
+        "hanzi": "我想尝尝当地的美食。",
+        "pinyin": "Wǒ xiǎng cháng chang dāngdì de měishí.",
+        "arti": "Saya ingin mencicipi kuliner setempat."
+      },
+      "audio": "kata/5f53-5730"
+    },
+    {
+      "hanzi": "地区",
+      "pinyin": "dìqū",
+      "arti": "daerah; wilayah",
+      "contoh": {
+        "hanzi": "这个地区经济发展很快。",
+        "pinyin": "Zhège dìqū jīngjì fāzhǎn hěn kuài.",
+        "arti": "Ekonomi daerah ini berkembang cepat."
+      },
+      "audio": "kata/5730-533a"
+    },
+    {
+      "hanzi": "区域",
+      "pinyin": "qūyù",
+      "arti": "area",
+      "contoh": {
+        "hanzi": "这个区域不能拍照。",
+        "pinyin": "Zhège qūyù bù néng pāizhào.",
+        "arti": "Di area ini tidak boleh memotret."
+      },
+      "audio": "kata/533a-57df"
+    }
+  ]
+}

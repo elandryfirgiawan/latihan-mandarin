@@ -1,0 +1,278 @@
+{
+  "id": "kekuatan",
+  "judul": "Kekuatan dan kepentingan",
+  "ringkasan": "Dorongan tenaga, pengaruh besar, dan rasa penting.",
+  "tataBahasa": [
+    {
+      "judul": "Melakukan dan kering dengan 干",
+      "pola": "干 gàn / 干 gān",
+      "isi": "干 dibaca gàn saat berarti “mengerjakan”. Dibaca gān, artinya “kering”.",
+      "contoh": [
+        {
+          "hanzi": "你在干什么？",
+          "pinyin": "Nǐ zài gàn shénme?",
+          "arti": "Kamu sedang apa?"
+        },
+        {
+          "hanzi": "衣服已经干了。",
+          "pinyin": "Yīfu yǐjīng gān le.",
+          "arti": "Bajunya sudah kering."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "力量",
+      "pinyin": "lìliàng",
+      "arti": "kekuatan; tenaga",
+      "contoh": {
+        "hanzi": "大家在一起就有力量。",
+        "pinyin": "Dàjiā zài yìqǐ jiù yǒu lìliàng.",
+        "arti": "Kalau bersama, kita punya kekuatan."
+      },
+      "audio": "kata/529b-91cf"
+    },
+    {
+      "hanzi": "力",
+      "pinyin": "lì",
+      "arti": "daya; tenaga (akhiran)",
+      "contoh": {
+        "hanzi": "他的想象力很丰富。",
+        "pinyin": "Tā de xiǎngxiàng lì hěn fēngfù.",
+        "arti": "Daya imajinasinya kaya."
+      },
+      "audio": "suku/li4"
+    },
+    {
+      "hanzi": "大力",
+      "pinyin": "dàlì",
+      "arti": "sekuat tenaga; besar-besaran",
+      "contoh": {
+        "hanzi": "政府大力支持农业。",
+        "pinyin": "Zhèngfǔ dàlì zhīchí nóngyè.",
+        "arti": "Pemerintah mendukung pertanian dengan sekuat tenaga."
+      },
+      "audio": "kata/5927-529b"
+    },
+    {
+      "hanzi": "强大",
+      "pinyin": "qiángdà",
+      "arti": "kuat dan besar",
+      "contoh": {
+        "hanzi": "那个国家很强大。",
+        "pinyin": "Nàge guójiā hěn qiángdà.",
+        "arti": "Negara itu kuat."
+      },
+      "audio": "kata/5f3a-5927"
+    },
+    {
+      "hanzi": "强烈",
+      "pinyin": "qiángliè",
+      "arti": "kuat; keras (perasaan)",
+      "contoh": {
+        "hanzi": "他强烈反对这个计划。",
+        "pinyin": "Tā qiángliè fǎnduì zhège jìhuà.",
+        "arti": "Dia menentang keras rencana ini."
+      },
+      "audio": "kata/5f3a-70c8"
+    },
+    {
+      "hanzi": "强度",
+      "pinyin": "qiángdù",
+      "arti": "intensitas",
+      "contoh": {
+        "hanzi": "训练强度太大了。",
+        "pinyin": "Xùnliàn qiángdù tài dà le.",
+        "arti": "Intensitas latihannya terlalu tinggi."
+      },
+      "audio": "kata/5f3a-5ea6"
+    },
+    {
+      "hanzi": "程度",
+      "pinyin": "chéngdù",
+      "arti": "taraf; kadar",
+      "contoh": {
+        "hanzi": "他们的汉语程度不同。",
+        "pinyin": "Tāmen de Hànyǔ chéngdù bùtóng.",
+        "arti": "Taraf bahasa Mandarin mereka berbeda."
+      },
+      "audio": "kata/7a0b-5ea6"
+    },
+    {
+      "hanzi": "充分",
+      "pinyin": "chōngfèn",
+      "arti": "sepenuhnya; cukup banyak",
+      "contoh": {
+        "hanzi": "我们做了充分的准备。",
+        "pinyin": "Wǒmen zuò le chōngfèn de zhǔnbèi.",
+        "arti": "Kami sudah melakukan persiapan yang cukup."
+      },
+      "audio": "kata/5145-5206"
+    },
+    {
+      "hanzi": "充满",
+      "pinyin": "chōngmǎn",
+      "arti": "dipenuhi",
+      "contoh": {
+        "hanzi": "她的眼睛充满泪水。",
+        "pinyin": "Tā de yǎnjing chōngmǎn lèishuǐ.",
+        "arti": "Matanya dipenuhi air mata."
+      },
+      "audio": "kata/5145-6ee1"
+    },
+    {
+      "hanzi": "重大",
+      "pinyin": "zhòngdà",
+      "arti": "sangat penting; besar",
+      "contoh": {
+        "hanzi": "这是一个重大的决定。",
+        "pinyin": "Zhè shì yí gè zhòngdà de juédìng.",
+        "arti": "Ini keputusan yang sangat penting."
+      },
+      "audio": "kata/91cd-5927"
+    },
+    {
+      "hanzi": "注重",
+      "pinyin": "zhùzhòng",
+      "arti": "menaruh perhatian pada; mengutamakan",
+      "contoh": {
+        "hanzi": "他很注重健康。",
+        "pinyin": "Tā hěn zhùzhòng jiànkāng.",
+        "arti": "Dia mengutamakan kesehatan."
+      },
+      "audio": "kata/6ce8-91cd"
+    },
+    {
+      "hanzi": "讲究",
+      "pinyin": "jiǎngjiu",
+      "arti": "memperhatikan mutu; pemilih",
+      "contoh": {
+        "hanzi": "她穿衣服很讲究。",
+        "pinyin": "Tā chuān yīfu hěn jiǎngjiu.",
+        "arti": "Dia cermat dalam berpakaian."
+      },
+      "audio": "kata/8bb2-7a76"
+    },
+    {
+      "hanzi": "针对",
+      "pinyin": "zhēnduì",
+      "arti": "ditujukan khusus pada",
+      "contoh": {
+        "hanzi": "这个课程针对初学者。",
+        "pinyin": "Zhège kèchéng zhēnduì chūxuézhě.",
+        "arti": "Kursus ini ditujukan untuk pemula."
+      },
+      "audio": "kata/9488-5bf9"
+    },
+    {
+      "hanzi": "广泛",
+      "pinyin": "guǎngfàn",
+      "arti": "luas (cakupan)",
+      "contoh": {
+        "hanzi": "他的兴趣很广泛。",
+        "pinyin": "Tā de xìngqù hěn guǎngfàn.",
+        "arti": "Minatnya luas."
+      },
+      "audio": "kata/5e7f-6cdb"
+    },
+    {
+      "hanzi": "广",
+      "pinyin": "guǎng",
+      "arti": "luas; lebar",
+      "contoh": {
+        "hanzi": "他认识的人很广。",
+        "pinyin": "Tā rènshi de rén hěn guǎng.",
+        "arti": "Pergaulannya luas."
+      },
+      "audio": "suku/guang3"
+    },
+    {
+      "hanzi": "深远",
+      "pinyin": "shēnyuǎn",
+      "arti": "berjangkauan jauh",
+      "contoh": {
+        "hanzi": "这件事影响深远。",
+        "pinyin": "Zhè jiàn shì yǐngxiǎng shēnyuǎn.",
+        "arti": "Hal ini berpengaruh jauh ke depan."
+      },
+      "audio": "kata/6df1-8fdc"
+    },
+    {
+      "hanzi": "密切",
+      "pinyin": "mìqiè",
+      "arti": "erat (hubungan)",
+      "contoh": {
+        "hanzi": "两国关系很密切。",
+        "pinyin": "Liǎng guó guānxì hěn mìqiè.",
+        "arti": "Hubungan kedua negara erat."
+      },
+      "audio": "kata/5bc6-5207"
+    },
+    {
+      "hanzi": "紧密",
+      "pinyin": "jǐnmì",
+      "arti": "rapat; erat",
+      "contoh": {
+        "hanzi": "理论和实践要紧密结合。",
+        "pinyin": "Lǐlùn hé shíjiàn yào jǐnmì jiéhé.",
+        "arti": "Teori dan praktik harus terpadu erat."
+      },
+      "audio": "kata/7d27-5bc6"
+    },
+    {
+      "hanzi": "紧",
+      "pinyin": "jǐn",
+      "arti": "ketat; kencang",
+      "contoh": {
+        "hanzi": "这条裤子有点儿紧。",
+        "pinyin": "Zhè tiáo kùzi yǒudiǎnr jǐn.",
+        "arti": "Celana ini agak ketat."
+      },
+      "audio": "suku/jin3"
+    },
+    {
+      "hanzi": "轻重",
+      "pinyin": "qīngzhòng",
+      "arti": "berat ringannya",
+      "contoh": {
+        "hanzi": "他说话不知轻重。",
+        "pinyin": "Tā shuōhuà bù zhī qīngzhòng.",
+        "arti": "Dia bicara tanpa menimbang berat ringannya."
+      }
+    },
+    {
+      "hanzi": "控制",
+      "pinyin": "kòngzhì",
+      "arti": "mengendalikan",
+      "contoh": {
+        "hanzi": "请控制一下音量。",
+        "pinyin": "Qǐng kòngzhì yíxià yīnliàng.",
+        "arti": "Tolong kendalikan volumenya."
+      },
+      "audio": "kata/63a7-5236"
+    },
+    {
+      "hanzi": "限制",
+      "pinyin": "xiànzhì",
+      "arti": "membatasi; batasan",
+      "contoh": {
+        "hanzi": "这条路限制车速。",
+        "pinyin": "Zhè tiáo lù xiànzhì chēsù.",
+        "arti": "Jalan ini membatasi kecepatan."
+      },
+      "audio": "kata/9650-5236"
+    },
+    {
+      "hanzi": "把握",
+      "pinyin": "bǎwò",
+      "arti": "memegang (kesempatan); keyakinan",
+      "contoh": {
+        "hanzi": "你要把握这个机会。",
+        "pinyin": "Nǐ yào bǎwò zhège jīhuì.",
+        "arti": "Kamu harus memanfaatkan kesempatan ini."
+      },
+      "audio": "kata/628a-63e1"
+    }
+  ]
+}

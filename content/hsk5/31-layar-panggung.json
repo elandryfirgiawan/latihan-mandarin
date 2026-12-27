@@ -1,0 +1,284 @@
+{
+  "id": "layar-panggung",
+  "judul": "Film, musik, dan tari",
+  "ringkasan": "Sutradara, peran, lagu, tarian, dan tepuk tangan.",
+  "tataBahasa": [
+    {
+      "judul": "Hebat dan juara dengan 棒",
+      "pola": "真棒 / 太棒了",
+      "isi": "棒 berarti “tongkat”, tetapi dalam percakapan lebih sering berarti “hebat”.",
+      "contoh": [
+        {
+          "hanzi": "你的表演太棒了！",
+          "pinyin": "Nǐ de biǎoyǎn tài bàng le!",
+          "arti": "Penampilanmu hebat sekali!"
+        },
+        {
+          "hanzi": "他踢球踢得很棒。",
+          "pinyin": "Tā tī qiú tī de hěn bàng.",
+          "arti": "Dia bermain bola dengan hebat."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "导演",
+      "pinyin": "dǎoyǎn",
+      "arti": "sutradara",
+      "contoh": {
+        "hanzi": "他是一位年轻的导演。",
+        "pinyin": "Tā shì yí wèi niánqīng de dǎoyǎn.",
+        "arti": "Dia sutradara muda."
+      },
+      "audio": "kata/5bfc-6f14"
+    },
+    {
+      "hanzi": "角色",
+      "pinyin": "juésè",
+      "arti": "peran; tokoh",
+      "contoh": {
+        "hanzi": "她演的角色很可爱。",
+        "pinyin": "Tā yǎn de juésè hěn kě'ài.",
+        "arti": "Tokoh yang dia perankan menggemaskan."
+      }
+    },
+    {
+      "hanzi": "影片",
+      "pinyin": "yǐngpiàn",
+      "arti": "film (resmi)",
+      "contoh": {
+        "hanzi": "这部影片获奖了。",
+        "pinyin": "Zhè bù yǐngpiàn huòjiǎng le.",
+        "arti": "Film ini meraih penghargaan."
+      },
+      "audio": "kata/5f71-7247"
+    },
+    {
+      "hanzi": "影视",
+      "pinyin": "yǐngshì",
+      "arti": "film dan televisi",
+      "contoh": {
+        "hanzi": "他喜欢影视作品。",
+        "pinyin": "Tā xǐhuan yǐngshì zuòpǐn.",
+        "arti": "Dia menyukai karya film dan televisi."
+      }
+    },
+    {
+      "hanzi": "动画",
+      "pinyin": "dònghuà",
+      "arti": "animasi",
+      "contoh": {
+        "hanzi": "孩子们都爱看动画。",
+        "pinyin": "Háizimen dōu ài kàn dònghuà.",
+        "arti": "Anak-anak suka menonton animasi."
+      }
+    },
+    {
+      "hanzi": "纪录片",
+      "pinyin": "jìlùpiàn",
+      "arti": "film dokumenter",
+      "contoh": {
+        "hanzi": "我看了一部历史纪录片。",
+        "pinyin": "Wǒ kàn le yí bù lìshǐ jìlùpiàn.",
+        "arti": "Saya menonton sebuah film dokumenter sejarah."
+      }
+    },
+    {
+      "hanzi": "画面",
+      "pinyin": "huàmiàn",
+      "arti": "gambar (di layar)",
+      "contoh": {
+        "hanzi": "电影的画面很美。",
+        "pinyin": "Diànyǐng de huàmiàn hěn měi.",
+        "arti": "Gambar filmnya indah."
+      },
+      "audio": "kata/753b-9762"
+    },
+    {
+      "hanzi": "拍摄",
+      "pinyin": "pāishè",
+      "arti": "merekam gambar; syuting",
+      "contoh": {
+        "hanzi": "他们在沙漠里拍摄电影。",
+        "pinyin": "Tāmen zài shāmò li pāishè diànyǐng.",
+        "arti": "Mereka syuting film di gurun."
+      },
+      "audio": "kata/62cd-6444"
+    },
+    {
+      "hanzi": "摄影",
+      "pinyin": "shèyǐng",
+      "arti": "fotografi",
+      "contoh": {
+        "hanzi": "他的爱好是摄影。",
+        "pinyin": "Tā de àihào shì shèyǐng.",
+        "arti": "Hobinya fotografi."
+      },
+      "audio": "kata/6444-5f71"
+    },
+    {
+      "hanzi": "舞台",
+      "pinyin": "wǔtái",
+      "arti": "panggung",
+      "contoh": {
+        "hanzi": "她站在舞台上唱歌。",
+        "pinyin": "Tā zhàn zài wǔtái shang chànggē.",
+        "arti": "Dia bernyanyi di atas panggung."
+      },
+      "audio": "kata/821e-53f0"
+    },
+    {
+      "hanzi": "舞蹈",
+      "pinyin": "wǔdǎo",
+      "arti": "tarian",
+      "contoh": {
+        "hanzi": "这个舞蹈很优美。",
+        "pinyin": "Zhège wǔdǎo hěn yōuměi.",
+        "arti": "Tarian ini anggun."
+      },
+      "audio": "kata/821e-8e48"
+    },
+    {
+      "hanzi": "戏",
+      "pinyin": "xì",
+      "arti": "sandiwara; adegan",
+      "contoh": {
+        "hanzi": "爷爷爱听戏。",
+        "pinyin": "Yéye ài tīng xì.",
+        "arti": "Kakek suka menonton opera."
+      },
+      "audio": "suku/xi4"
+    },
+    {
+      "hanzi": "戏剧",
+      "pinyin": "xìjù",
+      "arti": "drama; seni teater",
+      "contoh": {
+        "hanzi": "他在大学学戏剧。",
+        "pinyin": "Tā zài dàxué xué xìjù.",
+        "arti": "Dia belajar teater di universitas."
+      },
+      "audio": "kata/620f-5267"
+    },
+    {
+      "hanzi": "剧场",
+      "pinyin": "jùchǎng",
+      "arti": "teater; gedung pertunjukan",
+      "contoh": {
+        "hanzi": "剧场里坐满了观众。",
+        "pinyin": "Jùchǎng li zuò mǎn le guānzhòng.",
+        "arti": "Gedung pertunjukan penuh penonton."
+      },
+      "audio": "kata/5267-573a"
+    },
+    {
+      "hanzi": "歌曲",
+      "pinyin": "gēqǔ",
+      "arti": "lagu (resmi)",
+      "contoh": {
+        "hanzi": "这是一首经典歌曲。",
+        "pinyin": "Zhè shì yì shǒu jīngdiǎn gēqǔ.",
+        "arti": "Ini lagu klasik."
+      },
+      "audio": "kata/6b4c-66f2"
+    },
+    {
+      "hanzi": "歌词",
+      "pinyin": "gēcí",
+      "arti": "lirik",
+      "contoh": {
+        "hanzi": "我记不住歌词。",
+        "pinyin": "Wǒ jì bu zhù gēcí.",
+        "arti": "Saya tidak bisa mengingat liriknya."
+      }
+    },
+    {
+      "hanzi": "录音",
+      "pinyin": "lùyīn",
+      "arti": "rekaman suara; merekam suara",
+      "contoh": {
+        "hanzi": "我们听了一段录音。",
+        "pinyin": "Wǒmen tīng le yí duàn lùyīn.",
+        "arti": "Kami mendengarkan sebuah rekaman."
+      },
+      "audio": "kata/5f55-97f3"
+    },
+    {
+      "hanzi": "录",
+      "pinyin": "lù",
+      "arti": "merekam",
+      "contoh": {
+        "hanzi": "他录了一个视频。",
+        "pinyin": "Tā lù le yí gè shìpín.",
+        "arti": "Dia merekam sebuah video."
+      },
+      "audio": "suku/lu4"
+    },
+    {
+      "hanzi": "鼓",
+      "pinyin": "gǔ",
+      "arti": "gendang; menggembung",
+      "contoh": {
+        "hanzi": "他会打鼓。",
+        "pinyin": "Tā huì dǎ gǔ.",
+        "arti": "Dia bisa bermain gendang."
+      },
+      "audio": "suku/gu3"
+    },
+    {
+      "hanzi": "鼓掌",
+      "pinyin": "gǔzhǎng",
+      "arti": "bertepuk tangan",
+      "contoh": {
+        "hanzi": "观众热烈鼓掌。",
+        "pinyin": "Guānzhòng rèliè gǔzhǎng.",
+        "arti": "Penonton bertepuk tangan meriah."
+      },
+      "audio": "kata/9f13-638c"
+    },
+    {
+      "hanzi": "掌声",
+      "pinyin": "zhǎngshēng",
+      "arti": "bunyi tepuk tangan",
+      "contoh": {
+        "hanzi": "台下响起了掌声。",
+        "pinyin": "Tái xià xiǎng qǐ le zhǎngshēng.",
+        "arti": "Terdengar tepuk tangan dari bawah panggung."
+      },
+      "audio": "kata/638c-58f0"
+    },
+    {
+      "hanzi": "灯光",
+      "pinyin": "dēngguāng",
+      "arti": "cahaya lampu",
+      "contoh": {
+        "hanzi": "舞台的灯光很漂亮。",
+        "pinyin": "Wǔtái de dēngguāng hěn piàoliang.",
+        "arti": "Cahaya lampu panggungnya indah."
+      }
+    },
+    {
+      "hanzi": "迷",
+      "pinyin": "mí",
+      "arti": "menggandrungi; penggemar",
+      "contoh": {
+        "hanzi": "他是个电影迷。",
+        "pinyin": "Tā shì gè diànyǐng mí.",
+        "arti": "Dia penggemar film."
+      },
+      "audio": "suku/mi2"
+    },
+    {
+      "hanzi": "娱乐",
+      "pinyin": "yúlè",
+      "arti": "hiburan",
+      "contoh": {
+        "hanzi": "人们需要娱乐和休息。",
+        "pinyin": "Rénmen xūyào yúlè hé xiūxi.",
+        "arti": "Orang perlu hiburan dan istirahat."
+      },
+      "audio": "kata/5a31-4e50"
+    }
+  ]
+}

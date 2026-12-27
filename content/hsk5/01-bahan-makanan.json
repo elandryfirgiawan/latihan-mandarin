@@ -1,0 +1,254 @@
+{
+  "id": "bahan-makanan",
+  "judul": "Bahan makanan dan cara memasak",
+  "ringkasan": "Sayur, buah, tahu, serta menggoreng, merebus, dan memanaskan.",
+  "tataBahasa": [
+    {
+      "judul": "Es dan mendinginkan dengan 冰",
+      "pola": "冰 (benda, sifat, kerja)",
+      "isi": "冰 yang sudah Anda kenal sebagai “es” juga dapat berarti “dingin seperti es” dan “mendinginkan dengan es”.",
+      "contoh": [
+        {
+          "hanzi": "把果汁冰一下再喝。",
+          "pinyin": "Bǎ guǒzhī bīng yíxià zài hē.",
+          "arti": "Dinginkan dulu jusnya baru diminum."
+        },
+        {
+          "hanzi": "这瓶水太冰了。",
+          "pinyin": "Zhè píng shuǐ tài bīng le.",
+          "arti": "Air botol ini terlalu dingin."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "蔬菜",
+      "pinyin": "shūcài",
+      "arti": "sayuran",
+      "contoh": {
+        "hanzi": "多吃蔬菜对身体好。",
+        "pinyin": "Duō chī shūcài duì shēntǐ hǎo.",
+        "arti": "Banyak makan sayuran baik untuk tubuh."
+      },
+      "audio": "kata/852c-83dc"
+    },
+    {
+      "hanzi": "黄瓜",
+      "pinyin": "huángguā",
+      "arti": "mentimun",
+      "contoh": {
+        "hanzi": "我买了三根黄瓜。",
+        "pinyin": "Wǒ mǎi le sān gēn huángguā.",
+        "arti": "Saya membeli tiga buah mentimun."
+      },
+      "audio": "kata/9ec4-74dc"
+    },
+    {
+      "hanzi": "土豆",
+      "pinyin": "tǔdòu",
+      "arti": "kentang",
+      "contoh": {
+        "hanzi": "孩子最爱吃土豆。",
+        "pinyin": "Háizi zuì ài chī tǔdòu.",
+        "arti": "Anak-anak paling suka makan kentang."
+      },
+      "audio": "kata/571f-8c46"
+    },
+    {
+      "hanzi": "番茄",
+      "pinyin": "fānqié",
+      "arti": "tomat (sebutan lain)",
+      "contoh": {
+        "hanzi": "番茄就是西红柿。",
+        "pinyin": "Fānqié jiùshì xīhóngshì.",
+        "arti": "Fanqie sama dengan xihongshi, yaitu tomat."
+      },
+      "audio": "kata/756a-8304"
+    },
+    {
+      "hanzi": "玉米",
+      "pinyin": "yùmǐ",
+      "arti": "jagung",
+      "contoh": {
+        "hanzi": "农民在地里种玉米。",
+        "pinyin": "Nóngmín zài dì li zhòng yùmǐ.",
+        "arti": "Petani menanam jagung di ladang."
+      },
+      "audio": "kata/7389-7c73"
+    },
+    {
+      "hanzi": "豆腐",
+      "pinyin": "dòufu",
+      "arti": "tahu",
+      "contoh": {
+        "hanzi": "这家的豆腐很有名。",
+        "pinyin": "Zhè jiā de dòufu hěn yǒumíng.",
+        "arti": "Tahu di sini terkenal."
+      },
+      "audio": "kata/8c46-8150"
+    },
+    {
+      "hanzi": "豆浆",
+      "pinyin": "dòujiāng",
+      "arti": "susu kedelai",
+      "contoh": {
+        "hanzi": "早上我喝一碗豆浆。",
+        "pinyin": "Zǎoshang wǒ hē yì wǎn dòujiāng.",
+        "arti": "Pagi hari saya minum semangkuk susu kedelai."
+      },
+      "audio": "kata/8c46-6d46"
+    },
+    {
+      "hanzi": "油条",
+      "pinyin": "yóutiáo",
+      "arti": "cakwe",
+      "contoh": {
+        "hanzi": "豆浆和油条是常见的早餐。",
+        "pinyin": "Dòujiāng hé yóutiáo shì chángjiàn de zǎocān.",
+        "arti": "Susu kedelai dan cakwe adalah sarapan yang umum."
+      }
+    },
+    {
+      "hanzi": "大米",
+      "pinyin": "dàmǐ",
+      "arti": "beras",
+      "contoh": {
+        "hanzi": "超市的大米涨价了。",
+        "pinyin": "Chāoshì de dàmǐ zhǎngjià le.",
+        "arti": "Beras di supermarket naik harga."
+      },
+      "audio": "kata/5927-7c73"
+    },
+    {
+      "hanzi": "粮食",
+      "pinyin": "liángshi",
+      "arti": "bahan pangan pokok",
+      "contoh": {
+        "hanzi": "我们不能浪费粮食。",
+        "pinyin": "Wǒmen bù néng làngfèi liángshi.",
+        "arti": "Kita tidak boleh membuang-buang bahan pangan."
+      },
+      "audio": "kata/7cae-98df"
+    },
+    {
+      "hanzi": "桃",
+      "pinyin": "táo",
+      "arti": "persik",
+      "contoh": {
+        "hanzi": "这些桃又大又甜。",
+        "pinyin": "Zhèxiē táo yòu dà yòu tián.",
+        "arti": "Persik ini besar dan manis."
+      },
+      "audio": "suku/tao2"
+    },
+    {
+      "hanzi": "梨",
+      "pinyin": "lí",
+      "arti": "pir",
+      "contoh": {
+        "hanzi": "咳嗽的时候可以吃梨。",
+        "pinyin": "Késou de shíhou kěyǐ chī lí.",
+        "arti": "Saat batuk, bisa makan pir."
+      },
+      "audio": "suku/li2"
+    },
+    {
+      "hanzi": "橙子",
+      "pinyin": "chéngzi",
+      "arti": "jeruk manis",
+      "contoh": {
+        "hanzi": "妈妈切了一个橙子。",
+        "pinyin": "Māma qiē le yí gè chéngzi.",
+        "arti": "Ibu memotong sebuah jeruk manis."
+      }
+    },
+    {
+      "hanzi": "橘子",
+      "pinyin": "júzi",
+      "arti": "jeruk keprok",
+      "contoh": {
+        "hanzi": "这些橘子有点儿酸。",
+        "pinyin": "Zhèxiē júzi yǒudiǎnr suān.",
+        "arti": "Jeruk keprok ini agak asam."
+      },
+      "audio": "kata/6a58-5b50"
+    },
+    {
+      "hanzi": "海鲜",
+      "pinyin": "hǎixiān",
+      "arti": "makanan laut",
+      "contoh": {
+        "hanzi": "我对海鲜过敏。",
+        "pinyin": "Wǒ duì hǎixiān guòmǐn.",
+        "arti": "Saya alergi makanan laut."
+      }
+    },
+    {
+      "hanzi": "炒",
+      "pinyin": "chǎo",
+      "arti": "menumis",
+      "contoh": {
+        "hanzi": "我会炒两个菜。",
+        "pinyin": "Wǒ huì chǎo liǎng gè cài.",
+        "arti": "Saya bisa menumis dua macam masakan."
+      },
+      "audio": "suku/chao3"
+    },
+    {
+      "hanzi": "煮",
+      "pinyin": "zhǔ",
+      "arti": "merebus",
+      "contoh": {
+        "hanzi": "先把水煮开。",
+        "pinyin": "Xiān bǎ shuǐ zhǔ kāi.",
+        "arti": "Didihkan airnya dulu."
+      },
+      "audio": "suku/zhu3"
+    },
+    {
+      "hanzi": "炸",
+      "pinyin": "zhá",
+      "arti": "menggoreng dengan banyak minyak",
+      "contoh": {
+        "hanzi": "炸鸡虽然香，但是不健康。",
+        "pinyin": "Zhá jī suīrán xiāng, dànshì bú jiànkāng.",
+        "arti": "Ayam goreng memang sedap, tetapi tidak sehat."
+      },
+      "audio": "suku/zha2"
+    },
+    {
+      "hanzi": "切",
+      "pinyin": "qiē",
+      "arti": "memotong; mengiris",
+      "contoh": {
+        "hanzi": "请把蛋糕切成八块。",
+        "pinyin": "Qǐng bǎ dàngāo qiēchéng bā kuài.",
+        "arti": "Tolong potong kuenya menjadi delapan."
+      },
+      "audio": "suku/qie1"
+    },
+    {
+      "hanzi": "加热",
+      "pinyin": "jiārè",
+      "arti": "memanaskan",
+      "contoh": {
+        "hanzi": "牛奶加热以后再喝。",
+        "pinyin": "Niúnǎi jiārè yǐhòu zài hē.",
+        "arti": "Minum susunya setelah dipanaskan."
+      },
+      "audio": "kata/52a0-70ed"
+    },
+    {
+      "hanzi": "锅",
+      "pinyin": "guō",
+      "arti": "panci; wajan",
+      "contoh": {
+        "hanzi": "锅里的水开了。",
+        "pinyin": "Guō li de shuǐ kāi le.",
+        "arti": "Air di panci sudah mendidih."
+      },
+      "audio": "suku/guo1"
+    }
+  ]
+}
