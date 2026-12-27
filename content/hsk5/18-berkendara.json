@@ -1,0 +1,261 @@
+{
+  "id": "berkendara",
+  "judul": "Berkendara",
+  "ringkasan": "SIM, bensin, ngebut, dan di dalam kereta.",
+  "tataBahasa": [
+    {
+      "judul": "Mundur dan menuang dengan 倒 dào, jatuh dengan 倒 dǎo",
+      "pola": "倒 dǎo / 倒 dào",
+      "isi": "倒 dibaca dǎo saat berarti “jatuh, roboh”. Dibaca dào, artinya “menuang”, “terbalik”, atau “mundur”.",
+      "contoh": [
+        {
+          "hanzi": "自行车倒了。",
+          "pinyin": "Zìxíngchē dǎo le.",
+          "arti": "Sepedanya jatuh."
+        },
+        {
+          "hanzi": "请给我倒一杯水。",
+          "pinyin": "Qǐng gěi wǒ dào yì bēi shuǐ.",
+          "arti": "Tolong tuangkan segelas air."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "驾驶",
+      "pinyin": "jiàshǐ",
+      "arti": "mengemudikan",
+      "contoh": {
+        "hanzi": "驾驶时不能看手机。",
+        "pinyin": "Jiàshǐ shí bù néng kàn shǒujī.",
+        "arti": "Saat mengemudi tidak boleh melihat ponsel."
+      },
+      "audio": "kata/9a7e-9a76"
+    },
+    {
+      "hanzi": "驾照",
+      "pinyin": "jiàzhào",
+      "arti": "SIM",
+      "contoh": {
+        "hanzi": "我去年拿到了驾照。",
+        "pinyin": "Wǒ qùnián ná dào le jiàzhào.",
+        "arti": "Saya mendapat SIM tahun lalu."
+      }
+    },
+    {
+      "hanzi": "行驶",
+      "pinyin": "xíngshǐ",
+      "arti": "melaju (kendaraan)",
+      "contoh": {
+        "hanzi": "汽车在高速公路上行驶。",
+        "pinyin": "Qìchē zài gāosù gōnglù shang xíngshǐ.",
+        "arti": "Mobil melaju di jalan tol."
+      },
+      "audio": "kata/884c-9a76"
+    },
+    {
+      "hanzi": "超速",
+      "pinyin": "chāosù",
+      "arti": "melebihi batas kecepatan",
+      "contoh": {
+        "hanzi": "他因为超速被罚款了。",
+        "pinyin": "Tā yīnwèi chāosù bèi fákuǎn le.",
+        "arti": "Dia didenda karena melebihi batas kecepatan."
+      }
+    },
+    {
+      "hanzi": "车祸",
+      "pinyin": "chēhuò",
+      "arti": "kecelakaan lalu lintas",
+      "contoh": {
+        "hanzi": "昨晚发生了一起车祸。",
+        "pinyin": "Zuówǎn fāshēng le yì qǐ chēhuò.",
+        "arti": "Semalam terjadi kecelakaan lalu lintas."
+      }
+    },
+    {
+      "hanzi": "安全带",
+      "pinyin": "ānquándài",
+      "arti": "sabuk pengaman",
+      "contoh": {
+        "hanzi": "请系好安全带。",
+        "pinyin": "Qǐng jì hǎo ānquándài.",
+        "arti": "Harap kenakan sabuk pengaman."
+      }
+    },
+    {
+      "hanzi": "汽油",
+      "pinyin": "qìyóu",
+      "arti": "bensin",
+      "contoh": {
+        "hanzi": "汽油又涨价了。",
+        "pinyin": "Qìyóu yòu zhǎngjià le.",
+        "arti": "Bensin naik harga lagi."
+      },
+      "audio": "kata/6c7d-6cb9"
+    },
+    {
+      "hanzi": "车辆",
+      "pinyin": "chēliàng",
+      "arti": "kendaraan (umum)",
+      "contoh": {
+        "hanzi": "前面禁止车辆通行。",
+        "pinyin": "Qiánmiàn jìnzhǐ chēliàng tōngxíng.",
+        "arti": "Kendaraan dilarang lewat di depan."
+      },
+      "audio": "kata/8f66-8f86"
+    },
+    {
+      "hanzi": "车主",
+      "pinyin": "chēzhǔ",
+      "arti": "pemilik mobil",
+      "contoh": {
+        "hanzi": "车主还没回来。",
+        "pinyin": "Chēzhǔ hái méi huílái.",
+        "arti": "Pemilik mobilnya belum kembali."
+      }
+    },
+    {
+      "hanzi": "车库",
+      "pinyin": "chēkù",
+      "arti": "garasi",
+      "contoh": {
+        "hanzi": "车停在地下车库。",
+        "pinyin": "Chē tíng zài dìxià chēkù.",
+        "arti": "Mobilnya diparkir di garasi bawah tanah."
+      }
+    },
+    {
+      "hanzi": "车厢",
+      "pinyin": "chēxiāng",
+      "arti": "gerbong",
+      "contoh": {
+        "hanzi": "我们在八号车厢。",
+        "pinyin": "Wǒmen zài bā hào chēxiāng.",
+        "arti": "Kita di gerbong delapan."
+      },
+      "audio": "kata/8f66-53a2"
+    },
+    {
+      "hanzi": "列车",
+      "pinyin": "lièchē",
+      "arti": "rangkaian kereta",
+      "contoh": {
+        "hanzi": "列车马上就要进站了。",
+        "pinyin": "Lièchē mǎshàng jiù yào jìn zhàn le.",
+        "arti": "Kereta segera masuk stasiun."
+      },
+      "audio": "kata/5217-8f66"
+    },
+    {
+      "hanzi": "站台",
+      "pinyin": "zhàntái",
+      "arti": "peron",
+      "contoh": {
+        "hanzi": "请在站台上等车。",
+        "pinyin": "Qǐng zài zhàntái shang děng chē.",
+        "arti": "Tunggulah kereta di peron."
+      }
+    },
+    {
+      "hanzi": "铁路",
+      "pinyin": "tiělù",
+      "arti": "jalur kereta api",
+      "contoh": {
+        "hanzi": "这条铁路很长。",
+        "pinyin": "Zhè tiáo tiělù hěn cháng.",
+        "arti": "Jalur kereta ini panjang."
+      },
+      "audio": "kata/94c1-8def"
+    },
+    {
+      "hanzi": "路线",
+      "pinyin": "lùxiàn",
+      "arti": "rute",
+      "contoh": {
+        "hanzi": "这条路线最近。",
+        "pinyin": "Zhè tiáo lùxiàn zuì jìn.",
+        "arti": "Rute ini paling dekat."
+      },
+      "audio": "kata/8def-7ebf"
+    },
+    {
+      "hanzi": "线路",
+      "pinyin": "xiànlù",
+      "arti": "jalur; saluran",
+      "contoh": {
+        "hanzi": "这个城市有八条地铁线路。",
+        "pinyin": "Zhège chéngshì yǒu bā tiáo dìtiě xiànlù.",
+        "arti": "Kota ini punya delapan jalur MRT."
+      },
+      "audio": "kata/7ebf-8def"
+    },
+    {
+      "hanzi": "通行",
+      "pinyin": "tōngxíng",
+      "arti": "lewat; lalu lalang",
+      "contoh": {
+        "hanzi": "这条路正在修，不能通行。",
+        "pinyin": "Zhè tiáo lù zhèngzài xiū, bù néng tōngxíng.",
+        "arti": "Jalan ini sedang diperbaiki, tidak bisa dilewati."
+      },
+      "audio": "kata/901a-884c"
+    },
+    {
+      "hanzi": "步行",
+      "pinyin": "bùxíng",
+      "arti": "berjalan kaki (resmi)",
+      "contoh": {
+        "hanzi": "从这儿步行只要五分钟。",
+        "pinyin": "Cóng zhèr bùxíng zhǐ yào wǔ fēnzhōng.",
+        "arti": "Dari sini hanya lima menit berjalan kaki."
+      },
+      "audio": "kata/6b65-884c"
+    },
+    {
+      "hanzi": "堵",
+      "pinyin": "dǔ",
+      "arti": "tersumbat; macet",
+      "contoh": {
+        "hanzi": "这条路每天都堵。",
+        "pinyin": "Zhè tiáo lù měi tiān dōu dǔ.",
+        "arti": "Jalan ini macet setiap hari."
+      },
+      "audio": "suku/du3"
+    },
+    {
+      "hanzi": "绕",
+      "pinyin": "rào",
+      "arti": "memutar; mengitari",
+      "contoh": {
+        "hanzi": "前面堵车，我们绕过去吧。",
+        "pinyin": "Qiánmiàn dǔchē, wǒmen rào guòqù ba.",
+        "arti": "Di depan macet, kita memutar saja."
+      },
+      "audio": "suku/rao4"
+    },
+    {
+      "hanzi": "弯",
+      "pinyin": "wān",
+      "arti": "bengkok; tikungan",
+      "contoh": {
+        "hanzi": "这条路又窄又弯。",
+        "pinyin": "Zhè tiáo lù yòu zhǎi yòu wān.",
+        "arti": "Jalan ini sempit dan berkelok."
+      },
+      "audio": "suku/wan1"
+    },
+    {
+      "hanzi": "沿",
+      "pinyin": "yán",
+      "arti": "menyusuri",
+      "contoh": {
+        "hanzi": "沿着这条街一直走。",
+        "pinyin": "Yán zhe zhè tiáo jiē yìzhí zǒu.",
+        "arti": "Terus saja menyusuri jalan ini."
+      },
+      "audio": "suku/yan2"
+    }
+  ]
+}

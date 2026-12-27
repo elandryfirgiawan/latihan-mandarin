@@ -1,0 +1,288 @@
+{
+  "id": "hukum-aman",
+  "judul": "Keamanan dan hukum",
+  "ringkasan": "Melapor polisi, denda, bukti, dan pengadilan.",
+  "tataBahasa": [
+    {
+      "judul": "Tidak boleh tanpa izin dengan 不准",
+      "pola": "不准 + kata kerja",
+      "isi": "准 berarti “mengizinkan”, jadi 不准 adalah larangan yang tegas, lebih keras daripada 不要.",
+      "contoh": [
+        {
+          "hanzi": "这里不准停车。",
+          "pinyin": "Zhèlǐ bù zhǔn tíngchē.",
+          "arti": "Di sini dilarang parkir."
+        },
+        {
+          "hanzi": "图书馆里不准吃东西。",
+          "pinyin": "Túshūguǎn li bù zhǔn chī dōngxi.",
+          "arti": "Di perpustakaan dilarang makan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "报警",
+      "pinyin": "bàojǐng",
+      "arti": "melapor ke polisi",
+      "contoh": {
+        "hanzi": "车丢了，快报警！",
+        "pinyin": "Chē diū le, kuài bàojǐng!",
+        "arti": "Mobilnya hilang, cepat lapor polisi!"
+      }
+    },
+    {
+      "hanzi": "保安",
+      "pinyin": "bǎo'ān",
+      "arti": "satpam",
+      "contoh": {
+        "hanzi": "小区门口有保安。",
+        "pinyin": "Xiǎoqū ménkǒu yǒu bǎo'ān.",
+        "arti": "Di gerbang kompleks ada satpam."
+      }
+    },
+    {
+      "hanzi": "事故",
+      "pinyin": "shìgù",
+      "arti": "kecelakaan; insiden",
+      "contoh": {
+        "hanzi": "工厂里发生了事故。",
+        "pinyin": "Gōngchǎng li fāshēng le shìgù.",
+        "arti": "Terjadi kecelakaan di pabrik."
+      },
+      "audio": "kata/4e8b-6545"
+    },
+    {
+      "hanzi": "事件",
+      "pinyin": "shìjiàn",
+      "arti": "peristiwa",
+      "contoh": {
+        "hanzi": "这次事件影响很大。",
+        "pinyin": "Zhè cì shìjiàn yǐngxiǎng hěn dà.",
+        "arti": "Peristiwa ini berpengaruh besar."
+      },
+      "audio": "kata/4e8b-4ef6"
+    },
+    {
+      "hanzi": "丢失",
+      "pinyin": "diūshī",
+      "arti": "kehilangan (resmi)",
+      "contoh": {
+        "hanzi": "他丢失了护照。",
+        "pinyin": "Tā diūshī le hùzhào.",
+        "arti": "Dia kehilangan paspor."
+      },
+      "audio": "kata/4e22-5931"
+    },
+    {
+      "hanzi": "证据",
+      "pinyin": "zhèngjù",
+      "arti": "bukti",
+      "contoh": {
+        "hanzi": "警察找到了证据。",
+        "pinyin": "Jǐngchá zhǎo dào le zhèngjù.",
+        "arti": "Polisi menemukan bukti."
+      },
+      "audio": "kata/8bc1-636e"
+    },
+    {
+      "hanzi": "法院",
+      "pinyin": "fǎyuàn",
+      "arti": "pengadilan",
+      "contoh": {
+        "hanzi": "法院在市中心。",
+        "pinyin": "Fǎyuàn zài shì zhōngxīn.",
+        "arti": "Pengadilan ada di pusat kota."
+      },
+      "audio": "kata/6cd5-9662"
+    },
+    {
+      "hanzi": "合法",
+      "pinyin": "héfǎ",
+      "arti": "sah menurut hukum",
+      "contoh": {
+        "hanzi": "这种做法不合法。",
+        "pinyin": "Zhè zhǒng zuòfǎ bù héfǎ.",
+        "arti": "Cara ini tidak sah."
+      },
+      "audio": "kata/5408-6cd5"
+    },
+    {
+      "hanzi": "违法",
+      "pinyin": "wéifǎ",
+      "arti": "melanggar hukum",
+      "contoh": {
+        "hanzi": "超速是违法的。",
+        "pinyin": "Chāosù shì wéifǎ de.",
+        "arti": "Melebihi batas kecepatan itu melanggar hukum."
+      },
+      "audio": "kata/8fdd-6cd5"
+    },
+    {
+      "hanzi": "违反",
+      "pinyin": "wéifǎn",
+      "arti": "melanggar (aturan)",
+      "contoh": {
+        "hanzi": "他违反了学校的规定。",
+        "pinyin": "Tā wéifǎn le xuéxiào de guīdìng.",
+        "arti": "Dia melanggar peraturan sekolah."
+      },
+      "audio": "kata/8fdd-53cd"
+    },
+    {
+      "hanzi": "遵守",
+      "pinyin": "zūnshǒu",
+      "arti": "mematuhi",
+      "contoh": {
+        "hanzi": "请遵守交通规则。",
+        "pinyin": "Qǐng zūnshǒu jiāotōng guīzé.",
+        "arti": "Patuhilah aturan lalu lintas."
+      },
+      "audio": "kata/9075-5b88"
+    },
+    {
+      "hanzi": "规则",
+      "pinyin": "guīzé",
+      "arti": "aturan main",
+      "contoh": {
+        "hanzi": "你知道比赛规则吗？",
+        "pinyin": "Nǐ zhīdào bǐsài guīzé ma?",
+        "arti": "Kamu tahu aturan pertandingannya?"
+      },
+      "audio": "kata/89c4-5219"
+    },
+    {
+      "hanzi": "罚",
+      "pinyin": "fá",
+      "arti": "menghukum",
+      "contoh": {
+        "hanzi": "妈妈罚他打扫房间。",
+        "pinyin": "Māma fá tā dǎsǎo fángjiān.",
+        "arti": "Ibu menghukumnya membersihkan kamar."
+      },
+      "audio": "suku/fa2"
+    },
+    {
+      "hanzi": "罚款",
+      "pinyin": "fákuǎn",
+      "arti": "denda; mendenda",
+      "contoh": {
+        "hanzi": "在这里停车要罚款。",
+        "pinyin": "Zài zhèlǐ tíngchē yào fákuǎn.",
+        "arti": "Parkir di sini kena denda."
+      },
+      "audio": "kata/7f5a-6b3e"
+    },
+    {
+      "hanzi": "权",
+      "pinyin": "quán",
+      "arti": "wewenang; hak (ringkas)",
+      "contoh": {
+        "hanzi": "你没有权决定这件事。",
+        "pinyin": "Nǐ méiyǒu quán juédìng zhè jiàn shì.",
+        "arti": "Kamu tidak berhak memutuskan hal ini."
+      },
+      "audio": "suku/quan2"
+    },
+    {
+      "hanzi": "权利",
+      "pinyin": "quánlì",
+      "arti": "hak",
+      "contoh": {
+        "hanzi": "每个孩子都有上学的权利。",
+        "pinyin": "Měi gè háizi dōu yǒu shàngxué de quánlì.",
+        "arti": "Setiap anak punya hak bersekolah."
+      },
+      "audio": "kata/6743-5229"
+    },
+    {
+      "hanzi": "义务",
+      "pinyin": "yìwù",
+      "arti": "kewajiban",
+      "contoh": {
+        "hanzi": "照顾父母是我们的义务。",
+        "pinyin": "Zhàogù fùmǔ shì wǒmen de yìwù.",
+        "arti": "Merawat orang tua adalah kewajiban kita."
+      },
+      "audio": "kata/4e49-52a1"
+    },
+    {
+      "hanzi": "威胁",
+      "pinyin": "wēixié",
+      "arti": "ancaman; mengancam",
+      "contoh": {
+        "hanzi": "污染威胁着人类的健康。",
+        "pinyin": "Wūrǎn wēixié zhe rénlèi de jiànkāng.",
+        "arti": "Polusi mengancam kesehatan manusia."
+      },
+      "audio": "kata/5a01-80c1"
+    },
+    {
+      "hanzi": "危害",
+      "pinyin": "wēihài",
+      "arti": "membahayakan",
+      "contoh": {
+        "hanzi": "熬夜危害健康。",
+        "pinyin": "Áoyè wēihài jiànkāng.",
+        "arti": "Begadang membahayakan kesehatan."
+      },
+      "audio": "kata/5371-5bb3"
+    },
+    {
+      "hanzi": "破坏",
+      "pinyin": "pòhuài",
+      "arti": "merusak; menghancurkan",
+      "contoh": {
+        "hanzi": "不要破坏环境。",
+        "pinyin": "Búyào pòhuài huánjìng.",
+        "arti": "Jangan merusak lingkungan."
+      },
+      "audio": "kata/7834-574f"
+    },
+    {
+      "hanzi": "防止",
+      "pinyin": "fángzhǐ",
+      "arti": "mencegah; menghindarkan",
+      "contoh": {
+        "hanzi": "关好门窗，防止雨水进来。",
+        "pinyin": "Guān hǎo ménchuāng, fángzhǐ yǔshuǐ jìnlái.",
+        "arti": "Tutup pintu dan jendela agar air hujan tidak masuk."
+      },
+      "audio": "kata/9632-6b62"
+    },
+    {
+      "hanzi": "防",
+      "pinyin": "fáng",
+      "arti": "menangkal; menjaga dari",
+      "contoh": {
+        "hanzi": "这件外套防水。",
+        "pinyin": "Zhè jiàn wàitào fángshuǐ.",
+        "arti": "Jaket ini tahan air."
+      },
+      "audio": "suku/fang2"
+    },
+    {
+      "hanzi": "阻止",
+      "pinyin": "zǔzhǐ",
+      "arti": "menghentikan; merintangi",
+      "contoh": {
+        "hanzi": "没人能阻止他。",
+        "pinyin": "Méi rén néng zǔzhǐ tā.",
+        "arti": "Tidak ada yang bisa menghentikannya."
+      },
+      "audio": "kata/963b-6b62"
+    },
+    {
+      "hanzi": "避免",
+      "pinyin": "bìmiǎn",
+      "arti": "menghindari",
+      "contoh": {
+        "hanzi": "我们要避免发生错误。",
+        "pinyin": "Wǒmen yào bìmiǎn fāshēng cuòwù.",
+        "arti": "Kita harus menghindari terjadinya kesalahan."
+      },
+      "audio": "kata/907f-514d"
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "id": "seni-sastra",
+  "judul": "Seni rupa, sastra, dan tradisi",
+  "ringkasan": "Kaligrafi, puisi, mitos, dan adat.",
+  "tataBahasa": [
+    {
+      "judul": "Berasal dari tangan dengan 由",
+      "pola": "由 + pelaku + kata kerja",
+      "isi": "由 memperkenalkan siapa yang bertanggung jawab melakukan sesuatu.",
+      "contoh": [
+        {
+          "hanzi": "这首歌由她演唱。",
+          "pinyin": "Zhè shǒu gē yóu tā yǎnchàng.",
+          "arti": "Lagu ini dinyanyikan olehnya."
+        },
+        {
+          "hanzi": "晚会由我们班准备。",
+          "pinyin": "Wǎnhuì yóu wǒmen bān zhǔnbèi.",
+          "arti": "Acara malam disiapkan oleh kelas kami."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "美术",
+      "pinyin": "měishù",
+      "arti": "seni rupa",
+      "contoh": {
+        "hanzi": "她在学校教美术。",
+        "pinyin": "Tā zài xuéxiào jiāo měishù.",
+        "arti": "Dia mengajar seni rupa di sekolah."
+      },
+      "audio": "kata/7f8e-672f"
+    },
+    {
+      "hanzi": "图画",
+      "pinyin": "túhuà",
+      "arti": "gambar; lukisan",
+      "contoh": {
+        "hanzi": "墙上有孩子的图画。",
+        "pinyin": "Qiáng shang yǒu háizi de túhuà.",
+        "arti": "Di dinding ada gambar buatan anak."
+      },
+      "audio": "kata/56fe-753b"
+    },
+    {
+      "hanzi": "国画",
+      "pinyin": "guóhuà",
+      "arti": "lukisan tradisional Tiongkok",
+      "contoh": {
+        "hanzi": "他画国画画得很好。",
+        "pinyin": "Tā huà guóhuà huà de hěn hǎo.",
+        "arti": "Dia pandai melukis gaya tradisional Tiongkok."
+      }
+    },
+    {
+      "hanzi": "书法",
+      "pinyin": "shūfǎ",
+      "arti": "kaligrafi",
+      "contoh": {
+        "hanzi": "我在学中国书法。",
+        "pinyin": "Wǒ zài xué Zhōngguó shūfǎ.",
+        "arti": "Saya sedang belajar kaligrafi Tiongkok."
+      },
+      "audio": "kata/4e66-6cd5"
+    },
+    {
+      "hanzi": "手工",
+      "pinyin": "shǒugōng",
+      "arti": "kerajinan tangan; buatan tangan",
+      "contoh": {
+        "hanzi": "这个包是手工做的。",
+        "pinyin": "Zhège bāo shì shǒugōng zuò de.",
+        "arti": "Tas ini buatan tangan."
+      },
+      "audio": "kata/624b-5de5"
+    },
+    {
+      "hanzi": "工艺",
+      "pinyin": "gōngyì",
+      "arti": "teknik kerajinan",
+      "contoh": {
+        "hanzi": "这种工艺有很长的历史。",
+        "pinyin": "Zhè zhǒng gōngyì yǒu hěn cháng de lìshǐ.",
+        "arti": "Teknik kerajinan ini bersejarah panjang."
+      }
+    },
+    {
+      "hanzi": "创作",
+      "pinyin": "chuàngzuò",
+      "arti": "menciptakan karya",
+      "contoh": {
+        "hanzi": "他创作了很多歌曲。",
+        "pinyin": "Tā chuàngzuò le hěn duō gēqǔ.",
+        "arti": "Dia menciptakan banyak lagu."
+      },
+      "audio": "kata/521b-4f5c"
+    },
+    {
+      "hanzi": "展览",
+      "pinyin": "zhǎnlǎn",
+      "arti": "pameran",
+      "contoh": {
+        "hanzi": "周末我们去看展览。",
+        "pinyin": "Zhōumò wǒmen qù kàn zhǎnlǎn.",
+        "arti": "Akhir pekan kami melihat pameran."
+      },
+      "audio": "kata/5c55-89c8"
+    },
+    {
+      "hanzi": "展出",
+      "pinyin": "zhǎnchū",
+      "arti": "dipamerkan",
+      "contoh": {
+        "hanzi": "博物馆展出了他的作品。",
+        "pinyin": "Bówùguǎn zhǎnchū le tā de zuòpǐn.",
+        "arti": "Museum memamerkan karyanya."
+      },
+      "audio": "kata/5c55-51fa"
+    },
+    {
+      "hanzi": "文学",
+      "pinyin": "wénxué",
+      "arti": "sastra",
+      "contoh": {
+        "hanzi": "她对中国文学感兴趣。",
+        "pinyin": "Tā duì Zhōngguó wénxué gǎn xìngqù.",
+        "arti": "Dia tertarik pada sastra Tiongkok."
+      },
+      "audio": "kata/6587-5b66"
+    },
+    {
+      "hanzi": "诗",
+      "pinyin": "shī",
+      "arti": "puisi; syair",
+      "contoh": {
+        "hanzi": "这首诗很短，但是很美。",
+        "pinyin": "Zhè shǒu shī hěn duǎn, dànshì hěn měi.",
+        "arti": "Puisi ini pendek, tetapi indah."
+      },
+      "audio": "suku/shi1"
+    },
+    {
+      "hanzi": "诗人",
+      "pinyin": "shīrén",
+      "arti": "penyair",
+      "contoh": {
+        "hanzi": "他是古代有名的诗人。",
+        "pinyin": "Tā shì gǔdài yǒumíng de shīrén.",
+        "arti": "Dia penyair terkenal zaman kuno."
+      },
+      "audio": "kata/8bd7-4eba"
+    },
+    {
+      "hanzi": "神话",
+      "pinyin": "shénhuà",
+      "arti": "mitos",
+      "contoh": {
+        "hanzi": "这是一个古老的神话。",
+        "pinyin": "Zhè shì yí gè gǔlǎo de shénhuà.",
+        "arti": "Ini mitos kuno."
+      },
+      "audio": "kata/795e-8bdd"
+    },
+    {
+      "hanzi": "传说",
+      "pinyin": "chuánshuō",
+      "arti": "legenda",
+      "contoh": {
+        "hanzi": "关于月亮有很多传说。",
+        "pinyin": "Guānyú yuèliang yǒu hěn duō chuánshuō.",
+        "arti": "Ada banyak legenda tentang bulan."
+      },
+      "audio": "kata/4f20-8bf4"
+    },
+    {
+      "hanzi": "传统",
+      "pinyin": "chuántǒng",
+      "arti": "tradisi",
+      "contoh": {
+        "hanzi": "吃月饼是中国的传统。",
+        "pinyin": "Chī yuèbing shì Zhōngguó de chuántǒng.",
+        "arti": "Makan kue bulan adalah tradisi Tiongkok."
+      },
+      "audio": "kata/4f20-7edf"
+    },
+    {
+      "hanzi": "风俗",
+      "pinyin": "fēngsú",
+      "arti": "adat",
+      "contoh": {
+        "hanzi": "每个地方的风俗不同。",
+        "pinyin": "Měi gè dìfang de fēngsú bùtóng.",
+        "arti": "Adat tiap daerah berbeda."
+      },
+      "audio": "kata/98ce-4fd7"
+    },
+    {
+      "hanzi": "生肖",
+      "pinyin": "shēngxiào",
+      "arti": "shio",
+      "contoh": {
+        "hanzi": "你的生肖是什么？",
+        "pinyin": "Nǐ de shēngxiào shì shénme?",
+        "arti": "Apa shiomu?"
+      }
+    },
+    {
+      "hanzi": "武术",
+      "pinyin": "wǔshù",
+      "arti": "seni bela diri",
+      "contoh": {
+        "hanzi": "他学了十年武术。",
+        "pinyin": "Tā xué le shí nián wǔshù.",
+        "arti": "Dia belajar bela diri sepuluh tahun."
+      },
+      "audio": "kata/6b66-672f"
+    },
+    {
+      "hanzi": "经典",
+      "pinyin": "jīngdiǎn",
+      "arti": "klasik; karya klasik",
+      "contoh": {
+        "hanzi": "这是一部经典电影。",
+        "pinyin": "Zhè shì yí bù jīngdiǎn diànyǐng.",
+        "arti": "Ini film klasik."
+      },
+      "audio": "kata/7ecf-5178"
+    },
+    {
+      "hanzi": "风格",
+      "pinyin": "fēnggé",
+      "arti": "gaya (seni, kerja)",
+      "contoh": {
+        "hanzi": "他的画有自己的风格。",
+        "pinyin": "Tā de huà yǒu zìjǐ de fēnggé.",
+        "arti": "Lukisannya punya gaya sendiri."
+      },
+      "audio": "kata/98ce-683c"
+    },
+    {
+      "hanzi": "象征",
+      "pinyin": "xiàngzhēng",
+      "arti": "melambangkan; lambang",
+      "contoh": {
+        "hanzi": "红色象征幸福。",
+        "pinyin": "Hóngsè xiàngzhēng xìngfú.",
+        "arti": "Merah melambangkan kebahagiaan."
+      },
+      "audio": "kata/8c61-5f81"
+    },
+    {
+      "hanzi": "生动",
+      "pinyin": "shēngdòng",
+      "arti": "hidup; jelas dan menarik",
+      "contoh": {
+        "hanzi": "他讲得很生动。",
+        "pinyin": "Tā jiǎng de hěn shēngdòng.",
+        "arti": "Dia bercerita dengan hidup."
+      },
+      "audio": "kata/751f-52a8"
+    },
+    {
+      "hanzi": "动人",
+      "pinyin": "dòngrén",
+      "arti": "menyentuh hati",
+      "contoh": {
+        "hanzi": "她的歌声很动人。",
+        "pinyin": "Tā de gēshēng hěn dòngrén.",
+        "arti": "Suara nyanyiannya menyentuh hati."
+      },
+      "audio": "kata/52a8-4eba"
+    }
+  ]
+}

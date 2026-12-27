@@ -1,0 +1,275 @@
+{
+  "id": "zaman",
+  "judul": "Zaman dan masa",
+  "ringkasan": "Kuno, modern, dulu, kini, dan hingga sekarang.",
+  "tataBahasa": [
+    {
+      "judul": "Berawal sejak dengan 自…以来",
+      "pola": "自 + waktu + 以来",
+      "isi": "自…以来 menyebut rentang waktu dari satu titik sampai sekarang.",
+      "contoh": [
+        {
+          "hanzi": "自去年以来，这里变化很大。",
+          "pinyin": "Zì qùnián yǐlái, zhèlǐ biànhuà hěn dà.",
+          "arti": "Sejak tahun lalu, di sini banyak berubah."
+        },
+        {
+          "hanzi": "自上大学以来，他一直住在这里。",
+          "pinyin": "Zì shàng dàxué yǐlái, tā yìzhí zhù zài zhèlǐ.",
+          "arti": "Sejak kuliah, dia tinggal di sini."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "时代",
+      "pinyin": "shídài",
+      "arti": "zaman; era",
+      "contoh": {
+        "hanzi": "我们生活在新时代。",
+        "pinyin": "Wǒmen shēnghuó zài xīn shídài.",
+        "arti": "Kita hidup di zaman baru."
+      },
+      "audio": "kata/65f6-4ee3"
+    },
+    {
+      "hanzi": "年代",
+      "pinyin": "niándài",
+      "arti": "dekade; tahun-tahun",
+      "contoh": {
+        "hanzi": "这是八十年代的歌。",
+        "pinyin": "Zhè shì bāshí niándài de gē.",
+        "arti": "Ini lagu tahun delapan puluhan."
+      },
+      "audio": "kata/5e74-4ee3"
+    },
+    {
+      "hanzi": "古代",
+      "pinyin": "gǔdài",
+      "arti": "zaman kuno",
+      "contoh": {
+        "hanzi": "古代没有电。",
+        "pinyin": "Gǔdài méiyǒu diàn.",
+        "arti": "Pada zaman kuno tidak ada listrik."
+      },
+      "audio": "kata/53e4-4ee3"
+    },
+    {
+      "hanzi": "古",
+      "pinyin": "gǔ",
+      "arti": "kuno (ringkas)",
+      "contoh": {
+        "hanzi": "这是一座古城。",
+        "pinyin": "Zhè shì yí zuò gǔchéng.",
+        "arti": "Ini kota kuno."
+      },
+      "audio": "suku/gu3"
+    },
+    {
+      "hanzi": "古老",
+      "pinyin": "gǔlǎo",
+      "arti": "kuno; sangat tua",
+      "contoh": {
+        "hanzi": "这棵古老的树有五百岁了。",
+        "pinyin": "Zhè kē gǔlǎo de shù yǒu wǔ bǎi suì le.",
+        "arti": "Pohon tua ini berumur lima ratus tahun."
+      },
+      "audio": "kata/53e4-8001"
+    },
+    {
+      "hanzi": "近代",
+      "pinyin": "jìndài",
+      "arti": "zaman modern awal",
+      "contoh": {
+        "hanzi": "这座楼是近代建造的。",
+        "pinyin": "Zhè zuò lóu shì jìndài jiànzào de.",
+        "arti": "Gedung ini dibangun pada zaman modern awal."
+      },
+      "audio": "kata/8fd1-4ee3"
+    },
+    {
+      "hanzi": "现代",
+      "pinyin": "xiàndài",
+      "arti": "modern",
+      "contoh": {
+        "hanzi": "现代人生活很忙碌。",
+        "pinyin": "Xiàndài rén shēnghuó hěn mánglù.",
+        "arti": "Orang modern hidup sibuk."
+      },
+      "audio": "kata/73b0-4ee3"
+    },
+    {
+      "hanzi": "现代化",
+      "pinyin": "xiàndàihuà",
+      "arti": "modernisasi; modern",
+      "contoh": {
+        "hanzi": "这是一座现代化的城市。",
+        "pinyin": "Zhè shì yí zuò xiàndàihuà de chéngshì.",
+        "arti": "Ini kota yang modern."
+      },
+      "audio": "kata/73b0-4ee3-5316"
+    },
+    {
+      "hanzi": "悠久",
+      "pinyin": "yōujiǔ",
+      "arti": "berumur panjang (sejarah)",
+      "contoh": {
+        "hanzi": "中国历史悠久。",
+        "pinyin": "Zhōngguó lìshǐ yōujiǔ.",
+        "arti": "Sejarah Tiongkok panjang."
+      },
+      "audio": "kata/60a0-4e45"
+    },
+    {
+      "hanzi": "久远",
+      "pinyin": "jiǔyuǎn",
+      "arti": "sudah lama sekali",
+      "contoh": {
+        "hanzi": "这是久远的记忆。",
+        "pinyin": "Zhè shì jiǔyuǎn de jìyì.",
+        "arti": "Ini kenangan yang sudah lama sekali."
+      }
+    },
+    {
+      "hanzi": "从前",
+      "pinyin": "cóngqián",
+      "arti": "dahulu kala",
+      "contoh": {
+        "hanzi": "从前有一个穷人。",
+        "pinyin": "Cóngqián yǒu yí gè qióng rén.",
+        "arti": "Dahulu kala ada seorang miskin."
+      },
+      "audio": "kata/4ece-524d"
+    },
+    {
+      "hanzi": "如今",
+      "pinyin": "rújīn",
+      "arti": "dewasa ini; kini",
+      "contoh": {
+        "hanzi": "如今生活方便多了。",
+        "pinyin": "Rújīn shēnghuó fāngbiàn duō le.",
+        "arti": "Kini hidup jauh lebih mudah."
+      },
+      "audio": "kata/5982-4eca"
+    },
+    {
+      "hanzi": "今日",
+      "pinyin": "jīnrì",
+      "arti": "hari ini (resmi)",
+      "contoh": {
+        "hanzi": "今日的新闻很多。",
+        "pinyin": "Jīnrì de xīnwén hěn duō.",
+        "arti": "Berita hari ini banyak."
+      },
+      "audio": "kata/4eca-65e5"
+    },
+    {
+      "hanzi": "近日",
+      "pinyin": "jìnrì",
+      "arti": "beberapa hari ini",
+      "contoh": {
+        "hanzi": "近日天气变化很大。",
+        "pinyin": "Jìnrì tiānqì biànhuà hěn dà.",
+        "arti": "Beberapa hari ini cuaca berubah-ubah."
+      }
+    },
+    {
+      "hanzi": "近期",
+      "pinyin": "jìnqī",
+      "arti": "dalam waktu dekat; belakangan",
+      "contoh": {
+        "hanzi": "近期我不打算换工作。",
+        "pinyin": "Jìnqī wǒ bù dǎsuàn huàn gōngzuò.",
+        "arti": "Dalam waktu dekat saya tidak berencana ganti pekerjaan."
+      },
+      "audio": "kata/8fd1-671f"
+    },
+    {
+      "hanzi": "近年来",
+      "pinyin": "jìnnián lái",
+      "arti": "beberapa tahun terakhir",
+      "contoh": {
+        "hanzi": "近年来这里变化很大。",
+        "pinyin": "Jìnnián lái zhèlǐ biànhuà hěn dà.",
+        "arti": "Beberapa tahun terakhir tempat ini banyak berubah."
+      }
+    },
+    {
+      "hanzi": "当年",
+      "pinyin": "dāngnián",
+      "arti": "pada tahun itu; dulu",
+      "contoh": {
+        "hanzi": "当年他才十八岁。",
+        "pinyin": "Dāngnián tā cái shíbā suì.",
+        "arti": "Waktu itu dia baru delapan belas tahun."
+      },
+      "audio": "kata/5f53-5e74"
+    },
+    {
+      "hanzi": "当前",
+      "pinyin": "dāngqián",
+      "arti": "sekarang; yang dihadapi kini",
+      "contoh": {
+        "hanzi": "这是当前最重要的任务。",
+        "pinyin": "Zhè shì dāngqián zuì zhòngyào de rènwu.",
+        "arti": "Ini tugas terpenting saat ini."
+      },
+      "audio": "kata/5f53-524d"
+    },
+    {
+      "hanzi": "未来",
+      "pinyin": "wèilái",
+      "arti": "masa depan",
+      "contoh": {
+        "hanzi": "没有人知道未来。",
+        "pinyin": "Méiyǒu rén zhīdào wèilái.",
+        "arti": "Tidak ada yang tahu masa depan."
+      },
+      "audio": "kata/672a-6765"
+    },
+    {
+      "hanzi": "以来",
+      "pinyin": "yǐlái",
+      "arti": "sejak",
+      "contoh": {
+        "hanzi": "今年以来他一直很忙。",
+        "pinyin": "Jīnnián yǐlái tā yìzhí hěn máng.",
+        "arti": "Sejak awal tahun ini dia sibuk terus."
+      },
+      "audio": "kata/4ee5-6765"
+    },
+    {
+      "hanzi": "至今",
+      "pinyin": "zhìjīn",
+      "arti": "sampai kini",
+      "contoh": {
+        "hanzi": "我至今记得他的话。",
+        "pinyin": "Wǒ zhìjīn jìde tā de huà.",
+        "arti": "Sampai kini saya ingat kata-katanya."
+      },
+      "audio": "kata/81f3-4eca"
+    },
+    {
+      "hanzi": "一代",
+      "pinyin": "yídài",
+      "arti": "satu generasi",
+      "contoh": {
+        "hanzi": "年轻一代喜欢网购。",
+        "pinyin": "Niánqīng yídài xǐhuan wǎnggòu.",
+        "arti": "Generasi muda suka belanja daring."
+      }
+    },
+    {
+      "hanzi": "代",
+      "pinyin": "dài",
+      "arti": "generasi; menggantikan",
+      "contoh": {
+        "hanzi": "我们家三代人住在一起。",
+        "pinyin": "Wǒmen jiā sān dài rén zhù zài yìqǐ.",
+        "arti": "Keluarga kami tiga generasi tinggal bersama."
+      },
+      "audio": "suku/dai4"
+    }
+  ]
+}

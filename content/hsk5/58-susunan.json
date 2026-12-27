@@ -1,0 +1,309 @@
+{
+  "id": "susunan",
+  "judul": "Susunan dan keseluruhan",
+  "ringkasan": "Terdiri dari, struktur, seluruhnya, dan memadukan.",
+  "tataBahasa": [
+    {
+      "judul": "Terdiri dari dengan 由…组成",
+      "pola": "A 由 B 组成",
+      "isi": "Untuk menyebut bagian yang membentuk sesuatu, pakai 由…组成。",
+      "contoh": [
+        {
+          "hanzi": "一年由十二个月组成。",
+          "pinyin": "Yì nián yóu shí'èr gè yuè zǔchéng.",
+          "arti": "Satu tahun terdiri dari dua belas bulan."
+        },
+        {
+          "hanzi": "这个小组由学生组成。",
+          "pinyin": "Zhège xiǎozǔ yóu xuésheng zǔchéng.",
+          "arti": "Kelompok ini terdiri dari para siswa."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "包括",
+      "pinyin": "bāokuò",
+      "arti": "meliputi; termasuk",
+      "contoh": {
+        "hanzi": "价格包括早餐。",
+        "pinyin": "Jiàgé bāokuò zǎocān.",
+        "arti": "Harganya termasuk sarapan."
+      },
+      "audio": "kata/5305-62ec"
+    },
+    {
+      "hanzi": "包含",
+      "pinyin": "bāohán",
+      "arti": "terkandung di dalamnya",
+      "contoh": {
+        "hanzi": "这句话包含两个意思。",
+        "pinyin": "Zhè jù huà bāohán liǎng gè yìsi.",
+        "arti": "Kalimat ini mengandung dua makna."
+      },
+      "audio": "kata/5305-542b"
+    },
+    {
+      "hanzi": "组成",
+      "pinyin": "zǔchéng",
+      "arti": "terdiri dari; membentuk",
+      "contoh": {
+        "hanzi": "小组由五个人组成。",
+        "pinyin": "Xiǎozǔ yóu wǔ gè rén zǔchéng.",
+        "arti": "Kelompok ini terdiri dari lima orang."
+      },
+      "audio": "kata/7ec4-6210"
+    },
+    {
+      "hanzi": "构成",
+      "pinyin": "gòuchéng",
+      "arti": "menyusun; merupakan",
+      "contoh": {
+        "hanzi": "这些部分构成一个整体。",
+        "pinyin": "Zhèxiē bùfen gòuchéng yí gè zhěngtǐ.",
+        "arti": "Bagian-bagian ini membentuk satu kesatuan."
+      },
+      "audio": "kata/6784-6210"
+    },
+    {
+      "hanzi": "组合",
+      "pinyin": "zǔhé",
+      "arti": "kombinasi; grup",
+      "contoh": {
+        "hanzi": "这个颜色组合很好看。",
+        "pinyin": "Zhège yánsè zǔhé hěn hǎokàn.",
+        "arti": "Kombinasi warna ini bagus."
+      },
+      "audio": "kata/7ec4-5408"
+    },
+    {
+      "hanzi": "结构",
+      "pinyin": "jiégòu",
+      "arti": "struktur",
+      "contoh": {
+        "hanzi": "这个句子的结构很简单。",
+        "pinyin": "Zhège jùzi de jiégòu hěn jiǎndān.",
+        "arti": "Struktur kalimat ini sederhana."
+      },
+      "audio": "kata/7ed3-6784"
+    },
+    {
+      "hanzi": "结合",
+      "pinyin": "jiéhé",
+      "arti": "menggabungkan; memadukan",
+      "contoh": {
+        "hanzi": "他把学习和工作结合起来。",
+        "pinyin": "Tā bǎ xuéxí hé gōngzuò jiéhé qǐlái.",
+        "arti": "Dia memadukan belajar dan bekerja."
+      },
+      "audio": "kata/7ed3-5408"
+    },
+    {
+      "hanzi": "整体",
+      "pinyin": "zhěngtǐ",
+      "arti": "keseluruhan; satu kesatuan",
+      "contoh": {
+        "hanzi": "整体来说还不错。",
+        "pinyin": "Zhěngtǐ lái shuō hái búcuò.",
+        "arti": "Secara keseluruhan lumayan."
+      },
+      "audio": "kata/6574-4f53"
+    },
+    {
+      "hanzi": "总体",
+      "pinyin": "zǒngtǐ",
+      "arti": "secara umum",
+      "contoh": {
+        "hanzi": "总体上我很满意。",
+        "pinyin": "Zǒngtǐ shang wǒ hěn mǎnyì.",
+        "arti": "Secara umum saya puas."
+      }
+    },
+    {
+      "hanzi": "总部",
+      "pinyin": "zǒngbù",
+      "arti": "kantor pusat",
+      "contoh": {
+        "hanzi": "公司总部在上海。",
+        "pinyin": "Gōngsī zǒngbù zài Shànghǎi.",
+        "arti": "Kantor pusat perusahaan di Shanghai."
+      }
+    },
+    {
+      "hanzi": "全面",
+      "pinyin": "quánmiàn",
+      "arti": "menyeluruh; lengkap",
+      "contoh": {
+        "hanzi": "他的介绍很全面。",
+        "pinyin": "Tā de jièshào hěn quánmiàn.",
+        "arti": "Penjelasannya lengkap."
+      },
+      "audio": "kata/5168-9762"
+    },
+    {
+      "hanzi": "领域",
+      "pinyin": "lǐngyù",
+      "arti": "bidang (ilmu, kerja)",
+      "contoh": {
+        "hanzi": "他是这个领域的专家。",
+        "pinyin": "Tā shì zhège lǐngyù de zhuānjiā.",
+        "arti": "Dia ahli di bidang ini."
+      },
+      "audio": "kata/9886-57df"
+    },
+    {
+      "hanzi": "环节",
+      "pinyin": "huánjié",
+      "arti": "mata rantai; tahap proses",
+      "contoh": {
+        "hanzi": "每个环节都很重要。",
+        "pinyin": "Měi gè huánjié dōu hěn zhòngyào.",
+        "arti": "Setiap tahap itu penting."
+      },
+      "audio": "kata/73af-8282"
+    },
+    {
+      "hanzi": "主题",
+      "pinyin": "zhǔtí",
+      "arti": "tema",
+      "contoh": {
+        "hanzi": "晚会的主题是什么？",
+        "pinyin": "Wǎnhuì de zhǔtí shì shénme?",
+        "arti": "Apa tema acara malam itu?"
+      },
+      "audio": "kata/4e3b-9898"
+    },
+    {
+      "hanzi": "形式",
+      "pinyin": "xíngshì",
+      "arti": "bentuk; format",
+      "contoh": {
+        "hanzi": "考试的形式变了。",
+        "pinyin": "Kǎoshì de xíngshì biàn le.",
+        "arti": "Format ujiannya berubah."
+      },
+      "audio": "kata/5f62-5f0f"
+    },
+    {
+      "hanzi": "模式",
+      "pinyin": "móshì",
+      "arti": "pola; model",
+      "contoh": {
+        "hanzi": "这是一种新的教学模式。",
+        "pinyin": "Zhè shì yì zhǒng xīn de jiàoxué móshì.",
+        "arti": "Ini model pengajaran baru."
+      },
+      "audio": "kata/6a21-5f0f"
+    },
+    {
+      "hanzi": "背景",
+      "pinyin": "bèijǐng",
+      "arti": "latar belakang",
+      "contoh": {
+        "hanzi": "照片的背景是大海。",
+        "pinyin": "Zhàopiàn de bèijǐng shì dà hǎi.",
+        "arti": "Latar fotonya laut."
+      },
+      "audio": "kata/80cc-666f"
+    },
+    {
+      "hanzi": "来源",
+      "pinyin": "láiyuán",
+      "arti": "sumber; asal",
+      "contoh": {
+        "hanzi": "他的主要收入来源是写作。",
+        "pinyin": "Tā de zhǔyào shōurù láiyuán shì xiězuò.",
+        "arti": "Sumber penghasilan utamanya menulis."
+      },
+      "audio": "kata/6765-6e90"
+    },
+    {
+      "hanzi": "标志",
+      "pinyin": "biāozhì",
+      "arti": "tanda; simbol",
+      "contoh": {
+        "hanzi": "路边有停车标志。",
+        "pinyin": "Lùbiān yǒu tíngchē biāozhì.",
+        "arti": "Di tepi jalan ada tanda parkir."
+      },
+      "audio": "kata/6807-5fd7"
+    },
+    {
+      "hanzi": "事物",
+      "pinyin": "shìwù",
+      "arti": "hal; benda-benda",
+      "contoh": {
+        "hanzi": "孩子对新事物很好奇。",
+        "pinyin": "Háizi duì xīn shìwù hěn hàoqí.",
+        "arti": "Anak-anak penasaran pada hal-hal baru."
+      },
+      "audio": "kata/4e8b-7269"
+    },
+    {
+      "hanzi": "大事",
+      "pinyin": "dàshì",
+      "arti": "perkara besar",
+      "contoh": {
+        "hanzi": "结婚是人生大事。",
+        "pinyin": "Jiéhūn shì rénshēng dàshì.",
+        "arti": "Menikah adalah perkara besar dalam hidup."
+      }
+    },
+    {
+      "hanzi": "连接",
+      "pinyin": "liánjiē",
+      "arti": "menghubungkan; menyambungkan",
+      "contoh": {
+        "hanzi": "大桥连接着两个城市。",
+        "pinyin": "Dà qiáo liánjiē zhe liǎng gè chéngshì.",
+        "arti": "Jembatan besar menghubungkan dua kota."
+      },
+      "audio": "kata/8fde-63a5"
+    },
+    {
+      "hanzi": "分布",
+      "pinyin": "fēnbù",
+      "arti": "tersebar",
+      "contoh": {
+        "hanzi": "这种树分布在南方。",
+        "pinyin": "Zhè zhǒng shù fēnbù zài nánfāng.",
+        "arti": "Pohon ini tersebar di wilayah selatan."
+      },
+      "audio": "kata/5206-5e03"
+    },
+    {
+      "hanzi": "分离",
+      "pinyin": "fēnlí",
+      "arti": "terpisah; memisahkan",
+      "contoh": {
+        "hanzi": "他们母子分离了十年。",
+        "pinyin": "Tāmen mǔzǐ fēnlí le shí nián.",
+        "arti": "Ibu dan anak itu terpisah sepuluh tahun."
+      },
+      "audio": "kata/5206-79bb"
+    },
+    {
+      "hanzi": "隔",
+      "pinyin": "gé",
+      "arti": "terpisah oleh; berselang",
+      "contoh": {
+        "hanzi": "我每隔一天跑步。",
+        "pinyin": "Wǒ měi gé yì tiān pǎobù.",
+        "arti": "Saya berlari selang sehari."
+      },
+      "audio": "suku/ge2"
+    },
+    {
+      "hanzi": "集中",
+      "pinyin": "jízhōng",
+      "arti": "terpusat; berkonsentrasi",
+      "contoh": {
+        "hanzi": "请集中注意力。",
+        "pinyin": "Qǐng jízhōng zhùyìlì.",
+        "arti": "Pusatkan perhatianmu."
+      },
+      "audio": "kata/96c6-4e2d"
+    }
+  ]
+}

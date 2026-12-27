@@ -1,0 +1,311 @@
+{
+  "id": "prestasi",
+  "judul": "Prestasi dan perjuangan",
+  "ringkasan": "Berjuang, menggapai cita-cita, dan menuai hasil.",
+  "tataBahasa": [
+    {
+      "judul": "Memberi hadiah dengan 奖",
+      "pola": "奖 (benda atau kerja)",
+      "isi": "奖 berarti “penghargaan”. Sebagai kata kerja, artinya “memberi hadiah atas prestasi”.",
+      "contoh": [
+        {
+          "hanzi": "他得了一等奖。",
+          "pinyin": "Tā dé le yī děng jiǎng.",
+          "arti": "Dia meraih juara pertama."
+        },
+        {
+          "hanzi": "公司奖了他一台电脑。",
+          "pinyin": "Gōngsī jiǎng le tā yì tái diànnǎo.",
+          "arti": "Perusahaan menghadiahinya sebuah komputer."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "成就",
+      "pinyin": "chéngjiù",
+      "arti": "prestasi; pencapaian",
+      "contoh": {
+        "hanzi": "他取得了很大的成就。",
+        "pinyin": "Tā qǔdé le hěn dà de chéngjiù.",
+        "arti": "Dia meraih prestasi besar."
+      },
+      "audio": "kata/6210-5c31"
+    },
+    {
+      "hanzi": "成果",
+      "pinyin": "chéngguǒ",
+      "arti": "buah kerja; hasil",
+      "contoh": {
+        "hanzi": "这是我们努力的成果。",
+        "pinyin": "Zhè shì wǒmen nǔlì de chéngguǒ.",
+        "arti": "Ini hasil kerja keras kami."
+      },
+      "audio": "kata/6210-679c"
+    },
+    {
+      "hanzi": "收获",
+      "pinyin": "shōuhuò",
+      "arti": "panen; hal yang didapat",
+      "contoh": {
+        "hanzi": "这次旅行收获很多。",
+        "pinyin": "Zhè cì lǚxíng shōuhuò hěn duō.",
+        "arti": "Banyak yang didapat dari perjalanan ini."
+      },
+      "audio": "kata/6536-83b7"
+    },
+    {
+      "hanzi": "贡献",
+      "pinyin": "gòngxiàn",
+      "arti": "sumbangsih; berkontribusi",
+      "contoh": {
+        "hanzi": "他为国家做出了贡献。",
+        "pinyin": "Tā wèi guójiā zuò chū le gòngxiàn.",
+        "arti": "Dia berkontribusi bagi negara."
+      },
+      "audio": "kata/8d21-732e"
+    },
+    {
+      "hanzi": "奋斗",
+      "pinyin": "fèndòu",
+      "arti": "berjuang",
+      "contoh": {
+        "hanzi": "他为理想而奋斗。",
+        "pinyin": "Tā wèi lǐxiǎng ér fèndòu.",
+        "arti": "Dia berjuang demi cita-cita."
+      },
+      "audio": "kata/594b-6597"
+    },
+    {
+      "hanzi": "追求",
+      "pinyin": "zhuīqiú",
+      "arti": "mengejar (cita-cita); menginginkan",
+      "contoh": {
+        "hanzi": "每个人都追求幸福。",
+        "pinyin": "Měi gè rén dōu zhuīqiú xìngfú.",
+        "arti": "Setiap orang mengejar kebahagiaan."
+      },
+      "audio": "kata/8ffd-6c42"
+    },
+    {
+      "hanzi": "争取",
+      "pinyin": "zhēngqǔ",
+      "arti": "berupaya memperoleh",
+      "contoh": {
+        "hanzi": "我们争取明天完成。",
+        "pinyin": "Wǒmen zhēngqǔ míngtiān wánchéng.",
+        "arti": "Kami berupaya selesai besok."
+      },
+      "audio": "kata/4e89-53d6"
+    },
+    {
+      "hanzi": "争",
+      "pinyin": "zhēng",
+      "arti": "berebut; bersaing",
+      "contoh": {
+        "hanzi": "别争了，一人一个。",
+        "pinyin": "Bié zhēng le, yì rén yí gè.",
+        "arti": "Jangan berebut, satu orang satu."
+      },
+      "audio": "suku/zheng1"
+    },
+    {
+      "hanzi": "拼",
+      "pinyin": "pīn",
+      "arti": "berjuang mati-matian; menyusun",
+      "contoh": {
+        "hanzi": "他工作很拼。",
+        "pinyin": "Tā gōngzuò hěn pīn.",
+        "arti": "Dia bekerja mati-matian."
+      },
+      "audio": "suku/pin1"
+    },
+    {
+      "hanzi": "付出",
+      "pinyin": "fùchū",
+      "arti": "mengorbankan; memberikan (usaha)",
+      "contoh": {
+        "hanzi": "父母为我付出了很多。",
+        "pinyin": "Fùmǔ wèi wǒ fùchū le hěn duō.",
+        "arti": "Orang tua banyak berkorban untuk saya."
+      },
+      "audio": "kata/4ed8-51fa"
+    },
+    {
+      "hanzi": "决心",
+      "pinyin": "juéxīn",
+      "arti": "tekad; bertekad",
+      "contoh": {
+        "hanzi": "他下决心学好汉语。",
+        "pinyin": "Tā xià juéxīn xué hǎo Hànyǔ.",
+        "arti": "Dia bertekad menguasai bahasa Mandarin."
+      },
+      "audio": "kata/51b3-5fc3"
+    },
+    {
+      "hanzi": "勇气",
+      "pinyin": "yǒngqì",
+      "arti": "keberanian",
+      "contoh": {
+        "hanzi": "我没有勇气告诉她。",
+        "pinyin": "Wǒ méiyǒu yǒngqì gàosu tā.",
+        "arti": "Saya tidak punya keberanian memberitahunya."
+      },
+      "audio": "kata/52c7-6c14"
+    },
+    {
+      "hanzi": "愿望",
+      "pinyin": "yuànwàng",
+      "arti": "keinginan; harapan",
+      "contoh": {
+        "hanzi": "他的愿望实现了。",
+        "pinyin": "Tā de yuànwàng shíxiàn le.",
+        "arti": "Keinginannya terwujud."
+      },
+      "audio": "kata/613f-671b"
+    },
+    {
+      "hanzi": "愿",
+      "pinyin": "yuàn",
+      "arti": "semoga; bersedia",
+      "contoh": {
+        "hanzi": "愿你天天开心。",
+        "pinyin": "Yuàn nǐ tiāntiān kāixīn.",
+        "arti": "Semoga kamu gembira setiap hari."
+      },
+      "audio": "suku/yuan4"
+    },
+    {
+      "hanzi": "实现",
+      "pinyin": "shíxiàn",
+      "arti": "mewujudkan; tercapai",
+      "contoh": {
+        "hanzi": "我要实现自己的梦想。",
+        "pinyin": "Wǒ yào shíxiàn zìjǐ de mèngxiǎng.",
+        "arti": "Saya ingin mewujudkan impian saya."
+      },
+      "audio": "kata/5b9e-73b0"
+    },
+    {
+      "hanzi": "期待",
+      "pinyin": "qīdài",
+      "arti": "menanti-nantikan",
+      "contoh": {
+        "hanzi": "我们期待你的到来。",
+        "pinyin": "Wǒmen qīdài nǐ de dàolái.",
+        "arti": "Kami menanti kedatanganmu."
+      },
+      "audio": "kata/671f-5f85"
+    },
+    {
+      "hanzi": "前途",
+      "pinyin": "qiántú",
+      "arti": "masa depan (karier)",
+      "contoh": {
+        "hanzi": "这个工作很有前途。",
+        "pinyin": "Zhège gōngzuò hěn yǒu qiántú.",
+        "arti": "Pekerjaan ini punya masa depan."
+      },
+      "audio": "kata/524d-9014"
+    },
+    {
+      "hanzi": "前进",
+      "pinyin": "qiánjìn",
+      "arti": "bergerak maju",
+      "contoh": {
+        "hanzi": "队伍继续前进。",
+        "pinyin": "Duìwu jìxù qiánjìn.",
+        "arti": "Barisan terus maju."
+      },
+      "audio": "kata/524d-8fdb"
+    },
+    {
+      "hanzi": "前来",
+      "pinyin": "qiánlái",
+      "arti": "datang (resmi)",
+      "contoh": {
+        "hanzi": "感谢您前来参加。",
+        "pinyin": "Gǎnxiè nín qiánlái cānjiā.",
+        "arti": "Terima kasih sudah datang."
+      }
+    },
+    {
+      "hanzi": "成长",
+      "pinyin": "chéngzhǎng",
+      "arti": "tumbuh dewasa",
+      "contoh": {
+        "hanzi": "他在农村成长。",
+        "pinyin": "Tā zài nóngcūn chéngzhǎng.",
+        "arti": "Dia tumbuh besar di desa."
+      },
+      "audio": "kata/6210-957f"
+    },
+    {
+      "hanzi": "克服",
+      "pinyin": "kèfú",
+      "arti": "mengatasi (kesulitan)",
+      "contoh": {
+        "hanzi": "我们克服了很多困难。",
+        "pinyin": "Wǒmen kèfú le hěn duō kùnnan.",
+        "arti": "Kami mengatasi banyak kesulitan."
+      },
+      "audio": "kata/514b-670d"
+    },
+    {
+      "hanzi": "艰苦",
+      "pinyin": "jiānkǔ",
+      "arti": "berat; penuh kesukaran",
+      "contoh": {
+        "hanzi": "他们的工作条件很艰苦。",
+        "pinyin": "Tāmen de gōngzuò tiáojiàn hěn jiānkǔ.",
+        "arti": "Kondisi kerja mereka berat."
+      },
+      "audio": "kata/8270-82e6"
+    },
+    {
+      "hanzi": "奇迹",
+      "pinyin": "qíjì",
+      "arti": "keajaiban",
+      "contoh": {
+        "hanzi": "这真是一个奇迹。",
+        "pinyin": "Zhè zhēn shì yí gè qíjì.",
+        "arti": "Ini sungguh keajaiban."
+      },
+      "audio": "kata/5947-8ff9"
+    },
+    {
+      "hanzi": "奖励",
+      "pinyin": "jiǎnglì",
+      "arti": "imbalan; memberi penghargaan",
+      "contoh": {
+        "hanzi": "老师奖励了我一本书。",
+        "pinyin": "Lǎoshī jiǎnglì le wǒ yì běn shū.",
+        "arti": "Guru menghadiahi saya sebuah buku."
+      },
+      "audio": "kata/5956-52b1"
+    },
+    {
+      "hanzi": "达成",
+      "pinyin": "dáchéng",
+      "arti": "mencapai (kesepakatan)",
+      "contoh": {
+        "hanzi": "我们达成了一致意见。",
+        "pinyin": "Wǒmen dáchéng le yízhì yìjiàn.",
+        "arti": "Kami mencapai kesepakatan pendapat."
+      },
+      "audio": "kata/8fbe-6210"
+    },
+    {
+      "hanzi": "事业",
+      "pinyin": "shìyè",
+      "arti": "karier; usaha besar",
+      "contoh": {
+        "hanzi": "他的事业很成功。",
+        "pinyin": "Tā de shìyè hěn chénggōng.",
+        "arti": "Kariernya sukses."
+      },
+      "audio": "kata/4e8b-4e1a"
+    }
+  ]
+}

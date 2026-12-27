@@ -1,0 +1,262 @@
+{
+  "id": "karier",
+  "judul": "Mencari kerja dan karier",
+  "ringkasan": "Riwayat hidup, magang, mengundurkan diri, dan pensiun.",
+  "tataBahasa": [
+    {
+      "judul": "Dari bidang apa dengan 行 háng",
+      "pola": "行 háng / 行 xíng",
+      "isi": "行 dibaca xíng saat berarti “boleh, bisa”. Dibaca háng, artinya “baris” atau “bidang pekerjaan”, seperti pada 银行 dan 行业.",
+      "contoh": [
+        {
+          "hanzi": "你是做哪一行的？",
+          "pinyin": "Nǐ shì zuò nǎ yì háng de?",
+          "arti": "Kamu bekerja di bidang apa?"
+        },
+        {
+          "hanzi": "明天见面行吗？",
+          "pinyin": "Míngtiān jiànmiàn xíng ma?",
+          "arti": "Besok bertemu, bisa?"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "简历",
+      "pinyin": "jiǎnlì",
+      "arti": "riwayat hidup; CV",
+      "contoh": {
+        "hanzi": "请把简历发到邮箱。",
+        "pinyin": "Qǐng bǎ jiǎnlì fā dào yóuxiāng.",
+        "arti": "Kirimkan CV Anda ke surel."
+      }
+    },
+    {
+      "hanzi": "就业",
+      "pinyin": "jiùyè",
+      "arti": "memperoleh pekerjaan",
+      "contoh": {
+        "hanzi": "大学生就业压力很大。",
+        "pinyin": "Dàxuéshēng jiùyè yālì hěn dà.",
+        "arti": "Mahasiswa menghadapi tekanan besar mencari kerja."
+      },
+      "audio": "kata/5c31-4e1a"
+    },
+    {
+      "hanzi": "失业",
+      "pinyin": "shīyè",
+      "arti": "menganggur",
+      "contoh": {
+        "hanzi": "他失业半年了。",
+        "pinyin": "Tā shīyè bàn nián le.",
+        "arti": "Dia sudah setengah tahun menganggur."
+      },
+      "audio": "kata/5931-4e1a"
+    },
+    {
+      "hanzi": "实习",
+      "pinyin": "shíxí",
+      "arti": "magang",
+      "contoh": {
+        "hanzi": "我在银行实习。",
+        "pinyin": "Wǒ zài yínháng shíxí.",
+        "arti": "Saya magang di bank."
+      },
+      "audio": "kata/5b9e-4e60"
+    },
+    {
+      "hanzi": "辞职",
+      "pinyin": "cízhí",
+      "arti": "mengundurkan diri",
+      "contoh": {
+        "hanzi": "他突然辞职了。",
+        "pinyin": "Tā tūrán cízhí le.",
+        "arti": "Dia tiba-tiba mengundurkan diri."
+      },
+      "audio": "kata/8f9e-804c"
+    },
+    {
+      "hanzi": "离职",
+      "pinyin": "lízhí",
+      "arti": "berhenti bekerja",
+      "contoh": {
+        "hanzi": "她上个月离职了。",
+        "pinyin": "Tā shàng gè yuè lízhí le.",
+        "arti": "Dia berhenti bekerja bulan lalu."
+      }
+    },
+    {
+      "hanzi": "退休",
+      "pinyin": "tuìxiū",
+      "arti": "pensiun",
+      "contoh": {
+        "hanzi": "父亲明年退休。",
+        "pinyin": "Fùqīn míngnián tuìxiū.",
+        "arti": "Ayah pensiun tahun depan."
+      },
+      "audio": "kata/9000-4f11"
+    },
+    {
+      "hanzi": "职场",
+      "pinyin": "zhíchǎng",
+      "arti": "dunia kerja",
+      "contoh": {
+        "hanzi": "职场上要学会沟通。",
+        "pinyin": "Zhíchǎng shang yào xuéhuì gōutōng.",
+        "arti": "Di dunia kerja harus belajar berkomunikasi."
+      }
+    },
+    {
+      "hanzi": "职工",
+      "pinyin": "zhígōng",
+      "arti": "karyawan (instansi)",
+      "contoh": {
+        "hanzi": "工厂有八百名职工。",
+        "pinyin": "Gōngchǎng yǒu bā bǎi míng zhígōng.",
+        "arti": "Pabrik punya delapan ratus karyawan."
+      },
+      "audio": "kata/804c-5de5"
+    },
+    {
+      "hanzi": "员工",
+      "pinyin": "yuángōng",
+      "arti": "pegawai",
+      "contoh": {
+        "hanzi": "公司有五十名员工。",
+        "pinyin": "Gōngsī yǒu wǔshí míng yuángōng.",
+        "arti": "Perusahaan punya lima puluh pegawai."
+      }
+    },
+    {
+      "hanzi": "老板",
+      "pinyin": "lǎobǎn",
+      "arti": "bos; pemilik toko",
+      "contoh": {
+        "hanzi": "老板，这个多少钱？",
+        "pinyin": "Lǎobǎn, zhège duōshao qián?",
+        "arti": "Bos, ini berapa harganya?"
+      },
+      "audio": "kata/8001-677f"
+    },
+    {
+      "hanzi": "领导",
+      "pinyin": "lǐngdǎo",
+      "arti": "pemimpin; atasan",
+      "contoh": {
+        "hanzi": "领导同意了我们的计划。",
+        "pinyin": "Lǐngdǎo tóngyì le wǒmen de jìhuà.",
+        "arti": "Atasan menyetujui rencana kami."
+      },
+      "audio": "kata/9886-5bfc"
+    },
+    {
+      "hanzi": "秘书",
+      "pinyin": "mìshū",
+      "arti": "sekretaris",
+      "contoh": {
+        "hanzi": "请跟我的秘书联系。",
+        "pinyin": "Qǐng gēn wǒ de mìshū liánxì.",
+        "arti": "Silakan hubungi sekretaris saya."
+      },
+      "audio": "kata/79d8-4e66"
+    },
+    {
+      "hanzi": "主任",
+      "pinyin": "zhǔrèn",
+      "arti": "kepala bagian",
+      "contoh": {
+        "hanzi": "办公室主任不在。",
+        "pinyin": "Bàngōngshì zhǔrèn bú zài.",
+        "arti": "Kepala kantor tidak ada."
+      },
+      "audio": "kata/4e3b-4efb"
+    },
+    {
+      "hanzi": "工程师",
+      "pinyin": "gōngchéngshī",
+      "arti": "insinyur",
+      "contoh": {
+        "hanzi": "他是一名电脑工程师。",
+        "pinyin": "Tā shì yì míng diànnǎo gōngchéngshī.",
+        "arti": "Dia insinyur komputer."
+      },
+      "audio": "kata/5de5-7a0b-5e08"
+    },
+    {
+      "hanzi": "公务员",
+      "pinyin": "gōngwùyuán",
+      "arti": "pegawai negeri",
+      "contoh": {
+        "hanzi": "很多人想当公务员。",
+        "pinyin": "Hěn duō rén xiǎng dāng gōngwùyuán.",
+        "arti": "Banyak orang ingin menjadi pegawai negeri."
+      }
+    },
+    {
+      "hanzi": "专家",
+      "pinyin": "zhuānjiā",
+      "arti": "ahli; pakar",
+      "contoh": {
+        "hanzi": "我们请教了一位专家。",
+        "pinyin": "Wǒmen qǐngjiào le yí wèi zhuānjiā.",
+        "arti": "Kami meminta petunjuk seorang ahli."
+      },
+      "audio": "kata/4e13-5bb6"
+    },
+    {
+      "hanzi": "农民",
+      "pinyin": "nóngmín",
+      "arti": "petani",
+      "contoh": {
+        "hanzi": "农民正在地里干活儿。",
+        "pinyin": "Nóngmín zhèngzài dì li gànhuór.",
+        "arti": "Petani sedang bekerja di ladang."
+      },
+      "audio": "kata/519c-6c11"
+    },
+    {
+      "hanzi": "志愿者",
+      "pinyin": "zhìyuànzhě",
+      "arti": "sukarelawan",
+      "contoh": {
+        "hanzi": "她在医院当志愿者。",
+        "pinyin": "Tā zài yīyuàn dāng zhìyuànzhě.",
+        "arti": "Dia menjadi sukarelawan di rumah sakit."
+      }
+    },
+    {
+      "hanzi": "待遇",
+      "pinyin": "dàiyù",
+      "arti": "imbalan kerja; perlakuan",
+      "contoh": {
+        "hanzi": "这家公司待遇不错。",
+        "pinyin": "Zhè jiā gōngsī dàiyù búcuò.",
+        "arti": "Imbalan kerja di perusahaan ini bagus."
+      },
+      "audio": "kata/5f85-9047"
+    },
+    {
+      "hanzi": "聘请",
+      "pinyin": "pìnqǐng",
+      "arti": "mempekerjakan; mengundang (ahli)",
+      "contoh": {
+        "hanzi": "学校聘请了一位外国教授。",
+        "pinyin": "Xuéxiào pìnqǐng le yí wèi wàiguó jiàoshòu.",
+        "arti": "Sekolah mempekerjakan seorang profesor asing."
+      },
+      "audio": "kata/8058-8bf7"
+    },
+    {
+      "hanzi": "培训",
+      "pinyin": "péixùn",
+      "arti": "pelatihan",
+      "contoh": {
+        "hanzi": "新员工要参加培训。",
+        "pinyin": "Xīn yuángōng yào cānjiā péixùn.",
+        "arti": "Pegawai baru harus mengikuti pelatihan."
+      },
+      "audio": "kata/57f9-8bad"
+    }
+  ]
+}

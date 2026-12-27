@@ -1,0 +1,267 @@
+{
+  "id": "gerak-tangan",
+  "judul": "Gerakan tangan dan kaki",
+  "ringkasan": "Melambai, membungkus, menempel, bersembunyi, dan mengejar.",
+  "tataBahasa": [
+    {
+      "judul": "Memikul dengan 背 bēi, punggung 背 bèi",
+      "pola": "背 bēi / 背 bèi",
+      "isi": "背 dibaca bēi saat berarti “menggendong di punggung”. Dibaca bèi, artinya “punggung” atau “menghafal”.",
+      "contoh": [
+        {
+          "hanzi": "他背着一个大包。",
+          "pinyin": "Tā bēi zhe yí gè dà bāo.",
+          "arti": "Dia menggendong tas besar."
+        },
+        {
+          "hanzi": "我每天背十个生词。",
+          "pinyin": "Wǒ měi tiān bèi shí gè shēngcí.",
+          "arti": "Saya menghafal sepuluh kata baru setiap hari."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "挥",
+      "pinyin": "huī",
+      "arti": "melambaikan; mengayunkan",
+      "contoh": {
+        "hanzi": "她向我们挥了挥手。",
+        "pinyin": "Tā xiàng wǒmen huī le huī shǒu.",
+        "arti": "Dia melambaikan tangan kepada kami."
+      },
+      "audio": "suku/hui1"
+    },
+    {
+      "hanzi": "摇",
+      "pinyin": "yáo",
+      "arti": "menggeleng; menggoyang",
+      "contoh": {
+        "hanzi": "他摇摇头，说不知道。",
+        "pinyin": "Tā yáo yao tóu, shuō bù zhīdào.",
+        "arti": "Dia menggeleng dan berkata tidak tahu."
+      },
+      "audio": "suku/yao2"
+    },
+    {
+      "hanzi": "伸",
+      "pinyin": "shēn",
+      "arti": "mengulurkan",
+      "contoh": {
+        "hanzi": "请把手伸出来。",
+        "pinyin": "Qǐng bǎ shǒu shēn chūlái.",
+        "arti": "Tolong ulurkan tanganmu."
+      },
+      "audio": "suku/shen1"
+    },
+    {
+      "hanzi": "扶",
+      "pinyin": "fú",
+      "arti": "memapah; menopang",
+      "contoh": {
+        "hanzi": "他扶着老人过马路。",
+        "pinyin": "Tā fú zhe lǎorén guò mǎlù.",
+        "arti": "Dia memapah orang tua menyeberang jalan."
+      },
+      "audio": "suku/fu2"
+    },
+    {
+      "hanzi": "抽",
+      "pinyin": "chōu",
+      "arti": "menarik keluar; mengisap",
+      "contoh": {
+        "hanzi": "他从书架上抽出一本书。",
+        "pinyin": "Tā cóng shūjià shang chōu chū yì běn shū.",
+        "arti": "Dia menarik sebuah buku dari rak."
+      },
+      "audio": "suku/chou1"
+    },
+    {
+      "hanzi": "插",
+      "pinyin": "chā",
+      "arti": "menancapkan; menyisipkan",
+      "contoh": {
+        "hanzi": "花插在瓶子里。",
+        "pinyin": "Huā chā zài píngzi li.",
+        "arti": "Bunganya ditancapkan di dalam botol."
+      },
+      "audio": "suku/cha1"
+    },
+    {
+      "hanzi": "拆",
+      "pinyin": "chāi",
+      "arti": "membongkar; membuka",
+      "contoh": {
+        "hanzi": "我可以拆礼物了吗？",
+        "pinyin": "Wǒ kěyǐ chāi lǐwù le ma?",
+        "arti": "Boleh saya buka hadiahnya?"
+      },
+      "audio": "suku/chai1"
+    },
+    {
+      "hanzi": "贴",
+      "pinyin": "tiē",
+      "arti": "menempelkan",
+      "contoh": {
+        "hanzi": "墙上贴着一张通知。",
+        "pinyin": "Qiáng shang tiē zhe yì zhāng tōngzhī.",
+        "arti": "Di dinding tertempel sebuah pengumuman."
+      },
+      "audio": "suku/tie1"
+    },
+    {
+      "hanzi": "摘",
+      "pinyin": "zhāi",
+      "arti": "memetik; melepas (topi, kacamata)",
+      "contoh": {
+        "hanzi": "孩子们在树下摘苹果。",
+        "pinyin": "Háizimen zài shù xià zhāi píngguǒ.",
+        "arti": "Anak-anak memetik apel di bawah pohon."
+      },
+      "audio": "suku/zhai1"
+    },
+    {
+      "hanzi": "挑",
+      "pinyin": "tiāo",
+      "arti": "memilih; memikul",
+      "contoh": {
+        "hanzi": "你帮我挑一件礼物吧。",
+        "pinyin": "Nǐ bāng wǒ tiāo yí jiàn lǐwù ba.",
+        "arti": "Bantu saya memilih hadiah."
+      },
+      "audio": "suku/tiao1"
+    },
+    {
+      "hanzi": "抢",
+      "pinyin": "qiǎng",
+      "arti": "merebut",
+      "contoh": {
+        "hanzi": "他们抢着付钱。",
+        "pinyin": "Tāmen qiǎng zhe fù qián.",
+        "arti": "Mereka berebut membayar."
+      },
+      "audio": "suku/qiang3"
+    },
+    {
+      "hanzi": "递",
+      "pinyin": "dì",
+      "arti": "menyodorkan; mengoper",
+      "contoh": {
+        "hanzi": "请把盐递给我。",
+        "pinyin": "Qǐng bǎ yán dì gěi wǒ.",
+        "arti": "Tolong oper garamnya kepada saya."
+      },
+      "audio": "suku/di4"
+    },
+    {
+      "hanzi": "堆",
+      "pinyin": "duī",
+      "arti": "menumpuk; tumpukan",
+      "contoh": {
+        "hanzi": "桌子上堆满了文件。",
+        "pinyin": "Zhuōzi shang duī mǎn le wénjiàn.",
+        "arti": "Mejanya penuh tumpukan berkas."
+      },
+      "audio": "suku/dui1"
+    },
+    {
+      "hanzi": "盖",
+      "pinyin": "gài",
+      "arti": "menutup; membangun",
+      "contoh": {
+        "hanzi": "他盖上了锅。",
+        "pinyin": "Tā gài shàng le guō.",
+        "arti": "Dia menutup pancinya."
+      },
+      "audio": "suku/gai4"
+    },
+    {
+      "hanzi": "挡",
+      "pinyin": "dǎng",
+      "arti": "menghalangi",
+      "contoh": {
+        "hanzi": "你挡住我了。",
+        "pinyin": "Nǐ dǎng zhù wǒ le.",
+        "arti": "Kamu menghalangi saya."
+      },
+      "audio": "suku/dang3"
+    },
+    {
+      "hanzi": "躲",
+      "pinyin": "duǒ",
+      "arti": "bersembunyi; menghindar",
+      "contoh": {
+        "hanzi": "孩子躲在门后面。",
+        "pinyin": "Háizi duǒ zài mén hòumiàn.",
+        "arti": "Anak itu bersembunyi di balik pintu."
+      },
+      "audio": "suku/duo3"
+    },
+    {
+      "hanzi": "藏",
+      "pinyin": "cáng",
+      "arti": "menyembunyikan",
+      "contoh": {
+        "hanzi": "他把礼物藏起来了。",
+        "pinyin": "Tā bǎ lǐwù cáng qǐlái le.",
+        "arti": "Dia menyembunyikan hadiahnya."
+      },
+      "audio": "suku/cang2"
+    },
+    {
+      "hanzi": "追",
+      "pinyin": "zhuī",
+      "arti": "mengejar",
+      "contoh": {
+        "hanzi": "小狗在追一只猫。",
+        "pinyin": "Xiǎo gǒu zài zhuī yì zhī māo.",
+        "arti": "Anjing kecil itu mengejar seekor kucing."
+      },
+      "audio": "suku/zhui1"
+    },
+    {
+      "hanzi": "咬",
+      "pinyin": "yǎo",
+      "arti": "menggigit",
+      "contoh": {
+        "hanzi": "他的手被狗咬了。",
+        "pinyin": "Tā de shǒu bèi gǒu yǎo le.",
+        "arti": "Tangannya digigit anjing."
+      },
+      "audio": "suku/yao3"
+    },
+    {
+      "hanzi": "滚",
+      "pinyin": "gǔn",
+      "arti": "berguling; enyah",
+      "contoh": {
+        "hanzi": "球滚到桌子下面去了。",
+        "pinyin": "Qiú gǔn dào zhuōzi xiàmiàn qù le.",
+        "arti": "Bolanya berguling ke bawah meja."
+      },
+      "audio": "suku/gun3"
+    },
+    {
+      "hanzi": "挤",
+      "pinyin": "jǐ",
+      "arti": "berdesakan; memencet",
+      "contoh": {
+        "hanzi": "地铁里太挤了。",
+        "pinyin": "Dìtiě li tài jǐ le.",
+        "arti": "Di MRT terlalu berdesakan."
+      },
+      "audio": "suku/ji3"
+    },
+    {
+      "hanzi": "低头",
+      "pinyin": "dītóu",
+      "arti": "menunduk",
+      "contoh": {
+        "hanzi": "他低头看手机。",
+        "pinyin": "Tā dītóu kàn shǒujī.",
+        "arti": "Dia menunduk melihat ponsel."
+      }
+    }
+  ]
+}

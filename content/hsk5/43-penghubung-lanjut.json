@@ -1,0 +1,288 @@
+{
+  "id": "penghubung-lanjut",
+  "judul": "Kata penghubung lanjutan",
+  "ringkasan": "Jika, meskipun, sehingga, dan singkatnya.",
+  "tataBahasa": [
+    {
+      "judul": "Hanya saja dan paling banyak dengan 不过",
+      "pola": "不过 + kalimat / 不过 + jumlah",
+      "isi": "不过 menghubungkan kalimat seperti “namun”. Di depan jumlah, artinya “tidak lebih dari, hanya”.",
+      "contoh": [
+        {
+          "hanzi": "衣服很好看，不过太贵了。",
+          "pinyin": "Yīfu hěn hǎokàn, búguò tài guì le.",
+          "arti": "Bajunya bagus, namun terlalu mahal."
+        },
+        {
+          "hanzi": "他不过十岁。",
+          "pinyin": "Tā búguò shí suì.",
+          "arti": "Dia baru sepuluh tahun."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "假如",
+      "pinyin": "jiǎrú",
+      "arti": "andaikan",
+      "contoh": {
+        "hanzi": "假如你是我，你会怎么办？",
+        "pinyin": "Jiǎrú nǐ shì wǒ, nǐ huì zěnme bàn?",
+        "arti": "Andaikan kamu jadi saya, apa yang akan kamu lakukan?"
+      },
+      "audio": "kata/5047-5982"
+    },
+    {
+      "hanzi": "万一",
+      "pinyin": "wànyī",
+      "arti": "kalau-kalau; seandainya (buruk)",
+      "contoh": {
+        "hanzi": "带上伞吧，万一下雨呢？",
+        "pinyin": "Dài shàng sǎn ba, wànyī xià yǔ ne?",
+        "arti": "Bawa payung, siapa tahu hujan."
+      },
+      "audio": "kata/4e07-4e00"
+    },
+    {
+      "hanzi": "一旦",
+      "pinyin": "yídàn",
+      "arti": "begitu; sekali",
+      "contoh": {
+        "hanzi": "一旦决定了就别后悔。",
+        "pinyin": "Yídàn juédìng le jiù bié hòuhuǐ.",
+        "arti": "Sekali memutuskan, jangan menyesal."
+      },
+      "audio": "kata/4e00-65e6"
+    },
+    {
+      "hanzi": "哪怕",
+      "pinyin": "nǎpà",
+      "arti": "meskipun; biarpun",
+      "contoh": {
+        "hanzi": "哪怕再累，他也坚持学习。",
+        "pinyin": "Nǎpà zài lèi, tā yě jiānchí xuéxí.",
+        "arti": "Biarpun lelah, dia tetap belajar."
+      },
+      "audio": "kata/54ea-6015"
+    },
+    {
+      "hanzi": "不然",
+      "pinyin": "bùrán",
+      "arti": "kalau tidak; jika tidak begitu",
+      "contoh": {
+        "hanzi": "快点儿，不然要迟到了。",
+        "pinyin": "Kuài diǎnr, bùrán yào chídào le.",
+        "arti": "Cepat, kalau tidak nanti terlambat."
+      },
+      "audio": "kata/4e0d-7136"
+    },
+    {
+      "hanzi": "要不是",
+      "pinyin": "yàobúshì",
+      "arti": "kalau bukan karena",
+      "contoh": {
+        "hanzi": "要不是你帮忙，我就完不成。",
+        "pinyin": "Yàobúshì nǐ bāngmáng, wǒ jiù wán bu chéng.",
+        "arti": "Kalau bukan karena bantuanmu, saya tidak akan selesai."
+      },
+      "audio": "kata/8981-4e0d-662f"
+    },
+    {
+      "hanzi": "或是",
+      "pinyin": "huòshì",
+      "arti": "ataupun",
+      "contoh": {
+        "hanzi": "你可以打电话或是发邮件。",
+        "pinyin": "Nǐ kěyǐ dǎ diànhuà huòshì fā yóujiàn.",
+        "arti": "Kamu bisa menelepon ataupun mengirim surel."
+      },
+      "audio": "kata/6216-662f"
+    },
+    {
+      "hanzi": "反而",
+      "pinyin": "fǎn'ér",
+      "arti": "malahan; justru sebaliknya",
+      "contoh": {
+        "hanzi": "雨没停，反而更大了。",
+        "pinyin": "Yǔ méi tíng, fǎn'ér gèng dà le.",
+        "arti": "Hujan tidak berhenti, malahan makin deras."
+      },
+      "audio": "kata/53cd-800c"
+    },
+    {
+      "hanzi": "从而",
+      "pinyin": "cóng'ér",
+      "arti": "dengan demikian",
+      "contoh": {
+        "hanzi": "我们改进了技术，从而提高了效率。",
+        "pinyin": "Wǒmen gǎijìn le jìshù, cóng'ér tígāo le xiàolǜ.",
+        "arti": "Kami memperbaiki teknik, dengan demikian efisiensi meningkat."
+      },
+      "audio": "kata/4ece-800c"
+    },
+    {
+      "hanzi": "因而",
+      "pinyin": "yīn'ér",
+      "arti": "karenanya",
+      "contoh": {
+        "hanzi": "他很努力，因而取得了成功。",
+        "pinyin": "Tā hěn nǔlì, yīn'ér qǔdé le chénggōng.",
+        "arti": "Dia berusaha keras, karenanya berhasil."
+      },
+      "audio": "kata/56e0-800c"
+    },
+    {
+      "hanzi": "由此",
+      "pinyin": "yóu cǐ",
+      "arti": "dari sini; karena ini",
+      "contoh": {
+        "hanzi": "由此可见，他说的是真的。",
+        "pinyin": "Yóu cǐ kějiàn, tā shuō de shì zhēn de.",
+        "arti": "Dari sini terlihat bahwa dia berkata benar."
+      }
+    },
+    {
+      "hanzi": "可见",
+      "pinyin": "kějiàn",
+      "arti": "dapat dilihat bahwa",
+      "contoh": {
+        "hanzi": "他没来，可见他生气了。",
+        "pinyin": "Tā méi lái, kějiàn tā shēngqì le.",
+        "arti": "Dia tidak datang, berarti dia marah."
+      },
+      "audio": "kata/53ef-89c1"
+    },
+    {
+      "hanzi": "使得",
+      "pinyin": "shǐde",
+      "arti": "menyebabkan (akibat)",
+      "contoh": {
+        "hanzi": "大雾使得航班晚点了。",
+        "pinyin": "Dà wù shǐde hángbān wǎndiǎn le.",
+        "arti": "Kabut tebal menyebabkan penerbangan terlambat."
+      },
+      "audio": "kata/4f7f-5f97"
+    },
+    {
+      "hanzi": "以",
+      "pinyin": "yǐ",
+      "arti": "dengan; guna (tulisan)",
+      "contoh": {
+        "hanzi": "他以第一名的成绩毕业。",
+        "pinyin": "Tā yǐ dì yī míng de chéngjì bìyè.",
+        "arti": "Dia lulus dengan peringkat pertama."
+      },
+      "audio": "suku/yi3"
+    },
+    {
+      "hanzi": "以及",
+      "pinyin": "yǐjí",
+      "arti": "serta (tulisan)",
+      "contoh": {
+        "hanzi": "我学过历史、地理以及哲学。",
+        "pinyin": "Wǒ xué guo lìshǐ, dìlǐ yǐjí zhéxué.",
+        "arti": "Saya pernah belajar sejarah, geografi, serta filsafat."
+      },
+      "audio": "kata/4ee5-53ca"
+    },
+    {
+      "hanzi": "及",
+      "pinyin": "jí",
+      "arti": "dan (tulisan)",
+      "contoh": {
+        "hanzi": "请写上姓名及地址。",
+        "pinyin": "Qǐng xiě shàng xìngmíng jí dìzhǐ.",
+        "arti": "Tuliskan nama dan alamat."
+      },
+      "audio": "suku/ji2"
+    },
+    {
+      "hanzi": "便",
+      "pinyin": "biàn",
+      "arti": "maka; lalu (tulisan)",
+      "contoh": {
+        "hanzi": "他说完便走了。",
+        "pinyin": "Tā shuō wán biàn zǒu le.",
+        "arti": "Selesai bicara dia lalu pergi."
+      },
+      "audio": "suku/bian4"
+    },
+    {
+      "hanzi": "总之",
+      "pinyin": "zǒngzhī",
+      "arti": "singkatnya",
+      "contoh": {
+        "hanzi": "总之，健康最重要。",
+        "pinyin": "Zǒngzhī, jiànkāng zuì zhòngyào.",
+        "arti": "Singkatnya, kesehatan paling penting."
+      },
+      "audio": "kata/603b-4e4b"
+    },
+    {
+      "hanzi": "正如",
+      "pinyin": "zhèngrú",
+      "arti": "persis seperti",
+      "contoh": {
+        "hanzi": "正如你所说，这很难。",
+        "pinyin": "Zhèngrú nǐ suǒ shuō, zhè hěn nán.",
+        "arti": "Persis seperti katamu, ini sulit."
+      }
+    },
+    {
+      "hanzi": "如同",
+      "pinyin": "rútóng",
+      "arti": "bagaikan",
+      "contoh": {
+        "hanzi": "这里的风景如同画一样。",
+        "pinyin": "Zhèlǐ de fēngjǐng rútóng huà yíyàng.",
+        "arti": "Pemandangan di sini bagaikan lukisan."
+      },
+      "audio": "kata/5982-540c"
+    },
+    {
+      "hanzi": "如",
+      "pinyin": "rú",
+      "arti": "seperti; misalnya",
+      "contoh": {
+        "hanzi": "我喜欢运动，如跑步、游泳。",
+        "pinyin": "Wǒ xǐhuan yùndòng, rú pǎobù, yóuyǒng.",
+        "arti": "Saya suka olahraga, seperti lari dan renang."
+      },
+      "audio": "suku/ru2"
+    },
+    {
+      "hanzi": "如此",
+      "pinyin": "rúcǐ",
+      "arti": "sedemikian; begitu",
+      "contoh": {
+        "hanzi": "他为什么如此高兴？",
+        "pinyin": "Tā wèi shénme rúcǐ gāoxìng?",
+        "arti": "Mengapa dia begitu gembira?"
+      },
+      "audio": "kata/5982-6b64"
+    },
+    {
+      "hanzi": "如何",
+      "pinyin": "rúhé",
+      "arti": "bagaimana (tulisan resmi)",
+      "contoh": {
+        "hanzi": "我们该如何解决？",
+        "pinyin": "Wǒmen gāi rúhé jiějué?",
+        "arti": "Bagaimana kita harus menyelesaikannya?"
+      },
+      "audio": "kata/5982-4f55"
+    },
+    {
+      "hanzi": "如下",
+      "pinyin": "rúxià",
+      "arti": "sebagai berikut",
+      "contoh": {
+        "hanzi": "具体要求如下。",
+        "pinyin": "Jùtǐ yāoqiú rúxià.",
+        "arti": "Persyaratan rincinya sebagai berikut."
+      },
+      "audio": "kata/5982-4e0b"
+    }
+  ]
+}

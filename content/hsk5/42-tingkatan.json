@@ -1,0 +1,289 @@
+{
+  "id": "tingkatan",
+  "judul": "Tingkat dan penekanan",
+  "ringkasan": "Amat sangat, sama sekali, benar-benar, dan hampir.",
+  "tataBahasa": [
+    {
+      "judul": "Sungguh-sungguh dengan 可",
+      "pola": "可 + sifat + 了 / 可 + 别",
+      "isi": "可 dalam percakapan menekankan perasaan: “sungguh”. Dengan 别, artinya “jangan sampai”.",
+      "contoh": [
+        {
+          "hanzi": "这个菜可好吃了！",
+          "pinyin": "Zhège cài kě hǎochī le!",
+          "arti": "Masakan ini enak sekali!"
+        },
+        {
+          "hanzi": "你可别忘了。",
+          "pinyin": "Nǐ kě bié wàng le.",
+          "arti": "Jangan sampai lupa, ya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "极其",
+      "pinyin": "jíqí",
+      "arti": "teramat sangat",
+      "contoh": {
+        "hanzi": "这个任务极其重要。",
+        "pinyin": "Zhège rènwu jíqí zhòngyào.",
+        "arti": "Tugas ini teramat penting."
+      },
+      "audio": "kata/6781-5176"
+    },
+    {
+      "hanzi": "格外",
+      "pinyin": "géwài",
+      "arti": "luar biasa (lebih dari biasa)",
+      "contoh": {
+        "hanzi": "今天的月亮格外亮。",
+        "pinyin": "Jīntiān de yuèliang géwài liàng.",
+        "arti": "Bulan hari ini terang luar biasa."
+      },
+      "audio": "kata/683c-5916"
+    },
+    {
+      "hanzi": "过分",
+      "pinyin": "guòfèn",
+      "arti": "keterlaluan",
+      "contoh": {
+        "hanzi": "你的要求太过分了。",
+        "pinyin": "Nǐ de yāoqiú tài guòfèn le.",
+        "arti": "Permintaanmu keterlaluan."
+      },
+      "audio": "kata/8fc7-5206"
+    },
+    {
+      "hanzi": "过度",
+      "pinyin": "guòdù",
+      "arti": "berlebihan",
+      "contoh": {
+        "hanzi": "过度运动会受伤。",
+        "pinyin": "Guòdù yùndòng huì shòushāng.",
+        "arti": "Olahraga berlebihan bisa menyebabkan cedera."
+      },
+      "audio": "kata/8fc7-5ea6"
+    },
+    {
+      "hanzi": "过于",
+      "pinyin": "guòyú",
+      "arti": "terlampau",
+      "contoh": {
+        "hanzi": "你过于紧张了。",
+        "pinyin": "Nǐ guòyú jǐnzhāng le.",
+        "arti": "Kamu terlampau tegang."
+      },
+      "audio": "kata/8fc7-4e8e"
+    },
+    {
+      "hanzi": "相当",
+      "pinyin": "xiāngdāng",
+      "arti": "cukup; lumayan (tinggi)",
+      "contoh": {
+        "hanzi": "他的汉语相当好。",
+        "pinyin": "Tā de Hànyǔ xiāngdāng hǎo.",
+        "arti": "Bahasa Mandarinnya cukup bagus."
+      },
+      "audio": "kata/76f8-5f53"
+    },
+    {
+      "hanzi": "较",
+      "pinyin": "jiào",
+      "arti": "relatif; lebih (tulisan)",
+      "contoh": {
+        "hanzi": "今年的成绩较好。",
+        "pinyin": "Jīnnián de chéngjì jiào hǎo.",
+        "arti": "Hasil tahun ini relatif baik."
+      },
+      "audio": "suku/jiao4"
+    },
+    {
+      "hanzi": "绝对",
+      "pinyin": "juéduì",
+      "arti": "mutlak; sama sekali",
+      "contoh": {
+        "hanzi": "这绝对不可能。",
+        "pinyin": "Zhè juéduì bù kěnéng.",
+        "arti": "Ini sama sekali tidak mungkin."
+      },
+      "audio": "kata/7edd-5bf9"
+    },
+    {
+      "hanzi": "简直",
+      "pinyin": "jiǎnzhí",
+      "arti": "benar-benar (seolah)",
+      "contoh": {
+        "hanzi": "这简直像做梦一样。",
+        "pinyin": "Zhè jiǎnzhí xiàng zuòmèng yíyàng.",
+        "arti": "Ini benar-benar seperti mimpi."
+      },
+      "audio": "kata/7b80-76f4"
+    },
+    {
+      "hanzi": "的确",
+      "pinyin": "díquè",
+      "arti": "memang benar",
+      "contoh": {
+        "hanzi": "他的确很优秀。",
+        "pinyin": "Tā díquè hěn yōuxiù.",
+        "arti": "Dia memang unggul."
+      },
+      "audio": "kata/7684-786e"
+    },
+    {
+      "hanzi": "根本",
+      "pinyin": "gēnběn",
+      "arti": "sama sekali; akar masalah",
+      "contoh": {
+        "hanzi": "我根本不认识他。",
+        "pinyin": "Wǒ gēnběn bú rènshi tā.",
+        "arti": "Saya sama sekali tidak mengenalnya."
+      },
+      "audio": "kata/6839-672c"
+    },
+    {
+      "hanzi": "彻底",
+      "pinyin": "chèdǐ",
+      "arti": "tuntas",
+      "contoh": {
+        "hanzi": "问题彻底解决了。",
+        "pinyin": "Wèntí chèdǐ jiějué le.",
+        "arti": "Masalahnya tuntas teratasi."
+      },
+      "audio": "kata/5f7b-5e95"
+    },
+    {
+      "hanzi": "果然",
+      "pinyin": "guǒrán",
+      "arti": "benar saja (sesuai dugaan)",
+      "contoh": {
+        "hanzi": "他果然没来。",
+        "pinyin": "Tā guǒrán méi lái.",
+        "arti": "Benar saja, dia tidak datang."
+      },
+      "audio": "kata/679c-7136"
+    },
+    {
+      "hanzi": "居然",
+      "pinyin": "jūrán",
+      "arti": "tak terduga",
+      "contoh": {
+        "hanzi": "他居然忘了自己的名字。",
+        "pinyin": "Tā jūrán wàng le zìjǐ de míngzi.",
+        "arti": "Tak terduga, dia lupa namanya sendiri."
+      },
+      "audio": "kata/5c45-7136"
+    },
+    {
+      "hanzi": "仿佛",
+      "pinyin": "fǎngfú",
+      "arti": "seakan-akan",
+      "contoh": {
+        "hanzi": "他仿佛没听见。",
+        "pinyin": "Tā fǎngfú méi tīngjiàn.",
+        "arti": "Dia seakan-akan tidak mendengar."
+      },
+      "audio": "kata/4eff-4f5b"
+    },
+    {
+      "hanzi": "似乎",
+      "pinyin": "sìhū",
+      "arti": "tampaknya",
+      "contoh": {
+        "hanzi": "她似乎有点儿生气。",
+        "pinyin": "Tā sìhū yǒudiǎnr shēngqì.",
+        "arti": "Tampaknya dia agak marah."
+      },
+      "audio": "kata/4f3c-4e4e"
+    },
+    {
+      "hanzi": "或许",
+      "pinyin": "huòxǔ",
+      "arti": "boleh jadi",
+      "contoh": {
+        "hanzi": "或许我们可以试试。",
+        "pinyin": "Huòxǔ wǒmen kěyǐ shì shi.",
+        "arti": "Boleh jadi kita bisa mencobanya."
+      },
+      "audio": "kata/6216-8bb8"
+    },
+    {
+      "hanzi": "刚好",
+      "pinyin": "gānghǎo",
+      "arti": "pas; tepat",
+      "contoh": {
+        "hanzi": "这双鞋刚好合适。",
+        "pinyin": "Zhè shuāng xié gānghǎo héshì.",
+        "arti": "Sepatu ini pas."
+      }
+    },
+    {
+      "hanzi": "将近",
+      "pinyin": "jiāngjìn",
+      "arti": "mendekati (jumlah)",
+      "contoh": {
+        "hanzi": "将近一百人参加了。",
+        "pinyin": "Jiāngjìn yì bǎi rén cānjiā le.",
+        "arti": "Hampir seratus orang ikut."
+      },
+      "audio": "kata/5c06-8fd1"
+    },
+    {
+      "hanzi": "毕竟",
+      "pinyin": "bìjìng",
+      "arti": "bagaimanapun juga",
+      "contoh": {
+        "hanzi": "他毕竟还是孩子。",
+        "pinyin": "Tā bìjìng háishi háizi.",
+        "arti": "Bagaimanapun juga dia masih anak-anak."
+      },
+      "audio": "kata/6bd5-7adf"
+    },
+    {
+      "hanzi": "必然",
+      "pinyin": "bìrán",
+      "arti": "niscaya",
+      "contoh": {
+        "hanzi": "这是必然的结果。",
+        "pinyin": "Zhè shì bìrán de jiéguǒ.",
+        "arti": "Ini hasil yang niscaya."
+      },
+      "audio": "kata/5fc5-7136"
+    },
+    {
+      "hanzi": "偶然",
+      "pinyin": "ǒurán",
+      "arti": "tidak disengaja; kebetulan",
+      "contoh": {
+        "hanzi": "我们是偶然认识的。",
+        "pinyin": "Wǒmen shì ǒurán rènshi de.",
+        "arti": "Kami berkenalan secara kebetulan."
+      },
+      "audio": "kata/5076-7136"
+    },
+    {
+      "hanzi": "依然",
+      "pinyin": "yīrán",
+      "arti": "masih seperti semula",
+      "contoh": {
+        "hanzi": "他依然爱她。",
+        "pinyin": "Tā yīrán ài tā.",
+        "arti": "Dia masih mencintainya."
+      },
+      "audio": "kata/4f9d-7136"
+    },
+    {
+      "hanzi": "整整",
+      "pinyin": "zhěngzhěng",
+      "arti": "genap; penuh",
+      "contoh": {
+        "hanzi": "我等了整整两个小时。",
+        "pinyin": "Wǒ děng le zhěngzhěng liǎng gè xiǎoshí.",
+        "arti": "Saya menunggu dua jam penuh."
+      },
+      "audio": "kata/6574-6574"
+    }
+  ]
+}

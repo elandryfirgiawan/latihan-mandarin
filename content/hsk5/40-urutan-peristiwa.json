@@ -1,0 +1,288 @@
+{
+  "id": "urutan-peristiwa",
+  "judul": "Urutan peristiwa",
+  "ringkasan": "Sebelum itu, sesudahnya, segera, dan berangsur-angsur.",
+  "tataBahasa": [
+    {
+      "judul": "Begitu … langsung dengan 刚…就",
+      "pola": "刚 + kejadian 1 + 就 + kejadian 2",
+      "isi": "刚…就 menyatakan dua kejadian yang jaraknya sangat dekat.",
+      "contoh": [
+        {
+          "hanzi": "我刚到家，天就黑了。",
+          "pinyin": "Wǒ gāng dào jiā, tiān jiù hēi le.",
+          "arti": "Baru saja saya tiba di rumah, hari langsung gelap."
+        },
+        {
+          "hanzi": "他刚走，你就来了。",
+          "pinyin": "Tā gāng zǒu, nǐ jiù lái le.",
+          "arti": "Dia baru pergi, kamu langsung datang."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "此前",
+      "pinyin": "cǐqián",
+      "arti": "sebelum ini",
+      "contoh": {
+        "hanzi": "此前我不认识他。",
+        "pinyin": "Cǐqián wǒ bú rènshi tā.",
+        "arti": "Sebelum ini saya tidak mengenalnya."
+      }
+    },
+    {
+      "hanzi": "此后",
+      "pinyin": "cǐhòu",
+      "arti": "sesudah itu",
+      "contoh": {
+        "hanzi": "此后他再也没来过。",
+        "pinyin": "Cǐhòu tā zài yě méi lái guo.",
+        "arti": "Sesudah itu dia tidak pernah datang lagi."
+      },
+      "audio": "kata/6b64-540e"
+    },
+    {
+      "hanzi": "此时",
+      "pinyin": "cǐshí",
+      "arti": "pada saat ini",
+      "contoh": {
+        "hanzi": "此时天已经黑了。",
+        "pinyin": "Cǐshí tiān yǐjīng hēi le.",
+        "arti": "Saat itu langit sudah gelap."
+      },
+      "audio": "kata/6b64-65f6"
+    },
+    {
+      "hanzi": "随后",
+      "pinyin": "suíhòu",
+      "arti": "menyusul kemudian",
+      "contoh": {
+        "hanzi": "你先走，我随后就到。",
+        "pinyin": "Nǐ xiān zǒu, wǒ suíhòu jiù dào.",
+        "arti": "Kamu duluan, saya menyusul."
+      },
+      "audio": "kata/968f-540e"
+    },
+    {
+      "hanzi": "先后",
+      "pinyin": "xiānhòu",
+      "arti": "berturut-turut; secara berurutan",
+      "contoh": {
+        "hanzi": "他先后去过五个国家。",
+        "pinyin": "Tā xiānhòu qù guo wǔ gè guójiā.",
+        "arti": "Dia secara berurutan pernah ke lima negara."
+      },
+      "audio": "kata/5148-540e"
+    },
+    {
+      "hanzi": "陆续",
+      "pinyin": "lùxù",
+      "arti": "satu demi satu",
+      "contoh": {
+        "hanzi": "客人陆续到了。",
+        "pinyin": "Kèrén lùxù dào le.",
+        "arti": "Para tamu berdatangan satu demi satu."
+      },
+      "audio": "kata/9646-7eed"
+    },
+    {
+      "hanzi": "曾",
+      "pinyin": "céng",
+      "arti": "pernah (tulisan)",
+      "contoh": {
+        "hanzi": "他曾在这里工作。",
+        "pinyin": "Tā céng zài zhèlǐ gōngzuò.",
+        "arti": "Dia pernah bekerja di sini."
+      },
+      "audio": "suku/ceng2"
+    },
+    {
+      "hanzi": "曾经",
+      "pinyin": "céngjīng",
+      "arti": "dahulu pernah",
+      "contoh": {
+        "hanzi": "我曾经是一名老师。",
+        "pinyin": "Wǒ céngjīng shì yì míng lǎoshī.",
+        "arti": "Saya dahulu pernah menjadi guru."
+      },
+      "audio": "kata/66fe-7ecf"
+    },
+    {
+      "hanzi": "早已",
+      "pinyin": "zǎoyǐ",
+      "arti": "sejak lama sudah",
+      "contoh": {
+        "hanzi": "我早已忘了这件事。",
+        "pinyin": "Wǒ zǎoyǐ wàng le zhè jiàn shì.",
+        "arti": "Saya sudah lama melupakan hal ini."
+      },
+      "audio": "kata/65e9-5df2"
+    },
+    {
+      "hanzi": "即将",
+      "pinyin": "jíjiāng",
+      "arti": "segera akan (resmi)",
+      "contoh": {
+        "hanzi": "列车即将进站。",
+        "pinyin": "Lièchē jíjiāng jìn zhàn.",
+        "arti": "Kereta akan segera masuk stasiun."
+      },
+      "audio": "kata/5373-5c06"
+    },
+    {
+      "hanzi": "立即",
+      "pinyin": "lìjí",
+      "arti": "seketika (resmi)",
+      "contoh": {
+        "hanzi": "请立即离开这里。",
+        "pinyin": "Qǐng lìjí líkāi zhèlǐ.",
+        "arti": "Segera tinggalkan tempat ini."
+      },
+      "audio": "kata/7acb-5373"
+    },
+    {
+      "hanzi": "立刻",
+      "pinyin": "lìkè",
+      "arti": "langsung; saat itu juga",
+      "contoh": {
+        "hanzi": "他听到消息立刻回家了。",
+        "pinyin": "Tā tīngdào xiāoxi lìkè huí jiā le.",
+        "arti": "Mendengar kabar itu, dia langsung pulang."
+      },
+      "audio": "kata/7acb-523b"
+    },
+    {
+      "hanzi": "连忙",
+      "pinyin": "liánmáng",
+      "arti": "cepat-cepat; bergegas",
+      "contoh": {
+        "hanzi": "我连忙向他道歉。",
+        "pinyin": "Wǒ liánmáng xiàng tā dàoqiàn.",
+        "arti": "Saya cepat-cepat meminta maaf padanya."
+      },
+      "audio": "kata/8fde-5fd9"
+    },
+    {
+      "hanzi": "急忙",
+      "pinyin": "jímáng",
+      "arti": "terburu-buru",
+      "contoh": {
+        "hanzi": "他急忙跑出去了。",
+        "pinyin": "Tā jímáng pǎo chūqù le.",
+        "arti": "Dia terburu-buru berlari keluar."
+      },
+      "audio": "kata/6025-5fd9"
+    },
+    {
+      "hanzi": "尽快",
+      "pinyin": "jǐnkuài",
+      "arti": "secepat mungkin",
+      "contoh": {
+        "hanzi": "请尽快回复。",
+        "pinyin": "Qǐng jǐnkuài huífù.",
+        "arti": "Mohon balas secepat mungkin."
+      },
+      "audio": "kata/5c3d-5feb"
+    },
+    {
+      "hanzi": "抓紧",
+      "pinyin": "zhuājǐn",
+      "arti": "memanfaatkan (waktu) sebaik-baiknya",
+      "contoh": {
+        "hanzi": "抓紧时间复习吧。",
+        "pinyin": "Zhuājǐn shíjiān fùxí ba.",
+        "arti": "Manfaatkan waktu untuk mengulang pelajaran."
+      },
+      "audio": "kata/6293-7d27"
+    },
+    {
+      "hanzi": "迅速",
+      "pinyin": "xùnsù",
+      "arti": "cepat sekali",
+      "contoh": {
+        "hanzi": "他迅速做出了决定。",
+        "pinyin": "Tā xùnsù zuò chū le juédìng.",
+        "arti": "Dia mengambil keputusan dengan cepat."
+      },
+      "audio": "kata/8fc5-901f"
+    },
+    {
+      "hanzi": "缓慢",
+      "pinyin": "huǎnmàn",
+      "arti": "lamban",
+      "contoh": {
+        "hanzi": "老人走路很缓慢。",
+        "pinyin": "Lǎorén zǒulù hěn huǎnmàn.",
+        "arti": "Orang tua itu berjalan lamban."
+      },
+      "audio": "kata/7f13-6162"
+    },
+    {
+      "hanzi": "渐渐",
+      "pinyin": "jiànjiàn",
+      "arti": "lama-kelamaan",
+      "contoh": {
+        "hanzi": "天渐渐黑了。",
+        "pinyin": "Tiān jiànjiàn hēi le.",
+        "arti": "Langit lama-kelamaan gelap."
+      },
+      "audio": "kata/6e10-6e10"
+    },
+    {
+      "hanzi": "逐渐",
+      "pinyin": "zhújiàn",
+      "arti": "berangsur-angsur",
+      "contoh": {
+        "hanzi": "他的病逐渐好转。",
+        "pinyin": "Tā de bìng zhújiàn hǎozhuǎn.",
+        "arti": "Penyakitnya berangsur membaik."
+      },
+      "audio": "kata/9010-6e10"
+    },
+    {
+      "hanzi": "逐步",
+      "pinyin": "zhúbù",
+      "arti": "selangkah demi selangkah",
+      "contoh": {
+        "hanzi": "我们逐步解决问题。",
+        "pinyin": "Wǒmen zhúbù jiějué wèntí.",
+        "arti": "Kami menyelesaikan masalah selangkah demi selangkah."
+      },
+      "audio": "kata/9010-6b65"
+    },
+    {
+      "hanzi": "最初",
+      "pinyin": "zuìchū",
+      "arti": "mula-mula",
+      "contoh": {
+        "hanzi": "最初我不喜欢这里。",
+        "pinyin": "Zuìchū wǒ bù xǐhuan zhèlǐ.",
+        "arti": "Mula-mula saya tidak suka tempat ini."
+      },
+      "audio": "kata/6700-521d"
+    },
+    {
+      "hanzi": "始终",
+      "pinyin": "shǐzhōng",
+      "arti": "dari awal sampai akhir; senantiasa",
+      "contoh": {
+        "hanzi": "他始终没有放弃。",
+        "pinyin": "Tā shǐzhōng méiyǒu fàngqì.",
+        "arti": "Dia tidak pernah menyerah dari awal sampai akhir."
+      },
+      "audio": "kata/59cb-7ec8"
+    },
+    {
+      "hanzi": "首次",
+      "pinyin": "shǒucì",
+      "arti": "untuk pertama kali",
+      "contoh": {
+        "hanzi": "她首次参加国际比赛。",
+        "pinyin": "Tā shǒucì cānjiā guójì bǐsài.",
+        "arti": "Dia pertama kali mengikuti lomba internasional."
+      }
+    }
+  ]
+}

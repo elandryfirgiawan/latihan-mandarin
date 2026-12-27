@@ -1,0 +1,254 @@
+{
+  "id": "perkakas",
+  "judul": "Barang dan perkakas sehari-hari",
+  "ringkasan": "Gunting, penggaris, jam weker, dan mainan.",
+  "tataBahasa": [
+    {
+      "judul": "Menghitung mesin dengan 台",
+      "pola": "angka + 台 + mesin",
+      "isi": "台 adalah kata penggolong untuk mesin dan alat elektronik. 台 juga berarti “panggung” atau “meja layanan”.",
+      "contoh": [
+        {
+          "hanzi": "家里有两台电脑。",
+          "pinyin": "Jiā li yǒu liǎng tái diànnǎo.",
+          "arti": "Di rumah ada dua komputer."
+        },
+        {
+          "hanzi": "他站在台上唱歌。",
+          "pinyin": "Tā zhàn zài tái shang chànggē.",
+          "arti": "Dia bernyanyi di atas panggung."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "剪刀",
+      "pinyin": "jiǎndāo",
+      "arti": "gunting",
+      "contoh": {
+        "hanzi": "剪刀在桌子上。",
+        "pinyin": "Jiǎndāo zài zhuōzi shang.",
+        "arti": "Guntingnya di atas meja."
+      },
+      "audio": "kata/526a-5200"
+    },
+    {
+      "hanzi": "剪",
+      "pinyin": "jiǎn",
+      "arti": "menggunting",
+      "contoh": {
+        "hanzi": "妈妈给我剪头发。",
+        "pinyin": "Māma gěi wǒ jiǎn tóufa.",
+        "arti": "Ibu memotong rambut saya."
+      },
+      "audio": "suku/jian3"
+    },
+    {
+      "hanzi": "尺子",
+      "pinyin": "chǐzi",
+      "arti": "penggaris",
+      "contoh": {
+        "hanzi": "我需要一把长尺子。",
+        "pinyin": "Wǒ xūyào yì bǎ cháng chǐzi.",
+        "arti": "Saya perlu penggaris panjang."
+      },
+      "audio": "kata/5c3a-5b50"
+    },
+    {
+      "hanzi": "橡皮",
+      "pinyin": "xiàngpí",
+      "arti": "penghapus",
+      "contoh": {
+        "hanzi": "写错了可以用橡皮擦。",
+        "pinyin": "Xiě cuò le kěyǐ yòng xiàngpí cā.",
+        "arti": "Kalau salah tulis bisa dihapus dengan penghapus."
+      },
+      "audio": "kata/6a61-76ae"
+    },
+    {
+      "hanzi": "扇子",
+      "pinyin": "shànzi",
+      "arti": "kipas tangan",
+      "contoh": {
+        "hanzi": "爷爷手里拿着一把扇子。",
+        "pinyin": "Yéye shǒu li ná zhe yì bǎ shànzi.",
+        "arti": "Kakek memegang sebuah kipas."
+      },
+      "audio": "kata/6247-5b50"
+    },
+    {
+      "hanzi": "扇",
+      "pinyin": "shān",
+      "arti": "mengipas; mengepak",
+      "contoh": {
+        "hanzi": "他用报纸扇风。",
+        "pinyin": "Tā yòng bàozhǐ shān fēng.",
+        "arti": "Dia mengipas dengan koran."
+      },
+      "audio": "suku/shan1"
+    },
+    {
+      "hanzi": "闹钟",
+      "pinyin": "nàozhōng",
+      "arti": "jam weker",
+      "contoh": {
+        "hanzi": "我没听见闹钟响。",
+        "pinyin": "Wǒ méi tīngjiàn nàozhōng xiǎng.",
+        "arti": "Saya tidak mendengar weker berbunyi."
+      }
+    },
+    {
+      "hanzi": "日历",
+      "pinyin": "rìlì",
+      "arti": "kalender",
+      "contoh": {
+        "hanzi": "我在日历上写下重要的日子。",
+        "pinyin": "Wǒ zài rìlì shang xiě xià zhòngyào de rìzi.",
+        "arti": "Saya mencatat hari penting di kalender."
+      }
+    },
+    {
+      "hanzi": "玩具",
+      "pinyin": "wánjù",
+      "arti": "mainan",
+      "contoh": {
+        "hanzi": "地上到处都是玩具。",
+        "pinyin": "Dì shang dàochù dōu shì wánjù.",
+        "arti": "Mainan berserakan di lantai."
+      },
+      "audio": "kata/73a9-5177"
+    },
+    {
+      "hanzi": "气球",
+      "pinyin": "qìqiú",
+      "arti": "balon",
+      "contoh": {
+        "hanzi": "孩子的气球飞走了。",
+        "pinyin": "Háizi de qìqiú fēi zǒu le.",
+        "arti": "Balon anak itu terbang."
+      },
+      "audio": "kata/6c14-7403"
+    },
+    {
+      "hanzi": "毛笔",
+      "pinyin": "máobǐ",
+      "arti": "kuas tulis",
+      "contoh": {
+        "hanzi": "写书法要用毛笔。",
+        "pinyin": "Xiě shūfǎ yào yòng máobǐ.",
+        "arti": "Menulis kaligrafi memakai kuas."
+      },
+      "audio": "kata/6bdb-7b14"
+    },
+    {
+      "hanzi": "信封",
+      "pinyin": "xìnfēng",
+      "arti": "amplop",
+      "contoh": {
+        "hanzi": "请把信放进信封里。",
+        "pinyin": "Qǐng bǎ xìn fàng jìn xìnfēng li.",
+        "arti": "Masukkan suratnya ke dalam amplop."
+      },
+      "audio": "kata/4fe1-5c01"
+    },
+    {
+      "hanzi": "邮票",
+      "pinyin": "yóupiào",
+      "arti": "prangko",
+      "contoh": {
+        "hanzi": "他从小收集邮票。",
+        "pinyin": "Tā cóng xiǎo shōují yóupiào.",
+        "arti": "Dia mengoleksi prangko sejak kecil."
+      },
+      "audio": "kata/90ae-7968"
+    },
+    {
+      "hanzi": "口袋",
+      "pinyin": "kǒudai",
+      "arti": "saku; kantong",
+      "contoh": {
+        "hanzi": "钥匙在我的口袋里。",
+        "pinyin": "Yàoshi zài wǒ de kǒudai li.",
+        "arti": "Kuncinya ada di saku saya."
+      },
+      "audio": "kata/53e3-888b"
+    },
+    {
+      "hanzi": "日用品",
+      "pinyin": "rìyòngpǐn",
+      "arti": "barang kebutuhan sehari-hari",
+      "contoh": {
+        "hanzi": "我去超市买日用品。",
+        "pinyin": "Wǒ qù chāoshì mǎi rìyòngpǐn.",
+        "arti": "Saya membeli kebutuhan sehari-hari di supermarket."
+      },
+      "audio": "kata/65e5-7528-54c1"
+    },
+    {
+      "hanzi": "用品",
+      "pinyin": "yòngpǐn",
+      "arti": "perlengkapan",
+      "contoh": {
+        "hanzi": "这家店卖办公用品。",
+        "pinyin": "Zhè jiā diàn mài bàngōng yòngpǐn.",
+        "arti": "Toko ini menjual perlengkapan kantor."
+      },
+      "audio": "kata/7528-54c1"
+    },
+    {
+      "hanzi": "物品",
+      "pinyin": "wùpǐn",
+      "arti": "barang; benda",
+      "contoh": {
+        "hanzi": "请带好自己的物品。",
+        "pinyin": "Qǐng dài hǎo zìjǐ de wùpǐn.",
+        "arti": "Harap bawa barang masing-masing."
+      },
+      "audio": "kata/7269-54c1"
+    },
+    {
+      "hanzi": "工具",
+      "pinyin": "gōngjù",
+      "arti": "alat; perkakas",
+      "contoh": {
+        "hanzi": "他用工具修好了门。",
+        "pinyin": "Tā yòng gōngjù xiū hǎo le mén.",
+        "arti": "Dia memperbaiki pintu dengan perkakas."
+      },
+      "audio": "kata/5de5-5177"
+    },
+    {
+      "hanzi": "一次性",
+      "pinyin": "yícìxìng",
+      "arti": "sekali pakai",
+      "contoh": {
+        "hanzi": "尽量少用一次性筷子。",
+        "pinyin": "Jǐnliàng shǎo yòng yícìxìng kuàizi.",
+        "arti": "Sebisa mungkin kurangi sumpit sekali pakai."
+      }
+    },
+    {
+      "hanzi": "机器",
+      "pinyin": "jīqì",
+      "arti": "mesin",
+      "contoh": {
+        "hanzi": "这台机器停了。",
+        "pinyin": "Zhè tái jīqì tíng le.",
+        "arti": "Mesin ini berhenti."
+      },
+      "audio": "kata/673a-5668"
+    },
+    {
+      "hanzi": "铃",
+      "pinyin": "líng",
+      "arti": "bel; lonceng",
+      "contoh": {
+        "hanzi": "上课铃响了。",
+        "pinyin": "Shàngkè líng xiǎng le.",
+        "arti": "Bel masuk kelas berbunyi."
+      },
+      "audio": "suku/ling2"
+    }
+  ]
+}

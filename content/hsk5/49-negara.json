@@ -1,0 +1,298 @@
+{
+  "id": "negara",
+  "judul": "Negara dan pemerintahan",
+  "ringkasan": "Pemerintah, politik, reformasi, dan bangsa.",
+  "tataBahasa": [
+    {
+      "judul": "Semua milik dengan 所有",
+      "pola": "所有 (的) + benda",
+      "isi": "所有 berarti “semua” dan biasanya diperkuat dengan 都 di belakangnya.",
+      "contoh": [
+        {
+          "hanzi": "所有的人都来了。",
+          "pinyin": "Suǒyǒu de rén dōu lái le.",
+          "arti": "Semua orang sudah datang."
+        },
+        {
+          "hanzi": "所有国家都参加了会议。",
+          "pinyin": "Suǒyǒu guójiā dōu cānjiā le huìyì.",
+          "arti": "Semua negara ikut konferensi itu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "政府",
+      "pinyin": "zhèngfǔ",
+      "arti": "pemerintah",
+      "contoh": {
+        "hanzi": "政府关心老百姓的生活。",
+        "pinyin": "Zhèngfǔ guānxīn lǎobǎixìng de shēnghuó.",
+        "arti": "Pemerintah peduli pada kehidupan rakyat."
+      },
+      "audio": "kata/653f-5e9c"
+    },
+    {
+      "hanzi": "政治",
+      "pinyin": "zhèngzhì",
+      "arti": "politik",
+      "contoh": {
+        "hanzi": "他对政治不感兴趣。",
+        "pinyin": "Tā duì zhèngzhì bù gǎn xìngqù.",
+        "arti": "Dia tidak tertarik pada politik."
+      },
+      "audio": "kata/653f-6cbb"
+    },
+    {
+      "hanzi": "总统",
+      "pinyin": "zǒngtǒng",
+      "arti": "presiden (negara)",
+      "contoh": {
+        "hanzi": "总统发表了讲话。",
+        "pinyin": "Zǒngtǒng fābiǎo le jiǎnghuà.",
+        "arti": "Presiden menyampaikan pidato."
+      },
+      "audio": "kata/603b-7edf"
+    },
+    {
+      "hanzi": "主席",
+      "pinyin": "zhǔxí",
+      "arti": "ketua; presiden (Tiongkok)",
+      "contoh": {
+        "hanzi": "他是会议的主席。",
+        "pinyin": "Tā shì huìyì de zhǔxí.",
+        "arti": "Dia ketua rapat."
+      },
+      "audio": "kata/4e3b-5e2d"
+    },
+    {
+      "hanzi": "制度",
+      "pinyin": "zhìdù",
+      "arti": "sistem; tata aturan",
+      "contoh": {
+        "hanzi": "公司有严格的管理制度。",
+        "pinyin": "Gōngsī yǒu yángé de guǎnlǐ zhìdù.",
+        "arti": "Perusahaan punya tata aturan yang ketat."
+      },
+      "audio": "kata/5236-5ea6"
+    },
+    {
+      "hanzi": "改革",
+      "pinyin": "gǎigé",
+      "arti": "reformasi",
+      "contoh": {
+        "hanzi": "教育改革很重要。",
+        "pinyin": "Jiàoyù gǎigé hěn zhòngyào.",
+        "arti": "Reformasi pendidikan itu penting."
+      },
+      "audio": "kata/6539-9769"
+    },
+    {
+      "hanzi": "开放",
+      "pinyin": "kāifàng",
+      "arti": "terbuka; dibuka untuk umum",
+      "contoh": {
+        "hanzi": "公园全天开放。",
+        "pinyin": "Gōngyuán quántiān kāifàng.",
+        "arti": "Taman buka sepanjang hari."
+      },
+      "audio": "kata/5f00-653e"
+    },
+    {
+      "hanzi": "措施",
+      "pinyin": "cuòshī",
+      "arti": "tindakan; langkah kebijakan",
+      "contoh": {
+        "hanzi": "政府采取了新措施。",
+        "pinyin": "Zhèngfǔ cǎiqǔ le xīn cuòshī.",
+        "arti": "Pemerintah mengambil langkah baru."
+      },
+      "audio": "kata/63aa-65bd"
+    },
+    {
+      "hanzi": "采取",
+      "pinyin": "cǎiqǔ",
+      "arti": "mengambil (langkah)",
+      "contoh": {
+        "hanzi": "我们应该采取行动。",
+        "pinyin": "Wǒmen yīnggāi cǎiqǔ xíngdòng.",
+        "arti": "Kita harus mengambil tindakan."
+      },
+      "audio": "kata/91c7-53d6"
+    },
+    {
+      "hanzi": "制定",
+      "pinyin": "zhìdìng",
+      "arti": "menyusun (aturan, rencana)",
+      "contoh": {
+        "hanzi": "学校制定了新的规定。",
+        "pinyin": "Xuéxiào zhìdìng le xīn de guīdìng.",
+        "arti": "Sekolah menyusun peraturan baru."
+      },
+      "audio": "kata/5236-5b9a"
+    },
+    {
+      "hanzi": "制订",
+      "pinyin": "zhìdìng",
+      "arti": "merancang (rencana)",
+      "contoh": {
+        "hanzi": "他制订了学习计划。",
+        "pinyin": "Tā zhìdìng le xuéxí jìhuà.",
+        "arti": "Dia merancang rencana belajar."
+      },
+      "audio": "kata/5236-8ba2"
+    },
+    {
+      "hanzi": "实施",
+      "pinyin": "shíshī",
+      "arti": "menerapkan (kebijakan)",
+      "contoh": {
+        "hanzi": "新法律明年实施。",
+        "pinyin": "Xīn fǎlǜ míngnián shíshī.",
+        "arti": "Undang-undang baru diterapkan tahun depan."
+      },
+      "audio": "kata/5b9e-65bd"
+    },
+    {
+      "hanzi": "实行",
+      "pinyin": "shíxíng",
+      "arti": "memberlakukan",
+      "contoh": {
+        "hanzi": "这里实行垃圾分类。",
+        "pinyin": "Zhèlǐ shíxíng lājī fēnlèi.",
+        "arti": "Di sini diberlakukan pemilahan sampah."
+      },
+      "audio": "kata/5b9e-884c"
+    },
+    {
+      "hanzi": "机构",
+      "pinyin": "jīgòu",
+      "arti": "lembaga",
+      "contoh": {
+        "hanzi": "这是一个教育机构。",
+        "pinyin": "Zhè shì yí gè jiàoyù jīgòu.",
+        "arti": "Ini lembaga pendidikan."
+      },
+      "audio": "kata/673a-6784"
+    },
+    {
+      "hanzi": "组织",
+      "pinyin": "zǔzhī",
+      "arti": "organisasi; mengorganisasi",
+      "contoh": {
+        "hanzi": "学校组织了一次旅行。",
+        "pinyin": "Xuéxiào zǔzhī le yí cì lǚxíng.",
+        "arti": "Sekolah mengorganisasi sebuah perjalanan."
+      },
+      "audio": "kata/7ec4-7ec7"
+    },
+    {
+      "hanzi": "代表",
+      "pinyin": "dàibiǎo",
+      "arti": "mewakili; wakil",
+      "contoh": {
+        "hanzi": "他代表我们班发言。",
+        "pinyin": "Tā dàibiǎo wǒmen bān fāyán.",
+        "arti": "Dia berbicara mewakili kelas kami."
+      },
+      "audio": "kata/4ee3-8868"
+    },
+    {
+      "hanzi": "访问",
+      "pinyin": "fǎngwèn",
+      "arti": "berkunjung resmi",
+      "contoh": {
+        "hanzi": "总统正在访问欧洲。",
+        "pinyin": "Zǒngtǒng zhèngzài fǎngwèn Ōuzhōu.",
+        "arti": "Presiden sedang berkunjung ke Eropa."
+      },
+      "audio": "kata/8bbf-95ee"
+    },
+    {
+      "hanzi": "统一",
+      "pinyin": "tǒngyī",
+      "arti": "menyatukan; seragam",
+      "contoh": {
+        "hanzi": "我们的意见不统一。",
+        "pinyin": "Wǒmen de yìjiàn bù tǒngyī.",
+        "arti": "Pendapat kami tidak seragam."
+      },
+      "audio": "kata/7edf-4e00"
+    },
+    {
+      "hanzi": "中华",
+      "pinyin": "Zhōnghuá",
+      "arti": "Tiongkok; Tionghoa",
+      "contoh": {
+        "hanzi": "中华文化历史悠久。",
+        "pinyin": "Zhōnghuá wénhuà lìshǐ yōujiǔ.",
+        "arti": "Budaya Tionghoa bersejarah panjang."
+      }
+    },
+    {
+      "hanzi": "中华民族",
+      "pinyin": "Zhōnghuá Mínzú",
+      "arti": "bangsa Tionghoa",
+      "contoh": {
+        "hanzi": "中华民族有五千年历史。",
+        "pinyin": "Zhōnghuá Mínzú yǒu wǔ qiān nián lìshǐ.",
+        "arti": "Bangsa Tionghoa punya sejarah lima ribu tahun."
+      }
+    },
+    {
+      "hanzi": "族",
+      "pinyin": "zú",
+      "arti": "suku; kelompok (akhiran)",
+      "contoh": {
+        "hanzi": "他是少数民族，不是汉族。",
+        "pinyin": "Tā shì shǎoshù mínzú, bú shì Hànzú.",
+        "arti": "Dia dari suku minoritas, bukan suku Han."
+      },
+      "audio": "suku/zu2"
+    },
+    {
+      "hanzi": "中外",
+      "pinyin": "zhōngwài",
+      "arti": "Tiongkok dan luar negeri",
+      "contoh": {
+        "hanzi": "很多中外游客来参观。",
+        "pinyin": "Hěn duō Zhōngwài yóukè lái cānguān.",
+        "arti": "Banyak wisatawan dalam dan luar negeri berkunjung."
+      }
+    },
+    {
+      "hanzi": "海外",
+      "pinyin": "hǎiwài",
+      "arti": "luar negeri",
+      "contoh": {
+        "hanzi": "他的产品卖到了海外。",
+        "pinyin": "Tā de chǎnpǐn mài dào le hǎiwài.",
+        "arti": "Produknya terjual ke luar negeri."
+      },
+      "audio": "kata/6d77-5916"
+    },
+    {
+      "hanzi": "繁荣",
+      "pinyin": "fánróng",
+      "arti": "makmur",
+      "contoh": {
+        "hanzi": "这个城市越来越繁荣。",
+        "pinyin": "Zhège chéngshì yuè lái yuè fánróng.",
+        "arti": "Kota ini makin makmur."
+      },
+      "audio": "kata/7e41-8363"
+    },
+    {
+      "hanzi": "发达",
+      "pinyin": "fādá",
+      "arti": "maju; berkembang pesat",
+      "contoh": {
+        "hanzi": "那个国家经济很发达。",
+        "pinyin": "Nàge guójiā jīngjì hěn fādá.",
+        "arti": "Ekonomi negara itu sangat maju."
+      },
+      "audio": "kata/53d1-8fbe"
+    }
+  ]
+}

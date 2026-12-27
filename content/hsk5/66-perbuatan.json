@@ -1,0 +1,331 @@
+{
+  "id": "perbuatan",
+  "judul": "Perbuatan dan perlakuan",
+  "ringkasan": "Tindakan, penilaian, permintaan, dan janji.",
+  "tataBahasa": [
+    {
+      "judul": "Jangan dan menyematkan dengan 别",
+      "pola": "别 + kata kerja",
+      "isi": "别 paling sering berarti “jangan”. Sebagai kata kerja, artinya “menyematkan”.",
+      "contoh": [
+        {
+          "hanzi": "别担心，我来帮你。",
+          "pinyin": "Bié dānxīn, wǒ lái bāng nǐ.",
+          "arti": "Jangan khawatir, saya bantu."
+        },
+        {
+          "hanzi": "她头发上别着一朵花。",
+          "pinyin": "Tā tóufa shang bié zhe yì duǒ huā.",
+          "arti": "Di rambutnya tersemat setangkai bunga."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "行动",
+      "pinyin": "xíngdòng",
+      "arti": "tindakan; bergerak",
+      "contoh": {
+        "hanzi": "别只说，要行动。",
+        "pinyin": "Bié zhǐ shuō, yào xíngdòng.",
+        "arti": "Jangan hanya bicara, bertindaklah."
+      },
+      "audio": "kata/884c-52a8"
+    },
+    {
+      "hanzi": "行为",
+      "pinyin": "xíngwéi",
+      "arti": "perilaku",
+      "contoh": {
+        "hanzi": "这种行为很不礼貌。",
+        "pinyin": "Zhè zhǒng xíngwéi hěn bù lǐmào.",
+        "arti": "Perilaku ini tidak sopan."
+      },
+      "audio": "kata/884c-4e3a"
+    },
+    {
+      "hanzi": "手段",
+      "pinyin": "shǒuduàn",
+      "arti": "cara; sarana",
+      "contoh": {
+        "hanzi": "这是重要的宣传手段。",
+        "pinyin": "Zhè shì zhòngyào de xuānchuán shǒuduàn.",
+        "arti": "Ini sarana promosi yang penting."
+      },
+      "audio": "kata/624b-6bb5"
+    },
+    {
+      "hanzi": "对待",
+      "pinyin": "duìdài",
+      "arti": "memperlakukan",
+      "contoh": {
+        "hanzi": "他认真对待每个客户。",
+        "pinyin": "Tā rènzhēn duìdài měi gè kèhù.",
+        "arti": "Dia memperlakukan setiap klien dengan sungguh-sungguh."
+      },
+      "audio": "kata/5bf9-5f85"
+    },
+    {
+      "hanzi": "评价",
+      "pinyin": "píngjià",
+      "arti": "penilaian; menilai",
+      "contoh": {
+        "hanzi": "大家对他评价很高。",
+        "pinyin": "Dàjiā duì tā píngjià hěn gāo.",
+        "arti": "Semua orang menilainya tinggi."
+      },
+      "audio": "kata/8bc4-4ef7"
+    },
+    {
+      "hanzi": "评",
+      "pinyin": "píng",
+      "arti": "menilai; memberi nilai",
+      "contoh": {
+        "hanzi": "他被评为优秀员工。",
+        "pinyin": "Tā bèi píng wéi yōuxiù yuángōng.",
+        "arti": "Dia dinilai sebagai pegawai teladan."
+      },
+      "audio": "suku/ping2"
+    },
+    {
+      "hanzi": "请求",
+      "pinyin": "qǐngqiú",
+      "arti": "memohon; permohonan",
+      "contoh": {
+        "hanzi": "他请求我原谅他。",
+        "pinyin": "Tā qǐngqiú wǒ yuánliàng tā.",
+        "arti": "Dia memohon agar saya memaafkannya."
+      },
+      "audio": "kata/8bf7-6c42"
+    },
+    {
+      "hanzi": "约定",
+      "pinyin": "yuēdìng",
+      "arti": "menyepakati; janji",
+      "contoh": {
+        "hanzi": "我们约定每年见一次面。",
+        "pinyin": "Wǒmen yuēdìng měi nián jiàn yí cì miàn.",
+        "arti": "Kami sepakat bertemu setahun sekali."
+      }
+    },
+    {
+      "hanzi": "预计",
+      "pinyin": "yùjì",
+      "arti": "diperkirakan",
+      "contoh": {
+        "hanzi": "飞机预计十点到达。",
+        "pinyin": "Fēijī yùjì shí diǎn dàodá.",
+        "arti": "Pesawat diperkirakan tiba pukul sepuluh."
+      },
+      "audio": "kata/9884-8ba1"
+    },
+    {
+      "hanzi": "事先",
+      "pinyin": "shìxiān",
+      "arti": "terlebih dahulu",
+      "contoh": {
+        "hanzi": "你应该事先告诉我。",
+        "pinyin": "Nǐ yīnggāi shìxiān gàosu wǒ.",
+        "arti": "Kamu seharusnya memberi tahu saya terlebih dahulu."
+      },
+      "audio": "kata/4e8b-5148"
+    },
+    {
+      "hanzi": "作出",
+      "pinyin": "zuòchū",
+      "arti": "membuat (keputusan)",
+      "contoh": {
+        "hanzi": "他作出了正确的选择。",
+        "pinyin": "Tā zuòchū le zhèngquè de xuǎnzé.",
+        "arti": "Dia membuat pilihan yang benar."
+      }
+    },
+    {
+      "hanzi": "具有",
+      "pinyin": "jùyǒu",
+      "arti": "memiliki (sifat; resmi)",
+      "contoh": {
+        "hanzi": "这座城市具有悠久的历史。",
+        "pinyin": "Zhè zuò chéngshì jùyǒu yōujiǔ de lìshǐ.",
+        "arti": "Kota ini memiliki sejarah panjang."
+      },
+      "audio": "kata/5177-6709"
+    },
+    {
+      "hanzi": "具备",
+      "pinyin": "jùbèi",
+      "arti": "memenuhi (syarat); mempunyai",
+      "contoh": {
+        "hanzi": "他具备当老师的条件。",
+        "pinyin": "Tā jùbèi dāng lǎoshī de tiáojiàn.",
+        "arti": "Dia memenuhi syarat menjadi guru."
+      },
+      "audio": "kata/5177-5907"
+    },
+    {
+      "hanzi": "拥有",
+      "pinyin": "yōngyǒu",
+      "arti": "mempunyai (hal berharga)",
+      "contoh": {
+        "hanzi": "他拥有自己的公司。",
+        "pinyin": "Tā yōngyǒu zìjǐ de gōngsī.",
+        "arti": "Dia punya perusahaan sendiri."
+      },
+      "audio": "kata/62e5-6709"
+    },
+    {
+      "hanzi": "缺乏",
+      "pinyin": "quēfá",
+      "arti": "kekurangan (hal abstrak)",
+      "contoh": {
+        "hanzi": "他缺乏自信。",
+        "pinyin": "Tā quēfá zìxìn.",
+        "arti": "Dia kurang percaya diri."
+      },
+      "audio": "kata/7f3a-4e4f"
+    },
+    {
+      "hanzi": "维持",
+      "pinyin": "wéichí",
+      "arti": "mempertahankan; mencukupi",
+      "contoh": {
+        "hanzi": "这些钱够维持一个月。",
+        "pinyin": "Zhèxiē qián gòu wéichí yí gè yuè.",
+        "arti": "Uang ini cukup untuk sebulan."
+      },
+      "audio": "kata/7ef4-6301"
+    },
+    {
+      "hanzi": "补充",
+      "pinyin": "bǔchōng",
+      "arti": "menambahkan; melengkapi",
+      "contoh": {
+        "hanzi": "我想补充一点。",
+        "pinyin": "Wǒ xiǎng bǔchōng yì diǎn.",
+        "arti": "Saya ingin menambahkan satu hal."
+      },
+      "audio": "kata/8865-5145"
+    },
+    {
+      "hanzi": "代替",
+      "pinyin": "dàitì",
+      "arti": "menggantikan posisi",
+      "contoh": {
+        "hanzi": "没有人能代替你。",
+        "pinyin": "Méiyǒu rén néng dàitì nǐ.",
+        "arti": "Tidak ada yang bisa menggantikanmu."
+      },
+      "audio": "kata/4ee3-66ff"
+    },
+    {
+      "hanzi": "交换",
+      "pinyin": "jiāohuàn",
+      "arti": "bertukar",
+      "contoh": {
+        "hanzi": "我们交换了礼物。",
+        "pinyin": "Wǒmen jiāohuàn le lǐwù.",
+        "arti": "Kami bertukar hadiah."
+      },
+      "audio": "kata/4ea4-6362"
+    },
+    {
+      "hanzi": "调整",
+      "pinyin": "tiáozhěng",
+      "arti": "menyesuaikan",
+      "contoh": {
+        "hanzi": "会议时间调整了。",
+        "pinyin": "Huìyì shíjiān tiáozhěng le.",
+        "arti": "Waktu rapat disesuaikan."
+      },
+      "audio": "kata/8c03-6574"
+    },
+    {
+      "hanzi": "调",
+      "pinyin": "tiáo",
+      "arti": "menyetel; mengatur",
+      "contoh": {
+        "hanzi": "请把空调调低一点儿。",
+        "pinyin": "Qǐng bǎ kōngtiáo tiáo dī yìdiǎnr.",
+        "arti": "Tolong turunkan sedikit suhu AC-nya."
+      },
+      "audio": "suku/tiao2"
+    },
+    {
+      "hanzi": "挑选",
+      "pinyin": "tiāoxuǎn",
+      "arti": "menyeleksi; memilih-milih",
+      "contoh": {
+        "hanzi": "她在挑选礼物。",
+        "pinyin": "Tā zài tiāoxuǎn lǐwù.",
+        "arti": "Dia sedang memilih-milih hadiah."
+      },
+      "audio": "kata/6311-9009"
+    },
+    {
+      "hanzi": "寻找",
+      "pinyin": "xúnzhǎo",
+      "arti": "mencari-cari",
+      "contoh": {
+        "hanzi": "警察在寻找那个孩子。",
+        "pinyin": "Jǐngchá zài xúnzhǎo nàge háizi.",
+        "arti": "Polisi sedang mencari anak itu."
+      },
+      "audio": "kata/5bfb-627e"
+    },
+    {
+      "hanzi": "接收",
+      "pinyin": "jiēshōu",
+      "arti": "menerima (sinyal, kiriman)",
+      "contoh": {
+        "hanzi": "手机接收不到信号。",
+        "pinyin": "Shǒujī jiēshōu bu dào xìnhào.",
+        "arti": "Ponsel tidak menerima sinyal."
+      },
+      "audio": "kata/63a5-6536"
+    },
+    {
+      "hanzi": "接近",
+      "pinyin": "jiējìn",
+      "arti": "mendekati (nilai, jarak)",
+      "contoh": {
+        "hanzi": "时间接近中午了。",
+        "pinyin": "Shíjiān jiējìn zhōngwǔ le.",
+        "arti": "Waktunya mendekati tengah hari."
+      },
+      "audio": "kata/63a5-8fd1"
+    },
+    {
+      "hanzi": "退出",
+      "pinyin": "tuìchū",
+      "arti": "keluar (dari kelompok, aplikasi)",
+      "contoh": {
+        "hanzi": "他因为受伤退出了比赛。",
+        "pinyin": "Tā yīnwèi shòushāng tuìchū le bǐsài.",
+        "arti": "Dia keluar dari pertandingan karena cedera."
+      },
+      "audio": "kata/9000-51fa"
+    },
+    {
+      "hanzi": "邮寄",
+      "pinyin": "yóujì",
+      "arti": "mengirim lewat pos (resmi)",
+      "contoh": {
+        "hanzi": "证书会邮寄给您。",
+        "pinyin": "Zhèngshū huì yóujì gěi nín.",
+        "arti": "Sertifikat akan dikirim lewat pos kepada Anda."
+      },
+      "audio": "kata/90ae-5bc4"
+    },
+    {
+      "hanzi": "中介",
+      "pinyin": "zhōngjiè",
+      "arti": "agen; perantara",
+      "contoh": {
+        "hanzi": "我通过中介租了房子。",
+        "pinyin": "Wǒ tōngguò zhōngjiè zū le fángzi.",
+        "arti": "Saya menyewa rumah melalui agen."
+      }
+    }
+  ]
+}

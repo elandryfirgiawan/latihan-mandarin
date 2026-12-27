@@ -1,0 +1,277 @@
+{
+  "id": "jangka-waktu",
+  "judul": "Jangka waktu",
+  "ringkasan": "Awal, akhir, sementara, terus-menerus, dan senja.",
+  "tataBahasa": [
+    {
+      "judul": "Seperempat jam dengan 刻",
+      "pola": "angka jam + 一刻 / 三刻",
+      "isi": "一刻 adalah lima belas menit. 刻 sebagai kata kerja berarti “mengukir”.",
+      "contoh": [
+        {
+          "hanzi": "现在两点一刻。",
+          "pinyin": "Xiànzài liǎng diǎn yí kè.",
+          "arti": "Sekarang pukul dua lewat seperempat."
+        },
+        {
+          "hanzi": "石头上刻着字。",
+          "pinyin": "Shítou shang kè zhe zì.",
+          "arti": "Di batu itu terukir tulisan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "傍晚",
+      "pinyin": "bàngwǎn",
+      "arti": "senja",
+      "contoh": {
+        "hanzi": "傍晚我们去散步。",
+        "pinyin": "Bàngwǎn wǒmen qù sànbù.",
+        "arti": "Senja hari kami berjalan santai."
+      },
+      "audio": "kata/508d-665a"
+    },
+    {
+      "hanzi": "半夜",
+      "pinyin": "bànyè",
+      "arti": "tengah malam",
+      "contoh": {
+        "hanzi": "他半夜才回来。",
+        "pinyin": "Tā bànyè cái huílái.",
+        "arti": "Dia baru pulang tengah malam."
+      },
+      "audio": "kata/534a-591c"
+    },
+    {
+      "hanzi": "夜间",
+      "pinyin": "yèjiān",
+      "arti": "pada malam hari",
+      "contoh": {
+        "hanzi": "夜间开车要小心。",
+        "pinyin": "Yèjiān kāichē yào xiǎoxīn.",
+        "arti": "Hati-hati menyetir pada malam hari."
+      },
+      "audio": "kata/591c-95f4"
+    },
+    {
+      "hanzi": "早晚",
+      "pinyin": "zǎowǎn",
+      "arti": "cepat atau lambat; pagi dan malam",
+      "contoh": {
+        "hanzi": "你早晚会明白的。",
+        "pinyin": "Nǐ zǎowǎn huì míngbai de.",
+        "arti": "Cepat atau lambat kamu akan mengerti."
+      },
+      "audio": "kata/65e9-665a"
+    },
+    {
+      "hanzi": "年初",
+      "pinyin": "niánchū",
+      "arti": "awal tahun",
+      "contoh": {
+        "hanzi": "年初我定了一个目标。",
+        "pinyin": "Niánchū wǒ dìng le yí gè mùbiāo.",
+        "arti": "Awal tahun saya menetapkan sebuah target."
+      }
+    },
+    {
+      "hanzi": "初",
+      "pinyin": "chū",
+      "arti": "awal; pertama",
+      "contoh": {
+        "hanzi": "月初公司发工资。",
+        "pinyin": "Yuèchū gōngsī fā gōngzī.",
+        "arti": "Perusahaan membayar gaji awal bulan."
+      },
+      "audio": "suku/chu1"
+    },
+    {
+      "hanzi": "初期",
+      "pinyin": "chūqī",
+      "arti": "tahap awal",
+      "contoh": {
+        "hanzi": "这个病初期没有感觉。",
+        "pinyin": "Zhège bìng chūqī méiyǒu gǎnjué.",
+        "arti": "Penyakit ini tidak terasa pada tahap awal."
+      },
+      "audio": "kata/521d-671f"
+    },
+    {
+      "hanzi": "早期",
+      "pinyin": "zǎoqī",
+      "arti": "masa awal; dini",
+      "contoh": {
+        "hanzi": "这是他的早期作品。",
+        "pinyin": "Zhè shì tā de zǎoqī zuòpǐn.",
+        "arti": "Ini karya masa awalnya."
+      },
+      "audio": "kata/65e9-671f"
+    },
+    {
+      "hanzi": "中期",
+      "pinyin": "zhōngqī",
+      "arti": "masa pertengahan",
+      "contoh": {
+        "hanzi": "上世纪中期他出国了。",
+        "pinyin": "Shàng shìjì zhōngqī tā chūguó le.",
+        "arti": "Pertengahan abad lalu dia pergi ke luar negeri."
+      }
+    },
+    {
+      "hanzi": "期间",
+      "pinyin": "qījiān",
+      "arti": "selama; periode",
+      "contoh": {
+        "hanzi": "放假期间我在家休息。",
+        "pinyin": "Fàngjià qījiān wǒ zài jiā xiūxi.",
+        "arti": "Selama liburan saya beristirahat di rumah."
+      },
+      "audio": "kata/671f-95f4"
+    },
+    {
+      "hanzi": "时期",
+      "pinyin": "shíqī",
+      "arti": "periode; masa",
+      "contoh": {
+        "hanzi": "青年时期最宝贵。",
+        "pinyin": "Qīngnián shíqī zuì bǎoguì.",
+        "arti": "Masa muda paling berharga."
+      },
+      "audio": "kata/65f6-671f"
+    },
+    {
+      "hanzi": "阶段",
+      "pinyin": "jiēduàn",
+      "arti": "tahap; fase",
+      "contoh": {
+        "hanzi": "项目进入了新阶段。",
+        "pinyin": "Xiàngmù jìnrù le xīn jiēduàn.",
+        "arti": "Proyek memasuki tahap baru."
+      },
+      "audio": "kata/9636-6bb5"
+    },
+    {
+      "hanzi": "季度",
+      "pinyin": "jìdù",
+      "arti": "triwulan; kuartal",
+      "contoh": {
+        "hanzi": "第一季度销量不好。",
+        "pinyin": "Dì yī jìdù xiāoliàng bù hǎo.",
+        "arti": "Penjualan triwulan pertama kurang baik."
+      },
+      "audio": "kata/5b63-5ea6"
+    },
+    {
+      "hanzi": "长期",
+      "pinyin": "chángqī",
+      "arti": "jangka panjang",
+      "contoh": {
+        "hanzi": "他长期在国外工作。",
+        "pinyin": "Tā chángqī zài guówài gōngzuò.",
+        "arti": "Dia lama bekerja di luar negeri."
+      },
+      "audio": "kata/957f-671f"
+    },
+    {
+      "hanzi": "短期",
+      "pinyin": "duǎnqī",
+      "arti": "jangka pendek",
+      "contoh": {
+        "hanzi": "我参加了一个短期课程。",
+        "pinyin": "Wǒ cānjiā le yí gè duǎnqī kèchéng.",
+        "arti": "Saya mengikuti kursus jangka pendek."
+      },
+      "audio": "kata/77ed-671f"
+    },
+    {
+      "hanzi": "定期",
+      "pinyin": "dìngqī",
+      "arti": "berkala",
+      "contoh": {
+        "hanzi": "要定期检查身体。",
+        "pinyin": "Yào dìngqī jiǎnchá shēntǐ.",
+        "arti": "Periksa kesehatan secara berkala."
+      },
+      "audio": "kata/5b9a-671f"
+    },
+    {
+      "hanzi": "临时",
+      "pinyin": "línshí",
+      "arti": "sementara; mendadak",
+      "contoh": {
+        "hanzi": "会议临时取消了。",
+        "pinyin": "Huìyì línshí qǔxiāo le.",
+        "arti": "Rapat dibatalkan mendadak."
+      },
+      "audio": "kata/4e34-65f6"
+    },
+    {
+      "hanzi": "时刻",
+      "pinyin": "shíkè",
+      "arti": "saat; setiap saat",
+      "contoh": {
+        "hanzi": "这是最难忘的时刻。",
+        "pinyin": "Zhè shì zuì nánwàng de shíkè.",
+        "arti": "Ini saat yang paling tak terlupakan."
+      },
+      "audio": "kata/65f6-523b"
+    },
+    {
+      "hanzi": "持续",
+      "pinyin": "chíxù",
+      "arti": "berlangsung terus",
+      "contoh": {
+        "hanzi": "高温天气还会持续。",
+        "pinyin": "Gāowēn tiānqì hái huì chíxù.",
+        "arti": "Cuaca panas masih akan berlangsung."
+      },
+      "audio": "kata/6301-7eed"
+    },
+    {
+      "hanzi": "连续",
+      "pinyin": "liánxù",
+      "arti": "berturut-turut",
+      "contoh": {
+        "hanzi": "他连续工作了十个小时。",
+        "pinyin": "Tā liánxù gōngzuò le shí gè xiǎoshí.",
+        "arti": "Dia bekerja sepuluh jam berturut-turut."
+      },
+      "audio": "kata/8fde-7eed"
+    },
+    {
+      "hanzi": "延长",
+      "pinyin": "yáncháng",
+      "arti": "memperpanjang",
+      "contoh": {
+        "hanzi": "比赛时间延长了。",
+        "pinyin": "Bǐsài shíjiān yáncháng le.",
+        "arti": "Waktu pertandingan diperpanjang."
+      },
+      "audio": "kata/5ef6-957f"
+    },
+    {
+      "hanzi": "长久",
+      "pinyin": "chángjiǔ",
+      "arti": "dalam waktu lama",
+      "contoh": {
+        "hanzi": "他们的友谊很长久。",
+        "pinyin": "Tāmen de yǒuyì hěn chángjiǔ.",
+        "arti": "Persahabatan mereka langgeng."
+      },
+      "audio": "kata/957f-4e45"
+    },
+    {
+      "hanzi": "长远",
+      "pinyin": "chángyuǎn",
+      "arti": "jangka jauh ke depan",
+      "contoh": {
+        "hanzi": "我们要有长远的计划。",
+        "pinyin": "Wǒmen yào yǒu chángyuǎn de jìhuà.",
+        "arti": "Kita harus punya rencana jauh ke depan."
+      },
+      "audio": "kata/957f-8fdc"
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "id": "letak-posisi",
+  "judul": "Letak dan arah",
+  "ringkasan": "Posisi, sekeliling, ruang, dan mendekat.",
+  "tataBahasa": [
+    {
+      "judul": "Tepat atau positif dengan 正",
+      "pola": "正 + letak / 正 + kata kerja",
+      "isi": "正 berarti “tepat, persis” pada letak, dan “sedang” pada kegiatan.",
+      "contoh": [
+        {
+          "hanzi": "学校在公园的正前方。",
+          "pinyin": "Xuéxiào zài gōngyuán de zhèng qiánfāng.",
+          "arti": "Sekolah ada persis di depan taman."
+        },
+        {
+          "hanzi": "我正想给你打电话。",
+          "pinyin": "Wǒ zhèng xiǎng gěi nǐ dǎ diànhuà.",
+          "arti": "Saya baru saja mau meneleponmu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "位置",
+      "pinyin": "wèizhì",
+      "arti": "posisi; letak",
+      "contoh": {
+        "hanzi": "这个位置看得最清楚。",
+        "pinyin": "Zhège wèizhì kàn de zuì qīngchu.",
+        "arti": "Dari posisi ini terlihat paling jelas."
+      },
+      "audio": "kata/4f4d-7f6e"
+    },
+    {
+      "hanzi": "位于",
+      "pinyin": "wèiyú",
+      "arti": "terletak di",
+      "contoh": {
+        "hanzi": "学校位于城市南部。",
+        "pinyin": "Xuéxiào wèiyú chéngshì nánbù.",
+        "arti": "Sekolah terletak di bagian selatan kota."
+      },
+      "audio": "kata/4f4d-4e8e"
+    },
+    {
+      "hanzi": "四周",
+      "pinyin": "sìzhōu",
+      "arti": "sekitar; empat penjuru",
+      "contoh": {
+        "hanzi": "湖的四周都是树。",
+        "pinyin": "Hú de sìzhōu dōu shì shù.",
+        "arti": "Di sekitar danau penuh pohon."
+      },
+      "audio": "kata/56db-5468"
+    },
+    {
+      "hanzi": "四处",
+      "pinyin": "sìchù",
+      "arti": "ke mana-mana",
+      "contoh": {
+        "hanzi": "他四处寻找工作。",
+        "pinyin": "Tā sìchù xúnzhǎo gōngzuò.",
+        "arti": "Dia mencari kerja ke mana-mana."
+      },
+      "audio": "kata/56db-5904"
+    },
+    {
+      "hanzi": "地下",
+      "pinyin": "dìxià",
+      "arti": "bawah tanah",
+      "contoh": {
+        "hanzi": "超市在地下一层。",
+        "pinyin": "Chāoshì zài dìxià yì céng.",
+        "arti": "Supermarketnya di lantai bawah tanah."
+      },
+      "audio": "kata/5730-4e0b"
+    },
+    {
+      "hanzi": "里头",
+      "pinyin": "lǐtou",
+      "arti": "di dalam (percakapan)",
+      "contoh": {
+        "hanzi": "屋里头很暖和。",
+        "pinyin": "Wū lǐtou hěn nuǎnhuo.",
+        "arti": "Di dalam rumah hangat."
+      },
+      "audio": "kata/91cc-5934"
+    },
+    {
+      "hanzi": "内部",
+      "pinyin": "nèibù",
+      "arti": "bagian dalam; internal",
+      "contoh": {
+        "hanzi": "这是公司内部的问题。",
+        "pinyin": "Zhè shì gōngsī nèibù de wèntí.",
+        "arti": "Ini masalah internal perusahaan."
+      },
+      "audio": "kata/5185-90e8"
+    },
+    {
+      "hanzi": "外部",
+      "pinyin": "wàibù",
+      "arti": "bagian luar; eksternal",
+      "contoh": {
+        "hanzi": "房子的外部很旧。",
+        "pinyin": "Fángzi de wàibù hěn jiù.",
+        "arti": "Bagian luar rumah itu tua."
+      },
+      "audio": "kata/5916-90e8"
+    },
+    {
+      "hanzi": "户外",
+      "pinyin": "hùwài",
+      "arti": "alam terbuka; luar ruangan",
+      "contoh": {
+        "hanzi": "我喜欢户外运动。",
+        "pinyin": "Wǒ xǐhuan hùwài yùndòng.",
+        "arti": "Saya suka olahraga luar ruangan."
+      }
+    },
+    {
+      "hanzi": "背后",
+      "pinyin": "bèihòu",
+      "arti": "di belakang; di balik",
+      "contoh": {
+        "hanzi": "山的背后是大海。",
+        "pinyin": "Shān de bèihòu shì dà hǎi.",
+        "arti": "Di balik gunung ada laut."
+      },
+      "audio": "kata/80cc-540e"
+    },
+    {
+      "hanzi": "上下",
+      "pinyin": "shàngxià",
+      "arti": "atas bawah; sekitar",
+      "contoh": {
+        "hanzi": "他上下看了看我。",
+        "pinyin": "Tā shàngxià kàn le kàn wǒ.",
+        "arti": "Dia melihat saya dari atas ke bawah."
+      },
+      "audio": "kata/4e0a-4e0b"
+    },
+    {
+      "hanzi": "向上",
+      "pinyin": "xiàngshàng",
+      "arti": "ke atas; maju",
+      "contoh": {
+        "hanzi": "请把手向上举。",
+        "pinyin": "Qǐng bǎ shǒu xiàngshàng jǔ.",
+        "arti": "Tolong angkat tangan ke atas."
+      }
+    },
+    {
+      "hanzi": "空间",
+      "pinyin": "kōngjiān",
+      "arti": "ruang",
+      "contoh": {
+        "hanzi": "房间里的空间不够。",
+        "pinyin": "Fángjiān li de kōngjiān búgòu.",
+        "arti": "Ruang di kamar tidak cukup."
+      },
+      "audio": "kata/7a7a-95f4"
+    },
+    {
+      "hanzi": "范围",
+      "pinyin": "fànwéi",
+      "arti": "lingkup; cakupan",
+      "contoh": {
+        "hanzi": "考试的范围是前十课。",
+        "pinyin": "Kǎoshì de fànwéi shì qián shí kè.",
+        "arti": "Cakupan ujiannya sepuluh pelajaran pertama."
+      },
+      "audio": "kata/8303-56f4"
+    },
+    {
+      "hanzi": "方",
+      "pinyin": "fāng",
+      "arti": "pihak; persegi",
+      "contoh": {
+        "hanzi": "桌子是方的。",
+        "pinyin": "Zhuōzi shì fāng de.",
+        "arti": "Mejanya persegi."
+      },
+      "audio": "suku/fang1"
+    },
+    {
+      "hanzi": "围",
+      "pinyin": "wéi",
+      "arti": "mengelilingi",
+      "contoh": {
+        "hanzi": "孩子们围着老师。",
+        "pinyin": "Háizimen wéi zhe lǎoshī.",
+        "arti": "Anak-anak mengelilingi guru."
+      },
+      "audio": "suku/wei2"
+    },
+    {
+      "hanzi": "围绕",
+      "pinyin": "wéirào",
+      "arti": "berputar pada; mengitari",
+      "contoh": {
+        "hanzi": "大家围绕这个话题讨论。",
+        "pinyin": "Dàjiā wéirào zhège huàtí tǎolùn.",
+        "arti": "Semua berdiskusi seputar topik ini."
+      },
+      "audio": "kata/56f4-7ed5"
+    },
+    {
+      "hanzi": "靠",
+      "pinyin": "kào",
+      "arti": "bersandar; dekat; mengandalkan",
+      "contoh": {
+        "hanzi": "我的座位靠窗。",
+        "pinyin": "Wǒ de zuòwèi kào chuāng.",
+        "arti": "Tempat duduk saya dekat jendela."
+      },
+      "audio": "suku/kao4"
+    },
+    {
+      "hanzi": "靠近",
+      "pinyin": "kàojìn",
+      "arti": "mendekat; dekat dengan",
+      "contoh": {
+        "hanzi": "别靠近火。",
+        "pinyin": "Bié kàojìn huǒ.",
+        "arti": "Jangan mendekati api."
+      },
+      "audio": "kata/9760-8fd1"
+    },
+    {
+      "hanzi": "距",
+      "pinyin": "jù",
+      "arti": "berjarak dari",
+      "contoh": {
+        "hanzi": "车站距学校一公里。",
+        "pinyin": "Chēzhàn jù xuéxiào yì gōnglǐ.",
+        "arti": "Stasiun berjarak satu kilometer dari sekolah."
+      }
+    },
+    {
+      "hanzi": "朝",
+      "pinyin": "cháo",
+      "arti": "menghadap; ke arah",
+      "contoh": {
+        "hanzi": "窗户朝南。",
+        "pinyin": "Chuānghu cháo nán.",
+        "arti": "Jendelanya menghadap selatan."
+      },
+      "audio": "suku/chao2"
+    },
+    {
+      "hanzi": "面向",
+      "pinyin": "miànxiàng",
+      "arti": "berorientasi pada; menghadap",
+      "contoh": {
+        "hanzi": "这本书面向儿童。",
+        "pinyin": "Zhè běn shū miànxiàng értóng.",
+        "arti": "Buku ini ditujukan untuk anak-anak."
+      }
+    },
+    {
+      "hanzi": "场所",
+      "pinyin": "chǎngsuǒ",
+      "arti": "tempat (untuk kegiatan)",
+      "contoh": {
+        "hanzi": "公共场所不能吸烟。",
+        "pinyin": "Gōnggòng chǎngsuǒ bù néng xī yān.",
+        "arti": "Di tempat umum tidak boleh merokok."
+      },
+      "audio": "kata/573a-6240"
+    },
+    {
+      "hanzi": "处",
+      "pinyin": "chù",
+      "arti": "tempat; bagian",
+      "contoh": {
+        "hanzi": "这篇文章有几处错误。",
+        "pinyin": "Zhè piān wénzhāng yǒu jǐ chù cuòwù.",
+        "arti": "Artikel ini punya kesalahan di beberapa tempat."
+      },
+      "audio": "suku/chu4"
+    }
+  ]
+}

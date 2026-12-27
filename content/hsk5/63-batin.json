@@ -1,0 +1,309 @@
+{
+  "id": "batin",
+  "judul": "Batin dan sikap hidup",
+  "ringkasan": "Mental, seimbang, makna hidup, dan kebebasan.",
+  "tataBahasa": [
+    {
+      "judul": "Menjaga dengan 看 kān",
+      "pola": "看 kān + yang dijaga",
+      "isi": "看 dibaca kān saat berarti “menjaga, mengawasi”.",
+      "contoh": [
+        {
+          "hanzi": "奶奶在家看孩子。",
+          "pinyin": "Nǎinai zài jiā kān háizi.",
+          "arti": "Nenek menjaga anak di rumah."
+        },
+        {
+          "hanzi": "请帮我看一下行李。",
+          "pinyin": "Qǐng bāng wǒ kān yíxià xíngli.",
+          "arti": "Tolong jaga bagasi saya sebentar."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "心理",
+      "pinyin": "xīnlǐ",
+      "arti": "psikologis; kejiwaan",
+      "contoh": {
+        "hanzi": "他研究儿童心理。",
+        "pinyin": "Tā yánjiū értóng xīnlǐ.",
+        "arti": "Dia meneliti psikologi anak."
+      },
+      "audio": "kata/5fc3-7406"
+    },
+    {
+      "hanzi": "心态",
+      "pinyin": "xīntài",
+      "arti": "sikap mental",
+      "contoh": {
+        "hanzi": "保持好心态很重要。",
+        "pinyin": "Bǎochí hǎo xīntài hěn zhòngyào.",
+        "arti": "Menjaga sikap mental yang baik itu penting."
+      }
+    },
+    {
+      "hanzi": "状态",
+      "pinyin": "zhuàngtài",
+      "arti": "kondisi; keadaan (diri)",
+      "contoh": {
+        "hanzi": "他今天状态不好。",
+        "pinyin": "Tā jīntiān zhuàngtài bù hǎo.",
+        "arti": "Kondisinya hari ini kurang baik."
+      },
+      "audio": "kata/72b6-6001"
+    },
+    {
+      "hanzi": "自由",
+      "pinyin": "zìyóu",
+      "arti": "bebas; kebebasan",
+      "contoh": {
+        "hanzi": "周末我很自由。",
+        "pinyin": "Zhōumò wǒ hěn zìyóu.",
+        "arti": "Akhir pekan saya bebas."
+      },
+      "audio": "kata/81ea-7531"
+    },
+    {
+      "hanzi": "意义",
+      "pinyin": "yìyì",
+      "arti": "arti; makna",
+      "contoh": {
+        "hanzi": "这件事很有意义。",
+        "pinyin": "Zhè jiàn shì hěn yǒu yìyì.",
+        "arti": "Hal ini sangat bermakna."
+      },
+      "audio": "kata/610f-4e49"
+    },
+    {
+      "hanzi": "意味着",
+      "pinyin": "yìwèizhe",
+      "arti": "berarti; menandakan",
+      "contoh": {
+        "hanzi": "失败不意味着结束。",
+        "pinyin": "Shībài bú yìwèizhe jiéshù.",
+        "arti": "Kegagalan bukan berarti akhir."
+      },
+      "audio": "kata/610f-5473-7740"
+    },
+    {
+      "hanzi": "价值",
+      "pinyin": "jiàzhí",
+      "arti": "nilai (harga, makna)",
+      "contoh": {
+        "hanzi": "这幅画很有价值。",
+        "pinyin": "Zhè fú huà hěn yǒu jiàzhí.",
+        "arti": "Lukisan ini bernilai tinggi."
+      },
+      "audio": "kata/4ef7-503c"
+    },
+    {
+      "hanzi": "原则",
+      "pinyin": "yuánzé",
+      "arti": "prinsip",
+      "contoh": {
+        "hanzi": "这是我的原则。",
+        "pinyin": "Zhè shì wǒ de yuánzé.",
+        "arti": "Ini prinsip saya."
+      },
+      "audio": "kata/539f-5219"
+    },
+    {
+      "hanzi": "信用",
+      "pinyin": "xìnyòng",
+      "arti": "kepercayaan; kredit",
+      "contoh": {
+        "hanzi": "做生意要讲信用。",
+        "pinyin": "Zuò shēngyi yào jiǎng xìnyòng.",
+        "arti": "Berdagang harus menjaga kepercayaan."
+      },
+      "audio": "kata/4fe1-7528"
+    },
+    {
+      "hanzi": "形象",
+      "pinyin": "xíngxiàng",
+      "arti": "citra",
+      "contoh": {
+        "hanzi": "明星很注意自己的形象。",
+        "pinyin": "Míngxīng hěn zhùyì zìjǐ de xíngxiàng.",
+        "arti": "Bintang sangat memperhatikan citranya."
+      },
+      "audio": "kata/5f62-8c61"
+    },
+    {
+      "hanzi": "地位",
+      "pinyin": "dìwèi",
+      "arti": "kedudukan; status",
+      "contoh": {
+        "hanzi": "他在公司地位很高。",
+        "pinyin": "Tā zài gōngsī dìwèi hěn gāo.",
+        "arti": "Kedudukannya di perusahaan tinggi."
+      },
+      "audio": "kata/5730-4f4d"
+    },
+    {
+      "hanzi": "命运",
+      "pinyin": "mìngyùn",
+      "arti": "takdir; nasib",
+      "contoh": {
+        "hanzi": "他改变了自己的命运。",
+        "pinyin": "Tā gǎibiàn le zìjǐ de mìngyùn.",
+        "arti": "Dia mengubah nasibnya."
+      },
+      "audio": "kata/547d-8fd0"
+    },
+    {
+      "hanzi": "命",
+      "pinyin": "mìng",
+      "arti": "nyawa; takdir",
+      "contoh": {
+        "hanzi": "医生救了他的命。",
+        "pinyin": "Yīshēng jiù le tā de mìng.",
+        "arti": "Dokter menyelamatkan nyawanya."
+      },
+      "audio": "suku/ming4"
+    },
+    {
+      "hanzi": "平衡",
+      "pinyin": "pínghéng",
+      "arti": "seimbang",
+      "contoh": {
+        "hanzi": "工作和生活要平衡。",
+        "pinyin": "Gōngzuò hé shēnghuó yào pínghéng.",
+        "arti": "Kerja dan hidup harus seimbang."
+      },
+      "audio": "kata/5e73-8861"
+    },
+    {
+      "hanzi": "稳定",
+      "pinyin": "wěndìng",
+      "arti": "stabil",
+      "contoh": {
+        "hanzi": "他有稳定的工作。",
+        "pinyin": "Tā yǒu wěndìng de gōngzuò.",
+        "arti": "Dia punya pekerjaan stabil."
+      },
+      "audio": "kata/7a33-5b9a"
+    },
+    {
+      "hanzi": "满足",
+      "pinyin": "mǎnzú",
+      "arti": "terpuaskan; memenuhi",
+      "contoh": {
+        "hanzi": "有你我就满足了。",
+        "pinyin": "Yǒu nǐ wǒ jiù mǎnzú le.",
+        "arti": "Ada kamu, saya sudah merasa cukup."
+      },
+      "audio": "kata/6ee1-8db3"
+    },
+    {
+      "hanzi": "乐趣",
+      "pinyin": "lèqù",
+      "arti": "kesenangan",
+      "contoh": {
+        "hanzi": "读书给我带来很多乐趣。",
+        "pinyin": "Dúshū gěi wǒ dài lái hěn duō lèqù.",
+        "arti": "Membaca memberi saya banyak kesenangan."
+      },
+      "audio": "kata/4e50-8da3"
+    },
+    {
+      "hanzi": "休闲",
+      "pinyin": "xiūxián",
+      "arti": "bersantai; rekreasi",
+      "contoh": {
+        "hanzi": "这里是休闲的好地方。",
+        "pinyin": "Zhèlǐ shì xiūxián de hǎo dìfang.",
+        "arti": "Di sini tempat yang baik untuk bersantai."
+      }
+    },
+    {
+      "hanzi": "闲",
+      "pinyin": "xián",
+      "arti": "senggang",
+      "contoh": {
+        "hanzi": "你周末闲吗？",
+        "pinyin": "Nǐ zhōumò xián ma?",
+        "arti": "Akhir pekan kamu senggang?"
+      },
+      "audio": "suku/xian2"
+    },
+    {
+      "hanzi": "业余",
+      "pinyin": "yèyú",
+      "arti": "di luar pekerjaan; amatir",
+      "contoh": {
+        "hanzi": "他的业余爱好是摄影。",
+        "pinyin": "Tā de yèyú àihào shì shèyǐng.",
+        "arti": "Hobi di luar pekerjaannya fotografi."
+      },
+      "audio": "kata/4e1a-4f59"
+    },
+    {
+      "hanzi": "热爱",
+      "pinyin": "rè'ài",
+      "arti": "mencintai sepenuh hati",
+      "contoh": {
+        "hanzi": "他热爱自己的工作。",
+        "pinyin": "Tā rè'ài zìjǐ de gōngzuò.",
+        "arti": "Dia mencintai pekerjaannya."
+      },
+      "audio": "kata/70ed-7231"
+    },
+    {
+      "hanzi": "热烈",
+      "pinyin": "rèliè",
+      "arti": "meriah; bersemangat",
+      "contoh": {
+        "hanzi": "大家热烈欢迎新同学。",
+        "pinyin": "Dàjiā rèliè huānyíng xīn tóngxué.",
+        "arti": "Semua menyambut teman baru dengan meriah."
+      },
+      "audio": "kata/70ed-70c8"
+    },
+    {
+      "hanzi": "疯狂",
+      "pinyin": "fēngkuáng",
+      "arti": "gila-gilaan",
+      "contoh": {
+        "hanzi": "球迷们疯狂地喊着。",
+        "pinyin": "Qiúmímen fēngkuáng de hǎn zhe.",
+        "arti": "Para penggemar berteriak gila-gilaan."
+      },
+      "audio": "kata/75af-72c2"
+    },
+    {
+      "hanzi": "深厚",
+      "pinyin": "shēnhòu",
+      "arti": "dalam (perasaan)",
+      "contoh": {
+        "hanzi": "他们感情深厚。",
+        "pinyin": "Tāmen gǎnqíng shēnhòu.",
+        "arti": "Perasaan mereka dalam."
+      },
+      "audio": "kata/6df1-539a"
+    },
+    {
+      "hanzi": "光明",
+      "pinyin": "guāngmíng",
+      "arti": "terang; cerah (masa depan)",
+      "contoh": {
+        "hanzi": "他的前途一片光明。",
+        "pinyin": "Tā de qiántú yí piàn guāngmíng.",
+        "arti": "Masa depannya cerah."
+      },
+      "audio": "kata/5149-660e"
+    },
+    {
+      "hanzi": "酸甜苦辣",
+      "pinyin": "suān-tián-kǔ-là",
+      "arti": "suka duka hidup",
+      "contoh": {
+        "hanzi": "人生充满酸甜苦辣。",
+        "pinyin": "Rénshēng chōngmǎn suān-tián-kǔ-là.",
+        "arti": "Hidup penuh suka duka."
+      }
+    }
+  ]
+}
