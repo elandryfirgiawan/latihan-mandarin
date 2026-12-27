@@ -1,0 +1,257 @@
+{
+  "id": "penilaian",
+  "judul": "Menilai sesuatu",
+  "ringkasan": "Manfaat, bahaya, menarik, rumit, dan layak.",
+  "tataBahasa": [
+    {
+      "judul": "适合 dan 合适",
+      "pola": "适合 + objek, 很 + 合适",
+      "isi": "Artinya sama-sama cocok. 适合 adalah kata kerja dan diikuti objek, sedangkan 合适 kata sifat dan tidak bisa diikuti objek.",
+      "contoh": [
+        {
+          "hanzi": "这个颜色适合你。",
+          "pinyin": "Zhège yánsè shìhé nǐ.",
+          "arti": "Warna ini cocok untukmu."
+        },
+        {
+          "hanzi": "这个颜色很合适。",
+          "pinyin": "Zhège yánsè hěn héshì.",
+          "arti": "Warnanya cocok."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "好处",
+      "pinyin": "hǎochù",
+      "arti": "manfaat",
+      "contoh": {
+        "hanzi": "运动有很多好处。",
+        "pinyin": "Yùndòng yǒu hěn duō hǎochù.",
+        "arti": "Olahraga punya banyak manfaat."
+      },
+      "audio": "kata/597d-5904"
+    },
+    {
+      "hanzi": "坏处",
+      "pinyin": "huàichù",
+      "arti": "sisi buruk",
+      "contoh": {
+        "hanzi": "吸烟的坏处很多。",
+        "pinyin": "Xī yān de huàichù hěn duō.",
+        "arti": "Keburukan merokok banyak."
+      },
+      "audio": "kata/574f-5904"
+    },
+    {
+      "hanzi": "作用",
+      "pinyin": "zuòyòng",
+      "arti": "fungsi; pengaruh",
+      "contoh": {
+        "hanzi": "这种药的作用很快。",
+        "pinyin": "Zhè zhǒng yào de zuòyòng hěn kuài.",
+        "arti": "Obat ini bekerja dengan cepat."
+      },
+      "audio": "kata/4f5c-7528"
+    },
+    {
+      "hanzi": "重视",
+      "pinyin": "zhòngshì",
+      "arti": "mementingkan",
+      "contoh": {
+        "hanzi": "公司很重视质量。",
+        "pinyin": "Gōngsī hěn zhòngshì zhìliàng.",
+        "arti": "Perusahaan sangat mementingkan mutu."
+      },
+      "audio": "kata/91cd-89c6"
+    },
+    {
+      "hanzi": "质量",
+      "pinyin": "zhìliàng",
+      "arti": "mutu",
+      "contoh": {
+        "hanzi": "这双鞋质量很好。",
+        "pinyin": "Zhè shuāng xié zhìliàng hěn hǎo.",
+        "arti": "Mutu sepatu ini bagus."
+      },
+      "audio": "kata/8d28-91cf"
+    },
+    {
+      "hanzi": "适合",
+      "pinyin": "shìhé",
+      "arti": "cocok bagi",
+      "contoh": {
+        "hanzi": "这份工作很适合你。",
+        "pinyin": "Zhè fèn gōngzuò hěn shìhé nǐ.",
+        "arti": "Pekerjaan ini cocok bagimu."
+      },
+      "audio": "kata/9002-5408"
+    },
+    {
+      "hanzi": "值得",
+      "pinyin": "zhídé",
+      "arti": "layak; patut",
+      "contoh": {
+        "hanzi": "这本书值得看。",
+        "pinyin": "Zhè běn shū zhídé kàn.",
+        "arti": "Buku ini layak dibaca."
+      },
+      "audio": "kata/503c-5f97"
+    },
+    {
+      "hanzi": "有趣",
+      "pinyin": "yǒuqù",
+      "arti": "menarik",
+      "contoh": {
+        "hanzi": "他是个有趣的人。",
+        "pinyin": "Tā shì gè yǒuqù de rén.",
+        "arti": "Dia orang yang menarik."
+      },
+      "audio": "kata/6709-8da3"
+    },
+    {
+      "hanzi": "无聊",
+      "pinyin": "wúliáo",
+      "arti": "membosankan",
+      "contoh": {
+        "hanzi": "这个节目太无聊了。",
+        "pinyin": "Zhège jiémù tài wúliáo le.",
+        "arti": "Acara ini membosankan."
+      },
+      "audio": "kata/65e0-804a"
+    },
+    {
+      "hanzi": "有效",
+      "pinyin": "yǒuxiào",
+      "arti": "efektif; berlaku",
+      "contoh": {
+        "hanzi": "护照十年内有效。",
+        "pinyin": "Hùzhào shí nián nèi yǒuxiào.",
+        "arti": "Paspor berlaku sepuluh tahun."
+      },
+      "audio": "kata/6709-6548"
+    },
+    {
+      "hanzi": "严重",
+      "pinyin": "yánzhòng",
+      "arti": "serius; parah",
+      "contoh": {
+        "hanzi": "他的病不严重。",
+        "pinyin": "Tā de bìng bù yánzhòng.",
+        "arti": "Penyakitnya tidak parah."
+      },
+      "audio": "kata/4e25-91cd"
+    },
+    {
+      "hanzi": "严格",
+      "pinyin": "yángé",
+      "arti": "tegas; ketat",
+      "contoh": {
+        "hanzi": "学校的要求很严格。",
+        "pinyin": "Xuéxiào de yāoqiú hěn yángé.",
+        "arti": "Persyaratan sekolah ketat."
+      },
+      "audio": "kata/4e25-683c"
+    },
+    {
+      "hanzi": "复杂",
+      "pinyin": "fùzá",
+      "arti": "rumit",
+      "contoh": {
+        "hanzi": "这个问题很复杂。",
+        "pinyin": "Zhège wèntí hěn fùzá.",
+        "arti": "Masalah ini rumit."
+      },
+      "audio": "kata/590d-6742"
+    },
+    {
+      "hanzi": "普通",
+      "pinyin": "pǔtōng",
+      "arti": "biasa; umum",
+      "contoh": {
+        "hanzi": "我是一个普通人。",
+        "pinyin": "Wǒ shì yí gè pǔtōng rén.",
+        "arti": "Saya orang biasa."
+      },
+      "audio": "kata/666e-901a"
+    },
+    {
+      "hanzi": "丰富",
+      "pinyin": "fēngfù",
+      "arti": "kaya; beragam",
+      "contoh": {
+        "hanzi": "这里的菜很丰富。",
+        "pinyin": "Zhèlǐ de cài hěn fēngfù.",
+        "arti": "Masakan di sini beragam."
+      },
+      "audio": "kata/4e30-5bcc"
+    },
+    {
+      "hanzi": "危险",
+      "pinyin": "wēixiǎn",
+      "arti": "berbahaya; bahaya",
+      "contoh": {
+        "hanzi": "一个人爬山很危险。",
+        "pinyin": "Yí gè rén pá shān hěn wēixiǎn.",
+        "arti": "Mendaki gunung sendirian berbahaya."
+      },
+      "audio": "kata/5371-9669"
+    },
+    {
+      "hanzi": "巧",
+      "pinyin": "qiǎo",
+      "arti": "kebetulan; terampil",
+      "contoh": {
+        "hanzi": "真巧，我也去那儿！",
+        "pinyin": "Zhēn qiǎo, wǒ yě qù nàr!",
+        "arti": "Kebetulan sekali, saya juga ke sana!"
+      },
+      "audio": "suku/qiao3"
+    },
+    {
+      "hanzi": "可惜",
+      "pinyin": "kěxī",
+      "arti": "sayang sekali",
+      "contoh": {
+        "hanzi": "真可惜，票卖完了。",
+        "pinyin": "Zhēn kěxī, piào mài wán le.",
+        "arti": "Sayang sekali, tiketnya habis."
+      },
+      "audio": "kata/53ef-60dc"
+    },
+    {
+      "hanzi": "假",
+      "pinyin": "jiǎ",
+      "arti": "palsu",
+      "contoh": {
+        "hanzi": "这张照片是假的。",
+        "pinyin": "Zhè zhāng zhàopiàn shì jiǎ de.",
+        "arti": "Foto ini palsu."
+      },
+      "audio": "suku/jia3"
+    },
+    {
+      "hanzi": "美",
+      "pinyin": "měi",
+      "arti": "cantik; elok",
+      "contoh": {
+        "hanzi": "晚上的月亮真美。",
+        "pinyin": "Wǎnshang de yuèliang zhēn měi.",
+        "arti": "Bulan di malam hari sungguh elok."
+      },
+      "audio": "suku/mei3"
+    },
+    {
+      "hanzi": "美好",
+      "pinyin": "měihǎo",
+      "arti": "indah (abstrak)",
+      "contoh": {
+        "hanzi": "我有一个美好的童年。",
+        "pinyin": "Wǒ yǒu yí gè měihǎo de tóngnián.",
+        "arti": "Saya punya masa kecil yang indah."
+      },
+      "audio": "kata/7f8e-597d"
+    }
+  ]
+}

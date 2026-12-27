@@ -1,0 +1,307 @@
+{
+  "id": "banyaknya",
+  "judul": "Banyak dan sedikit",
+  "ringkasan": "Sebagian, semua, sekitar, dan paling sedikit.",
+  "tataBahasa": [
+    {
+      "judul": "Semua dengan 所有, 全部, dan 一切",
+      "pola": "所有 (的) + benda, 全部 (的) + benda",
+      "isi": "所有 selalu diikuti benda. 全部 bisa berdiri sendiri. 一切 berarti segala hal dan biasanya diikuti 都.",
+      "contoh": [
+        {
+          "hanzi": "所有人都来了。",
+          "pinyin": "Suǒyǒu rén dōu lái le.",
+          "arti": "Semua orang datang."
+        },
+        {
+          "hanzi": "票全部卖完了。",
+          "pinyin": "Piào quánbù mài wán le.",
+          "arti": "Tiketnya habis semua."
+        }
+      ]
+    },
+    {
+      "judul": "Perkiraan jumlah",
+      "pola": "大约 + angka, angka + 左右",
+      "isi": "大约 diletakkan sebelum angka, 左右 sesudahnya. Pakai salah satu saja.",
+      "contoh": [
+        {
+          "hanzi": "大约有五十人。",
+          "pinyin": "Dàyuē yǒu wǔshí rén.",
+          "arti": "Kurang lebih ada lima puluh orang."
+        },
+        {
+          "hanzi": "三点左右见面。",
+          "pinyin": "Sān diǎn zuǒyòu jiànmiàn.",
+          "arti": "Bertemu sekitar pukul tiga."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "部分",
+      "pinyin": "bùfen",
+      "arti": "sebagian; bagian",
+      "contoh": {
+        "hanzi": "大部分学生都来了。",
+        "pinyin": "Dà bùfen xuésheng dōu lái le.",
+        "arti": "Sebagian besar siswa datang."
+      },
+      "audio": "kata/90e8-5206"
+    },
+    {
+      "hanzi": "全部",
+      "pinyin": "quánbù",
+      "arti": "semuanya; keseluruhan",
+      "contoh": {
+        "hanzi": "这是我全部的钱。",
+        "pinyin": "Zhè shì wǒ quánbù de qián.",
+        "arti": "Ini seluruh uang saya."
+      },
+      "audio": "kata/5168-90e8"
+    },
+    {
+      "hanzi": "全",
+      "pinyin": "quán",
+      "arti": "seluruh; lengkap",
+      "contoh": {
+        "hanzi": "我们全家都喜欢旅行。",
+        "pinyin": "Wǒmen quán jiā dōu xǐhuan lǚxíng.",
+        "arti": "Seluruh keluarga kami suka bepergian."
+      },
+      "audio": "suku/quan2"
+    },
+    {
+      "hanzi": "全都",
+      "pinyin": "quándōu",
+      "arti": "semua tanpa kecuali",
+      "contoh": {
+        "hanzi": "朋友们全都知道了。",
+        "pinyin": "Péngyoumen quándōu zhīdào le.",
+        "arti": "Teman-teman semuanya sudah tahu."
+      },
+      "audio": "kata/5168-90fd"
+    },
+    {
+      "hanzi": "所有",
+      "pinyin": "suǒyǒu",
+      "arti": "segenap; semua (benda)",
+      "contoh": {
+        "hanzi": "所有的灯都亮了。",
+        "pinyin": "Suǒyǒu de dēng dōu liàng le.",
+        "arti": "Semua lampu menyala."
+      },
+      "audio": "kata/6240-6709"
+    },
+    {
+      "hanzi": "一切",
+      "pinyin": "yíqiè",
+      "arti": "segala sesuatu",
+      "contoh": {
+        "hanzi": "一切都会好的。",
+        "pinyin": "Yíqiè dōu huì hǎo de.",
+        "arti": "Semuanya akan baik-baik saja."
+      },
+      "audio": "kata/4e00-5207"
+    },
+    {
+      "hanzi": "大量",
+      "pinyin": "dàliàng",
+      "arti": "dalam jumlah besar",
+      "contoh": {
+        "hanzi": "他看了大量的资料。",
+        "pinyin": "Tā kàn le dàliàng de zīliào.",
+        "arti": "Dia membaca bahan dalam jumlah besar."
+      },
+      "audio": "kata/5927-91cf"
+    },
+    {
+      "hanzi": "少量",
+      "pinyin": "shǎoliàng",
+      "arti": "dalam jumlah kecil",
+      "contoh": {
+        "hanzi": "汤里要放少量的盐。",
+        "pinyin": "Tāng li yào fàng shǎoliàng de yán.",
+        "arti": "Supnya perlu diberi sedikit garam."
+      },
+      "audio": "kata/5c11-91cf"
+    },
+    {
+      "hanzi": "多数",
+      "pinyin": "duōshù",
+      "arti": "mayoritas",
+      "contoh": {
+        "hanzi": "多数人同意这个计划。",
+        "pinyin": "Duōshù rén tóngyì zhège jìhuà.",
+        "arti": "Mayoritas setuju dengan rencana ini."
+      },
+      "audio": "kata/591a-6570"
+    },
+    {
+      "hanzi": "少数",
+      "pinyin": "shǎoshù",
+      "arti": "minoritas",
+      "contoh": {
+        "hanzi": "只有少数人反对。",
+        "pinyin": "Zhǐyǒu shǎoshù rén fǎnduì.",
+        "arti": "Hanya sedikit orang yang menolak."
+      },
+      "audio": "kata/5c11-6570"
+    },
+    {
+      "hanzi": "数",
+      "pinyin": "shù",
+      "arti": "bilangan",
+      "contoh": {
+        "hanzi": "请写一个三位数。",
+        "pinyin": "Qǐng xiě yí gè sān wèi shù.",
+        "arti": "Tulislah bilangan tiga angka."
+      },
+      "audio": "suku/shu4"
+    },
+    {
+      "hanzi": "数量",
+      "pinyin": "shùliàng",
+      "arti": "jumlah; kuantitas",
+      "contoh": {
+        "hanzi": "游客的数量增加了。",
+        "pinyin": "Yóukè de shùliàng zēngjiā le.",
+        "arti": "Jumlah wisatawan bertambah."
+      },
+      "audio": "kata/6570-91cf"
+    },
+    {
+      "hanzi": "数字",
+      "pinyin": "shùzì",
+      "arti": "angka; digital",
+      "contoh": {
+        "hanzi": "八是中国人喜欢的数字。",
+        "pinyin": "Bā shì Zhōngguórén xǐhuan de shùzì.",
+        "arti": "Delapan adalah angka yang disukai orang Tiongkok."
+      },
+      "audio": "kata/6570-5b57"
+    },
+    {
+      "hanzi": "倍",
+      "pinyin": "bèi",
+      "arti": "kali lipat",
+      "contoh": {
+        "hanzi": "价格是去年的两倍。",
+        "pinyin": "Jiàgé shì qùnián de liǎng bèi.",
+        "arti": "Harganya dua kali lipat tahun lalu."
+      },
+      "audio": "suku/bei4"
+    },
+    {
+      "hanzi": "千克",
+      "pinyin": "qiānkè",
+      "arti": "kilogram (satuan resmi)",
+      "contoh": {
+        "hanzi": "这些苹果有三千克。",
+        "pinyin": "Zhèxiē píngguǒ yǒu sān qiānkè.",
+        "arti": "Apel ini beratnya tiga kilogram."
+      },
+      "audio": "kata/5343-514b"
+    },
+    {
+      "hanzi": "克",
+      "pinyin": "kè",
+      "arti": "gram",
+      "contoh": {
+        "hanzi": "一斤是五百克。",
+        "pinyin": "Yì jīn shì wǔ bǎi kè.",
+        "arti": "Satu jin sama dengan lima ratus gram."
+      },
+      "audio": "suku/ke4"
+    },
+    {
+      "hanzi": "共",
+      "pinyin": "gòng",
+      "arti": "total; bersama",
+      "contoh": {
+        "hanzi": "我们班共三十人。",
+        "pinyin": "Wǒmen bān gòng sānshí rén.",
+        "arti": "Kelas kami total tiga puluh orang."
+      },
+      "audio": "suku/gong4"
+    },
+    {
+      "hanzi": "左右",
+      "pinyin": "zuǒyòu",
+      "arti": "sekitar (setelah angka)",
+      "contoh": {
+        "hanzi": "他三十岁左右。",
+        "pinyin": "Tā sānshí suì zuǒyòu.",
+        "arti": "Umurnya sekitar tiga puluh tahun."
+      },
+      "audio": "kata/5de6-53f3"
+    },
+    {
+      "hanzi": "大约",
+      "pinyin": "dàyuē",
+      "arti": "kurang lebih",
+      "contoh": {
+        "hanzi": "大约要一个小时。",
+        "pinyin": "Dàyuē yào yí gè xiǎoshí.",
+        "arti": "Perlu kurang lebih satu jam."
+      },
+      "audio": "kata/5927-7ea6"
+    },
+    {
+      "hanzi": "至少",
+      "pinyin": "zhìshǎo",
+      "arti": "paling sedikit",
+      "contoh": {
+        "hanzi": "每天至少喝八杯水。",
+        "pinyin": "Měi tiān zhìshǎo hē bā bēi shuǐ.",
+        "arti": "Minumlah paling sedikit delapan gelas air sehari."
+      },
+      "audio": "kata/81f3-5c11"
+    },
+    {
+      "hanzi": "超过",
+      "pinyin": "chāoguò",
+      "arti": "melebihi",
+      "contoh": {
+        "hanzi": "人数超过了一百。",
+        "pinyin": "Rénshù chāoguò le yì bǎi.",
+        "arti": "Jumlahnya melebihi seratus orang."
+      },
+      "audio": "kata/8d85-8fc7"
+    },
+    {
+      "hanzi": "许多",
+      "pinyin": "xǔduō",
+      "arti": "banyak (tulisan)",
+      "contoh": {
+        "hanzi": "他去过许多国家。",
+        "pinyin": "Tā qù guo xǔduō guójiā.",
+        "arti": "Dia pernah ke banyak negara."
+      },
+      "audio": "kata/8bb8-591a"
+    },
+    {
+      "hanzi": "整",
+      "pinyin": "zhěng",
+      "arti": "utuh; tepat",
+      "contoh": {
+        "hanzi": "现在八点整。",
+        "pinyin": "Xiànzài bā diǎn zhěng.",
+        "arti": "Sekarang tepat pukul delapan."
+      },
+      "audio": "suku/zheng3"
+    },
+    {
+      "hanzi": "整个",
+      "pinyin": "zhěnggè",
+      "arti": "sepanjang; segenap bagian",
+      "contoh": {
+        "hanzi": "他整个下午都在睡觉。",
+        "pinyin": "Tā zhěnggè xiàwǔ dōu zài shuìjiào.",
+        "arti": "Dia tidur sepanjang siang."
+      },
+      "audio": "kata/6574-4e2a"
+    }
+  ]
+}

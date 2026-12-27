@@ -1,0 +1,256 @@
+{
+  "id": "emosi",
+  "judul": "Suasana hati",
+  "ringkasan": "Terharu, bersemangat, kecewa, iri, dan menyesal.",
+  "tataBahasa": [
+    {
+      "judul": "Membuat seseorang merasa",
+      "pola": "hal + 让 / 使 + orang + perasaan",
+      "isi": "让 dan 使 menyebut hal yang menimbulkan perasaan. 使 lebih resmi.",
+      "contoh": [
+        {
+          "hanzi": "你的话让我很感动。",
+          "pinyin": "Nǐ de huà ràng wǒ hěn gǎndòng.",
+          "arti": "Kata-katamu membuat saya terharu."
+        },
+        {
+          "hanzi": "这个结果使他失望。",
+          "pinyin": "Zhège jiéguǒ shǐ tā shīwàng.",
+          "arti": "Hasil ini membuatnya kecewa."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "心情",
+      "pinyin": "xīnqíng",
+      "arti": "suasana hati",
+      "contoh": {
+        "hanzi": "我今天心情很好。",
+        "pinyin": "Wǒ jīntiān xīnqíng hěn hǎo.",
+        "arti": "Suasana hati saya hari ini baik."
+      },
+      "audio": "kata/5fc3-60c5"
+    },
+    {
+      "hanzi": "感情",
+      "pinyin": "gǎnqíng",
+      "arti": "perasaan; kasih sayang",
+      "contoh": {
+        "hanzi": "他们的感情很深。",
+        "pinyin": "Tāmen de gǎnqíng hěn shēn.",
+        "arti": "Perasaan mereka mendalam."
+      },
+      "audio": "kata/611f-60c5"
+    },
+    {
+      "hanzi": "感觉",
+      "pinyin": "gǎnjué",
+      "arti": "merasa; kesan",
+      "contoh": {
+        "hanzi": "我感觉有点儿冷。",
+        "pinyin": "Wǒ gǎnjué yǒudiǎnr lěng.",
+        "arti": "Saya merasa agak dingin."
+      },
+      "audio": "kata/611f-89c9"
+    },
+    {
+      "hanzi": "感",
+      "pinyin": "gǎn",
+      "arti": "rasa; perasaan (akhiran)",
+      "contoh": {
+        "hanzi": "他是个有责任感的人。",
+        "pinyin": "Tā shì gè yǒu zérèn gǎn de rén.",
+        "arti": "Dia orang yang punya rasa tanggung jawab."
+      },
+      "audio": "suku/gan3"
+    },
+    {
+      "hanzi": "感受",
+      "pinyin": "gǎnshòu",
+      "arti": "pengalaman batin; merasakan",
+      "contoh": {
+        "hanzi": "请说说你的感受。",
+        "pinyin": "Qǐng shuō shuo nǐ de gǎnshòu.",
+        "arti": "Ceritakan apa yang kamu rasakan."
+      },
+      "audio": "kata/611f-53d7"
+    },
+    {
+      "hanzi": "感动",
+      "pinyin": "gǎndòng",
+      "arti": "terharu",
+      "contoh": {
+        "hanzi": "这个故事让我很感动。",
+        "pinyin": "Zhège gùshi ràng wǒ hěn gǎndòng.",
+        "arti": "Cerita ini membuat saya terharu."
+      },
+      "audio": "kata/611f-52a8"
+    },
+    {
+      "hanzi": "感人",
+      "pinyin": "gǎnrén",
+      "arti": "mengharukan",
+      "contoh": {
+        "hanzi": "这个电影很感人。",
+        "pinyin": "Zhège diànyǐng hěn gǎnrén.",
+        "arti": "Film ini mengharukan."
+      }
+    },
+    {
+      "hanzi": "激动",
+      "pinyin": "jīdòng",
+      "arti": "terbawa emosi; bergejolak",
+      "contoh": {
+        "hanzi": "他激动得哭了。",
+        "pinyin": "Tā jīdòng de kū le.",
+        "arti": "Dia menangis karena terbawa emosi."
+      },
+      "audio": "kata/6fc0-52a8"
+    },
+    {
+      "hanzi": "兴奋",
+      "pinyin": "xīngfèn",
+      "arti": "bersemangat; antusias",
+      "contoh": {
+        "hanzi": "孩子们兴奋得睡不着。",
+        "pinyin": "Háizimen xīngfèn de shuì bu zháo.",
+        "arti": "Anak-anak terlalu bersemangat sampai tidak bisa tidur."
+      },
+      "audio": "kata/5174-594b"
+    },
+    {
+      "hanzi": "愉快",
+      "pinyin": "yúkuài",
+      "arti": "menyenangkan",
+      "contoh": {
+        "hanzi": "祝你旅行愉快！",
+        "pinyin": "Zhù nǐ lǚxíng yúkuài!",
+        "arti": "Semoga perjalananmu menyenangkan!"
+      },
+      "audio": "kata/6109-5feb"
+    },
+    {
+      "hanzi": "伤心",
+      "pinyin": "shāngxīn",
+      "arti": "sedih hati",
+      "contoh": {
+        "hanzi": "别伤心了，明天会更好。",
+        "pinyin": "Bié shāngxīn le, míngtiān huì gèng hǎo.",
+        "arti": "Jangan bersedih, besok akan lebih baik."
+      },
+      "audio": "kata/4f24-5fc3"
+    },
+    {
+      "hanzi": "失望",
+      "pinyin": "shīwàng",
+      "arti": "kecewa",
+      "contoh": {
+        "hanzi": "他的回答让我很失望。",
+        "pinyin": "Tā de huídá ràng wǒ hěn shīwàng.",
+        "arti": "Jawabannya membuat saya kecewa."
+      },
+      "audio": "kata/5931-671b"
+    },
+    {
+      "hanzi": "烦",
+      "pinyin": "fán",
+      "arti": "kesal; jengkel",
+      "contoh": {
+        "hanzi": "别烦我！",
+        "pinyin": "Bié fán wǒ!",
+        "arti": "Jangan ganggu saya!"
+      },
+      "audio": "suku/fan2"
+    },
+    {
+      "hanzi": "烦恼",
+      "pinyin": "fánnǎo",
+      "arti": "kegundahan",
+      "contoh": {
+        "hanzi": "每个人都有烦恼。",
+        "pinyin": "Měi gè rén dōu yǒu fánnǎo.",
+        "arti": "Setiap orang punya kegundahan."
+      },
+      "audio": "kata/70e6-607c"
+    },
+    {
+      "hanzi": "后悔",
+      "pinyin": "hòuhuǐ",
+      "arti": "menyesal",
+      "contoh": {
+        "hanzi": "我后悔没去。",
+        "pinyin": "Wǒ hòuhuǐ méi qù.",
+        "arti": "Saya menyesal tidak pergi."
+      },
+      "audio": "kata/540e-6094"
+    },
+    {
+      "hanzi": "羡慕",
+      "pinyin": "xiànmù",
+      "arti": "iri; kagum",
+      "contoh": {
+        "hanzi": "我真羡慕你！",
+        "pinyin": "Wǒ zhēn xiànmù nǐ!",
+        "arti": "Saya iri padamu!"
+      },
+      "audio": "kata/7fa1-6155"
+    },
+    {
+      "hanzi": "讨厌",
+      "pinyin": "tǎoyàn",
+      "arti": "tidak suka; menyebalkan",
+      "contoh": {
+        "hanzi": "我讨厌下雨天。",
+        "pinyin": "Wǒ tǎoyàn xià yǔ tiān.",
+        "arti": "Saya tidak suka hari hujan."
+      },
+      "audio": "kata/8ba8-538c"
+    },
+    {
+      "hanzi": "得意",
+      "pinyin": "déyì",
+      "arti": "puas diri",
+      "contoh": {
+        "hanzi": "他得意地笑了。",
+        "pinyin": "Tā déyì de xiào le.",
+        "arti": "Dia tersenyum puas."
+      },
+      "audio": "kata/5f97-610f"
+    },
+    {
+      "hanzi": "吃惊",
+      "pinyin": "chījīng",
+      "arti": "terkejut",
+      "contoh": {
+        "hanzi": "这个消息让大家很吃惊。",
+        "pinyin": "Zhège xiāoxi ràng dàjiā hěn chījīng.",
+        "arti": "Kabar ini membuat semua orang terkejut."
+      },
+      "audio": "kata/5403-60ca"
+    },
+    {
+      "hanzi": "内心",
+      "pinyin": "nèixīn",
+      "arti": "lubuk hati",
+      "contoh": {
+        "hanzi": "他内心很难过。",
+        "pinyin": "Tā nèixīn hěn nánguò.",
+        "arti": "Di lubuk hatinya dia sangat sedih."
+      },
+      "audio": "kata/5185-5fc3"
+    },
+    {
+      "hanzi": "心",
+      "pinyin": "xīn",
+      "arti": "hati; jantung",
+      "contoh": {
+        "hanzi": "他的心很好。",
+        "pinyin": "Tā de xīn hěn hǎo.",
+        "arti": "Hatinya baik."
+      },
+      "audio": "suku/xin1"
+    }
+  ]
+}

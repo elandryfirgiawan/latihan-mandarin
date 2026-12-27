@@ -1,0 +1,254 @@
+{
+  "id": "wilayah",
+  "judul": "Wilayah dan asal",
+  "ringkasan": "Kota, desa, kampung halaman, dan alamat.",
+  "tataBahasa": [
+    {
+      "judul": "Dalam batas tertentu",
+      "pola": "angka + 以内 / 内",
+      "isi": "内 dan 以内 setelah jumlah berarti “dalam”. 内 lebih ringkas dan resmi.",
+      "contoh": [
+        {
+          "hanzi": "一百元以内的礼物",
+          "pinyin": "yì bǎi yuán yǐnèi de lǐwù",
+          "arti": "hadiah di bawah seratus yuan"
+        },
+        {
+          "hanzi": "两天内能到。",
+          "pinyin": "Liǎng tiān nèi néng dào.",
+          "arti": "Bisa sampai dalam dua hari."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "东部",
+      "pinyin": "dōngbù",
+      "arti": "bagian timur",
+      "contoh": {
+        "hanzi": "中国东部人口很多。",
+        "pinyin": "Zhōngguó dōngbù rénkǒu hěn duō.",
+        "arti": "Bagian timur Tiongkok berpenduduk banyak."
+      },
+      "audio": "kata/4e1c-90e8"
+    },
+    {
+      "hanzi": "西部",
+      "pinyin": "xībù",
+      "arti": "bagian barat",
+      "contoh": {
+        "hanzi": "西部有很多大山。",
+        "pinyin": "Xībù yǒu hěn duō dà shān.",
+        "arti": "Di bagian barat ada banyak gunung besar."
+      },
+      "audio": "kata/897f-90e8"
+    },
+    {
+      "hanzi": "南部",
+      "pinyin": "nánbù",
+      "arti": "bagian selatan",
+      "contoh": {
+        "hanzi": "南部的冬天不太冷。",
+        "pinyin": "Nánbù de dōngtiān bú tài lěng.",
+        "arti": "Musim dingin di bagian selatan tidak terlalu dingin."
+      },
+      "audio": "kata/5357-90e8"
+    },
+    {
+      "hanzi": "北部",
+      "pinyin": "běibù",
+      "arti": "bagian utara",
+      "contoh": {
+        "hanzi": "他住在这个国家的北部。",
+        "pinyin": "Tā zhù zài zhège guójiā de běibù.",
+        "arti": "Dia tinggal di bagian utara negara ini."
+      },
+      "audio": "kata/5317-90e8"
+    },
+    {
+      "hanzi": "郊区",
+      "pinyin": "jiāoqū",
+      "arti": "pinggiran kota",
+      "contoh": {
+        "hanzi": "他们把家搬到了郊区。",
+        "pinyin": "Tāmen bǎ jiā bān dào le jiāoqū.",
+        "arti": "Mereka memindahkan rumah ke pinggiran kota."
+      },
+      "audio": "kata/90ca-533a"
+    },
+    {
+      "hanzi": "市区",
+      "pinyin": "shìqū",
+      "arti": "dalam kota",
+      "contoh": {
+        "hanzi": "市区的房子很贵。",
+        "pinyin": "Shìqū de fángzi hěn guì.",
+        "arti": "Rumah di dalam kota mahal."
+      }
+    },
+    {
+      "hanzi": "区",
+      "pinyin": "qū",
+      "arti": "distrik; kawasan",
+      "contoh": {
+        "hanzi": "你住在哪个区？",
+        "pinyin": "Nǐ zhù zài nǎge qū?",
+        "arti": "Kamu tinggal di distrik mana?"
+      },
+      "audio": "suku/qu1"
+    },
+    {
+      "hanzi": "农村",
+      "pinyin": "nóngcūn",
+      "arti": "pedesaan",
+      "contoh": {
+        "hanzi": "我爷爷住在农村。",
+        "pinyin": "Wǒ yéye zhù zài nóngcūn.",
+        "arti": "Kakek saya tinggal di pedesaan."
+      },
+      "audio": "kata/519c-6751"
+    },
+    {
+      "hanzi": "村",
+      "pinyin": "cūn",
+      "arti": "desa",
+      "contoh": {
+        "hanzi": "我们村只有一百个人。",
+        "pinyin": "Wǒmen cūn zhǐyǒu yì bǎi gè rén.",
+        "arti": "Desa kami hanya berpenduduk seratus orang."
+      },
+      "audio": "suku/cun1"
+    },
+    {
+      "hanzi": "城",
+      "pinyin": "chéng",
+      "arti": "kota (ringkas); tembok kota",
+      "contoh": {
+        "hanzi": "他在城里工作。",
+        "pinyin": "Tā zài chéng li gōngzuò.",
+        "arti": "Dia bekerja di kota."
+      },
+      "audio": "suku/cheng2"
+    },
+    {
+      "hanzi": "家乡",
+      "pinyin": "jiāxiāng",
+      "arti": "kampung halaman",
+      "contoh": {
+        "hanzi": "我常常想起家乡。",
+        "pinyin": "Wǒ chángcháng xiǎng qǐ jiāxiāng.",
+        "arti": "Saya sering teringat kampung halaman."
+      },
+      "audio": "kata/5bb6-4e61"
+    },
+    {
+      "hanzi": "老家",
+      "pinyin": "lǎojiā",
+      "arti": "daerah asal keluarga",
+      "contoh": {
+        "hanzi": "你老家在哪儿？",
+        "pinyin": "Nǐ lǎojiā zài nǎr?",
+        "arti": "Daerah asalmu di mana?"
+      },
+      "audio": "kata/8001-5bb6"
+    },
+    {
+      "hanzi": "周围",
+      "pinyin": "zhōuwéi",
+      "arti": "sekeliling",
+      "contoh": {
+        "hanzi": "学校周围很安静。",
+        "pinyin": "Xuéxiào zhōuwéi hěn ānjìng.",
+        "arti": "Sekeliling sekolah tenang."
+      },
+      "audio": "kata/5468-56f4"
+    },
+    {
+      "hanzi": "前方",
+      "pinyin": "qiánfāng",
+      "arti": "di depan (tulisan)",
+      "contoh": {
+        "hanzi": "前方是十字路口。",
+        "pinyin": "Qiánfāng shì shízì lùkǒu.",
+        "arti": "Di depan ada perempatan."
+      },
+      "audio": "kata/524d-65b9"
+    },
+    {
+      "hanzi": "底",
+      "pinyin": "dǐ",
+      "arti": "dasar; akhir",
+      "contoh": {
+        "hanzi": "他月底回国。",
+        "pinyin": "Tā yuè dǐ huí guó.",
+        "arti": "Dia pulang ke negaranya akhir bulan."
+      },
+      "audio": "suku/di3"
+    },
+    {
+      "hanzi": "底下",
+      "pinyin": "dǐxia",
+      "arti": "di bawah",
+      "contoh": {
+        "hanzi": "小猫在桌子底下。",
+        "pinyin": "Xiǎo māo zài zhuōzi dǐxia.",
+        "arti": "Anak kucing ada di bawah meja."
+      }
+    },
+    {
+      "hanzi": "内",
+      "pinyin": "nèi",
+      "arti": "di dalam; dalam jangka",
+      "contoh": {
+        "hanzi": "请三天内回复。",
+        "pinyin": "Qǐng sān tiān nèi huífù.",
+        "arti": "Mohon balas dalam tiga hari."
+      },
+      "audio": "suku/nei4"
+    },
+    {
+      "hanzi": "以内",
+      "pinyin": "yǐnèi",
+      "arti": "dalam batas; kurang dari",
+      "contoh": {
+        "hanzi": "我一个小时以内到。",
+        "pinyin": "Wǒ yí gè xiǎoshí yǐnèi dào.",
+        "arti": "Saya sampai dalam waktu kurang dari satu jam."
+      },
+      "audio": "kata/4ee5-5185"
+    },
+    {
+      "hanzi": "地址",
+      "pinyin": "dìzhǐ",
+      "arti": "alamat",
+      "contoh": {
+        "hanzi": "请写一下您的地址。",
+        "pinyin": "Qǐng xiě yíxià nín de dìzhǐ.",
+        "arti": "Silakan tulis alamat Anda."
+      },
+      "audio": "kata/5730-5740"
+    },
+    {
+      "hanzi": "目的地",
+      "pinyin": "mùdìdì",
+      "arti": "tujuan perjalanan",
+      "contoh": {
+        "hanzi": "我们到目的地了。",
+        "pinyin": "Wǒmen dào mùdìdì le.",
+        "arti": "Kita sudah sampai di tujuan."
+      }
+    },
+    {
+      "hanzi": "座",
+      "pinyin": "zuò",
+      "arti": "kata penggolong untuk gunung, jembatan, gedung",
+      "contoh": {
+        "hanzi": "这座桥有三百年历史。",
+        "pinyin": "Zhè zuò qiáo yǒu sān bǎi nián lìshǐ.",
+        "arti": "Jembatan ini berusia tiga ratus tahun."
+      },
+      "audio": "suku/zuo4"
+    }
+  ]
+}

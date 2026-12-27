@@ -1,0 +1,245 @@
+{
+  "id": "dukungan",
+  "judul": "Dukungan dan nasihat",
+  "ringkasan": "Menyemangati, memuji, mengkritik, dan bercanda.",
+  "tataBahasa": [
+    {
+      "judul": "祝 dan 祝贺",
+      "pola": "祝 + harapan, 祝贺 + hal yang sudah terjadi",
+      "isi": "祝 dipakai untuk mendoakan hal yang belum terjadi, 祝贺 untuk memberi selamat atas hal yang sudah tercapai.",
+      "contoh": [
+        {
+          "hanzi": "祝你成功！",
+          "pinyin": "Zhù nǐ chénggōng!",
+          "arti": "Semoga kamu berhasil!"
+        },
+        {
+          "hanzi": "祝贺你们赢了比赛！",
+          "pinyin": "Zhùhè nǐmen yíng le bǐsài!",
+          "arti": "Selamat, kalian memenangkan pertandingan!"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "支持",
+      "pinyin": "zhīchí",
+      "arti": "mendukung",
+      "contoh": {
+        "hanzi": "父母支持我的决定。",
+        "pinyin": "Fùmǔ zhīchí wǒ de juédìng.",
+        "arti": "Orang tua mendukung keputusan saya."
+      },
+      "audio": "kata/652f-6301"
+    },
+    {
+      "hanzi": "鼓励",
+      "pinyin": "gǔlì",
+      "arti": "menyemangati",
+      "contoh": {
+        "hanzi": "老师常常鼓励我们。",
+        "pinyin": "Lǎoshī chángcháng gǔlì wǒmen.",
+        "arti": "Guru sering menyemangati kami."
+      },
+      "audio": "kata/9f13-52b1"
+    },
+    {
+      "hanzi": "感谢",
+      "pinyin": "gǎnxiè",
+      "arti": "berterima kasih",
+      "contoh": {
+        "hanzi": "感谢您的支持！",
+        "pinyin": "Gǎnxiè nín de zhīchí!",
+        "arti": "Terima kasih atas dukungan Anda!"
+      },
+      "audio": "kata/611f-8c22"
+    },
+    {
+      "hanzi": "祝",
+      "pinyin": "zhù",
+      "arti": "semoga; mendoakan",
+      "contoh": {
+        "hanzi": "祝你生日快乐！",
+        "pinyin": "Zhù nǐ shēngrì kuàilè!",
+        "arti": "Selamat ulang tahun!"
+      },
+      "audio": "suku/zhu4"
+    },
+    {
+      "hanzi": "祝贺",
+      "pinyin": "zhùhè",
+      "arti": "memberi selamat",
+      "contoh": {
+        "hanzi": "祝贺你考上大学！",
+        "pinyin": "Zhùhè nǐ kǎo shàng dàxué!",
+        "arti": "Selamat, kamu diterima di universitas!"
+      },
+      "audio": "kata/795d-8d3a"
+    },
+    {
+      "hanzi": "庆祝",
+      "pinyin": "qìngzhù",
+      "arti": "merayakan",
+      "contoh": {
+        "hanzi": "我们一起庆祝新年。",
+        "pinyin": "Wǒmen yìqǐ qìngzhù xīnnián.",
+        "arti": "Kita merayakan tahun baru bersama."
+      },
+      "audio": "kata/5e86-795d"
+    },
+    {
+      "hanzi": "尊重",
+      "pinyin": "zūnzhòng",
+      "arti": "menghormati",
+      "contoh": {
+        "hanzi": "我尊重你的选择。",
+        "pinyin": "Wǒ zūnzhòng nǐ de xuǎnzé.",
+        "arti": "Saya menghormati pilihanmu."
+      },
+      "audio": "kata/5c0a-91cd"
+    },
+    {
+      "hanzi": "理解",
+      "pinyin": "lǐjiě",
+      "arti": "memaklumi; memahami",
+      "contoh": {
+        "hanzi": "谢谢你的理解。",
+        "pinyin": "Xièxie nǐ de lǐjiě.",
+        "arti": "Terima kasih atas pengertianmu."
+      },
+      "audio": "kata/7406-89e3"
+    },
+    {
+      "hanzi": "提醒",
+      "pinyin": "tíxǐng",
+      "arti": "mengingatkan",
+      "contoh": {
+        "hanzi": "请提醒我带护照。",
+        "pinyin": "Qǐng tíxǐng wǒ dài hùzhào.",
+        "arti": "Tolong ingatkan saya membawa paspor."
+      },
+      "audio": "kata/63d0-9192"
+    },
+    {
+      "hanzi": "批评",
+      "pinyin": "pīpíng",
+      "arti": "mengkritik; menegur",
+      "contoh": {
+        "hanzi": "老师批评了他。",
+        "pinyin": "Lǎoshī pīpíng le tā.",
+        "arti": "Guru menegurnya."
+      },
+      "audio": "kata/6279-8bc4"
+    },
+    {
+      "hanzi": "表扬",
+      "pinyin": "biǎoyáng",
+      "arti": "memuji",
+      "contoh": {
+        "hanzi": "老师表扬了我们班。",
+        "pinyin": "Lǎoshī biǎoyáng le wǒmen bān.",
+        "arti": "Guru memuji kelas kami."
+      },
+      "audio": "kata/8868-626c"
+    },
+    {
+      "hanzi": "开玩笑",
+      "pinyin": "kāi wánxiào",
+      "arti": "bercanda",
+      "contoh": {
+        "hanzi": "我只是开玩笑。",
+        "pinyin": "Wǒ zhǐshì kāi wánxiào.",
+        "arti": "Saya hanya bercanda."
+      },
+      "audio": "kata/5f00-73a9-7b11"
+    },
+    {
+      "hanzi": "笑话",
+      "pinyin": "xiàohua",
+      "arti": "lelucon",
+      "contoh": {
+        "hanzi": "他给我们讲了一个笑话。",
+        "pinyin": "Tā gěi wǒmen jiǎng le yí gè xiàohua.",
+        "arti": "Dia menceritakan lelucon kepada kami."
+      },
+      "audio": "kata/7b11-8bdd"
+    },
+    {
+      "hanzi": "好笑",
+      "pinyin": "hǎoxiào",
+      "arti": "menggelikan; lucu",
+      "contoh": {
+        "hanzi": "这有什么好笑的？",
+        "pinyin": "Zhè yǒu shénme hǎoxiào de?",
+        "arti": "Apa lucunya?"
+      }
+    },
+    {
+      "hanzi": "怀疑",
+      "pinyin": "huáiyí",
+      "arti": "curiga; meragukan",
+      "contoh": {
+        "hanzi": "我怀疑他没说真话。",
+        "pinyin": "Wǒ huáiyí tā méi shuō zhēnhuà.",
+        "arti": "Saya curiga dia tidak berkata jujur."
+      },
+      "audio": "kata/6000-7591"
+    },
+    {
+      "hanzi": "估计",
+      "pinyin": "gūjì",
+      "arti": "memperkirakan",
+      "contoh": {
+        "hanzi": "我估计他不会来了。",
+        "pinyin": "Wǒ gūjì tā bú huì lái le.",
+        "arti": "Saya perkirakan dia tidak akan datang."
+      },
+      "audio": "kata/4f30-8ba1"
+    },
+    {
+      "hanzi": "猜",
+      "pinyin": "cāi",
+      "arti": "menebak",
+      "contoh": {
+        "hanzi": "你猜我几岁？",
+        "pinyin": "Nǐ cāi wǒ jǐ suì?",
+        "arti": "Tebak, berapa umur saya?"
+      },
+      "audio": "suku/cai1"
+    },
+    {
+      "hanzi": "商量",
+      "pinyin": "shāngliang",
+      "arti": "berunding",
+      "contoh": {
+        "hanzi": "我们商量一下吧。",
+        "pinyin": "Wǒmen shāngliang yíxià ba.",
+        "arti": "Mari kita rundingkan."
+      },
+      "audio": "kata/5546-91cf"
+    },
+    {
+      "hanzi": "建议",
+      "pinyin": "jiànyì",
+      "arti": "menyarankan; saran",
+      "contoh": {
+        "hanzi": "医生建议我多运动。",
+        "pinyin": "Yīshēng jiànyì wǒ duō yùndòng.",
+        "arti": "Dokter menyarankan saya banyak berolahraga."
+      },
+      "audio": "kata/5efa-8bae"
+    },
+    {
+      "hanzi": "棒",
+      "pinyin": "bàng",
+      "arti": "hebat; mantap",
+      "contoh": {
+        "hanzi": "你的汉语真棒！",
+        "pinyin": "Nǐ de Hànyǔ zhēn bàng!",
+        "arti": "Bahasa Mandarinmu hebat!"
+      },
+      "audio": "suku/bang4"
+    }
+  ]
+}

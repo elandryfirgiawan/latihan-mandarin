@@ -1,0 +1,271 @@
+{
+  "id": "gejala",
+  "judul": "Badan dan gejala sakit",
+  "ringkasan": "Hidung, perut, batuk, suntik, dan cedera.",
+  "tataBahasa": [
+    {
+      "judul": "Sampai begitu dengan 得",
+      "pola": "sifat / kata kerja + 得 + akibat",
+      "isi": "得 bisa diikuti satu kalimat utuh untuk menggambarkan seberapa parah keadaannya.",
+      "contoh": [
+        {
+          "hanzi": "他咳得睡不着。",
+          "pinyin": "Tā ké de shuì bu zháo.",
+          "arti": "Dia batuk sampai tidak bisa tidur."
+        },
+        {
+          "hanzi": "我累得不想说话。",
+          "pinyin": "Wǒ lèi de bù xiǎng shuōhuà.",
+          "arti": "Saya lelah sampai tidak ingin bicara."
+        }
+      ]
+    },
+    {
+      "judul": "着 dibaca zháo",
+      "pola": "kata kerja + 着 / 不着",
+      "isi": "Setelah kata kerja, 着 bisa dibaca zháo dan berarti usahanya berhasil. 睡着 berarti tertidur, 找不着 berarti tidak ketemu.",
+      "contoh": [
+        {
+          "hanzi": "孩子睡着了。",
+          "pinyin": "Háizi shuì zháo le.",
+          "arti": "Anak itu sudah tertidur."
+        },
+        {
+          "hanzi": "我找不着手机。",
+          "pinyin": "Wǒ zhǎo bu zháo shǒujī.",
+          "arti": "Ponsel saya tidak ketemu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "鼻子",
+      "pinyin": "bízi",
+      "arti": "hidung",
+      "contoh": {
+        "hanzi": "我的鼻子不舒服。",
+        "pinyin": "Wǒ de bízi bù shūfu.",
+        "arti": "Hidung saya tidak nyaman."
+      },
+      "audio": "kata/9f3b-5b50"
+    },
+    {
+      "hanzi": "胳膊",
+      "pinyin": "gēbo",
+      "arti": "lengan",
+      "contoh": {
+        "hanzi": "他的胳膊受伤了。",
+        "pinyin": "Tā de gēbo shòushāng le.",
+        "arti": "Lengannya cedera."
+      },
+      "audio": "kata/80f3-818a"
+    },
+    {
+      "hanzi": "肚子",
+      "pinyin": "dùzi",
+      "arti": "perut",
+      "contoh": {
+        "hanzi": "我肚子疼。",
+        "pinyin": "Wǒ dùzi téng.",
+        "arti": "Perut saya sakit."
+      },
+      "audio": "kata/809a-5b50"
+    },
+    {
+      "hanzi": "皮肤",
+      "pinyin": "pífū",
+      "arti": "kulit",
+      "contoh": {
+        "hanzi": "她的皮肤很白。",
+        "pinyin": "Tā de pífū hěn bái.",
+        "arti": "Kulitnya putih."
+      },
+      "audio": "kata/76ae-80a4"
+    },
+    {
+      "hanzi": "血",
+      "pinyin": "xiě",
+      "arti": "darah",
+      "contoh": {
+        "hanzi": "你的手流血了。",
+        "pinyin": "Nǐ de shǒu liú xiě le.",
+        "arti": "Tanganmu berdarah."
+      },
+      "audio": "suku/xie3"
+    },
+    {
+      "hanzi": "汗",
+      "pinyin": "hàn",
+      "arti": "keringat",
+      "contoh": {
+        "hanzi": "他跑得全身是汗。",
+        "pinyin": "Tā pǎo de quánshēn shì hàn.",
+        "arti": "Dia berlari sampai sekujur tubuhnya berkeringat."
+      },
+      "audio": "suku/han4"
+    },
+    {
+      "hanzi": "全身",
+      "pinyin": "quánshēn",
+      "arti": "seluruh tubuh",
+      "contoh": {
+        "hanzi": "我感冒了，全身都疼。",
+        "pinyin": "Wǒ gǎnmào le, quánshēn dōu téng.",
+        "arti": "Saya flu, seluruh tubuh sakit."
+      }
+    },
+    {
+      "hanzi": "头痛",
+      "pinyin": "tóutòng",
+      "arti": "sakit kepala",
+      "contoh": {
+        "hanzi": "他头痛，想休息。",
+        "pinyin": "Tā tóutòng, xiǎng xiūxi.",
+        "arti": "Dia sakit kepala dan ingin istirahat."
+      }
+    },
+    {
+      "hanzi": "痛",
+      "pinyin": "tòng",
+      "arti": "nyeri",
+      "contoh": {
+        "hanzi": "医生，这儿很痛。",
+        "pinyin": "Yīshēng, zhèr hěn tòng.",
+        "arti": "Dokter, di sini nyeri sekali."
+      },
+      "audio": "suku/tong4"
+    },
+    {
+      "hanzi": "咳",
+      "pinyin": "ké",
+      "arti": "batuk (ringkas)",
+      "contoh": {
+        "hanzi": "孩子咳了一晚上。",
+        "pinyin": "Háizi ké le yì wǎnshang.",
+        "arti": "Anak itu batuk semalaman."
+      },
+      "audio": "suku/ke2"
+    },
+    {
+      "hanzi": "咳嗽",
+      "pinyin": "késou",
+      "arti": "batuk",
+      "contoh": {
+        "hanzi": "你咳嗽几天了？",
+        "pinyin": "Nǐ késou jǐ tiān le?",
+        "arti": "Sudah berapa hari kamu batuk?"
+      },
+      "audio": "kata/54b3-55fd"
+    },
+    {
+      "hanzi": "打针",
+      "pinyin": "dǎzhēn",
+      "arti": "disuntik",
+      "contoh": {
+        "hanzi": "弟弟怕打针。",
+        "pinyin": "Dìdi pà dǎzhēn.",
+        "arti": "Adik takut disuntik."
+      },
+      "audio": "kata/6253-9488"
+    },
+    {
+      "hanzi": "体温",
+      "pinyin": "tǐwēn",
+      "arti": "suhu badan",
+      "contoh": {
+        "hanzi": "他的体温有点儿高。",
+        "pinyin": "Tā de tǐwēn yǒudiǎnr gāo.",
+        "arti": "Suhu badannya agak tinggi."
+      },
+      "audio": "kata/4f53-6e29"
+    },
+    {
+      "hanzi": "体重",
+      "pinyin": "tǐzhòng",
+      "arti": "berat badan",
+      "contoh": {
+        "hanzi": "我的体重是六十公斤。",
+        "pinyin": "Wǒ de tǐzhòng shì liùshí gōngjīn.",
+        "arti": "Berat badan saya enam puluh kilogram."
+      },
+      "audio": "kata/4f53-91cd"
+    },
+    {
+      "hanzi": "体检",
+      "pinyin": "tǐjiǎn",
+      "arti": "pemeriksaan kesehatan",
+      "contoh": {
+        "hanzi": "公司每年安排体检。",
+        "pinyin": "Gōngsī měi nián ānpái tǐjiǎn.",
+        "arti": "Perusahaan mengadakan pemeriksaan kesehatan setiap tahun."
+      }
+    },
+    {
+      "hanzi": "受伤",
+      "pinyin": "shòushāng",
+      "arti": "cedera; terluka",
+      "contoh": {
+        "hanzi": "他打球的时候受伤了。",
+        "pinyin": "Tā dǎ qiú de shíhou shòushāng le.",
+        "arti": "Dia cedera saat bermain bola."
+      },
+      "audio": "kata/53d7-4f24"
+    },
+    {
+      "hanzi": "难受",
+      "pinyin": "nánshòu",
+      "arti": "tidak enak badan; sedih",
+      "contoh": {
+        "hanzi": "我感冒了，很难受。",
+        "pinyin": "Wǒ gǎnmào le, hěn nánshòu.",
+        "arti": "Saya flu dan merasa tidak enak."
+      },
+      "audio": "kata/96be-53d7"
+    },
+    {
+      "hanzi": "护士",
+      "pinyin": "hùshi",
+      "arti": "perawat",
+      "contoh": {
+        "hanzi": "护士给我量体温。",
+        "pinyin": "Hùshi gěi wǒ liáng tǐwēn.",
+        "arti": "Perawat mengukur suhu badan saya."
+      },
+      "audio": "kata/62a4-58eb"
+    },
+    {
+      "hanzi": "大夫",
+      "pinyin": "dàifu",
+      "arti": "dokter (percakapan)",
+      "contoh": {
+        "hanzi": "大夫，我的病严重吗？",
+        "pinyin": "Dàifu, wǒ de bìng yánzhòng ma?",
+        "arti": "Dokter, apakah penyakit saya parah?"
+      },
+      "audio": "kata/5927-592b"
+    },
+    {
+      "hanzi": "困",
+      "pinyin": "kùn",
+      "arti": "mengantuk",
+      "contoh": {
+        "hanzi": "我困了，想睡觉。",
+        "pinyin": "Wǒ kùn le, xiǎng shuìjiào.",
+        "arti": "Saya mengantuk dan ingin tidur."
+      },
+      "audio": "suku/kun4"
+    },
+    {
+      "hanzi": "躺",
+      "pinyin": "tǎng",
+      "arti": "berbaring",
+      "contoh": {
+        "hanzi": "他躺在床上看书。",
+        "pinyin": "Tā tǎng zài chuáng shang kàn shū.",
+        "arti": "Dia membaca buku sambil berbaring di tempat tidur."
+      },
+      "audio": "suku/tang3"
+    }
+  ]
+}

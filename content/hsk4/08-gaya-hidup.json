@@ -1,0 +1,244 @@
+{
+  "id": "gaya-hidup",
+  "judul": "Gaya hidup",
+  "ringkasan": "Kebugaran, tidur, dan kebiasaan yang baik atau buruk.",
+  "tataBahasa": [
+    {
+      "judul": "Memulai dan melanjutkan: 起来 dan 下去",
+      "pola": "kata kerja + 起来 / 下去",
+      "isi": "起来 setelah kata kerja berarti mulai terjadi, 下去 berarti terus dilanjutkan.",
+      "contoh": [
+        {
+          "hanzi": "他笑起来了。",
+          "pinyin": "Tā xiào qǐlái le.",
+          "arti": "Dia mulai tertawa."
+        },
+        {
+          "hanzi": "你要坚持下去。",
+          "pinyin": "Nǐ yào jiānchí xiàqù.",
+          "arti": "Kamu harus terus bertahan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "健身",
+      "pinyin": "jiànshēn",
+      "arti": "berlatih kebugaran",
+      "contoh": {
+        "hanzi": "他每周健身三次。",
+        "pinyin": "Tā měi zhōu jiànshēn sān cì.",
+        "arti": "Dia berlatih kebugaran tiga kali seminggu."
+      }
+    },
+    {
+      "hanzi": "健身房",
+      "pinyin": "jiànshēnfáng",
+      "arti": "pusat kebugaran",
+      "contoh": {
+        "hanzi": "楼下有一个健身房。",
+        "pinyin": "Lóuxià yǒu yí gè jiànshēnfáng.",
+        "arti": "Di lantai bawah ada pusat kebugaran."
+      }
+    },
+    {
+      "hanzi": "减",
+      "pinyin": "jiǎn",
+      "arti": "mengurangi; dikurangi",
+      "contoh": {
+        "hanzi": "十减三是七。",
+        "pinyin": "Shí jiǎn sān shì qī.",
+        "arti": "Sepuluh dikurangi tiga sama dengan tujuh."
+      },
+      "audio": "suku/jian3"
+    },
+    {
+      "hanzi": "减轻",
+      "pinyin": "jiǎnqīng",
+      "arti": "meringankan",
+      "contoh": {
+        "hanzi": "听音乐可以减轻压力。",
+        "pinyin": "Tīng yīnyuè kěyǐ jiǎnqīng yālì.",
+        "arti": "Mendengarkan musik bisa meringankan tekanan."
+      },
+      "audio": "kata/51cf-8f7b"
+    },
+    {
+      "hanzi": "减少",
+      "pinyin": "jiǎnshǎo",
+      "arti": "menurunkan jumlah; berkurang",
+      "contoh": {
+        "hanzi": "最近顾客减少了。",
+        "pinyin": "Zuìjìn gùkè jiǎnshǎo le.",
+        "arti": "Belakangan ini pelanggan berkurang."
+      },
+      "audio": "kata/51cf-5c11"
+    },
+    {
+      "hanzi": "烟",
+      "pinyin": "yān",
+      "arti": "rokok; asap",
+      "contoh": {
+        "hanzi": "他每天吸很多烟。",
+        "pinyin": "Tā měi tiān xī hěn duō yān.",
+        "arti": "Dia merokok banyak setiap hari."
+      },
+      "audio": "suku/yan1"
+    },
+    {
+      "hanzi": "吸",
+      "pinyin": "xī",
+      "arti": "mengisap; menghirup",
+      "contoh": {
+        "hanzi": "这里不能吸烟。",
+        "pinyin": "Zhèlǐ bù néng xī yān.",
+        "arti": "Di sini tidak boleh merokok."
+      },
+      "audio": "suku/xi1"
+    },
+    {
+      "hanzi": "禁止",
+      "pinyin": "jìnzhǐ",
+      "arti": "melarang",
+      "contoh": {
+        "hanzi": "医院里禁止吸烟。",
+        "pinyin": "Yīyuàn li jìnzhǐ xī yān.",
+        "arti": "Di rumah sakit dilarang merokok."
+      },
+      "audio": "kata/7981-6b62"
+    },
+    {
+      "hanzi": "养成",
+      "pinyin": "yǎngchéng",
+      "arti": "membentuk (kebiasaan)",
+      "contoh": {
+        "hanzi": "要养成早睡的习惯。",
+        "pinyin": "Yào yǎngchéng zǎo shuì de xíguàn.",
+        "arti": "Biasakan tidur lebih awal."
+      },
+      "audio": "kata/517b-6210"
+    },
+    {
+      "hanzi": "散步",
+      "pinyin": "sànbù",
+      "arti": "berjalan santai",
+      "contoh": {
+        "hanzi": "晚饭后我们去散步。",
+        "pinyin": "Wǎnfàn hòu wǒmen qù sànbù.",
+        "arti": "Setelah makan malam kami berjalan santai."
+      },
+      "audio": "kata/6563-6b65"
+    },
+    {
+      "hanzi": "醒",
+      "pinyin": "xǐng",
+      "arti": "terbangun; sadar",
+      "contoh": {
+        "hanzi": "孩子醒了。",
+        "pinyin": "Háizi xǐng le.",
+        "arti": "Anak itu sudah terbangun."
+      },
+      "audio": "suku/xing3"
+    },
+    {
+      "hanzi": "梦",
+      "pinyin": "mèng",
+      "arti": "mimpi",
+      "contoh": {
+        "hanzi": "昨晚的梦很奇怪。",
+        "pinyin": "Zuówǎn de mèng hěn qíguài.",
+        "arti": "Mimpi semalam aneh sekali."
+      },
+      "audio": "suku/meng4"
+    },
+    {
+      "hanzi": "做梦",
+      "pinyin": "zuòmèng",
+      "arti": "bermimpi",
+      "contoh": {
+        "hanzi": "我昨晚又做梦了。",
+        "pinyin": "Wǒ zuówǎn yòu zuòmèng le.",
+        "arti": "Semalam saya bermimpi lagi."
+      },
+      "audio": "kata/505a-68a6"
+    },
+    {
+      "hanzi": "理发",
+      "pinyin": "lǐfà",
+      "arti": "potong rambut",
+      "contoh": {
+        "hanzi": "我下午去理发。",
+        "pinyin": "Wǒ xiàwǔ qù lǐfà.",
+        "arti": "Siang nanti saya mau potong rambut."
+      },
+      "audio": "kata/7406-53d1"
+    },
+    {
+      "hanzi": "力气",
+      "pinyin": "lìqi",
+      "arti": "tenaga",
+      "contoh": {
+        "hanzi": "我累得没有力气了。",
+        "pinyin": "Wǒ lèi de méiyǒu lìqi le.",
+        "arti": "Saya lelah sampai tidak bertenaga."
+      },
+      "audio": "kata/529b-6c14"
+    },
+    {
+      "hanzi": "卫生",
+      "pinyin": "wèishēng",
+      "arti": "kebersihan; higienis",
+      "contoh": {
+        "hanzi": "这家餐厅很卫生。",
+        "pinyin": "Zhè jiā cāntīng hěn wèishēng.",
+        "arti": "Restoran ini higienis."
+      },
+      "audio": "kata/536b-751f"
+    },
+    {
+      "hanzi": "死",
+      "pinyin": "sǐ",
+      "arti": "mati",
+      "contoh": {
+        "hanzi": "那棵树死了。",
+        "pinyin": "Nà kē shù sǐ le.",
+        "arti": "Pohon itu mati."
+      },
+      "audio": "suku/si3"
+    },
+    {
+      "hanzi": "活",
+      "pinyin": "huó",
+      "arti": "hidup (bernyawa)",
+      "contoh": {
+        "hanzi": "鱼还活着。",
+        "pinyin": "Yú hái huó zhe.",
+        "arti": "Ikannya masih hidup."
+      },
+      "audio": "suku/huo2"
+    },
+    {
+      "hanzi": "生命",
+      "pinyin": "shēngmìng",
+      "arti": "nyawa; kehidupan",
+      "contoh": {
+        "hanzi": "水是生命的基础。",
+        "pinyin": "Shuǐ shì shēngmìng de jīchǔ.",
+        "arti": "Air adalah dasar kehidupan."
+      },
+      "audio": "kata/751f-547d"
+    },
+    {
+      "hanzi": "脾气",
+      "pinyin": "píqi",
+      "arti": "temperamen",
+      "contoh": {
+        "hanzi": "他的脾气不太好。",
+        "pinyin": "Tā de píqi bú tài hǎo.",
+        "arti": "Temperamennya kurang baik."
+      },
+      "audio": "kata/813e-6c14"
+    }
+  ]
+}

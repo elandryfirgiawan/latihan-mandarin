@@ -1,0 +1,255 @@
+{
+  "id": "sebab-akibat",
+  "judul": "Masalah dan sebabnya",
+  "ringkasan": "Penyebab, keadaan, persamaan, perbedaan, dan ilmu.",
+  "tataBahasa": [
+    {
+      "judul": "Membandingkan dengan 跟…相比",
+      "pola": "跟 / 与 + A + 相比, B…",
+      "isi": "Hal yang dijadikan patokan disebut dulu. 与 lebih resmi daripada 跟.",
+      "contoh": [
+        {
+          "hanzi": "跟以前相比，他更努力了。",
+          "pinyin": "Gēn yǐqián xiāngbǐ, tā gèng nǔlì le.",
+          "arti": "Dibandingkan dulu, dia lebih giat."
+        },
+        {
+          "hanzi": "与城市相比，农村更安静。",
+          "pinyin": "Yǔ chéngshì xiāngbǐ, nóngcūn gèng ānjìng.",
+          "arti": "Dibandingkan kota, desa lebih tenang."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "原因",
+      "pinyin": "yuányīn",
+      "arti": "penyebab",
+      "contoh": {
+        "hanzi": "你知道原因吗？",
+        "pinyin": "Nǐ zhīdào yuányīn ma?",
+        "arti": "Kamu tahu penyebabnya?"
+      },
+      "audio": "kata/539f-56e0"
+    },
+    {
+      "hanzi": "结果",
+      "pinyin": "jiéguǒ",
+      "arti": "hasil; akibatnya",
+      "contoh": {
+        "hanzi": "考试的结果出来了。",
+        "pinyin": "Kǎoshì de jiéguǒ chūlái le.",
+        "arti": "Hasil ujian sudah keluar."
+      },
+      "audio": "kata/7ed3-679c"
+    },
+    {
+      "hanzi": "情况",
+      "pinyin": "qíngkuàng",
+      "arti": "keadaan; situasi",
+      "contoh": {
+        "hanzi": "他的情况怎么样？",
+        "pinyin": "Tā de qíngkuàng zěnmeyàng?",
+        "arti": "Bagaimana keadaannya?"
+      },
+      "audio": "kata/60c5-51b5"
+    },
+    {
+      "hanzi": "过程",
+      "pinyin": "guòchéng",
+      "arti": "proses",
+      "contoh": {
+        "hanzi": "学习是一个很长的过程。",
+        "pinyin": "Xuéxí shì yí gè hěn cháng de guòchéng.",
+        "arti": "Belajar adalah proses yang panjang."
+      },
+      "audio": "kata/8fc7-7a0b"
+    },
+    {
+      "hanzi": "关键",
+      "pinyin": "guānjiàn",
+      "arti": "kunci; faktor penentu",
+      "contoh": {
+        "hanzi": "成功的关键是坚持。",
+        "pinyin": "Chénggōng de guānjiàn shì jiānchí.",
+        "arti": "Kunci sukses adalah ketekunan."
+      },
+      "audio": "kata/5173-952e"
+    },
+    {
+      "hanzi": "方面",
+      "pinyin": "fāngmiàn",
+      "arti": "segi; aspek",
+      "contoh": {
+        "hanzi": "他在这方面很有经验。",
+        "pinyin": "Tā zài zhè fāngmiàn hěn yǒu jīngyàn.",
+        "arti": "Dia berpengalaman di bidang ini."
+      },
+      "audio": "kata/65b9-9762"
+    },
+    {
+      "hanzi": "区别",
+      "pinyin": "qūbié",
+      "arti": "perbedaan",
+      "contoh": {
+        "hanzi": "这两个词有什么区别？",
+        "pinyin": "Zhè liǎng gè cí yǒu shénme qūbié?",
+        "arti": "Apa perbedaan dua kata ini?"
+      },
+      "audio": "kata/533a-522b"
+    },
+    {
+      "hanzi": "相同",
+      "pinyin": "xiāngtóng",
+      "arti": "identik; sama",
+      "contoh": {
+        "hanzi": "我们的想法相同。",
+        "pinyin": "Wǒmen de xiǎngfǎ xiāngtóng.",
+        "arti": "Pemikiran kami sama."
+      },
+      "audio": "kata/76f8-540c"
+    },
+    {
+      "hanzi": "相反",
+      "pinyin": "xiāngfǎn",
+      "arti": "berlawanan; sebaliknya",
+      "contoh": {
+        "hanzi": "他走的是相反的方向。",
+        "pinyin": "Tā zǒu de shì xiāngfǎn de fāngxiàng.",
+        "arti": "Dia berjalan ke arah berlawanan."
+      },
+      "audio": "kata/76f8-53cd"
+    },
+    {
+      "hanzi": "相比",
+      "pinyin": "xiāngbǐ",
+      "arti": "dibandingkan",
+      "contoh": {
+        "hanzi": "跟去年相比，今年更热。",
+        "pinyin": "Gēn qùnián xiāngbǐ, jīnnián gèng rè.",
+        "arti": "Dibandingkan tahun lalu, tahun ini lebih panas."
+      },
+      "audio": "kata/76f8-6bd4"
+    },
+    {
+      "hanzi": "同样",
+      "pinyin": "tóngyàng",
+      "arti": "begitu pula; serupa",
+      "contoh": {
+        "hanzi": "我们有同样的问题。",
+        "pinyin": "Wǒmen yǒu tóngyàng de wèntí.",
+        "arti": "Kami punya masalah serupa."
+      },
+      "audio": "kata/540c-6837"
+    },
+    {
+      "hanzi": "共同",
+      "pinyin": "gòngtóng",
+      "arti": "bersama; umum",
+      "contoh": {
+        "hanzi": "我们有共同的爱好。",
+        "pinyin": "Wǒmen yǒu gòngtóng de àihào.",
+        "arti": "Kami punya hobi yang sama."
+      },
+      "audio": "kata/5171-540c"
+    },
+    {
+      "hanzi": "多样",
+      "pinyin": "duōyàng",
+      "arti": "beraneka",
+      "contoh": {
+        "hanzi": "这里的文化很多样。",
+        "pinyin": "Zhèlǐ de wénhuà hěn duōyàng.",
+        "arti": "Budaya di sini beraneka."
+      }
+    },
+    {
+      "hanzi": "现有",
+      "pinyin": "xiànyǒu",
+      "arti": "yang ada sekarang",
+      "contoh": {
+        "hanzi": "现有的材料不够。",
+        "pinyin": "Xiànyǒu de cáiliào búgòu.",
+        "arti": "Bahan yang ada sekarang tidak cukup."
+      }
+    },
+    {
+      "hanzi": "困难",
+      "pinyin": "kùnnan",
+      "arti": "kesulitan; susah",
+      "contoh": {
+        "hanzi": "我们遇到了一些困难。",
+        "pinyin": "Wǒmen yùdào le yìxiē kùnnan.",
+        "arti": "Kami menghadapi beberapa kesulitan."
+      },
+      "audio": "kata/56f0-96be"
+    },
+    {
+      "hanzi": "调查",
+      "pinyin": "diàochá",
+      "arti": "menyelidiki; survei",
+      "contoh": {
+        "hanzi": "警察正在调查这件事。",
+        "pinyin": "Jǐngchá zhèngzài diàochá zhè jiàn shì.",
+        "arti": "Polisi sedang menyelidiki hal ini."
+      },
+      "audio": "kata/8c03-67e5"
+    },
+    {
+      "hanzi": "科学",
+      "pinyin": "kēxué",
+      "arti": "ilmu pengetahuan; ilmiah",
+      "contoh": {
+        "hanzi": "这个方法很科学。",
+        "pinyin": "Zhège fāngfǎ hěn kēxué.",
+        "arti": "Metode ini ilmiah."
+      },
+      "audio": "kata/79d1-5b66"
+    },
+    {
+      "hanzi": "科技",
+      "pinyin": "kējì",
+      "arti": "sains dan teknologi",
+      "contoh": {
+        "hanzi": "科技发展得很快。",
+        "pinyin": "Kējì fāzhǎn de hěn kuài.",
+        "arti": "Sains dan teknologi berkembang cepat."
+      },
+      "audio": "kata/79d1-6280"
+    },
+    {
+      "hanzi": "技术",
+      "pinyin": "jìshù",
+      "arti": "teknik; teknologi",
+      "contoh": {
+        "hanzi": "他们的技术很好。",
+        "pinyin": "Tāmen de jìshù hěn hǎo.",
+        "arti": "Teknik mereka bagus."
+      },
+      "audio": "kata/6280-672f"
+    },
+    {
+      "hanzi": "目的",
+      "pinyin": "mùdì",
+      "arti": "maksud; tujuan",
+      "contoh": {
+        "hanzi": "你来中国的目的是什么？",
+        "pinyin": "Nǐ lái Zhōngguó de mùdì shì shénme?",
+        "arti": "Apa tujuanmu datang ke Tiongkok?"
+      },
+      "audio": "kata/76ee-7684"
+    },
+    {
+      "hanzi": "目标",
+      "pinyin": "mùbiāo",
+      "arti": "target; sasaran",
+      "contoh": {
+        "hanzi": "我今年的目标是学好汉语。",
+        "pinyin": "Wǒ jīnnián de mùbiāo shì xué hǎo Hànyǔ.",
+        "arti": "Target saya tahun ini menguasai bahasa Mandarin."
+      },
+      "audio": "kata/76ee-6807"
+    }
+  ]
+}

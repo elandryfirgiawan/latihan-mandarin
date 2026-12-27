@@ -1,0 +1,254 @@
+{
+  "id": "daring",
+  "judul": "Internet dan pesan",
+  "ringkasan": "Kode QR, video, sinyal, meneruskan, dan membalas.",
+  "tataBahasa": [
+    {
+      "judul": "Kata penggolong 条 untuk pesan",
+      "pola": "一条 + 短信 / 消息 / 新闻",
+      "isi": "条 bukan hanya untuk benda panjang. Pesan, kabar, dan berita juga memakai 条.",
+      "contoh": [
+        {
+          "hanzi": "我收到两条短信。",
+          "pinyin": "Wǒ shōudào liǎng tiáo duǎnxìn.",
+          "arti": "Saya menerima dua pesan singkat."
+        },
+        {
+          "hanzi": "这条消息是真的吗？",
+          "pinyin": "Zhè tiáo xiāoxi shì zhēn de ma?",
+          "arti": "Apakah kabar ini benar?"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "互联网",
+      "pinyin": "hùliánwǎng",
+      "arti": "internet",
+      "contoh": {
+        "hanzi": "互联网改变了我们的生活。",
+        "pinyin": "Hùliánwǎng gǎibiàn le wǒmen de shēnghuó.",
+        "arti": "Internet mengubah hidup kita."
+      }
+    },
+    {
+      "hanzi": "网页",
+      "pinyin": "wǎngyè",
+      "arti": "halaman web",
+      "contoh": {
+        "hanzi": "这个网页打不开。",
+        "pinyin": "Zhège wǎngyè dǎ bu kāi.",
+        "arti": "Halaman web ini tidak bisa dibuka."
+      }
+    },
+    {
+      "hanzi": "网址",
+      "pinyin": "wǎngzhǐ",
+      "arti": "alamat situs",
+      "contoh": {
+        "hanzi": "请把网址发给我。",
+        "pinyin": "Qǐng bǎ wǎngzhǐ fā gěi wǒ.",
+        "arti": "Tolong kirimkan alamat situsnya kepada saya."
+      }
+    },
+    {
+      "hanzi": "视频",
+      "pinyin": "shìpín",
+      "arti": "video",
+      "contoh": {
+        "hanzi": "我在看学汉语的视频。",
+        "pinyin": "Wǒ zài kàn xué Hànyǔ de shìpín.",
+        "arti": "Saya sedang menonton video belajar Mandarin."
+      }
+    },
+    {
+      "hanzi": "图片",
+      "pinyin": "túpiàn",
+      "arti": "gambar",
+      "contoh": {
+        "hanzi": "这张图片很有意思。",
+        "pinyin": "Zhè zhāng túpiàn hěn yǒu yìsi.",
+        "arti": "Gambar ini menarik."
+      },
+      "audio": "kata/56fe-7247"
+    },
+    {
+      "hanzi": "图",
+      "pinyin": "tú",
+      "arti": "diagram; bagan",
+      "contoh": {
+        "hanzi": "请看下面的图。",
+        "pinyin": "Qǐng kàn xiàmiàn de tú.",
+        "arti": "Lihatlah bagan di bawah ini."
+      },
+      "audio": "suku/tu2"
+    },
+    {
+      "hanzi": "短信",
+      "pinyin": "duǎnxìn",
+      "arti": "SMS; pesan singkat",
+      "contoh": {
+        "hanzi": "我给你发了一条短信。",
+        "pinyin": "Wǒ gěi nǐ fā le yì tiáo duǎnxìn.",
+        "arti": "Saya mengirimimu sebuah pesan singkat."
+      }
+    },
+    {
+      "hanzi": "信息",
+      "pinyin": "xìnxī",
+      "arti": "informasi",
+      "contoh": {
+        "hanzi": "网上的信息不一定正确。",
+        "pinyin": "Wǎngshàng de xìnxī bù yídìng zhèngquè.",
+        "arti": "Informasi di internet belum tentu benar."
+      },
+      "audio": "kata/4fe1-606f"
+    },
+    {
+      "hanzi": "消息",
+      "pinyin": "xiāoxi",
+      "arti": "kabar",
+      "contoh": {
+        "hanzi": "我有一个好消息。",
+        "pinyin": "Wǒ yǒu yí gè hǎo xiāoxi.",
+        "arti": "Saya punya kabar baik."
+      },
+      "audio": "kata/6d88-606f"
+    },
+    {
+      "hanzi": "信号",
+      "pinyin": "xìnhào",
+      "arti": "sinyal",
+      "contoh": {
+        "hanzi": "山里没有手机信号。",
+        "pinyin": "Shān li méiyǒu shǒujī xìnhào.",
+        "arti": "Di pegunungan tidak ada sinyal ponsel."
+      },
+      "audio": "kata/4fe1-53f7"
+    },
+    {
+      "hanzi": "扫码",
+      "pinyin": "sǎomǎ",
+      "arti": "memindai kode QR",
+      "contoh": {
+        "hanzi": "请扫码付钱。",
+        "pinyin": "Qǐng sǎomǎ fù qián.",
+        "arti": "Silakan pindai kode QR untuk membayar."
+      }
+    },
+    {
+      "hanzi": "线上",
+      "pinyin": "xiànshàng",
+      "arti": "daring",
+      "contoh": {
+        "hanzi": "我们在线上开会。",
+        "pinyin": "Wǒmen zài xiànshàng kāihuì.",
+        "arti": "Kami rapat secara daring."
+      }
+    },
+    {
+      "hanzi": "线下",
+      "pinyin": "xiànxià",
+      "arti": "luring; tatap muka",
+      "contoh": {
+        "hanzi": "线下的课更贵。",
+        "pinyin": "Xiànxià de kè gèng guì.",
+        "arti": "Kelas tatap muka lebih mahal."
+      }
+    },
+    {
+      "hanzi": "转发",
+      "pinyin": "zhuǎnfā",
+      "arti": "meneruskan (pesan)",
+      "contoh": {
+        "hanzi": "请转发给大家。",
+        "pinyin": "Qǐng zhuǎnfā gěi dàjiā.",
+        "arti": "Tolong teruskan kepada semua orang."
+      }
+    },
+    {
+      "hanzi": "发送",
+      "pinyin": "fāsòng",
+      "arti": "mengirimkan (pesan, data)",
+      "contoh": {
+        "hanzi": "邮件发送成功。",
+        "pinyin": "Yóujiàn fāsòng chénggōng.",
+        "arti": "Surel berhasil dikirim."
+      }
+    },
+    {
+      "hanzi": "发出",
+      "pinyin": "fāchū",
+      "arti": "mengeluarkan (suara, surat)",
+      "contoh": {
+        "hanzi": "手机发出了声音。",
+        "pinyin": "Shǒujī fāchū le shēngyīn.",
+        "arti": "Ponselnya mengeluarkan suara."
+      },
+      "audio": "kata/53d1-51fa"
+    },
+    {
+      "hanzi": "查看",
+      "pinyin": "chákàn",
+      "arti": "melihat; memeriksa",
+      "contoh": {
+        "hanzi": "请查看您的邮箱。",
+        "pinyin": "Qǐng chákàn nín de yóuxiāng.",
+        "arti": "Silakan periksa surel Anda."
+      }
+    },
+    {
+      "hanzi": "查找",
+      "pinyin": "cházhǎo",
+      "arti": "mencari (data)",
+      "contoh": {
+        "hanzi": "我在查找一个地址。",
+        "pinyin": "Wǒ zài cházhǎo yí gè dìzhǐ.",
+        "arti": "Saya sedang mencari sebuah alamat."
+      }
+    },
+    {
+      "hanzi": "回复",
+      "pinyin": "huífù",
+      "arti": "membalas",
+      "contoh": {
+        "hanzi": "他还没回复我。",
+        "pinyin": "Tā hái méi huífù wǒ.",
+        "arti": "Dia belum membalas saya."
+      }
+    },
+    {
+      "hanzi": "回信",
+      "pinyin": "huíxìn",
+      "arti": "membalas surat; surat balasan",
+      "contoh": {
+        "hanzi": "我收到了她的回信。",
+        "pinyin": "Wǒ shōudào le tā de huíxìn.",
+        "arti": "Saya menerima surat balasannya."
+      },
+      "audio": "kata/56de-4fe1"
+    },
+    {
+      "hanzi": "寄",
+      "pinyin": "jì",
+      "arti": "mengirim lewat pos",
+      "contoh": {
+        "hanzi": "我想寄一个礼物给妈妈。",
+        "pinyin": "Wǒ xiǎng jì yí gè lǐwù gěi māma.",
+        "arti": "Saya ingin mengirim hadiah untuk Ibu."
+      },
+      "audio": "suku/ji4"
+    },
+    {
+      "hanzi": "快递",
+      "pinyin": "kuàidì",
+      "arti": "paket kilat; kurir",
+      "contoh": {
+        "hanzi": "你的快递到了。",
+        "pinyin": "Nǐ de kuàidì dào le.",
+        "arti": "Paketmu sudah sampai."
+      }
+    }
+  ]
+}

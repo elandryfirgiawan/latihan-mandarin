@@ -1,0 +1,254 @@
+{
+  "id": "panggung",
+  "judul": "Seni dan pertunjukan",
+  "ringkasan": "Opera Beijing, teater, piano, penyanyi, dan siaran.",
+  "tataBahasa": [
+    {
+      "judul": "Dua sifat sekaligus dengan 又…又…",
+      "pola": "又 + sifat 1 + 又 + sifat 2",
+      "isi": "又…又… menyatakan dua sifat sekaligus. Keduanya harus sama-sama baik atau sama-sama buruk.",
+      "contoh": [
+        {
+          "hanzi": "她的歌声又高又美。",
+          "pinyin": "Tā de gēshēng yòu gāo yòu měi.",
+          "arti": "Suara nyanyiannya tinggi dan indah."
+        },
+        {
+          "hanzi": "演出又长又无聊。",
+          "pinyin": "Yǎnchū yòu cháng yòu wúliáo.",
+          "arti": "Pementasannya panjang dan membosankan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "艺术",
+      "pinyin": "yìshù",
+      "arti": "seni",
+      "contoh": {
+        "hanzi": "她从小喜欢艺术。",
+        "pinyin": "Tā cóng xiǎo xǐhuan yìshù.",
+        "arti": "Dia menyukai seni sejak kecil."
+      },
+      "audio": "kata/827a-672f"
+    },
+    {
+      "hanzi": "京剧",
+      "pinyin": "jīngjù",
+      "arti": "opera Beijing",
+      "contoh": {
+        "hanzi": "你听过京剧吗？",
+        "pinyin": "Nǐ tīng guo jīngjù ma?",
+        "arti": "Pernah mendengar opera Beijing?"
+      },
+      "audio": "kata/4eac-5267"
+    },
+    {
+      "hanzi": "话剧",
+      "pinyin": "huàjù",
+      "arti": "drama panggung",
+      "contoh": {
+        "hanzi": "这部话剧很感人。",
+        "pinyin": "Zhè bù huàjù hěn gǎnrén.",
+        "arti": "Drama panggung ini mengharukan."
+      },
+      "audio": "kata/8bdd-5267"
+    },
+    {
+      "hanzi": "剧院",
+      "pinyin": "jùyuàn",
+      "arti": "gedung teater",
+      "contoh": {
+        "hanzi": "剧院在市中心。",
+        "pinyin": "Jùyuàn zài shì zhōngxīn.",
+        "arti": "Gedung teater ada di pusat kota."
+      },
+      "audio": "kata/5267-9662"
+    },
+    {
+      "hanzi": "电视剧",
+      "pinyin": "diànshìjù",
+      "arti": "serial televisi",
+      "contoh": {
+        "hanzi": "妈妈在看电视剧。",
+        "pinyin": "Māma zài kàn diànshìjù.",
+        "arti": "Ibu sedang menonton serial televisi."
+      }
+    },
+    {
+      "hanzi": "演",
+      "pinyin": "yǎn",
+      "arti": "memerankan",
+      "contoh": {
+        "hanzi": "他在电影里演警察。",
+        "pinyin": "Tā zài diànyǐng li yǎn jǐngchá.",
+        "arti": "Dia memerankan polisi di film."
+      },
+      "audio": "suku/yan3"
+    },
+    {
+      "hanzi": "演出",
+      "pinyin": "yǎnchū",
+      "arti": "pementasan",
+      "contoh": {
+        "hanzi": "演出晚上七点开始。",
+        "pinyin": "Yǎnchū wǎnshang qī diǎn kāishǐ.",
+        "arti": "Pementasan mulai pukul tujuh malam."
+      },
+      "audio": "kata/6f14-51fa"
+    },
+    {
+      "hanzi": "演唱",
+      "pinyin": "yǎnchàng",
+      "arti": "menyanyikan (di panggung)",
+      "contoh": {
+        "hanzi": "她演唱了三首歌。",
+        "pinyin": "Tā yǎnchàng le sān shǒu gē.",
+        "arti": "Dia menyanyikan tiga lagu."
+      },
+      "audio": "kata/6f14-5531"
+    },
+    {
+      "hanzi": "歌手",
+      "pinyin": "gēshǒu",
+      "arti": "penyanyi",
+      "contoh": {
+        "hanzi": "这位歌手很受欢迎。",
+        "pinyin": "Zhè wèi gēshǒu hěn shòu huānyíng.",
+        "arti": "Penyanyi ini sangat digemari."
+      },
+      "audio": "kata/6b4c-624b"
+    },
+    {
+      "hanzi": "歌声",
+      "pinyin": "gēshēng",
+      "arti": "suara nyanyian",
+      "contoh": {
+        "hanzi": "她的歌声很美。",
+        "pinyin": "Tā de gēshēng hěn měi.",
+        "arti": "Suara nyanyiannya indah."
+      }
+    },
+    {
+      "hanzi": "钢琴",
+      "pinyin": "gāngqín",
+      "arti": "piano",
+      "contoh": {
+        "hanzi": "我女儿在学钢琴。",
+        "pinyin": "Wǒ nǚ'ér zài xué gāngqín.",
+        "arti": "Putri saya sedang belajar piano."
+      },
+      "audio": "kata/94a2-7434"
+    },
+    {
+      "hanzi": "弹",
+      "pinyin": "tán",
+      "arti": "memainkan (piano, gitar)",
+      "contoh": {
+        "hanzi": "他弹钢琴弹得很好。",
+        "pinyin": "Tā tán gāngqín tán de hěn hǎo.",
+        "arti": "Dia bermain piano dengan baik."
+      },
+      "audio": "suku/tan2"
+    },
+    {
+      "hanzi": "琴",
+      "pinyin": "qín",
+      "arti": "alat musik seperti piano atau biola",
+      "contoh": {
+        "hanzi": "这个琴的声音真好听。",
+        "pinyin": "Zhège qín de shēngyīn zhēn hǎotīng.",
+        "arti": "Suara alat musik ini merdu."
+      },
+      "audio": "suku/qin2"
+    },
+    {
+      "hanzi": "拍",
+      "pinyin": "pāi",
+      "arti": "memotret; merekam; menepuk",
+      "contoh": {
+        "hanzi": "这部电影是在上海拍的。",
+        "pinyin": "Zhè bù diànyǐng shì zài Shànghǎi pāi de.",
+        "arti": "Film ini direkam di Shanghai."
+      },
+      "audio": "suku/pai1"
+    },
+    {
+      "hanzi": "观众",
+      "pinyin": "guānzhòng",
+      "arti": "penonton",
+      "contoh": {
+        "hanzi": "观众都站起来了。",
+        "pinyin": "Guānzhòng dōu zhàn qǐlái le.",
+        "arti": "Semua penonton berdiri."
+      },
+      "audio": "kata/89c2-4f17"
+    },
+    {
+      "hanzi": "观看",
+      "pinyin": "guānkàn",
+      "arti": "menonton (resmi)",
+      "contoh": {
+        "hanzi": "很多人观看了比赛。",
+        "pinyin": "Hěn duō rén guānkàn le bǐsài.",
+        "arti": "Banyak orang menonton pertandingan itu."
+      },
+      "audio": "kata/89c2-770b"
+    },
+    {
+      "hanzi": "精彩",
+      "pinyin": "jīngcǎi",
+      "arti": "memukau",
+      "contoh": {
+        "hanzi": "昨天的演出很精彩。",
+        "pinyin": "Zuótiān de yǎnchū hěn jīngcǎi.",
+        "arti": "Pementasan kemarin memukau."
+      },
+      "audio": "kata/7cbe-5f69"
+    },
+    {
+      "hanzi": "播放",
+      "pinyin": "bōfàng",
+      "arti": "memutar (musik, video)",
+      "contoh": {
+        "hanzi": "电视上正在播放新闻。",
+        "pinyin": "Diànshì shang zhèngzài bōfàng xīnwén.",
+        "arti": "Televisi sedang menayangkan berita."
+      },
+      "audio": "kata/64ad-653e"
+    },
+    {
+      "hanzi": "广播",
+      "pinyin": "guǎngbō",
+      "arti": "siaran radio; pengumuman",
+      "contoh": {
+        "hanzi": "爷爷每天听广播。",
+        "pinyin": "Yéye měi tiān tīng guǎngbō.",
+        "arti": "Kakek mendengarkan radio setiap hari."
+      },
+      "audio": "kata/5e7f-64ad"
+    },
+    {
+      "hanzi": "收听",
+      "pinyin": "shōutīng",
+      "arti": "menyimak siaran",
+      "contoh": {
+        "hanzi": "欢迎收听我们的节目。",
+        "pinyin": "Huānyíng shōutīng wǒmen de jiémù.",
+        "arti": "Selamat mendengarkan acara kami."
+      }
+    },
+    {
+      "hanzi": "听众",
+      "pinyin": "tīngzhòng",
+      "arti": "pendengar",
+      "contoh": {
+        "hanzi": "听众朋友们，早上好！",
+        "pinyin": "Tīngzhòng péngyoumen, zǎoshang hǎo!",
+        "arti": "Para pendengar sekalian, selamat pagi!"
+      },
+      "audio": "kata/542c-4f17"
+    }
+  ]
+}

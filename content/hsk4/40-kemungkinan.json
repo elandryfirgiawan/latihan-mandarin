@@ -1,0 +1,254 @@
+{
+  "id": "kemungkinan",
+  "judul": "Kemungkinan dan kepastian",
+  "ringkasan": "Mungkin, terpaksa, masa iya, dan sebenarnya.",
+  "tataBahasa": [
+    {
+      "judul": "Pertanyaan retoris dengan 难道",
+      "pola": "难道 + pernyataan + 吗",
+      "isi": "难道 tidak meminta jawaban. Penanya sudah yakin dan menunjukkan keheranan.",
+      "contoh": [
+        {
+          "hanzi": "难道你忘了吗？",
+          "pinyin": "Nándào nǐ wàng le ma?",
+          "arti": "Masa kamu lupa?"
+        },
+        {
+          "hanzi": "难道他没来？",
+          "pinyin": "Nándào tā méi lái?",
+          "arti": "Masa dia tidak datang?"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "也许",
+      "pinyin": "yěxǔ",
+      "arti": "barangkali",
+      "contoh": {
+        "hanzi": "也许他忘了。",
+        "pinyin": "Yěxǔ tā wàng le.",
+        "arti": "Barangkali dia lupa."
+      },
+      "audio": "kata/4e5f-8bb8"
+    },
+    {
+      "hanzi": "恐怕",
+      "pinyin": "kǒngpà",
+      "arti": "dikhawatirkan; rasanya",
+      "contoh": {
+        "hanzi": "恐怕要下雨了。",
+        "pinyin": "Kǒngpà yào xià yǔ le.",
+        "arti": "Sepertinya akan hujan."
+      },
+      "audio": "kata/6050-6015"
+    },
+    {
+      "hanzi": "肯定",
+      "pinyin": "kěndìng",
+      "arti": "pasti; memastikan",
+      "contoh": {
+        "hanzi": "他肯定在家。",
+        "pinyin": "Tā kěndìng zài jiā.",
+        "arti": "Dia pasti di rumah."
+      },
+      "audio": "kata/80af-5b9a"
+    },
+    {
+      "hanzi": "是否",
+      "pinyin": "shìfǒu",
+      "arti": "apakah … atau tidak",
+      "contoh": {
+        "hanzi": "我不知道他是否同意。",
+        "pinyin": "Wǒ bù zhīdào tā shìfǒu tóngyì.",
+        "arti": "Saya tidak tahu apakah dia setuju."
+      },
+      "audio": "kata/662f-5426"
+    },
+    {
+      "hanzi": "能否",
+      "pinyin": "néng fǒu",
+      "arti": "bisakah (resmi)",
+      "contoh": {
+        "hanzi": "您能否帮我一下？",
+        "pinyin": "Nín néng fǒu bāng wǒ yíxià?",
+        "arti": "Bisakah Anda membantu saya?"
+      }
+    },
+    {
+      "hanzi": "能够",
+      "pinyin": "nénggòu",
+      "arti": "mampu",
+      "contoh": {
+        "hanzi": "我希望能够见到你。",
+        "pinyin": "Wǒ xīwàng nénggòu jiàn dào nǐ.",
+        "arti": "Saya berharap bisa bertemu denganmu."
+      },
+      "audio": "kata/80fd-591f"
+    },
+    {
+      "hanzi": "难道",
+      "pinyin": "nándào",
+      "arti": "masa; apakah mungkin",
+      "contoh": {
+        "hanzi": "难道你不知道吗？",
+        "pinyin": "Nándào nǐ bù zhīdào ma?",
+        "arti": "Masa kamu tidak tahu?"
+      },
+      "audio": "kata/96be-9053"
+    },
+    {
+      "hanzi": "到底",
+      "pinyin": "dàodǐ",
+      "arti": "sebenarnya (menuntut jawaban)",
+      "contoh": {
+        "hanzi": "你到底去不去？",
+        "pinyin": "Nǐ dàodǐ qù bu qù?",
+        "arti": "Sebenarnya kamu pergi atau tidak?"
+      },
+      "audio": "kata/5230-5e95"
+    },
+    {
+      "hanzi": "究竟",
+      "pinyin": "jiūjìng",
+      "arti": "gerangan; sesungguhnya",
+      "contoh": {
+        "hanzi": "究竟发生了什么事？",
+        "pinyin": "Jiūjìng fāshēng le shénme shì?",
+        "arti": "Sesungguhnya apa yang terjadi?"
+      },
+      "audio": "kata/7a76-7adf"
+    },
+    {
+      "hanzi": "竟然",
+      "pinyin": "jìngrán",
+      "arti": "tak disangka",
+      "contoh": {
+        "hanzi": "他竟然忘了我的生日。",
+        "pinyin": "Tā jìngrán wàng le wǒ de shēngrì.",
+        "arti": "Tak disangka dia lupa ulang tahun saya."
+      },
+      "audio": "kata/7adf-7136"
+    },
+    {
+      "hanzi": "实际",
+      "pinyin": "shíjì",
+      "arti": "nyata; praktis",
+      "contoh": {
+        "hanzi": "这个办法不太实际。",
+        "pinyin": "Zhège bànfǎ bú tài shíjì.",
+        "arti": "Cara ini kurang praktis."
+      },
+      "audio": "kata/5b9e-9645"
+    },
+    {
+      "hanzi": "实际上",
+      "pinyin": "shíjìshàng",
+      "arti": "pada kenyataannya",
+      "contoh": {
+        "hanzi": "他看起来年轻，实际上五十岁了。",
+        "pinyin": "Tā kàn qǐlái niánqīng, shíjìshàng wǔshí suì le.",
+        "arti": "Dia tampak muda, padahal sudah lima puluh tahun."
+      }
+    },
+    {
+      "hanzi": "真正",
+      "pinyin": "zhēnzhèng",
+      "arti": "sejati",
+      "contoh": {
+        "hanzi": "他是我真正的朋友。",
+        "pinyin": "Tā shì wǒ zhēnzhèng de péngyou.",
+        "arti": "Dia teman sejati saya."
+      },
+      "audio": "kata/771f-6b63"
+    },
+    {
+      "hanzi": "不得不",
+      "pinyin": "bùdébù",
+      "arti": "mau tidak mau",
+      "contoh": {
+        "hanzi": "我不得不离开。",
+        "pinyin": "Wǒ bùdébù líkāi.",
+        "arti": "Saya mau tidak mau harus pergi."
+      },
+      "audio": "kata/4e0d-5f97-4e0d"
+    },
+    {
+      "hanzi": "不必",
+      "pinyin": "búbì",
+      "arti": "tidak perlu",
+      "contoh": {
+        "hanzi": "你不必担心。",
+        "pinyin": "Nǐ búbì dānxīn.",
+        "arti": "Kamu tidak perlu khawatir."
+      },
+      "audio": "kata/4e0d-5fc5"
+    },
+    {
+      "hanzi": "只好",
+      "pinyin": "zhǐhǎo",
+      "arti": "terpaksa",
+      "contoh": {
+        "hanzi": "没有车，我们只好走路。",
+        "pinyin": "Méiyǒu chē, wǒmen zhǐhǎo zǒulù.",
+        "arti": "Tidak ada kendaraan, kami terpaksa berjalan kaki."
+      },
+      "audio": "kata/53ea-597d"
+    },
+    {
+      "hanzi": "无法",
+      "pinyin": "wúfǎ",
+      "arti": "tidak dapat",
+      "contoh": {
+        "hanzi": "我无法回答这个问题。",
+        "pinyin": "Wǒ wúfǎ huídá zhège wèntí.",
+        "arti": "Saya tidak dapat menjawab pertanyaan ini."
+      },
+      "audio": "kata/65e0-6cd5"
+    },
+    {
+      "hanzi": "敢",
+      "pinyin": "gǎn",
+      "arti": "berani",
+      "contoh": {
+        "hanzi": "我不敢一个人去。",
+        "pinyin": "Wǒ bù gǎn yí gè rén qù.",
+        "arti": "Saya tidak berani pergi sendirian."
+      },
+      "audio": "suku/gan3"
+    },
+    {
+      "hanzi": "受不了",
+      "pinyin": "shòubuliǎo",
+      "arti": "tidak tahan",
+      "contoh": {
+        "hanzi": "这么热，我受不了了！",
+        "pinyin": "Zhème rè, wǒ shòubuliǎo le!",
+        "arti": "Panas begini, saya tidak tahan!"
+      }
+    },
+    {
+      "hanzi": "故意",
+      "pinyin": "gùyì",
+      "arti": "sengaja",
+      "contoh": {
+        "hanzi": "对不起，我不是故意的。",
+        "pinyin": "Duìbuqǐ, wǒ bú shì gùyì de.",
+        "arti": "Maaf, saya tidak sengaja."
+      },
+      "audio": "kata/6545-610f"
+    },
+    {
+      "hanzi": "无",
+      "pinyin": "wú",
+      "arti": "tidak ada; tanpa (tulisan)",
+      "contoh": {
+        "hanzi": "这是无人商店。",
+        "pinyin": "Zhè shì wú rén shāngdiàn.",
+        "arti": "Ini toko tanpa penjaga."
+      },
+      "audio": "suku/wu2"
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "id": "orang-tua",
+  "judul": "Orang tua dan anak",
+  "ringkasan": "Ayah, ibu, cucu, kerabat, dan masa kecil.",
+  "tataBahasa": [
+    {
+      "judul": "Tumbuh dan terlihat dengan 长得",
+      "pola": "长得 + gambaran",
+      "isi": "长得 (zhǎng de) dipakai untuk menggambarkan rupa seseorang.",
+      "contoh": [
+        {
+          "hanzi": "孙子长得像爷爷。",
+          "pinyin": "Sūnzi zhǎng de xiàng yéye.",
+          "arti": "Cucu itu mirip kakeknya."
+        },
+        {
+          "hanzi": "她长得很漂亮。",
+          "pinyin": "Tā zhǎng de hěn piàoliang.",
+          "arti": "Parasnya cantik."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "父母",
+      "pinyin": "fùmǔ",
+      "arti": "ayah dan ibu; orang tua",
+      "contoh": {
+        "hanzi": "我跟父母住在一起。",
+        "pinyin": "Wǒ gēn fùmǔ zhù zài yìqǐ.",
+        "arti": "Saya tinggal bersama orang tua."
+      }
+    },
+    {
+      "hanzi": "父亲",
+      "pinyin": "fùqīn",
+      "arti": "ayah (resmi)",
+      "contoh": {
+        "hanzi": "我父亲是医生。",
+        "pinyin": "Wǒ fùqīn shì yīshēng.",
+        "arti": "Ayah saya dokter."
+      },
+      "audio": "kata/7236-4eb2"
+    },
+    {
+      "hanzi": "母亲",
+      "pinyin": "mǔqīn",
+      "arti": "ibu (resmi)",
+      "contoh": {
+        "hanzi": "母亲给我写了一封信。",
+        "pinyin": "Mǔqīn gěi wǒ xiě le yì fēng xìn.",
+        "arti": "Ibu menulis sepucuk surat untuk saya."
+      },
+      "audio": "kata/6bcd-4eb2"
+    },
+    {
+      "hanzi": "父子",
+      "pinyin": "fùzǐ",
+      "arti": "ayah dan anak laki-laki",
+      "contoh": {
+        "hanzi": "他们父子长得很像。",
+        "pinyin": "Tāmen fùzǐ zhǎng de hěn xiàng.",
+        "arti": "Ayah dan anak laki-laki itu mirip."
+      }
+    },
+    {
+      "hanzi": "父女",
+      "pinyin": "fùnǚ",
+      "arti": "ayah dan anak perempuan",
+      "contoh": {
+        "hanzi": "父女两个在公园散步。",
+        "pinyin": "Fùnǚ liǎng gè zài gōngyuán sànbù.",
+        "arti": "Ayah dan putrinya berjalan-jalan di taman."
+      }
+    },
+    {
+      "hanzi": "母子",
+      "pinyin": "mǔzǐ",
+      "arti": "ibu dan anak laki-laki",
+      "contoh": {
+        "hanzi": "母子都很健康。",
+        "pinyin": "Mǔzǐ dōu hěn jiànkāng.",
+        "arti": "Ibu dan putranya sama-sama sehat."
+      }
+    },
+    {
+      "hanzi": "母女",
+      "pinyin": "mǔnǚ",
+      "arti": "ibu dan anak perempuan",
+      "contoh": {
+        "hanzi": "她们母女像姐妹一样。",
+        "pinyin": "Tāmen mǔnǚ xiàng jiěmèi yíyàng.",
+        "arti": "Ibu dan putrinya itu seperti kakak beradik."
+      }
+    },
+    {
+      "hanzi": "孙子",
+      "pinyin": "sūnzi",
+      "arti": "cucu laki-laki",
+      "contoh": {
+        "hanzi": "奶奶在等孙子放学。",
+        "pinyin": "Nǎinai zài děng sūnzi fàngxué.",
+        "arti": "Nenek sedang menunggu cucunya pulang sekolah."
+      },
+      "audio": "kata/5b59-5b50"
+    },
+    {
+      "hanzi": "孙女",
+      "pinyin": "sūnnǚ",
+      "arti": "cucu perempuan",
+      "contoh": {
+        "hanzi": "孙女给爷爷唱歌。",
+        "pinyin": "Sūnnǚ gěi yéye chànggē.",
+        "arti": "Cucu perempuan menyanyi untuk Kakek."
+      },
+      "audio": "kata/5b59-5973"
+    },
+    {
+      "hanzi": "兄弟",
+      "pinyin": "xiōngdì",
+      "arti": "saudara laki-laki",
+      "contoh": {
+        "hanzi": "他们兄弟关系很好。",
+        "pinyin": "Tāmen xiōngdì guānxì hěn hǎo.",
+        "arti": "Hubungan kakak beradik itu baik."
+      },
+      "audio": "kata/5144-5f1f"
+    },
+    {
+      "hanzi": "亲戚",
+      "pinyin": "qīnqi",
+      "arti": "sanak saudara",
+      "contoh": {
+        "hanzi": "过年的时候亲戚都来了。",
+        "pinyin": "Guònián de shíhou qīnqi dōu lái le.",
+        "arti": "Saat tahun baru semua sanak saudara datang."
+      },
+      "audio": "kata/4eb2-621a"
+    },
+    {
+      "hanzi": "家庭",
+      "pinyin": "jiātíng",
+      "arti": "keluarga (rumah tangga)",
+      "contoh": {
+        "hanzi": "他有一个幸福的家庭。",
+        "pinyin": "Tā yǒu yí gè xìngfú de jiātíng.",
+        "arti": "Dia punya keluarga bahagia."
+      },
+      "audio": "kata/5bb6-5ead"
+    },
+    {
+      "hanzi": "家长",
+      "pinyin": "jiāzhǎng",
+      "arti": "orang tua murid",
+      "contoh": {
+        "hanzi": "明天学校要开家长会。",
+        "pinyin": "Míngtiān xuéxiào yào kāi jiāzhǎng huì.",
+        "arti": "Besok sekolah mengadakan pertemuan orang tua murid."
+      },
+      "audio": "kata/5bb6-957f"
+    },
+    {
+      "hanzi": "俩",
+      "pinyin": "liǎ",
+      "arti": "dua orang; berdua",
+      "contoh": {
+        "hanzi": "我们俩是好朋友。",
+        "pinyin": "Wǒmen liǎ shì hǎo péngyou.",
+        "arti": "Kami berdua teman baik."
+      },
+      "audio": "suku/lia3"
+    },
+    {
+      "hanzi": "陪",
+      "pinyin": "péi",
+      "arti": "menemani",
+      "contoh": {
+        "hanzi": "周末我陪妈妈逛街。",
+        "pinyin": "Zhōumò wǒ péi māma guàng jiē.",
+        "arti": "Akhir pekan saya menemani Ibu jalan-jalan."
+      },
+      "audio": "suku/pei2"
+    },
+    {
+      "hanzi": "抱",
+      "pinyin": "bào",
+      "arti": "menggendong; memeluk",
+      "contoh": {
+        "hanzi": "爸爸抱着孩子。",
+        "pinyin": "Bàba bào zhe háizi.",
+        "arti": "Ayah menggendong anaknya."
+      },
+      "audio": "suku/bao4"
+    },
+    {
+      "hanzi": "童年",
+      "pinyin": "tóngnián",
+      "arti": "masa kecil",
+      "contoh": {
+        "hanzi": "我的童年很快乐。",
+        "pinyin": "Wǒ de tóngnián hěn kuàilè.",
+        "arti": "Masa kecil saya bahagia."
+      },
+      "audio": "kata/7ae5-5e74"
+    },
+    {
+      "hanzi": "儿童",
+      "pinyin": "értóng",
+      "arti": "anak-anak (resmi)",
+      "contoh": {
+        "hanzi": "这本书适合儿童看。",
+        "pinyin": "Zhè běn shū shìhé értóng kàn.",
+        "arti": "Buku ini cocok untuk anak-anak."
+      },
+      "audio": "kata/513f-7ae5"
+    },
+    {
+      "hanzi": "少年",
+      "pinyin": "shàonián",
+      "arti": "remaja",
+      "contoh": {
+        "hanzi": "那个少年跑得真快。",
+        "pinyin": "Nàge shàonián pǎo de zhēn kuài.",
+        "arti": "Remaja itu larinya cepat sekali."
+      },
+      "audio": "kata/5c11-5e74"
+    },
+    {
+      "hanzi": "青年",
+      "pinyin": "qīngnián",
+      "arti": "pemuda",
+      "contoh": {
+        "hanzi": "他是一个有理想的青年。",
+        "pinyin": "Tā shì yí gè yǒu lǐxiǎng de qīngnián.",
+        "arti": "Dia pemuda yang punya cita-cita."
+      },
+      "audio": "kata/9752-5e74"
+    }
+  ]
+}

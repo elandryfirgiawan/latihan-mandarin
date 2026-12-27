@@ -1,0 +1,256 @@
+{
+  "id": "pikiran",
+  "judul": "Pikiran dan sikap",
+  "ringkasan": "Mempertimbangkan, menolak, menerima, dan menjamin.",
+  "tataBahasa": [
+    {
+      "judul": "Lebih baik begitu dengan 还是…吧",
+      "pola": "还是 + saran + 吧",
+      "isi": "Selain berarti “atau” dalam pertanyaan, 还是 bisa memberi saran setelah mempertimbangkan pilihan.",
+      "contoh": [
+        {
+          "hanzi": "我们还是坐地铁吧。",
+          "pinyin": "Wǒmen háishi zuò dìtiě ba.",
+          "arti": "Sebaiknya kita naik MRT saja."
+        },
+        {
+          "hanzi": "你还是接受他的建议吧。",
+          "pinyin": "Nǐ háishi jiēshòu tā de jiànyì ba.",
+          "arti": "Sebaiknya kamu terima sarannya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "看法",
+      "pinyin": "kànfǎ",
+      "arti": "pandangan",
+      "contoh": {
+        "hanzi": "你对这件事有什么看法？",
+        "pinyin": "Nǐ duì zhè jiàn shì yǒu shénme kànfǎ?",
+        "arti": "Apa pandanganmu tentang hal ini?"
+      },
+      "audio": "kata/770b-6cd5"
+    },
+    {
+      "hanzi": "想法",
+      "pinyin": "xiǎngfǎ",
+      "arti": "gagasan",
+      "contoh": {
+        "hanzi": "这个想法不错。",
+        "pinyin": "Zhège xiǎngfǎ búcuò.",
+        "arti": "Gagasan ini bagus."
+      },
+      "audio": "kata/60f3-6cd5"
+    },
+    {
+      "hanzi": "考虑",
+      "pinyin": "kǎolǜ",
+      "arti": "mempertimbangkan",
+      "contoh": {
+        "hanzi": "让我考虑一下。",
+        "pinyin": "Ràng wǒ kǎolǜ yíxià.",
+        "arti": "Biar saya pertimbangkan dulu."
+      },
+      "audio": "kata/8003-8651"
+    },
+    {
+      "hanzi": "判断",
+      "pinyin": "pànduàn",
+      "arti": "menilai; memutuskan",
+      "contoh": {
+        "hanzi": "你的判断是对的。",
+        "pinyin": "Nǐ de pànduàn shì duì de.",
+        "arti": "Penilaianmu benar."
+      },
+      "audio": "kata/5224-65ad"
+    },
+    {
+      "hanzi": "主意",
+      "pinyin": "zhǔyi",
+      "arti": "ide",
+      "contoh": {
+        "hanzi": "好主意！",
+        "pinyin": "Hǎo zhǔyi!",
+        "arti": "Ide bagus!"
+      },
+      "audio": "kata/4e3b-610f"
+    },
+    {
+      "hanzi": "理想",
+      "pinyin": "lǐxiǎng",
+      "arti": "cita-cita; ideal",
+      "contoh": {
+        "hanzi": "我的理想是当医生。",
+        "pinyin": "Wǒ de lǐxiǎng shì dāng yīshēng.",
+        "arti": "Cita-cita saya menjadi dokter."
+      },
+      "audio": "kata/7406-60f3"
+    },
+    {
+      "hanzi": "梦想",
+      "pinyin": "mèngxiǎng",
+      "arti": "impian",
+      "contoh": {
+        "hanzi": "他的梦想是去全世界旅行。",
+        "pinyin": "Tā de mèngxiǎng shì qù quán shìjiè lǚxíng.",
+        "arti": "Impiannya berkeliling dunia."
+      },
+      "audio": "kata/68a6-60f3"
+    },
+    {
+      "hanzi": "回忆",
+      "pinyin": "huíyì",
+      "arti": "kenangan; mengenang",
+      "contoh": {
+        "hanzi": "这是一段美好的回忆。",
+        "pinyin": "Zhè shì yí duàn měihǎo de huíyì.",
+        "arti": "Ini kenangan yang indah."
+      },
+      "audio": "kata/56de-5fc6"
+    },
+    {
+      "hanzi": "印象",
+      "pinyin": "yìnxiàng",
+      "arti": "kesan",
+      "contoh": {
+        "hanzi": "他给我的印象很好。",
+        "pinyin": "Tā gěi wǒ de yìnxiàng hěn hǎo.",
+        "arti": "Kesan saya terhadapnya baik."
+      },
+      "audio": "kata/5370-8c61"
+    },
+    {
+      "hanzi": "难忘",
+      "pinyin": "nánwàng",
+      "arti": "tak terlupakan",
+      "contoh": {
+        "hanzi": "这次旅行很难忘。",
+        "pinyin": "Zhè cì lǚxíng hěn nánwàng.",
+        "arti": "Perjalanan ini tak terlupakan."
+      }
+    },
+    {
+      "hanzi": "态度",
+      "pinyin": "tàidù",
+      "arti": "sikap",
+      "contoh": {
+        "hanzi": "他的工作态度很认真。",
+        "pinyin": "Tā de gōngzuò tàidù hěn rènzhēn.",
+        "arti": "Sikap kerjanya sungguh-sungguh."
+      },
+      "audio": "kata/6001-5ea6"
+    },
+    {
+      "hanzi": "积极",
+      "pinyin": "jījí",
+      "arti": "aktif; positif",
+      "contoh": {
+        "hanzi": "她上课很积极。",
+        "pinyin": "Tā shàngkè hěn jījí.",
+        "arti": "Dia aktif di kelas."
+      },
+      "audio": "kata/79ef-6781"
+    },
+    {
+      "hanzi": "反对",
+      "pinyin": "fǎnduì",
+      "arti": "menentang",
+      "contoh": {
+        "hanzi": "爸爸反对我出国。",
+        "pinyin": "Bàba fǎnduì wǒ chūguó.",
+        "arti": "Ayah menentang saya ke luar negeri."
+      },
+      "audio": "kata/53cd-5bf9"
+    },
+    {
+      "hanzi": "允许",
+      "pinyin": "yǔnxǔ",
+      "arti": "mengizinkan",
+      "contoh": {
+        "hanzi": "这里不允许拍照。",
+        "pinyin": "Zhèlǐ bù yǔnxǔ pāizhào.",
+        "arti": "Di sini tidak diizinkan memotret."
+      },
+      "audio": "kata/5141-8bb8"
+    },
+    {
+      "hanzi": "接受",
+      "pinyin": "jiēshòu",
+      "arti": "menerima (tawaran, saran)",
+      "contoh": {
+        "hanzi": "他接受了我的建议。",
+        "pinyin": "Tā jiēshòu le wǒ de jiànyì.",
+        "arti": "Dia menerima saran saya."
+      },
+      "audio": "kata/63a5-53d7"
+    },
+    {
+      "hanzi": "责任",
+      "pinyin": "zérèn",
+      "arti": "tanggung jawab",
+      "contoh": {
+        "hanzi": "这是我的责任。",
+        "pinyin": "Zhè shì wǒ de zérèn.",
+        "arti": "Ini tanggung jawab saya."
+      },
+      "audio": "kata/8d23-4efb"
+    },
+    {
+      "hanzi": "适应",
+      "pinyin": "shìyìng",
+      "arti": "beradaptasi",
+      "contoh": {
+        "hanzi": "我已经适应了这里的生活。",
+        "pinyin": "Wǒ yǐjīng shìyìng le zhèlǐ de shēnghuó.",
+        "arti": "Saya sudah beradaptasi dengan kehidupan di sini."
+      },
+      "audio": "kata/9002-5e94"
+    },
+    {
+      "hanzi": "熟悉",
+      "pinyin": "shúxi",
+      "arti": "akrab dengan; hafal",
+      "contoh": {
+        "hanzi": "我对这里很熟悉。",
+        "pinyin": "Wǒ duì zhèlǐ hěn shúxi.",
+        "arti": "Saya hafal daerah ini."
+      },
+      "audio": "kata/719f-6089"
+    },
+    {
+      "hanzi": "保证",
+      "pinyin": "bǎozhèng",
+      "arti": "menjamin",
+      "contoh": {
+        "hanzi": "我保证不迟到。",
+        "pinyin": "Wǒ bǎozhèng bù chídào.",
+        "arti": "Saya jamin tidak terlambat."
+      },
+      "audio": "kata/4fdd-8bc1"
+    },
+    {
+      "hanzi": "法律",
+      "pinyin": "fǎlǜ",
+      "arti": "hukum; undang-undang",
+      "contoh": {
+        "hanzi": "他在大学学法律。",
+        "pinyin": "Tā zài dàxué xué fǎlǜ.",
+        "arti": "Dia belajar hukum di universitas."
+      },
+      "audio": "kata/6cd5-5f8b"
+    },
+    {
+      "hanzi": "法",
+      "pinyin": "fǎ",
+      "arti": "cara; hukum (akhiran)",
+      "contoh": {
+        "hanzi": "这个字的写法很特别。",
+        "pinyin": "Zhège zì de xiěfǎ hěn tèbié.",
+        "arti": "Cara menulis huruf ini istimewa."
+      },
+      "audio": "suku/fa3"
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "id": "tindakan",
+  "judul": "Tindakan dan akibatnya",
+  "ringkasan": "Memakai, menyediakan, membatalkan, dan menunjukkan.",
+  "tataBahasa": [
+    {
+      "judul": "取得, 获得, dan 得到",
+      "pola": "取得 + hasil, 获得 + penghargaan, 得到 + apa saja",
+      "isi": "Ketiganya berarti mendapat. 取得 untuk hasil usaha, 获得 lebih resmi, dan 得到 paling umum.",
+      "contoh": [
+        {
+          "hanzi": "他取得了成功。",
+          "pinyin": "Tā qǔdé le chénggōng.",
+          "arti": "Dia meraih kesuksesan."
+        },
+        {
+          "hanzi": "我得到了他的帮助。",
+          "pinyin": "Wǒ dédào le tā de bāngzhù.",
+          "arti": "Saya mendapat bantuannya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "使用",
+      "pinyin": "shǐyòng",
+      "arti": "menggunakan",
+      "contoh": {
+        "hanzi": "请使用现金。",
+        "pinyin": "Qǐng shǐyòng xiànjīn.",
+        "arti": "Harap menggunakan uang tunai."
+      },
+      "audio": "kata/4f7f-7528"
+    },
+    {
+      "hanzi": "提供",
+      "pinyin": "tígōng",
+      "arti": "menyediakan",
+      "contoh": {
+        "hanzi": "宾馆提供早餐。",
+        "pinyin": "Bīnguǎn tígōng zǎocān.",
+        "arti": "Penginapan menyediakan sarapan."
+      },
+      "audio": "kata/63d0-4f9b"
+    },
+    {
+      "hanzi": "获取",
+      "pinyin": "huòqǔ",
+      "arti": "mendapatkan (informasi)",
+      "contoh": {
+        "hanzi": "我们从网上获取信息。",
+        "pinyin": "Wǒmen cóng wǎngshàng huòqǔ xìnxī.",
+        "arti": "Kita mendapatkan informasi dari internet."
+      },
+      "audio": "kata/83b7-53d6"
+    },
+    {
+      "hanzi": "取得",
+      "pinyin": "qǔdé",
+      "arti": "meraih (hasil)",
+      "contoh": {
+        "hanzi": "他取得了很好的成绩。",
+        "pinyin": "Tā qǔdé le hěn hǎo de chéngjì.",
+        "arti": "Dia meraih hasil yang bagus."
+      },
+      "audio": "kata/53d6-5f97"
+    },
+    {
+      "hanzi": "取消",
+      "pinyin": "qǔxiāo",
+      "arti": "membatalkan",
+      "contoh": {
+        "hanzi": "比赛取消了。",
+        "pinyin": "Bǐsài qǔxiāo le.",
+        "arti": "Pertandingannya dibatalkan."
+      },
+      "audio": "kata/53d6-6d88"
+    },
+    {
+      "hanzi": "失去",
+      "pinyin": "shīqù",
+      "arti": "kehilangan",
+      "contoh": {
+        "hanzi": "他失去了工作。",
+        "pinyin": "Tā shīqù le gōngzuò.",
+        "arti": "Dia kehilangan pekerjaan."
+      },
+      "audio": "kata/5931-53bb"
+    },
+    {
+      "hanzi": "缺",
+      "pinyin": "quē",
+      "arti": "kurang; absen",
+      "contoh": {
+        "hanzi": "我们还缺一个人。",
+        "pinyin": "Wǒmen hái quē yí gè rén.",
+        "arti": "Kita masih kurang satu orang."
+      },
+      "audio": "suku/que1"
+    },
+    {
+      "hanzi": "缺少",
+      "pinyin": "quēshǎo",
+      "arti": "kekurangan",
+      "contoh": {
+        "hanzi": "他缺少经验。",
+        "pinyin": "Tā quēshǎo jīngyàn.",
+        "arti": "Dia kekurangan pengalaman."
+      },
+      "audio": "kata/7f3a-5c11"
+    },
+    {
+      "hanzi": "引起",
+      "pinyin": "yǐnqǐ",
+      "arti": "memicu; menyebabkan",
+      "contoh": {
+        "hanzi": "这件事引起了大家的关注。",
+        "pinyin": "Zhè jiàn shì yǐnqǐ le dàjiā de guānzhù.",
+        "arti": "Hal ini memicu perhatian semua orang."
+      },
+      "audio": "kata/5f15-8d77"
+    },
+    {
+      "hanzi": "吸引",
+      "pinyin": "xīyǐn",
+      "arti": "menarik perhatian; memikat",
+      "contoh": {
+        "hanzi": "这里的美景吸引了很多游客。",
+        "pinyin": "Zhèlǐ de měijǐng xīyǐn le hěn duō yóukè.",
+        "arti": "Keindahan di sini memikat banyak wisatawan."
+      },
+      "audio": "kata/5438-5f15"
+    },
+    {
+      "hanzi": "表示",
+      "pinyin": "biǎoshì",
+      "arti": "menyatakan",
+      "contoh": {
+        "hanzi": "他向我们表示感谢。",
+        "pinyin": "Tā xiàng wǒmen biǎoshì gǎnxiè.",
+        "arti": "Dia menyatakan terima kasih kepada kami."
+      },
+      "audio": "kata/8868-793a"
+    },
+    {
+      "hanzi": "表现",
+      "pinyin": "biǎoxiàn",
+      "arti": "penampilan; kinerja",
+      "contoh": {
+        "hanzi": "他在学校表现很好。",
+        "pinyin": "Tā zài xuéxiào biǎoxiàn hěn hǎo.",
+        "arti": "Perilakunya di sekolah baik."
+      },
+      "audio": "kata/8868-73b0"
+    },
+    {
+      "hanzi": "指",
+      "pinyin": "zhǐ",
+      "arti": "menunjuk; merujuk pada",
+      "contoh": {
+        "hanzi": "他指着地图说话。",
+        "pinyin": "Tā zhǐ zhe dìtú shuōhuà.",
+        "arti": "Dia berbicara sambil menunjuk peta."
+      },
+      "audio": "suku/zhi3"
+    },
+    {
+      "hanzi": "指出",
+      "pinyin": "zhǐchū",
+      "arti": "menunjukkan (kesalahan)",
+      "contoh": {
+        "hanzi": "老师指出了我的错误。",
+        "pinyin": "Lǎoshī zhǐchū le wǒ de cuòwù.",
+        "arti": "Guru menunjukkan kesalahan saya."
+      },
+      "audio": "kata/6307-51fa"
+    },
+    {
+      "hanzi": "起到",
+      "pinyin": "qǐdào",
+      "arti": "berperan; memberi (efek)",
+      "contoh": {
+        "hanzi": "这个办法起到了作用。",
+        "pinyin": "Zhège bànfǎ qǐdào le zuòyòng.",
+        "arti": "Cara ini berhasil memberi efek."
+      }
+    },
+    {
+      "hanzi": "面对",
+      "pinyin": "miànduì",
+      "arti": "menghadapi",
+      "contoh": {
+        "hanzi": "我们要勇敢面对困难。",
+        "pinyin": "Wǒmen yào yǒnggǎn miànduì kùnnan.",
+        "arti": "Kita harus berani menghadapi kesulitan."
+      },
+      "audio": "kata/9762-5bf9"
+    },
+    {
+      "hanzi": "分为",
+      "pinyin": "fēnwéi",
+      "arti": "dibagi menjadi",
+      "contoh": {
+        "hanzi": "考试分为三个部分。",
+        "pinyin": "Kǎoshì fēnwéi sān gè bùfen.",
+        "arti": "Ujian dibagi menjadi tiga bagian."
+      }
+    },
+    {
+      "hanzi": "定",
+      "pinyin": "dìng",
+      "arti": "menetapkan",
+      "contoh": {
+        "hanzi": "时间定在周五。",
+        "pinyin": "Shíjiān dìng zài zhōu wǔ.",
+        "arti": "Waktunya ditetapkan hari Jumat."
+      },
+      "audio": "suku/ding4"
+    },
+    {
+      "hanzi": "当",
+      "pinyin": "dāng",
+      "arti": "menjadi (profesi); ketika",
+      "contoh": {
+        "hanzi": "我长大了想当老师。",
+        "pinyin": "Wǒ zhǎngdà le xiǎng dāng lǎoshī.",
+        "arti": "Kalau besar saya ingin jadi guru."
+      },
+      "audio": "suku/dang1"
+    },
+    {
+      "hanzi": "出现",
+      "pinyin": "chūxiàn",
+      "arti": "timbul; tampak",
+      "contoh": {
+        "hanzi": "天上出现了一片云。",
+        "pinyin": "Tiān shang chūxiàn le yí piàn yún.",
+        "arti": "Di langit muncul segumpal awan."
+      },
+      "audio": "kata/51fa-73b0"
+    },
+    {
+      "hanzi": "经历",
+      "pinyin": "jīnglì",
+      "arti": "mengalami; pengalaman hidup",
+      "contoh": {
+        "hanzi": "他经历过很多困难。",
+        "pinyin": "Tā jīnglì guo hěn duō kùnnan.",
+        "arti": "Dia telah mengalami banyak kesulitan."
+      },
+      "audio": "kata/7ecf-5386"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "id": "proyek",
+  "judul": "Mengerjakan rencana",
+  "ringkasan": "Tugas, tekanan, berhasil, gagal, dan menunda.",
+  "tataBahasa": [
+    {
+      "judul": "Dua bunyi untuk 为",
+      "pola": "为 wéi / 为 wèi",
+      "isi": "Dibaca wèi, 为 berarti untuk atau demi. Dibaca wéi, artinya menjadi atau adalah, biasanya setelah kata kerja lain dalam bahasa tulis.",
+      "contoh": [
+        {
+          "hanzi": "会议分为两个部分。",
+          "pinyin": "Huìyì fēnwéi liǎng gè bùfen.",
+          "arti": "Rapat dibagi menjadi dua bagian."
+        },
+        {
+          "hanzi": "我们为成功干杯！",
+          "pinyin": "Wǒmen wèi chénggōng gānbēi!",
+          "arti": "Kita bersulang demi kesuksesan!"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "办公",
+      "pinyin": "bàngōng",
+      "arti": "bekerja di kantor",
+      "contoh": {
+        "hanzi": "他们在五楼办公。",
+        "pinyin": "Tāmen zài wǔ lóu bàngōng.",
+        "arti": "Mereka berkantor di lantai lima."
+      },
+      "audio": "kata/529e-516c"
+    },
+    {
+      "hanzi": "办理",
+      "pinyin": "bànlǐ",
+      "arti": "mengurus (resmi)",
+      "contoh": {
+        "hanzi": "请在这里办理入住。",
+        "pinyin": "Qǐng zài zhèlǐ bànlǐ rùzhù.",
+        "arti": "Silakan urus check-in di sini."
+      },
+      "audio": "kata/529e-7406"
+    },
+    {
+      "hanzi": "办事",
+      "pinyin": "bànshì",
+      "arti": "menyelesaikan urusan",
+      "contoh": {
+        "hanzi": "他出去办事了。",
+        "pinyin": "Tā chūqù bànshì le.",
+        "arti": "Dia keluar mengurus sesuatu."
+      },
+      "audio": "kata/529e-4e8b"
+    },
+    {
+      "hanzi": "任务",
+      "pinyin": "rènwu",
+      "arti": "tugas; misi",
+      "contoh": {
+        "hanzi": "今天的任务完成了。",
+        "pinyin": "Jīntiān de rènwu wánchéng le.",
+        "arti": "Tugas hari ini sudah selesai."
+      },
+      "audio": "kata/4efb-52a1"
+    },
+    {
+      "hanzi": "计划",
+      "pinyin": "jìhuà",
+      "arti": "rencana; merencanakan",
+      "contoh": {
+        "hanzi": "你有什么计划？",
+        "pinyin": "Nǐ yǒu shénme jìhuà?",
+        "arti": "Kamu punya rencana apa?"
+      },
+      "audio": "kata/8ba1-5212"
+    },
+    {
+      "hanzi": "安排",
+      "pinyin": "ānpái",
+      "arti": "mengatur",
+      "contoh": {
+        "hanzi": "经理给我安排了新工作。",
+        "pinyin": "Jīnglǐ gěi wǒ ānpái le xīn gōngzuò.",
+        "arti": "Manajer mengatur pekerjaan baru untuk saya."
+      },
+      "audio": "kata/5b89-6392"
+    },
+    {
+      "hanzi": "经验",
+      "pinyin": "jīngyàn",
+      "arti": "pengalaman kerja",
+      "contoh": {
+        "hanzi": "他很有经验。",
+        "pinyin": "Tā hěn yǒu jīngyàn.",
+        "arti": "Dia berpengalaman."
+      },
+      "audio": "kata/7ecf-9a8c"
+    },
+    {
+      "hanzi": "能力",
+      "pinyin": "nénglì",
+      "arti": "kemampuan",
+      "contoh": {
+        "hanzi": "她的工作能力很强。",
+        "pinyin": "Tā de gōngzuò nénglì hěn qiáng.",
+        "arti": "Kemampuan kerjanya kuat."
+      },
+      "audio": "kata/80fd-529b"
+    },
+    {
+      "hanzi": "竞争",
+      "pinyin": "jìngzhēng",
+      "arti": "persaingan; bersaing",
+      "contoh": {
+        "hanzi": "公司之间竞争很大。",
+        "pinyin": "Gōngsī zhījiān jìngzhēng hěn dà.",
+        "arti": "Persaingan antarperusahaan ketat."
+      },
+      "audio": "kata/7ade-4e89"
+    },
+    {
+      "hanzi": "压力",
+      "pinyin": "yālì",
+      "arti": "tekanan; stres",
+      "contoh": {
+        "hanzi": "最近工作压力很大。",
+        "pinyin": "Zuìjìn gōngzuò yālì hěn dà.",
+        "arti": "Belakangan tekanan kerja besar."
+      },
+      "audio": "kata/538b-529b"
+    },
+    {
+      "hanzi": "压",
+      "pinyin": "yā",
+      "arti": "menekan; menindih",
+      "contoh": {
+        "hanzi": "别把蛋糕压坏了。",
+        "pinyin": "Bié bǎ dàngāo yā huài le.",
+        "arti": "Jangan sampai kuenya tertindih dan rusak."
+      },
+      "audio": "suku/ya1"
+    },
+    {
+      "hanzi": "成功",
+      "pinyin": "chénggōng",
+      "arti": "berhasil; sukses",
+      "contoh": {
+        "hanzi": "我相信你会成功。",
+        "pinyin": "Wǒ xiāngxìn nǐ huì chénggōng.",
+        "arti": "Saya percaya kamu akan berhasil."
+      },
+      "audio": "kata/6210-529f"
+    },
+    {
+      "hanzi": "失败",
+      "pinyin": "shībài",
+      "arti": "gagal",
+      "contoh": {
+        "hanzi": "不要害怕失败。",
+        "pinyin": "Búyào hàipà shībài.",
+        "arti": "Jangan takut gagal."
+      },
+      "audio": "kata/5931-8d25"
+    },
+    {
+      "hanzi": "进行",
+      "pinyin": "jìnxíng",
+      "arti": "melaksanakan; berlangsung",
+      "contoh": {
+        "hanzi": "比赛正在进行。",
+        "pinyin": "Bǐsài zhèngzài jìnxíng.",
+        "arti": "Pertandingan sedang berlangsung."
+      },
+      "audio": "kata/8fdb-884c"
+    },
+    {
+      "hanzi": "推迟",
+      "pinyin": "tuīchí",
+      "arti": "menunda",
+      "contoh": {
+        "hanzi": "会议推迟到明天。",
+        "pinyin": "Huìyì tuīchí dào míngtiān.",
+        "arti": "Rapat ditunda sampai besok."
+      },
+      "audio": "kata/63a8-8fdf"
+    },
+    {
+      "hanzi": "提前",
+      "pinyin": "tíqián",
+      "arti": "memajukan; lebih awal",
+      "contoh": {
+        "hanzi": "请提前十分钟到。",
+        "pinyin": "Qǐng tíqián shí fēnzhōng dào.",
+        "arti": "Mohon datang sepuluh menit lebih awal."
+      },
+      "audio": "kata/63d0-524d"
+    },
+    {
+      "hanzi": "继续",
+      "pinyin": "jìxù",
+      "arti": "melanjutkan",
+      "contoh": {
+        "hanzi": "休息以后我们继续。",
+        "pinyin": "Xiūxi yǐhòu wǒmen jìxù.",
+        "arti": "Setelah istirahat kita lanjutkan."
+      },
+      "audio": "kata/7ee7-7eed"
+    },
+    {
+      "hanzi": "暂停",
+      "pinyin": "zàntíng",
+      "arti": "berhenti sementara",
+      "contoh": {
+        "hanzi": "比赛暂停了五分钟。",
+        "pinyin": "Bǐsài zàntíng le wǔ fēnzhōng.",
+        "arti": "Pertandingan berhenti sementara lima menit."
+      }
+    },
+    {
+      "hanzi": "停止",
+      "pinyin": "tíngzhǐ",
+      "arti": "menghentikan",
+      "contoh": {
+        "hanzi": "工厂停止了工作。",
+        "pinyin": "Gōngchǎng tíngzhǐ le gōngzuò.",
+        "arti": "Pabrik itu menghentikan pekerjaannya."
+      },
+      "audio": "kata/505c-6b62"
+    },
+    {
+      "hanzi": "放弃",
+      "pinyin": "fàngqì",
+      "arti": "menyerah; melepaskan",
+      "contoh": {
+        "hanzi": "千万别放弃！",
+        "pinyin": "Qiānwàn bié fàngqì!",
+        "arti": "Jangan sekali-kali menyerah!"
+      },
+      "audio": "kata/653e-5f03"
+    },
+    {
+      "hanzi": "管理",
+      "pinyin": "guǎnlǐ",
+      "arti": "mengelola; pengelolaan",
+      "contoh": {
+        "hanzi": "他很会管理公司。",
+        "pinyin": "Tā hěn huì guǎnlǐ gōngsī.",
+        "arti": "Dia pandai mengelola perusahaan."
+      }
+    },
+    {
+      "hanzi": "管",
+      "pinyin": "guǎn",
+      "arti": "mencampuri; mengurus",
+      "contoh": {
+        "hanzi": "这件事你别管。",
+        "pinyin": "Zhè jiàn shì nǐ bié guǎn.",
+        "arti": "Kamu jangan ikut campur urusan ini."
+      },
+      "audio": "suku/guan3"
+    }
+  ]
+}
