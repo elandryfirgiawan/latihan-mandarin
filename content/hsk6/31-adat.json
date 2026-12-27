@@ -1,0 +1,263 @@
+{
+  "id": "adat",
+  "judul": "Adat dan perayaan",
+  "ringkasan": "Lampion, bertamu, kebiasaan, dan upacara.",
+  "tataBahasa": [
+    {
+      "judul": "Setiap kali tiba saatnya dengan 每到",
+      "pola": "每到 + waktu，就…",
+      "isi": "每到 menyebut waktu yang berulang, diikuti kebiasaan yang selalu dilakukan.",
+      "contoh": [
+        {
+          "hanzi": "每到春节，我们就回家。",
+          "pinyin": "Měi dào Chūnjié, wǒmen jiù huí jiā.",
+          "arti": "Setiap Tahun Baru Imlek kami pulang."
+        },
+        {
+          "hanzi": "每到周末，这里就很热闹。",
+          "pinyin": "Měi dào zhōumò, zhèlǐ jiù hěn rènao.",
+          "arti": "Setiap akhir pekan di sini ramai."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "习俗",
+      "pinyin": "xísú",
+      "arti": "adat istiadat",
+      "contoh": {
+        "hanzi": "各地的习俗不一样。",
+        "pinyin": "Gè dì de xísú bù yíyàng.",
+        "arti": "Adat istiadat tiap daerah berbeda."
+      },
+      "audio": "kata/4e60-4fd7"
+    },
+    {
+      "hanzi": "民俗",
+      "pinyin": "mínsú",
+      "arti": "adat rakyat",
+      "contoh": {
+        "hanzi": "他研究中国民俗。",
+        "pinyin": "Tā yánjiū Zhōngguó mínsú.",
+        "arti": "Dia meneliti adat rakyat Tiongkok."
+      }
+    },
+    {
+      "hanzi": "民间",
+      "pinyin": "mínjiān",
+      "arti": "kalangan rakyat",
+      "contoh": {
+        "hanzi": "这是一个民间故事。",
+        "pinyin": "Zhè shì yí gè mínjiān gùshi.",
+        "arti": "Ini cerita rakyat."
+      },
+      "audio": "kata/6c11-95f4"
+    },
+    {
+      "hanzi": "拜年",
+      "pinyin": "bàinián",
+      "arti": "mengucapkan selamat tahun baru",
+      "contoh": {
+        "hanzi": "春节时大家互相拜年。",
+        "pinyin": "Chūnjié shí dàjiā hùxiāng bàinián.",
+        "arti": "Saat Imlek orang saling mengucapkan selamat tahun baru."
+      },
+      "audio": "kata/62dc-5e74"
+    },
+    {
+      "hanzi": "拜访",
+      "pinyin": "bàifǎng",
+      "arti": "berkunjung (hormat)",
+      "contoh": {
+        "hanzi": "我明天去拜访老师。",
+        "pinyin": "Wǒ míngtiān qù bàifǎng lǎoshī.",
+        "arti": "Besok saya mengunjungi guru."
+      },
+      "audio": "kata/62dc-8bbf"
+    },
+    {
+      "hanzi": "元宵",
+      "pinyin": "yuánxiāo",
+      "arti": "bola ketan; malam Cap Go Meh",
+      "contoh": {
+        "hanzi": "元宵是甜的。",
+        "pinyin": "Yuánxiāo shì tián de.",
+        "arti": "Bola ketan itu manis."
+      }
+    },
+    {
+      "hanzi": "灯笼",
+      "pinyin": "dēnglong",
+      "arti": "lampion",
+      "contoh": {
+        "hanzi": "门口挂着两个红灯笼。",
+        "pinyin": "Ménkǒu guà zhe liǎng gè hóng dēnglong.",
+        "arti": "Di pintu tergantung dua lampion merah."
+      },
+      "audio": "kata/706f-7b3c"
+    },
+    {
+      "hanzi": "喜事",
+      "pinyin": "xǐshì",
+      "arti": "kabar gembira; hajatan",
+      "contoh": {
+        "hanzi": "他家最近有喜事。",
+        "pinyin": "Tā jiā zuìjìn yǒu xǐshì.",
+        "arti": "Keluarganya baru-baru ini ada hajatan."
+      },
+      "audio": "kata/559c-4e8b"
+    },
+    {
+      "hanzi": "典礼",
+      "pinyin": "diǎnlǐ",
+      "arti": "upacara (resmi)",
+      "contoh": {
+        "hanzi": "明天有毕业典礼。",
+        "pinyin": "Míngtiān yǒu bìyè diǎnlǐ.",
+        "arti": "Besok ada upacara kelulusan."
+      },
+      "audio": "kata/5178-793c"
+    },
+    {
+      "hanzi": "仪式",
+      "pinyin": "yíshì",
+      "arti": "ritual; seremoni",
+      "contoh": {
+        "hanzi": "仪式八点开始。",
+        "pinyin": "Yíshì bā diǎn kāishǐ.",
+        "arti": "Seremoninya mulai pukul delapan."
+      },
+      "audio": "kata/4eea-5f0f"
+    },
+    {
+      "hanzi": "招待",
+      "pinyin": "zhāodài",
+      "arti": "menjamu",
+      "contoh": {
+        "hanzi": "她用好茶招待客人。",
+        "pinyin": "Tā yòng hǎo chá zhāodài kèrén.",
+        "arti": "Dia menjamu tamu dengan teh yang baik."
+      },
+      "audio": "kata/62db-5f85"
+    },
+    {
+      "hanzi": "面子",
+      "pinyin": "miànzi",
+      "arti": "gengsi; muka",
+      "contoh": {
+        "hanzi": "他很爱面子。",
+        "pinyin": "Tā hěn ài miànzi.",
+        "arti": "Dia sangat menjaga gengsi."
+      },
+      "audio": "kata/9762-5b50"
+    },
+    {
+      "hanzi": "打交道",
+      "pinyin": "dǎ jiāodao",
+      "arti": "berurusan; bergaul",
+      "contoh": {
+        "hanzi": "他很会跟人打交道。",
+        "pinyin": "Tā hěn huì gēn rén dǎjiāodao.",
+        "arti": "Dia pandai bergaul dengan orang."
+      },
+      "audio": "kata/6253-4ea4-9053"
+    },
+    {
+      "hanzi": "交际",
+      "pinyin": "jiāojì",
+      "arti": "pergaulan; bersosialisasi",
+      "contoh": {
+        "hanzi": "她不喜欢交际。",
+        "pinyin": "Tā bù xǐhuan jiāojì.",
+        "arti": "Dia tidak suka bersosialisasi."
+      },
+      "audio": "kata/4ea4-9645"
+    },
+    {
+      "hanzi": "来往",
+      "pinyin": "láiwǎng",
+      "arti": "hubungan; bolak-balik",
+      "contoh": {
+        "hanzi": "我们两家常有来往。",
+        "pinyin": "Wǒmen liǎng jiā cháng yǒu láiwǎng.",
+        "arti": "Kedua keluarga kami sering saling berkunjung."
+      },
+      "audio": "kata/6765-5f80"
+    },
+    {
+      "hanzi": "会见",
+      "pinyin": "huìjiàn",
+      "arti": "menerima; menemui (resmi)",
+      "contoh": {
+        "hanzi": "总统会见了外国客人。",
+        "pinyin": "Zǒngtǒng huìjiàn le wàiguó kèrén.",
+        "arti": "Presiden menemui tamu asing."
+      },
+      "audio": "kata/4f1a-89c1"
+    },
+    {
+      "hanzi": "陪同",
+      "pinyin": "péitóng",
+      "arti": "mendampingi (resmi)",
+      "contoh": {
+        "hanzi": "经理陪同客人参观工厂。",
+        "pinyin": "Jīnglǐ péitóng kèrén cānguān gōngchǎng.",
+        "arti": "Manajer mendampingi tamu meninjau pabrik."
+      },
+      "audio": "kata/966a-540c"
+    },
+    {
+      "hanzi": "回报",
+      "pinyin": "huíbào",
+      "arti": "membalas budi; imbalan",
+      "contoh": {
+        "hanzi": "他不要求任何回报。",
+        "pinyin": "Tā bù yāoqiú rènhé huíbào.",
+        "arti": "Dia tidak meminta imbalan apa pun."
+      }
+    },
+    {
+      "hanzi": "承诺",
+      "pinyin": "chéngnuò",
+      "arti": "janji; berjanji",
+      "contoh": {
+        "hanzi": "他实现了自己的承诺。",
+        "pinyin": "Tā shíxiàn le zìjǐ de chéngnuò.",
+        "arti": "Dia memenuhi janjinya."
+      }
+    },
+    {
+      "hanzi": "认错",
+      "pinyin": "rèncuò",
+      "arti": "mengaku salah",
+      "contoh": {
+        "hanzi": "他主动向妈妈认错。",
+        "pinyin": "Tā zhǔdòng xiàng māma rèncuò.",
+        "arti": "Dia mengaku salah kepada ibunya."
+      }
+    },
+    {
+      "hanzi": "谈论",
+      "pinyin": "tánlùn",
+      "arti": "memperbincangkan",
+      "contoh": {
+        "hanzi": "他们在谈论昨天的比赛。",
+        "pinyin": "Tāmen zài tánlùn zuótiān de bǐsài.",
+        "arti": "Mereka memperbincangkan pertandingan kemarin."
+      },
+      "audio": "kata/8c08-8bba"
+    },
+    {
+      "hanzi": "交谈",
+      "pinyin": "jiāotán",
+      "arti": "bercakap-cakap",
+      "contoh": {
+        "hanzi": "他们用汉语交谈。",
+        "pinyin": "Tāmen yòng Hànyǔ jiāotán.",
+        "arti": "Mereka bercakap-cakap dalam bahasa Mandarin."
+      },
+      "audio": "kata/4ea4-8c08"
+    }
+  ]
+}

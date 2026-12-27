@@ -1,0 +1,295 @@
+{
+  "id": "niat-usaha",
+  "judul": "Niat dan usaha",
+  "ringkasan": "Berupaya, bersedia, berani, dan meminta pendapat.",
+  "tataBahasa": [
+    {
+      "judul": "Daripada … lebih baik dengan 与其…不如",
+      "pola": "与其 + pilihan 1，不如 + pilihan 2",
+      "isi": "Pilihan yang dianggap kurang baik disebut lebih dulu setelah 与其, lalu yang lebih baik setelah 不如.",
+      "contoh": [
+        {
+          "hanzi": "与其后悔，不如现在努力。",
+          "pinyin": "Yǔqí hòuhuǐ, bùrú xiànzài nǔlì.",
+          "arti": "Daripada menyesal, lebih baik berusaha sekarang."
+        },
+        {
+          "hanzi": "与其等机会，不如寻求机会。",
+          "pinyin": "Yǔqí děng jīhuì, bùrú xúnqiú jīhuì.",
+          "arti": "Daripada menunggu kesempatan, lebih baik mencarinya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "试图",
+      "pinyin": "shìtú",
+      "arti": "berupaya",
+      "contoh": {
+        "hanzi": "他试图打开那个箱子。",
+        "pinyin": "Tā shìtú dǎkāi nàge xiāngzi.",
+        "arti": "Dia berupaya membuka koper itu."
+      }
+    },
+    {
+      "hanzi": "寻求",
+      "pinyin": "xúnqiú",
+      "arti": "mencari (bantuan, solusi)",
+      "contoh": {
+        "hanzi": "他们在寻求新的办法。",
+        "pinyin": "Tāmen zài xúnqiú xīn de bànfǎ.",
+        "arti": "Mereka mencari cara baru."
+      },
+      "audio": "kata/5bfb-6c42"
+    },
+    {
+      "hanzi": "征求",
+      "pinyin": "zhēngqiú",
+      "arti": "meminta (pendapat)",
+      "contoh": {
+        "hanzi": "我想征求大家的意见。",
+        "pinyin": "Wǒ xiǎng zhēngqiú dàjiā de yìjiàn.",
+        "arti": "Saya ingin meminta pendapat semua."
+      },
+      "audio": "kata/5f81-6c42"
+    },
+    {
+      "hanzi": "乐于",
+      "pinyin": "lèyú",
+      "arti": "senang untuk",
+      "contoh": {
+        "hanzi": "她乐于帮助别人。",
+        "pinyin": "Tā lèyú bāngzhù biérén.",
+        "arti": "Dia senang membantu orang lain."
+      }
+    },
+    {
+      "hanzi": "勇于",
+      "pinyin": "yǒngyú",
+      "arti": "berani untuk",
+      "contoh": {
+        "hanzi": "他勇于承认错误。",
+        "pinyin": "Tā yǒngyú chéngrèn cuòwù.",
+        "arti": "Dia berani mengakui kesalahan."
+      },
+      "audio": "kata/52c7-4e8e"
+    },
+    {
+      "hanzi": "肯",
+      "pinyin": "kěn",
+      "arti": "mau; bersedia (lisan)",
+      "contoh": {
+        "hanzi": "他不肯告诉我。",
+        "pinyin": "Tā bù kěn gàosu wǒ.",
+        "arti": "Dia tidak mau memberi tahu saya."
+      },
+      "audio": "suku/ken3"
+    },
+    {
+      "hanzi": "上进",
+      "pinyin": "shàngjìn",
+      "arti": "berusaha maju",
+      "contoh": {
+        "hanzi": "他是个上进的年轻人。",
+        "pinyin": "Tā shì gè shàngjìn de niánqīng rén.",
+        "arti": "Dia anak muda yang berusaha maju."
+      },
+      "audio": "kata/4e0a-8fdb"
+    },
+    {
+      "hanzi": "出力",
+      "pinyin": "chūlì",
+      "arti": "menyumbang tenaga",
+      "contoh": {
+        "hanzi": "大家都为比赛出力了。",
+        "pinyin": "Dàjiā dōu wèi bǐsài chūlì le.",
+        "arti": "Semua menyumbang tenaga untuk pertandingan."
+      }
+    },
+    {
+      "hanzi": "尽",
+      "pinyin": "jìn",
+      "arti": "sebisa mungkin; menghabiskan",
+      "contoh": {
+        "hanzi": "他尽了最大的努力。",
+        "pinyin": "Tā jìn le zuì dà de nǔlì.",
+        "arti": "Dia mengerahkan usaha terbaiknya."
+      },
+      "audio": "suku/jin4"
+    },
+    {
+      "hanzi": "十足",
+      "pinyin": "shízú",
+      "arti": "penuh seratus persen",
+      "contoh": {
+        "hanzi": "他信心十足。",
+        "pinyin": "Tā xìnxīn shízú.",
+        "arti": "Dia penuh percaya diri."
+      },
+      "audio": "kata/5341-8db3"
+    },
+    {
+      "hanzi": "足以",
+      "pinyin": "zúyǐ",
+      "arti": "cukup untuk",
+      "contoh": {
+        "hanzi": "这些钱足以买一辆车。",
+        "pinyin": "Zhèxiē qián zúyǐ mǎi yí liàng chē.",
+        "arti": "Uang ini cukup untuk membeli mobil."
+      },
+      "audio": "kata/8db3-4ee5"
+    },
+    {
+      "hanzi": "得以",
+      "pinyin": "déyǐ",
+      "arti": "dapat (berkat sesuatu)",
+      "contoh": {
+        "hanzi": "问题终于得以解决。",
+        "pinyin": "Wèntí zhōngyú déyǐ jiějué.",
+        "arti": "Masalahnya akhirnya dapat diselesaikan."
+      },
+      "audio": "kata/5f97-4ee5"
+    },
+    {
+      "hanzi": "易于",
+      "pinyin": "yìyú",
+      "arti": "mudah untuk",
+      "contoh": {
+        "hanzi": "这种食物易于保存。",
+        "pinyin": "Zhè zhǒng shíwù yìyú bǎocún.",
+        "arti": "Makanan ini mudah disimpan."
+      }
+    },
+    {
+      "hanzi": "加以",
+      "pinyin": "jiāyǐ",
+      "arti": "memberikan (perlakuan); ditambah lagi",
+      "contoh": {
+        "hanzi": "这个问题要加以研究。",
+        "pinyin": "Zhège wèntí yào jiāyǐ yánjiū.",
+        "arti": "Masalah ini harus diteliti."
+      },
+      "audio": "kata/52a0-4ee5"
+    },
+    {
+      "hanzi": "确立",
+      "pinyin": "quèlì",
+      "arti": "menetapkan (tujuan, sistem)",
+      "contoh": {
+        "hanzi": "他确立了人生目标。",
+        "pinyin": "Tā quèlì le rénshēng mùbiāo.",
+        "arti": "Dia menetapkan tujuan hidupnya."
+      },
+      "audio": "kata/786e-7acb"
+    },
+    {
+      "hanzi": "树立",
+      "pinyin": "shùlì",
+      "arti": "menegakkan (contoh, citra)",
+      "contoh": {
+        "hanzi": "他给我们树立了好榜样。",
+        "pinyin": "Tā gěi wǒmen shùlì le hǎo bǎngyàng.",
+        "arti": "Dia memberi kami teladan yang baik."
+      },
+      "audio": "kata/6811-7acb"
+    },
+    {
+      "hanzi": "定位",
+      "pinyin": "dìngwèi",
+      "arti": "penentuan posisi",
+      "contoh": {
+        "hanzi": "这辆车可以定位。",
+        "pinyin": "Zhè liàng chē kěyǐ dìngwèi.",
+        "arti": "Mobil ini bisa dilacak posisinya."
+      }
+    },
+    {
+      "hanzi": "继承",
+      "pinyin": "jìchéng",
+      "arti": "mewarisi",
+      "contoh": {
+        "hanzi": "他继承了父亲的公司。",
+        "pinyin": "Tā jìchéng le fùqīn de gōngsī.",
+        "arti": "Dia mewarisi perusahaan ayahnya."
+      },
+      "audio": "kata/7ee7-627f"
+    },
+    {
+      "hanzi": "摆脱",
+      "pinyin": "bǎituō",
+      "arti": "melepaskan diri dari",
+      "contoh": {
+        "hanzi": "他想摆脱贫困。",
+        "pinyin": "Tā xiǎng bǎituō pínkùn.",
+        "arti": "Dia ingin lepas dari kemiskinan."
+      },
+      "audio": "kata/6446-8131"
+    },
+    {
+      "hanzi": "避",
+      "pinyin": "bì",
+      "arti": "mengelak dari",
+      "contoh": {
+        "hanzi": "我们在树下避雨。",
+        "pinyin": "Wǒmen zài shù xià bì yǔ.",
+        "arti": "Kami berteduh dari hujan di bawah pohon."
+      },
+      "audio": "suku/bi4"
+    },
+    {
+      "hanzi": "忍受",
+      "pinyin": "rěnshòu",
+      "arti": "menahan; menoleransi",
+      "contoh": {
+        "hanzi": "我不能忍受这种噪声。",
+        "pinyin": "Wǒ bù néng rěnshòu zhè zhǒng zàoshēng.",
+        "arti": "Saya tidak tahan dengan kebisingan ini."
+      },
+      "audio": "kata/5fcd-53d7"
+    },
+    {
+      "hanzi": "抑制",
+      "pinyin": "yìzhì",
+      "arti": "menekan; menahan",
+      "contoh": {
+        "hanzi": "她抑制不住自己的感情。",
+        "pinyin": "Tā yìzhì bu zhù zìjǐ de gǎnqíng.",
+        "arti": "Dia tidak bisa menahan perasaannya."
+      },
+      "audio": "kata/6291-5236"
+    },
+    {
+      "hanzi": "调节",
+      "pinyin": "tiáojié",
+      "arti": "mengatur; menyetel",
+      "contoh": {
+        "hanzi": "空调能调节温度。",
+        "pinyin": "Kōngtiáo néng tiáojié wēndù.",
+        "arti": "AC bisa mengatur suhu."
+      },
+      "audio": "kata/8c03-8282"
+    },
+    {
+      "hanzi": "撤销",
+      "pinyin": "chèxiāo",
+      "arti": "mencabut (keputusan)",
+      "contoh": {
+        "hanzi": "学校撤销了这个决定。",
+        "pinyin": "Xuéxiào chèxiāo le zhège juédìng.",
+        "arti": "Sekolah mencabut keputusan ini."
+      },
+      "audio": "kata/64a4-9500"
+    },
+    {
+      "hanzi": "撤回",
+      "pinyin": "chèhuí",
+      "arti": "menarik kembali (pesan)",
+      "contoh": {
+        "hanzi": "他撤回了一条消息。",
+        "pinyin": "Tā chèhuí le yì tiáo xiāoxi.",
+        "arti": "Dia menarik kembali sebuah pesan."
+      }
+    }
+  ]
+}

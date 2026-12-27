@@ -1,0 +1,264 @@
+{
+  "id": "bumbu-dapur",
+  "judul": "Bumbu dan bahan makanan",
+  "ringkasan": "Cuka, kecap, cabai, tepung, dan makanan ringan.",
+  "tataBahasa": [
+    {
+      "judul": "Makin … makin … dengan 越…越",
+      "pola": "越 + sifat atau kerja + 越 + hasil",
+      "isi": "Dua 越 menghubungkan dua hal yang berubah bersama: semakin yang satu, semakin yang lain.",
+      "contoh": [
+        {
+          "hanzi": "辣椒越小越辣。",
+          "pinyin": "Làjiāo yuè xiǎo yuè là.",
+          "arti": "Cabai makin kecil makin pedas."
+        },
+        {
+          "hanzi": "这种酱越吃越香。",
+          "pinyin": "Zhè zhǒng jiàng yuè chī yuè xiāng.",
+          "arti": "Saus ini makin dimakan makin sedap."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "醋",
+      "pinyin": "cù",
+      "arti": "cuka",
+      "contoh": {
+        "hanzi": "吃饺子要放点儿醋。",
+        "pinyin": "Chī jiǎozi yào fàng diǎnr cù.",
+        "arti": "Makan pangsit perlu sedikit cuka."
+      },
+      "audio": "suku/cu4"
+    },
+    {
+      "hanzi": "酱",
+      "pinyin": "jiàng",
+      "arti": "saus kental; pasta",
+      "contoh": {
+        "hanzi": "面条上放了很多酱。",
+        "pinyin": "Miàntiáo shang fàng le hěn duō jiàng.",
+        "arti": "Di atas mi diberi banyak saus."
+      },
+      "audio": "suku/jiang4"
+    },
+    {
+      "hanzi": "酱油",
+      "pinyin": "jiàngyóu",
+      "arti": "kecap asin",
+      "contoh": {
+        "hanzi": "酱油用完了。",
+        "pinyin": "Jiàngyóu yòng wán le.",
+        "arti": "Kecap asinnya habis."
+      },
+      "audio": "kata/9171-6cb9"
+    },
+    {
+      "hanzi": "辣椒",
+      "pinyin": "làjiāo",
+      "arti": "cabai",
+      "contoh": {
+        "hanzi": "我不敢吃辣椒。",
+        "pinyin": "Wǒ bù gǎn chī làjiāo.",
+        "arti": "Saya tidak berani makan cabai."
+      },
+      "audio": "kata/8fa3-6912"
+    },
+    {
+      "hanzi": "花生",
+      "pinyin": "huāshēng",
+      "arti": "kacang tanah",
+      "contoh": {
+        "hanzi": "他喜欢吃花生。",
+        "pinyin": "Tā xǐhuan chī huāshēng.",
+        "arti": "Dia suka makan kacang tanah."
+      },
+      "audio": "kata/82b1-751f"
+    },
+    {
+      "hanzi": "面粉",
+      "pinyin": "miànfěn",
+      "arti": "tepung terigu",
+      "contoh": {
+        "hanzi": "做蛋糕需要面粉。",
+        "pinyin": "Zuò dàngāo xūyào miànfěn.",
+        "arti": "Membuat kue memerlukan tepung terigu."
+      },
+      "audio": "kata/9762-7c89"
+    },
+    {
+      "hanzi": "小麦",
+      "pinyin": "xiǎomài",
+      "arti": "gandum",
+      "contoh": {
+        "hanzi": "北方人种小麦。",
+        "pinyin": "Běifāng rén zhòng xiǎomài.",
+        "arti": "Orang utara menanam gandum."
+      },
+      "audio": "kata/5c0f-9ea6"
+    },
+    {
+      "hanzi": "香肠",
+      "pinyin": "xiāngcháng",
+      "arti": "sosis",
+      "contoh": {
+        "hanzi": "早饭有鸡蛋和香肠。",
+        "pinyin": "Zǎofàn yǒu jīdàn hé xiāngcháng.",
+        "arti": "Sarapannya telur dan sosis."
+      },
+      "audio": "kata/9999-80a0"
+    },
+    {
+      "hanzi": "肠",
+      "pinyin": "cháng",
+      "arti": "usus; sosis (ringkas)",
+      "contoh": {
+        "hanzi": "医生说他的肠有问题。",
+        "pinyin": "Yīshēng shuō tā de cháng yǒu wèntí.",
+        "arti": "Dokter mengatakan ususnya bermasalah."
+      },
+      "audio": "suku/chang2"
+    },
+    {
+      "hanzi": "粥",
+      "pinyin": "zhōu",
+      "arti": "bubur",
+      "contoh": {
+        "hanzi": "病人早上喝了一碗粥。",
+        "pinyin": "Bìngrén zǎoshang hē le yì wǎn zhōu.",
+        "arti": "Pasien itu makan semangkuk bubur pagi ini."
+      },
+      "audio": "suku/zhou1"
+    },
+    {
+      "hanzi": "粽子",
+      "pinyin": "zòngzi",
+      "arti": "bacang",
+      "contoh": {
+        "hanzi": "端午节大家都吃粽子。",
+        "pinyin": "Duānwǔ Jié dàjiā dōu chī zòngzi.",
+        "arti": "Saat Festival Perahu Naga semua orang makan bacang."
+      }
+    },
+    {
+      "hanzi": "汤圆",
+      "pinyin": "tāngyuán",
+      "arti": "onde kuah; tangyuan",
+      "contoh": {
+        "hanzi": "元宵节要吃汤圆。",
+        "pinyin": "Yuánxiāo Jié yào chī tāngyuán.",
+        "arti": "Saat Festival Lampion kita makan tangyuan."
+      }
+    },
+    {
+      "hanzi": "薯片",
+      "pinyin": "shǔpiàn",
+      "arti": "keripik kentang",
+      "contoh": {
+        "hanzi": "孩子们喜欢吃薯片。",
+        "pinyin": "Háizimen xǐhuan chī shǔpiàn.",
+        "arti": "Anak-anak suka makan keripik kentang."
+      }
+    },
+    {
+      "hanzi": "糖果",
+      "pinyin": "tángguǒ",
+      "arti": "permen; gula-gula",
+      "contoh": {
+        "hanzi": "桌子上有很多糖果。",
+        "pinyin": "Zhuōzi shang yǒu hěn duō tángguǒ.",
+        "arti": "Di atas meja ada banyak permen."
+      },
+      "audio": "kata/7cd6-679c"
+    },
+    {
+      "hanzi": "奶粉",
+      "pinyin": "nǎifěn",
+      "arti": "susu bubuk",
+      "contoh": {
+        "hanzi": "她给孩子买奶粉。",
+        "pinyin": "Tā gěi háizi mǎi nǎifěn.",
+        "arti": "Dia membeli susu bubuk untuk anaknya."
+      },
+      "audio": "kata/5976-7c89"
+    },
+    {
+      "hanzi": "蛋白质",
+      "pinyin": "dànbáizhì",
+      "arti": "protein",
+      "contoh": {
+        "hanzi": "鸡蛋里有很多蛋白质。",
+        "pinyin": "Jīdàn li yǒu hěn duō dànbáizhì.",
+        "arti": "Telur mengandung banyak protein."
+      },
+      "audio": "kata/86cb-767d-8d28"
+    },
+    {
+      "hanzi": "维生素",
+      "pinyin": "wéishēngsù",
+      "arti": "vitamin",
+      "contoh": {
+        "hanzi": "水果有丰富的维生素。",
+        "pinyin": "Shuǐguǒ yǒu fēngfù de wéishēngsù.",
+        "arti": "Buah kaya akan vitamin."
+      },
+      "audio": "kata/7ef4-751f-7d20"
+    },
+    {
+      "hanzi": "脂肪",
+      "pinyin": "zhīfáng",
+      "arti": "lemak",
+      "contoh": {
+        "hanzi": "这种肉脂肪很多。",
+        "pinyin": "Zhè zhǒng ròu zhīfáng hěn duō.",
+        "arti": "Daging ini banyak lemaknya."
+      },
+      "audio": "kata/8102-80aa"
+    },
+    {
+      "hanzi": "清淡",
+      "pinyin": "qīngdàn",
+      "arti": "ringan; tidak berminyak (makanan)",
+      "contoh": {
+        "hanzi": "我喜欢清淡的菜。",
+        "pinyin": "Wǒ xǐhuan qīngdàn de cài.",
+        "arti": "Saya suka masakan yang ringan."
+      }
+    },
+    {
+      "hanzi": "可口",
+      "pinyin": "kěkǒu",
+      "arti": "lezat; nikmat",
+      "contoh": {
+        "hanzi": "妈妈做的菜很可口。",
+        "pinyin": "Māma zuò de cài hěn kěkǒu.",
+        "arti": "Masakan ibu lezat."
+      },
+      "audio": "kata/53ef-53e3"
+    },
+    {
+      "hanzi": "脆",
+      "pinyin": "cuì",
+      "arti": "renyah",
+      "contoh": {
+        "hanzi": "苹果又甜又脆。",
+        "pinyin": "Píngguǒ yòu tián yòu cuì.",
+        "arti": "Apelnya manis dan renyah."
+      },
+      "audio": "suku/cui4"
+    },
+    {
+      "hanzi": "粉",
+      "pinyin": "fěn",
+      "arti": "bubuk; serbuk",
+      "contoh": {
+        "hanzi": "这种粉可以做蛋糕。",
+        "pinyin": "Zhè zhǒng fěn kěyǐ zuò dàngāo.",
+        "arti": "Bubuk ini bisa dibuat kue."
+      },
+      "audio": "suku/fen3"
+    }
+  ]
+}

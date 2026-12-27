@@ -1,0 +1,294 @@
+{
+  "id": "tingkat-kelas",
+  "judul": "Tingkatan dan golongan",
+  "ringkasan": "Kelas, urutan, papan atas, dan khusus.",
+  "tataBahasa": [
+    {
+      "judul": "Tergolong dengan 属于",
+      "pola": "属于 + golongan",
+      "isi": "属于 berarti “termasuk golongan” atau “milik”.",
+      "contoh": [
+        {
+          "hanzi": "这种产品属于高端产品。",
+          "pinyin": "Zhè zhǒng chǎnpǐn shǔyú gāoduān chǎnpǐn.",
+          "arti": "Produk ini tergolong kelas atas."
+        },
+        {
+          "hanzi": "成功属于努力的人。",
+          "pinyin": "Chénggōng shǔyú nǔlì de rén.",
+          "arti": "Kesuksesan milik orang yang berusaha."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "等级",
+      "pinyin": "děngjí",
+      "arti": "tingkat; jenjang",
+      "contoh": {
+        "hanzi": "酒店分为五个等级。",
+        "pinyin": "Jiǔdiàn fēnwéi wǔ gè děngjí.",
+        "arti": "Hotel dibagi menjadi lima tingkat."
+      },
+      "audio": "kata/7b49-7ea7"
+    },
+    {
+      "hanzi": "层次",
+      "pinyin": "céngcì",
+      "arti": "lapisan; tataran mutu",
+      "contoh": {
+        "hanzi": "这篇文章层次很清楚。",
+        "pinyin": "Zhè piān wénzhāng céngcì hěn qīngchu.",
+        "arti": "Susunan artikel ini jelas."
+      },
+      "audio": "kata/5c42-6b21"
+    },
+    {
+      "hanzi": "分级",
+      "pinyin": "fēnjí",
+      "arti": "menggolongkan menurut tingkat",
+      "contoh": {
+        "hanzi": "电影应该分级。",
+        "pinyin": "Diànyǐng yīnggāi fēnjí.",
+        "arti": "Film sebaiknya digolongkan menurut tingkat usia."
+      }
+    },
+    {
+      "hanzi": "类别",
+      "pinyin": "lèibié",
+      "arti": "kategori",
+      "contoh": {
+        "hanzi": "请选择商品的类别。",
+        "pinyin": "Qǐng xuǎnzé shāngpǐn de lèibié.",
+        "arti": "Pilih kategori barangnya."
+      }
+    },
+    {
+      "hanzi": "同类",
+      "pinyin": "tónglèi",
+      "arti": "sejenis",
+      "contoh": {
+        "hanzi": "这是同类产品中最好的。",
+        "pinyin": "Zhè shì tónglèi chǎnpǐn zhōng zuì hǎo de.",
+        "arti": "Ini yang terbaik di antara produk sejenis."
+      },
+      "audio": "kata/540c-7c7b"
+    },
+    {
+      "hanzi": "高端",
+      "pinyin": "gāoduān",
+      "arti": "kelas atas (produk)",
+      "contoh": {
+        "hanzi": "这家店卖高端手机。",
+        "pinyin": "Zhè jiā diàn mài gāoduān shǒujī.",
+        "arti": "Toko ini menjual ponsel kelas atas."
+      }
+    },
+    {
+      "hanzi": "高峰",
+      "pinyin": "gāofēng",
+      "arti": "puncak; jam sibuk",
+      "contoh": {
+        "hanzi": "现在是上班高峰。",
+        "pinyin": "Xiànzài shì shàngbān gāofēng.",
+        "arti": "Sekarang jam sibuk berangkat kerja."
+      },
+      "audio": "kata/9ad8-5cf0"
+    },
+    {
+      "hanzi": "一流",
+      "pinyin": "yīliú",
+      "arti": "kelas satu",
+      "contoh": {
+        "hanzi": "这里的服务是一流的。",
+        "pinyin": "Zhèlǐ de fúwù shì yīliú de.",
+        "arti": "Pelayanan di sini kelas satu."
+      }
+    },
+    {
+      "hanzi": "主流",
+      "pinyin": "zhǔliú",
+      "arti": "arus utama",
+      "contoh": {
+        "hanzi": "这是当今的主流观点。",
+        "pinyin": "Zhè shì dāngjīn de zhǔliú guāndiǎn.",
+        "arti": "Ini pandangan arus utama dewasa ini."
+      },
+      "audio": "kata/4e3b-6d41"
+    },
+    {
+      "hanzi": "排名",
+      "pinyin": "páimíng",
+      "arti": "peringkat",
+      "contoh": {
+        "hanzi": "他的排名是第三。",
+        "pinyin": "Tā de páimíng shì dì sān.",
+        "arti": "Peringkatnya ketiga."
+      }
+    },
+    {
+      "hanzi": "入选",
+      "pinyin": "rùxuǎn",
+      "arti": "terpilih masuk",
+      "contoh": {
+        "hanzi": "他入选了国家队。",
+        "pinyin": "Tā rùxuǎn le guójiā duì.",
+        "arti": "Dia terpilih masuk tim nasional."
+      }
+    },
+    {
+      "hanzi": "筛选",
+      "pinyin": "shāixuǎn",
+      "arti": "menyaring",
+      "contoh": {
+        "hanzi": "我们从一百人中筛选了五个。",
+        "pinyin": "Wǒmen cóng yì bǎi rén zhōng shāixuǎn le wǔ gè.",
+        "arti": "Kami menyaring lima dari seratus orang."
+      }
+    },
+    {
+      "hanzi": "淘汰",
+      "pinyin": "táotài",
+      "arti": "menyisihkan; tersingkir",
+      "contoh": {
+        "hanzi": "他第一轮就被淘汰了。",
+        "pinyin": "Tā dì yī lún jiù bèi táotài le.",
+        "arti": "Dia tersingkir sejak putaran pertama."
+      },
+      "audio": "kata/6dd8-6c70"
+    },
+    {
+      "hanzi": "划分",
+      "pinyin": "huàfēn",
+      "arti": "membagi wilayah atau bagian",
+      "contoh": {
+        "hanzi": "老师把学生划分成三组。",
+        "pinyin": "Lǎoshī bǎ xuésheng huàfēn chéng sān zǔ.",
+        "arti": "Guru membagi siswa menjadi tiga kelompok."
+      },
+      "audio": "kata/5212-5206"
+    },
+    {
+      "hanzi": "区分",
+      "pinyin": "qūfēn",
+      "arti": "membedakan",
+      "contoh": {
+        "hanzi": "这两个字很难区分。",
+        "pinyin": "Zhè liǎng gè zì hěn nán qūfēn.",
+        "arti": "Kedua aksara ini sulit dibedakan."
+      },
+      "audio": "kata/533a-5206"
+    },
+    {
+      "hanzi": "差异",
+      "pinyin": "chāyì",
+      "arti": "perbedaan (mencolok)",
+      "contoh": {
+        "hanzi": "南北文化有差异。",
+        "pinyin": "Nánběi wénhuà yǒu chāyì.",
+        "arti": "Budaya utara dan selatan berbeda."
+      },
+      "audio": "kata/5dee-5f02"
+    },
+    {
+      "hanzi": "极端",
+      "pinyin": "jíduān",
+      "arti": "ekstrem",
+      "contoh": {
+        "hanzi": "他的想法有点儿极端。",
+        "pinyin": "Tā de xiǎngfǎ yǒudiǎnr jíduān.",
+        "arti": "Pemikirannya agak ekstrem."
+      },
+      "audio": "kata/6781-7aef"
+    },
+    {
+      "hanzi": "专利",
+      "pinyin": "zhuānlì",
+      "arti": "hak paten",
+      "contoh": {
+        "hanzi": "他有三项专利。",
+        "pinyin": "Tā yǒu sān xiàng zhuānlì.",
+        "arti": "Dia punya tiga paten."
+      },
+      "audio": "kata/4e13-5229"
+    },
+    {
+      "hanzi": "专题",
+      "pinyin": "zhuāntí",
+      "arti": "topik khusus",
+      "contoh": {
+        "hanzi": "今天的专题是环保。",
+        "pinyin": "Jīntiān de zhuāntí shì huánbǎo.",
+        "arti": "Topik khusus hari ini adalah perlindungan lingkungan."
+      },
+      "audio": "kata/4e13-9898"
+    },
+    {
+      "hanzi": "专用",
+      "pinyin": "zhuānyòng",
+      "arti": "khusus untuk",
+      "contoh": {
+        "hanzi": "这是残疾人专用车位。",
+        "pinyin": "Zhè shì cánjí rén zhuānyòng chēwèi.",
+        "arti": "Ini tempat parkir khusus penyandang disabilitas."
+      },
+      "audio": "kata/4e13-7528"
+    },
+    {
+      "hanzi": "通用",
+      "pinyin": "tōngyòng",
+      "arti": "berlaku umum",
+      "contoh": {
+        "hanzi": "这种卡在很多国家通用。",
+        "pinyin": "Zhè zhǒng kǎ zài hěn duō guójiā tōngyòng.",
+        "arti": "Kartu ini berlaku di banyak negara."
+      },
+      "audio": "kata/901a-7528"
+    },
+    {
+      "hanzi": "特定",
+      "pinyin": "tèdìng",
+      "arti": "tertentu",
+      "contoh": {
+        "hanzi": "这种花只在特定的地方生长。",
+        "pinyin": "Zhè zhǒng huā zhǐ zài tèdìng de dìfang shēngzhǎng.",
+        "arti": "Bunga ini hanya tumbuh di tempat tertentu."
+      },
+      "audio": "kata/7279-5b9a"
+    },
+    {
+      "hanzi": "常规",
+      "pinyin": "chángguī",
+      "arti": "lazim; rutin",
+      "contoh": {
+        "hanzi": "这是常规检查。",
+        "pinyin": "Zhè shì chángguī jiǎnchá.",
+        "arti": "Ini pemeriksaan rutin."
+      },
+      "audio": "kata/5e38-89c4"
+    },
+    {
+      "hanzi": "例外",
+      "pinyin": "lìwài",
+      "arti": "pengecualian",
+      "contoh": {
+        "hanzi": "每个人都要参加，没有例外。",
+        "pinyin": "Měi gè rén dōu yào cānjiā, méiyǒu lìwài.",
+        "arti": "Semua harus ikut, tanpa pengecualian."
+      },
+      "audio": "kata/4f8b-5916"
+    },
+    {
+      "hanzi": "典型",
+      "pinyin": "diǎnxíng",
+      "arti": "khas; contoh tipikal",
+      "contoh": {
+        "hanzi": "这是典型的中国菜。",
+        "pinyin": "Zhè shì diǎnxíng de Zhōngguó cài.",
+        "arti": "Ini masakan khas Tiongkok."
+      },
+      "audio": "kata/5178-578b"
+    }
+  ]
+}

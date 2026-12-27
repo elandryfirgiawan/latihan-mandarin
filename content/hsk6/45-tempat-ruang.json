@@ -1,0 +1,303 @@
+{
+  "id": "tempat-ruang",
+  "judul": "Tempat dan ruang",
+  "ringkasan": "Gedung, gudang, lapangan, basis, dan posisi.",
+  "tataBahasa": [
+    {
+      "judul": "Longgar dan melonggarkan dengan 宽",
+      "pola": "宽 (sifat atau kerja)",
+      "isi": "宽 berarti “lebar”. Sebagai kata kerja, artinya “melonggarkan”, misalnya 宽心 (melegakan hati).",
+      "contoh": [
+        {
+          "hanzi": "街道很宽。",
+          "pinyin": "Jiēdào hěn kuān.",
+          "arti": "Jalannya lebar."
+        },
+        {
+          "hanzi": "你宽心吧，没事。",
+          "pinyin": "Nǐ kuānxīn ba, méi shì.",
+          "arti": "Tenangkan hatimu, tidak apa-apa."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "都市",
+      "pinyin": "dūshì",
+      "arti": "kota besar; metropolitan",
+      "contoh": {
+        "hanzi": "他喜欢都市生活。",
+        "pinyin": "Tā xǐhuan dūshì shēnghuó.",
+        "arti": "Dia suka kehidupan kota besar."
+      },
+      "audio": "kata/90fd-5e02"
+    },
+    {
+      "hanzi": "街头",
+      "pinyin": "jiētóu",
+      "arti": "di jalanan",
+      "contoh": {
+        "hanzi": "街头有人在唱歌。",
+        "pinyin": "Jiētóu yǒu rén zài chànggē.",
+        "arti": "Di jalanan ada orang bernyanyi."
+      },
+      "audio": "kata/8857-5934"
+    },
+    {
+      "hanzi": "建筑物",
+      "pinyin": "jiànzhùwù",
+      "arti": "bangunan gedung",
+      "contoh": {
+        "hanzi": "这里有很多高大的建筑物。",
+        "pinyin": "Zhèlǐ yǒu hěn duō gāodà de jiànzhùwù.",
+        "arti": "Di sini ada banyak bangunan tinggi."
+      }
+    },
+    {
+      "hanzi": "仓库",
+      "pinyin": "cāngkù",
+      "arti": "gudang",
+      "contoh": {
+        "hanzi": "货物都在仓库里。",
+        "pinyin": "Huòwù dōu zài cāngkù li.",
+        "arti": "Barangnya ada di gudang."
+      },
+      "audio": "kata/4ed3-5e93"
+    },
+    {
+      "hanzi": "基地",
+      "pinyin": "jīdì",
+      "arti": "pangkalan; basis",
+      "contoh": {
+        "hanzi": "这里是农业实验基地。",
+        "pinyin": "Zhèlǐ shì nóngyè shíyàn jīdì.",
+        "arti": "Ini basis percobaan pertanian."
+      },
+      "audio": "kata/57fa-5730"
+    },
+    {
+      "hanzi": "场地",
+      "pinyin": "chǎngdì",
+      "arti": "lahan; lapangan",
+      "contoh": {
+        "hanzi": "比赛场地很大。",
+        "pinyin": "Bǐsài chǎngdì hěn dà.",
+        "arti": "Lapangan pertandingannya luas."
+      },
+      "audio": "kata/573a-5730"
+    },
+    {
+      "hanzi": "空地",
+      "pinyin": "kòngdì",
+      "arti": "tanah kosong",
+      "contoh": {
+        "hanzi": "楼后面有一块空地。",
+        "pinyin": "Lóu hòumiàn yǒu yí kuài kòngdì.",
+        "arti": "Di belakang gedung ada tanah kosong."
+      }
+    },
+    {
+      "hanzi": "博览会",
+      "pinyin": "bólǎnhuì",
+      "arti": "pameran besar; ekspo",
+      "contoh": {
+        "hanzi": "我们参观了国际博览会。",
+        "pinyin": "Wǒmen cānguān le guójì bólǎnhuì.",
+        "arti": "Kami mengunjungi ekspo internasional."
+      },
+      "audio": "kata/535a-89c8-4f1a"
+    },
+    {
+      "hanzi": "参展",
+      "pinyin": "cānzhǎn",
+      "arti": "ikut berpameran",
+      "contoh": {
+        "hanzi": "三百家公司参展。",
+        "pinyin": "Sān bǎi jiā gōngsī cānzhǎn.",
+        "arti": "Tiga ratus perusahaan ikut berpameran."
+      }
+    },
+    {
+      "hanzi": "产地",
+      "pinyin": "chǎndì",
+      "arti": "daerah asal produk",
+      "contoh": {
+        "hanzi": "茶叶的产地是南方。",
+        "pinyin": "Cháyè de chǎndì shì nánfāng.",
+        "arti": "Daerah asal teh ini adalah selatan."
+      },
+      "audio": "kata/4ea7-5730"
+    },
+    {
+      "hanzi": "本土",
+      "pinyin": "běntǔ",
+      "arti": "lokal; tanah asal",
+      "contoh": {
+        "hanzi": "这是本土品牌。",
+        "pinyin": "Zhè shì běntǔ pǐnpái.",
+        "arti": "Ini merek lokal."
+      }
+    },
+    {
+      "hanzi": "远方",
+      "pinyin": "yuǎnfāng",
+      "arti": "tempat yang jauh",
+      "contoh": {
+        "hanzi": "朋友从远方来。",
+        "pinyin": "Péngyou cóng yuǎnfāng lái.",
+        "arti": "Teman datang dari jauh."
+      },
+      "audio": "kata/8fdc-65b9"
+    },
+    {
+      "hanzi": "周边",
+      "pinyin": "zhōubiān",
+      "arti": "sekitarnya",
+      "contoh": {
+        "hanzi": "学校周边有很多饭馆。",
+        "pinyin": "Xuéxiào zhōubiān yǒu hěn duō fànguǎn.",
+        "arti": "Di sekitar sekolah banyak rumah makan."
+      }
+    },
+    {
+      "hanzi": "方位",
+      "pinyin": "fāngwèi",
+      "arti": "arah mata angin; posisi",
+      "contoh": {
+        "hanzi": "他不知道自己的方位。",
+        "pinyin": "Tā bù zhīdào zìjǐ de fāngwèi.",
+        "arti": "Dia tidak tahu posisinya."
+      }
+    },
+    {
+      "hanzi": "部位",
+      "pinyin": "bùwèi",
+      "arti": "bagian (tubuh)",
+      "contoh": {
+        "hanzi": "受伤的部位还在疼。",
+        "pinyin": "Shòushāng de bùwèi hái zài téng.",
+        "arti": "Bagian yang terluka masih sakit."
+      },
+      "audio": "kata/90e8-4f4d"
+    },
+    {
+      "hanzi": "层面",
+      "pinyin": "céngmiàn",
+      "arti": "lapisan; tataran",
+      "contoh": {
+        "hanzi": "我们从法律层面分析问题。",
+        "pinyin": "Wǒmen cóng fǎlǜ céngmiàn fēnxī wèntí.",
+        "arti": "Kami menganalisis masalah dari segi hukum."
+      }
+    },
+    {
+      "hanzi": "内外",
+      "pinyin": "nèiwài",
+      "arti": "dalam dan luar",
+      "contoh": {
+        "hanzi": "房子内外都很干净。",
+        "pinyin": "Fángzi nèiwài dōu hěn gānjìng.",
+        "arti": "Bagian dalam dan luar rumah bersih."
+      }
+    },
+    {
+      "hanzi": "海内外",
+      "pinyin": "hǎi nèiwài",
+      "arti": "dalam dan luar negeri",
+      "contoh": {
+        "hanzi": "他在海内外都很有名。",
+        "pinyin": "Tā zài hǎinèiwài dōu hěn yǒumíng.",
+        "arti": "Dia terkenal di dalam dan luar negeri."
+      }
+    },
+    {
+      "hanzi": "天下",
+      "pinyin": "tiānxià",
+      "arti": "seluruh dunia; kolong langit",
+      "contoh": {
+        "hanzi": "天下的父母都爱孩子。",
+        "pinyin": "Tiānxià de fùmǔ dōu ài háizi.",
+        "arti": "Semua orang tua di dunia menyayangi anaknya."
+      },
+      "audio": "kata/5929-4e0b"
+    },
+    {
+      "hanzi": "外界",
+      "pinyin": "wàijiè",
+      "arti": "dunia luar",
+      "contoh": {
+        "hanzi": "他很少跟外界联系。",
+        "pinyin": "Tā hěn shǎo gēn wàijiè liánxì.",
+        "arti": "Dia jarang berhubungan dengan dunia luar."
+      },
+      "audio": "kata/5916-754c"
+    },
+    {
+      "hanzi": "处处",
+      "pinyin": "chùchù",
+      "arti": "di mana-mana",
+      "contoh": {
+        "hanzi": "春天处处是鲜花。",
+        "pinyin": "Chūntiān chùchù shì xiānhuā.",
+        "arti": "Musim semi, di mana-mana ada bunga."
+      },
+      "audio": "kata/5904-5904"
+    },
+    {
+      "hanzi": "遍地",
+      "pinyin": "biàndì",
+      "arti": "di seluruh tanah",
+      "contoh": {
+        "hanzi": "秋天遍地都是黄叶。",
+        "pinyin": "Qiūtiān biàndì dōu shì huángyè.",
+        "arti": "Musim gugur daun kuning bertebaran di mana-mana."
+      },
+      "audio": "kata/904d-5730"
+    },
+    {
+      "hanzi": "一带",
+      "pinyin": "yídài",
+      "arti": "daerah sekitar",
+      "contoh": {
+        "hanzi": "这一带有很多工厂。",
+        "pinyin": "Zhè yídài yǒu hěn duō gōngchǎng.",
+        "arti": "Di daerah sekitar sini banyak pabrik."
+      },
+      "audio": "kata/4e00-5e26"
+    },
+    {
+      "hanzi": "跟前",
+      "pinyin": "gēnqián",
+      "arti": "di hadapan; dekat",
+      "contoh": {
+        "hanzi": "孩子跑到妈妈跟前。",
+        "pinyin": "Háizi pǎo dào māma gēnqián.",
+        "arti": "Anak itu lari ke hadapan ibunya."
+      },
+      "audio": "kata/8ddf-524d"
+    },
+    {
+      "hanzi": "窗口",
+      "pinyin": "chuāngkǒu",
+      "arti": "loket; jendela",
+      "contoh": {
+        "hanzi": "请到三号窗口买票。",
+        "pinyin": "Qǐng dào sān hào chuāngkǒu mǎi piào.",
+        "arti": "Silakan beli tiket di loket nomor tiga."
+      },
+      "audio": "kata/7a97-53e3"
+    },
+    {
+      "hanzi": "侧",
+      "pinyin": "cè",
+      "arti": "sisi samping; memiringkan",
+      "contoh": {
+        "hanzi": "他侧着身体睡觉。",
+        "pinyin": "Tā cè zhe shēntǐ shuìjiào.",
+        "arti": "Dia tidur miring."
+      },
+      "audio": "suku/ce4"
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "id": "pertukaran",
+  "judul": "Memberi dan mengambil",
+  "ringkasan": "Mengembalikan, membagikan, mengirim, dan menyimpan.",
+  "tataBahasa": [
+    {
+      "judul": "Menguntungkan siapa dengan 给…带来",
+      "pola": "给 + penerima + 带来 + hal",
+      "isi": "给…带来 berarti “membawa … bagi …”, untuk dampak baik maupun buruk.",
+      "contoh": [
+        {
+          "hanzi": "网络给生活带来了便利。",
+          "pinyin": "Wǎngluò gěi shēnghuó dài lái le biànlì.",
+          "arti": "Internet membawa kemudahan bagi kehidupan."
+        },
+        {
+          "hanzi": "洪水给农民带来了损失。",
+          "pinyin": "Hóngshuǐ gěi nóngmín dài lái le sǔnshī.",
+          "arti": "Banjir membawa kerugian bagi petani."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "给予",
+      "pinyin": "jǐyǔ",
+      "arti": "memberikan (resmi)",
+      "contoh": {
+        "hanzi": "老师给予我很多帮助。",
+        "pinyin": "Lǎoshī jǐyǔ wǒ hěn duō bāngzhù.",
+        "arti": "Guru memberi saya banyak bantuan."
+      },
+      "audio": "kata/7ed9-4e88"
+    },
+    {
+      "hanzi": "赋予",
+      "pinyin": "fùyǔ",
+      "arti": "menganugerahi (makna, wewenang)",
+      "contoh": {
+        "hanzi": "父母赋予我们生命。",
+        "pinyin": "Fùmǔ fùyǔ wǒmen shēngmìng.",
+        "arti": "Orang tua menganugerahi kita kehidupan."
+      },
+      "audio": "kata/8d4b-4e88"
+    },
+    {
+      "hanzi": "发放",
+      "pinyin": "fāfàng",
+      "arti": "membagikan (dana, barang)",
+      "contoh": {
+        "hanzi": "政府发放了食品。",
+        "pinyin": "Zhèngfǔ fāfàng le shípǐn.",
+        "arti": "Pemerintah membagikan makanan."
+      }
+    },
+    {
+      "hanzi": "发行",
+      "pinyin": "fāxíng",
+      "arti": "menerbitkan; mengedarkan",
+      "contoh": {
+        "hanzi": "银行发行了新的货币。",
+        "pinyin": "Yínháng fāxíng le xīn de huòbì.",
+        "arti": "Bank mengedarkan mata uang baru."
+      },
+      "audio": "kata/53d1-884c"
+    },
+    {
+      "hanzi": "归还",
+      "pinyin": "guīhuán",
+      "arti": "mengembalikan (resmi)",
+      "contoh": {
+        "hanzi": "请按时归还图书。",
+        "pinyin": "Qǐng ànshí guīhuán túshū.",
+        "arti": "Kembalikan buku tepat waktu."
+      },
+      "audio": "kata/5f52-8fd8"
+    },
+    {
+      "hanzi": "归",
+      "pinyin": "guī",
+      "arti": "kembali; menjadi milik",
+      "contoh": {
+        "hanzi": "这本书归你了。",
+        "pinyin": "Zhè běn shū guī nǐ le.",
+        "arti": "Buku ini menjadi milikmu."
+      },
+      "audio": "suku/gui1"
+    },
+    {
+      "hanzi": "转让",
+      "pinyin": "zhuǎnràng",
+      "arti": "mengalihkan kepemilikan",
+      "contoh": {
+        "hanzi": "他把店铺转让给朋友。",
+        "pinyin": "Tā bǎ diànpù zhuǎnràng gěi péngyou.",
+        "arti": "Dia mengalihkan tokonya kepada teman."
+      },
+      "audio": "kata/8f6c-8ba9"
+    },
+    {
+      "hanzi": "转移",
+      "pinyin": "zhuǎnyí",
+      "arti": "memindahkan; mengalihkan",
+      "contoh": {
+        "hanzi": "他转移了话题。",
+        "pinyin": "Tā zhuǎnyí le huàtí.",
+        "arti": "Dia mengalihkan pembicaraan."
+      },
+      "audio": "kata/8f6c-79fb"
+    },
+    {
+      "hanzi": "运送",
+      "pinyin": "yùnsòng",
+      "arti": "mengangkut dan mengantar",
+      "contoh": {
+        "hanzi": "飞机运送了很多药品。",
+        "pinyin": "Fēijī yùnsòng le hěn duō yàopǐn.",
+        "arti": "Pesawat mengantar banyak obat."
+      },
+      "audio": "kata/8fd0-9001"
+    },
+    {
+      "hanzi": "输送",
+      "pinyin": "shūsòng",
+      "arti": "menyalurkan",
+      "contoh": {
+        "hanzi": "血管输送血液。",
+        "pinyin": "Xuèguǎn shūsòng xuèyè.",
+        "arti": "Pembuluh darah menyalurkan darah."
+      },
+      "audio": "kata/8f93-9001"
+    },
+    {
+      "hanzi": "携带",
+      "pinyin": "xiédài",
+      "arti": "membawa serta (barang)",
+      "contoh": {
+        "hanzi": "请不要携带太多行李。",
+        "pinyin": "Qǐng búyào xiédài tài duō xíngli.",
+        "arti": "Jangan membawa terlalu banyak bagasi."
+      },
+      "audio": "kata/643a-5e26"
+    },
+    {
+      "hanzi": "提取",
+      "pinyin": "tíqǔ",
+      "arti": "mengambil (uang, bagasi)",
+      "contoh": {
+        "hanzi": "他在机场提取行李。",
+        "pinyin": "Tā zài jīchǎng tíqǔ xíngli.",
+        "arti": "Dia mengambil bagasi di bandara."
+      },
+      "audio": "kata/63d0-53d6"
+    },
+    {
+      "hanzi": "收取",
+      "pinyin": "shōuqǔ",
+      "arti": "memungut (biaya)",
+      "contoh": {
+        "hanzi": "停车场收取费用。",
+        "pinyin": "Tíngchēchǎng shōuqǔ fèiyong.",
+        "arti": "Tempat parkir memungut biaya."
+      }
+    },
+    {
+      "hanzi": "吸取",
+      "pinyin": "xīqǔ",
+      "arti": "menyerap; memetik (pelajaran)",
+      "contoh": {
+        "hanzi": "我们要吸取这次的教训。",
+        "pinyin": "Wǒmen yào xīqǔ zhè cì de jiàoxùn.",
+        "arti": "Kita harus memetik pelajaran kali ini."
+      },
+      "audio": "kata/5438-53d6"
+    },
+    {
+      "hanzi": "收藏",
+      "pinyin": "shōucáng",
+      "arti": "mengoleksi",
+      "contoh": {
+        "hanzi": "他喜欢收藏旧书。",
+        "pinyin": "Tā xǐhuan shōucáng jiùshū.",
+        "arti": "Dia suka mengoleksi buku lama."
+      },
+      "audio": "kata/6536-85cf"
+    },
+    {
+      "hanzi": "储存",
+      "pinyin": "chǔcún",
+      "arti": "menimbun; menyimpan (stok)",
+      "contoh": {
+        "hanzi": "他们储存了很多食品。",
+        "pinyin": "Tāmen chǔcún le hěn duō shípǐn.",
+        "arti": "Mereka menyimpan banyak makanan."
+      },
+      "audio": "kata/50a8-5b58"
+    },
+    {
+      "hanzi": "采集",
+      "pinyin": "cǎijí",
+      "arti": "mengumpulkan (sampel, bahan)",
+      "contoh": {
+        "hanzi": "蜜蜂在采集花粉。",
+        "pinyin": "Mìfēng zài cǎijí huāfěn.",
+        "arti": "Lebah sedang mengumpulkan serbuk sari."
+      },
+      "audio": "kata/91c7-96c6"
+    },
+    {
+      "hanzi": "搜集",
+      "pinyin": "sōují",
+      "arti": "mencari dan mengumpulkan",
+      "contoh": {
+        "hanzi": "他在搜集研究资料。",
+        "pinyin": "Tā zài sōují yánjiū zīliào.",
+        "arti": "Dia mengumpulkan bahan penelitian."
+      },
+      "audio": "kata/641c-96c6"
+    },
+    {
+      "hanzi": "聚集",
+      "pinyin": "jùjí",
+      "arti": "berkerumun",
+      "contoh": {
+        "hanzi": "很多人聚集在广场上。",
+        "pinyin": "Hěn duō rén jùjí zài guǎngchǎng shang.",
+        "arti": "Banyak orang berkerumun di alun-alun."
+      },
+      "audio": "kata/805a-96c6"
+    },
+    {
+      "hanzi": "持有",
+      "pinyin": "chíyǒu",
+      "arti": "memegang; memiliki (dokumen)",
+      "contoh": {
+        "hanzi": "他持有学生证。",
+        "pinyin": "Tā chíyǒu xuéshengzhèng.",
+        "arti": "Dia memiliki kartu pelajar."
+      }
+    },
+    {
+      "hanzi": "占有",
+      "pinyin": "zhànyǒu",
+      "arti": "menguasai; menempati",
+      "contoh": {
+        "hanzi": "这家公司占有很大的市场。",
+        "pinyin": "Zhè jiā gōngsī zhànyǒu hěn dà de shìchǎng.",
+        "arti": "Perusahaan ini menguasai pasar yang besar."
+      },
+      "audio": "kata/5360-6709"
+    },
+    {
+      "hanzi": "剩余",
+      "pinyin": "shèngyú",
+      "arti": "sisa",
+      "contoh": {
+        "hanzi": "剩余的钱存进银行。",
+        "pinyin": "Shèngyú de qián cún jìn yínháng.",
+        "arti": "Sisa uangnya disimpan di bank."
+      },
+      "audio": "kata/5269-4f59"
+    },
+    {
+      "hanzi": "代价",
+      "pinyin": "dàijià",
+      "arti": "harga yang dibayar; pengorbanan",
+      "contoh": {
+        "hanzi": "成功需要付出代价。",
+        "pinyin": "Chénggōng xūyào fùchū dàijià.",
+        "arti": "Kesuksesan menuntut pengorbanan."
+      },
+      "audio": "kata/4ee3-4ef7"
+    },
+    {
+      "hanzi": "免",
+      "pinyin": "miǎn",
+      "arti": "bebas dari; tanpa",
+      "contoh": {
+        "hanzi": "学生可以免票。",
+        "pinyin": "Xuésheng kěyǐ miǎn piào.",
+        "arti": "Siswa bebas tiket."
+      },
+      "audio": "suku/mian3"
+    },
+    {
+      "hanzi": "取代",
+      "pinyin": "qǔdài",
+      "arti": "menggeser; menggantikan",
+      "contoh": {
+        "hanzi": "机器取代了人力。",
+        "pinyin": "Jīqì qǔdài le rénlì.",
+        "arti": "Mesin menggantikan tenaga manusia."
+      },
+      "audio": "kata/53d6-4ee3"
+    }
+  ]
+}

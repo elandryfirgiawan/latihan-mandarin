@@ -1,0 +1,279 @@
+{
+  "id": "perang-damai",
+  "judul": "Perang dan perdamaian",
+  "ringkasan": "Tentara, senjata, menyerang, bertahan, dan menang.",
+  "tataBahasa": [
+    {
+      "judul": "Kalau tidak … maka dengan 不…不",
+      "pola": "不 A 不 B",
+      "isi": "Dua 不 dapat berarti “kalau tidak A, tidak B”. Terjemahannya bergantung pada konteks.",
+      "contoh": [
+        {
+          "hanzi": "我们不见不散。",
+          "pinyin": "Wǒmen bú jiàn bú sàn.",
+          "arti": "Kita tidak bubar sebelum bertemu."
+        },
+        {
+          "hanzi": "他不说不笑。",
+          "pinyin": "Tā bù shuō bú xiào.",
+          "arti": "Dia tidak bicara dan tidak tertawa."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "战争",
+      "pinyin": "zhànzhēng",
+      "arti": "perang",
+      "contoh": {
+        "hanzi": "没有人喜欢战争。",
+        "pinyin": "Méiyǒu rén xǐhuan zhànzhēng.",
+        "arti": "Tidak ada yang menyukai perang."
+      },
+      "audio": "kata/6218-4e89"
+    },
+    {
+      "hanzi": "和平",
+      "pinyin": "hépíng",
+      "arti": "perdamaian; damai",
+      "contoh": {
+        "hanzi": "人们都希望世界和平。",
+        "pinyin": "Rénmen dōu xīwàng shìjiè hépíng.",
+        "arti": "Semua orang berharap dunia damai."
+      },
+      "audio": "kata/548c-5e73"
+    },
+    {
+      "hanzi": "军队",
+      "pinyin": "jūnduì",
+      "arti": "pasukan tentara",
+      "contoh": {
+        "hanzi": "军队正在帮助灾区。",
+        "pinyin": "Jūnduì zhèngzài bāngzhù zāiqū.",
+        "arti": "Tentara sedang membantu daerah bencana."
+      },
+      "audio": "kata/519b-961f"
+    },
+    {
+      "hanzi": "军人",
+      "pinyin": "jūnrén",
+      "arti": "tentara (orangnya)",
+      "contoh": {
+        "hanzi": "他爷爷是一名军人。",
+        "pinyin": "Tā yéye shì yì míng jūnrén.",
+        "arti": "Kakeknya seorang tentara."
+      },
+      "audio": "kata/519b-4eba"
+    },
+    {
+      "hanzi": "部队",
+      "pinyin": "bùduì",
+      "arti": "satuan militer",
+      "contoh": {
+        "hanzi": "他在部队生活了五年。",
+        "pinyin": "Tā zài bùduì shēnghuó le wǔ nián.",
+        "arti": "Dia hidup di satuan militer selama lima tahun."
+      },
+      "audio": "kata/90e8-961f"
+    },
+    {
+      "hanzi": "士兵",
+      "pinyin": "shìbīng",
+      "arti": "serdadu; prajurit",
+      "contoh": {
+        "hanzi": "士兵们站得很直。",
+        "pinyin": "Shìbīngmen zhàn de hěn zhí.",
+        "arti": "Para prajurit berdiri tegak."
+      },
+      "audio": "kata/58eb-5175"
+    },
+    {
+      "hanzi": "兵",
+      "pinyin": "bīng",
+      "arti": "prajurit (ringkas)",
+      "contoh": {
+        "hanzi": "他当过两年兵。",
+        "pinyin": "Tā dāng guo liǎng nián bīng.",
+        "arti": "Dia pernah dua tahun menjadi prajurit."
+      },
+      "audio": "suku/bing1"
+    },
+    {
+      "hanzi": "将军",
+      "pinyin": "jiāngjūn",
+      "arti": "jenderal",
+      "contoh": {
+        "hanzi": "这位将军很有名。",
+        "pinyin": "Zhè wèi jiāngjūn hěn yǒumíng.",
+        "arti": "Jenderal ini terkenal."
+      },
+      "audio": "kata/5c06-519b"
+    },
+    {
+      "hanzi": "武器",
+      "pinyin": "wǔqì",
+      "arti": "senjata",
+      "contoh": {
+        "hanzi": "他们没有武器。",
+        "pinyin": "Tāmen méiyǒu wǔqì.",
+        "arti": "Mereka tidak punya senjata."
+      },
+      "audio": "kata/6b66-5668"
+    },
+    {
+      "hanzi": "枪",
+      "pinyin": "qiāng",
+      "arti": "senapan; pistol",
+      "contoh": {
+        "hanzi": "警察手里拿着枪。",
+        "pinyin": "Jǐngchá shǒu li ná zhe qiāng.",
+        "arti": "Polisi memegang pistol."
+      },
+      "audio": "suku/qiang1"
+    },
+    {
+      "hanzi": "剑",
+      "pinyin": "jiàn",
+      "arti": "pedang",
+      "contoh": {
+        "hanzi": "爷爷早上在公园练剑。",
+        "pinyin": "Yéye zǎoshang zài gōngyuán liàn jiàn.",
+        "arti": "Kakek berlatih pedang di taman pada pagi hari."
+      },
+      "audio": "suku/jian4"
+    },
+    {
+      "hanzi": "箭",
+      "pinyin": "jiàn",
+      "arti": "anak panah",
+      "contoh": {
+        "hanzi": "他射出了一支箭。",
+        "pinyin": "Tā shè chū le yì zhī jiàn.",
+        "arti": "Dia melepaskan sebatang anak panah."
+      },
+      "audio": "suku/jian4"
+    },
+    {
+      "hanzi": "射",
+      "pinyin": "shè",
+      "arti": "menembak; memanah",
+      "contoh": {
+        "hanzi": "他射中了目标。",
+        "pinyin": "Tā shè zhòng le mùbiāo.",
+        "arti": "Dia mengenai sasaran."
+      },
+      "audio": "suku/she4"
+    },
+    {
+      "hanzi": "打仗",
+      "pinyin": "dǎzhàng",
+      "arti": "berperang",
+      "contoh": {
+        "hanzi": "两个国家打仗打了三年。",
+        "pinyin": "Liǎng gè guójiā dǎzhàng dǎ le sān nián.",
+        "arti": "Kedua negara berperang selama tiga tahun."
+      },
+      "audio": "kata/6253-4ed7"
+    },
+    {
+      "hanzi": "战斗",
+      "pinyin": "zhàndòu",
+      "arti": "bertempur; pertempuran",
+      "contoh": {
+        "hanzi": "战斗持续了一夜。",
+        "pinyin": "Zhàndòu chíxù le yí yè.",
+        "arti": "Pertempuran berlangsung semalaman."
+      },
+      "audio": "kata/6218-6597"
+    },
+    {
+      "hanzi": "攻击",
+      "pinyin": "gōngjī",
+      "arti": "menyerang",
+      "contoh": {
+        "hanzi": "这只狗会攻击人。",
+        "pinyin": "Zhè zhī gǒu huì gōngjī rén.",
+        "arti": "Anjing ini bisa menyerang orang."
+      },
+      "audio": "kata/653b-51fb"
+    },
+    {
+      "hanzi": "抵抗",
+      "pinyin": "dǐkàng",
+      "arti": "melawan; bertahan",
+      "contoh": {
+        "hanzi": "身体能抵抗病毒。",
+        "pinyin": "Shēntǐ néng dǐkàng bìngdú.",
+        "arti": "Tubuh bisa melawan virus."
+      },
+      "audio": "kata/62b5-6297"
+    },
+    {
+      "hanzi": "对抗",
+      "pinyin": "duìkàng",
+      "arti": "berhadapan; beradu",
+      "contoh": {
+        "hanzi": "两个队在决赛中对抗。",
+        "pinyin": "Liǎng gè duì zài juésài zhōng duìkàng.",
+        "arti": "Kedua tim beradu di final."
+      },
+      "audio": "kata/5bf9-6297"
+    },
+    {
+      "hanzi": "斗争",
+      "pinyin": "dòuzhēng",
+      "arti": "perjuangan; pertarungan",
+      "contoh": {
+        "hanzi": "人们跟自然灾害作斗争。",
+        "pinyin": "Rénmen gēn zìrán zāihài zuò dòuzhēng.",
+        "arti": "Manusia berjuang melawan bencana alam."
+      },
+      "audio": "kata/6597-4e89"
+    },
+    {
+      "hanzi": "占据",
+      "pinyin": "zhànjù",
+      "arti": "menduduki; menguasai",
+      "contoh": {
+        "hanzi": "书占据了整个房间。",
+        "pinyin": "Shū zhànjù le zhěnggè fángjiān.",
+        "arti": "Buku memenuhi seluruh kamar."
+      },
+      "audio": "kata/5360-636e"
+    },
+    {
+      "hanzi": "夺取",
+      "pinyin": "duóqǔ",
+      "arti": "merebut",
+      "contoh": {
+        "hanzi": "他们夺取了冠军。",
+        "pinyin": "Tāmen duóqǔ le guànjūn.",
+        "arti": "Mereka merebut gelar juara."
+      },
+      "audio": "kata/593a-53d6"
+    },
+    {
+      "hanzi": "解放",
+      "pinyin": "jiěfàng",
+      "arti": "membebaskan; pembebasan",
+      "contoh": {
+        "hanzi": "机器解放了人们的双手。",
+        "pinyin": "Jīqì jiěfàng le rénmen de shuāngshǒu.",
+        "arti": "Mesin membebaskan tangan manusia."
+      },
+      "audio": "kata/89e3-653e"
+    },
+    {
+      "hanzi": "英雄",
+      "pinyin": "yīngxióng",
+      "arti": "pahlawan",
+      "contoh": {
+        "hanzi": "他是人民的英雄。",
+        "pinyin": "Tā shì rénmín de yīngxióng.",
+        "arti": "Dia pahlawan rakyat."
+      },
+      "audio": "kata/82f1-96c4"
+    }
+  ]
+}

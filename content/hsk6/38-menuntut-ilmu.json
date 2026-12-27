@@ -1,0 +1,282 @@
+{
+  "id": "menuntut-ilmu",
+  "judul": "Belajar dan menulis",
+  "ringkasan": "Kamus, suku kata, bagan, alat tulis, dan daftar isi.",
+  "tataBahasa": [
+    {
+      "judul": "Terlewat dan tertinggal dengan 落 là",
+      "pola": "落 là / 落 luò",
+      "isi": "落 dibaca là saat berarti “terlewat” atau “ketinggalan”. Dibaca luò, artinya “gugur, turun”.",
+      "contoh": [
+        {
+          "hanzi": "你落了一个字。",
+          "pinyin": "Nǐ là le yí gè zì.",
+          "arti": "Kamu melewatkan satu aksara."
+        },
+        {
+          "hanzi": "我把书落在家里了。",
+          "pinyin": "Wǒ bǎ shū là zài jiāli le.",
+          "arti": "Buku saya ketinggalan di rumah."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "音节",
+      "pinyin": "yīnjié",
+      "arti": "suku kata",
+      "contoh": {
+        "hanzi": "这个词有两个音节。",
+        "pinyin": "Zhège cí yǒu liǎng gè yīnjié.",
+        "arti": "Kata ini punya dua suku kata."
+      }
+    },
+    {
+      "hanzi": "声调",
+      "pinyin": "shēngdiào",
+      "arti": "nada (bahasa)",
+      "contoh": {
+        "hanzi": "汉语有四个声调。",
+        "pinyin": "Hànyǔ yǒu sì gè shēngdiào.",
+        "arti": "Bahasa Mandarin punya empat nada."
+      },
+      "audio": "kata/58f0-8c03"
+    },
+    {
+      "hanzi": "母语",
+      "pinyin": "mǔyǔ",
+      "arti": "bahasa ibu",
+      "contoh": {
+        "hanzi": "我的母语不是汉语。",
+        "pinyin": "Wǒ de mǔyǔ bú shì Hànyǔ.",
+        "arti": "Bahasa ibu saya bukan Mandarin."
+      }
+    },
+    {
+      "hanzi": "方言",
+      "pinyin": "fāngyán",
+      "arti": "dialek",
+      "contoh": {
+        "hanzi": "他会说好几种方言。",
+        "pinyin": "Tā huì shuō hǎojǐ zhǒng fāngyán.",
+        "arti": "Dia bisa beberapa dialek."
+      }
+    },
+    {
+      "hanzi": "言语",
+      "pinyin": "yányǔ",
+      "arti": "ucapan; perkataan",
+      "contoh": {
+        "hanzi": "他的言语让人感动。",
+        "pinyin": "Tā de yányǔ ràng rén gǎndòng.",
+        "arti": "Perkataannya mengharukan."
+      },
+      "audio": "kata/8a00-8bed"
+    },
+    {
+      "hanzi": "成语",
+      "pinyin": "chéngyǔ",
+      "arti": "peribahasa empat aksara",
+      "contoh": {
+        "hanzi": "这个成语是什么意思？",
+        "pinyin": "Zhège chéngyǔ shì shénme yìsi?",
+        "arti": "Apa arti peribahasa ini?"
+      },
+      "audio": "kata/6210-8bed"
+    },
+    {
+      "hanzi": "含义",
+      "pinyin": "hányì",
+      "arti": "makna yang terkandung",
+      "contoh": {
+        "hanzi": "这个词有很多含义。",
+        "pinyin": "Zhège cí yǒu hěn duō hányì.",
+        "arti": "Kata ini punya banyak makna."
+      },
+      "audio": "kata/542b-4e49"
+    },
+    {
+      "hanzi": "定义",
+      "pinyin": "dìngyì",
+      "arti": "definisi",
+      "contoh": {
+        "hanzi": "请写出这个词的定义。",
+        "pinyin": "Qǐng xiě chū zhège cí de dìngyì.",
+        "arti": "Tuliskan definisi kata ini."
+      },
+      "audio": "kata/5b9a-4e49"
+    },
+    {
+      "hanzi": "目录",
+      "pinyin": "mùlù",
+      "arti": "daftar isi; katalog",
+      "contoh": {
+        "hanzi": "先看看书的目录。",
+        "pinyin": "Xiān kànkan shū de mùlù.",
+        "arti": "Lihat dahulu daftar isi bukunya."
+      },
+      "audio": "kata/76ee-5f55"
+    },
+    {
+      "hanzi": "章",
+      "pinyin": "zhāng",
+      "arti": "bab; cap",
+      "contoh": {
+        "hanzi": "这本书一共有十章。",
+        "pinyin": "Zhè běn shū yígòng yǒu shí zhāng.",
+        "arti": "Buku ini seluruhnya sepuluh bab."
+      },
+      "audio": "suku/zhang1"
+    },
+    {
+      "hanzi": "文具",
+      "pinyin": "wénjù",
+      "arti": "alat tulis",
+      "contoh": {
+        "hanzi": "开学前要买文具。",
+        "pinyin": "Kāixué qián yào mǎi wénjù.",
+        "arti": "Sebelum masuk sekolah harus membeli alat tulis."
+      }
+    },
+    {
+      "hanzi": "钢笔",
+      "pinyin": "gāngbǐ",
+      "arti": "pulpen tinta",
+      "contoh": {
+        "hanzi": "爸爸送我一支钢笔。",
+        "pinyin": "Bàba sòng wǒ yì zhī gāngbǐ.",
+        "arti": "Ayah memberi saya pulpen tinta."
+      },
+      "audio": "kata/94a2-7b14"
+    },
+    {
+      "hanzi": "胶水",
+      "pinyin": "jiāoshuǐ",
+      "arti": "lem cair",
+      "contoh": {
+        "hanzi": "请用胶水把照片粘好。",
+        "pinyin": "Qǐng yòng jiāoshuǐ bǎ zhàopiàn zhān hǎo.",
+        "arti": "Rekatkan fotonya dengan lem."
+      }
+    },
+    {
+      "hanzi": "胶带",
+      "pinyin": "jiāodài",
+      "arti": "selotip",
+      "contoh": {
+        "hanzi": "我需要一些胶带。",
+        "pinyin": "Wǒ xūyào yìxiē jiāodài.",
+        "arti": "Saya memerlukan selotip."
+      }
+    },
+    {
+      "hanzi": "卡片",
+      "pinyin": "kǎpiàn",
+      "arti": "kartu",
+      "contoh": {
+        "hanzi": "我用卡片记生词。",
+        "pinyin": "Wǒ yòng kǎpiàn jì shēngcí.",
+        "arti": "Saya menghafal kosakata dengan kartu."
+      },
+      "audio": "kata/5361-7247"
+    },
+    {
+      "hanzi": "图表",
+      "pinyin": "túbiǎo",
+      "arti": "bagan; grafik",
+      "contoh": {
+        "hanzi": "这张图表很清楚。",
+        "pinyin": "Zhè zhāng túbiǎo hěn qīngchu.",
+        "arti": "Bagan ini jelas."
+      },
+      "audio": "kata/56fe-8868"
+    },
+    {
+      "hanzi": "符号",
+      "pinyin": "fúhào",
+      "arti": "simbol",
+      "contoh": {
+        "hanzi": "这个符号代表什么？",
+        "pinyin": "Zhège fúhào dàibiǎo shénme?",
+        "arti": "Simbol ini melambangkan apa?"
+      },
+      "audio": "kata/7b26-53f7"
+    },
+    {
+      "hanzi": "抄",
+      "pinyin": "chāo",
+      "arti": "menyalin tulisan",
+      "contoh": {
+        "hanzi": "请把句子抄三遍。",
+        "pinyin": "Qǐng bǎ jùzi chāo sān biàn.",
+        "arti": "Salinlah kalimat ini tiga kali."
+      },
+      "audio": "suku/chao1"
+    },
+    {
+      "hanzi": "解答",
+      "pinyin": "jiědá",
+      "arti": "menjawab (soal, pertanyaan)",
+      "contoh": {
+        "hanzi": "老师解答了我们的问题。",
+        "pinyin": "Lǎoshī jiědá le wǒmen de wèntí.",
+        "arti": "Guru menjawab pertanyaan kami."
+      },
+      "audio": "kata/89e3-7b54"
+    },
+    {
+      "hanzi": "讲解",
+      "pinyin": "jiǎngjiě",
+      "arti": "menerangkan",
+      "contoh": {
+        "hanzi": "他讲解得很清楚。",
+        "pinyin": "Tā jiǎngjiě de hěn qīngchu.",
+        "arti": "Dia menerangkan dengan jelas."
+      },
+      "audio": "kata/8bb2-89e3"
+    },
+    {
+      "hanzi": "解说",
+      "pinyin": "jiěshuō",
+      "arti": "memberi ulasan; penjelasan",
+      "contoh": {
+        "hanzi": "他在解说足球比赛。",
+        "pinyin": "Tā zài jiěshuō zúqiú bǐsài.",
+        "arti": "Dia mengomentari pertandingan sepak bola."
+      }
+    },
+    {
+      "hanzi": "解读",
+      "pinyin": "jiědú",
+      "arti": "menafsirkan",
+      "contoh": {
+        "hanzi": "专家解读了新政策。",
+        "pinyin": "Zhuānjiā jiědú le xīn zhèngcè.",
+        "arti": "Ahli menafsirkan kebijakan baru."
+      }
+    },
+    {
+      "hanzi": "学会",
+      "pinyin": "xuéhuì",
+      "arti": "berhasil menguasai",
+      "contoh": {
+        "hanzi": "我终于学会游泳了。",
+        "pinyin": "Wǒ zhōngyú xuéhuì yóuyǒng le.",
+        "arti": "Akhirnya saya bisa berenang."
+      },
+      "audio": "kata/5b66-4f1a"
+    },
+    {
+      "hanzi": "用功",
+      "pinyin": "yònggōng",
+      "arti": "tekun belajar",
+      "contoh": {
+        "hanzi": "她学习很用功。",
+        "pinyin": "Tā xuéxí hěn yònggōng.",
+        "arti": "Dia tekun belajar."
+      },
+      "audio": "kata/7528-529f"
+    }
+  ]
+}

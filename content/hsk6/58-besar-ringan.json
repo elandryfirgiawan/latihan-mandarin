@@ -1,0 +1,272 @@
+{
+  "id": "besar-ringan",
+  "judul": "Besar, berat, dan luas",
+  "ringkasan": "Raksasa, tipis, hebat, jauh, dan padat.",
+  "tataBahasa": [
+    {
+      "judul": "Tidak lebih dari dengan 不比",
+      "pola": "不比 + B + sifat",
+      "isi": "A 不比 B … berarti A tidak lebih … daripada B, bisa juga hampir sama.",
+      "contoh": [
+        {
+          "hanzi": "这里不比城市热闹。",
+          "pinyin": "Zhèlǐ bù bǐ chéngshì rènao.",
+          "arti": "Di sini tidak lebih ramai daripada kota."
+        },
+        {
+          "hanzi": "他不比我高。",
+          "pinyin": "Tā bù bǐ wǒ gāo.",
+          "arti": "Dia tidak lebih tinggi dari saya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "庞大",
+      "pinyin": "pángdà",
+      "arti": "besar sekali (organisasi, jumlah)",
+      "contoh": {
+        "hanzi": "这是一个庞大的工程。",
+        "pinyin": "Zhè shì yí gè pángdà de gōngchéng.",
+        "arti": "Ini proyek yang besar sekali."
+      },
+      "audio": "kata/5e9e-5927"
+    },
+    {
+      "hanzi": "宏大",
+      "pinyin": "hóngdà",
+      "arti": "megah; berskala agung",
+      "contoh": {
+        "hanzi": "这部电影的场面很宏大。",
+        "pinyin": "Zhè bù diànyǐng de chǎngmiàn hěn hóngdà.",
+        "arti": "Adegan film ini megah."
+      },
+      "audio": "kata/5b8f-5927"
+    },
+    {
+      "hanzi": "微小",
+      "pinyin": "wēixiǎo",
+      "arti": "sangat kecil",
+      "contoh": {
+        "hanzi": "两者有微小的差别。",
+        "pinyin": "Liǎngzhě yǒu wēixiǎo de chābié.",
+        "arti": "Keduanya punya perbedaan sangat kecil."
+      },
+      "audio": "kata/5fae-5c0f"
+    },
+    {
+      "hanzi": "广阔",
+      "pinyin": "guǎngkuò",
+      "arti": "luas terbentang",
+      "contoh": {
+        "hanzi": "草原非常广阔。",
+        "pinyin": "Cǎoyuán fēicháng guǎngkuò.",
+        "arti": "Padang rumputnya luas terbentang."
+      },
+      "audio": "kata/5e7f-9614"
+    },
+    {
+      "hanzi": "遥远",
+      "pinyin": "yáoyuǎn",
+      "arti": "jauh sekali",
+      "contoh": {
+        "hanzi": "那是一个遥远的地方。",
+        "pinyin": "Nà shì yí gè yáoyuǎn de dìfang.",
+        "arti": "Itu tempat yang jauh sekali."
+      },
+      "audio": "kata/9065-8fdc"
+    },
+    {
+      "hanzi": "密集",
+      "pinyin": "mìjí",
+      "arti": "rapat; padat",
+      "contoh": {
+        "hanzi": "市中心的房子很密集。",
+        "pinyin": "Shì zhōngxīn de fángzi hěn mìjí.",
+        "arti": "Rumah di pusat kota rapat."
+      }
+    },
+    {
+      "hanzi": "密",
+      "pinyin": "mì",
+      "arti": "lebat; berdekatan",
+      "contoh": {
+        "hanzi": "这里的树很密。",
+        "pinyin": "Zhèlǐ de shù hěn mì.",
+        "arti": "Pohon di sini lebat."
+      },
+      "audio": "suku/mi4"
+    },
+    {
+      "hanzi": "浓厚",
+      "pinyin": "nónghòu",
+      "arti": "kental; pekat (minat, suasana)",
+      "contoh": {
+        "hanzi": "他对历史有浓厚的兴趣。",
+        "pinyin": "Tā duì lìshǐ yǒu nónghòu de xìngqù.",
+        "arti": "Dia punya minat besar pada sejarah."
+      },
+      "audio": "kata/6d53-539a"
+    },
+    {
+      "hanzi": "沉重",
+      "pinyin": "chénzhòng",
+      "arti": "berat (beban, hati)",
+      "contoh": {
+        "hanzi": "他的心情很沉重。",
+        "pinyin": "Tā de xīnqíng hěn chénzhòng.",
+        "arti": "Hatinya berat."
+      },
+      "audio": "kata/6c89-91cd"
+    },
+    {
+      "hanzi": "剧烈",
+      "pinyin": "jùliè",
+      "arti": "hebat; keras (gerak, sakit)",
+      "contoh": {
+        "hanzi": "饭后不要做剧烈运动。",
+        "pinyin": "Fànhòu búyào zuò jùliè yùndòng.",
+        "arti": "Jangan berolahraga berat setelah makan."
+      },
+      "audio": "kata/5267-70c8"
+    },
+    {
+      "hanzi": "严厉",
+      "pinyin": "yánlì",
+      "arti": "keras; galak",
+      "contoh": {
+        "hanzi": "老师对我们很严厉。",
+        "pinyin": "Lǎoshī duì wǒmen hěn yánlì.",
+        "arti": "Guru keras terhadap kami."
+      },
+      "audio": "kata/4e25-5389"
+    },
+    {
+      "hanzi": "严",
+      "pinyin": "yán",
+      "arti": "ketat; rapat",
+      "contoh": {
+        "hanzi": "公司的规定很严。",
+        "pinyin": "Gōngsī de guīdìng hěn yán.",
+        "arti": "Peraturan perusahaan ketat."
+      },
+      "audio": "suku/yan2"
+    },
+    {
+      "hanzi": "强壮",
+      "pinyin": "qiángzhuàng",
+      "arti": "kekar; kuat",
+      "contoh": {
+        "hanzi": "他的身体很强壮。",
+        "pinyin": "Tā de shēntǐ hěn qiángzhuàng.",
+        "arti": "Tubuhnya kekar."
+      }
+    },
+    {
+      "hanzi": "有劲",
+      "pinyin": "yǒujìn",
+      "arti": "bertenaga",
+      "contoh": {
+        "hanzi": "他的手很有劲。",
+        "pinyin": "Tā de shǒu hěn yǒujìn.",
+        "arti": "Tangannya bertenaga."
+      }
+    },
+    {
+      "hanzi": "力度",
+      "pinyin": "lìdù",
+      "arti": "kadar kekuatan",
+      "contoh": {
+        "hanzi": "改革的力度很大。",
+        "pinyin": "Gǎigé de lìdù hěn dà.",
+        "arti": "Kadar reformasinya besar."
+      }
+    },
+    {
+      "hanzi": "艰难",
+      "pinyin": "jiānnán",
+      "arti": "sulit; berat (hidup)",
+      "contoh": {
+        "hanzi": "他们过着艰难的生活。",
+        "pinyin": "Tāmen guò zhe jiānnán de shēnghuó.",
+        "arti": "Mereka menjalani hidup yang sulit."
+      },
+      "audio": "kata/8270-96be"
+    },
+    {
+      "hanzi": "艰辛",
+      "pinyin": "jiānxīn",
+      "arti": "penuh jerih payah",
+      "contoh": {
+        "hanzi": "父母的工作很艰辛。",
+        "pinyin": "Fùmǔ de gōngzuò hěn jiānxīn.",
+        "arti": "Pekerjaan orang tua penuh jerih payah."
+      }
+    },
+    {
+      "hanzi": "难点",
+      "pinyin": "nándiǎn",
+      "arti": "titik sulit",
+      "contoh": {
+        "hanzi": "这是汉语语法的难点。",
+        "pinyin": "Zhè shì Hànyǔ yǔfǎ de nándiǎn.",
+        "arti": "Ini titik sulit tata bahasa Mandarin."
+      }
+    },
+    {
+      "hanzi": "弱点",
+      "pinyin": "ruòdiǎn",
+      "arti": "titik lemah",
+      "contoh": {
+        "hanzi": "每个人都有弱点。",
+        "pinyin": "Měi gè rén dōu yǒu ruòdiǎn.",
+        "arti": "Setiap orang punya kelemahan."
+      },
+      "audio": "kata/5f31-70b9"
+    },
+    {
+      "hanzi": "缺陷",
+      "pinyin": "quēxiàn",
+      "arti": "cacat; kekurangan",
+      "contoh": {
+        "hanzi": "这个设计有缺陷。",
+        "pinyin": "Zhège shèjì yǒu quēxiàn.",
+        "arti": "Desain ini punya cacat."
+      },
+      "audio": "kata/7f3a-9677"
+    },
+    {
+      "hanzi": "长短",
+      "pinyin": "chángduǎn",
+      "arti": "panjang pendeknya",
+      "contoh": {
+        "hanzi": "裤子的长短正合适。",
+        "pinyin": "Kùzi de chángduǎn zhèng héshì.",
+        "arti": "Panjang celananya pas."
+      },
+      "audio": "kata/957f-77ed"
+    },
+    {
+      "hanzi": "短缺",
+      "pinyin": "duǎnquē",
+      "arti": "kekurangan pasokan",
+      "contoh": {
+        "hanzi": "灾区食品短缺。",
+        "pinyin": "Zāiqū shípǐn duǎnquē.",
+        "arti": "Daerah bencana kekurangan makanan."
+      }
+    },
+    {
+      "hanzi": "多余",
+      "pinyin": "duōyú",
+      "arti": "berlebih; tidak perlu",
+      "contoh": {
+        "hanzi": "他把多余的衣服送人了。",
+        "pinyin": "Tā bǎ duōyú de yīfu sòng rén le.",
+        "arti": "Dia memberikan baju yang berlebih kepada orang lain."
+      },
+      "audio": "kata/591a-4f59"
+    }
+  ]
+}

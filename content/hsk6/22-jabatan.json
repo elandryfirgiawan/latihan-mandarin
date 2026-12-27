@@ -1,0 +1,251 @@
+{
+  "id": "jabatan",
+  "judul": "Jabatan dan orang di kantor",
+  "ringkasan": "Direktur, asisten, tenaga ahli, dan karyawan.",
+  "tataBahasa": [
+    {
+      "judul": "Selaku dengan 作为",
+      "pola": "作为 + peran，kalimat",
+      "isi": "作为 di awal kalimat menyebut kedudukan orang yang dibicarakan.",
+      "contoh": [
+        {
+          "hanzi": "作为经理，他很负责任。",
+          "pinyin": "Zuòwéi jīnglǐ, tā hěn fù zérèn.",
+          "arti": "Selaku manajer, dia bertanggung jawab."
+        },
+        {
+          "hanzi": "作为朋友，我想帮你。",
+          "pinyin": "Zuòwéi péngyou, wǒ xiǎng bāng nǐ.",
+          "arti": "Sebagai teman, saya ingin membantumu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "总裁",
+      "pinyin": "zǒngcái",
+      "arti": "presiden direktur",
+      "contoh": {
+        "hanzi": "他是这家公司的总裁。",
+        "pinyin": "Tā shì zhè jiā gōngsī de zǒngcái.",
+        "arti": "Dia presiden direktur perusahaan ini."
+      }
+    },
+    {
+      "hanzi": "主管",
+      "pinyin": "zhǔguǎn",
+      "arti": "kepala bagian; membawahi",
+      "contoh": {
+        "hanzi": "这件事要问主管。",
+        "pinyin": "Zhè jiàn shì yào wèn zhǔguǎn.",
+        "arti": "Hal ini harus ditanyakan kepada kepala bagian."
+      },
+      "audio": "kata/4e3b-7ba1"
+    },
+    {
+      "hanzi": "助理",
+      "pinyin": "zhùlǐ",
+      "arti": "asisten (jabatan)",
+      "contoh": {
+        "hanzi": "她是经理的助理。",
+        "pinyin": "Tā shì jīnglǐ de zhùlǐ.",
+        "arti": "Dia asisten manajer."
+      },
+      "audio": "kata/52a9-7406"
+    },
+    {
+      "hanzi": "助手",
+      "pinyin": "zhùshǒu",
+      "arti": "pembantu kerja",
+      "contoh": {
+        "hanzi": "医生需要一个助手。",
+        "pinyin": "Yīshēng xūyào yí gè zhùshǒu.",
+        "arti": "Dokter memerlukan seorang pembantu."
+      },
+      "audio": "kata/52a9-624b"
+    },
+    {
+      "hanzi": "职员",
+      "pinyin": "zhíyuán",
+      "arti": "pegawai kantor",
+      "contoh": {
+        "hanzi": "他是银行职员。",
+        "pinyin": "Tā shì yínháng zhíyuán.",
+        "arti": "Dia pegawai bank."
+      },
+      "audio": "kata/804c-5458"
+    },
+    {
+      "hanzi": "白领",
+      "pinyin": "báilǐng",
+      "arti": "pekerja kantoran",
+      "contoh": {
+        "hanzi": "这个小区住着很多白领。",
+        "pinyin": "Zhège xiǎoqū zhù zhe hěn duō báilǐng.",
+        "arti": "Kompleks ini dihuni banyak pekerja kantoran."
+      }
+    },
+    {
+      "hanzi": "顾问",
+      "pinyin": "gùwèn",
+      "arti": "penasihat",
+      "contoh": {
+        "hanzi": "公司请了一位法律顾问。",
+        "pinyin": "Gōngsī qǐng le yí wèi fǎlǜ gùwèn.",
+        "arti": "Perusahaan mengundang penasihat hukum."
+      },
+      "audio": "kata/987e-95ee"
+    },
+    {
+      "hanzi": "职位",
+      "pinyin": "zhíwèi",
+      "arti": "posisi jabatan",
+      "contoh": {
+        "hanzi": "这个职位很适合你。",
+        "pinyin": "Zhège zhíwèi hěn shìhé nǐ.",
+        "arti": "Posisi ini cocok untukmu."
+      }
+    },
+    {
+      "hanzi": "职务",
+      "pinyin": "zhíwù",
+      "arti": "jabatan; tugas jabatan",
+      "contoh": {
+        "hanzi": "他在学校担任重要职务。",
+        "pinyin": "Tā zài xuéxiào dānrèn zhòngyào zhíwù.",
+        "arti": "Dia memegang jabatan penting di sekolah."
+      },
+      "audio": "kata/804c-52a1"
+    },
+    {
+      "hanzi": "岗位",
+      "pinyin": "gǎngwèi",
+      "arti": "pos kerja",
+      "contoh": {
+        "hanzi": "每个人都在自己的岗位上努力。",
+        "pinyin": "Měi gè rén dōu zài zìjǐ de gǎngwèi shang nǔlì.",
+        "arti": "Setiap orang bekerja keras di posnya."
+      },
+      "audio": "kata/5c97-4f4d"
+    },
+    {
+      "hanzi": "职责",
+      "pinyin": "zhízé",
+      "arti": "tanggung jawab jabatan",
+      "contoh": {
+        "hanzi": "保护学生是老师的职责。",
+        "pinyin": "Bǎohù xuésheng shì lǎoshī de zhízé.",
+        "arti": "Melindungi siswa adalah tanggung jawab guru."
+      }
+    },
+    {
+      "hanzi": "人事",
+      "pinyin": "rénshì",
+      "arti": "kepegawaian; personalia",
+      "contoh": {
+        "hanzi": "她负责人事工作。",
+        "pinyin": "Tā fùzé rénshì gōngzuò.",
+        "arti": "Dia mengurus bagian personalia."
+      },
+      "audio": "kata/4eba-4e8b"
+    },
+    {
+      "hanzi": "人士",
+      "pinyin": "rénshì",
+      "arti": "tokoh; kalangan",
+      "contoh": {
+        "hanzi": "各界人士参加了晚会。",
+        "pinyin": "Gè jiè rénshì cānjiā le wǎnhuì.",
+        "arti": "Orang dari berbagai kalangan hadir di acara malam."
+      },
+      "audio": "kata/4eba-58eb"
+    },
+    {
+      "hanzi": "高层",
+      "pinyin": "gāocéng",
+      "arti": "petinggi; bertingkat tinggi",
+      "contoh": {
+        "hanzi": "公司高层正在开会。",
+        "pinyin": "Gōngsī gāocéng zhèngzài kāihuì.",
+        "arti": "Petinggi perusahaan sedang rapat."
+      }
+    },
+    {
+      "hanzi": "上级",
+      "pinyin": "shàngjí",
+      "arti": "atasan",
+      "contoh": {
+        "hanzi": "这是上级的决定。",
+        "pinyin": "Zhè shì shàngjí de juédìng.",
+        "arti": "Ini keputusan atasan."
+      },
+      "audio": "kata/4e0a-7ea7"
+    },
+    {
+      "hanzi": "工地",
+      "pinyin": "gōngdì",
+      "arti": "lokasi proyek",
+      "contoh": {
+        "hanzi": "他在工地工作。",
+        "pinyin": "Tā zài gōngdì gōngzuò.",
+        "arti": "Dia bekerja di lokasi proyek."
+      },
+      "audio": "kata/5de5-5730"
+    },
+    {
+      "hanzi": "同行",
+      "pinyin": "tóngháng",
+      "arti": "rekan seprofesi",
+      "contoh": {
+        "hanzi": "我们是同行，都是老师。",
+        "pinyin": "Wǒmen shì tóngháng, dōu shì lǎoshī.",
+        "arti": "Kami rekan seprofesi, sama-sama guru."
+      },
+      "audio": "kata/540c-884c"
+    },
+    {
+      "hanzi": "劳动力",
+      "pinyin": "láodònglì",
+      "arti": "tenaga kerja",
+      "contoh": {
+        "hanzi": "农村缺少劳动力。",
+        "pinyin": "Nóngcūn quēshǎo láodònglì.",
+        "arti": "Desa kekurangan tenaga kerja."
+      },
+      "audio": "kata/52b3-52a8-529b"
+    },
+    {
+      "hanzi": "薪水",
+      "pinyin": "xīnshui",
+      "arti": "gaji",
+      "contoh": {
+        "hanzi": "他的薪水不高。",
+        "pinyin": "Tā de xīnshui bù gāo.",
+        "arti": "Gajinya tidak tinggi."
+      }
+    },
+    {
+      "hanzi": "福利",
+      "pinyin": "fúlì",
+      "arti": "tunjangan; kesejahteraan",
+      "contoh": {
+        "hanzi": "这家公司福利很好。",
+        "pinyin": "Zhè jiā gōngsī fúlì hěn hǎo.",
+        "arti": "Tunjangan perusahaan ini bagus."
+      },
+      "audio": "kata/798f-5229"
+    },
+    {
+      "hanzi": "补贴",
+      "pinyin": "bǔtiē",
+      "arti": "subsidi; uang tunjangan",
+      "contoh": {
+        "hanzi": "公司每月有交通补贴。",
+        "pinyin": "Gōngsī měi yuè yǒu jiāotōng bǔtiē.",
+        "arti": "Perusahaan memberi tunjangan transportasi setiap bulan."
+      },
+      "audio": "kata/8865-8d34"
+    }
+  ]
+}

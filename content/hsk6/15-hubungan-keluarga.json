@@ -1,0 +1,295 @@
+{
+  "id": "hubungan-keluarga",
+  "judul": "Keluarga besar dan pernikahan",
+  "ringkasan": "Bibi, menantu, keponakan, lamaran, dan masa tua.",
+  "tataBahasa": [
+    {
+      "judul": "Lebih tua sekian tahun dengan 比…大",
+      "pola": "A 比 B 大 + jumlah",
+      "isi": "Selisih umur diletakkan setelah kata sifat, bukan di depannya.",
+      "contoh": [
+        {
+          "hanzi": "舅舅比妈妈大三岁。",
+          "pinyin": "Jiùjiu bǐ māma dà sān suì.",
+          "arti": "Paman lebih tua tiga tahun daripada ibu."
+        },
+        {
+          "hanzi": "我比外甥大十岁。",
+          "pinyin": "Wǒ bǐ wàisheng dà shí suì.",
+          "arti": "Saya sepuluh tahun lebih tua daripada keponakan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "姑姑",
+      "pinyin": "gūgu",
+      "arti": "bibi (adik atau kakak ayah)",
+      "contoh": {
+        "hanzi": "姑姑是我爸爸的妹妹。",
+        "pinyin": "Gūgu shì wǒ bàba de mèimei.",
+        "arti": "Bibi adalah adik perempuan ayah saya."
+      },
+      "audio": "kata/59d1-59d1"
+    },
+    {
+      "hanzi": "姨",
+      "pinyin": "yí",
+      "arti": "bibi (dari pihak ibu)",
+      "contoh": {
+        "hanzi": "我姨住在上海。",
+        "pinyin": "Wǒ yí zhù zài Shànghǎi.",
+        "arti": "Bibi saya tinggal di Shanghai."
+      },
+      "audio": "suku/yi2"
+    },
+    {
+      "hanzi": "舅舅",
+      "pinyin": "jiùjiu",
+      "arti": "paman (dari pihak ibu)",
+      "contoh": {
+        "hanzi": "舅舅是妈妈的弟弟。",
+        "pinyin": "Jiùjiu shì māma de dìdi.",
+        "arti": "Paman adalah adik laki-laki ibu."
+      },
+      "audio": "kata/8205-8205"
+    },
+    {
+      "hanzi": "侄子",
+      "pinyin": "zhízi",
+      "arti": "keponakan (anak saudara lelaki)",
+      "contoh": {
+        "hanzi": "他侄子上小学了。",
+        "pinyin": "Tā zhízi shàng xiǎoxué le.",
+        "arti": "Keponakannya sudah masuk SD."
+      },
+      "audio": "kata/4f84-5b50"
+    },
+    {
+      "hanzi": "外甥",
+      "pinyin": "wàisheng",
+      "arti": "keponakan (anak saudara perempuan)",
+      "contoh": {
+        "hanzi": "我外甥今年三岁。",
+        "pinyin": "Wǒ wàisheng jīnnián sān suì.",
+        "arti": "Keponakan saya tahun ini tiga tahun."
+      }
+    },
+    {
+      "hanzi": "媳妇",
+      "pinyin": "xífu",
+      "arti": "menantu perempuan; istri",
+      "contoh": {
+        "hanzi": "她的媳妇是医生。",
+        "pinyin": "Tā de xífù shì yīshēng.",
+        "arti": "Menantu perempuannya seorang dokter."
+      },
+      "audio": "kata/5ab3-5987"
+    },
+    {
+      "hanzi": "家属",
+      "pinyin": "jiāshǔ",
+      "arti": "anggota keluarga",
+      "contoh": {
+        "hanzi": "病人家属可以进去。",
+        "pinyin": "Bìngrén jiāshǔ kěyǐ jìnqù.",
+        "arti": "Keluarga pasien boleh masuk."
+      },
+      "audio": "kata/5bb6-5c5e"
+    },
+    {
+      "hanzi": "亲属",
+      "pinyin": "qīnshǔ",
+      "arti": "kerabat",
+      "contoh": {
+        "hanzi": "他在这里没有亲属。",
+        "pinyin": "Tā zài zhèlǐ méiyǒu qīnshǔ.",
+        "arti": "Dia tidak punya kerabat di sini."
+      }
+    },
+    {
+      "hanzi": "长辈",
+      "pinyin": "zhǎngbèi",
+      "arti": "orang yang lebih tua",
+      "contoh": {
+        "hanzi": "见到长辈要问好。",
+        "pinyin": "Jiàn dào zhǎngbèi yào wènhǎo.",
+        "arti": "Bertemu orang yang lebih tua harus memberi salam."
+      }
+    },
+    {
+      "hanzi": "祖先",
+      "pinyin": "zǔxiān",
+      "arti": "leluhur",
+      "contoh": {
+        "hanzi": "我们的祖先住在这里。",
+        "pinyin": "Wǒmen de zǔxiān zhù zài zhèlǐ.",
+        "arti": "Leluhur kami tinggal di sini."
+      },
+      "audio": "kata/7956-5148"
+    },
+    {
+      "hanzi": "后代",
+      "pinyin": "hòudài",
+      "arti": "keturunan",
+      "contoh": {
+        "hanzi": "我们要为后代保护环境。",
+        "pinyin": "Wǒmen yào wèi hòudài bǎohù huánjìng.",
+        "arti": "Kita harus menjaga lingkungan demi keturunan kita."
+      },
+      "audio": "kata/540e-4ee3"
+    },
+    {
+      "hanzi": "老太太",
+      "pinyin": "lǎotàitai",
+      "arti": "nenek-nenek; wanita tua",
+      "contoh": {
+        "hanzi": "那位老太太八十岁了。",
+        "pinyin": "Nà wèi lǎotàitai bāshí suì le.",
+        "arti": "Nenek itu sudah berusia delapan puluh tahun."
+      },
+      "audio": "kata/8001-592a-592a"
+    },
+    {
+      "hanzi": "夫人",
+      "pinyin": "fūrén",
+      "arti": "nyonya; istri (hormat)",
+      "contoh": {
+        "hanzi": "这位是校长夫人。",
+        "pinyin": "Zhè wèi shì xiàozhǎng fūrén.",
+        "arti": "Ini istri kepala sekolah."
+      },
+      "audio": "kata/592b-4eba"
+    },
+    {
+      "hanzi": "婴儿",
+      "pinyin": "yīng'ér",
+      "arti": "bayi",
+      "contoh": {
+        "hanzi": "婴儿正在睡觉。",
+        "pinyin": "Yīng'ér zhèngzài shuìjiào.",
+        "arti": "Bayinya sedang tidur."
+      },
+      "audio": "kata/5a74-513f"
+    },
+    {
+      "hanzi": "娃娃",
+      "pinyin": "wáwa",
+      "arti": "boneka; anak kecil",
+      "contoh": {
+        "hanzi": "妹妹有一个漂亮的娃娃。",
+        "pinyin": "Mèimei yǒu yí gè piàoliang de wáwa.",
+        "arti": "Adik punya boneka cantik."
+      },
+      "audio": "kata/5a03-5a03"
+    },
+    {
+      "hanzi": "婚姻",
+      "pinyin": "hūnyīn",
+      "arti": "pernikahan (kehidupan)",
+      "contoh": {
+        "hanzi": "他们的婚姻很幸福。",
+        "pinyin": "Tāmen de hūnyīn hěn xìngfú.",
+        "arti": "Pernikahan mereka bahagia."
+      },
+      "audio": "kata/5a5a-59fb"
+    },
+    {
+      "hanzi": "求婚",
+      "pinyin": "qiúhūn",
+      "arti": "melamar",
+      "contoh": {
+        "hanzi": "他昨天向女朋友求婚了。",
+        "pinyin": "Tā zuótiān xiàng nǚ péngyou qiúhūn le.",
+        "arti": "Kemarin dia melamar pacarnya."
+      }
+    },
+    {
+      "hanzi": "订婚",
+      "pinyin": "dìnghūn",
+      "arti": "bertunangan",
+      "contoh": {
+        "hanzi": "他们上个月订婚了。",
+        "pinyin": "Tāmen shàng gè yuè dìnghūn le.",
+        "arti": "Mereka bertunangan bulan lalu."
+      },
+      "audio": "kata/8ba2-5a5a"
+    },
+    {
+      "hanzi": "娶",
+      "pinyin": "qǔ",
+      "arti": "memperistri",
+      "contoh": {
+        "hanzi": "他想娶她。",
+        "pinyin": "Tā xiǎng qǔ tā.",
+        "arti": "Dia ingin memperistrinya."
+      },
+      "audio": "suku/qu3"
+    },
+    {
+      "hanzi": "嫁",
+      "pinyin": "jià",
+      "arti": "menikah (bagi perempuan)",
+      "contoh": {
+        "hanzi": "她嫁给了一个老师。",
+        "pinyin": "Tā jià gěi le yí gè lǎoshī.",
+        "arti": "Dia menikah dengan seorang guru."
+      },
+      "audio": "suku/jia4"
+    },
+    {
+      "hanzi": "怀孕",
+      "pinyin": "huáiyùn",
+      "arti": "hamil",
+      "contoh": {
+        "hanzi": "她怀孕五个月了。",
+        "pinyin": "Tā huáiyùn wǔ gè yuè le.",
+        "arti": "Dia hamil lima bulan."
+      },
+      "audio": "kata/6000-5b55"
+    },
+    {
+      "hanzi": "诞生",
+      "pinyin": "dànshēng",
+      "arti": "lahir (resmi)",
+      "contoh": {
+        "hanzi": "一个新的生命诞生了。",
+        "pinyin": "Yí gè xīn de shēngmìng dànshēng le.",
+        "arti": "Sebuah kehidupan baru telah lahir."
+      },
+      "audio": "kata/8bde-751f"
+    },
+    {
+      "hanzi": "团圆",
+      "pinyin": "tuányuán",
+      "arti": "berkumpul kembali (keluarga)",
+      "contoh": {
+        "hanzi": "春节是全家团圆的日子。",
+        "pinyin": "Chūnjié shì quánjiā tuányuán de rìzi.",
+        "arti": "Tahun Baru Imlek adalah hari keluarga berkumpul."
+      },
+      "audio": "kata/56e2-5706"
+    },
+    {
+      "hanzi": "养老",
+      "pinyin": "yǎnglǎo",
+      "arti": "menjalani masa tua",
+      "contoh": {
+        "hanzi": "他想回家乡养老。",
+        "pinyin": "Tā xiǎng huí jiāxiāng yǎnglǎo.",
+        "arti": "Dia ingin menikmati masa tua di kampung."
+      }
+    },
+    {
+      "hanzi": "养老院",
+      "pinyin": "yǎnglǎoyuàn",
+      "arti": "panti jompo",
+      "contoh": {
+        "hanzi": "奶奶住在养老院。",
+        "pinyin": "Nǎinai zhù zài yǎnglǎoyuàn.",
+        "arti": "Nenek tinggal di panti jompo."
+      }
+    }
+  ]
+}

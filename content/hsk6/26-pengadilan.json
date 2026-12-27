@@ -1,0 +1,274 @@
+{
+  "id": "pengadilan",
+  "judul": "Keadilan dan keamanan",
+  "ringkasan": "Hakim, polisi, senjata, saksi, dan kebenaran.",
+  "tataBahasa": [
+    {
+      "judul": "Menutup dan menyegel dengan 封",
+      "pola": "封 (kerja atau penggolong)",
+      "isi": "封 adalah kata penggolong surat. Sebagai kata kerja, artinya “menutup, menyegel”.",
+      "contoh": [
+        {
+          "hanzi": "警察封了那条路。",
+          "pinyin": "Jǐngchá fēng le nà tiáo lù.",
+          "arti": "Polisi menutup jalan itu."
+        },
+        {
+          "hanzi": "我收到了一封信。",
+          "pinyin": "Wǒ shōudào le yì fēng xìn.",
+          "arti": "Saya menerima sepucuk surat."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "法官",
+      "pinyin": "fǎguān",
+      "arti": "hakim",
+      "contoh": {
+        "hanzi": "她是一位有名的法官。",
+        "pinyin": "Tā shì yí wèi yǒumíng de fǎguān.",
+        "arti": "Dia hakim ternama."
+      },
+      "audio": "kata/6cd5-5b98"
+    },
+    {
+      "hanzi": "公安",
+      "pinyin": "gōng'ān",
+      "arti": "keamanan publik (polisi)",
+      "contoh": {
+        "hanzi": "他在公安局上班。",
+        "pinyin": "Tā zài gōng'ānjú shàngbān.",
+        "arti": "Dia bekerja di kantor polisi."
+      },
+      "audio": "kata/516c-5b89"
+    },
+    {
+      "hanzi": "局",
+      "pinyin": "jú",
+      "arti": "kantor dinas; babak",
+      "contoh": {
+        "hanzi": "第一局我们赢了。",
+        "pinyin": "Dì yī jú wǒmen yíng le.",
+        "arti": "Babak pertama kami menang."
+      },
+      "audio": "suku/ju2"
+    },
+    {
+      "hanzi": "案例",
+      "pinyin": "ànlì",
+      "arti": "contoh kasus",
+      "contoh": {
+        "hanzi": "老师给我们讲了一个案例。",
+        "pinyin": "Lǎoshī gěi wǒmen jiǎng le yí gè ànlì.",
+        "arti": "Guru menjelaskan sebuah contoh kasus."
+      }
+    },
+    {
+      "hanzi": "正义",
+      "pinyin": "zhèngyì",
+      "arti": "keadilan",
+      "contoh": {
+        "hanzi": "他一直为正义而奋斗。",
+        "pinyin": "Tā yìzhí wèi zhèngyì ér fèndòu.",
+        "arti": "Dia selalu berjuang demi keadilan."
+      },
+      "audio": "kata/6b63-4e49"
+    },
+    {
+      "hanzi": "公正",
+      "pinyin": "gōngzhèng",
+      "arti": "adil dan tidak memihak",
+      "contoh": {
+        "hanzi": "法官的决定很公正。",
+        "pinyin": "Fǎguān de juédìng hěn gōngzhèng.",
+        "arti": "Keputusan hakim itu adil."
+      }
+    },
+    {
+      "hanzi": "真相",
+      "pinyin": "zhēnxiàng",
+      "arti": "kebenaran yang sesungguhnya",
+      "contoh": {
+        "hanzi": "我们想知道事情的真相。",
+        "pinyin": "Wǒmen xiǎng zhīdào shìqing de zhēnxiàng.",
+        "arti": "Kami ingin tahu kebenaran perkara ini."
+      },
+      "audio": "kata/771f-76f8"
+    },
+    {
+      "hanzi": "证实",
+      "pinyin": "zhèngshí",
+      "arti": "membuktikan kebenaran",
+      "contoh": {
+        "hanzi": "这个消息已经得到证实。",
+        "pinyin": "Zhège xiāoxi yǐjīng dédào zhèngshí.",
+        "arti": "Kabar ini sudah terbukti benar."
+      },
+      "audio": "kata/8bc1-5b9e"
+    },
+    {
+      "hanzi": "线索",
+      "pinyin": "xiànsuǒ",
+      "arti": "petunjuk (jejak)",
+      "contoh": {
+        "hanzi": "警察找到了新的线索。",
+        "pinyin": "Jǐngchá zhǎodào le xīn de xiànsuǒ.",
+        "arti": "Polisi menemukan petunjuk baru."
+      },
+      "audio": "kata/7ebf-7d22"
+    },
+    {
+      "hanzi": "痕迹",
+      "pinyin": "hénjì",
+      "arti": "jejak; bekas",
+      "contoh": {
+        "hanzi": "雪地上有动物的痕迹。",
+        "pinyin": "Xuědì shang yǒu dòngwù de hénjì.",
+        "arti": "Di salju ada jejak hewan."
+      },
+      "audio": "kata/75d5-8ff9"
+    },
+    {
+      "hanzi": "脚印",
+      "pinyin": "jiǎoyìn",
+      "arti": "jejak kaki",
+      "contoh": {
+        "hanzi": "海边有很多脚印。",
+        "pinyin": "Hǎibiān yǒu hěn duō jiǎoyìn.",
+        "arti": "Di tepi laut ada banyak jejak kaki."
+      }
+    },
+    {
+      "hanzi": "小偷儿",
+      "pinyin": "xiǎotōur",
+      "arti": "maling",
+      "contoh": {
+        "hanzi": "警察抓住了小偷儿。",
+        "pinyin": "Jǐngchá zhuāzhù le xiǎotōur.",
+        "arti": "Polisi menangkap maling itu."
+      }
+    },
+    {
+      "hanzi": "偷",
+      "pinyin": "tōu",
+      "arti": "mencuri",
+      "contoh": {
+        "hanzi": "我的钱包被偷了。",
+        "pinyin": "Wǒ de qiánbāo bèi tōu le.",
+        "arti": "Dompet saya dicuri."
+      },
+      "audio": "suku/tou1"
+    },
+    {
+      "hanzi": "骗子",
+      "pinyin": "piànzi",
+      "arti": "penipu",
+      "contoh": {
+        "hanzi": "他是个骗子，别相信他。",
+        "pinyin": "Tā shì gè piànzi, bié xiāngxìn tā.",
+        "arti": "Dia penipu, jangan percaya padanya."
+      }
+    },
+    {
+      "hanzi": "上当",
+      "pinyin": "shàngdàng",
+      "arti": "tertipu",
+      "contoh": {
+        "hanzi": "很多老人容易上当。",
+        "pinyin": "Hěn duō lǎorén róngyì shàngdàng.",
+        "arti": "Banyak lansia mudah tertipu."
+      },
+      "audio": "kata/4e0a-5f53"
+    },
+    {
+      "hanzi": "逃跑",
+      "pinyin": "táopǎo",
+      "arti": "kabur",
+      "contoh": {
+        "hanzi": "小偷儿从窗户逃跑了。",
+        "pinyin": "Xiǎotōur cóng chuānghu táopǎo le.",
+        "arti": "Maling itu kabur lewat jendela."
+      },
+      "audio": "kata/9003-8dd1"
+    },
+    {
+      "hanzi": "逃",
+      "pinyin": "táo",
+      "arti": "melarikan diri; menghindar",
+      "contoh": {
+        "hanzi": "他从火灾中逃了出来。",
+        "pinyin": "Tā cóng huǒzāi zhōng táo le chūlái.",
+        "arti": "Dia lolos dari kebakaran."
+      },
+      "audio": "suku/tao2"
+    },
+    {
+      "hanzi": "躲避",
+      "pinyin": "duǒbì",
+      "arti": "menghindari; berlindung",
+      "contoh": {
+        "hanzi": "我们在商店里躲避风雨。",
+        "pinyin": "Wǒmen zài shāngdiàn li duǒbì fēngyǔ.",
+        "arti": "Kami berlindung dari hujan angin di toko."
+      },
+      "audio": "kata/8eb2-907f"
+    },
+    {
+      "hanzi": "捉",
+      "pinyin": "zhuō",
+      "arti": "menangkap (dengan tangan)",
+      "contoh": {
+        "hanzi": "孩子们在河里捉鱼。",
+        "pinyin": "Háizimen zài hé li zhuō yú.",
+        "arti": "Anak-anak menangkap ikan di sungai."
+      },
+      "audio": "suku/zhuo1"
+    },
+    {
+      "hanzi": "捕",
+      "pinyin": "bǔ",
+      "arti": "menangkap (buruan)",
+      "contoh": {
+        "hanzi": "猫在夜里捕老鼠。",
+        "pinyin": "Māo zài yèli bǔ lǎoshǔ.",
+        "arti": "Kucing menangkap tikus pada malam hari."
+      },
+      "audio": "suku/bu3"
+    },
+    {
+      "hanzi": "杀",
+      "pinyin": "shā",
+      "arti": "membunuh",
+      "contoh": {
+        "hanzi": "他们不杀动物。",
+        "pinyin": "Tāmen bù shā dòngwù.",
+        "arti": "Mereka tidak membunuh hewan."
+      },
+      "audio": "suku/sha1"
+    },
+    {
+      "hanzi": "自杀",
+      "pinyin": "zìshā",
+      "arti": "bunuh diri",
+      "contoh": {
+        "hanzi": "有自杀想法的人需要帮助。",
+        "pinyin": "Yǒu zìshā xiǎngfǎ de rén xūyào bāngzhù.",
+        "arti": "Orang yang berpikir untuk bunuh diri perlu dibantu."
+      },
+      "audio": "kata/81ea-6740"
+    },
+    {
+      "hanzi": "暴力",
+      "pinyin": "bàolì",
+      "arti": "kekerasan",
+      "contoh": {
+        "hanzi": "我们反对暴力。",
+        "pinyin": "Wǒmen fǎnduì bàolì.",
+        "arti": "Kami menentang kekerasan."
+      },
+      "audio": "kata/66b4-529b"
+    }
+  ]
+}

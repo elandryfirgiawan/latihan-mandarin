@@ -1,0 +1,300 @@
+{
+  "id": "konflik",
+  "judul": "Konflik dan tekanan",
+  "ringkasan": "Bertengkar, berebut, memaksa, dan menghalangi.",
+  "tataBahasa": [
+    {
+      "judul": "Mau tidak mau dengan 不得不",
+      "pola": "不得不 + kata kerja",
+      "isi": "不得不 berarti “terpaksa”. Dua 不 saling menguatkan menjadi keharusan.",
+      "contoh": [
+        {
+          "hanzi": "他不得不离开家乡。",
+          "pinyin": "Tā bùdébù líkāi jiāxiāng.",
+          "arti": "Dia terpaksa meninggalkan kampung halaman."
+        },
+        {
+          "hanzi": "我不得不说实话。",
+          "pinyin": "Wǒ bùdébù shuō shíhuà.",
+          "arti": "Mau tidak mau saya harus jujur."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "吵架",
+      "pinyin": "chǎojià",
+      "arti": "cekcok",
+      "contoh": {
+        "hanzi": "他们俩又吵架了。",
+        "pinyin": "Tāmen liǎ yòu chǎojià le.",
+        "arti": "Mereka berdua cekcok lagi."
+      },
+      "audio": "kata/5435-67b6"
+    },
+    {
+      "hanzi": "争吵",
+      "pinyin": "zhēngchǎo",
+      "arti": "bertengkar mulut",
+      "contoh": {
+        "hanzi": "他们因为钱争吵。",
+        "pinyin": "Tāmen yīnwèi qián zhēngchǎo.",
+        "arti": "Mereka bertengkar soal uang."
+      },
+      "audio": "kata/4e89-5435"
+    },
+    {
+      "hanzi": "打架",
+      "pinyin": "dǎjià",
+      "arti": "berkelahi",
+      "contoh": {
+        "hanzi": "孩子们在学校打架了。",
+        "pinyin": "Háizimen zài xuéxiào dǎjià le.",
+        "arti": "Anak-anak berkelahi di sekolah."
+      },
+      "audio": "kata/6253-67b6"
+    },
+    {
+      "hanzi": "冲突",
+      "pinyin": "chōngtū",
+      "arti": "bentrok; berbenturan",
+      "contoh": {
+        "hanzi": "两个会议时间冲突。",
+        "pinyin": "Liǎng gè huìyì shíjiān chōngtū.",
+        "arti": "Waktu kedua rapat berbenturan."
+      },
+      "audio": "kata/51b2-7a81"
+    },
+    {
+      "hanzi": "对立",
+      "pinyin": "duìlì",
+      "arti": "berlawanan; bertentangan",
+      "contoh": {
+        "hanzi": "他们的意见完全对立。",
+        "pinyin": "Tāmen de yìjiàn wánquán duìlì.",
+        "arti": "Pendapat mereka berlawanan sepenuhnya."
+      },
+      "audio": "kata/5bf9-7acb"
+    },
+    {
+      "hanzi": "争夺",
+      "pinyin": "zhēngduó",
+      "arti": "memperebutkan",
+      "contoh": {
+        "hanzi": "两个队争夺冠军。",
+        "pinyin": "Liǎng gè duì zhēngduó guànjūn.",
+        "arti": "Kedua tim memperebutkan gelar juara."
+      },
+      "audio": "kata/4e89-593a"
+    },
+    {
+      "hanzi": "夺",
+      "pinyin": "duó",
+      "arti": "merampas; merebut",
+      "contoh": {
+        "hanzi": "小偷儿夺走了她的包。",
+        "pinyin": "Xiǎotōur duó zǒu le tā de bāo.",
+        "arti": "Maling merampas tasnya."
+      },
+      "audio": "suku/duo2"
+    },
+    {
+      "hanzi": "强迫",
+      "pinyin": "qiǎngpò",
+      "arti": "memaksa",
+      "contoh": {
+        "hanzi": "不要强迫孩子学习。",
+        "pinyin": "Búyào qiǎngpò háizi xuéxí.",
+        "arti": "Jangan memaksa anak belajar."
+      },
+      "audio": "kata/5f3a-8feb"
+    },
+    {
+      "hanzi": "逼",
+      "pinyin": "bī",
+      "arti": "mendesak; memojokkan",
+      "contoh": {
+        "hanzi": "别逼我，我不想去。",
+        "pinyin": "Bié bī wǒ, wǒ bù xiǎng qù.",
+        "arti": "Jangan desak saya, saya tidak mau pergi."
+      },
+      "audio": "suku/bi1"
+    },
+    {
+      "hanzi": "勉强",
+      "pinyin": "miǎnqiǎng",
+      "arti": "dengan berat hati; pas-pasan",
+      "contoh": {
+        "hanzi": "他勉强同意了。",
+        "pinyin": "Tā miǎnqiǎng tóngyì le.",
+        "arti": "Dia setuju dengan berat hati."
+      },
+      "audio": "kata/52c9-5f3a"
+    },
+    {
+      "hanzi": "被迫",
+      "pinyin": "bèipò",
+      "arti": "terpaksa oleh keadaan",
+      "contoh": {
+        "hanzi": "他被迫离开了公司。",
+        "pinyin": "Tā bèipò líkāi le gōngsī.",
+        "arti": "Dia terpaksa meninggalkan perusahaan."
+      },
+      "audio": "kata/88ab-8feb"
+    },
+    {
+      "hanzi": "被动",
+      "pinyin": "bèidòng",
+      "arti": "pasif",
+      "contoh": {
+        "hanzi": "他总是很被动。",
+        "pinyin": "Tā zǒngshì hěn bèidòng.",
+        "arti": "Dia selalu pasif."
+      },
+      "audio": "kata/88ab-52a8"
+    },
+    {
+      "hanzi": "打击",
+      "pinyin": "dǎjī",
+      "arti": "pukulan; memberantas",
+      "contoh": {
+        "hanzi": "失败对他打击很大。",
+        "pinyin": "Shībài duì tā dǎjī hěn dà.",
+        "arti": "Kegagalan itu pukulan berat baginya."
+      },
+      "audio": "kata/6253-51fb"
+    },
+    {
+      "hanzi": "冲击",
+      "pinyin": "chōngjī",
+      "arti": "benturan; dampak keras",
+      "contoh": {
+        "hanzi": "网购冲击了实体店。",
+        "pinyin": "Wǎnggòu chōngjī le shítǐdiàn.",
+        "arti": "Belanja daring memukul toko fisik."
+      },
+      "audio": "kata/51b2-51fb"
+    },
+    {
+      "hanzi": "干扰",
+      "pinyin": "gānrǎo",
+      "arti": "mengganggu (jalannya)",
+      "contoh": {
+        "hanzi": "别干扰他工作。",
+        "pinyin": "Bié gānrǎo tā gōngzuò.",
+        "arti": "Jangan mengganggu pekerjaannya."
+      },
+      "audio": "kata/5e72-6270"
+    },
+    {
+      "hanzi": "妨碍",
+      "pinyin": "fáng'ài",
+      "arti": "merintangi; menghambat",
+      "contoh": {
+        "hanzi": "车停在这里会妨碍交通。",
+        "pinyin": "Chē tíng zài zhèlǐ huì fáng'ài jiāotōng.",
+        "arti": "Mobil yang parkir di sini menghambat lalu lintas."
+      },
+      "audio": "kata/59a8-788d"
+    },
+    {
+      "hanzi": "阻碍",
+      "pinyin": "zǔ'ài",
+      "arti": "menghambat; rintangan",
+      "contoh": {
+        "hanzi": "旧观念阻碍了发展。",
+        "pinyin": "Jiù guānniàn zǔ'ài le fāzhǎn.",
+        "arti": "Pandangan lama menghambat perkembangan."
+      },
+      "audio": "kata/963b-788d"
+    },
+    {
+      "hanzi": "阻挡",
+      "pinyin": "zǔdǎng",
+      "arti": "membendung; menahan",
+      "contoh": {
+        "hanzi": "没有人能阻挡他。",
+        "pinyin": "Méiyǒu rén néng zǔdǎng tā.",
+        "arti": "Tidak ada yang bisa menahannya."
+      },
+      "audio": "kata/963b-6321"
+    },
+    {
+      "hanzi": "障碍",
+      "pinyin": "zhàng'ài",
+      "arti": "halangan",
+      "contoh": {
+        "hanzi": "语言是最大的障碍。",
+        "pinyin": "Yǔyán shì zuì dà de zhàng'ài.",
+        "arti": "Bahasa adalah halangan terbesar."
+      },
+      "audio": "kata/969c-788d"
+    },
+    {
+      "hanzi": "碰撞",
+      "pinyin": "pèngzhuàng",
+      "arti": "bertabrakan",
+      "contoh": {
+        "hanzi": "两辆车发生了碰撞。",
+        "pinyin": "Liǎng liàng chē fāshēng le pèngzhuàng.",
+        "arti": "Dua mobil bertabrakan."
+      }
+    },
+    {
+      "hanzi": "挫折",
+      "pinyin": "cuòzhé",
+      "arti": "kemunduran; kegagalan yang dialami",
+      "contoh": {
+        "hanzi": "人生总会有挫折。",
+        "pinyin": "Rénshēng zǒng huì yǒu cuòzhé.",
+        "arti": "Hidup pasti ada kegagalannya."
+      },
+      "audio": "kata/632b-6298"
+    },
+    {
+      "hanzi": "危机",
+      "pinyin": "wēijī",
+      "arti": "krisis",
+      "contoh": {
+        "hanzi": "公司遇到了危机。",
+        "pinyin": "Gōngsī yùdào le wēijī.",
+        "arti": "Perusahaan menghadapi krisis."
+      },
+      "audio": "kata/5371-673a"
+    },
+    {
+      "hanzi": "误解",
+      "pinyin": "wùjiě",
+      "arti": "salah paham (arti)",
+      "contoh": {
+        "hanzi": "你误解了我的意思。",
+        "pinyin": "Nǐ wùjiě le wǒ de yìsi.",
+        "arti": "Kamu salah memahami maksud saya."
+      },
+      "audio": "kata/8bef-89e3"
+    },
+    {
+      "hanzi": "误",
+      "pinyin": "wù",
+      "arti": "keliru; terlambat karena",
+      "contoh": {
+        "hanzi": "快走吧，别误了飞机。",
+        "pinyin": "Kuài zǒu ba, bié wù le fēijī.",
+        "arti": "Cepat, jangan sampai ketinggalan pesawat."
+      },
+      "audio": "suku/wu4"
+    },
+    {
+      "hanzi": "害",
+      "pinyin": "hài",
+      "arti": "mencelakakan; kerugian",
+      "contoh": {
+        "hanzi": "你别害我。",
+        "pinyin": "Nǐ bié hài wǒ.",
+        "arti": "Jangan celakakan saya."
+      },
+      "audio": "suku/hai4"
+    }
+  ]
+}

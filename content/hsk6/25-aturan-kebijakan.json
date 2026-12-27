@@ -1,0 +1,277 @@
+{
+  "id": "aturan-kebijakan",
+  "judul": "Aturan dan kebijakan",
+  "ringkasan": "Pasal, larangan, izin, pelanggaran, dan sanksi.",
+  "tataBahasa": [
+    {
+      "judul": "Orang atau hal tersebut dengan 该",
+      "pola": "该 + benda (resmi)",
+      "isi": "该 berarti “sudah waktunya” atau “harus”. Dalam bahasa resmi, 该 di depan benda berarti “tersebut”.",
+      "contoh": [
+        {
+          "hanzi": "该公司成立于去年。",
+          "pinyin": "Gāi gōngsī chénglì yú qùnián.",
+          "arti": "Perusahaan tersebut berdiri tahun lalu."
+        },
+        {
+          "hanzi": "该学生没有违规。",
+          "pinyin": "Gāi xuésheng méiyǒu wéiguī.",
+          "arti": "Siswa tersebut tidak melanggar aturan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "政策",
+      "pinyin": "zhèngcè",
+      "arti": "kebijakan (pemerintah)",
+      "contoh": {
+        "hanzi": "政府出了新政策。",
+        "pinyin": "Zhèngfǔ chū le xīn zhèngcè.",
+        "arti": "Pemerintah mengeluarkan kebijakan baru."
+      },
+      "audio": "kata/653f-7b56"
+    },
+    {
+      "hanzi": "法规",
+      "pinyin": "fǎguī",
+      "arti": "peraturan hukum",
+      "contoh": {
+        "hanzi": "大家都要遵守交通法规。",
+        "pinyin": "Dàjiā dōu yào zūnshǒu jiāotōng fǎguī.",
+        "arti": "Semua harus mematuhi peraturan lalu lintas."
+      },
+      "audio": "kata/6cd5-89c4"
+    },
+    {
+      "hanzi": "法定",
+      "pinyin": "fǎdìng",
+      "arti": "ditetapkan undang-undang",
+      "contoh": {
+        "hanzi": "国庆节是法定假日。",
+        "pinyin": "Guóqìng Jié shì fǎdìng jiàrì.",
+        "arti": "Hari Nasional adalah libur resmi."
+      },
+      "audio": "kata/6cd5-5b9a"
+    },
+    {
+      "hanzi": "规范",
+      "pinyin": "guīfàn",
+      "arti": "norma; standar baku",
+      "contoh": {
+        "hanzi": "他的发音很规范。",
+        "pinyin": "Tā de fāyīn hěn guīfàn.",
+        "arti": "Pelafalannya baku."
+      },
+      "audio": "kata/89c4-8303"
+    },
+    {
+      "hanzi": "规矩",
+      "pinyin": "guīju",
+      "arti": "tata krama; aturan (kebiasaan)",
+      "contoh": {
+        "hanzi": "每个家庭都有自己的规矩。",
+        "pinyin": "Měi gè jiātíng dōu yǒu zìjǐ de guīju.",
+        "arti": "Setiap keluarga punya aturannya sendiri."
+      },
+      "audio": "kata/89c4-77e9"
+    },
+    {
+      "hanzi": "纪律",
+      "pinyin": "jìlǜ",
+      "arti": "disiplin; tata tertib",
+      "contoh": {
+        "hanzi": "学生要遵守课堂纪律。",
+        "pinyin": "Xuésheng yào zūnshǒu kètáng jìlǜ.",
+        "arti": "Siswa harus mematuhi tata tertib kelas."
+      },
+      "audio": "kata/7eaa-5f8b"
+    },
+    {
+      "hanzi": "秩序",
+      "pinyin": "zhìxù",
+      "arti": "ketertiban",
+      "contoh": {
+        "hanzi": "请保持秩序，一个一个来。",
+        "pinyin": "Qǐng bǎochí zhìxù, yí gè yí gè lái.",
+        "arti": "Harap tertib, satu per satu."
+      },
+      "audio": "kata/79e9-5e8f"
+    },
+    {
+      "hanzi": "严禁",
+      "pinyin": "yánjìn",
+      "arti": "dilarang keras",
+      "contoh": {
+        "hanzi": "加油站严禁抽烟。",
+        "pinyin": "Jiāyóuzhàn yánjìn chōuyān.",
+        "arti": "Dilarang keras merokok di pom bensin."
+      },
+      "audio": "kata/4e25-7981"
+    },
+    {
+      "hanzi": "不许",
+      "pinyin": "bùxǔ",
+      "arti": "tidak boleh",
+      "contoh": {
+        "hanzi": "上课不许说话。",
+        "pinyin": "Shàngkè bùxǔ shuōhuà.",
+        "arti": "Tidak boleh berbicara saat pelajaran."
+      },
+      "audio": "kata/4e0d-8bb8"
+    },
+    {
+      "hanzi": "不得",
+      "pinyin": "bùdé",
+      "arti": "tidak diperkenankan",
+      "contoh": {
+        "hanzi": "未成年人不得入内。",
+        "pinyin": "Wèi chéngniánrén bùdé rù nèi.",
+        "arti": "Anak di bawah umur tidak diperkenankan masuk."
+      },
+      "audio": "kata/4e0d-5f97"
+    },
+    {
+      "hanzi": "许可",
+      "pinyin": "xǔkě",
+      "arti": "izin; mengizinkan",
+      "contoh": {
+        "hanzi": "没有许可不能进入。",
+        "pinyin": "Méiyǒu xǔkě bù néng jìnrù.",
+        "arti": "Tanpa izin tidak boleh masuk."
+      },
+      "audio": "kata/8bb8-53ef"
+    },
+    {
+      "hanzi": "违规",
+      "pinyin": "wéiguī",
+      "arti": "melanggar aturan",
+      "contoh": {
+        "hanzi": "他因为违规被罚款。",
+        "pinyin": "Tā yīnwèi wéiguī bèi fákuǎn.",
+        "arti": "Dia didenda karena melanggar aturan."
+      }
+    },
+    {
+      "hanzi": "处罚",
+      "pinyin": "chǔfá",
+      "arti": "menjatuhkan sanksi",
+      "contoh": {
+        "hanzi": "学校处罚了那个学生。",
+        "pinyin": "Xuéxiào chǔfá le nàge xuésheng.",
+        "arti": "Sekolah menjatuhkan sanksi pada siswa itu."
+      },
+      "audio": "kata/5904-7f5a"
+    },
+    {
+      "hanzi": "惩罚",
+      "pinyin": "chéngfá",
+      "arti": "menghukum; hukuman",
+      "contoh": {
+        "hanzi": "他受到了惩罚。",
+        "pinyin": "Tā shòudào le chéngfá.",
+        "arti": "Dia mendapat hukuman."
+      },
+      "audio": "kata/60e9-7f5a"
+    },
+    {
+      "hanzi": "警告",
+      "pinyin": "jǐnggào",
+      "arti": "memperingatkan",
+      "contoh": {
+        "hanzi": "警察警告他不要超速。",
+        "pinyin": "Jǐngchá jǐnggào tā búyào chāosù.",
+        "arti": "Polisi memperingatkannya agar tidak mengebut."
+      },
+      "audio": "kata/8b66-544a"
+    },
+    {
+      "hanzi": "监督",
+      "pinyin": "jiāndū",
+      "arti": "mengawasi",
+      "contoh": {
+        "hanzi": "欢迎大家监督我们的工作。",
+        "pinyin": "Huānyíng dàjiā jiāndū wǒmen de gōngzuò.",
+        "arti": "Silakan awasi pekerjaan kami."
+      },
+      "audio": "kata/76d1-7763"
+    },
+    {
+      "hanzi": "追究",
+      "pinyin": "zhuījiū",
+      "arti": "mengusut",
+      "contoh": {
+        "hanzi": "警察会追究他的责任。",
+        "pinyin": "Jǐngchá huì zhuījiū tā de zérèn.",
+        "arti": "Polisi akan mengusut tanggung jawabnya."
+      },
+      "audio": "kata/8ffd-7a76"
+    },
+    {
+      "hanzi": "投诉",
+      "pinyin": "tóusù",
+      "arti": "mengajukan keluhan",
+      "contoh": {
+        "hanzi": "顾客投诉服务态度不好。",
+        "pinyin": "Gùkè tóusù fúwù tàidù bù hǎo.",
+        "arti": "Pelanggan mengeluhkan sikap pelayanan yang buruk."
+      }
+    },
+    {
+      "hanzi": "纠纷",
+      "pinyin": "jiūfēn",
+      "arti": "sengketa",
+      "contoh": {
+        "hanzi": "他们因为房子发生纠纷。",
+        "pinyin": "Tāmen yīnwèi fángzi fāshēng jiūfēn.",
+        "arti": "Mereka bersengketa soal rumah."
+      },
+      "audio": "kata/7ea0-7eb7"
+    },
+    {
+      "hanzi": "赔偿",
+      "pinyin": "péicháng",
+      "arti": "mengganti rugi",
+      "contoh": {
+        "hanzi": "他赔偿了我的损失。",
+        "pinyin": "Tā péicháng le wǒ de sǔnshī.",
+        "arti": "Dia mengganti kerugian saya."
+      },
+      "audio": "kata/8d54-507f"
+    },
+    {
+      "hanzi": "补偿",
+      "pinyin": "bǔcháng",
+      "arti": "kompensasi; menutupi kekurangan",
+      "contoh": {
+        "hanzi": "公司给了他一些补偿。",
+        "pinyin": "Gōngsī gěi le tā yìxiē bǔcháng.",
+        "arti": "Perusahaan memberinya kompensasi."
+      },
+      "audio": "kata/8865-507f"
+    },
+    {
+      "hanzi": "罪",
+      "pinyin": "zuì",
+      "arti": "dosa; kejahatan",
+      "contoh": {
+        "hanzi": "他没有罪。",
+        "pinyin": "Tā méiyǒu zuì.",
+        "arti": "Dia tidak bersalah."
+      },
+      "audio": "suku/zui4"
+    },
+    {
+      "hanzi": "犯",
+      "pinyin": "fàn",
+      "arti": "melakukan (kesalahan); melanggar",
+      "contoh": {
+        "hanzi": "每个人都会犯错误。",
+        "pinyin": "Měi gè rén dōu huì fàn cuòwù.",
+        "arti": "Setiap orang bisa berbuat salah."
+      },
+      "audio": "suku/fan4"
+    }
+  ]
+}

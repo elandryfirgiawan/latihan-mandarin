@@ -1,0 +1,303 @@
+{
+  "id": "takaran",
+  "judul": "Satuan dan angka",
+  "ringkasan": "Milimeter, meter persegi, persentase, dan total.",
+  "tataBahasa": [
+    {
+      "judul": "Naik menjadi dan naik sebesar",
+      "pola": "增长到 / 增长了 + angka",
+      "isi": "到 menyebut hasil akhirnya, 了 menyebut besarnya kenaikan. Keduanya mudah tertukar.",
+      "contoh": [
+        {
+          "hanzi": "人数增长到一百。",
+          "pinyin": "Rénshù zēngzhǎng dào yì bǎi.",
+          "arti": "Jumlah orangnya naik menjadi seratus."
+        },
+        {
+          "hanzi": "人数增长了一百。",
+          "pinyin": "Rénshù zēngzhǎng le yì bǎi.",
+          "arti": "Jumlah orangnya bertambah seratus."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "毫米",
+      "pinyin": "háomǐ",
+      "arti": "milimeter",
+      "contoh": {
+        "hanzi": "这根线只有一毫米宽。",
+        "pinyin": "Zhè gēn xiàn zhǐyǒu yì háomǐ kuān.",
+        "arti": "Garis ini lebarnya hanya satu milimeter."
+      },
+      "audio": "kata/6beb-7c73"
+    },
+    {
+      "hanzi": "毫升",
+      "pinyin": "háoshēng",
+      "arti": "mililiter",
+      "contoh": {
+        "hanzi": "这瓶水是五百毫升。",
+        "pinyin": "Zhè píng shuǐ shì wǔ bǎi háoshēng.",
+        "arti": "Air botol ini lima ratus mililiter."
+      }
+    },
+    {
+      "hanzi": "平方",
+      "pinyin": "píngfāng",
+      "arti": "kuadrat; persegi",
+      "contoh": {
+        "hanzi": "三的平方是九。",
+        "pinyin": "Sān de píngfāng shì jiǔ.",
+        "arti": "Tiga kuadrat adalah sembilan."
+      },
+      "audio": "kata/5e73-65b9"
+    },
+    {
+      "hanzi": "平方米",
+      "pinyin": "píngfāngmǐ",
+      "arti": "meter persegi",
+      "contoh": {
+        "hanzi": "我的房间有十五平方米。",
+        "pinyin": "Wǒ de fángjiān yǒu shíwǔ píngfāngmǐ.",
+        "arti": "Kamar saya lima belas meter persegi."
+      }
+    },
+    {
+      "hanzi": "寸",
+      "pinyin": "cùn",
+      "arti": "cun; satuan panjang 3,3 cm",
+      "contoh": {
+        "hanzi": "这块布长三寸。",
+        "pinyin": "Zhè kuài bù cháng sān cùn.",
+        "arti": "Kain ini panjangnya tiga cun."
+      },
+      "audio": "suku/cun4"
+    },
+    {
+      "hanzi": "百分点",
+      "pinyin": "bǎifēndiǎn",
+      "arti": "poin persentase",
+      "contoh": {
+        "hanzi": "价格上涨了两个百分点。",
+        "pinyin": "Jiàgé shàngzhǎng le liǎng gè bǎifēndiǎn.",
+        "arti": "Harga naik dua poin persentase."
+      }
+    },
+    {
+      "hanzi": "总计",
+      "pinyin": "zǒngjì",
+      "arti": "jumlah total",
+      "contoh": {
+        "hanzi": "费用总计三千元。",
+        "pinyin": "Fèiyong zǒngjì sān qiān yuán.",
+        "arti": "Biayanya total tiga ribu yuan."
+      },
+      "audio": "kata/603b-8ba1"
+    },
+    {
+      "hanzi": "共计",
+      "pinyin": "gòngjì",
+      "arti": "seluruhnya berjumlah",
+      "contoh": {
+        "hanzi": "参加的人共计五百名。",
+        "pinyin": "Cānjiā de rén gòngjì wǔ bǎi míng.",
+        "arti": "Pesertanya seluruhnya lima ratus orang."
+      },
+      "audio": "kata/5171-8ba1"
+    },
+    {
+      "hanzi": "数目",
+      "pinyin": "shùmù",
+      "arti": "bilangan; jumlah",
+      "contoh": {
+        "hanzi": "这个数目不对。",
+        "pinyin": "Zhège shùmù bú duì.",
+        "arti": "Jumlah ini tidak benar."
+      },
+      "audio": "kata/6570-76ee"
+    },
+    {
+      "hanzi": "占比",
+      "pinyin": "zhànbǐ",
+      "arti": "porsi persentase",
+      "contoh": {
+        "hanzi": "年轻人的占比很高。",
+        "pinyin": "Niánqīng rén de zhànbǐ hěn gāo.",
+        "arti": "Porsi anak muda tinggi."
+      }
+    },
+    {
+      "hanzi": "比重",
+      "pinyin": "bǐzhòng",
+      "arti": "proporsi; bobot",
+      "contoh": {
+        "hanzi": "农业的比重在下降。",
+        "pinyin": "Nóngyè de bǐzhòng zài xiàjiàng.",
+        "arti": "Proporsi pertanian sedang menurun."
+      },
+      "audio": "kata/6bd4-91cd"
+    },
+    {
+      "hanzi": "率",
+      "pinyin": "lǜ",
+      "arti": "tingkat; rasio (akhiran)",
+      "contoh": {
+        "hanzi": "这里的出生率很低。",
+        "pinyin": "Zhèlǐ de chūshēnglǜ hěn dī.",
+        "arti": "Tingkat kelahiran di sini rendah."
+      },
+      "audio": "suku/lv4"
+    },
+    {
+      "hanzi": "容量",
+      "pinyin": "róngliàng",
+      "arti": "daya tampung",
+      "contoh": {
+        "hanzi": "这个瓶子的容量是一升。",
+        "pinyin": "Zhège píngzi de róngliàng shì yì shēng.",
+        "arti": "Daya tampung botol ini satu liter."
+      },
+      "audio": "kata/5bb9-91cf"
+    },
+    {
+      "hanzi": "密度",
+      "pinyin": "mìdù",
+      "arti": "kepadatan",
+      "contoh": {
+        "hanzi": "城市的人口密度很高。",
+        "pinyin": "Chéngshì de rénkǒu mìdù hěn gāo.",
+        "arti": "Kepadatan penduduk kota tinggi."
+      },
+      "audio": "kata/5bc6-5ea6"
+    },
+    {
+      "hanzi": "幅度",
+      "pinyin": "fúdù",
+      "arti": "besarnya perubahan",
+      "contoh": {
+        "hanzi": "价格变化的幅度不大。",
+        "pinyin": "Jiàgé biànhuà de fúdù bú dà.",
+        "arti": "Besarnya perubahan harga tidak seberapa."
+      },
+      "audio": "kata/5e45-5ea6"
+    },
+    {
+      "hanzi": "大幅",
+      "pinyin": "dàfú",
+      "arti": "secara besar",
+      "contoh": {
+        "hanzi": "房价大幅上涨。",
+        "pinyin": "Fángjià dàfú shàngzhǎng.",
+        "arti": "Harga rumah naik tajam."
+      }
+    },
+    {
+      "hanzi": "倍增",
+      "pinyin": "bèizēng",
+      "arti": "berlipat ganda",
+      "contoh": {
+        "hanzi": "听了他的话，我信心倍增。",
+        "pinyin": "Tīng le tā de huà, wǒ xìnxīn bèizēng.",
+        "arti": "Mendengar kata-katanya, kepercayaan diri saya berlipat ganda."
+      }
+    },
+    {
+      "hanzi": "加倍",
+      "pinyin": "jiābèi",
+      "arti": "melipatgandakan; dua kali lipat",
+      "contoh": {
+        "hanzi": "他加倍努力地工作。",
+        "pinyin": "Tā jiābèi nǔlì de gōngzuò.",
+        "arti": "Dia bekerja dua kali lebih keras."
+      }
+    },
+    {
+      "hanzi": "番",
+      "pinyin": "fān",
+      "arti": "kali; kata penggolong untuk ucapan atau usaha",
+      "contoh": {
+        "hanzi": "他说了一番感人的话。",
+        "pinyin": "Tā shuō le yì fān gǎnrén de huà.",
+        "arti": "Dia mengucapkan kata-kata yang mengharukan."
+      },
+      "audio": "suku/fan1"
+    },
+    {
+      "hanzi": "成",
+      "pinyin": "chéng",
+      "arti": "sepersepuluh",
+      "contoh": {
+        "hanzi": "客人比昨天多了三成。",
+        "pinyin": "Kèrén bǐ zuótiān duō le sān chéng.",
+        "arti": "Tamunya tiga puluh persen lebih banyak dari kemarin."
+      },
+      "audio": "suku/cheng2"
+    },
+    {
+      "hanzi": "诸多",
+      "pinyin": "zhūduō",
+      "arti": "sejumlah besar",
+      "contoh": {
+        "hanzi": "他有诸多优点。",
+        "pinyin": "Tā yǒu zhūduō yōudiǎn.",
+        "arti": "Dia punya banyak kelebihan."
+      }
+    },
+    {
+      "hanzi": "一系列",
+      "pinyin": "yíxìliè",
+      "arti": "serangkaian",
+      "contoh": {
+        "hanzi": "他们采取了一系列措施。",
+        "pinyin": "Tāmen cǎiqǔ le yíxìliè cuòshī.",
+        "arti": "Mereka mengambil serangkaian langkah."
+      },
+      "audio": "kata/4e00-7cfb-5217"
+    },
+    {
+      "hanzi": "系列",
+      "pinyin": "xìliè",
+      "arti": "seri",
+      "contoh": {
+        "hanzi": "这个系列的书很有意思。",
+        "pinyin": "Zhège xìliè de shū hěn yǒu yìsi.",
+        "arti": "Seri buku ini menarik."
+      },
+      "audio": "kata/7cfb-5217"
+    },
+    {
+      "hanzi": "名额",
+      "pinyin": "míng'é",
+      "arti": "kuota orang",
+      "contoh": {
+        "hanzi": "只剩下两个名额了。",
+        "pinyin": "Zhǐ shèngxià liǎng gè míng'é le.",
+        "arti": "Hanya tersisa dua kuota."
+      },
+      "audio": "kata/540d-989d"
+    },
+    {
+      "hanzi": "房价",
+      "pinyin": "fángjià",
+      "arti": "harga rumah",
+      "contoh": {
+        "hanzi": "大城市的房价很高。",
+        "pinyin": "Dà chéngshì de fángjià hěn gāo.",
+        "arti": "Harga rumah di kota besar tinggi."
+      }
+    },
+    {
+      "hanzi": "足",
+      "pinyin": "zú",
+      "arti": "cukup; penuh",
+      "contoh": {
+        "hanzi": "他休息得很足。",
+        "pinyin": "Tā xiūxi de hěn zú.",
+        "arti": "Istirahatnya cukup."
+      },
+      "audio": "suku/zu2"
+    }
+  ]
+}

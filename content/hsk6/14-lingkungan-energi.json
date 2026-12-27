@@ -1,0 +1,274 @@
+{
+  "id": "lingkungan-energi",
+  "judul": "Energi dan lingkungan",
+  "ringkasan": "Minyak bumi, listrik, emisi, dan penghijauan.",
+  "tataBahasa": [
+    {
+      "judul": "Liter dengan 升",
+      "pola": "angka + 升",
+      "isi": "升 yang berarti “naik” juga satuan “liter”.",
+      "contoh": [
+        {
+          "hanzi": "我每天喝两升水。",
+          "pinyin": "Wǒ měi tiān hē liǎng shēng shuǐ.",
+          "arti": "Saya minum dua liter air setiap hari."
+        },
+        {
+          "hanzi": "这辆车用了五升油。",
+          "pinyin": "Zhè liàng chē yòng le wǔ shēng yóu.",
+          "arti": "Mobil ini menghabiskan lima liter bahan bakar."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "能源",
+      "pinyin": "néngyuán",
+      "arti": "sumber energi",
+      "contoh": {
+        "hanzi": "太阳能是清洁能源。",
+        "pinyin": "Tàiyángnéng shì qīngjié néngyuán.",
+        "arti": "Tenaga surya adalah energi bersih."
+      },
+      "audio": "kata/80fd-6e90"
+    },
+    {
+      "hanzi": "新能源",
+      "pinyin": "xīnnéngyuán",
+      "arti": "energi baru",
+      "contoh": {
+        "hanzi": "新能源汽车越来越多。",
+        "pinyin": "Xīn néngyuán qìchē yuè lái yuè duō.",
+        "arti": "Mobil berenergi baru makin banyak."
+      }
+    },
+    {
+      "hanzi": "太阳能",
+      "pinyin": "tàiyángnéng",
+      "arti": "tenaga surya",
+      "contoh": {
+        "hanzi": "我家用太阳能热水器。",
+        "pinyin": "Wǒ jiā yòng tàiyángnéng rèshuǐqì.",
+        "arti": "Rumah saya memakai pemanas air tenaga surya."
+      },
+      "audio": "kata/592a-9633-80fd"
+    },
+    {
+      "hanzi": "能量",
+      "pinyin": "néngliàng",
+      "arti": "energi; tenaga",
+      "contoh": {
+        "hanzi": "早饭给我们能量。",
+        "pinyin": "Zǎofàn gěi wǒmen néngliàng.",
+        "arti": "Sarapan memberi kita energi."
+      },
+      "audio": "kata/80fd-91cf"
+    },
+    {
+      "hanzi": "电力",
+      "pinyin": "diànlì",
+      "arti": "daya listrik",
+      "contoh": {
+        "hanzi": "这个地区电力不足。",
+        "pinyin": "Zhège dìqū diànlì bùzú.",
+        "arti": "Daya listrik di daerah ini kurang."
+      },
+      "audio": "kata/7535-529b"
+    },
+    {
+      "hanzi": "发电",
+      "pinyin": "fādiàn",
+      "arti": "membangkitkan listrik",
+      "contoh": {
+        "hanzi": "这里用风力发电。",
+        "pinyin": "Zhèlǐ yòng fēnglì fādiàn.",
+        "arti": "Di sini listrik dibangkitkan dengan tenaga angin."
+      },
+      "audio": "kata/53d1-7535"
+    },
+    {
+      "hanzi": "石油",
+      "pinyin": "shíyóu",
+      "arti": "minyak bumi",
+      "contoh": {
+        "hanzi": "那个国家石油很多。",
+        "pinyin": "Nàge guójiā shíyóu hěn duō.",
+        "arti": "Negara itu kaya minyak bumi."
+      },
+      "audio": "kata/77f3-6cb9"
+    },
+    {
+      "hanzi": "天然气",
+      "pinyin": "tiānránqì",
+      "arti": "gas alam",
+      "contoh": {
+        "hanzi": "我们用天然气做饭。",
+        "pinyin": "Wǒmen yòng tiānránqì zuò fàn.",
+        "arti": "Kami memasak dengan gas alam."
+      },
+      "audio": "kata/5929-7136-6c14"
+    },
+    {
+      "hanzi": "煤",
+      "pinyin": "méi",
+      "arti": "batu bara",
+      "contoh": {
+        "hanzi": "以前冬天要烧煤。",
+        "pinyin": "Yǐqián dōngtiān yào shāo méi.",
+        "arti": "Dulu pada musim dingin harus membakar batu bara."
+      },
+      "audio": "suku/mei2"
+    },
+    {
+      "hanzi": "燃料",
+      "pinyin": "ránliào",
+      "arti": "bahan bakar",
+      "contoh": {
+        "hanzi": "飞机的燃料很贵。",
+        "pinyin": "Fēijī de ránliào hěn guì.",
+        "arti": "Bahan bakar pesawat mahal."
+      },
+      "audio": "kata/71c3-6599"
+    },
+    {
+      "hanzi": "气体",
+      "pinyin": "qìtǐ",
+      "arti": "gas; zat gas",
+      "contoh": {
+        "hanzi": "这种气体没有颜色。",
+        "pinyin": "Zhè zhǒng qìtǐ méiyǒu yánsè.",
+        "arti": "Gas ini tidak berwarna."
+      },
+      "audio": "kata/6c14-4f53"
+    },
+    {
+      "hanzi": "液体",
+      "pinyin": "yètǐ",
+      "arti": "cairan",
+      "contoh": {
+        "hanzi": "飞机上不能带太多液体。",
+        "pinyin": "Fēijī shang bù néng dài tài duō yètǐ.",
+        "arti": "Di pesawat tidak boleh membawa terlalu banyak cairan."
+      },
+      "audio": "kata/6db2-4f53"
+    },
+    {
+      "hanzi": "固体",
+      "pinyin": "gùtǐ",
+      "arti": "zat padat",
+      "contoh": {
+        "hanzi": "冰是固体。",
+        "pinyin": "Bīng shì gùtǐ.",
+        "arti": "Es adalah zat padat."
+      },
+      "audio": "kata/56fa-4f53"
+    },
+    {
+      "hanzi": "二氧化碳",
+      "pinyin": "èryǎnghuàtàn",
+      "arti": "karbon dioksida",
+      "contoh": {
+        "hanzi": "植物吸收二氧化碳。",
+        "pinyin": "Zhíwù xīshōu èryǎnghuàtàn.",
+        "arti": "Tumbuhan menyerap karbon dioksida."
+      },
+      "audio": "kata/4e8c-6c27-5316-78b3"
+    },
+    {
+      "hanzi": "低碳",
+      "pinyin": "dītàn",
+      "arti": "rendah karbon",
+      "contoh": {
+        "hanzi": "骑自行车是低碳生活。",
+        "pinyin": "Qí zìxíngchē shì dītàn shēnghuó.",
+        "arti": "Bersepeda adalah gaya hidup rendah karbon."
+      }
+    },
+    {
+      "hanzi": "节能",
+      "pinyin": "jiénéng",
+      "arti": "hemat energi",
+      "contoh": {
+        "hanzi": "这台空调很节能。",
+        "pinyin": "Zhè tái kōngtiáo hěn jiénéng.",
+        "arti": "AC ini hemat energi."
+      },
+      "audio": "kata/8282-80fd"
+    },
+    {
+      "hanzi": "排放",
+      "pinyin": "páifàng",
+      "arti": "membuang (limbah, gas)",
+      "contoh": {
+        "hanzi": "汽车排放的气体有害。",
+        "pinyin": "Qìchē páifàng de qìtǐ yǒuhài.",
+        "arti": "Gas buangan mobil berbahaya."
+      }
+    },
+    {
+      "hanzi": "绿化",
+      "pinyin": "lǜhuà",
+      "arti": "penghijauan",
+      "contoh": {
+        "hanzi": "小区的绿化很好。",
+        "pinyin": "Xiǎoqū de lǜhuà hěn hǎo.",
+        "arti": "Penghijauan kompleks ini bagus."
+      },
+      "audio": "kata/7eff-5316"
+    },
+    {
+      "hanzi": "生态",
+      "pinyin": "shēngtài",
+      "arti": "ekologi",
+      "contoh": {
+        "hanzi": "我们要保护生态环境。",
+        "pinyin": "Wǒmen yào bǎohù shēngtài huánjìng.",
+        "arti": "Kita harus melindungi lingkungan ekologi."
+      },
+      "audio": "kata/751f-6001"
+    },
+    {
+      "hanzi": "再生",
+      "pinyin": "zàishēng",
+      "arti": "terbarukan; hidup lagi",
+      "contoh": {
+        "hanzi": "水是可再生资源。",
+        "pinyin": "Shuǐ shì kě zàishēng zīyuán.",
+        "arti": "Air adalah sumber daya terbarukan."
+      }
+    },
+    {
+      "hanzi": "融化",
+      "pinyin": "rónghuà",
+      "arti": "mencair",
+      "contoh": {
+        "hanzi": "春天来了，冰雪融化了。",
+        "pinyin": "Chūntiān lái le, bīngxuě rónghuà le.",
+        "arti": "Musim semi tiba, es dan salju mencair."
+      },
+      "audio": "kata/878d-5316"
+    },
+    {
+      "hanzi": "噪声",
+      "pinyin": "zàoshēng",
+      "arti": "kebisingan",
+      "contoh": {
+        "hanzi": "工厂的噪声很大。",
+        "pinyin": "Gōngchǎng de zàoshēng hěn dà.",
+        "arti": "Kebisingan pabrik ini tinggi."
+      }
+    },
+    {
+      "hanzi": "消耗",
+      "pinyin": "xiāohào",
+      "arti": "menghabiskan (tenaga, bahan)",
+      "contoh": {
+        "hanzi": "跑步消耗很多能量。",
+        "pinyin": "Pǎobù xiāohào hěn duō néngliàng.",
+        "arti": "Berlari menghabiskan banyak energi."
+      },
+      "audio": "kata/6d88-8017"
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "id": "bantuan-kerja",
+  "judul": "Membantu dan bekerja sama",
+  "ringkasan": "Koordinasi, jaminan, semangat, dan pemeliharaan.",
+  "tataBahasa": [
+    {
+      "judul": "Memengaruhi dengan 作用",
+      "pola": "作用 (benda) / 作用于",
+      "isi": "作用 berarti “fungsi, pengaruh”. Sebagai kata kerja dipakai dengan 于: “bekerja pada”.",
+      "contoh": [
+        {
+          "hanzi": "这种药起了作用。",
+          "pinyin": "Zhè zhǒng yào qǐ le zuòyòng.",
+          "arti": "Obat ini berpengaruh."
+        },
+        {
+          "hanzi": "药物作用于神经。",
+          "pinyin": "Yàowù zuòyòng yú shénjīng.",
+          "arti": "Obat bekerja pada saraf."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "协助",
+      "pinyin": "xiézhù",
+      "arti": "membantu tugas",
+      "contoh": {
+        "hanzi": "请你协助他完成工作。",
+        "pinyin": "Qǐng nǐ xiézhù tā wánchéng gōngzuò.",
+        "arti": "Tolong bantu dia menyelesaikan pekerjaan."
+      },
+      "audio": "kata/534f-52a9"
+    },
+    {
+      "hanzi": "协调",
+      "pinyin": "xiétiáo",
+      "arti": "mengoordinasikan; selaras",
+      "contoh": {
+        "hanzi": "他负责协调各部门的工作。",
+        "pinyin": "Tā fùzé xiétiáo gè bùmén de gōngzuò.",
+        "arti": "Dia mengoordinasikan pekerjaan antarbagian."
+      },
+      "audio": "kata/534f-8c03"
+    },
+    {
+      "hanzi": "辅助",
+      "pinyin": "fǔzhù",
+      "arti": "bantu; penunjang",
+      "contoh": {
+        "hanzi": "这是辅助材料。",
+        "pinyin": "Zhè shì fǔzhù cáiliào.",
+        "arti": "Ini bahan penunjang."
+      },
+      "audio": "kata/8f85-52a9"
+    },
+    {
+      "hanzi": "支撑",
+      "pinyin": "zhīchēng",
+      "arti": "menyangga; menopang",
+      "contoh": {
+        "hanzi": "家人支撑着他走下去。",
+        "pinyin": "Jiārén zhīchēng zhe tā zǒu xiàqù.",
+        "arti": "Keluarga menopangnya untuk terus maju."
+      },
+      "audio": "kata/652f-6491"
+    },
+    {
+      "hanzi": "求助",
+      "pinyin": "qiúzhù",
+      "arti": "minta bantuan",
+      "contoh": {
+        "hanzi": "他向警察求助。",
+        "pinyin": "Tā xiàng jǐngchá qiúzhù.",
+        "arti": "Dia meminta bantuan polisi."
+      }
+    },
+    {
+      "hanzi": "求",
+      "pinyin": "qiú",
+      "arti": "memohon; mencari",
+      "contoh": {
+        "hanzi": "我求你别走。",
+        "pinyin": "Wǒ qiú nǐ bié zǒu.",
+        "arti": "Saya mohon jangan pergi."
+      },
+      "audio": "suku/qiu2"
+    },
+    {
+      "hanzi": "保障",
+      "pinyin": "bǎozhàng",
+      "arti": "jaminan; menjamin",
+      "contoh": {
+        "hanzi": "法律保障我们的权利。",
+        "pinyin": "Fǎlǜ bǎozhàng wǒmen de quánlì.",
+        "arti": "Hukum menjamin hak kita."
+      },
+      "audio": "kata/4fdd-969c"
+    },
+    {
+      "hanzi": "维护",
+      "pinyin": "wéihù",
+      "arti": "memelihara; menjaga",
+      "contoh": {
+        "hanzi": "大家要维护公共秩序。",
+        "pinyin": "Dàjiā yào wéihù gōnggòng zhìxù.",
+        "arti": "Semua harus menjaga ketertiban umum."
+      },
+      "audio": "kata/7ef4-62a4"
+    },
+    {
+      "hanzi": "巩固",
+      "pinyin": "gǒnggù",
+      "arti": "memantapkan",
+      "contoh": {
+        "hanzi": "复习可以巩固知识。",
+        "pinyin": "Fùxí kěyǐ gǒnggù zhīshi.",
+        "arti": "Mengulang pelajaran memantapkan pengetahuan."
+      },
+      "audio": "kata/5de9-56fa"
+    },
+    {
+      "hanzi": "强化",
+      "pinyin": "qiánghuà",
+      "arti": "menguatkan; intensif",
+      "contoh": {
+        "hanzi": "他参加了汉语强化班。",
+        "pinyin": "Tā cānjiā le Hànyǔ qiánghuà bān.",
+        "arti": "Dia ikut kelas intensif bahasa Mandarin."
+      },
+      "audio": "kata/5f3a-5316"
+    },
+    {
+      "hanzi": "鼓舞",
+      "pinyin": "gǔwǔ",
+      "arti": "mengobarkan semangat",
+      "contoh": {
+        "hanzi": "他的话鼓舞了大家。",
+        "pinyin": "Tā de huà gǔwǔ le dàjiā.",
+        "arti": "Kata-katanya mengobarkan semangat semua orang."
+      },
+      "audio": "kata/9f13-821e"
+    },
+    {
+      "hanzi": "激励",
+      "pinyin": "jīlì",
+      "arti": "memotivasi",
+      "contoh": {
+        "hanzi": "老师激励我们努力学习。",
+        "pinyin": "Lǎoshī jīlì wǒmen nǔlì xuéxí.",
+        "arti": "Guru memotivasi kami belajar giat."
+      },
+      "audio": "kata/6fc0-52b1"
+    },
+    {
+      "hanzi": "激发",
+      "pinyin": "jīfā",
+      "arti": "membangkitkan (minat)",
+      "contoh": {
+        "hanzi": "故事激发了孩子的兴趣。",
+        "pinyin": "Gùshi jīfā le háizi de xìngqù.",
+        "arti": "Cerita itu membangkitkan minat anak."
+      },
+      "audio": "kata/6fc0-53d1"
+    },
+    {
+      "hanzi": "启发",
+      "pinyin": "qǐfā",
+      "arti": "memberi ilham; pencerahan",
+      "contoh": {
+        "hanzi": "这本书给了我很大启发。",
+        "pinyin": "Zhè běn shū gěi le wǒ hěn dà qǐfā.",
+        "arti": "Buku ini memberi saya banyak ilham."
+      },
+      "audio": "kata/542f-53d1"
+    },
+    {
+      "hanzi": "启示",
+      "pinyin": "qǐshì",
+      "arti": "petunjuk hikmah",
+      "contoh": {
+        "hanzi": "这个故事给人启示。",
+        "pinyin": "Zhège gùshi gěi rén qǐshì.",
+        "arti": "Cerita ini memberi hikmah."
+      },
+      "audio": "kata/542f-793a"
+    },
+    {
+      "hanzi": "打动",
+      "pinyin": "dǎdòng",
+      "arti": "menyentuh hati",
+      "contoh": {
+        "hanzi": "她的歌声打动了我。",
+        "pinyin": "Tā de gēshēng dǎdòng le wǒ.",
+        "arti": "Nyanyiannya menyentuh hati saya."
+      }
+    },
+    {
+      "hanzi": "提示",
+      "pinyin": "tíshì",
+      "arti": "petunjuk; mengingatkan",
+      "contoh": {
+        "hanzi": "老师给了我一个提示。",
+        "pinyin": "Lǎoshī gěi le wǒ yí gè tíshì.",
+        "arti": "Guru memberi saya satu petunjuk."
+      },
+      "audio": "kata/63d0-793a"
+    },
+    {
+      "hanzi": "借鉴",
+      "pinyin": "jièjiàn",
+      "arti": "mengambil contoh dari",
+      "contoh": {
+        "hanzi": "我们可以借鉴别人的经验。",
+        "pinyin": "Wǒmen kěyǐ jièjiàn biérén de jīngyàn.",
+        "arti": "Kita bisa mengambil contoh dari pengalaman orang lain."
+      },
+      "audio": "kata/501f-9274"
+    },
+    {
+      "hanzi": "纠正",
+      "pinyin": "jiūzhèng",
+      "arti": "mengoreksi",
+      "contoh": {
+        "hanzi": "老师纠正了我的发音。",
+        "pinyin": "Lǎoshī jiūzhèng le wǒ de fāyīn.",
+        "arti": "Guru mengoreksi pelafalan saya."
+      },
+      "audio": "kata/7ea0-6b63"
+    },
+    {
+      "hanzi": "弥补",
+      "pinyin": "míbǔ",
+      "arti": "menutupi (kekurangan)",
+      "contoh": {
+        "hanzi": "努力可以弥补不足。",
+        "pinyin": "Nǔlì kěyǐ míbǔ bùzú.",
+        "arti": "Usaha bisa menutupi kekurangan."
+      },
+      "audio": "kata/5f25-8865"
+    },
+    {
+      "hanzi": "补",
+      "pinyin": "bǔ",
+      "arti": "menambal; melengkapi",
+      "contoh": {
+        "hanzi": "他在补衣服。",
+        "pinyin": "Tā zài bǔ yīfu.",
+        "arti": "Dia sedang menambal baju."
+      },
+      "audio": "suku/bu3"
+    },
+    {
+      "hanzi": "解",
+      "pinyin": "jiě",
+      "arti": "melepas (ikatan); memecahkan",
+      "contoh": {
+        "hanzi": "这道数学题很难解。",
+        "pinyin": "Zhè dào shùxué tí hěn nán jiě.",
+        "arti": "Soal matematika ini sulit dipecahkan."
+      },
+      "audio": "suku/jie3"
+    },
+    {
+      "hanzi": "消除",
+      "pinyin": "xiāochú",
+      "arti": "menghapus; menghilangkan",
+      "contoh": {
+        "hanzi": "运动能消除紧张。",
+        "pinyin": "Yùndòng néng xiāochú jǐnzhāng.",
+        "arti": "Olahraga bisa menghilangkan ketegangan."
+      },
+      "audio": "kata/6d88-9664"
+    },
+    {
+      "hanzi": "消灭",
+      "pinyin": "xiāomiè",
+      "arti": "membasmi",
+      "contoh": {
+        "hanzi": "他们想消灭所有的老鼠。",
+        "pinyin": "Tāmen xiǎng xiāomiè suǒyǒu de lǎoshǔ.",
+        "arti": "Mereka ingin membasmi semua tikus."
+      },
+      "audio": "kata/6d88-706d"
+    },
+    {
+      "hanzi": "排除",
+      "pinyin": "páichú",
+      "arti": "menyingkirkan; mengesampingkan",
+      "contoh": {
+        "hanzi": "不能排除这种可能。",
+        "pinyin": "Bù néng páichú zhè zhǒng kěnéng.",
+        "arti": "Kemungkinan ini tidak bisa dikesampingkan."
+      },
+      "audio": "kata/6392-9664"
+    }
+  ]
+}

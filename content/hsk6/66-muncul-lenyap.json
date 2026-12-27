@@ -1,0 +1,298 @@
+{
+  "id": "muncul-lenyap",
+  "judul": "Muncul, tampak, dan berakhir",
+  "ringkasan": "Memperlihatkan, menyembunyikan, memancarkan, dan mendarat.",
+  "tataBahasa": [
+    {
+      "judul": "Muncul dari tempat dengan 出来",
+      "pola": "kata kerja + 出来",
+      "isi": "出来 setelah kata kerja dapat berarti sesuatu menjadi tampak atau diketahui.",
+      "contoh": [
+        {
+          "hanzi": "我看出来他不高兴。",
+          "pinyin": "Wǒ kàn chūlái tā bù gāoxìng.",
+          "arti": "Saya bisa melihat dia tidak senang."
+        },
+        {
+          "hanzi": "他想出来一个办法。",
+          "pinyin": "Tā xiǎng chūlái yí gè bànfǎ.",
+          "arti": "Dia mendapat sebuah cara."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "呈现",
+      "pinyin": "chéngxiàn",
+      "arti": "menampakkan",
+      "contoh": {
+        "hanzi": "城市呈现出新的景象。",
+        "pinyin": "Chéngshì chéngxiàn chū xīn de jǐngxiàng.",
+        "arti": "Kota menampakkan pemandangan baru."
+      },
+      "audio": "kata/5448-73b0"
+    },
+    {
+      "hanzi": "出示",
+      "pinyin": "chūshì",
+      "arti": "menunjukkan (dokumen)",
+      "contoh": {
+        "hanzi": "请出示您的护照。",
+        "pinyin": "Qǐng chūshì nín de hùzhào.",
+        "arti": "Tunjukkan paspor Anda."
+      }
+    },
+    {
+      "hanzi": "暴露",
+      "pinyin": "bàolù",
+      "arti": "terbongkar; terpapar",
+      "contoh": {
+        "hanzi": "他的秘密暴露了。",
+        "pinyin": "Tā de mìmì bàolù le.",
+        "arti": "Rahasianya terbongkar."
+      },
+      "audio": "kata/66b4-9732"
+    },
+    {
+      "hanzi": "露",
+      "pinyin": "lòu",
+      "arti": "tersingkap; menampakkan",
+      "contoh": {
+        "hanzi": "她笑的时候露出了牙。",
+        "pinyin": "Tā xiào de shíhou lòu chū le yá.",
+        "arti": "Saat tertawa giginya tampak."
+      },
+      "audio": "suku/lou4"
+    },
+    {
+      "hanzi": "隐藏",
+      "pinyin": "yǐncáng",
+      "arti": "menyembunyikan",
+      "contoh": {
+        "hanzi": "他隐藏了自己的感情。",
+        "pinyin": "Tā yǐncáng le zìjǐ de gǎnqíng.",
+        "arti": "Dia menyembunyikan perasaannya."
+      },
+      "audio": "kata/9690-85cf"
+    },
+    {
+      "hanzi": "涌现",
+      "pinyin": "yǒngxiàn",
+      "arti": "bermunculan",
+      "contoh": {
+        "hanzi": "近来涌现了很多新作家。",
+        "pinyin": "Jìnlái yǒngxiàn le hěn duō xīn zuòjiā.",
+        "arti": "Belakangan bermunculan banyak penulis baru."
+      },
+      "audio": "kata/6d8c-73b0"
+    },
+    {
+      "hanzi": "兴起",
+      "pinyin": "xīngqǐ",
+      "arti": "bangkit; mulai marak",
+      "contoh": {
+        "hanzi": "网购在城市里兴起。",
+        "pinyin": "Wǎnggòu zài chéngshì li xīngqǐ.",
+        "arti": "Belanja daring mulai marak di kota."
+      },
+      "audio": "kata/5174-8d77"
+    },
+    {
+      "hanzi": "来临",
+      "pinyin": "láilín",
+      "arti": "datang menjelang",
+      "contoh": {
+        "hanzi": "冬天来临了。",
+        "pinyin": "Dōngtiān láilín le.",
+        "arti": "Musim dingin telah tiba."
+      },
+      "audio": "kata/6765-4e34"
+    },
+    {
+      "hanzi": "引发",
+      "pinyin": "yǐnfā",
+      "arti": "memicu",
+      "contoh": {
+        "hanzi": "这件事引发了讨论。",
+        "pinyin": "Zhè jiàn shì yǐnfā le tǎolùn.",
+        "arti": "Hal ini memicu diskusi."
+      }
+    },
+    {
+      "hanzi": "引入",
+      "pinyin": "yǐnrù",
+      "arti": "memasukkan; memperkenalkan",
+      "contoh": {
+        "hanzi": "学校引入了新设备。",
+        "pinyin": "Xuéxiào yǐnrù le xīn shèbèi.",
+        "arti": "Sekolah memasukkan peralatan baru."
+      },
+      "audio": "kata/5f15-5165"
+    },
+    {
+      "hanzi": "引",
+      "pinyin": "yǐn",
+      "arti": "menarik; memancing",
+      "contoh": {
+        "hanzi": "他的话引得大家笑了。",
+        "pinyin": "Tā de huà yǐn de dàjiā xiào le.",
+        "arti": "Kata-katanya memancing tawa semua orang."
+      },
+      "audio": "suku/yin3"
+    },
+    {
+      "hanzi": "散发",
+      "pinyin": "sànfā",
+      "arti": "menyebarkan (bau, selebaran)",
+      "contoh": {
+        "hanzi": "花儿散发着香味。",
+        "pinyin": "Huār sànfā zhe xiāngwèi.",
+        "arti": "Bunga itu menebarkan wangi."
+      },
+      "audio": "kata/6563-53d1"
+    },
+    {
+      "hanzi": "散",
+      "pinyin": "sǎn",
+      "arti": "berantakan; terurai",
+      "contoh": {
+        "hanzi": "她的头发散了。",
+        "pinyin": "Tā de tóufa sǎn le.",
+        "arti": "Rambutnya terurai."
+      },
+      "audio": "suku/san3"
+    },
+    {
+      "hanzi": "分散",
+      "pinyin": "fēnsàn",
+      "arti": "terpencar; mengalihkan (perhatian)",
+      "contoh": {
+        "hanzi": "手机会分散注意力。",
+        "pinyin": "Shǒujī huì fēnsàn zhùyìlì.",
+        "arti": "Ponsel bisa mengalihkan perhatian."
+      },
+      "audio": "kata/5206-6563"
+    },
+    {
+      "hanzi": "释放",
+      "pinyin": "shìfàng",
+      "arti": "melepaskan; membebaskan",
+      "contoh": {
+        "hanzi": "他需要释放压力。",
+        "pinyin": "Tā xūyào shìfàng yālì.",
+        "arti": "Dia perlu melepaskan tekanan."
+      },
+      "audio": "kata/91ca-653e"
+    },
+    {
+      "hanzi": "发光",
+      "pinyin": "fāguāng",
+      "arti": "bercahaya",
+      "contoh": {
+        "hanzi": "星星在天上发光。",
+        "pinyin": "Xīngxing zài tiānshàng fāguāng.",
+        "arti": "Bintang bercahaya di langit."
+      }
+    },
+    {
+      "hanzi": "照明",
+      "pinyin": "zhàomíng",
+      "arti": "penerangan",
+      "contoh": {
+        "hanzi": "房间的照明不好。",
+        "pinyin": "Fángjiān de zhàomíng bù hǎo.",
+        "arti": "Penerangan kamarnya kurang baik."
+      },
+      "audio": "kata/7167-660e"
+    },
+    {
+      "hanzi": "点燃",
+      "pinyin": "diǎnrán",
+      "arti": "menyulut",
+      "contoh": {
+        "hanzi": "他点燃了一支烟。",
+        "pinyin": "Tā diǎnrán le yì zhī yān.",
+        "arti": "Dia menyulut sebatang rokok."
+      },
+      "audio": "kata/70b9-71c3"
+    },
+    {
+      "hanzi": "冒",
+      "pinyin": "mào",
+      "arti": "mengepul; memberanikan diri",
+      "contoh": {
+        "hanzi": "水开了，正在冒热气。",
+        "pinyin": "Shuǐ kāi le, zhèngzài mào rèqì.",
+        "arti": "Airnya mendidih, mengepulkan uap panas."
+      },
+      "audio": "suku/mao4"
+    },
+    {
+      "hanzi": "落地",
+      "pinyin": "luòdì",
+      "arti": "mendarat; menyentuh tanah",
+      "contoh": {
+        "hanzi": "飞机已经安全落地。",
+        "pinyin": "Fēijī yǐjīng ānquán luòdì.",
+        "arti": "Pesawat sudah mendarat dengan selamat."
+      },
+      "audio": "kata/843d-5730"
+    },
+    {
+      "hanzi": "陷入",
+      "pinyin": "xiànrù",
+      "arti": "terperosok ke dalam",
+      "contoh": {
+        "hanzi": "公司陷入了困难。",
+        "pinyin": "Gōngsī xiànrù le kùnnan.",
+        "arti": "Perusahaan terperosok dalam kesulitan."
+      },
+      "audio": "kata/9677-5165"
+    },
+    {
+      "hanzi": "浮",
+      "pinyin": "fú",
+      "arti": "mengapung",
+      "contoh": {
+        "hanzi": "水面上浮着几片叶子。",
+        "pinyin": "Shuǐmiàn shang fú zhe jǐ piàn yèzi.",
+        "arti": "Di permukaan air mengapung beberapa helai daun."
+      },
+      "audio": "suku/fu2"
+    },
+    {
+      "hanzi": "漂",
+      "pinyin": "piāo",
+      "arti": "terapung; hanyut",
+      "contoh": {
+        "hanzi": "小船在湖上漂着。",
+        "pinyin": "Xiǎochuán zài hú shang piāo zhe.",
+        "arti": "Perahu kecil terapung di danau."
+      },
+      "audio": "suku/piao1"
+    },
+    {
+      "hanzi": "中断",
+      "pinyin": "zhōngduàn",
+      "arti": "terputus di tengah jalan",
+      "contoh": {
+        "hanzi": "比赛因为下雨中断了。",
+        "pinyin": "Bǐsài yīnwèi xià yǔ zhōngduàn le.",
+        "arti": "Pertandingan terhenti karena hujan."
+      },
+      "audio": "kata/4e2d-65ad"
+    },
+    {
+      "hanzi": "覆盖",
+      "pinyin": "fùgài",
+      "arti": "menutupi; menjangkau",
+      "contoh": {
+        "hanzi": "大雪覆盖了整个城市。",
+        "pinyin": "Dàxuě fùgài le zhěnggè chéngshì.",
+        "arti": "Salju tebal menutupi seluruh kota."
+      },
+      "audio": "kata/8986-76d6"
+    }
+  ]
+}
