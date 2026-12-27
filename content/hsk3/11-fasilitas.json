@@ -1,0 +1,260 @@
+{
+  "id": "fasilitas",
+  "judul": "Kota dan fasilitas umum",
+  "ringkasan": "Bank, perpustakaan, lift, dan lingkungan tempat tinggal.",
+  "tataBahasa": [
+    {
+      "judul": "Akan, bisa, dan rapat: 会 sebagai kata benda",
+      "pola": "开 + 会",
+      "isi": "会 yang sudah Anda kenal sebagai “bisa” atau “akan” juga dapat menjadi kata benda yang berarti rapat atau pertemuan. Arti ini muncul dalam 会议, 晚会, dan 开会.",
+      "contoh": [
+        {
+          "hanzi": "今天下午有一个会。",
+          "pinyin": "Jīntiān xiàwǔ yǒu yí gè huì.",
+          "arti": "Siang ini ada satu rapat."
+        },
+        {
+          "hanzi": "他会开车。",
+          "pinyin": "Tā huì kāichē.",
+          "arti": "Dia bisa menyetir."
+        }
+      ]
+    },
+    {
+      "judul": "Berdiri dan stasiun: 站",
+      "pola": "站 + 在 + tempat",
+      "isi": "Sebagai kata benda 站 berarti halte atau stasiun. Sebagai kata kerja artinya berdiri, sering diikuti 在 dan tempatnya.",
+      "contoh": [
+        {
+          "hanzi": "他站在电梯前面。",
+          "pinyin": "Tā zhàn zài diàntī qiánmiàn.",
+          "arti": "Dia berdiri di depan lift."
+        },
+        {
+          "hanzi": "我在下一站下车。",
+          "pinyin": "Wǒ zài xià yí zhàn xià chē.",
+          "arti": "Saya turun di halte berikutnya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "城市",
+      "pinyin": "chéngshì",
+      "arti": "kota",
+      "contoh": {
+        "hanzi": "这个城市很大。",
+        "pinyin": "Zhège chéngshì hěn dà.",
+        "arti": "Kota ini besar."
+      },
+      "audio": "kata/57ce-5e02"
+    },
+    {
+      "hanzi": "市",
+      "pinyin": "shì",
+      "arti": "kota (administratif); pasar",
+      "contoh": {
+        "hanzi": "我家不在市中心。",
+        "pinyin": "Wǒ jiā bú zài shì zhōngxīn.",
+        "arti": "Rumah saya tidak di pusat kota."
+      },
+      "audio": "suku/shi4"
+    },
+    {
+      "hanzi": "国家",
+      "pinyin": "guójiā",
+      "arti": "negara",
+      "contoh": {
+        "hanzi": "你去过哪些国家？",
+        "pinyin": "Nǐ qù guo nǎxiē guójiā?",
+        "arti": "Negara mana saja yang pernah kamu kunjungi?"
+      },
+      "audio": "kata/56fd-5bb6"
+    },
+    {
+      "hanzi": "世界",
+      "pinyin": "shìjiè",
+      "arti": "dunia",
+      "contoh": {
+        "hanzi": "我想看看世界。",
+        "pinyin": "Wǒ xiǎng kàn kan shìjiè.",
+        "arti": "Saya ingin melihat dunia."
+      },
+      "audio": "kata/4e16-754c"
+    },
+    {
+      "hanzi": "街",
+      "pinyin": "jiē",
+      "arti": "jalan; jalan pertokoan",
+      "contoh": {
+        "hanzi": "街上有很多小店。",
+        "pinyin": "Jiē shang yǒu hěn duō xiǎo diàn.",
+        "arti": "Di jalan itu ada banyak toko kecil."
+      },
+      "audio": "suku/jie1"
+    },
+    {
+      "hanzi": "马路",
+      "pinyin": "mǎlù",
+      "arti": "jalan raya",
+      "contoh": {
+        "hanzi": "过马路要小心。",
+        "pinyin": "Guò mǎlù yào xiǎoxīn.",
+        "arti": "Menyeberang jalan harus hati-hati."
+      },
+      "audio": "kata/9a6c-8def"
+    },
+    {
+      "hanzi": "小区",
+      "pinyin": "xiǎoqū",
+      "arti": "kompleks perumahan",
+      "contoh": {
+        "hanzi": "我们小区很安静。",
+        "pinyin": "Wǒmen xiǎoqū hěn ānjìng.",
+        "arti": "Kompleks kami tenang."
+      }
+    },
+    {
+      "hanzi": "宾馆",
+      "pinyin": "bīnguǎn",
+      "arti": "penginapan; wisma",
+      "contoh": {
+        "hanzi": "宾馆离车站很近。",
+        "pinyin": "Bīnguǎn lí chēzhàn hěn jìn.",
+        "arti": "Penginapannya dekat dari stasiun."
+      },
+      "audio": "kata/5bbe-9986"
+    },
+    {
+      "hanzi": "银行",
+      "pinyin": "yínháng",
+      "arti": "bank",
+      "contoh": {
+        "hanzi": "我要去银行换钱。",
+        "pinyin": "Wǒ yào qù yínháng huàn qián.",
+        "arti": "Saya mau ke bank menukar uang."
+      },
+      "audio": "kata/94f6-884c"
+    },
+    {
+      "hanzi": "图书馆",
+      "pinyin": "túshūguǎn",
+      "arti": "perpustakaan",
+      "contoh": {
+        "hanzi": "我在图书馆借了两本书。",
+        "pinyin": "Wǒ zài túshūguǎn jiè le liǎng běn shū.",
+        "arti": "Saya meminjam dua buku di perpustakaan."
+      },
+      "audio": "kata/56fe-4e66-9986"
+    },
+    {
+      "hanzi": "体育馆",
+      "pinyin": "tǐyùguǎn",
+      "arti": "gedung olahraga",
+      "contoh": {
+        "hanzi": "他们在体育馆打篮球。",
+        "pinyin": "Tāmen zài tǐyùguǎn dǎ lánqiú.",
+        "arti": "Mereka bermain basket di gedung olahraga."
+      },
+      "audio": "kata/4f53-80b2-9986"
+    },
+    {
+      "hanzi": "卫生间",
+      "pinyin": "wèishēngjiān",
+      "arti": "kamar mandi; toilet",
+      "contoh": {
+        "hanzi": "卫生间在二楼。",
+        "pinyin": "Wèishēngjiān zài èr lóu.",
+        "arti": "Kamar mandinya di lantai dua."
+      }
+    },
+    {
+      "hanzi": "楼梯",
+      "pinyin": "lóutī",
+      "arti": "tangga",
+      "contoh": {
+        "hanzi": "电梯坏了，走楼梯吧。",
+        "pinyin": "Diàntī huài le, zǒu lóutī ba.",
+        "arti": "Liftnya rusak, lewat tangga saja."
+      },
+      "audio": "kata/697c-68af"
+    },
+    {
+      "hanzi": "电梯",
+      "pinyin": "diàntī",
+      "arti": "lift; eskalator",
+      "contoh": {
+        "hanzi": "我们坐电梯上去。",
+        "pinyin": "Wǒmen zuò diàntī shàngqù.",
+        "arti": "Kita naik dengan lift."
+      },
+      "audio": "kata/7535-68af"
+    },
+    {
+      "hanzi": "层",
+      "pinyin": "céng",
+      "arti": "lantai; lapisan",
+      "contoh": {
+        "hanzi": "这个楼有二十层。",
+        "pinyin": "Zhège lóu yǒu èrshí céng.",
+        "arti": "Gedung ini ada dua puluh lantai."
+      },
+      "audio": "suku/ceng2"
+    },
+    {
+      "hanzi": "外地",
+      "pinyin": "wàidì",
+      "arti": "daerah lain; luar kota",
+      "contoh": {
+        "hanzi": "他去外地工作了。",
+        "pinyin": "Tā qù wàidì gōngzuò le.",
+        "arti": "Dia pergi bekerja di luar kota."
+      },
+      "audio": "kata/5916-5730"
+    },
+    {
+      "hanzi": "红绿灯",
+      "pinyin": "hóng-lǜdēng",
+      "arti": "lampu lalu lintas",
+      "contoh": {
+        "hanzi": "前面有红绿灯。",
+        "pinyin": "Qiánmiàn yǒu hónglǜdēng.",
+        "arti": "Di depan ada lampu lalu lintas."
+      }
+    },
+    {
+      "hanzi": "环境",
+      "pinyin": "huánjìng",
+      "arti": "lingkungan",
+      "contoh": {
+        "hanzi": "这里的环境很好。",
+        "pinyin": "Zhèlǐ de huánjìng hěn hǎo.",
+        "arti": "Lingkungan di sini bagus."
+      },
+      "audio": "kata/73af-5883"
+    },
+    {
+      "hanzi": "安静",
+      "pinyin": "ānjìng",
+      "arti": "tenang; sunyi",
+      "contoh": {
+        "hanzi": "请安静！",
+        "pinyin": "Qǐng ānjìng!",
+        "arti": "Harap tenang!"
+      },
+      "audio": "kata/5b89-9759"
+    },
+    {
+      "hanzi": "方便",
+      "pinyin": "fāngbiàn",
+      "arti": "praktis; mudah",
+      "contoh": {
+        "hanzi": "这里坐地铁很方便。",
+        "pinyin": "Zhèlǐ zuò dìtiě hěn fāngbiàn.",
+        "arti": "Naik MRT dari sini praktis."
+      },
+      "audio": "kata/65b9-4fbf"
+    }
+  ]
+}

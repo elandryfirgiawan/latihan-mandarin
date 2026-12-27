@@ -1,0 +1,237 @@
+{
+  "id": "rasa",
+  "judul": "Makanan, minuman, dan rasa",
+  "ringkasan": "Memesan dari menu, rasa manis, lapar, dan haus.",
+  "tataBahasa": [
+    {
+      "judul": "Terlalu dan agak: 太, 有点儿, 有些",
+      "pola": "有点儿 / 有些 + sifat",
+      "isi": "有点儿 dan 有些 sebelum kata sifat berarti “agak”, biasanya untuk hal yang kurang disukai. 太…了 berarti “terlalu”.",
+      "contoh": [
+        {
+          "hanzi": "这个蛋糕有点儿甜。",
+          "pinyin": "Zhège dàngāo yǒudiǎnr tián.",
+          "arti": "Kue ini agak manis."
+        },
+        {
+          "hanzi": "我有些累。",
+          "pinyin": "Wǒ yǒuxiē lèi.",
+          "arti": "Saya agak lelah."
+        }
+      ]
+    },
+    {
+      "judul": "Hasil makan dengan 饱 dan 完",
+      "pola": "kata kerja + hasil",
+      "isi": "Kata setelah kata kerja menyebut hasilnya: 吃饱 makan sampai kenyang, 吃完 makan sampai habis. Bentuk ingkarnya memakai 没.",
+      "contoh": [
+        {
+          "hanzi": "我吃饱了。",
+          "pinyin": "Wǒ chī bǎo le.",
+          "arti": "Saya sudah kenyang."
+        },
+        {
+          "hanzi": "他没吃饱。",
+          "pinyin": "Tā méi chī bǎo.",
+          "arti": "Dia belum kenyang."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "菜单",
+      "pinyin": "càidān",
+      "arti": "menu",
+      "contoh": {
+        "hanzi": "请给我看一下菜单。",
+        "pinyin": "Qǐng gěi wǒ kàn yíxià càidān.",
+        "arti": "Tolong perlihatkan menunya."
+      },
+      "audio": "kata/83dc-5355"
+    },
+    {
+      "hanzi": "糖",
+      "pinyin": "táng",
+      "arti": "gula; permen",
+      "contoh": {
+        "hanzi": "孩子们都喜欢吃糖。",
+        "pinyin": "Háizimen dōu xǐhuan chī táng.",
+        "arti": "Anak-anak semua suka makan permen."
+      },
+      "audio": "suku/tang2"
+    },
+    {
+      "hanzi": "蛋糕",
+      "pinyin": "dàngāo",
+      "arti": "kue bolu; kue tar",
+      "contoh": {
+        "hanzi": "妈妈给我做了生日蛋糕。",
+        "pinyin": "Māma gěi wǒ zuò le shēngrì dàngāo.",
+        "arti": "Ibu membuatkan saya kue ulang tahun."
+      },
+      "audio": "kata/86cb-7cd5"
+    },
+    {
+      "hanzi": "冰激凌",
+      "pinyin": "bīngjīlíng",
+      "arti": "es krim",
+      "contoh": {
+        "hanzi": "天气太热了，我想吃冰激凌。",
+        "pinyin": "Tiānqì tài rè le, wǒ xiǎng chī bīngjīlíng.",
+        "arti": "Cuacanya panas sekali, saya ingin makan es krim."
+      }
+    },
+    {
+      "hanzi": "香蕉",
+      "pinyin": "xiāngjiāo",
+      "arti": "pisang",
+      "contoh": {
+        "hanzi": "这些香蕉很甜。",
+        "pinyin": "Zhèxiē xiāngjiāo hěn tián.",
+        "arti": "Pisang-pisang ini manis."
+      },
+      "audio": "kata/9999-8549"
+    },
+    {
+      "hanzi": "西瓜",
+      "pinyin": "xīguā",
+      "arti": "semangka",
+      "contoh": {
+        "hanzi": "夏天吃西瓜很舒服。",
+        "pinyin": "Xiàtiān chī xīguā hěn shūfu.",
+        "arti": "Makan semangka di musim panas terasa segar."
+      },
+      "audio": "kata/897f-74dc"
+    },
+    {
+      "hanzi": "方便面",
+      "pinyin": "fāngbiànmiàn",
+      "arti": "mi instan",
+      "contoh": {
+        "hanzi": "他晚上常吃方便面。",
+        "pinyin": "Tā wǎnshang cháng chī fāngbiànmiàn.",
+        "arti": "Dia sering makan mi instan di malam hari."
+      }
+    },
+    {
+      "hanzi": "矿泉水",
+      "pinyin": "kuàngquánshuǐ",
+      "arti": "air mineral",
+      "contoh": {
+        "hanzi": "我买了一瓶矿泉水。",
+        "pinyin": "Wǒ mǎi le yì píng kuàngquánshuǐ.",
+        "arti": "Saya membeli sebotol air mineral."
+      }
+    },
+    {
+      "hanzi": "饮料",
+      "pinyin": "yǐnliào",
+      "arti": "minuman",
+      "contoh": {
+        "hanzi": "你想喝什么饮料？",
+        "pinyin": "Nǐ xiǎng hē shénme yǐnliào?",
+        "arti": "Kamu ingin minum minuman apa?"
+      },
+      "audio": "kata/996e-6599"
+    },
+    {
+      "hanzi": "啤酒",
+      "pinyin": "píjiǔ",
+      "arti": "bir",
+      "contoh": {
+        "hanzi": "爸爸有时喝一点儿啤酒。",
+        "pinyin": "Bàba yǒushí hē yìdiǎnr píjiǔ.",
+        "arti": "Ayah kadang-kadang minum sedikit bir."
+      },
+      "audio": "kata/5564-9152"
+    },
+    {
+      "hanzi": "酒",
+      "pinyin": "jiǔ",
+      "arti": "minuman beralkohol",
+      "contoh": {
+        "hanzi": "开车不能喝酒。",
+        "pinyin": "Kāichē bù néng hē jiǔ.",
+        "arti": "Kalau menyetir tidak boleh minum alkohol."
+      },
+      "audio": "suku/jiu3"
+    },
+    {
+      "hanzi": "甜",
+      "pinyin": "tián",
+      "arti": "manis",
+      "contoh": {
+        "hanzi": "这个蛋糕太甜了。",
+        "pinyin": "Zhège dàngāo tài tián le.",
+        "arti": "Kue ini terlalu manis."
+      },
+      "audio": "suku/tian2"
+    },
+    {
+      "hanzi": "饱",
+      "pinyin": "bǎo",
+      "arti": "kenyang",
+      "contoh": {
+        "hanzi": "我吃饱了，谢谢。",
+        "pinyin": "Wǒ chī bǎo le, xièxie.",
+        "arti": "Saya sudah kenyang, terima kasih."
+      },
+      "audio": "suku/bao3"
+    },
+    {
+      "hanzi": "饿",
+      "pinyin": "è",
+      "arti": "lapar",
+      "contoh": {
+        "hanzi": "我饿了，我们去吃饭吧。",
+        "pinyin": "Wǒ è le, wǒmen qù chī fàn ba.",
+        "arti": "Saya lapar, ayo kita makan."
+      },
+      "audio": "suku/e4"
+    },
+    {
+      "hanzi": "渴",
+      "pinyin": "kě",
+      "arti": "haus",
+      "contoh": {
+        "hanzi": "你渴不渴？",
+        "pinyin": "Nǐ kě bu kě?",
+        "arti": "Kamu haus tidak?"
+      },
+      "audio": "suku/ke3"
+    },
+    {
+      "hanzi": "尝",
+      "pinyin": "cháng",
+      "arti": "mencicipi",
+      "contoh": {
+        "hanzi": "你尝一下这个菜。",
+        "pinyin": "Nǐ cháng yíxià zhège cài.",
+        "arti": "Coba cicipi masakan ini."
+      },
+      "audio": "suku/chang2"
+    },
+    {
+      "hanzi": "新鲜",
+      "pinyin": "xīnxiān",
+      "arti": "segar",
+      "contoh": {
+        "hanzi": "这家店的水果很新鲜。",
+        "pinyin": "Zhè jiā diàn de shuǐguǒ hěn xīnxiān.",
+        "arti": "Buah di toko ini segar."
+      },
+      "audio": "kata/65b0-9c9c"
+    },
+    {
+      "hanzi": "外卖",
+      "pinyin": "wàimài",
+      "arti": "makanan pesan antar",
+      "contoh": {
+        "hanzi": "今天我们叫外卖吧。",
+        "pinyin": "Jīntiān wǒmen jiào wàimài ba.",
+        "arti": "Hari ini kita pesan antar saja."
+      }
+    }
+  ]
+}

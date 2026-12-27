@@ -1,0 +1,259 @@
+{
+  "id": "media",
+  "judul": "Berita, surel, dan foto",
+  "ringkasan": "Mengirim, menerima, memotret, dan mematikan ponsel.",
+  "tataBahasa": [
+    {
+      "judul": "Menyebut penerima dengan 给",
+      "pola": "kata kerja + 给 + orang + benda",
+      "isi": "给 bisa diletakkan setelah kata kerja seperti 发, 借, dan 送 untuk menyebut penerimanya.",
+      "contoh": [
+        {
+          "hanzi": "我把照片发给你。",
+          "pinyin": "Wǒ bǎ zhàopiàn fā gěi nǐ.",
+          "arti": "Saya kirimkan fotonya kepadamu."
+        },
+        {
+          "hanzi": "他借给我一个相机。",
+          "pinyin": "Tā jiè gěi wǒ yí gè xiàngjī.",
+          "arti": "Dia meminjamkan sebuah kamera kepada saya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "新闻",
+      "pinyin": "xīnwén",
+      "arti": "berita",
+      "contoh": {
+        "hanzi": "爸爸每天看新闻。",
+        "pinyin": "Bàba měi tiān kàn xīnwén.",
+        "arti": "Ayah menonton berita setiap hari."
+      },
+      "audio": "kata/65b0-95fb"
+    },
+    {
+      "hanzi": "报纸",
+      "pinyin": "bàozhǐ",
+      "arti": "koran",
+      "contoh": {
+        "hanzi": "现在看报纸的人很少。",
+        "pinyin": "Xiànzài kàn bàozhǐ de rén hěn shǎo.",
+        "arti": "Sekarang sedikit orang yang membaca koran."
+      },
+      "audio": "kata/62a5-7eb8"
+    },
+    {
+      "hanzi": "网站",
+      "pinyin": "wǎngzhàn",
+      "arti": "situs web",
+      "contoh": {
+        "hanzi": "这个网站很有用。",
+        "pinyin": "Zhège wǎngzhàn hěn yǒuyòng.",
+        "arti": "Situs web ini berguna."
+      }
+    },
+    {
+      "hanzi": "邮件",
+      "pinyin": "yóujiàn",
+      "arti": "surel; kiriman pos",
+      "contoh": {
+        "hanzi": "我给经理发了邮件。",
+        "pinyin": "Wǒ gěi jīnglǐ fā le yóujiàn.",
+        "arti": "Saya mengirim surel ke manajer."
+      }
+    },
+    {
+      "hanzi": "邮箱",
+      "pinyin": "yóuxiāng",
+      "arti": "alamat surel; kotak surat",
+      "contoh": {
+        "hanzi": "你的邮箱是什么？",
+        "pinyin": "Nǐ de yóuxiāng shì shénme?",
+        "arti": "Apa alamat surelmu?"
+      }
+    },
+    {
+      "hanzi": "电子书",
+      "pinyin": "diànzǐshū",
+      "arti": "buku elektronik",
+      "contoh": {
+        "hanzi": "我喜欢看电子书。",
+        "pinyin": "Wǒ xǐhuan kàn diànzǐshū.",
+        "arti": "Saya suka membaca buku elektronik."
+      }
+    },
+    {
+      "hanzi": "耳机",
+      "pinyin": "ěrjī",
+      "arti": "penyuara telinga; earphone",
+      "contoh": {
+        "hanzi": "我的耳机坏了。",
+        "pinyin": "Wǒ de ěrjī huài le.",
+        "arti": "Earphone saya rusak."
+      }
+    },
+    {
+      "hanzi": "关",
+      "pinyin": "guān",
+      "arti": "menutup; mematikan",
+      "contoh": {
+        "hanzi": "请关门。",
+        "pinyin": "Qǐng guān mén.",
+        "arti": "Tolong tutup pintunya."
+      },
+      "audio": "suku/guan1"
+    },
+    {
+      "hanzi": "关机",
+      "pinyin": "guānjī",
+      "arti": "mematikan perangkat",
+      "contoh": {
+        "hanzi": "请大家关机。",
+        "pinyin": "Qǐng dàjiā guānjī.",
+        "arti": "Mohon semuanya mematikan ponsel."
+      }
+    },
+    {
+      "hanzi": "开机",
+      "pinyin": "kāijī",
+      "arti": "menyalakan perangkat",
+      "contoh": {
+        "hanzi": "我的电脑不能开机了。",
+        "pinyin": "Wǒ de diànnǎo bù néng kāijī le.",
+        "arti": "Komputer saya tidak bisa menyala."
+      }
+    },
+    {
+      "hanzi": "相机",
+      "pinyin": "xiàngjī",
+      "arti": "kamera",
+      "contoh": {
+        "hanzi": "这个相机很贵。",
+        "pinyin": "Zhège xiàngjī hěn guì.",
+        "arti": "Kamera ini mahal."
+      }
+    },
+    {
+      "hanzi": "照",
+      "pinyin": "zhào",
+      "arti": "menyinari; memotret; bercermin",
+      "contoh": {
+        "hanzi": "这张照得很好。",
+        "pinyin": "Zhè zhāng zhào de hěn hǎo.",
+        "arti": "Foto yang ini bagus hasilnya."
+      },
+      "audio": "suku/zhao4"
+    },
+    {
+      "hanzi": "照相",
+      "pinyin": "zhàoxiàng",
+      "arti": "berfoto",
+      "contoh": {
+        "hanzi": "我们一起照相吧。",
+        "pinyin": "Wǒmen yìqǐ zhàoxiàng ba.",
+        "arti": "Ayo kita berfoto bersama."
+      },
+      "audio": "kata/7167-76f8"
+    },
+    {
+      "hanzi": "照片",
+      "pinyin": "zhàopiàn",
+      "arti": "foto",
+      "contoh": {
+        "hanzi": "这张照片真好看。",
+        "pinyin": "Zhè zhāng zhàopiàn zhēn hǎokàn.",
+        "arti": "Foto ini sungguh bagus."
+      },
+      "audio": "kata/7167-7247"
+    },
+    {
+      "hanzi": "拍照",
+      "pinyin": "pāizhào",
+      "arti": "memotret",
+      "contoh": {
+        "hanzi": "这里可以拍照吗？",
+        "pinyin": "Zhèlǐ kěyǐ pāizhào ma?",
+        "arti": "Apakah boleh memotret di sini?"
+      },
+      "audio": "kata/62cd-7167"
+    },
+    {
+      "hanzi": "张",
+      "pinyin": "zhāng",
+      "arti": "kata penggolong untuk benda lembaran",
+      "contoh": {
+        "hanzi": "我买了两张票。",
+        "pinyin": "Wǒ mǎi le liǎng zhāng piào.",
+        "arti": "Saya membeli dua lembar tiket."
+      },
+      "audio": "suku/zhang1"
+    },
+    {
+      "hanzi": "号码",
+      "pinyin": "hàomǎ",
+      "arti": "nomor",
+      "contoh": {
+        "hanzi": "你的手机号码是多少？",
+        "pinyin": "Nǐ de shǒujī hàomǎ shì duōshao?",
+        "arti": "Berapa nomor ponselmu?"
+      },
+      "audio": "kata/53f7-7801"
+    },
+    {
+      "hanzi": "信",
+      "pinyin": "xìn",
+      "arti": "surat; percaya",
+      "contoh": {
+        "hanzi": "他给我写了一封信。",
+        "pinyin": "Tā gěi wǒ xiě le yì fēng xìn.",
+        "arti": "Dia menulis surat untuk saya."
+      },
+      "audio": "suku/xin4"
+    },
+    {
+      "hanzi": "封",
+      "pinyin": "fēng",
+      "arti": "kata penggolong untuk surat",
+      "contoh": {
+        "hanzi": "我收到了三封邮件。",
+        "pinyin": "Wǒ shōudào le sān fēng yóujiàn.",
+        "arti": "Saya menerima tiga surel."
+      },
+      "audio": "suku/feng1"
+    },
+    {
+      "hanzi": "发",
+      "pinyin": "fā",
+      "arti": "mengirim",
+      "contoh": {
+        "hanzi": "我发给你照片。",
+        "pinyin": "Wǒ fā gěi nǐ zhàopiàn.",
+        "arti": "Saya kirimkan fotonya kepadamu."
+      },
+      "audio": "suku/fa1"
+    },
+    {
+      "hanzi": "收",
+      "pinyin": "shōu",
+      "arti": "menyimpan; memungut",
+      "contoh": {
+        "hanzi": "下雨了，快收衣服！",
+        "pinyin": "Xià yǔ le, kuài shōu yīfu!",
+        "arti": "Hujan, cepat angkat jemurannya!"
+      },
+      "audio": "suku/shou1"
+    },
+    {
+      "hanzi": "收到",
+      "pinyin": "shōudào",
+      "arti": "menerima",
+      "contoh": {
+        "hanzi": "你收到我的邮件了吗？",
+        "pinyin": "Nǐ shōudào wǒ de yóujiàn le ma?",
+        "arti": "Kamu sudah menerima surel saya?"
+      }
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": "hubungan",
+  "judul": "Berbicara dan membantu",
+  "ringkasan": "Hubungan, percakapan, mencari informasi, dan bantuan.",
+  "tataBahasa": [
+    {
+      "judul": "Dua bunyi untuk 干",
+      "pola": "干 gàn / 干 gān",
+      "isi": "Dibaca gàn, 干 berarti mengerjakan dan terdengar santai. Dalam 干净 (bersih) dibaca gān.",
+      "contoh": [
+        {
+          "hanzi": "你想干什么？",
+          "pinyin": "Nǐ xiǎng gàn shénme?",
+          "arti": "Kamu mau melakukan apa?"
+        },
+        {
+          "hanzi": "房间很干净。",
+          "pinyin": "Fángjiān hěn gānjìng.",
+          "arti": "Kamarnya bersih."
+        }
+      ]
+    },
+    {
+      "judul": "Kepada siapa: 向, 对, dan 跟",
+      "pola": "向 / 对 / 跟 + orang + kata kerja",
+      "isi": "向 berarti ke arah atau kepada, 对 berarti kepada, dan 跟 berarti bersama atau dengan. Semuanya diletakkan sebelum kata kerja.",
+      "contoh": [
+        {
+          "hanzi": "我应该向他学习。",
+          "pinyin": "Wǒ yīnggāi xiàng tā xuéxí.",
+          "arti": "Saya seharusnya belajar darinya."
+        },
+        {
+          "hanzi": "他对我说了这件事。",
+          "pinyin": "Tā duì wǒ shuō le zhè jiàn shì.",
+          "arti": "Dia menceritakan hal ini kepada saya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "关系",
+      "pinyin": "guānxì",
+      "arti": "hubungan",
+      "contoh": {
+        "hanzi": "他们的关系很好。",
+        "pinyin": "Tāmen de guānxì hěn hǎo.",
+        "arti": "Hubungan mereka baik."
+      },
+      "audio": "kata/5173-7cfb"
+    },
+    {
+      "hanzi": "关注",
+      "pinyin": "guānzhù",
+      "arti": "menaruh perhatian; mengikuti (berita, akun)",
+      "contoh": {
+        "hanzi": "大家都很关注这件事。",
+        "pinyin": "Dàjiā dōu hěn guānzhù zhè jiàn shì.",
+        "arti": "Semua orang memperhatikan hal ini."
+      }
+    },
+    {
+      "hanzi": "讲",
+      "pinyin": "jiǎng",
+      "arti": "menceritakan; menjelaskan",
+      "contoh": {
+        "hanzi": "老师讲得很清楚。",
+        "pinyin": "Lǎoshī jiǎng de hěn qīngchu.",
+        "arti": "Guru menjelaskan dengan jelas."
+      },
+      "audio": "suku/jiang3"
+    },
+    {
+      "hanzi": "对话",
+      "pinyin": "duìhuà",
+      "arti": "percakapan; dialog",
+      "contoh": {
+        "hanzi": "请听下面的对话。",
+        "pinyin": "Qǐng tīng xiàmiàn de duìhuà.",
+        "arti": "Dengarkan percakapan berikut."
+      },
+      "audio": "kata/5bf9-8bdd"
+    },
+    {
+      "hanzi": "语言",
+      "pinyin": "yǔyán",
+      "arti": "bahasa",
+      "contoh": {
+        "hanzi": "你会说几种语言？",
+        "pinyin": "Nǐ huì shuō jǐ zhǒng yǔyán?",
+        "arti": "Kamu bisa berapa bahasa?"
+      },
+      "audio": "kata/8bed-8a00"
+    },
+    {
+      "hanzi": "查",
+      "pinyin": "chá",
+      "arti": "mencari (informasi); mengecek",
+      "contoh": {
+        "hanzi": "我上网查一下。",
+        "pinyin": "Wǒ shàngwǎng chá yíxià.",
+        "arti": "Saya cari dulu di internet."
+      },
+      "audio": "suku/cha2"
+    },
+    {
+      "hanzi": "向",
+      "pinyin": "xiàng",
+      "arti": "kepada; menuju",
+      "contoh": {
+        "hanzi": "他向我走过来。",
+        "pinyin": "Tā xiàng wǒ zǒu guòlái.",
+        "arti": "Dia berjalan ke arah saya."
+      },
+      "audio": "suku/xiang4"
+    },
+    {
+      "hanzi": "干",
+      "pinyin": "gàn",
+      "arti": "mengerjakan",
+      "contoh": {
+        "hanzi": "你在干什么？",
+        "pinyin": "Nǐ zài gàn shénme?",
+        "arti": "Kamu sedang apa?"
+      },
+      "audio": "suku/gan4"
+    },
+    {
+      "hanzi": "帮助",
+      "pinyin": "bāngzhù",
+      "arti": "menolong; bantuan",
+      "contoh": {
+        "hanzi": "谢谢你的帮助。",
+        "pinyin": "Xièxie nǐ de bāngzhù.",
+        "arti": "Terima kasih atas bantuanmu."
+      },
+      "audio": "kata/5e2e-52a9"
+    },
+    {
+      "hanzi": "纸",
+      "pinyin": "zhǐ",
+      "arti": "kertas",
+      "contoh": {
+        "hanzi": "请给我一张纸。",
+        "pinyin": "Qǐng gěi wǒ yì zhāng zhǐ.",
+        "arti": "Tolong beri saya selembar kertas."
+      },
+      "audio": "suku/zhi3"
+    },
+    {
+      "hanzi": "来自",
+      "pinyin": "láizì",
+      "arti": "berasal dari",
+      "contoh": {
+        "hanzi": "他来自北方。",
+        "pinyin": "Tā láizì běifāng.",
+        "arti": "Dia berasal dari wilayah utara."
+      },
+      "audio": "kata/6765-81ea"
+    },
+    {
+      "hanzi": "不见",
+      "pinyin": "bújiàn",
+      "arti": "hilang; tidak kelihatan",
+      "contoh": {
+        "hanzi": "我的钱包不见了。",
+        "pinyin": "Wǒ de qiánbāo bújiàn le.",
+        "arti": "Dompet saya hilang."
+      },
+      "audio": "kata/4e0d-89c1"
+    }
+  ]
+}

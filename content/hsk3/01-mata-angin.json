@@ -1,0 +1,273 @@
+{
+  "id": "mata-angin",
+  "judul": "Mata angin dan tempat",
+  "ringkasan": "Utara, selatan, timur, barat, serta membaca peta.",
+  "tataBahasa": [
+    {
+      "judul": "Menunjukkan arah dengan 往",
+      "pola": "往 + arah + kata kerja",
+      "isi": "往 (wǎng) berarti “ke arah”. Kata arah bisa berupa mata angin atau kiri, kanan, depan, dan belakang. Letaknya selalu sebelum kata kerja.",
+      "contoh": [
+        {
+          "hanzi": "往南走。",
+          "pinyin": "Wǎng nán zǒu.",
+          "arti": "Jalan ke selatan."
+        },
+        {
+          "hanzi": "到路口往右走。",
+          "pinyin": "Dào lùkǒu wǎng yòu zǒu.",
+          "arti": "Di persimpangan, jalan ke kanan."
+        }
+      ]
+    },
+    {
+      "judul": "Urutan mata angin gabungan",
+      "pola": "东 / 西 + 南 / 北",
+      "isi": "Bahasa Mandarin menyebut timur atau barat lebih dahulu, kebalikan dari bahasa Indonesia. Jadi “timur laut” adalah 东北 dan “barat daya” adalah 西南.",
+      "contoh": [
+        {
+          "hanzi": "学校在城市的东北边。",
+          "pinyin": "Xuéxiào zài chéngshì de dōngběibian.",
+          "arti": "Sekolah itu ada di timur laut kota."
+        },
+        {
+          "hanzi": "我家在西南边。",
+          "pinyin": "Wǒ jiā zài xīnánbian.",
+          "arti": "Rumah saya di sebelah barat daya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "东",
+      "pinyin": "dōng",
+      "arti": "timur",
+      "contoh": {
+        "hanzi": "往东走五分钟就到。",
+        "pinyin": "Wǎng dōng zǒu wǔ fēnzhōng jiù dào.",
+        "arti": "Jalan ke timur lima menit, langsung sampai."
+      },
+      "audio": "suku/dong1"
+    },
+    {
+      "hanzi": "南",
+      "pinyin": "nán",
+      "arti": "selatan",
+      "contoh": {
+        "hanzi": "我家在学校南边。",
+        "pinyin": "Wǒ jiā zài xuéxiào nánbian.",
+        "arti": "Rumah saya di sebelah selatan sekolah."
+      },
+      "audio": "suku/nan2"
+    },
+    {
+      "hanzi": "西",
+      "pinyin": "xī",
+      "arti": "barat",
+      "contoh": {
+        "hanzi": "请往西走。",
+        "pinyin": "Qǐng wǎng xī zǒu.",
+        "arti": "Silakan jalan ke barat."
+      },
+      "audio": "suku/xi1"
+    },
+    {
+      "hanzi": "北",
+      "pinyin": "běi",
+      "arti": "utara",
+      "contoh": {
+        "hanzi": "图书馆在北边。",
+        "pinyin": "Túshūguǎn zài běibian.",
+        "arti": "Perpustakaan ada di sebelah utara."
+      },
+      "audio": "suku/bei3"
+    },
+    {
+      "hanzi": "东北",
+      "pinyin": "dōngběi",
+      "arti": "timur laut",
+      "contoh": {
+        "hanzi": "他是东北人。",
+        "pinyin": "Tā shì Dōngběi rén.",
+        "arti": "Dia orang dari timur laut Tiongkok."
+      },
+      "audio": "kata/4e1c-5317"
+    },
+    {
+      "hanzi": "东南",
+      "pinyin": "dōngnán",
+      "arti": "tenggara",
+      "contoh": {
+        "hanzi": "这个城市在中国东南。",
+        "pinyin": "Zhège chéngshì zài Zhōngguó dōngnán.",
+        "arti": "Kota ini berada di tenggara Tiongkok."
+      },
+      "audio": "kata/4e1c-5357"
+    },
+    {
+      "hanzi": "西北",
+      "pinyin": "xīběi",
+      "arti": "barat laut",
+      "contoh": {
+        "hanzi": "西北的冬天很冷。",
+        "pinyin": "Xīběi de dōngtiān hěn lěng.",
+        "arti": "Musim dingin di barat laut sangat dingin."
+      },
+      "audio": "kata/897f-5317"
+    },
+    {
+      "hanzi": "西南",
+      "pinyin": "xīnán",
+      "arti": "barat daya",
+      "contoh": {
+        "hanzi": "我想去西南旅游。",
+        "pinyin": "Wǒ xiǎng qù xīnán lǚyóu.",
+        "arti": "Saya ingin berwisata ke barat daya."
+      },
+      "audio": "kata/897f-5357"
+    },
+    {
+      "hanzi": "东方",
+      "pinyin": "dōngfāng",
+      "arti": "timur; dunia Timur",
+      "contoh": {
+        "hanzi": "太阳从东方出来。",
+        "pinyin": "Tàiyáng cóng dōngfāng chūlái.",
+        "arti": "Matahari terbit dari timur."
+      },
+      "audio": "kata/4e1c-65b9"
+    },
+    {
+      "hanzi": "西方",
+      "pinyin": "xīfāng",
+      "arti": "barat; dunia Barat",
+      "contoh": {
+        "hanzi": "他很了解西方文化。",
+        "pinyin": "Tā hěn liǎojiě xīfāng wénhuà.",
+        "arti": "Dia sangat memahami budaya Barat."
+      },
+      "audio": "kata/897f-65b9"
+    },
+    {
+      "hanzi": "南方",
+      "pinyin": "nánfāng",
+      "arti": "wilayah selatan",
+      "contoh": {
+        "hanzi": "南方经常下雨。",
+        "pinyin": "Nánfāng jīngcháng xià yǔ.",
+        "arti": "Di wilayah selatan sering hujan."
+      },
+      "audio": "kata/5357-65b9"
+    },
+    {
+      "hanzi": "北方",
+      "pinyin": "běifāng",
+      "arti": "wilayah utara",
+      "contoh": {
+        "hanzi": "北方人爱吃面条儿。",
+        "pinyin": "Běifāng rén ài chī miàntiáor.",
+        "arti": "Orang utara gemar makan mi."
+      },
+      "audio": "kata/5317-65b9"
+    },
+    {
+      "hanzi": "中",
+      "pinyin": "zhōng",
+      "arti": "tengah; di dalam",
+      "contoh": {
+        "hanzi": "他是我们三个人中最高的。",
+        "pinyin": "Tā shì wǒmen sān gè rén zhōng zuì gāo de.",
+        "arti": "Dia yang paling tinggi di antara kami bertiga."
+      },
+      "audio": "suku/zhong1"
+    },
+    {
+      "hanzi": "中间",
+      "pinyin": "zhōngjiān",
+      "arti": "di tengah; di antara",
+      "contoh": {
+        "hanzi": "我坐在他们中间。",
+        "pinyin": "Wǒ zuò zài tāmen zhōngjiān.",
+        "arti": "Saya duduk di antara mereka."
+      },
+      "audio": "kata/4e2d-95f4"
+    },
+    {
+      "hanzi": "方向",
+      "pinyin": "fāngxiàng",
+      "arti": "arah",
+      "contoh": {
+        "hanzi": "你走错方向了。",
+        "pinyin": "Nǐ zǒu cuò fāngxiàng le.",
+        "arti": "Kamu salah arah."
+      },
+      "audio": "kata/65b9-5411"
+    },
+    {
+      "hanzi": "地图",
+      "pinyin": "dìtú",
+      "arti": "peta",
+      "contoh": {
+        "hanzi": "我在看中国地图。",
+        "pinyin": "Wǒ zài kàn Zhōngguó dìtú.",
+        "arti": "Saya sedang melihat peta Tiongkok."
+      },
+      "audio": "kata/5730-56fe"
+    },
+    {
+      "hanzi": "地方",
+      "pinyin": "dìfang",
+      "arti": "tempat",
+      "contoh": {
+        "hanzi": "这个地方真漂亮。",
+        "pinyin": "Zhège dìfang zhēn piàoliang.",
+        "arti": "Tempat ini sungguh indah."
+      },
+      "audio": "kata/5730-65b9"
+    },
+    {
+      "hanzi": "地点",
+      "pinyin": "dìdiǎn",
+      "arti": "lokasi",
+      "contoh": {
+        "hanzi": "请告诉我见面的地点。",
+        "pinyin": "Qǐng gàosu wǒ jiànmiàn de dìdiǎn.",
+        "arti": "Tolong beri tahu saya lokasi pertemuannya."
+      },
+      "audio": "kata/5730-70b9"
+    },
+    {
+      "hanzi": "附近",
+      "pinyin": "fùjìn",
+      "arti": "sekitar; di dekat",
+      "contoh": {
+        "hanzi": "附近有银行吗？",
+        "pinyin": "Fùjìn yǒu yínháng ma?",
+        "arti": "Apakah ada bank di sekitar sini?"
+      },
+      "audio": "kata/9644-8fd1"
+    },
+    {
+      "hanzi": "路口",
+      "pinyin": "lùkǒu",
+      "arti": "persimpangan jalan",
+      "contoh": {
+        "hanzi": "到路口往左走。",
+        "pinyin": "Dào lùkǒu wǎng zuǒ zǒu.",
+        "arti": "Di persimpangan, jalan ke kiri."
+      },
+      "audio": "kata/8def-53e3"
+    },
+    {
+      "hanzi": "路边",
+      "pinyin": "lùbiān",
+      "arti": "tepi jalan",
+      "contoh": {
+        "hanzi": "他的车在路边。",
+        "pinyin": "Tā de chē zài lùbiān.",
+        "arti": "Mobilnya ada di tepi jalan."
+      }
+    }
+  ]
+}
