@@ -16,6 +16,7 @@ Buka file pelajaran di `content/hsk1/`, `content/hsk2/`, `content/hsk3/`, `conte
 
 - Contoh kalimat harus memuat katanya dan hanya memakai huruf dari tingkat itu dan tingkat di bawahnya.
 - Tulis perubahan nada 不 dan 一 sesuai pengucapannya, misalnya `bú shì` dan `yí gè`.
+- Beri spasi di antara kata pada pinyin, misalnya `Wǒ shì xuéshēng`. Latihan menyusun kalimat memakai spasi ini untuk membagi kalimat menjadi kata.
 - `audio` boleh dihapus. Tanpa rekaman, kata dibacakan oleh suara perangkat pengguna.
 - Jalankan `npm test` sebelum mengirim.
 

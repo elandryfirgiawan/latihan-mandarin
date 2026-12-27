@@ -5,14 +5,14 @@ Website gratis dan open source untuk belajar bahasa Mandarin dari nol, dalam bah
 ## Isi
 
 - **Dasar:** pinyin, empat nada dengan latihan tebak nada, dan guratan Hanzi.
-- **HSK 1 sampai 6:** 5.334 kata dalam 242 pelajaran, masing-masing dengan contoh kalimat, tata bahasa, kartu, latihan menulis, dan kuis.
+- **HSK 1 sampai 6:** 5.334 kata dalam 242 pelajaran, masing-masing dengan contoh kalimat, tata bahasa, kartu, latihan menulis, latihan menyimak dan menyusun kalimat, dan kuis.
 - **Ulasan:** kartu diulang dengan jarak 1, 3, 7, 14, lalu 30 hari.
 
 Progres disimpan di browser. Tidak ada akun dan tidak ada database.
 
 ## Menjalankan
 
-Butuh Node.js 22 atau lebih baru.
+Butuh Node.js 22.18 atau lebih baru.
 
 ```bash
 npm install

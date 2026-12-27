@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from 'react';
 import type { Kata } from '@/lib/tipe';
 import { acak } from '@/lib/acak';
 import { LULUS, simpanKuis } from '@/lib/progres';
+import { kataRancu, pilihan } from '@/lib/soal';
 import { putar } from '@/lib/suara';
 import { TombolSuara } from './Suara';
 
@@ -10,20 +11,11 @@ type Jenis = 'arti' | 'hanzi' | 'dengar';
 type Soal = { kata: Kata; jenis: Jenis; pilihan: Kata[] };
 const JUMLAH = 10;
 
-const artiInti = (k: Kata) => k.arti.replace(/\(.*?\)/g, '').split(/[;,]/).map((s) => s.trim());
-/** Dua kata tidak boleh menjadi pilihan bersama jika artinya atau bunyinya sama. */
-const rancu = (a: Kata, b: Kata) => a.pinyin === b.pinyin || artiInti(a).some((x) => artiInti(b).includes(x));
-
 function buatSoal(kata: Kata[]): Soal[] {
   return acak(kata).slice(0, JUMLAH).map((k, i) => {
     // Soal mendengar hanya memakai kata yang punya rekaman, supaya selalu bisa dijawab.
     const jenis: Jenis = i % 3 === 2 && k.audio ? 'dengar' : i % 2 ? 'hanzi' : 'arti';
-    const lain: Kata[] = [];
-    for (const c of acak(kata)) {
-      if (lain.length === 3) break;
-      if (c !== k && !rancu(c, k) && !lain.some((x) => rancu(x, c))) lain.push(c);
-    }
-    return { kata: k, jenis, pilihan: acak([k, ...lain]) };
+    return { kata: k, jenis, pilihan: pilihan(k, kata, kataRancu) };
   });
 }
 

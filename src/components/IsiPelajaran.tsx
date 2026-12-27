@@ -5,9 +5,10 @@ import { DaftarKata } from './DaftarKata';
 import { Guratan } from './Guratan';
 import { Kuis } from './Kuis';
 import { SesiKartu } from './Kartu';
+import { LatihKalimat } from './LatihKalimat';
 import { TombolSuara } from './Suara';
 
-const TAB = [['kata', 'Kata'], ['kartu', 'Kartu'], ['tulis', 'Tulis'], ['kuis', 'Kuis']] as const;
+const TAB = [['kata', 'Kata'], ['kartu', 'Kartu'], ['tulis', 'Tulis'], ['kalimat', 'Kalimat'], ['kuis', 'Kuis']] as const;
 type Tab = (typeof TAB)[number][0];
 
 export function IsiPelajaran({ p }: { p: Pelajaran }) {
@@ -54,6 +55,7 @@ export function IsiPelajaran({ p }: { p: Pelajaran }) {
           </div>
         </div>
       )}
+      {tab === 'kalimat' && <LatihKalimat p={p} />}
       {tab === 'kuis' && <Kuis id={p.id} kata={p.kata} />}
     </>
   );

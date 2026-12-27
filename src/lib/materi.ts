@@ -19,7 +19,7 @@ export const semuaTingkat: Tingkat[] = [
   {
     id: 'hsk1',
     nama: 'HSK 1',
-    pengantar: '300 kata pertama, sesuai silabus HSK 3.0 terbitan 2025. Kerjakan berurutan: baca katanya, latih dengan kartu, tulis hurufnya, lalu ikuti kuis.',
+    pengantar: '300 kata pertama, sesuai silabus HSK 3.0 terbitan 2025. Kerjakan berurutan: baca katanya, latih dengan kartu, tulis hurufnya, latih kalimatnya, lalu ikuti kuis.',
   },
   {
     id: 'hsk2',
