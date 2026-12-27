@@ -1,0 +1,306 @@
+{
+  "id": "makna-hubungan",
+  "judul": "Hubungan antarhal",
+  "ringkasan": "Kaitan, pengaruh, selisih, dan kesamaan.",
+  "tataBahasa": [
+    {
+      "judul": "Berkaitan dengan dengan 与…有关",
+      "pola": "与 + hal + 有关",
+      "isi": "与 adalah bentuk tulisan dari 跟. Kebalikannya 与…无关.",
+      "contoh": [
+        {
+          "hanzi": "这件事与我有关。",
+          "pinyin": "Zhè jiàn shì yǔ wǒ yǒuguān.",
+          "arti": "Hal ini berkaitan dengan saya."
+        },
+        {
+          "hanzi": "成绩与努力有关。",
+          "pinyin": "Chéngjì yǔ nǔlì yǒuguān.",
+          "arti": "Nilai berkaitan dengan usaha."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "关联",
+      "pinyin": "guānlián",
+      "arti": "keterkaitan",
+      "contoh": {
+        "hanzi": "这两件事没有关联。",
+        "pinyin": "Zhè liǎng jiàn shì méiyǒu guānlián.",
+        "arti": "Kedua hal ini tidak berkaitan."
+      }
+    },
+    {
+      "hanzi": "涉及",
+      "pinyin": "shèjí",
+      "arti": "menyangkut",
+      "contoh": {
+        "hanzi": "这个问题涉及很多人。",
+        "pinyin": "Zhège wèntí shèjí hěn duō rén.",
+        "arti": "Masalah ini menyangkut banyak orang."
+      },
+      "audio": "kata/6d89-53ca"
+    },
+    {
+      "hanzi": "相等",
+      "pinyin": "xiāngděng",
+      "arti": "sama besar",
+      "contoh": {
+        "hanzi": "两边的长度相等。",
+        "pinyin": "Liǎngbiān de chángdù xiāngděng.",
+        "arti": "Panjang kedua sisi sama."
+      },
+      "audio": "kata/76f8-7b49"
+    },
+    {
+      "hanzi": "相差",
+      "pinyin": "xiāngchà",
+      "arti": "berselisih",
+      "contoh": {
+        "hanzi": "他们俩相差三岁。",
+        "pinyin": "Tāmen liǎ xiāngchà sān suì.",
+        "arti": "Mereka berdua selisih tiga tahun."
+      },
+      "audio": "kata/76f8-5dee"
+    },
+    {
+      "hanzi": "相连",
+      "pinyin": "xiānglián",
+      "arti": "bersambungan",
+      "contoh": {
+        "hanzi": "两座楼相连。",
+        "pinyin": "Liǎng zuò lóu xiānglián.",
+        "arti": "Kedua gedung itu bersambungan."
+      }
+    },
+    {
+      "hanzi": "相应",
+      "pinyin": "xiāngyìng",
+      "arti": "yang sesuai; setimpal",
+      "contoh": {
+        "hanzi": "我们要采取相应的措施。",
+        "pinyin": "Wǒmen yào cǎiqǔ xiāngyìng de cuòshī.",
+        "arti": "Kita harus mengambil langkah yang sesuai."
+      },
+      "audio": "kata/76f8-5e94"
+    },
+    {
+      "hanzi": "对应",
+      "pinyin": "duìyìng",
+      "arti": "berpadanan",
+      "contoh": {
+        "hanzi": "每个词对应一张图片。",
+        "pinyin": "Měi gè cí duìyìng yì zhāng túpiàn.",
+        "arti": "Setiap kata berpadanan dengan satu gambar."
+      },
+      "audio": "kata/5bf9-5e94"
+    },
+    {
+      "hanzi": "对接",
+      "pinyin": "duìjiē",
+      "arti": "menghubungkan; menyambung kerja sama",
+      "contoh": {
+        "hanzi": "请跟客户对接一下。",
+        "pinyin": "Qǐng gēn kèhù duìjiē yíxià.",
+        "arti": "Tolong berhubungan dengan klien."
+      }
+    },
+    {
+      "hanzi": "间接",
+      "pinyin": "jiànjiē",
+      "arti": "tidak langsung",
+      "contoh": {
+        "hanzi": "我间接知道了这件事。",
+        "pinyin": "Wǒ jiànjiē zhīdào le zhè jiàn shì.",
+        "arti": "Saya tahu hal ini secara tidak langsung."
+      },
+      "audio": "kata/95f4-63a5"
+    },
+    {
+      "hanzi": "间隔",
+      "pinyin": "jiàngé",
+      "arti": "jarak antara; selang",
+      "contoh": {
+        "hanzi": "公交车间隔十分钟。",
+        "pinyin": "Gōngjiāochē jiàngé shí fēnzhōng.",
+        "arti": "Bus berselang sepuluh menit."
+      },
+      "audio": "kata/95f4-9694"
+    },
+    {
+      "hanzi": "依赖",
+      "pinyin": "yīlài",
+      "arti": "bergantung pada",
+      "contoh": {
+        "hanzi": "他太依赖父母了。",
+        "pinyin": "Tā tài yīlài fùmǔ le.",
+        "arti": "Dia terlalu bergantung pada orang tua."
+      },
+      "audio": "kata/4f9d-8d56"
+    },
+    {
+      "hanzi": "赖",
+      "pinyin": "lài",
+      "arti": "menyalahkan; bandel tidak mau pergi",
+      "contoh": {
+        "hanzi": "这件事不能赖我。",
+        "pinyin": "Zhè jiàn shì bù néng lài wǒ.",
+        "arti": "Hal ini tidak bisa menyalahkan saya."
+      },
+      "audio": "suku/lai4"
+    },
+    {
+      "hanzi": "属",
+      "pinyin": "shǔ",
+      "arti": "termasuk; bershio",
+      "contoh": {
+        "hanzi": "我属马，你属什么？",
+        "pinyin": "Wǒ shǔ mǎ, nǐ shǔ shénme?",
+        "arti": "Saya bershio kuda, kamu shio apa?"
+      },
+      "audio": "suku/shu3"
+    },
+    {
+      "hanzi": "伴随",
+      "pinyin": "bànsuí",
+      "arti": "mengiringi",
+      "contoh": {
+        "hanzi": "音乐伴随着我长大。",
+        "pinyin": "Yīnyuè bànsuí zhe wǒ zhǎngdà.",
+        "arti": "Musik mengiringi masa tumbuh saya."
+      },
+      "audio": "kata/4f34-968f"
+    },
+    {
+      "hanzi": "跟随",
+      "pinyin": "gēnsuí",
+      "arti": "mengikuti",
+      "contoh": {
+        "hanzi": "孩子跟随父母去了国外。",
+        "pinyin": "Háizi gēnsuí fùmǔ qù le guówài.",
+        "arti": "Anak itu mengikuti orang tuanya ke luar negeri."
+      },
+      "audio": "kata/8ddf-968f"
+    },
+    {
+      "hanzi": "跟踪",
+      "pinyin": "gēnzōng",
+      "arti": "melacak; membuntuti",
+      "contoh": {
+        "hanzi": "警察在跟踪那个人。",
+        "pinyin": "Jǐngchá zài gēnzōng nàge rén.",
+        "arti": "Polisi membuntuti orang itu."
+      },
+      "audio": "kata/8ddf-8e2a"
+    },
+    {
+      "hanzi": "同伴",
+      "pinyin": "tóngbàn",
+      "arti": "rekan seperjalanan",
+      "contoh": {
+        "hanzi": "他跟同伴走散了。",
+        "pinyin": "Tā gēn tóngbàn zǒu sàn le.",
+        "arti": "Dia terpisah dari rekannya."
+      },
+      "audio": "kata/540c-4f34"
+    },
+    {
+      "hanzi": "一同",
+      "pinyin": "yìtóng",
+      "arti": "bersama-sama (resmi)",
+      "contoh": {
+        "hanzi": "我们一同出发。",
+        "pinyin": "Wǒmen yìtóng chūfā.",
+        "arti": "Kami berangkat bersama-sama."
+      },
+      "audio": "kata/4e00-540c"
+    },
+    {
+      "hanzi": "一道",
+      "pinyin": "yídào",
+      "arti": "bareng; bersama",
+      "contoh": {
+        "hanzi": "我跟他一道回家。",
+        "pinyin": "Wǒ gēn tā yídào huí jiā.",
+        "arti": "Saya pulang bareng dia."
+      },
+      "audio": "kata/4e00-9053"
+    },
+    {
+      "hanzi": "一一",
+      "pinyin": "yīyī",
+      "arti": "satu demi satu",
+      "contoh": {
+        "hanzi": "他一一回答了问题。",
+        "pinyin": "Tā yīyī huídá le wèntí.",
+        "arti": "Dia menjawab pertanyaan satu demi satu."
+      },
+      "audio": "kata/4e00-4e00"
+    },
+    {
+      "hanzi": "往来",
+      "pinyin": "wǎnglái",
+      "arti": "bolak-balik; pergaulan",
+      "contoh": {
+        "hanzi": "路上往来的车很多。",
+        "pinyin": "Lù shang wǎnglái de chē hěn duō.",
+        "arti": "Banyak kendaraan yang lalu lalang di jalan."
+      },
+      "audio": "kata/5f80-6765"
+    },
+    {
+      "hanzi": "出入",
+      "pinyin": "chūrù",
+      "arti": "keluar masuk; ketidakcocokan",
+      "contoh": {
+        "hanzi": "请从这个门出入。",
+        "pinyin": "Qǐng cóng zhège mén chūrù.",
+        "arti": "Silakan keluar masuk lewat pintu ini."
+      },
+      "audio": "kata/51fa-5165"
+    },
+    {
+      "hanzi": "远程",
+      "pinyin": "yuǎnchéng",
+      "arti": "jarak jauh",
+      "contoh": {
+        "hanzi": "他在家远程工作。",
+        "pinyin": "Tā zài jiā yuǎnchéng gōngzuò.",
+        "arti": "Dia bekerja jarak jauh dari rumah."
+      }
+    },
+    {
+      "hanzi": "垂直",
+      "pinyin": "chuízhí",
+      "arti": "tegak lurus; vertikal",
+      "contoh": {
+        "hanzi": "两条线互相垂直。",
+        "pinyin": "Liǎng tiáo xiàn hùxiāng chuízhí.",
+        "arti": "Kedua garis saling tegak lurus."
+      },
+      "audio": "kata/5782-76f4"
+    },
+    {
+      "hanzi": "后者",
+      "pinyin": "hòuzhě",
+      "arti": "yang disebut belakangan",
+      "contoh": {
+        "hanzi": "两个办法中，我选后者。",
+        "pinyin": "Liǎng gè bànfǎ zhōng, wǒ xuǎn hòuzhě.",
+        "arti": "Dari dua cara itu, saya memilih yang belakangan."
+      }
+    },
+    {
+      "hanzi": "前者",
+      "pinyin": "qiánzhě",
+      "arti": "yang disebut lebih dulu",
+      "contoh": {
+        "hanzi": "跟后者比，前者更便宜。",
+        "pinyin": "Gēn hòuzhě bǐ, qiánzhě gèng piányi.",
+        "arti": "Dibanding yang belakangan, yang pertama lebih murah."
+      }
+    }
+  ]
+}

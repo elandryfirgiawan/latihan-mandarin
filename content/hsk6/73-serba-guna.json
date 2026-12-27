@@ -1,0 +1,300 @@
+{
+  "id": "serba-guna",
+  "judul": "Kata serbaguna",
+  "ringkasan": "Menamai, menyebut, langsung, dan satu badan penuh.",
+  "tataBahasa": [
+    {
+      "judul": "Hanya itu saja dengan 而已",
+      "pola": "kalimat + 而已",
+      "isi": "而已 di akhir kalimat mengecilkan arti: “hanya itu saja”, sering bersama 只是.",
+      "contoh": [
+        {
+          "hanzi": "我只是问问而已。",
+          "pinyin": "Wǒ zhǐshì wènwen éryǐ.",
+          "arti": "Saya hanya bertanya saja."
+        },
+        {
+          "hanzi": "这不过是猜测而已。",
+          "pinyin": "Zhè búguò shì cāicè éryǐ.",
+          "arti": "Ini hanya dugaan saja."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "称呼",
+      "pinyin": "chēnghu",
+      "arti": "sapaan; menyapa",
+      "contoh": {
+        "hanzi": "我应该怎么称呼您？",
+        "pinyin": "Wǒ yīnggāi zěnme chēnghu nín?",
+        "arti": "Bagaimana saya harus menyapa Anda?"
+      },
+      "audio": "kata/79f0-547c"
+    },
+    {
+      "hanzi": "称作",
+      "pinyin": "chēngzuò",
+      "arti": "dinamai",
+      "contoh": {
+        "hanzi": "人们把这条河称作“母亲河”。",
+        "pinyin": "Rénmen bǎ zhè tiáo hé chēngzuò “mǔqīn hé”.",
+        "arti": "Orang menamai sungai ini “sungai ibu”."
+      }
+    },
+    {
+      "hanzi": "命名",
+      "pinyin": "mìngmíng",
+      "arti": "memberi nama resmi",
+      "contoh": {
+        "hanzi": "这条路是用他的名字命名的。",
+        "pinyin": "Zhè tiáo lù shì yòng tā de míngzi mìngmíng de.",
+        "arti": "Jalan ini diberi nama sesuai namanya."
+      },
+      "audio": "kata/547d-540d"
+    },
+    {
+      "hanzi": "上述",
+      "pinyin": "shàngshù",
+      "arti": "yang disebut di atas",
+      "contoh": {
+        "hanzi": "请回答上述问题。",
+        "pinyin": "Qǐng huídá shàngshù wèntí.",
+        "arti": "Jawablah pertanyaan di atas."
+      },
+      "audio": "kata/4e0a-8ff0"
+    },
+    {
+      "hanzi": "得知",
+      "pinyin": "dézhī",
+      "arti": "mendapat tahu",
+      "contoh": {
+        "hanzi": "我从新闻里得知这件事。",
+        "pinyin": "Wǒ cóng xīnwén li dézhī zhè jiàn shì.",
+        "arti": "Saya mengetahui hal ini dari berita."
+      }
+    },
+    {
+      "hanzi": "暗示",
+      "pinyin": "ànshì",
+      "arti": "menyiratkan; isyarat",
+      "contoh": {
+        "hanzi": "他暗示我该走了。",
+        "pinyin": "Tā ànshì wǒ gāi zǒu le.",
+        "arti": "Dia memberi isyarat bahwa saya harus pergi."
+      },
+      "audio": "kata/6697-793a"
+    },
+    {
+      "hanzi": "实话",
+      "pinyin": "shíhuà",
+      "arti": "kata-kata jujur",
+      "contoh": {
+        "hanzi": "请跟我说实话。",
+        "pinyin": "Qǐng gēn wǒ shuō shíhuà.",
+        "arti": "Katakan yang sejujurnya kepada saya."
+      },
+      "audio": "kata/5b9e-8bdd"
+    },
+    {
+      "hanzi": "为何",
+      "pinyin": "wèihé",
+      "arti": "mengapa (tulisan)",
+      "contoh": {
+        "hanzi": "你为何不告诉我？",
+        "pinyin": "Nǐ wèihé bú gàosu wǒ?",
+        "arti": "Mengapa kamu tidak memberi tahu saya?"
+      },
+      "audio": "kata/4e3a-4f55"
+    },
+    {
+      "hanzi": "当场",
+      "pinyin": "dāngchǎng",
+      "arti": "di tempat itu juga",
+      "contoh": {
+        "hanzi": "他当场答应了。",
+        "pinyin": "Tā dāngchǎng dāying le.",
+        "arti": "Dia langsung setuju di tempat."
+      },
+      "audio": "kata/5f53-573a"
+    },
+    {
+      "hanzi": "当面",
+      "pinyin": "dāngmiàn",
+      "arti": "secara langsung bertatap muka",
+      "contoh": {
+        "hanzi": "我想当面谢谢他。",
+        "pinyin": "Wǒ xiǎng dāngmiàn xièxie tā.",
+        "arti": "Saya ingin berterima kasih langsung kepadanya."
+      },
+      "audio": "kata/5f53-9762"
+    },
+    {
+      "hanzi": "原本",
+      "pinyin": "yuánběn",
+      "arti": "aslinya; mulanya",
+      "contoh": {
+        "hanzi": "我原本想当医生。",
+        "pinyin": "Wǒ yuánběn xiǎng dāng yīshēng.",
+        "arti": "Mulanya saya ingin menjadi dokter."
+      }
+    },
+    {
+      "hanzi": "本身",
+      "pinyin": "běnshēn",
+      "arti": "itu sendiri",
+      "contoh": {
+        "hanzi": "这件事本身不难。",
+        "pinyin": "Zhè jiàn shì běnshēn bù nán.",
+        "arti": "Hal itu sendiri tidak sulit."
+      },
+      "audio": "kata/672c-8eab"
+    },
+    {
+      "hanzi": "不成",
+      "pinyin": "bùchéng",
+      "arti": "tidak bisa; masa iya",
+      "contoh": {
+        "hanzi": "没有你可不成。",
+        "pinyin": "Méiyǒu nǐ kě bùchéng.",
+        "arti": "Tanpa kamu tidak bisa."
+      }
+    },
+    {
+      "hanzi": "现存",
+      "pinyin": "xiàncún",
+      "arti": "yang masih ada",
+      "contoh": {
+        "hanzi": "这是现存最古老的桥。",
+        "pinyin": "Zhè shì xiàncún zuì gǔlǎo de qiáo.",
+        "arti": "Ini jembatan tertua yang masih ada."
+      }
+    },
+    {
+      "hanzi": "外来",
+      "pinyin": "wàilái",
+      "arti": "dari luar; pendatang",
+      "contoh": {
+        "hanzi": "城市里有很多外来人口。",
+        "pinyin": "Chéngshì li yǒu hěn duō wàilái rénkǒu.",
+        "arti": "Di kota ada banyak penduduk pendatang."
+      }
+    },
+    {
+      "hanzi": "空闲",
+      "pinyin": "kòngxián",
+      "arti": "waktu senggang",
+      "contoh": {
+        "hanzi": "空闲的时候我喜欢看书。",
+        "pinyin": "Kòngxián de shíhou wǒ xǐhuan kànshū.",
+        "arti": "Pada waktu senggang saya suka membaca."
+      }
+    },
+    {
+      "hanzi": "大地",
+      "pinyin": "dàdì",
+      "arti": "bumi; hamparan tanah",
+      "contoh": {
+        "hanzi": "春天的大地一片绿色。",
+        "pinyin": "Chūntiān de dàdì yí piàn lǜsè.",
+        "arti": "Hamparan bumi pada musim semi serba hijau."
+      },
+      "audio": "kata/5927-5730"
+    },
+    {
+      "hanzi": "趣味",
+      "pinyin": "qùwèi",
+      "arti": "kesenangan; cita rasa",
+      "contoh": {
+        "hanzi": "这个游戏很有趣味。",
+        "pinyin": "Zhège yóuxì hěn yǒu qùwèi.",
+        "arti": "Permainan ini mengasyikkan."
+      },
+      "audio": "kata/8da3-5473"
+    },
+    {
+      "hanzi": "弹性",
+      "pinyin": "tánxìng",
+      "arti": "elastis; fleksibel",
+      "contoh": {
+        "hanzi": "我们公司的工作时间有弹性。",
+        "pinyin": "Wǒmen gōngsī de gōngzuò shíjiān yǒu tánxìng.",
+        "arti": "Jam kerja perusahaan kami fleksibel."
+      }
+    },
+    {
+      "hanzi": "倾向",
+      "pinyin": "qīngxiàng",
+      "arti": "kecenderungan; condong pada",
+      "contoh": {
+        "hanzi": "我倾向于第二种选择。",
+        "pinyin": "Wǒ qīngxiàng yú dì èr zhǒng xuǎnzé.",
+        "arti": "Saya condong ke pilihan kedua."
+      },
+      "audio": "kata/503e-5411"
+    },
+    {
+      "hanzi": "模拟",
+      "pinyin": "mónǐ",
+      "arti": "menyimulasikan",
+      "contoh": {
+        "hanzi": "明天有模拟考试。",
+        "pinyin": "Míngtiān yǒu mónǐ kǎoshì.",
+        "arti": "Besok ada ujian simulasi."
+      }
+    },
+    {
+      "hanzi": "产出",
+      "pinyin": "chǎnchū",
+      "arti": "menghasilkan; keluaran",
+      "contoh": {
+        "hanzi": "这块地每年产出很多水稻。",
+        "pinyin": "Zhè kuài dì měi nián chǎnchū hěn duō shuǐdào.",
+        "arti": "Lahan ini setiap tahun menghasilkan banyak padi."
+      }
+    },
+    {
+      "hanzi": "生成",
+      "pinyin": "shēngchéng",
+      "arti": "menghasilkan otomatis; terbentuk",
+      "contoh": {
+        "hanzi": "软件能自动生成图片。",
+        "pinyin": "Ruǎnjiàn néng zìdòng shēngchéng túpiàn.",
+        "arti": "Perangkat lunak bisa menghasilkan gambar secara otomatis."
+      }
+    },
+    {
+      "hanzi": "放大",
+      "pinyin": "fàngdà",
+      "arti": "memperbesar",
+      "contoh": {
+        "hanzi": "请把照片放大。",
+        "pinyin": "Qǐng bǎ zhàopiàn fàngdà.",
+        "arti": "Tolong perbesar fotonya."
+      },
+      "audio": "kata/653e-5927"
+    },
+    {
+      "hanzi": "放飞",
+      "pinyin": "fàngfēi",
+      "arti": "melepas terbang",
+      "contoh": {
+        "hanzi": "孩子们放飞了气球。",
+        "pinyin": "Háizimen fàngfēi le qìqiú.",
+        "arti": "Anak-anak melepas balon terbang."
+      }
+    },
+    {
+      "hanzi": "通风",
+      "pinyin": "tōngfēng",
+      "arti": "berventilasi; mengangin-anginkan",
+      "contoh": {
+        "hanzi": "房间要经常通风。",
+        "pinyin": "Fángjiān yào jīngcháng tōngfēng.",
+        "arti": "Kamar harus sering diangin-anginkan."
+      },
+      "audio": "kata/901a-98ce"
+    }
+  ]
+}

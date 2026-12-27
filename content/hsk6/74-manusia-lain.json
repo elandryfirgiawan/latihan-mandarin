@@ -1,0 +1,318 @@
+{
+  "id": "manusia-lain",
+  "judul": "Orang, tubuh, dan lainnya",
+  "ringkasan": "Pasien, generasi, saraf, dan swalayan.",
+  "tataBahasa": [
+    {
+      "judul": "Tergantung pada dengan 取决于",
+      "pola": "A 取决于 B",
+      "isi": "取决于 berarti “ditentukan oleh”. B biasanya berupa benda atau pertanyaan.",
+      "contoh": [
+        {
+          "hanzi": "健康取决于生活习惯。",
+          "pinyin": "Jiànkāng qǔjué yú shēnghuó xíguàn.",
+          "arti": "Kesehatan ditentukan oleh kebiasaan hidup."
+        },
+        {
+          "hanzi": "去不去取决于天气。",
+          "pinyin": "Qù bu qù qǔjué yú tiānqì.",
+          "arti": "Pergi atau tidak tergantung cuaca."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "患者",
+      "pinyin": "huànzhě",
+      "arti": "penderita; pasien",
+      "contoh": {
+        "hanzi": "医生对患者很有耐心。",
+        "pinyin": "Yīshēng duì huànzhě hěn yǒu nàixīn.",
+        "arti": "Dokter sabar terhadap pasien."
+      },
+      "audio": "kata/60a3-8005"
+    },
+    {
+      "hanzi": "患",
+      "pinyin": "huàn",
+      "arti": "menderita (penyakit)",
+      "contoh": {
+        "hanzi": "他患了重病。",
+        "pinyin": "Tā huàn le zhòngbìng.",
+        "arti": "Dia menderita penyakit berat."
+      },
+      "audio": "suku/huan4"
+    },
+    {
+      "hanzi": "后人",
+      "pinyin": "hòurén",
+      "arti": "generasi berikut",
+      "contoh": {
+        "hanzi": "他的故事感动了后人。",
+        "pinyin": "Tā de gùshi gǎndòng le hòurén.",
+        "arti": "Kisahnya menyentuh generasi berikut."
+      }
+    },
+    {
+      "hanzi": "用人",
+      "pinyin": "yòngrén",
+      "arti": "mempekerjakan orang",
+      "contoh": {
+        "hanzi": "公司用人很严格。",
+        "pinyin": "Gōngsī yòngrén hěn yángé.",
+        "arti": "Perusahaan ketat dalam mempekerjakan orang."
+      },
+      "audio": "kata/7528-4eba"
+    },
+    {
+      "hanzi": "身心",
+      "pinyin": "shēnxīn",
+      "arti": "jiwa dan raga",
+      "contoh": {
+        "hanzi": "运动对身心都有好处。",
+        "pinyin": "Yùndòng duì shēnxīn dōu yǒu hǎochù.",
+        "arti": "Olahraga baik bagi jiwa dan raga."
+      }
+    },
+    {
+      "hanzi": "一身",
+      "pinyin": "yìshēn",
+      "arti": "sekujur tubuh; setelan (baju)",
+      "contoh": {
+        "hanzi": "他跑得一身汗。",
+        "pinyin": "Tā pǎo de yìshēn hàn.",
+        "arti": "Dia berlari sampai sekujur tubuhnya berkeringat."
+      },
+      "audio": "kata/4e00-8eab"
+    },
+    {
+      "hanzi": "口腔",
+      "pinyin": "kǒuqiāng",
+      "arti": "rongga mulut",
+      "contoh": {
+        "hanzi": "他在口腔医院工作。",
+        "pinyin": "Tā zài kǒuqiāng yīyuàn gōngzuò.",
+        "arti": "Dia bekerja di rumah sakit gigi dan mulut."
+      },
+      "audio": "kata/53e3-8154"
+    },
+    {
+      "hanzi": "神经",
+      "pinyin": "shénjīng",
+      "arti": "saraf",
+      "contoh": {
+        "hanzi": "手上有很多神经。",
+        "pinyin": "Shǒu shang yǒu hěn duō shénjīng.",
+        "arti": "Di tangan ada banyak saraf."
+      },
+      "audio": "kata/795e-7ecf"
+    },
+    {
+      "hanzi": "神",
+      "pinyin": "shén",
+      "arti": "dewa; semangat",
+      "contoh": {
+        "hanzi": "古人相信有神。",
+        "pinyin": "Gǔrén xiāngxìn yǒu shén.",
+        "arti": "Orang zaman dahulu percaya ada dewa."
+      },
+      "audio": "suku/shen2"
+    },
+    {
+      "hanzi": "母",
+      "pinyin": "mǔ",
+      "arti": "betina; ibu (ringkas)",
+      "contoh": {
+        "hanzi": "这是一头母牛。",
+        "pinyin": "Zhè shì yì tóu mǔ niú.",
+        "arti": "Ini sapi betina."
+      },
+      "audio": "suku/mu3"
+    },
+    {
+      "hanzi": "公",
+      "pinyin": "gōng",
+      "arti": "jantan; umum",
+      "contoh": {
+        "hanzi": "这只猫是公的。",
+        "pinyin": "Zhè zhī māo shì gōng de.",
+        "arti": "Kucing ini jantan."
+      },
+      "audio": "suku/gong1"
+    },
+    {
+      "hanzi": "自助",
+      "pinyin": "zìzhù",
+      "arti": "swalayan; prasmanan",
+      "contoh": {
+        "hanzi": "我们去吃自助餐吧。",
+        "pinyin": "Wǒmen qù chī zìzhùcān ba.",
+        "arti": "Mari kita makan prasmanan."
+      }
+    },
+    {
+      "hanzi": "栏",
+      "pinyin": "lán",
+      "arti": "pagar; kolom",
+      "contoh": {
+        "hanzi": "请在这一栏写名字。",
+        "pinyin": "Qǐng zài zhè yì lán xiě míngzi.",
+        "arti": "Tulis nama di kolom ini."
+      },
+      "audio": "suku/lan2"
+    },
+    {
+      "hanzi": "印",
+      "pinyin": "yìn",
+      "arti": "mencetak; bekas",
+      "contoh": {
+        "hanzi": "请把这张照片印出来。",
+        "pinyin": "Qǐng bǎ zhè zhāng zhàopiàn yìn chūlái.",
+        "arti": "Tolong cetak foto ini."
+      },
+      "audio": "suku/yin4"
+    },
+    {
+      "hanzi": "业",
+      "pinyin": "yè",
+      "arti": "bidang usaha (akhiran)",
+      "contoh": {
+        "hanzi": "旅游业发展得很快。",
+        "pinyin": "Lǚyóu yè fāzhǎn de hěn kuài.",
+        "arti": "Industri pariwisata berkembang cepat."
+      },
+      "audio": "suku/ye4"
+    },
+    {
+      "hanzi": "制",
+      "pinyin": "zhì",
+      "arti": "membuat (ringkas); sistem",
+      "contoh": {
+        "hanzi": "这个杯子是木制的。",
+        "pinyin": "Zhège bēizi shì mù zhì de.",
+        "arti": "Gelas ini buatan kayu."
+      },
+      "audio": "suku/zhi4"
+    },
+    {
+      "hanzi": "立",
+      "pinyin": "lì",
+      "arti": "berdiri tegak; mendirikan",
+      "contoh": {
+        "hanzi": "门口立着一棵大树。",
+        "pinyin": "Ménkǒu lì zhe yì kē dà shù.",
+        "arti": "Di depan pintu tegak sebatang pohon besar."
+      },
+      "audio": "suku/li4"
+    },
+    {
+      "hanzi": "理",
+      "pinyin": "lǐ",
+      "arti": "menghiraukan; merapikan",
+      "contoh": {
+        "hanzi": "他生气了，不理我。",
+        "pinyin": "Tā shēngqì le, bù lǐ wǒ.",
+        "arti": "Dia marah dan tidak menghiraukan saya."
+      },
+      "audio": "suku/li3"
+    },
+    {
+      "hanzi": "添",
+      "pinyin": "tiān",
+      "arti": "menambah",
+      "contoh": {
+        "hanzi": "天冷了，要添衣服。",
+        "pinyin": "Tiān lěng le, yào tiān yīfu.",
+        "arti": "Cuaca dingin, harus menambah baju."
+      },
+      "audio": "suku/tian1"
+    },
+    {
+      "hanzi": "添加",
+      "pinyin": "tiānjiā",
+      "arti": "menambahkan (ke dalam)",
+      "contoh": {
+        "hanzi": "这种饮料没有添加糖。",
+        "pinyin": "Zhè zhǒng yǐnliào méiyǒu tiānjiā táng.",
+        "arti": "Minuman ini tanpa tambahan gula."
+      }
+    },
+    {
+      "hanzi": "烫",
+      "pinyin": "tàng",
+      "arti": "panas menyengat",
+      "contoh": {
+        "hanzi": "小心，汤很烫。",
+        "pinyin": "Xiǎoxīn, tāng hěn tàng.",
+        "arti": "Hati-hati, supnya panas menyengat."
+      },
+      "audio": "suku/tang4"
+    },
+    {
+      "hanzi": "逗",
+      "pinyin": "dòu",
+      "arti": "menggoda; membuat tertawa",
+      "contoh": {
+        "hanzi": "他很会逗孩子。",
+        "pinyin": "Tā hěn huì dòu háizi.",
+        "arti": "Dia pandai menggoda anak-anak."
+      },
+      "audio": "suku/dou4"
+    },
+    {
+      "hanzi": "险",
+      "pinyin": "xiǎn",
+      "arti": "berbahaya; nyaris",
+      "contoh": {
+        "hanzi": "这条山路很险。",
+        "pinyin": "Zhè tiáo shānlù hěn xiǎn.",
+        "arti": "Jalan gunung ini berbahaya."
+      },
+      "audio": "suku/xian3"
+    },
+    {
+      "hanzi": "显",
+      "pinyin": "xiǎn",
+      "arti": "menampakkan; terlihat",
+      "contoh": {
+        "hanzi": "她穿黑色显瘦。",
+        "pinyin": "Tā chuān hēisè xiǎn shòu.",
+        "arti": "Memakai hitam membuatnya terlihat kurus."
+      },
+      "audio": "suku/xian3"
+    },
+    {
+      "hanzi": "下线",
+      "pinyin": "xiàxiàn",
+      "arti": "keluar dari jaringan; berhenti tayang",
+      "contoh": {
+        "hanzi": "他晚上十点下线。",
+        "pinyin": "Tā wǎnshang shí diǎn xiàxiàn.",
+        "arti": "Dia offline pukul sepuluh malam."
+      }
+    },
+    {
+      "hanzi": "样",
+      "pinyin": "yàng",
+      "arti": "macam; hal (kata penggolong)",
+      "contoh": {
+        "hanzi": "我买了三样水果。",
+        "pinyin": "Wǒ mǎi le sān yàng shuǐguǒ.",
+        "arti": "Saya membeli tiga macam buah."
+      },
+      "audio": "suku/yang4"
+    },
+    {
+      "hanzi": "充实",
+      "pinyin": "chōngshí",
+      "arti": "penuh isi; bermakna",
+      "contoh": {
+        "hanzi": "大学生活很充实。",
+        "pinyin": "Dàxué shēnghuó hěn chōngshí.",
+        "arti": "Kehidupan kuliah penuh makna."
+      },
+      "audio": "kata/5145-5b9e"
+    }
+  ]
+}

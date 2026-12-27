@@ -1,0 +1,284 @@
+{
+  "id": "tabiat",
+  "judul": "Tabiat dan sifat",
+  "ringkasan": "Rendah hati, pelit, keras kepala, dan ramah.",
+  "tataBahasa": [
+    {
+      "judul": "Memperlakukan dengan 待 dài",
+      "pola": "待 dài + orang / 待 dāi + tempat",
+      "isi": "待 dibaca dài saat berarti “memperlakukan” atau “menunggu”. Dibaca dāi, artinya “berada di suatu tempat”.",
+      "contoh": [
+        {
+          "hanzi": "他待人很热情。",
+          "pinyin": "Tā dài rén hěn rèqíng.",
+          "arti": "Dia ramah kepada orang."
+        },
+        {
+          "hanzi": "周末我待在家里。",
+          "pinyin": "Zhōumò wǒ dāi zài jiāli.",
+          "arti": "Akhir pekan saya di rumah saja."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "谦虚",
+      "pinyin": "qiānxū",
+      "arti": "rendah hati",
+      "contoh": {
+        "hanzi": "他很谦虚，从不骄傲。",
+        "pinyin": "Tā hěn qiānxū, cóng bù jiāo'ào.",
+        "arti": "Dia rendah hati, tidak pernah sombong."
+      },
+      "audio": "kata/8c26-865a"
+    },
+    {
+      "hanzi": "温柔",
+      "pinyin": "wēnróu",
+      "arti": "lembut (sikap)",
+      "contoh": {
+        "hanzi": "她说话很温柔。",
+        "pinyin": "Tā shuōhuà hěn wēnróu.",
+        "arti": "Bicaranya lembut."
+      },
+      "audio": "kata/6e29-67d4"
+    },
+    {
+      "hanzi": "温和",
+      "pinyin": "wēnhé",
+      "arti": "ramah; sejuk hangat",
+      "contoh": {
+        "hanzi": "老师的态度很温和。",
+        "pinyin": "Lǎoshī de tàidù hěn wēnhé.",
+        "arti": "Sikap guru itu ramah."
+      },
+      "audio": "kata/6e29-548c"
+    },
+    {
+      "hanzi": "坚定",
+      "pinyin": "jiāndìng",
+      "arti": "teguh",
+      "contoh": {
+        "hanzi": "他的目光很坚定。",
+        "pinyin": "Tā de mùguāng hěn jiāndìng.",
+        "arti": "Tatapannya teguh."
+      },
+      "audio": "kata/575a-5b9a"
+    },
+    {
+      "hanzi": "坚决",
+      "pinyin": "jiānjué",
+      "arti": "tegas; pantang mundur",
+      "contoh": {
+        "hanzi": "他坚决不同意。",
+        "pinyin": "Tā jiānjué bù tóngyì.",
+        "arti": "Dia dengan tegas tidak setuju."
+      },
+      "audio": "kata/575a-51b3"
+    },
+    {
+      "hanzi": "顽强",
+      "pinyin": "wánqiáng",
+      "arti": "gigih; ulet",
+      "contoh": {
+        "hanzi": "他顽强地活了下来。",
+        "pinyin": "Tā wánqiáng de huó le xiàlái.",
+        "arti": "Dia bertahan hidup dengan gigih."
+      },
+      "audio": "kata/987d-5f3a"
+    },
+    {
+      "hanzi": "天真",
+      "pinyin": "tiānzhēn",
+      "arti": "polos; lugu",
+      "contoh": {
+        "hanzi": "孩子的笑容很天真。",
+        "pinyin": "Háizi de xiàoróng hěn tiānzhēn.",
+        "arti": "Senyum anak itu polos."
+      },
+      "audio": "kata/5929-771f"
+    },
+    {
+      "hanzi": "淘气",
+      "pinyin": "táoqì",
+      "arti": "nakal; usil",
+      "contoh": {
+        "hanzi": "这个孩子太淘气了。",
+        "pinyin": "Zhège háizi tài táoqì le.",
+        "arti": "Anak ini terlalu nakal."
+      },
+      "audio": "kata/6dd8-6c14"
+    },
+    {
+      "hanzi": "听话",
+      "pinyin": "tīnghuà",
+      "arti": "penurut",
+      "contoh": {
+        "hanzi": "这只小狗很听话。",
+        "pinyin": "Zhè zhī xiǎogǒu hěn tīnghuà.",
+        "arti": "Anjing kecil ini penurut."
+      },
+      "audio": "kata/542c-8bdd"
+    },
+    {
+      "hanzi": "小气",
+      "pinyin": "xiǎoqi",
+      "arti": "pelit",
+      "contoh": {
+        "hanzi": "他一点儿也不小气。",
+        "pinyin": "Tā yìdiǎnr yě bù xiǎoqì.",
+        "arti": "Dia sama sekali tidak pelit."
+      }
+    },
+    {
+      "hanzi": "大方",
+      "pinyin": "dàfang",
+      "arti": "murah hati; luwes",
+      "contoh": {
+        "hanzi": "他对朋友很大方。",
+        "pinyin": "Tā duì péngyou hěn dàfang.",
+        "arti": "Dia murah hati kepada teman."
+      },
+      "audio": "kata/5927-65b9"
+    },
+    {
+      "hanzi": "好客",
+      "pinyin": "hàokè",
+      "arti": "ramah kepada tamu",
+      "contoh": {
+        "hanzi": "这里的人非常好客。",
+        "pinyin": "Zhèlǐ de rén fēicháng hàokè.",
+        "arti": "Orang di sini sangat ramah kepada tamu."
+      },
+      "audio": "kata/597d-5ba2"
+    },
+    {
+      "hanzi": "好学",
+      "pinyin": "hàoxué",
+      "arti": "gemar belajar",
+      "contoh": {
+        "hanzi": "她是个好学的学生。",
+        "pinyin": "Tā shì gè hàoxué de xuésheng.",
+        "arti": "Dia siswa yang gemar belajar."
+      }
+    },
+    {
+      "hanzi": "诚信",
+      "pinyin": "chéngxìn",
+      "arti": "jujur dan tepercaya",
+      "contoh": {
+        "hanzi": "做生意要讲诚信。",
+        "pinyin": "Zuò shēngyi yào jiǎng chéngxìn.",
+        "arti": "Berdagang harus jujur dan tepercaya."
+      }
+    },
+    {
+      "hanzi": "道德",
+      "pinyin": "dàodé",
+      "arti": "moral",
+      "contoh": {
+        "hanzi": "这样做不道德。",
+        "pinyin": "Zhèyàng zuò bú dàodé.",
+        "arti": "Berbuat begini tidak bermoral."
+      },
+      "audio": "kata/9053-5fb7"
+    },
+    {
+      "hanzi": "高尚",
+      "pinyin": "gāoshàng",
+      "arti": "luhur; mulia",
+      "contoh": {
+        "hanzi": "老师是高尚的职业。",
+        "pinyin": "Lǎoshī shì gāoshàng de zhíyè.",
+        "arti": "Guru adalah profesi yang mulia."
+      },
+      "audio": "kata/9ad8-5c1a"
+    },
+    {
+      "hanzi": "踏实",
+      "pinyin": "tāshi",
+      "arti": "dapat diandalkan; tenang hati",
+      "contoh": {
+        "hanzi": "他工作很踏实。",
+        "pinyin": "Tā gōngzuò hěn tāshi.",
+        "arti": "Dia bekerja dengan sungguh-sungguh."
+      },
+      "audio": "kata/8e0f-5b9e"
+    },
+    {
+      "hanzi": "自律",
+      "pinyin": "zìlǜ",
+      "arti": "disiplin diri",
+      "contoh": {
+        "hanzi": "他是一个自律的人。",
+        "pinyin": "Tā shì yí gè zìlǜ de rén.",
+        "arti": "Dia orang yang disiplin."
+      }
+    },
+    {
+      "hanzi": "理性",
+      "pinyin": "lǐxìng",
+      "arti": "rasional",
+      "contoh": {
+        "hanzi": "我们要理性地看问题。",
+        "pinyin": "Wǒmen yào lǐxìng de kàn wèntí.",
+        "arti": "Kita harus melihat masalah secara rasional."
+      }
+    },
+    {
+      "hanzi": "老实",
+      "pinyin": "lǎoshi",
+      "arti": "jujur; lugu",
+      "contoh": {
+        "hanzi": "他是个老实人。",
+        "pinyin": "Tā shì gè lǎoshi rén.",
+        "arti": "Dia orang yang jujur."
+      },
+      "audio": "kata/8001-5b9e"
+    },
+    {
+      "hanzi": "贴近",
+      "pinyin": "tiējìn",
+      "arti": "dekat; mendekatkan diri",
+      "contoh": {
+        "hanzi": "这本书很贴近生活。",
+        "pinyin": "Zhè běn shū hěn tiējìn shēnghuó.",
+        "arti": "Buku ini dekat dengan kehidupan."
+      }
+    },
+    {
+      "hanzi": "呆",
+      "pinyin": "dāi",
+      "arti": "bengong; terpaku",
+      "contoh": {
+        "hanzi": "他呆呆地站在那儿。",
+        "pinyin": "Tā dāidāi de zhàn zài nàr.",
+        "arti": "Dia berdiri terpaku di sana."
+      },
+      "audio": "suku/dai1"
+    },
+    {
+      "hanzi": "酷",
+      "pinyin": "kù",
+      "arti": "keren",
+      "contoh": {
+        "hanzi": "这辆摩托车真酷！",
+        "pinyin": "Zhè liàng mótuōchē zhēn kù!",
+        "arti": "Sepeda motor ini keren sekali!"
+      },
+      "audio": "suku/ku4"
+    },
+    {
+      "hanzi": "狠",
+      "pinyin": "hěn",
+      "arti": "kejam; keras hati",
+      "contoh": {
+        "hanzi": "他对自己很狠。",
+        "pinyin": "Tā duì zìjǐ hěn hěn.",
+        "arti": "Dia keras terhadap dirinya sendiri."
+      },
+      "audio": "suku/hen3"
+    }
+  ]
+}

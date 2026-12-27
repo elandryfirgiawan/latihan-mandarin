@@ -1,0 +1,304 @@
+{
+  "id": "berpikir-lanjut",
+  "judul": "Menyadari dan menilai",
+  "ringkasan": "Menebak, mengakui, meragukan, dan mengabaikan.",
+  "tataBahasa": [
+    {
+      "judul": "Menurut pandangan dengan 在…看来",
+      "pola": "在 + orang + 看来",
+      "isi": "在…看来 menyebut pendapat siapa yang disampaikan.",
+      "contoh": [
+        {
+          "hanzi": "在我看来，这很重要。",
+          "pinyin": "Zài wǒ kànlái, zhè hěn zhòngyào.",
+          "arti": "Menurut saya, ini penting."
+        },
+        {
+          "hanzi": "在他看来，钱不是问题。",
+          "pinyin": "Zài tā kànlái, qián bú shì wèntí.",
+          "arti": "Menurut dia, uang bukan masalah."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "认知",
+      "pinyin": "rènzhī",
+      "arti": "pengenalan; kognisi",
+      "contoh": {
+        "hanzi": "我们对世界的认知在变化。",
+        "pinyin": "Wǒmen duì shìjiè de rènzhī zài biànhuà.",
+        "arti": "Pemahaman kita tentang dunia terus berubah."
+      }
+    },
+    {
+      "hanzi": "认可",
+      "pinyin": "rènkě",
+      "arti": "pengakuan; menyetujui",
+      "contoh": {
+        "hanzi": "他的能力得到了认可。",
+        "pinyin": "Tā de nénglì dédào le rènkě.",
+        "arti": "Kemampuannya diakui."
+      },
+      "audio": "kata/8ba4-53ef"
+    },
+    {
+      "hanzi": "认同",
+      "pinyin": "rèntóng",
+      "arti": "merasa cocok; setuju",
+      "contoh": {
+        "hanzi": "我认同你的看法。",
+        "pinyin": "Wǒ rèntóng nǐ de kànfǎ.",
+        "arti": "Saya setuju dengan pandanganmu."
+      }
+    },
+    {
+      "hanzi": "认定",
+      "pinyin": "rèndìng",
+      "arti": "menetapkan; meyakini",
+      "contoh": {
+        "hanzi": "警察认定他没有错。",
+        "pinyin": "Jǐngchá rèndìng tā méiyǒu cuò.",
+        "arti": "Polisi menetapkan dia tidak bersalah."
+      },
+      "audio": "kata/8ba4-5b9a"
+    },
+    {
+      "hanzi": "公认",
+      "pinyin": "gōngrèn",
+      "arti": "diakui umum",
+      "contoh": {
+        "hanzi": "他是公认的好老师。",
+        "pinyin": "Tā shì gōngrèn de hǎo lǎoshī.",
+        "arti": "Dia diakui umum sebagai guru yang baik."
+      },
+      "audio": "kata/516c-8ba4"
+    },
+    {
+      "hanzi": "看待",
+      "pinyin": "kàndài",
+      "arti": "memandang; menganggap",
+      "contoh": {
+        "hanzi": "你怎么看待这个问题？",
+        "pinyin": "Nǐ zěnme kàndài zhège wèntí?",
+        "arti": "Bagaimana kamu memandang masalah ini?"
+      },
+      "audio": "kata/770b-5f85"
+    },
+    {
+      "hanzi": "看重",
+      "pinyin": "kànzhòng",
+      "arti": "menganggap penting",
+      "contoh": {
+        "hanzi": "公司很看重经验。",
+        "pinyin": "Gōngsī hěn kànzhòng jīngyàn.",
+        "arti": "Perusahaan sangat mementingkan pengalaman."
+      }
+    },
+    {
+      "hanzi": "立场",
+      "pinyin": "lìchǎng",
+      "arti": "pendirian; posisi sikap",
+      "contoh": {
+        "hanzi": "他的立场很坚定。",
+        "pinyin": "Tā de lìchǎng hěn jiāndìng.",
+        "arti": "Pendiriannya teguh."
+      },
+      "audio": "kata/7acb-573a"
+    },
+    {
+      "hanzi": "看中",
+      "pinyin": "kànzhòng",
+      "arti": "naksir; terpikat pada",
+      "contoh": {
+        "hanzi": "她看中了一条裙子。",
+        "pinyin": "Tā kànzhòng le yì tiáo qúnzi.",
+        "arti": "Dia terpikat pada sebuah rok."
+      }
+    },
+    {
+      "hanzi": "看好",
+      "pinyin": "kànhǎo",
+      "arti": "optimistis terhadap",
+      "contoh": {
+        "hanzi": "大家都看好这支球队。",
+        "pinyin": "Dàjiā dōu kànhǎo zhè zhī qiúduì.",
+        "arti": "Semua optimistis terhadap tim ini."
+      }
+    },
+    {
+      "hanzi": "看似",
+      "pinyin": "kànsì",
+      "arti": "sepertinya; tampak seakan",
+      "contoh": {
+        "hanzi": "这个问题看似简单。",
+        "pinyin": "Zhège wèntí kànsì jiǎndān.",
+        "arti": "Masalah ini tampaknya sederhana."
+      }
+    },
+    {
+      "hanzi": "眼光",
+      "pinyin": "yǎnguāng",
+      "arti": "selera; cara memandang",
+      "contoh": {
+        "hanzi": "你的眼光真好。",
+        "pinyin": "Nǐ de yǎnguāng zhēn hǎo.",
+        "arti": "Seleramu bagus sekali."
+      },
+      "audio": "kata/773c-5149"
+    },
+    {
+      "hanzi": "眼看",
+      "pinyin": "yǎnkàn",
+      "arti": "sebentar lagi; menyaksikan",
+      "contoh": {
+        "hanzi": "眼看就要下雨了。",
+        "pinyin": "Yǎnkàn jiù yào xià yǔ le.",
+        "arti": "Sebentar lagi akan hujan."
+      },
+      "audio": "kata/773c-770b"
+    },
+    {
+      "hanzi": "思路",
+      "pinyin": "sīlù",
+      "arti": "alur pikiran",
+      "contoh": {
+        "hanzi": "他的思路很清晰。",
+        "pinyin": "Tā de sīlù hěn qīngxī.",
+        "arti": "Alur pikirannya jernih."
+      }
+    },
+    {
+      "hanzi": "联想",
+      "pinyin": "liánxiǎng",
+      "arti": "mengasosiasikan",
+      "contoh": {
+        "hanzi": "这首歌让我联想到大海。",
+        "pinyin": "Zhè shǒu gē ràng wǒ liánxiǎng dào dàhǎi.",
+        "arti": "Lagu ini mengingatkan saya pada laut."
+      },
+      "audio": "kata/8054-60f3"
+    },
+    {
+      "hanzi": "猜测",
+      "pinyin": "cāicè",
+      "arti": "menduga-duga; tebakan",
+      "contoh": {
+        "hanzi": "这只是我的猜测。",
+        "pinyin": "Zhè zhǐshì wǒ de cāicè.",
+        "arti": "Ini hanya tebakan saya."
+      },
+      "audio": "kata/731c-6d4b"
+    },
+    {
+      "hanzi": "疑惑",
+      "pinyin": "yíhuò",
+      "arti": "bingung; ragu",
+      "contoh": {
+        "hanzi": "他疑惑地看着我。",
+        "pinyin": "Tā yíhuò de kàn zhe wǒ.",
+        "arti": "Dia menatap saya dengan bingung."
+      },
+      "audio": "kata/7591-60d1"
+    },
+    {
+      "hanzi": "反思",
+      "pinyin": "fǎnsī",
+      "arti": "introspeksi",
+      "contoh": {
+        "hanzi": "我们应该反思自己的行为。",
+        "pinyin": "Wǒmen yīnggāi fǎnsī zìjǐ de xíngwéi.",
+        "arti": "Kita harus introspeksi atas perilaku kita."
+      },
+      "audio": "kata/53cd-601d"
+    },
+    {
+      "hanzi": "回顾",
+      "pinyin": "huígù",
+      "arti": "menengok kembali (masa lalu)",
+      "contoh": {
+        "hanzi": "他回顾了自己的一生。",
+        "pinyin": "Tā huígù le zìjǐ de yìshēng.",
+        "arti": "Dia menengok kembali hidupnya."
+      },
+      "audio": "kata/56de-987e"
+    },
+    {
+      "hanzi": "衡量",
+      "pinyin": "héngliáng",
+      "arti": "menimbang; mengukur nilai",
+      "contoh": {
+        "hanzi": "不能只用钱衡量成功。",
+        "pinyin": "Bù néng zhǐ yòng qián héngliáng chénggōng.",
+        "arti": "Kesuksesan tidak bisa diukur dengan uang saja."
+      }
+    },
+    {
+      "hanzi": "识别",
+      "pinyin": "shíbié",
+      "arti": "mengenali; mengidentifikasi",
+      "contoh": {
+        "hanzi": "手机能识别我的脸。",
+        "pinyin": "Shǒujī néng shíbié wǒ de liǎn.",
+        "arti": "Ponsel bisa mengenali wajah saya."
+      },
+      "audio": "kata/8bc6-522b"
+    },
+    {
+      "hanzi": "识",
+      "pinyin": "shí",
+      "arti": "mengenal (aksara)",
+      "contoh": {
+        "hanzi": "他小时候不识字。",
+        "pinyin": "Tā xiǎoshíhou bù shí zì.",
+        "arti": "Waktu kecil dia buta huruf."
+      },
+      "audio": "suku/shi2"
+    },
+    {
+      "hanzi": "忽略",
+      "pinyin": "hūlüè",
+      "arti": "melewatkan; mengabaikan",
+      "contoh": {
+        "hanzi": "他忽略了一个细节。",
+        "pinyin": "Tā hūlüè le yí gè xìjié.",
+        "arti": "Dia melewatkan satu detail."
+      },
+      "audio": "kata/5ffd-7565"
+    },
+    {
+      "hanzi": "不顾",
+      "pinyin": "búgù",
+      "arti": "tanpa memedulikan",
+      "contoh": {
+        "hanzi": "他不顾危险去救人。",
+        "pinyin": "Tā búgù wēixiǎn qù jiù rén.",
+        "arti": "Dia menolong orang tanpa memedulikan bahaya."
+      },
+      "audio": "kata/4e0d-987e"
+    },
+    {
+      "hanzi": "只顾",
+      "pinyin": "zhǐgù",
+      "arti": "hanya sibuk dengan",
+      "contoh": {
+        "hanzi": "他只顾玩儿手机，没听我说。",
+        "pinyin": "Tā zhǐgù wánr shǒujī, méi tīng wǒ shuō.",
+        "arti": "Dia sibuk main ponsel dan tidak mendengarkan saya."
+      },
+      "audio": "kata/53ea-987e"
+    },
+    {
+      "hanzi": "顾",
+      "pinyin": "gù",
+      "arti": "menghiraukan; mengurus",
+      "contoh": {
+        "hanzi": "他忙得顾不上吃饭。",
+        "pinyin": "Tā máng de gù bu shàng chī fàn.",
+        "arti": "Dia sibuk sampai tidak sempat makan."
+      },
+      "audio": "suku/gu4"
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "id": "penelitian",
+  "judul": "Penelitian dan ilmu",
+  "ringkasan": "Topik riset, pengukuran, hipotesis, dan pengetahuan populer.",
+  "tataBahasa": [
+    {
+      "judul": "Yang di- dengan 所",
+      "pola": "所 + kata kerja + 的",
+      "isi": "所 di depan kata kerja membentuk “hal yang di-…”. Bentuk ini lazim dalam tulisan.",
+      "contoh": [
+        {
+          "hanzi": "他所研究的课题很新。",
+          "pinyin": "Tā suǒ yánjiū de kètí hěn xīn.",
+          "arti": "Topik yang ditelitinya baru."
+        },
+        {
+          "hanzi": "这是我所知道的一切。",
+          "pinyin": "Zhè shì wǒ suǒ zhīdào de yíqiè.",
+          "arti": "Ini semua yang saya tahu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "课题",
+      "pinyin": "kètí",
+      "arti": "topik penelitian",
+      "contoh": {
+        "hanzi": "他在研究一个新课题。",
+        "pinyin": "Tā zài yánjiū yí gè xīn kètí.",
+        "arti": "Dia meneliti topik baru."
+      },
+      "audio": "kata/8bfe-9898"
+    },
+    {
+      "hanzi": "研讨",
+      "pinyin": "yántǎo",
+      "arti": "membahas secara ilmiah",
+      "contoh": {
+        "hanzi": "专家们研讨了这个问题。",
+        "pinyin": "Zhuānjiāmen yántǎo le zhège wèntí.",
+        "arti": "Para ahli membahas masalah ini."
+      }
+    },
+    {
+      "hanzi": "探讨",
+      "pinyin": "tàntǎo",
+      "arti": "mendalami; menggali",
+      "contoh": {
+        "hanzi": "我们一起探讨解决办法。",
+        "pinyin": "Wǒmen yìqǐ tàntǎo jiějué bànfǎ.",
+        "arti": "Bersama-sama kita menggali solusinya."
+      },
+      "audio": "kata/63a2-8ba8"
+    },
+    {
+      "hanzi": "科普",
+      "pinyin": "kēpǔ",
+      "arti": "sains populer",
+      "contoh": {
+        "hanzi": "这是一本科普书。",
+        "pinyin": "Zhè shì yì běn kēpǔ shū.",
+        "arti": "Ini buku sains populer."
+      },
+      "audio": "kata/79d1-666e"
+    },
+    {
+      "hanzi": "天文",
+      "pinyin": "tiānwén",
+      "arti": "astronomi",
+      "contoh": {
+        "hanzi": "他对天文很有兴趣。",
+        "pinyin": "Tā duì tiānwén hěn yǒu xìngqù.",
+        "arti": "Dia tertarik pada astronomi."
+      },
+      "audio": "kata/5929-6587"
+    },
+    {
+      "hanzi": "太空",
+      "pinyin": "tàikōng",
+      "arti": "antariksa",
+      "contoh": {
+        "hanzi": "人类已经进入太空。",
+        "pinyin": "Rénlèi yǐjīng jìnrù tàikōng.",
+        "arti": "Manusia sudah memasuki antariksa."
+      },
+      "audio": "kata/592a-7a7a"
+    },
+    {
+      "hanzi": "月球",
+      "pinyin": "yuèqiú",
+      "arti": "Bulan (benda langit)",
+      "contoh": {
+        "hanzi": "月球上没有空气。",
+        "pinyin": "Yuèqiú shang méiyǒu kōngqì.",
+        "arti": "Di Bulan tidak ada udara."
+      },
+      "audio": "kata/6708-7403"
+    },
+    {
+      "hanzi": "仪器",
+      "pinyin": "yíqì",
+      "arti": "instrumen; alat ukur",
+      "contoh": {
+        "hanzi": "这台仪器很先进。",
+        "pinyin": "Zhè tái yíqì hěn xiānjìn.",
+        "arti": "Instrumen ini canggih."
+      },
+      "audio": "kata/4eea-5668"
+    },
+    {
+      "hanzi": "测量",
+      "pinyin": "cèliáng",
+      "arti": "mengukur (secara teknis)",
+      "contoh": {
+        "hanzi": "他们在测量房间的长度。",
+        "pinyin": "Tāmen zài cèliáng fángjiān de chángdù.",
+        "arti": "Mereka mengukur panjang ruangan."
+      },
+      "audio": "kata/6d4b-91cf"
+    },
+    {
+      "hanzi": "检验",
+      "pinyin": "jiǎnyàn",
+      "arti": "memeriksa; menguji mutu",
+      "contoh": {
+        "hanzi": "产品要经过检验。",
+        "pinyin": "Chǎnpǐn yào jīngguò jiǎnyàn.",
+        "arti": "Produk harus melalui pemeriksaan mutu."
+      },
+      "audio": "kata/68c0-9a8c"
+    },
+    {
+      "hanzi": "鉴定",
+      "pinyin": "jiàndìng",
+      "arti": "menilai keaslian",
+      "contoh": {
+        "hanzi": "专家鉴定了这幅画。",
+        "pinyin": "Zhuānjiā jiàndìng le zhè fú huà.",
+        "arti": "Ahli menilai keaslian lukisan ini."
+      },
+      "audio": "kata/9274-5b9a"
+    },
+    {
+      "hanzi": "验证",
+      "pinyin": "yànzhèng",
+      "arti": "memverifikasi",
+      "contoh": {
+        "hanzi": "实验验证了他的想法。",
+        "pinyin": "Shíyàn yànzhèng le tā de xiǎngfǎ.",
+        "arti": "Eksperimen itu memverifikasi gagasannya."
+      },
+      "audio": "kata/9a8c-8bc1"
+    },
+    {
+      "hanzi": "原理",
+      "pinyin": "yuánlǐ",
+      "arti": "prinsip kerja",
+      "contoh": {
+        "hanzi": "你懂这台机器的原理吗？",
+        "pinyin": "Nǐ dǒng zhè tái jīqì de yuánlǐ ma?",
+        "arti": "Kamu paham prinsip kerja mesin ini?"
+      },
+      "audio": "kata/539f-7406"
+    },
+    {
+      "hanzi": "元素",
+      "pinyin": "yuánsù",
+      "arti": "unsur",
+      "contoh": {
+        "hanzi": "水由两种元素组成。",
+        "pinyin": "Shuǐ yóu liǎng zhǒng yuánsù zǔchéng.",
+        "arti": "Air terdiri dari dua unsur."
+      },
+      "audio": "kata/5143-7d20"
+    },
+    {
+      "hanzi": "基因",
+      "pinyin": "jīyīn",
+      "arti": "gen",
+      "contoh": {
+        "hanzi": "基因决定了眼睛的颜色。",
+        "pinyin": "Jīyīn juédìng le yǎnjing de yánsè.",
+        "arti": "Gen menentukan warna mata."
+      }
+    },
+    {
+      "hanzi": "遗传",
+      "pinyin": "yíchuán",
+      "arti": "menurun secara genetik",
+      "contoh": {
+        "hanzi": "这种病会遗传。",
+        "pinyin": "Zhè zhǒng bìng huì yíchuán.",
+        "arti": "Penyakit ini bisa menurun."
+      },
+      "audio": "kata/9057-4f20"
+    },
+    {
+      "hanzi": "进化",
+      "pinyin": "jìnhuà",
+      "arti": "berevolusi",
+      "contoh": {
+        "hanzi": "动物在慢慢进化。",
+        "pinyin": "Dòngwù zài mànmàn jìnhuà.",
+        "arti": "Hewan berevolusi perlahan."
+      },
+      "audio": "kata/8fdb-5316"
+    },
+    {
+      "hanzi": "发育",
+      "pinyin": "fāyù",
+      "arti": "tumbuh kembang",
+      "contoh": {
+        "hanzi": "孩子正在发育，要多吃蔬菜。",
+        "pinyin": "Háizi zhèngzài fāyù, yào duō chī shūcài.",
+        "arti": "Anak sedang tumbuh, harus banyak makan sayur."
+      },
+      "audio": "kata/53d1-80b2"
+    },
+    {
+      "hanzi": "本能",
+      "pinyin": "běnnéng",
+      "arti": "naluri",
+      "contoh": {
+        "hanzi": "吃奶是婴儿的本能。",
+        "pinyin": "Chī nǎi shì yīng'ér de běnnéng.",
+        "arti": "Menyusu adalah naluri bayi."
+      },
+      "audio": "kata/672c-80fd"
+    },
+    {
+      "hanzi": "概率",
+      "pinyin": "gàilǜ",
+      "arti": "peluang; probabilitas",
+      "contoh": {
+        "hanzi": "中奖的概率很小。",
+        "pinyin": "Zhòngjiǎng de gàilǜ hěn xiǎo.",
+        "arti": "Peluang menang undian kecil."
+      }
+    },
+    {
+      "hanzi": "高新技术",
+      "pinyin": "gāoxīn-jìshù",
+      "arti": "teknologi tinggi dan baru",
+      "contoh": {
+        "hanzi": "这家公司研究高新技术。",
+        "pinyin": "Zhè jiā gōngsī yánjiū gāoxīn jìshù.",
+        "arti": "Perusahaan ini meneliti teknologi tinggi."
+      }
+    },
+    {
+      "hanzi": "推行",
+      "pinyin": "tuīxíng",
+      "arti": "menerapkan secara luas",
+      "contoh": {
+        "hanzi": "学校推行新的教学方法。",
+        "pinyin": "Xuéxiào tuīxíng xīn de jiàoxué fāngfǎ.",
+        "arti": "Sekolah menerapkan metode mengajar baru."
+      },
+      "audio": "kata/63a8-884c"
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "id": "bakat",
+  "judul": "Bakat dan keterampilan",
+  "ringkasan": "Jenius, keahlian tangan, kecerdasan, dan pendidikan karakter.",
+  "tataBahasa": [
+    {
+      "judul": "Bukan hanya … bahkan dengan 不仅…甚至",
+      "pola": "不仅 + hal 1，甚至 + hal 2",
+      "isi": "甚至 menambahkan contoh yang lebih kuat daripada yang disebut pertama.",
+      "contoh": [
+        {
+          "hanzi": "他不仅会唱歌，甚至会写歌。",
+          "pinyin": "Tā bùjǐn huì chànggē, shènzhì huì xiě gē.",
+          "arti": "Dia bukan hanya bisa menyanyi, bahkan bisa menulis lagu."
+        },
+        {
+          "hanzi": "她不仅会汉语，甚至会方言。",
+          "pinyin": "Tā bùjǐn huì Hànyǔ, shènzhì huì fāngyán.",
+          "arti": "Dia bukan hanya bisa Mandarin, bahkan bisa dialek."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "才华",
+      "pinyin": "cáihuá",
+      "arti": "bakat seni; talenta",
+      "contoh": {
+        "hanzi": "他是一个很有才华的人。",
+        "pinyin": "Tā shì yí gè hěn yǒu cáihuá de rén.",
+        "arti": "Dia orang yang sangat bertalenta."
+      }
+    },
+    {
+      "hanzi": "才能",
+      "pinyin": "cáinéng",
+      "arti": "kecakapan; kemampuan",
+      "contoh": {
+        "hanzi": "他有音乐才能。",
+        "pinyin": "Tā yǒu yīnyuè cáinéng.",
+        "arti": "Dia punya bakat musik."
+      },
+      "audio": "kata/624d-80fd"
+    },
+    {
+      "hanzi": "天才",
+      "pinyin": "tiāncái",
+      "arti": "jenius",
+      "contoh": {
+        "hanzi": "大家都说他是天才。",
+        "pinyin": "Dàjiā dōu shuō tā shì tiāncái.",
+        "arti": "Semua orang bilang dia jenius."
+      },
+      "audio": "kata/5929-624d"
+    },
+    {
+      "hanzi": "多才多艺",
+      "pinyin": "duōcái-duōyì",
+      "arti": "serbabisa",
+      "contoh": {
+        "hanzi": "她又会唱歌又会画画，多才多艺。",
+        "pinyin": "Tā yòu huì chànggē yòu huì huà huà, duōcái-duōyì.",
+        "arti": "Dia pandai menyanyi dan melukis, serbabisa."
+      }
+    },
+    {
+      "hanzi": "特长",
+      "pinyin": "tècháng",
+      "arti": "keahlian khusus",
+      "contoh": {
+        "hanzi": "你有什么特长？",
+        "pinyin": "Nǐ yǒu shénme tècháng?",
+        "arti": "Kamu punya keahlian khusus apa?"
+      }
+    },
+    {
+      "hanzi": "技巧",
+      "pinyin": "jìqiǎo",
+      "arti": "teknik; trik",
+      "contoh": {
+        "hanzi": "唱歌需要技巧。",
+        "pinyin": "Chànggē xūyào jìqiǎo.",
+        "arti": "Bernyanyi memerlukan teknik."
+      },
+      "audio": "kata/6280-5de7"
+    },
+    {
+      "hanzi": "技艺",
+      "pinyin": "jìyì",
+      "arti": "kemahiran (kerajinan, seni)",
+      "contoh": {
+        "hanzi": "老人的技艺非常高。",
+        "pinyin": "Lǎorén de jìyì fēicháng gāo.",
+        "arti": "Kemahiran orang tua itu sangat tinggi."
+      }
+    },
+    {
+      "hanzi": "手法",
+      "pinyin": "shǒufǎ",
+      "arti": "cara pengerjaan; gaya",
+      "contoh": {
+        "hanzi": "这位作家的写作手法很特别。",
+        "pinyin": "Zhè wèi zuòjiā de xiězuò shǒufǎ hěn tèbié.",
+        "arti": "Gaya penulisan penulis ini istimewa."
+      },
+      "audio": "kata/624b-6cd5"
+    },
+    {
+      "hanzi": "高手",
+      "pinyin": "gāoshǒu",
+      "arti": "jagoan",
+      "contoh": {
+        "hanzi": "他是下棋的高手。",
+        "pinyin": "Tā shì xià qí de gāoshǒu.",
+        "arti": "Dia jagoan catur."
+      }
+    },
+    {
+      "hanzi": "高超",
+      "pinyin": "gāochāo",
+      "arti": "sangat mahir",
+      "contoh": {
+        "hanzi": "医生的技术很高超。",
+        "pinyin": "Yīshēng de jìshù hěn gāochāo.",
+        "arti": "Keterampilan dokter itu sangat tinggi."
+      },
+      "audio": "kata/9ad8-8d85"
+    },
+    {
+      "hanzi": "精通",
+      "pinyin": "jīngtōng",
+      "arti": "menguasai benar",
+      "contoh": {
+        "hanzi": "他精通三种语言。",
+        "pinyin": "Tā jīngtōng sān zhǒng yǔyán.",
+        "arti": "Dia fasih tiga bahasa."
+      },
+      "audio": "kata/7cbe-901a"
+    },
+    {
+      "hanzi": "素质",
+      "pinyin": "sùzhì",
+      "arti": "kualitas diri; mutu",
+      "contoh": {
+        "hanzi": "这些学生的素质很高。",
+        "pinyin": "Zhèxiē xuésheng de sùzhì hěn gāo.",
+        "arti": "Kualitas para siswa ini tinggi."
+      },
+      "audio": "kata/7d20-8d28"
+    },
+    {
+      "hanzi": "智力",
+      "pinyin": "zhìlì",
+      "arti": "kecerdasan",
+      "contoh": {
+        "hanzi": "下棋可以发展智力。",
+        "pinyin": "Xià qí kěyǐ fāzhǎn zhìlì.",
+        "arti": "Bermain catur mengembangkan kecerdasan."
+      },
+      "audio": "kata/667a-529b"
+    },
+    {
+      "hanzi": "头脑",
+      "pinyin": "tóunǎo",
+      "arti": "akal; kepala dingin",
+      "contoh": {
+        "hanzi": "他头脑很清楚。",
+        "pinyin": "Tā tóunǎo hěn qīngchu.",
+        "arti": "Pikirannya jernih."
+      },
+      "audio": "kata/5934-8111"
+    },
+    {
+      "hanzi": "潜力",
+      "pinyin": "qiánlì",
+      "arti": "potensi",
+      "contoh": {
+        "hanzi": "这个孩子很有潜力。",
+        "pinyin": "Zhège háizi hěn yǒu qiánlì.",
+        "arti": "Anak ini punya potensi besar."
+      },
+      "audio": "kata/6f5c-529b"
+    },
+    {
+      "hanzi": "培育",
+      "pinyin": "péiyù",
+      "arti": "membina; membudidayakan",
+      "contoh": {
+        "hanzi": "学校培育了很多人才。",
+        "pinyin": "Xuéxiào péiyù le hěn duō réncái.",
+        "arti": "Sekolah membina banyak orang berbakat."
+      },
+      "audio": "kata/57f9-80b2"
+    },
+    {
+      "hanzi": "传授",
+      "pinyin": "chuánshòu",
+      "arti": "mengajarkan (ilmu)",
+      "contoh": {
+        "hanzi": "他把技术传授给年轻人。",
+        "pinyin": "Tā bǎ jìshù chuánshòu gěi niánqīng rén.",
+        "arti": "Dia mengajarkan keterampilannya kepada anak muda."
+      },
+      "audio": "kata/4f20-6388"
+    },
+    {
+      "hanzi": "示范",
+      "pinyin": "shìfàn",
+      "arti": "memberi contoh; peragaan",
+      "contoh": {
+        "hanzi": "老师先给我们示范。",
+        "pinyin": "Lǎoshī xiān gěi wǒmen shìfàn.",
+        "arti": "Guru memberi contoh terlebih dahulu."
+      },
+      "audio": "kata/793a-8303"
+    },
+    {
+      "hanzi": "模仿",
+      "pinyin": "mófǎng",
+      "arti": "meniru",
+      "contoh": {
+        "hanzi": "孩子喜欢模仿大人。",
+        "pinyin": "Háizi xǐhuan mófǎng dàren.",
+        "arti": "Anak-anak suka meniru orang dewasa."
+      },
+      "audio": "kata/6a21-4eff"
+    },
+    {
+      "hanzi": "榜样",
+      "pinyin": "bǎngyàng",
+      "arti": "teladan",
+      "contoh": {
+        "hanzi": "他是我们学习的榜样。",
+        "pinyin": "Tā shì wǒmen xuéxí de bǎngyàng.",
+        "arti": "Dia teladan bagi kami."
+      },
+      "audio": "kata/699c-6837"
+    },
+    {
+      "hanzi": "选拔",
+      "pinyin": "xuǎnbá",
+      "arti": "menyeleksi (orang)",
+      "contoh": {
+        "hanzi": "学校要选拔优秀运动员。",
+        "pinyin": "Xuéxiào yào xuǎnbá yōuxiù yùndòngyuán.",
+        "arti": "Sekolah akan menyeleksi atlet unggul."
+      },
+      "audio": "kata/9009-62d4"
+    },
+    {
+      "hanzi": "评选",
+      "pinyin": "píngxuǎn",
+      "arti": "memilih lewat penilaian",
+      "contoh": {
+        "hanzi": "我们评选了最佳作品。",
+        "pinyin": "Wǒmen píngxuǎn le zuìjiā zuòpǐn.",
+        "arti": "Kami memilih karya terbaik."
+      },
+      "audio": "kata/8bc4-9009"
+    },
+    {
+      "hanzi": "荣誉",
+      "pinyin": "róngyù",
+      "arti": "kehormatan",
+      "contoh": {
+        "hanzi": "他为学校赢得了荣誉。",
+        "pinyin": "Tā wèi xuéxiào yíngdé le róngyù.",
+        "arti": "Dia mengharumkan nama sekolah."
+      },
+      "audio": "kata/8363-8a89"
+    },
+    {
+      "hanzi": "称号",
+      "pinyin": "chēnghào",
+      "arti": "gelar; julukan",
+      "contoh": {
+        "hanzi": "他得到了“最佳员工”的称号。",
+        "pinyin": "Tā dédào le “zuìjiā yuángōng” de chēnghào.",
+        "arti": "Dia mendapat gelar “pegawai terbaik”."
+      },
+      "audio": "kata/79f0-53f7"
+    }
+  ]
+}

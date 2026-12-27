@@ -1,0 +1,294 @@
+{
+  "id": "situasi",
+  "judul": "Situasi dan peluang",
+  "ringkasan": "Suasana, kesempatan, dorongan, dan hasil.",
+  "tataBahasa": [
+    {
+      "judul": "Memanfaatkan kesempatan dengan 乘 dan 趁",
+      "pola": "趁 / 乘 + kesempatan",
+      "isi": "趁 dan 乘 sama-sama berarti “selagi, memanfaatkan”. 乘 lebih resmi, dan juga berarti “naik kendaraan”.",
+      "contoh": [
+        {
+          "hanzi": "趁热吃吧。",
+          "pinyin": "Chèn rè chī ba.",
+          "arti": "Makanlah selagi panas."
+        },
+        {
+          "hanzi": "他乘机逃跑了。",
+          "pinyin": "Tā chéngjī táopǎo le.",
+          "arti": "Dia memanfaatkan kesempatan untuk kabur."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "情形",
+      "pinyin": "qíngxing",
+      "arti": "keadaan; situasi (rinci)",
+      "contoh": {
+        "hanzi": "当时的情形我记得很清楚。",
+        "pinyin": "Dāngshí de qíngxing wǒ jìde hěn qīngchu.",
+        "arti": "Saya ingat jelas keadaan waktu itu."
+      },
+      "audio": "kata/60c5-5f62"
+    },
+    {
+      "hanzi": "局面",
+      "pinyin": "júmiàn",
+      "arti": "situasi keseluruhan",
+      "contoh": {
+        "hanzi": "现在的局面很好。",
+        "pinyin": "Xiànzài de júmiàn hěn hǎo.",
+        "arti": "Situasi sekarang baik."
+      },
+      "audio": "kata/5c40-9762"
+    },
+    {
+      "hanzi": "场合",
+      "pinyin": "chǎnghé",
+      "arti": "kesempatan; acara",
+      "contoh": {
+        "hanzi": "这种衣服适合正式场合。",
+        "pinyin": "Zhè zhǒng yīfu shìhé zhèngshì chǎnghé.",
+        "arti": "Baju ini cocok untuk acara resmi."
+      },
+      "audio": "kata/573a-5408"
+    },
+    {
+      "hanzi": "场面",
+      "pinyin": "chǎngmiàn",
+      "arti": "suasana adegan; pemandangan",
+      "contoh": {
+        "hanzi": "那个场面非常感人。",
+        "pinyin": "Nàge chǎngmiàn fēicháng gǎnrén.",
+        "arti": "Pemandangan itu sangat mengharukan."
+      },
+      "audio": "kata/573a-9762"
+    },
+    {
+      "hanzi": "场次",
+      "pinyin": "chǎngcì",
+      "arti": "jumlah pertunjukan atau pertandingan",
+      "contoh": {
+        "hanzi": "今天的电影有五个场次。",
+        "pinyin": "Jīntiān de diànyǐng yǒu wǔ gè chǎngcì.",
+        "arti": "Film hari ini diputar lima kali."
+      }
+    },
+    {
+      "hanzi": "气氛",
+      "pinyin": "qìfēn",
+      "arti": "suasana",
+      "contoh": {
+        "hanzi": "晚会的气氛很热烈。",
+        "pinyin": "Wǎnhuì de qìfēn hěn rèliè.",
+        "arti": "Suasana acara malamnya meriah."
+      },
+      "audio": "kata/6c14-6c1b"
+    },
+    {
+      "hanzi": "氛围",
+      "pinyin": "fēnwéi",
+      "arti": "atmosfer (nuansa)",
+      "contoh": {
+        "hanzi": "学校的学习氛围很好。",
+        "pinyin": "Xuéxiào de xuéxí fēnwéi hěn hǎo.",
+        "arti": "Atmosfer belajar di sekolah baik."
+      }
+    },
+    {
+      "hanzi": "气质",
+      "pinyin": "qìzhì",
+      "arti": "pembawaan; aura",
+      "contoh": {
+        "hanzi": "她很有气质。",
+        "pinyin": "Tā hěn yǒu qìzhì.",
+        "arti": "Pembawaannya anggun."
+      }
+    },
+    {
+      "hanzi": "模样",
+      "pinyin": "múyàng",
+      "arti": "tampang; rupa",
+      "contoh": {
+        "hanzi": "孩子的模样很可爱。",
+        "pinyin": "Háizi de múyàng hěn kě'ài.",
+        "arti": "Tampang anak itu lucu."
+      },
+      "audio": "kata/6a21-6837"
+    },
+    {
+      "hanzi": "外表",
+      "pinyin": "wàibiǎo",
+      "arti": "penampilan luar",
+      "contoh": {
+        "hanzi": "不要只看外表。",
+        "pinyin": "Búyào zhǐ kàn wàibiǎo.",
+        "arti": "Jangan hanya melihat penampilan luar."
+      },
+      "audio": "kata/5916-8868"
+    },
+    {
+      "hanzi": "笑容",
+      "pinyin": "xiàoróng",
+      "arti": "senyuman",
+      "contoh": {
+        "hanzi": "她的笑容很温暖。",
+        "pinyin": "Tā de xiàoróng hěn wēnnuǎn.",
+        "arti": "Senyumannya hangat."
+      },
+      "audio": "kata/7b11-5bb9"
+    },
+    {
+      "hanzi": "名气",
+      "pinyin": "míngqi",
+      "arti": "ketenaran",
+      "contoh": {
+        "hanzi": "这位作家很有名气。",
+        "pinyin": "Zhè wèi zuòjiā hěn yǒu míngqi.",
+        "arti": "Penulis ini terkenal."
+      }
+    },
+    {
+      "hanzi": "出名",
+      "pinyin": "chūmíng",
+      "arti": "ternama; jadi terkenal",
+      "contoh": {
+        "hanzi": "他因为这首歌出名了。",
+        "pinyin": "Tā yīnwèi zhè shǒu gē chūmíng le.",
+        "arti": "Dia jadi terkenal karena lagu ini."
+      },
+      "audio": "kata/51fa-540d"
+    },
+    {
+      "hanzi": "时机",
+      "pinyin": "shíjī",
+      "arti": "momen yang tepat",
+      "contoh": {
+        "hanzi": "现在是投资的好时机。",
+        "pinyin": "Xiànzài shì tóuzī de hǎo shíjī.",
+        "arti": "Sekarang momen yang baik untuk berinvestasi."
+      },
+      "audio": "kata/65f6-673a"
+    },
+    {
+      "hanzi": "机遇",
+      "pinyin": "jīyù",
+      "arti": "peluang (besar)",
+      "contoh": {
+        "hanzi": "我们要抓住机遇。",
+        "pinyin": "Wǒmen yào zhuāzhù jīyù.",
+        "arti": "Kita harus menangkap peluang."
+      },
+      "audio": "kata/673a-9047"
+    },
+    {
+      "hanzi": "前景",
+      "pinyin": "qiánjǐng",
+      "arti": "prospek",
+      "contoh": {
+        "hanzi": "这个行业前景很好。",
+        "pinyin": "Zhège hángyè qiánjǐng hěn hǎo.",
+        "arti": "Prospek bidang ini bagus."
+      },
+      "audio": "kata/524d-666f"
+    },
+    {
+      "hanzi": "势力",
+      "pinyin": "shìlì",
+      "arti": "kekuatan; kubu berpengaruh",
+      "contoh": {
+        "hanzi": "他们的势力很大。",
+        "pinyin": "Tāmen de shìlì hěn dà.",
+        "arti": "Kekuatan mereka besar."
+      },
+      "audio": "kata/52bf-529b"
+    },
+    {
+      "hanzi": "动力",
+      "pinyin": "dònglì",
+      "arti": "motivasi; daya penggerak",
+      "contoh": {
+        "hanzi": "家人是我努力的动力。",
+        "pinyin": "Jiārén shì wǒ nǔlì de dònglì.",
+        "arti": "Keluarga adalah motivasi saya."
+      },
+      "audio": "kata/52a8-529b"
+    },
+    {
+      "hanzi": "动机",
+      "pinyin": "dòngjī",
+      "arti": "motif; alasan berbuat",
+      "contoh": {
+        "hanzi": "他的动机是什么？",
+        "pinyin": "Tā de dòngjī shì shénme?",
+        "arti": "Apa motifnya?"
+      },
+      "audio": "kata/52a8-673a"
+    },
+    {
+      "hanzi": "动态",
+      "pinyin": "dòngtài",
+      "arti": "perkembangan terbaru; dinamis",
+      "contoh": {
+        "hanzi": "我关注公司的最新动态。",
+        "pinyin": "Wǒ guānzhù gōngsī de zuì xīn dòngtài.",
+        "arti": "Saya mengikuti perkembangan terbaru perusahaan."
+      },
+      "audio": "kata/52a8-6001"
+    },
+    {
+      "hanzi": "活力",
+      "pinyin": "huólì",
+      "arti": "vitalitas",
+      "contoh": {
+        "hanzi": "这个城市充满活力。",
+        "pinyin": "Zhège chéngshì chōngmǎn huólì.",
+        "arti": "Kota ini penuh vitalitas."
+      },
+      "audio": "kata/6d3b-529b"
+    },
+    {
+      "hanzi": "生命力",
+      "pinyin": "shēngmìnglì",
+      "arti": "daya hidup",
+      "contoh": {
+        "hanzi": "这种草生命力很强。",
+        "pinyin": "Zhè zhǒng cǎo shēngmìnglì hěn qiáng.",
+        "arti": "Rumput ini daya hidupnya kuat."
+      },
+      "audio": "kata/751f-547d-529b"
+    },
+    {
+      "hanzi": "热点",
+      "pinyin": "rèdiǎn",
+      "arti": "topik hangat; tempat ramai",
+      "contoh": {
+        "hanzi": "这是最近的新闻热点。",
+        "pinyin": "Zhè shì zuìjìn de xīnwén rèdiǎn.",
+        "arti": "Ini topik hangat berita belakangan ini."
+      }
+    },
+    {
+      "hanzi": "热度",
+      "pinyin": "rèdù",
+      "arti": "tingkat kepopuleran; panas",
+      "contoh": {
+        "hanzi": "这部电影的热度很高。",
+        "pinyin": "Zhè bù diànyǐng de rèdù hěn gāo.",
+        "arti": "Kepopuleran film ini tinggi."
+      }
+    },
+    {
+      "hanzi": "热议",
+      "pinyin": "rèyì",
+      "arti": "ramai diperbincangkan",
+      "contoh": {
+        "hanzi": "这件事引起了热议。",
+        "pinyin": "Zhè jiàn shì yǐnqǐ le rèyì.",
+        "arti": "Hal ini ramai diperbincangkan."
+      }
+    }
+  ]
+}

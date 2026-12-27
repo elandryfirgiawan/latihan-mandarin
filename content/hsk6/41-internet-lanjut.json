@@ -1,0 +1,259 @@
+{
+  "id": "internet-lanjut",
+  "judul": "Perangkat dan internet",
+  "ringkasan": "Peramban, tautan, versi, pindai, dan kecerdasan buatan.",
+  "tataBahasa": [
+    {
+      "judul": "Mengubah menjadi dengan 把…成",
+      "pola": "把 + benda + kata kerja + 成 + hasil",
+      "isi": "成 setelah kata kerja menyatakan benda berubah menjadi sesuatu yang lain.",
+      "contoh": [
+        {
+          "hanzi": "请把文档翻译成汉语。",
+          "pinyin": "Qǐng bǎ wéndàng fānyì chéng Hànyǔ.",
+          "arti": "Terjemahkan dokumen ini ke bahasa Mandarin."
+        },
+        {
+          "hanzi": "他把图片放大成两倍。",
+          "pinyin": "Tā bǎ túpiàn fàngdà chéng liǎng bèi.",
+          "arti": "Dia memperbesar gambar menjadi dua kali lipat."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "人工智能",
+      "pinyin": "réngōng zhìnéng",
+      "arti": "kecerdasan buatan",
+      "contoh": {
+        "hanzi": "人工智能发展得很快。",
+        "pinyin": "Réngōng zhìnéng fāzhǎn de hěn kuài.",
+        "arti": "Kecerdasan buatan berkembang pesat."
+      }
+    },
+    {
+      "hanzi": "浏览器",
+      "pinyin": "liúlǎnqì",
+      "arti": "peramban (browser)",
+      "contoh": {
+        "hanzi": "请打开浏览器。",
+        "pinyin": "Qǐng dǎkāi liúlǎnqì.",
+        "arti": "Bukalah peramban."
+      }
+    },
+    {
+      "hanzi": "链接",
+      "pinyin": "liànjiē",
+      "arti": "tautan",
+      "contoh": {
+        "hanzi": "请点击这个链接。",
+        "pinyin": "Qǐng diǎnjī zhège liànjiē.",
+        "arti": "Klik tautan ini."
+      }
+    },
+    {
+      "hanzi": "点击",
+      "pinyin": "diǎnjī",
+      "arti": "mengeklik",
+      "contoh": {
+        "hanzi": "点击图片可以放大。",
+        "pinyin": "Diǎnjī túpiàn kěyǐ fàngdà.",
+        "arti": "Klik gambar untuk memperbesar."
+      }
+    },
+    {
+      "hanzi": "联网",
+      "pinyin": "liánwǎng",
+      "arti": "terhubung ke internet",
+      "contoh": {
+        "hanzi": "电视也可以联网。",
+        "pinyin": "Diànshì yě kěyǐ liánwǎng.",
+        "arti": "Televisi juga bisa terhubung ke internet."
+      }
+    },
+    {
+      "hanzi": "流量",
+      "pinyin": "liúliàng",
+      "arti": "kuota data; arus",
+      "contoh": {
+        "hanzi": "我的手机流量用完了。",
+        "pinyin": "Wǒ de shǒujī liúliàng yòng wán le.",
+        "arti": "Kuota data ponsel saya habis."
+      }
+    },
+    {
+      "hanzi": "网",
+      "pinyin": "wǎng",
+      "arti": "jaring; internet (ringkas)",
+      "contoh": {
+        "hanzi": "这里没有网。",
+        "pinyin": "Zhèlǐ méiyǒu wǎng.",
+        "arti": "Di sini tidak ada internet."
+      },
+      "audio": "suku/wang3"
+    },
+    {
+      "hanzi": "查询",
+      "pinyin": "cháxún",
+      "arti": "mencari informasi",
+      "contoh": {
+        "hanzi": "你可以上网查询成绩。",
+        "pinyin": "Nǐ kěyǐ shàngwǎng cháxún chéngjì.",
+        "arti": "Kamu bisa mengecek nilai di internet."
+      }
+    },
+    {
+      "hanzi": "扫描",
+      "pinyin": "sǎomiáo",
+      "arti": "memindai",
+      "contoh": {
+        "hanzi": "请扫描这份文件。",
+        "pinyin": "Qǐng sǎomiáo zhè fèn wénjiàn.",
+        "arti": "Tolong pindai dokumen ini."
+      }
+    },
+    {
+      "hanzi": "输出",
+      "pinyin": "shūchū",
+      "arti": "mengeluarkan (data); ekspor",
+      "contoh": {
+        "hanzi": "电脑输出了结果。",
+        "pinyin": "Diànnǎo shūchū le jiéguǒ.",
+        "arti": "Komputer mengeluarkan hasilnya."
+      },
+      "audio": "kata/8f93-51fa"
+    },
+    {
+      "hanzi": "传输",
+      "pinyin": "chuánshū",
+      "arti": "mengirimkan data",
+      "contoh": {
+        "hanzi": "文件传输很快。",
+        "pinyin": "Wénjiàn chuánshū hěn kuài.",
+        "arti": "Pengiriman berkasnya cepat."
+      }
+    },
+    {
+      "hanzi": "存储",
+      "pinyin": "cúnchǔ",
+      "arti": "menyimpan data",
+      "contoh": {
+        "hanzi": "手机可以存储很多照片。",
+        "pinyin": "Shǒujī kěyǐ cúnchǔ hěn duō zhàopiàn.",
+        "arti": "Ponsel bisa menyimpan banyak foto."
+      }
+    },
+    {
+      "hanzi": "文档",
+      "pinyin": "wéndàng",
+      "arti": "dokumen (berkas)",
+      "contoh": {
+        "hanzi": "我找不到那个文档。",
+        "pinyin": "Wǒ zhǎo bu dào nàge wéndàng.",
+        "arti": "Saya tidak menemukan dokumen itu."
+      }
+    },
+    {
+      "hanzi": "附件",
+      "pinyin": "fùjiàn",
+      "arti": "lampiran",
+      "contoh": {
+        "hanzi": "请看邮件的附件。",
+        "pinyin": "Qǐng kàn yóujiàn de fùjiàn.",
+        "arti": "Silakan lihat lampiran surelnya."
+      }
+    },
+    {
+      "hanzi": "粘贴",
+      "pinyin": "zhāntiē",
+      "arti": "menempelkan (paste)",
+      "contoh": {
+        "hanzi": "把文字粘贴到这里。",
+        "pinyin": "Bǎ wénzì zhāntiē dào zhèlǐ.",
+        "arti": "Tempelkan teksnya di sini."
+      }
+    },
+    {
+      "hanzi": "版本",
+      "pinyin": "bǎnběn",
+      "arti": "versi",
+      "contoh": {
+        "hanzi": "这是最新的版本。",
+        "pinyin": "Zhè shì zuì xīn de bǎnběn.",
+        "arti": "Ini versi terbaru."
+      }
+    },
+    {
+      "hanzi": "版",
+      "pinyin": "bǎn",
+      "arti": "edisi; halaman koran",
+      "contoh": {
+        "hanzi": "这本词典出了新版。",
+        "pinyin": "Zhè běn cídiǎn chū le xīn bǎn.",
+        "arti": "Kamus ini terbit edisi baru."
+      },
+      "audio": "suku/ban3"
+    },
+    {
+      "hanzi": "论坛",
+      "pinyin": "lùntán",
+      "arti": "forum",
+      "contoh": {
+        "hanzi": "他在论坛上发表意见。",
+        "pinyin": "Tā zài lùntán shang fābiǎo yìjiàn.",
+        "arti": "Dia mengutarakan pendapat di forum."
+      }
+    },
+    {
+      "hanzi": "数字化",
+      "pinyin": "shùzìhuà",
+      "arti": "digitalisasi",
+      "contoh": {
+        "hanzi": "图书馆正在数字化。",
+        "pinyin": "Túshūguǎn zhèngzài shùzìhuà.",
+        "arti": "Perpustakaan sedang didigitalkan."
+      }
+    },
+    {
+      "hanzi": "图像",
+      "pinyin": "túxiàng",
+      "arti": "citra; gambar",
+      "contoh": {
+        "hanzi": "电视的图像很清晰。",
+        "pinyin": "Diànshì de túxiàng hěn qīngxī.",
+        "arti": "Gambar televisinya tajam."
+      }
+    },
+    {
+      "hanzi": "摄像头",
+      "pinyin": "shèxiàngtóu",
+      "arti": "kamera pengawas; webcam",
+      "contoh": {
+        "hanzi": "门口有一个摄像头。",
+        "pinyin": "Ménkǒu yǒu yí gè shèxiàngtóu.",
+        "arti": "Di pintu ada kamera pengawas."
+      }
+    },
+    {
+      "hanzi": "漏洞",
+      "pinyin": "lòudòng",
+      "arti": "celah kelemahan",
+      "contoh": {
+        "hanzi": "这个软件有漏洞。",
+        "pinyin": "Zhège ruǎnjiàn yǒu lòudòng.",
+        "arti": "Perangkat lunak ini punya celah."
+      }
+    },
+    {
+      "hanzi": "隐私",
+      "pinyin": "yǐnsī",
+      "arti": "privasi",
+      "contoh": {
+        "hanzi": "我们要保护个人隐私。",
+        "pinyin": "Wǒmen yào bǎohù gèrén yǐnsī.",
+        "arti": "Kita harus melindungi privasi pribadi."
+      }
+    }
+  ]
+}

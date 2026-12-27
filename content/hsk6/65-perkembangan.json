@@ -1,0 +1,297 @@
+{
+  "id": "perkembangan",
+  "judul": "Perkembangan dan perubahan",
+  "ringkasan": "Bertambah parah, menyusut, meluas, dan memadukan.",
+  "tataBahasa": [
+    {
+      "judul": "Menjadi dan mengubah dengan 化",
+      "pola": "sifat atau benda + 化",
+      "isi": "化 di akhir kata berarti “-isasi” atau “menjadi lebih”, misalnya 简化, 数字化, dan 绿化.",
+      "contoh": [
+        {
+          "hanzi": "城市越来越现代化。",
+          "pinyin": "Chéngshì yuè lái yuè xiàndàihuà.",
+          "arti": "Kota makin modern."
+        },
+        {
+          "hanzi": "冰化成了水。",
+          "pinyin": "Bīng huà chéng le shuǐ.",
+          "arti": "Esnya mencair menjadi air."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "扩展",
+      "pinyin": "kuòzhǎn",
+      "arti": "melebarkan (cakupan)",
+      "contoh": {
+        "hanzi": "公司的业务扩展到了海外。",
+        "pinyin": "Gōngsī de yèwù kuòzhǎn dào le hǎiwài.",
+        "arti": "Bisnis perusahaan melebar ke luar negeri."
+      },
+      "audio": "kata/6269-5c55"
+    },
+    {
+      "hanzi": "延伸",
+      "pinyin": "yánshēn",
+      "arti": "memanjang; terbentang sampai",
+      "contoh": {
+        "hanzi": "这条路延伸到海边。",
+        "pinyin": "Zhè tiáo lù yánshēn dào hǎibiān.",
+        "arti": "Jalan ini terbentang sampai tepi laut."
+      },
+      "audio": "kata/5ef6-4f38"
+    },
+    {
+      "hanzi": "加剧",
+      "pinyin": "jiājù",
+      "arti": "memburuk; makin hebat",
+      "contoh": {
+        "hanzi": "城市的交通问题加剧了。",
+        "pinyin": "Chéngshì de jiāotōng wèntí jiājù le.",
+        "arti": "Masalah lalu lintas kota makin parah."
+      },
+      "audio": "kata/52a0-5267"
+    },
+    {
+      "hanzi": "加重",
+      "pinyin": "jiāzhòng",
+      "arti": "menjadi lebih berat",
+      "contoh": {
+        "hanzi": "他的病情加重了。",
+        "pinyin": "Tā de bìngqíng jiāzhòng le.",
+        "arti": "Penyakitnya makin berat."
+      },
+      "audio": "kata/52a0-91cd"
+    },
+    {
+      "hanzi": "减弱",
+      "pinyin": "jiǎnruò",
+      "arti": "melemah",
+      "contoh": {
+        "hanzi": "风力减弱了。",
+        "pinyin": "Fēnglì jiǎnruò le.",
+        "arti": "Anginnya melemah."
+      },
+      "audio": "kata/51cf-5f31"
+    },
+    {
+      "hanzi": "减压",
+      "pinyin": "jiǎnyā",
+      "arti": "mengurangi tekanan",
+      "contoh": {
+        "hanzi": "运动可以减压。",
+        "pinyin": "Yùndòng kěyǐ jiǎnyā.",
+        "arti": "Olahraga bisa mengurangi stres."
+      }
+    },
+    {
+      "hanzi": "简化",
+      "pinyin": "jiǎnhuà",
+      "arti": "menyederhanakan",
+      "contoh": {
+        "hanzi": "我们要简化流程。",
+        "pinyin": "Wǒmen yào jiǎnhuà liúchéng.",
+        "arti": "Kita harus menyederhanakan alur kerja."
+      },
+      "audio": "kata/7b80-5316"
+    },
+    {
+      "hanzi": "压缩",
+      "pinyin": "yāsuō",
+      "arti": "memampatkan; memangkas",
+      "contoh": {
+        "hanzi": "请把文件压缩一下。",
+        "pinyin": "Qǐng bǎ wénjiàn yāsuō yíxià.",
+        "arti": "Tolong kompres berkasnya."
+      },
+      "audio": "kata/538b-7f29"
+    },
+    {
+      "hanzi": "改造",
+      "pinyin": "gǎizào",
+      "arti": "merombak",
+      "contoh": {
+        "hanzi": "旧工厂改造成了博物馆。",
+        "pinyin": "Jiù gōngchǎng gǎizào chéng le bówùguǎn.",
+        "arti": "Pabrik lama dirombak menjadi museum."
+      },
+      "audio": "kata/6539-9020"
+    },
+    {
+      "hanzi": "衰老",
+      "pinyin": "shuāilǎo",
+      "arti": "menua",
+      "contoh": {
+        "hanzi": "没有人喜欢衰老。",
+        "pinyin": "Méiyǒu rén xǐhuan shuāilǎo.",
+        "arti": "Tidak ada yang suka menua."
+      },
+      "audio": "kata/8870-8001"
+    },
+    {
+      "hanzi": "丧失",
+      "pinyin": "sàngshī",
+      "arti": "kehilangan (kemampuan, hak)",
+      "contoh": {
+        "hanzi": "他丧失了信心。",
+        "pinyin": "Tā sàngshī le xìnxīn.",
+        "arti": "Dia kehilangan kepercayaan diri."
+      },
+      "audio": "kata/4e27-5931"
+    },
+    {
+      "hanzi": "损坏",
+      "pinyin": "sǔnhuài",
+      "arti": "merusak; rusak",
+      "contoh": {
+        "hanzi": "请不要损坏公物。",
+        "pinyin": "Qǐng búyào sǔnhuài gōngwù.",
+        "arti": "Jangan merusak barang umum."
+      },
+      "audio": "kata/635f-574f"
+    },
+    {
+      "hanzi": "损伤",
+      "pinyin": "sǔnshāng",
+      "arti": "cedera; kerusakan",
+      "contoh": {
+        "hanzi": "长时间看手机会损伤视力。",
+        "pinyin": "Cháng shíjiān kàn shǒujī huì sǔnshāng shìlì.",
+        "arti": "Lama menatap ponsel merusak penglihatan."
+      },
+      "audio": "kata/635f-4f24"
+    },
+    {
+      "hanzi": "融合",
+      "pinyin": "rónghé",
+      "arti": "melebur menjadi satu",
+      "contoh": {
+        "hanzi": "这里融合了东西方文化。",
+        "pinyin": "Zhèlǐ rónghé le dōngxīfāng wénhuà.",
+        "arti": "Di sini budaya Timur dan Barat melebur."
+      }
+    },
+    {
+      "hanzi": "融入",
+      "pinyin": "róngrù",
+      "arti": "membaur ke dalam",
+      "contoh": {
+        "hanzi": "他很快融入了新环境。",
+        "pinyin": "Tā hěn kuài róngrù le xīn huánjìng.",
+        "arti": "Dia cepat membaur di lingkungan baru."
+      }
+    },
+    {
+      "hanzi": "混合",
+      "pinyin": "hùnhé",
+      "arti": "mencampurkan",
+      "contoh": {
+        "hanzi": "把两种颜色混合在一起。",
+        "pinyin": "Bǎ liǎng zhǒng yánsè hùnhé zài yìqǐ.",
+        "arti": "Campurkan kedua warna."
+      },
+      "audio": "kata/6df7-5408"
+    },
+    {
+      "hanzi": "混",
+      "pinyin": "hùn",
+      "arti": "tercampur; asal saja",
+      "contoh": {
+        "hanzi": "别把这两种药混在一起。",
+        "pinyin": "Bié bǎ zhè liǎng zhǒng yào hùn zài yìqǐ.",
+        "arti": "Jangan campur kedua obat ini."
+      },
+      "audio": "suku/hun4"
+    },
+    {
+      "hanzi": "合并",
+      "pinyin": "hébìng",
+      "arti": "menggabungkan (lembaga)",
+      "contoh": {
+        "hanzi": "两家公司合并了。",
+        "pinyin": "Liǎng jiā gōngsī hébìng le.",
+        "arti": "Dua perusahaan itu bergabung."
+      },
+      "audio": "kata/5408-5e76"
+    },
+    {
+      "hanzi": "合成",
+      "pinyin": "héchéng",
+      "arti": "menyintesis; menyatukan menjadi",
+      "contoh": {
+        "hanzi": "这张照片是合成的。",
+        "pinyin": "Zhè zhāng zhàopiàn shì héchéng de.",
+        "arti": "Foto ini hasil gabungan."
+      },
+      "audio": "kata/5408-6210"
+    },
+    {
+      "hanzi": "过渡",
+      "pinyin": "guòdù",
+      "arti": "peralihan; masa transisi",
+      "contoh": {
+        "hanzi": "现在是过渡时期。",
+        "pinyin": "Xiànzài shì guòdù shíqī.",
+        "arti": "Sekarang masa transisi."
+      },
+      "audio": "kata/8fc7-6e21"
+    },
+    {
+      "hanzi": "渡",
+      "pinyin": "dù",
+      "arti": "menyeberangi (air)",
+      "contoh": {
+        "hanzi": "他们坐船渡河。",
+        "pinyin": "Tāmen zuò chuán dù hé.",
+        "arti": "Mereka menyeberangi sungai dengan perahu."
+      },
+      "audio": "suku/du4"
+    },
+    {
+      "hanzi": "流动",
+      "pinyin": "liúdòng",
+      "arti": "mengalir; berpindah-pindah",
+      "contoh": {
+        "hanzi": "河水慢慢流动。",
+        "pinyin": "Héshuǐ mànmàn liúdòng.",
+        "arti": "Air sungai mengalir perlahan."
+      },
+      "audio": "kata/6d41-52a8"
+    },
+    {
+      "hanzi": "流入",
+      "pinyin": "liúrù",
+      "arti": "mengalir masuk",
+      "contoh": {
+        "hanzi": "这条河流入大海。",
+        "pinyin": "Zhè tiáo hé liúrù dàhǎi.",
+        "arti": "Sungai ini mengalir ke laut."
+      }
+    },
+    {
+      "hanzi": "循环",
+      "pinyin": "xúnhuán",
+      "arti": "bersirkulasi; berulang",
+      "contoh": {
+        "hanzi": "运动能促进血液循环。",
+        "pinyin": "Yùndòng néng cùjìn xuèyè xúnhuán.",
+        "arti": "Olahraga melancarkan sirkulasi darah."
+      },
+      "audio": "kata/5faa-73af"
+    },
+    {
+      "hanzi": "还原",
+      "pinyin": "huányuán",
+      "arti": "mengembalikan ke bentuk semula",
+      "contoh": {
+        "hanzi": "他把房间还原了。",
+        "pinyin": "Tā bǎ fángjiān huányuán le.",
+        "arti": "Dia mengembalikan kamar seperti semula."
+      },
+      "audio": "kata/8fd8-539f"
+    }
+  ]
+}

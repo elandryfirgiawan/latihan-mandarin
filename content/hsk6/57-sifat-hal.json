@@ -1,0 +1,288 @@
+{
+  "id": "sifat-hal",
+  "judul": "Sifat suatu hal",
+  "ringkasan": "Rumit, lengkap, langka, hebat, dan mendalam.",
+  "tataBahasa": [
+    {
+      "judul": "Layak disebut dengan 算得上",
+      "pola": "算得上 + sebutan",
+      "isi": "算得上 berarti “layak disebut”.",
+      "contoh": [
+        {
+          "hanzi": "他算得上杰出的作家。",
+          "pinyin": "Tā suàn de shàng jiéchū de zuòjiā.",
+          "arti": "Dia layak disebut penulis terkemuka."
+        },
+        {
+          "hanzi": "这算得上好主意。",
+          "pinyin": "Zhè suàn de shàng hǎo zhǔyi.",
+          "arti": "Ini layak disebut ide bagus."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "罕见",
+      "pinyin": "hǎnjiàn",
+      "arti": "jarang terlihat",
+      "contoh": {
+        "hanzi": "这种动物很罕见。",
+        "pinyin": "Zhè zhǒng dòngwù hěn hǎnjiàn.",
+        "arti": "Hewan ini jarang terlihat."
+      },
+      "audio": "kata/7f55-89c1"
+    },
+    {
+      "hanzi": "杰出",
+      "pinyin": "jiéchū",
+      "arti": "terkemuka; luar biasa",
+      "contoh": {
+        "hanzi": "他是杰出的科学家。",
+        "pinyin": "Tā shì jiéchū de kēxuéjiā.",
+        "arti": "Dia ilmuwan terkemuka."
+      },
+      "audio": "kata/6770-51fa"
+    },
+    {
+      "hanzi": "优异",
+      "pinyin": "yōuyì",
+      "arti": "gemilang (nilai)",
+      "contoh": {
+        "hanzi": "她的成绩很优异。",
+        "pinyin": "Tā de chéngjì hěn yōuyì.",
+        "arti": "Nilainya gemilang."
+      },
+      "audio": "kata/4f18-5f02"
+    },
+    {
+      "hanzi": "惊人",
+      "pinyin": "jīngrén",
+      "arti": "menakjubkan",
+      "contoh": {
+        "hanzi": "他的记忆力很惊人。",
+        "pinyin": "Tā de jìyì lì hěn jīngrén.",
+        "arti": "Daya ingatnya menakjubkan."
+      },
+      "audio": "kata/60ca-4eba"
+    },
+    {
+      "hanzi": "神奇",
+      "pinyin": "shénqí",
+      "arti": "ajaib",
+      "contoh": {
+        "hanzi": "这种药的效果很神奇。",
+        "pinyin": "Zhè zhǒng yào de xiàoguǒ hěn shénqí.",
+        "arti": "Khasiat obat ini ajaib."
+      },
+      "audio": "kata/795e-5947"
+    },
+    {
+      "hanzi": "妙",
+      "pinyin": "miào",
+      "arti": "bagus sekali; cerdik",
+      "contoh": {
+        "hanzi": "这个主意真妙！",
+        "pinyin": "Zhège zhǔyi zhēn miào!",
+        "arti": "Ide ini bagus sekali!"
+      },
+      "audio": "suku/miao4"
+    },
+    {
+      "hanzi": "巧妙",
+      "pinyin": "qiǎomiào",
+      "arti": "cerdik; lihai",
+      "contoh": {
+        "hanzi": "他巧妙地回答了问题。",
+        "pinyin": "Tā qiǎomiào de huídá le wèntí.",
+        "arti": "Dia menjawab pertanyaan dengan cerdik."
+      },
+      "audio": "kata/5de7-5999"
+    },
+    {
+      "hanzi": "崭新",
+      "pinyin": "zhǎnxīn",
+      "arti": "baru gres",
+      "contoh": {
+        "hanzi": "他买了一辆崭新的车。",
+        "pinyin": "Tā mǎi le yí liàng zhǎnxīn de chē.",
+        "arti": "Dia membeli mobil baru gres."
+      },
+      "audio": "kata/5d2d-65b0"
+    },
+    {
+      "hanzi": "新颖",
+      "pinyin": "xīnyǐng",
+      "arti": "segar dan orisinal",
+      "contoh": {
+        "hanzi": "这个设计很新颖。",
+        "pinyin": "Zhège shèjì hěn xīnyǐng.",
+        "arti": "Desain ini orisinal."
+      },
+      "audio": "kata/65b0-9896"
+    },
+    {
+      "hanzi": "新兴",
+      "pinyin": "xīnxīng",
+      "arti": "baru bangkit",
+      "contoh": {
+        "hanzi": "这是一个新兴行业。",
+        "pinyin": "Zhè shì yí gè xīnxīng hángyè.",
+        "arti": "Ini bidang usaha yang baru bangkit."
+      },
+      "audio": "kata/65b0-5174"
+    },
+    {
+      "hanzi": "鲜明",
+      "pinyin": "xiānmíng",
+      "arti": "jelas dan tajam (ciri)",
+      "contoh": {
+        "hanzi": "他的个性很鲜明。",
+        "pinyin": "Tā de gèxìng hěn xiānmíng.",
+        "arti": "Kepribadiannya menonjol."
+      },
+      "audio": "kata/9c9c-660e"
+    },
+    {
+      "hanzi": "清晰",
+      "pinyin": "qīngxī",
+      "arti": "jelas terlihat; tajam",
+      "contoh": {
+        "hanzi": "这张照片很清晰。",
+        "pinyin": "Zhè zhāng zhàopiàn hěn qīngxī.",
+        "arti": "Foto ini tajam."
+      },
+      "audio": "kata/6e05-6670"
+    },
+    {
+      "hanzi": "精确",
+      "pinyin": "jīngquè",
+      "arti": "persis; presisi",
+      "contoh": {
+        "hanzi": "请给我精确的数字。",
+        "pinyin": "Qǐng gěi wǒ jīngquè de shùzì.",
+        "arti": "Beri saya angka yang persis."
+      },
+      "audio": "kata/7cbe-786e"
+    },
+    {
+      "hanzi": "精准",
+      "pinyin": "jīngzhǔn",
+      "arti": "tepat sasaran",
+      "contoh": {
+        "hanzi": "他投球非常精准。",
+        "pinyin": "Tā tóu qiú fēicháng jīngzhǔn.",
+        "arti": "Lemparannya sangat tepat."
+      }
+    },
+    {
+      "hanzi": "齐全",
+      "pinyin": "qíquán",
+      "arti": "serba lengkap",
+      "contoh": {
+        "hanzi": "厨房里的东西很齐全。",
+        "pinyin": "Chúfáng li de dōngxi hěn qíquán.",
+        "arti": "Barang di dapur serba lengkap."
+      },
+      "audio": "kata/9f50-5168"
+    },
+    {
+      "hanzi": "配套",
+      "pinyin": "pèitào",
+      "arti": "satu paket; saling melengkapi",
+      "contoh": {
+        "hanzi": "小区的配套设施很好。",
+        "pinyin": "Xiǎoqū de pèitào shèshī hěn hǎo.",
+        "arti": "Fasilitas pendukung kompleks ini bagus."
+      },
+      "audio": "kata/914d-5957"
+    },
+    {
+      "hanzi": "多元",
+      "pinyin": "duōyuán",
+      "arti": "beraneka (majemuk)",
+      "contoh": {
+        "hanzi": "这是一个多元文化的城市。",
+        "pinyin": "Zhè shì yí gè duōyuán wénhuà de chéngshì.",
+        "arti": "Ini kota multikultural."
+      }
+    },
+    {
+      "hanzi": "单调",
+      "pinyin": "dāndiào",
+      "arti": "monoton",
+      "contoh": {
+        "hanzi": "每天的工作很单调。",
+        "pinyin": "Měi tiān de gōngzuò hěn dāndiào.",
+        "arti": "Pekerjaan setiap hari monoton."
+      },
+      "audio": "kata/5355-8c03"
+    },
+    {
+      "hanzi": "枯燥",
+      "pinyin": "kūzào",
+      "arti": "membosankan; kering",
+      "contoh": {
+        "hanzi": "这本书太枯燥了。",
+        "pinyin": "Zhè běn shū tài kūzào le.",
+        "arti": "Buku ini terlalu membosankan."
+      },
+      "audio": "kata/67af-71e5"
+    },
+    {
+      "hanzi": "抽象",
+      "pinyin": "chōuxiàng",
+      "arti": "abstrak",
+      "contoh": {
+        "hanzi": "这个概念很抽象。",
+        "pinyin": "Zhège gàiniàn hěn chōuxiàng.",
+        "arti": "Konsep ini abstrak."
+      },
+      "audio": "kata/62bd-8c61"
+    },
+    {
+      "hanzi": "片面",
+      "pinyin": "piànmiàn",
+      "arti": "berat sebelah",
+      "contoh": {
+        "hanzi": "你的看法有点儿片面。",
+        "pinyin": "Nǐ de kànfǎ yǒudiǎnr piànmiàn.",
+        "arti": "Pandanganmu agak berat sebelah."
+      },
+      "audio": "kata/7247-9762"
+    },
+    {
+      "hanzi": "恶劣",
+      "pinyin": "èliè",
+      "arti": "buruk; jahat",
+      "contoh": {
+        "hanzi": "这里的天气很恶劣。",
+        "pinyin": "Zhèlǐ de tiānqì hěn èliè.",
+        "arti": "Cuaca di sini buruk."
+      },
+      "audio": "kata/6076-52a3"
+    },
+    {
+      "hanzi": "薄弱",
+      "pinyin": "bóruò",
+      "arti": "lemah (bagian, dasar)",
+      "contoh": {
+        "hanzi": "他的数学基础很薄弱。",
+        "pinyin": "Tā de shùxué jīchǔ hěn bóruò.",
+        "arti": "Dasar matematikanya lemah."
+      },
+      "audio": "kata/8584-5f31"
+    },
+    {
+      "hanzi": "脆弱",
+      "pinyin": "cuìruò",
+      "arti": "rapuh",
+      "contoh": {
+        "hanzi": "生命有时很脆弱。",
+        "pinyin": "Shēngmìng yǒushí hěn cuìruò.",
+        "arti": "Kehidupan kadang rapuh."
+      },
+      "audio": "kata/8106-5f31"
+    }
+  ]
+}

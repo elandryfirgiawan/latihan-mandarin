@@ -1,0 +1,268 @@
+{
+  "id": "gaya-busana",
+  "judul": "Pakaian dan perhiasan",
+  "ringkasan": "Jaket, lengan baju, parfum, dan perhiasan.",
+  "tataBahasa": [
+    {
+      "judul": "Bercorak ramai dengan 花",
+      "pola": "花 (sifat)",
+      "isi": "花 sebagai kata sifat berarti “bercorak, warna-warni”. Pandangan yang 花 berarti “kabur”.",
+      "contoh": [
+        {
+          "hanzi": "我不喜欢太花的衣服。",
+          "pinyin": "Wǒ bù xǐhuan tài huā de yīfu.",
+          "arti": "Saya tidak suka baju yang terlalu ramai coraknya."
+        },
+        {
+          "hanzi": "看手机太久，眼睛花了。",
+          "pinyin": "Kàn shǒujī tài jiǔ, yǎnjing huā le.",
+          "arti": "Terlalu lama melihat ponsel, pandangan jadi kabur."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "羽绒服",
+      "pinyin": "yǔróngfú",
+      "arti": "jaket bulu angsa",
+      "contoh": {
+        "hanzi": "天冷了，要穿羽绒服。",
+        "pinyin": "Tiān lěng le, yào chuān yǔróngfú.",
+        "arti": "Sudah dingin, perlu memakai jaket bulu angsa."
+      }
+    },
+    {
+      "hanzi": "内衣",
+      "pinyin": "nèiyī",
+      "arti": "pakaian dalam",
+      "contoh": {
+        "hanzi": "内衣要每天换。",
+        "pinyin": "Nèiyī yào měi tiān huàn.",
+        "arti": "Pakaian dalam harus diganti setiap hari."
+      }
+    },
+    {
+      "hanzi": "背心",
+      "pinyin": "bèixīn",
+      "arti": "rompi; kaus tanpa lengan",
+      "contoh": {
+        "hanzi": "他只穿了一件背心。",
+        "pinyin": "Tā zhǐ chuān le yí jiàn bèixīn.",
+        "arti": "Dia hanya memakai kaus tanpa lengan."
+      },
+      "audio": "kata/80cc-5fc3"
+    },
+    {
+      "hanzi": "袖子",
+      "pinyin": "xiùzi",
+      "arti": "lengan baju",
+      "contoh": {
+        "hanzi": "这件衣服的袖子太长。",
+        "pinyin": "Zhè jiàn yīfu de xiùzi tài cháng.",
+        "arti": "Lengan baju ini terlalu panjang."
+      },
+      "audio": "kata/8896-5b50"
+    },
+    {
+      "hanzi": "款",
+      "pinyin": "kuǎn",
+      "arti": "model (kata penggolong); uang",
+      "contoh": {
+        "hanzi": "这款手机很受欢迎。",
+        "pinyin": "Zhè kuǎn shǒujī hěn shòu huānyíng.",
+        "arti": "Model ponsel ini digemari."
+      },
+      "audio": "suku/kuan3"
+    },
+    {
+      "hanzi": "款式",
+      "pinyin": "kuǎnshì",
+      "arti": "model; potongan (busana)",
+      "contoh": {
+        "hanzi": "这条裙子的款式很好看。",
+        "pinyin": "Zhè tiáo qúnzi de kuǎnshì hěn hǎokàn.",
+        "arti": "Model rok ini bagus."
+      }
+    },
+    {
+      "hanzi": "新款",
+      "pinyin": "xīnkuǎn",
+      "arti": "model baru",
+      "contoh": {
+        "hanzi": "这是今年的新款手机。",
+        "pinyin": "Zhè shì jīnnián de xīnkuǎn shǒujī.",
+        "arti": "Ini ponsel model baru tahun ini."
+      }
+    },
+    {
+      "hanzi": "时尚",
+      "pinyin": "shíshàng",
+      "arti": "modis; mode",
+      "contoh": {
+        "hanzi": "她穿得很时尚。",
+        "pinyin": "Tā chuān de hěn shíshàng.",
+        "arti": "Dia berpakaian modis."
+      }
+    },
+    {
+      "hanzi": "潮流",
+      "pinyin": "cháoliú",
+      "arti": "arus tren",
+      "contoh": {
+        "hanzi": "他总是跟着潮流走。",
+        "pinyin": "Tā zǒngshì gēn zhe cháoliú zǒu.",
+        "arti": "Dia selalu mengikuti tren."
+      },
+      "audio": "kata/6f6e-6d41"
+    },
+    {
+      "hanzi": "搭配",
+      "pinyin": "dāpèi",
+      "arti": "memadupadankan",
+      "contoh": {
+        "hanzi": "这件衣服怎么搭配？",
+        "pinyin": "Zhè jiàn yīfu zěnme dāpèi?",
+        "arti": "Baju ini dipadukan dengan apa?"
+      },
+      "audio": "kata/642d-914d"
+    },
+    {
+      "hanzi": "材质",
+      "pinyin": "cáizhì",
+      "arti": "jenis bahan",
+      "contoh": {
+        "hanzi": "这个包是什么材质的？",
+        "pinyin": "Zhège bāo shì shénme cáizhì de?",
+        "arti": "Tas ini dari bahan apa?"
+      }
+    },
+    {
+      "hanzi": "项链",
+      "pinyin": "xiàngliàn",
+      "arti": "kalung",
+      "contoh": {
+        "hanzi": "妈妈戴着一条项链。",
+        "pinyin": "Māma dài zhe yì tiáo xiàngliàn.",
+        "arti": "Ibu memakai kalung."
+      },
+      "audio": "kata/9879-94fe"
+    },
+    {
+      "hanzi": "戒指",
+      "pinyin": "jièzhi",
+      "arti": "cincin",
+      "contoh": {
+        "hanzi": "他送给她一个戒指。",
+        "pinyin": "Tā sòng gěi tā yí gè jièzhi.",
+        "arti": "Dia memberinya sebuah cincin."
+      }
+    },
+    {
+      "hanzi": "耳环",
+      "pinyin": "ěrhuán",
+      "arti": "anting",
+      "contoh": {
+        "hanzi": "这对耳环真漂亮。",
+        "pinyin": "Zhè duì ěrhuán zhēn piàoliang.",
+        "arti": "Anting ini cantik sekali."
+      }
+    },
+    {
+      "hanzi": "珍珠",
+      "pinyin": "zhēnzhū",
+      "arti": "mutiara",
+      "contoh": {
+        "hanzi": "这条项链是珍珠做的。",
+        "pinyin": "Zhè tiáo xiàngliàn shì zhēnzhū zuò de.",
+        "arti": "Kalung ini terbuat dari mutiara."
+      },
+      "audio": "kata/73cd-73e0"
+    },
+    {
+      "hanzi": "珠宝",
+      "pinyin": "zhūbǎo",
+      "arti": "perhiasan; permata",
+      "contoh": {
+        "hanzi": "她对珠宝不感兴趣。",
+        "pinyin": "Tā duì zhūbǎo bù gǎn xìngqù.",
+        "arti": "Dia tidak tertarik pada perhiasan."
+      }
+    },
+    {
+      "hanzi": "香水",
+      "pinyin": "xiāngshuǐ",
+      "arti": "parfum",
+      "contoh": {
+        "hanzi": "这种香水的味道很好闻。",
+        "pinyin": "Zhè zhǒng xiāngshuǐ de wèidào hěn hǎowén.",
+        "arti": "Wangi parfum ini harum."
+      }
+    },
+    {
+      "hanzi": "化妆",
+      "pinyin": "huàzhuāng",
+      "arti": "berdandan; merias wajah",
+      "contoh": {
+        "hanzi": "她每天出门前都化妆。",
+        "pinyin": "Tā měi tiān chūmén qián dōu huàzhuāng.",
+        "arti": "Dia berdandan setiap hari sebelum keluar."
+      },
+      "audio": "kata/5316-5986"
+    },
+    {
+      "hanzi": "披",
+      "pinyin": "pī",
+      "arti": "menyampirkan di bahu",
+      "contoh": {
+        "hanzi": "她披着一件外套。",
+        "pinyin": "Tā pī zhe yí jiàn wàitào.",
+        "arti": "Dia menyampirkan jaket di bahunya."
+      },
+      "audio": "suku/pi1"
+    },
+    {
+      "hanzi": "保暖",
+      "pinyin": "bǎonuǎn",
+      "arti": "menjaga kehangatan",
+      "contoh": {
+        "hanzi": "这双鞋很保暖。",
+        "pinyin": "Zhè shuāng xié hěn bǎonuǎn.",
+        "arti": "Sepatu ini hangat."
+      }
+    },
+    {
+      "hanzi": "鲜艳",
+      "pinyin": "xiānyàn",
+      "arti": "cerah (warna)",
+      "contoh": {
+        "hanzi": "她喜欢鲜艳的颜色。",
+        "pinyin": "Tā xǐhuan xiānyàn de yánsè.",
+        "arti": "Dia suka warna cerah."
+      },
+      "audio": "kata/9c9c-8273"
+    },
+    {
+      "hanzi": "精美",
+      "pinyin": "jīngměi",
+      "arti": "indah dan halus",
+      "contoh": {
+        "hanzi": "盒子里有一份精美的礼物。",
+        "pinyin": "Hézi li yǒu yí fèn jīngměi de lǐwù.",
+        "arti": "Di dalam kotak ada hadiah yang indah."
+      },
+      "audio": "kata/7cbe-7f8e"
+    },
+    {
+      "hanzi": "精致",
+      "pinyin": "jīngzhì",
+      "arti": "halus dan teliti buatannya",
+      "contoh": {
+        "hanzi": "这个茶杯非常精致。",
+        "pinyin": "Zhège chábēi fēicháng jīngzhì.",
+        "arti": "Cangkir teh ini sangat halus buatannya."
+      },
+      "audio": "kata/7cbe-81f4"
+    }
+  ]
+}

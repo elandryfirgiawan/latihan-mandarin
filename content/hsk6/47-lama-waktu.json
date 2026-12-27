@@ -1,0 +1,298 @@
+{
+  "id": "lama-waktu",
+  "judul": "Lama dan tempo",
+  "ringkasan": "Sejenak, sepanjang hidup, siang malam, dan segera.",
+  "tataBahasa": [
+    {
+      "judul": "Hitungan minggu dengan 周",
+      "pola": "angka + 周",
+      "isi": "周 langsung mengikuti angka tanpa 个, berbeda dari 星期.",
+      "contoh": [
+        {
+          "hanzi": "我学了三周汉语。",
+          "pinyin": "Wǒ xué le sān zhōu Hànyǔ.",
+          "arti": "Saya belajar bahasa Mandarin tiga minggu."
+        },
+        {
+          "hanzi": "他每周休息一天。",
+          "pinyin": "Tā měi zhōu xiūxi yì tiān.",
+          "arti": "Dia libur sehari setiap minggu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "瞬间",
+      "pinyin": "shùnjiān",
+      "arti": "sekejap mata",
+      "contoh": {
+        "hanzi": "瞬间天就黑了。",
+        "pinyin": "Shùnjiān tiān jiù hēi le.",
+        "arti": "Sekejap langit menjadi gelap."
+      }
+    },
+    {
+      "hanzi": "片刻",
+      "pinyin": "piànkè",
+      "arti": "sejenak",
+      "contoh": {
+        "hanzi": "请稍等片刻。",
+        "pinyin": "Qǐng shāo děng piànkè.",
+        "arti": "Harap tunggu sejenak."
+      },
+      "audio": "kata/7247-523b"
+    },
+    {
+      "hanzi": "顿时",
+      "pinyin": "dùnshí",
+      "arti": "seketika",
+      "contoh": {
+        "hanzi": "听了这话，她顿时哭了。",
+        "pinyin": "Tīng le zhè huà, tā dùnshí kū le.",
+        "arti": "Mendengar kata-kata itu, dia seketika menangis."
+      },
+      "audio": "kata/987f-65f6"
+    },
+    {
+      "hanzi": "一时",
+      "pinyin": "yìshí",
+      "arti": "untuk sementara; sesaat",
+      "contoh": {
+        "hanzi": "我一时想不起他的名字。",
+        "pinyin": "Wǒ yìshí xiǎng bu qǐ tā de míngzi.",
+        "arti": "Sesaat saya tidak ingat namanya."
+      },
+      "audio": "kata/4e00-65f6"
+    },
+    {
+      "hanzi": "一阵",
+      "pinyin": "yízhèn",
+      "arti": "sebentar; serangkaian (angin, tawa)",
+      "contoh": {
+        "hanzi": "外面传来一阵笑声。",
+        "pinyin": "Wàimiàn chuán lái yízhèn xiàoshēng.",
+        "arti": "Dari luar terdengar gelak tawa."
+      },
+      "audio": "kata/4e00-9635"
+    },
+    {
+      "hanzi": "一口气",
+      "pinyin": "yìkǒuqì",
+      "arti": "dalam sekali tarikan napas",
+      "contoh": {
+        "hanzi": "他一口气跑了五公里。",
+        "pinyin": "Tā yìkǒuqì pǎo le wǔ gōnglǐ.",
+        "arti": "Dia berlari lima kilometer tanpa berhenti."
+      },
+      "audio": "kata/4e00-53e3-6c14"
+    },
+    {
+      "hanzi": "钟头",
+      "pinyin": "zhōngtóu",
+      "arti": "jam (lisan)",
+      "contoh": {
+        "hanzi": "我等了两个钟头。",
+        "pinyin": "Wǒ děng le liǎng gè zhōngtóu.",
+        "arti": "Saya menunggu dua jam."
+      },
+      "audio": "kata/949f-5934"
+    },
+    {
+      "hanzi": "凌晨",
+      "pinyin": "língchén",
+      "arti": "dini hari",
+      "contoh": {
+        "hanzi": "他凌晨三点才睡。",
+        "pinyin": "Tā língchén sān diǎn cái shuì.",
+        "arti": "Dia baru tidur pukul tiga dini hari."
+      },
+      "audio": "kata/51cc-6668"
+    },
+    {
+      "hanzi": "清晨",
+      "pinyin": "qīngchén",
+      "arti": "pagi-pagi sekali",
+      "contoh": {
+        "hanzi": "清晨的空气很新鲜。",
+        "pinyin": "Qīngchén de kōngqì hěn xīnxiān.",
+        "arti": "Udara pagi buta segar."
+      },
+      "audio": "kata/6e05-6668"
+    },
+    {
+      "hanzi": "深夜",
+      "pinyin": "shēnyè",
+      "arti": "larut malam",
+      "contoh": {
+        "hanzi": "他工作到深夜。",
+        "pinyin": "Tā gōngzuò dào shēnyè.",
+        "arti": "Dia bekerja sampai larut malam."
+      },
+      "audio": "kata/6df1-591c"
+    },
+    {
+      "hanzi": "日夜",
+      "pinyin": "rìyè",
+      "arti": "siang dan malam",
+      "contoh": {
+        "hanzi": "工人们日夜工作。",
+        "pinyin": "Gōngrénmen rìyè gōngzuò.",
+        "arti": "Para pekerja bekerja siang malam."
+      },
+      "audio": "kata/65e5-591c"
+    },
+    {
+      "hanzi": "年度",
+      "pinyin": "niándù",
+      "arti": "tahunan; tahun anggaran",
+      "contoh": {
+        "hanzi": "公司在写年度报告。",
+        "pinyin": "Gōngsī zài xiě niándù bàogào.",
+        "arti": "Perusahaan sedang menulis laporan tahunan."
+      },
+      "audio": "kata/5e74-5ea6"
+    },
+    {
+      "hanzi": "年终",
+      "pinyin": "niánzhōng",
+      "arti": "akhir tahun",
+      "contoh": {
+        "hanzi": "年终公司会发奖金。",
+        "pinyin": "Niánzhōng gōngsī huì fā jiǎngjīn.",
+        "arti": "Akhir tahun perusahaan memberi bonus."
+      }
+    },
+    {
+      "hanzi": "岁月",
+      "pinyin": "suìyuè",
+      "arti": "tahun-tahun yang berlalu",
+      "contoh": {
+        "hanzi": "他常常想起过去的岁月。",
+        "pinyin": "Tā chángcháng xiǎngqǐ guòqù de suìyuè.",
+        "arti": "Dia sering teringat masa lalu."
+      },
+      "audio": "kata/5c81-6708"
+    },
+    {
+      "hanzi": "时光",
+      "pinyin": "shíguāng",
+      "arti": "masa; waktu (indah)",
+      "contoh": {
+        "hanzi": "学生时光最美好。",
+        "pinyin": "Xuésheng shíguāng zuì měihǎo.",
+        "arti": "Masa sekolah paling indah."
+      },
+      "audio": "kata/65f6-5149"
+    },
+    {
+      "hanzi": "岁数",
+      "pinyin": "suìshu",
+      "arti": "usia",
+      "contoh": {
+        "hanzi": "您多大岁数了？",
+        "pinyin": "Nín duō dà suìshu le?",
+        "arti": "Berapa usia Anda?"
+      },
+      "audio": "kata/5c81-6570"
+    },
+    {
+      "hanzi": "青春",
+      "pinyin": "qīngchūn",
+      "arti": "masa muda",
+      "contoh": {
+        "hanzi": "青春是美好的。",
+        "pinyin": "Qīngchūn shì měihǎo de.",
+        "arti": "Masa muda itu indah."
+      },
+      "audio": "kata/9752-6625"
+    },
+    {
+      "hanzi": "青春期",
+      "pinyin": "qīngchūnqī",
+      "arti": "masa remaja; pubertas",
+      "contoh": {
+        "hanzi": "孩子到了青春期。",
+        "pinyin": "Háizi dào le qīngchūnqī.",
+        "arti": "Anak itu memasuki masa remaja."
+      }
+    },
+    {
+      "hanzi": "一辈子",
+      "pinyin": "yíbèizi",
+      "arti": "seumur hidup",
+      "contoh": {
+        "hanzi": "我一辈子都不会忘记你。",
+        "pinyin": "Wǒ yíbèizi dōu bú huì wàngjì nǐ.",
+        "arti": "Seumur hidup saya tidak akan melupakanmu."
+      },
+      "audio": "kata/4e00-8f88-5b50"
+    },
+    {
+      "hanzi": "终身",
+      "pinyin": "zhōngshēn",
+      "arti": "sepanjang hayat",
+      "contoh": {
+        "hanzi": "学习是终身的事。",
+        "pinyin": "Xuéxí shì zhōngshēn de shì.",
+        "arti": "Belajar adalah urusan sepanjang hayat."
+      },
+      "audio": "kata/7ec8-8eab"
+    },
+    {
+      "hanzi": "周期",
+      "pinyin": "zhōuqī",
+      "arti": "siklus; periode",
+      "contoh": {
+        "hanzi": "这个项目的周期是一年。",
+        "pinyin": "Zhège xiàngmù de zhōuqī shì yì nián.",
+        "arti": "Periode proyek ini satu tahun."
+      },
+      "audio": "kata/5468-671f"
+    },
+    {
+      "hanzi": "持久",
+      "pinyin": "chíjiǔ",
+      "arti": "tahan lama",
+      "contoh": {
+        "hanzi": "只有努力，成功才能持久。",
+        "pinyin": "Zhǐyǒu nǔlì, chénggōng cái néng chíjiǔ.",
+        "arti": "Hanya dengan usaha kesuksesan bisa bertahan lama."
+      },
+      "audio": "kata/6301-4e45"
+    },
+    {
+      "hanzi": "为期",
+      "pinyin": "wéiqī",
+      "arti": "berlangsung selama",
+      "contoh": {
+        "hanzi": "会议为期三天。",
+        "pinyin": "Huìyì wéiqī sān tiān.",
+        "arti": "Konferensinya berlangsung tiga hari."
+      },
+      "audio": "kata/4e3a-671f"
+    },
+    {
+      "hanzi": "延期",
+      "pinyin": "yánqī",
+      "arti": "menunda jadwal",
+      "contoh": {
+        "hanzi": "比赛延期了。",
+        "pinyin": "Bǐsài yánqī le.",
+        "arti": "Pertandingannya ditunda."
+      },
+      "audio": "kata/5ef6-671f"
+    },
+    {
+      "hanzi": "延续",
+      "pinyin": "yánxù",
+      "arti": "berlanjut terus",
+      "contoh": {
+        "hanzi": "这个传统延续到今天。",
+        "pinyin": "Zhège chuántǒng yánxù dào jīntiān.",
+        "arti": "Tradisi ini berlanjut hingga kini."
+      },
+      "audio": "kata/5ef6-7eed"
+    }
+  ]
+}

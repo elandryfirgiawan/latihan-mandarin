@@ -1,0 +1,290 @@
+{
+  "id": "gerakan-kuat",
+  "judul": "Gerakan tangan yang kuat",
+  "ringkasan": "Menarik, menjepit, menuang, melempar, dan memutar.",
+  "tataBahasa": [
+    {
+      "judul": "Lepas dan terpisah dengan 开",
+      "pola": "kata kerja + 开",
+      "isi": "开 setelah kata kerja berarti hasilnya terbuka atau terpisah.",
+      "contoh": [
+        {
+          "hanzi": "他打开了盒子。",
+          "pinyin": "Tā dǎkāi le hézi.",
+          "arti": "Dia membuka kotak."
+        },
+        {
+          "hanzi": "请把门推开。",
+          "pinyin": "Qǐng bǎ mén tuī kāi.",
+          "arti": "Dorong pintunya sampai terbuka."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "招手",
+      "pinyin": "zhāoshǒu",
+      "arti": "melambaikan tangan",
+      "contoh": {
+        "hanzi": "他向我招手。",
+        "pinyin": "Tā xiàng wǒ zhāoshǒu.",
+        "arti": "Dia melambaikan tangan kepada saya."
+      },
+      "audio": "kata/62db-624b"
+    },
+    {
+      "hanzi": "手势",
+      "pinyin": "shǒushì",
+      "arti": "isyarat tangan",
+      "contoh": {
+        "hanzi": "他做了一个“停”的手势。",
+        "pinyin": "Tā zuò le yí gè “tíng” de shǒushì.",
+        "arti": "Dia memberi isyarat tangan “berhenti”."
+      },
+      "audio": "kata/624b-52bf"
+    },
+    {
+      "hanzi": "捧",
+      "pinyin": "pěng",
+      "arti": "memegang dengan dua telapak tangan",
+      "contoh": {
+        "hanzi": "她手里捧着一本书。",
+        "pinyin": "Tā shǒu li pěng zhe yì běn shū.",
+        "arti": "Dia memegang buku dengan kedua tangan."
+      },
+      "audio": "suku/peng3"
+    },
+    {
+      "hanzi": "掏",
+      "pinyin": "tāo",
+      "arti": "merogoh",
+      "contoh": {
+        "hanzi": "他从口袋里掏出手机。",
+        "pinyin": "Tā cóng kǒudài li tāo chū shǒujī.",
+        "arti": "Dia merogoh ponsel dari saku."
+      },
+      "audio": "suku/tao1"
+    },
+    {
+      "hanzi": "塞",
+      "pinyin": "sāi",
+      "arti": "menjejalkan; menyumbat",
+      "contoh": {
+        "hanzi": "他把衣服塞进箱子。",
+        "pinyin": "Tā bǎ yīfu sāi jìn xiāngzi.",
+        "arti": "Dia menjejalkan baju ke koper."
+      },
+      "audio": "suku/sai1"
+    },
+    {
+      "hanzi": "扭",
+      "pinyin": "niǔ",
+      "arti": "memutar; keseleo",
+      "contoh": {
+        "hanzi": "她扭头就走了。",
+        "pinyin": "Tā niǔtóu jiù zǒu le.",
+        "arti": "Dia memalingkan kepala lalu pergi."
+      },
+      "audio": "suku/niu3"
+    },
+    {
+      "hanzi": "拦",
+      "pinyin": "lán",
+      "arti": "menghadang",
+      "contoh": {
+        "hanzi": "警察拦住了那辆车。",
+        "pinyin": "Jǐngchá lán zhù le nà liàng chē.",
+        "arti": "Polisi menghadang mobil itu."
+      },
+      "audio": "suku/lan2"
+    },
+    {
+      "hanzi": "拖",
+      "pinyin": "tuō",
+      "arti": "menyeret; mengulur waktu",
+      "contoh": {
+        "hanzi": "他拖着箱子走。",
+        "pinyin": "Tā tuō zhe xiāngzi zǒu.",
+        "arti": "Dia berjalan menyeret koper."
+      },
+      "audio": "suku/tuo1"
+    },
+    {
+      "hanzi": "牵",
+      "pinyin": "qiān",
+      "arti": "menuntun; menggandeng",
+      "contoh": {
+        "hanzi": "妈妈牵着孩子的手。",
+        "pinyin": "Māma qiān zhe háizi de shǒu.",
+        "arti": "Ibu menggandeng tangan anaknya."
+      },
+      "audio": "suku/qian1"
+    },
+    {
+      "hanzi": "抛",
+      "pinyin": "pāo",
+      "arti": "melemparkan ke atas; mencampakkan",
+      "contoh": {
+        "hanzi": "他把球抛给我。",
+        "pinyin": "Tā bǎ qiú pāo gěi wǒ.",
+        "arti": "Dia melemparkan bola kepada saya."
+      },
+      "audio": "suku/pao1"
+    },
+    {
+      "hanzi": "泼",
+      "pinyin": "pō",
+      "arti": "menyiramkan (sekali tuang)",
+      "contoh": {
+        "hanzi": "他把水泼在地上。",
+        "pinyin": "Tā bǎ shuǐ pō zài dì shang.",
+        "arti": "Dia menyiramkan air ke tanah."
+      },
+      "audio": "suku/po1"
+    },
+    {
+      "hanzi": "喷",
+      "pinyin": "pēn",
+      "arti": "menyemprot",
+      "contoh": {
+        "hanzi": "她在花上喷了一点儿水。",
+        "pinyin": "Tā zài huā shang pēn le yìdiǎnr shuǐ.",
+        "arti": "Dia menyemprotkan sedikit air ke bunga."
+      },
+      "audio": "suku/pen1"
+    },
+    {
+      "hanzi": "滴",
+      "pinyin": "dī",
+      "arti": "menetes; tetes",
+      "contoh": {
+        "hanzi": "水从树叶上滴下来。",
+        "pinyin": "Shuǐ cóng shùyè shang dī xiàlái.",
+        "arti": "Air menetes dari daun."
+      },
+      "audio": "suku/di1"
+    },
+    {
+      "hanzi": "吊",
+      "pinyin": "diào",
+      "arti": "menggantung",
+      "contoh": {
+        "hanzi": "房间中间吊着一个灯笼。",
+        "pinyin": "Fángjiān zhōngjiān diào zhe yí gè dēnglong.",
+        "arti": "Di tengah ruangan tergantung sebuah lampion."
+      },
+      "audio": "suku/diao4"
+    },
+    {
+      "hanzi": "卷",
+      "pinyin": "juǎn",
+      "arti": "menggulung",
+      "contoh": {
+        "hanzi": "他卷起了袖子。",
+        "pinyin": "Tā juǎn qǐ le xiùzi.",
+        "arti": "Dia menggulung lengan bajunya."
+      },
+      "audio": "suku/juan3"
+    },
+    {
+      "hanzi": "折",
+      "pinyin": "zhé",
+      "arti": "melipat; mematahkan",
+      "contoh": {
+        "hanzi": "她用纸折了一只鸟。",
+        "pinyin": "Tā yòng zhǐ zhé le yì zhī niǎo.",
+        "arti": "Dia melipat kertas menjadi burung."
+      },
+      "audio": "suku/zhe2"
+    },
+    {
+      "hanzi": "扎",
+      "pinyin": "zhā",
+      "arti": "menusuk; menancap",
+      "contoh": {
+        "hanzi": "针扎到了我的手。",
+        "pinyin": "Zhēn zhā dào le wǒ de shǒu.",
+        "arti": "Jarumnya menusuk tangan saya."
+      },
+      "audio": "suku/zha1"
+    },
+    {
+      "hanzi": "钻",
+      "pinyin": "zuān",
+      "arti": "menerobos masuk; mengebor",
+      "contoh": {
+        "hanzi": "小猫钻进了被子里。",
+        "pinyin": "Xiǎomāo zuān jìn le bèizi li.",
+        "arti": "Anak kucing menerobos masuk ke selimut."
+      },
+      "audio": "suku/zuan1"
+    },
+    {
+      "hanzi": "粘",
+      "pinyin": "zhān",
+      "arti": "melekat; merekat",
+      "contoh": {
+        "hanzi": "照片粘在墙上。",
+        "pinyin": "Zhàopiàn zhān zài qiáng shang.",
+        "arti": "Fotonya melekat di dinding."
+      },
+      "audio": "suku/zhan1"
+    },
+    {
+      "hanzi": "扣",
+      "pinyin": "kòu",
+      "arti": "mengancingkan; memotong (uang)",
+      "contoh": {
+        "hanzi": "他因为迟到被扣了钱。",
+        "pinyin": "Tā yīnwèi chídào bèi kòu le qián.",
+        "arti": "Gajinya dipotong karena terlambat."
+      },
+      "audio": "suku/kou4"
+    },
+    {
+      "hanzi": "串",
+      "pinyin": "chuàn",
+      "arti": "untai; tusuk (kata penggolong)",
+      "contoh": {
+        "hanzi": "他买了一串葡萄。",
+        "pinyin": "Tā mǎi le yí chuàn pútao.",
+        "arti": "Dia membeli seuntai anggur."
+      },
+      "audio": "suku/chuan4"
+    },
+    {
+      "hanzi": "搭",
+      "pinyin": "dā",
+      "arti": "mendirikan; menumpang (kendaraan)",
+      "contoh": {
+        "hanzi": "他们在院子里搭了一个小房子。",
+        "pinyin": "Tāmen zài yuànzi li dā le yí gè xiǎo fángzi.",
+        "arti": "Mereka mendirikan rumah kecil di halaman."
+      },
+      "audio": "suku/da1"
+    },
+    {
+      "hanzi": "撑",
+      "pinyin": "chēng",
+      "arti": "menopang; membuka (payung); kekenyangan",
+      "contoh": {
+        "hanzi": "她撑着一把伞。",
+        "pinyin": "Tā chēng zhe yì bǎ sǎn.",
+        "arti": "Dia memegang payung terbuka."
+      },
+      "audio": "suku/cheng1"
+    },
+    {
+      "hanzi": "刺",
+      "pinyin": "cì",
+      "arti": "duri; menusuk",
+      "contoh": {
+        "hanzi": "这种花有刺。",
+        "pinyin": "Zhè zhǒng huā yǒu cì.",
+        "arti": "Bunga ini berduri."
+      },
+      "audio": "suku/ci4"
+    }
+  ]
+}

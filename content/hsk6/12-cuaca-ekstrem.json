@@ -1,0 +1,282 @@
+{
+  "id": "cuaca-ekstrem",
+  "judul": "Cuaca dan langit",
+  "ringkasan": "Pelangi, petir, badai, kemarau, dan udara lembap.",
+  "tataBahasa": [
+    {
+      "judul": "Kira-kira dan garis besar dengan 大概",
+      "pola": "大概 + jumlah / 一个大概",
+      "isi": "大概 berarti “kira-kira”. Sebagai kata benda, artinya “garis besarnya”.",
+      "contoh": [
+        {
+          "hanzi": "明天大概会下雨。",
+          "pinyin": "Míngtiān dàgài huì xià yǔ.",
+          "arti": "Besok kira-kira akan hujan."
+        },
+        {
+          "hanzi": "我只知道个大概。",
+          "pinyin": "Wǒ zhǐ zhīdào gè dàgài.",
+          "arti": "Saya hanya tahu garis besarnya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "彩虹",
+      "pinyin": "cǎihóng",
+      "arti": "pelangi",
+      "contoh": {
+        "hanzi": "雨后出现了彩虹。",
+        "pinyin": "Yǔ hòu chūxiàn le cǎihóng.",
+        "arti": "Setelah hujan muncul pelangi."
+      }
+    },
+    {
+      "hanzi": "闪电",
+      "pinyin": "shǎndiàn",
+      "arti": "kilat",
+      "contoh": {
+        "hanzi": "闪电把天空照亮了。",
+        "pinyin": "Shǎndiàn bǎ tiānkōng zhào liàng le.",
+        "arti": "Kilat menerangi langit."
+      },
+      "audio": "kata/95ea-7535"
+    },
+    {
+      "hanzi": "雷",
+      "pinyin": "léi",
+      "arti": "guntur",
+      "contoh": {
+        "hanzi": "昨天晚上的雷声很大。",
+        "pinyin": "Zuótiān wǎnshang de léishēng hěn dà.",
+        "arti": "Suara guntur tadi malam keras."
+      },
+      "audio": "suku/lei2"
+    },
+    {
+      "hanzi": "打雷",
+      "pinyin": "dǎléi",
+      "arti": "berguntur",
+      "contoh": {
+        "hanzi": "打雷了，快回家吧。",
+        "pinyin": "Dǎléi le, kuài huí jiā ba.",
+        "arti": "Sudah berguntur, cepat pulang."
+      }
+    },
+    {
+      "hanzi": "阵雨",
+      "pinyin": "zhènyǔ",
+      "arti": "hujan sebentar",
+      "contoh": {
+        "hanzi": "下午可能有阵雨。",
+        "pinyin": "Xiàwǔ kěnéng yǒu zhènyǔ.",
+        "arti": "Sore mungkin ada hujan sebentar."
+      }
+    },
+    {
+      "hanzi": "台风",
+      "pinyin": "táifēng",
+      "arti": "taifun",
+      "contoh": {
+        "hanzi": "台风快要来了。",
+        "pinyin": "Táifēng kuàiyào lái le.",
+        "arti": "Taifun akan segera datang."
+      },
+      "audio": "kata/53f0-98ce"
+    },
+    {
+      "hanzi": "风雨",
+      "pinyin": "fēngyǔ",
+      "arti": "angin dan hujan; cobaan hidup",
+      "contoh": {
+        "hanzi": "外面风雨很大。",
+        "pinyin": "Wàimiàn fēngyǔ hěn dà.",
+        "arti": "Di luar angin dan hujannya kencang."
+      }
+    },
+    {
+      "hanzi": "风力",
+      "pinyin": "fēnglì",
+      "arti": "kekuatan angin",
+      "contoh": {
+        "hanzi": "明天风力比较大。",
+        "pinyin": "Míngtiān fēnglì bǐjiào dà.",
+        "arti": "Besok anginnya lebih kencang."
+      },
+      "audio": "kata/98ce-529b"
+    },
+    {
+      "hanzi": "晴朗",
+      "pinyin": "qínglǎng",
+      "arti": "cerah",
+      "contoh": {
+        "hanzi": "今天天气晴朗。",
+        "pinyin": "Jīntiān tiānqì qínglǎng.",
+        "arti": "Hari ini cuacanya cerah."
+      },
+      "audio": "kata/6674-6717"
+    },
+    {
+      "hanzi": "炎热",
+      "pinyin": "yánrè",
+      "arti": "panas terik",
+      "contoh": {
+        "hanzi": "炎热的夏天要多喝水。",
+        "pinyin": "Yánrè de xiàtiān yào duō hē shuǐ.",
+        "arti": "Pada musim panas yang terik harus banyak minum."
+      },
+      "audio": "kata/708e-70ed"
+    },
+    {
+      "hanzi": "寒冬",
+      "pinyin": "hándōng",
+      "arti": "musim dingin yang membekukan",
+      "contoh": {
+        "hanzi": "寒冬过去，春天来了。",
+        "pinyin": "Hándōng guòqù, chūntiān lái le.",
+        "arti": "Musim dingin berlalu, musim semi datang."
+      }
+    },
+    {
+      "hanzi": "严寒",
+      "pinyin": "yánhán",
+      "arti": "dingin menusuk",
+      "contoh": {
+        "hanzi": "他们在严寒中工作。",
+        "pinyin": "Tāmen zài yánhán zhōng gōngzuò.",
+        "arti": "Mereka bekerja dalam dingin yang menusuk."
+      },
+      "audio": "kata/4e25-5bd2"
+    },
+    {
+      "hanzi": "常温",
+      "pinyin": "chángwēn",
+      "arti": "suhu ruang",
+      "contoh": {
+        "hanzi": "这种牛奶可以常温保存。",
+        "pinyin": "Zhè zhǒng niúnǎi kěyǐ chángwēn bǎocún.",
+        "arti": "Susu ini bisa disimpan pada suhu ruang."
+      }
+    },
+    {
+      "hanzi": "湿度",
+      "pinyin": "shīdù",
+      "arti": "kelembapan",
+      "contoh": {
+        "hanzi": "这里夏天湿度很高。",
+        "pinyin": "Zhèlǐ xiàtiān shīdù hěn gāo.",
+        "arti": "Kelembapan di sini tinggi pada musim panas."
+      },
+      "audio": "kata/6e7f-5ea6"
+    },
+    {
+      "hanzi": "潮湿",
+      "pinyin": "cháoshī",
+      "arti": "lembap",
+      "contoh": {
+        "hanzi": "房间里太潮湿了。",
+        "pinyin": "Fángjiān li tài cháoshī le.",
+        "arti": "Kamarnya terlalu lembap."
+      },
+      "audio": "kata/6f6e-6e7f"
+    },
+    {
+      "hanzi": "干燥",
+      "pinyin": "gānzào",
+      "arti": "kering (udara, kulit)",
+      "contoh": {
+        "hanzi": "北京的冬天很干燥。",
+        "pinyin": "Běijīng de dōngtiān hěn gānzào.",
+        "arti": "Musim dingin di Beijing kering."
+      },
+      "audio": "kata/5e72-71e5"
+    },
+    {
+      "hanzi": "干旱",
+      "pinyin": "gānhàn",
+      "arti": "kekeringan; gersang",
+      "contoh": {
+        "hanzi": "这个地区常年干旱。",
+        "pinyin": "Zhège dìqū chángnián gānhàn.",
+        "arti": "Daerah ini kering sepanjang tahun."
+      },
+      "audio": "kata/5e72-65f1"
+    },
+    {
+      "hanzi": "常年",
+      "pinyin": "chángnián",
+      "arti": "sepanjang tahun",
+      "contoh": {
+        "hanzi": "山顶上常年有雪。",
+        "pinyin": "Shāndǐng shang chángnián yǒu xuě.",
+        "arti": "Puncak gunung bersalju sepanjang tahun."
+      },
+      "audio": "kata/5e38-5e74"
+    },
+    {
+      "hanzi": "月光",
+      "pinyin": "yuèguāng",
+      "arti": "cahaya bulan",
+      "contoh": {
+        "hanzi": "月光照在水面上。",
+        "pinyin": "Yuèguāng zhào zài shuǐmiàn shang.",
+        "arti": "Cahaya bulan menyinari permukaan air."
+      },
+      "audio": "kata/6708-5149"
+    },
+    {
+      "hanzi": "水面",
+      "pinyin": "shuǐmiàn",
+      "arti": "permukaan air",
+      "contoh": {
+        "hanzi": "水面上有很多花。",
+        "pinyin": "Shuǐmiàn shang yǒu hěn duō huā.",
+        "arti": "Di permukaan air ada banyak bunga."
+      }
+    },
+    {
+      "hanzi": "水流",
+      "pinyin": "shuǐliú",
+      "arti": "aliran air",
+      "contoh": {
+        "hanzi": "这里水流很急。",
+        "pinyin": "Zhèlǐ shuǐliú hěn jí.",
+        "arti": "Aliran air di sini deras."
+      }
+    },
+    {
+      "hanzi": "淋",
+      "pinyin": "lín",
+      "arti": "kehujanan; mengguyur",
+      "contoh": {
+        "hanzi": "他没带伞，被雨淋了。",
+        "pinyin": "Tā méi dài sǎn, bèi yǔ lín le.",
+        "arti": "Dia tidak membawa payung dan kehujanan."
+      },
+      "audio": "suku/lin2"
+    },
+    {
+      "hanzi": "暖",
+      "pinyin": "nuǎn",
+      "arti": "hangat (ringkas)",
+      "contoh": {
+        "hanzi": "春天来了，天气暖了。",
+        "pinyin": "Chūntiān lái le, tiānqì nuǎn le.",
+        "arti": "Musim semi tiba, cuaca menghangat."
+      },
+      "audio": "suku/nuan3"
+    },
+    {
+      "hanzi": "飘",
+      "pinyin": "piāo",
+      "arti": "melayang di udara",
+      "contoh": {
+        "hanzi": "天上飘着白云。",
+        "pinyin": "Tiānshàng piāo zhe báiyún.",
+        "arti": "Awan putih melayang di langit."
+      },
+      "audio": "suku/piao1"
+    }
+  ]
+}

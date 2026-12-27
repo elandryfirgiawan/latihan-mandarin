@@ -1,0 +1,310 @@
+{
+  "id": "kepastian",
+  "judul": "Kepastian dan penegasan",
+  "ringkasan": "Tidak diragukan, sebaliknya, kebetulan, dan akhirnya.",
+  "tataBahasa": [
+    {
+      "judul": "Justru dengan 倒 dào",
+      "pola": "倒 + sifat atau kerja",
+      "isi": "倒 dào sebagai keterangan menyatakan hal yang berlawanan dengan dugaan: “justru, malah”.",
+      "contoh": [
+        {
+          "hanzi": "弟弟倒比哥哥高。",
+          "pinyin": "Dìdi dào bǐ gēge gāo.",
+          "arti": "Adik justru lebih tinggi daripada kakak."
+        },
+        {
+          "hanzi": "房子不大，倒很舒服。",
+          "pinyin": "Fángzi bú dà, dào hěn shūfu.",
+          "arti": "Rumahnya tidak besar, tetapi malah nyaman."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "无疑",
+      "pinyin": "wúyí",
+      "arti": "tidak diragukan lagi",
+      "contoh": {
+        "hanzi": "这无疑是最好的选择。",
+        "pinyin": "Zhè wúyí shì zuì hǎo de xuǎnzé.",
+        "arti": "Ini tidak diragukan lagi pilihan terbaik."
+      },
+      "audio": "kata/65e0-7591"
+    },
+    {
+      "hanzi": "未必",
+      "pinyin": "wèibì",
+      "arti": "belum tentu",
+      "contoh": {
+        "hanzi": "贵的东西未必好。",
+        "pinyin": "Guì de dōngxi wèibì hǎo.",
+        "arti": "Barang mahal belum tentu bagus."
+      },
+      "audio": "kata/672a-5fc5"
+    },
+    {
+      "hanzi": "明明",
+      "pinyin": "míngmíng",
+      "arti": "jelas-jelas",
+      "contoh": {
+        "hanzi": "你明明知道，为什么不说？",
+        "pinyin": "Nǐ míngmíng zhīdào, wèishénme bù shuō?",
+        "arti": "Kamu jelas-jelas tahu, mengapa tidak bilang?"
+      },
+      "audio": "kata/660e-660e"
+    },
+    {
+      "hanzi": "切实",
+      "pinyin": "qièshí",
+      "arti": "nyata; sungguh-sungguh",
+      "contoh": {
+        "hanzi": "我们要切实解决问题。",
+        "pinyin": "Wǒmen yào qièshí jiějué wèntí.",
+        "arti": "Kita harus sungguh-sungguh menyelesaikan masalah."
+      },
+      "audio": "kata/5207-5b9e"
+    },
+    {
+      "hanzi": "恰好",
+      "pinyin": "qiàhǎo",
+      "arti": "kebetulan pas",
+      "contoh": {
+        "hanzi": "他来的时候，我恰好在家。",
+        "pinyin": "Tā lái de shíhou, wǒ qiàhǎo zài jiā.",
+        "arti": "Waktu dia datang, saya kebetulan di rumah."
+      },
+      "audio": "kata/6070-597d"
+    },
+    {
+      "hanzi": "恰恰",
+      "pinyin": "qiàqià",
+      "arti": "justru; persis",
+      "contoh": {
+        "hanzi": "事实恰恰相反。",
+        "pinyin": "Shìshí qiàqià xiāngfǎn.",
+        "arti": "Faktanya justru sebaliknya."
+      },
+      "audio": "kata/6070-6070"
+    },
+    {
+      "hanzi": "倒是",
+      "pinyin": "dàoshì",
+      "arti": "malah; sebenarnya sih",
+      "contoh": {
+        "hanzi": "这个主意倒是不错。",
+        "pinyin": "Zhège zhǔyi dàoshì búcuò.",
+        "arti": "Ide ini malah lumayan."
+      },
+      "audio": "kata/5012-662f"
+    },
+    {
+      "hanzi": "干脆",
+      "pinyin": "gāncuì",
+      "arti": "sekalian saja; tegas",
+      "contoh": {
+        "hanzi": "太晚了，干脆别去了。",
+        "pinyin": "Tài wǎn le, gāncuì bié qù le.",
+        "arti": "Sudah terlalu malam, sekalian saja tidak usah pergi."
+      },
+      "audio": "kata/5e72-8106"
+    },
+    {
+      "hanzi": "总算",
+      "pinyin": "zǒngsuàn",
+      "arti": "akhirnya (lega)",
+      "contoh": {
+        "hanzi": "雨总算停了。",
+        "pinyin": "Yǔ zǒngsuàn tíng le.",
+        "arti": "Hujannya akhirnya berhenti."
+      },
+      "audio": "kata/603b-7b97"
+    },
+    {
+      "hanzi": "算是",
+      "pinyin": "suànshì",
+      "arti": "bisa dibilang",
+      "contoh": {
+        "hanzi": "他算是我的老师。",
+        "pinyin": "Tā suànshì wǒ de lǎoshī.",
+        "arti": "Dia bisa dibilang guru saya."
+      },
+      "audio": "kata/7b97-662f"
+    },
+    {
+      "hanzi": "算了",
+      "pinyin": "suànle",
+      "arti": "sudahlah",
+      "contoh": {
+        "hanzi": "算了，别说了。",
+        "pinyin": "Suànle, bié shuō le.",
+        "arti": "Sudahlah, jangan dibicarakan lagi."
+      },
+      "audio": "kata/7b97-4e86"
+    },
+    {
+      "hanzi": "好不",
+      "pinyin": "hǎobù",
+      "arti": "sungguh amat",
+      "contoh": {
+        "hanzi": "节日的街上好不热闹。",
+        "pinyin": "Jiérì de jiē shang hǎobù rènao.",
+        "arti": "Jalanan pada hari raya sungguh ramai."
+      }
+    },
+    {
+      "hanzi": "好容易",
+      "pinyin": "hǎoróngyì",
+      "arti": "dengan susah payah",
+      "contoh": {
+        "hanzi": "我好容易才买到票。",
+        "pinyin": "Wǒ hǎoróngyì cái mǎi dào piào.",
+        "arti": "Dengan susah payah saya baru dapat tiketnya."
+      },
+      "audio": "kata/597d-5bb9-6613"
+    },
+    {
+      "hanzi": "不料",
+      "pinyin": "búliào",
+      "arti": "di luar dugaan ternyata",
+      "contoh": {
+        "hanzi": "我想出门，不料下雨了。",
+        "pinyin": "Wǒ xiǎng chūmén, búliào xià yǔ le.",
+        "arti": "Saya mau keluar, tak disangka turun hujan."
+      },
+      "audio": "kata/4e0d-6599"
+    },
+    {
+      "hanzi": "不禁",
+      "pinyin": "bùjīn",
+      "arti": "tidak kuasa menahan",
+      "contoh": {
+        "hanzi": "看到照片，她不禁笑了。",
+        "pinyin": "Kàn dào zhàopiàn, tā bùjīn xiào le.",
+        "arti": "Melihat foto itu, dia tidak kuasa menahan tawa."
+      },
+      "audio": "kata/4e0d-7981"
+    },
+    {
+      "hanzi": "只得",
+      "pinyin": "zhǐdé",
+      "arti": "terpaksa hanya bisa",
+      "contoh": {
+        "hanzi": "没有车，我只得走路回家。",
+        "pinyin": "Méiyǒu chē, wǒ zhǐdé zǒulù huí jiā.",
+        "arti": "Tidak ada kendaraan, saya terpaksa pulang jalan kaki."
+      },
+      "audio": "kata/53ea-5f97"
+    },
+    {
+      "hanzi": "难免",
+      "pinyin": "nánmiǎn",
+      "arti": "sulit dihindari",
+      "contoh": {
+        "hanzi": "刚开始学习，难免会犯错。",
+        "pinyin": "Gāng kāishǐ xuéxí, nánmiǎn huì fàn cuò.",
+        "arti": "Baru mulai belajar, wajar jika berbuat salah."
+      },
+      "audio": "kata/96be-514d"
+    },
+    {
+      "hanzi": "不至于",
+      "pinyin": "búzhìyú",
+      "arti": "tidak sampai separah itu",
+      "contoh": {
+        "hanzi": "他不至于忘了我的名字。",
+        "pinyin": "Tā búzhìyú wàng le wǒ de míngzi.",
+        "arti": "Dia tidak sampai lupa nama saya."
+      },
+      "audio": "kata/4e0d-81f3-4e8e"
+    },
+    {
+      "hanzi": "不宜",
+      "pinyin": "bùyí",
+      "arti": "tidak sebaiknya",
+      "contoh": {
+        "hanzi": "这种药不宜多吃。",
+        "pinyin": "Zhè zhǒng yào bùyí duō chī.",
+        "arti": "Obat ini sebaiknya tidak diminum banyak."
+      },
+      "audio": "kata/4e0d-5b9c"
+    },
+    {
+      "hanzi": "也好",
+      "pinyin": "yěhǎo",
+      "arti": "boleh juga",
+      "contoh": {
+        "hanzi": "你不去也好，在家休息吧。",
+        "pinyin": "Nǐ bú qù yěhǎo, zài jiā xiūxi ba.",
+        "arti": "Kamu tidak pergi juga baik, istirahat saja di rumah."
+      }
+    },
+    {
+      "hanzi": "毫不",
+      "pinyin": "háo bù",
+      "arti": "sama sekali tidak",
+      "contoh": {
+        "hanzi": "他毫不紧张。",
+        "pinyin": "Tā háobù jǐnzhāng.",
+        "arti": "Dia sama sekali tidak gugup."
+      },
+      "audio": "kata/6beb-4e0d"
+    },
+    {
+      "hanzi": "毫无",
+      "pinyin": "háo wú",
+      "arti": "tanpa sedikit pun",
+      "contoh": {
+        "hanzi": "他对股票毫无兴趣。",
+        "pinyin": "Tā duì gǔpiào háowú xìngqù.",
+        "arti": "Dia sama sekali tidak tertarik pada saham."
+      },
+      "audio": "kata/6beb-65e0"
+    },
+    {
+      "hanzi": "白白",
+      "pinyin": "báibái",
+      "arti": "sia-sia; cuma-cuma",
+      "contoh": {
+        "hanzi": "我白白等了一天。",
+        "pinyin": "Wǒ báibái děng le yì tiān.",
+        "arti": "Saya menunggu sehari dengan sia-sia."
+      },
+      "audio": "kata/767d-767d"
+    },
+    {
+      "hanzi": "一律",
+      "pinyin": "yílǜ",
+      "arti": "tanpa kecuali",
+      "contoh": {
+        "hanzi": "所有商品一律八折。",
+        "pinyin": "Suǒyǒu shāngpǐn yílǜ bā zhé.",
+        "arti": "Semua barang tanpa kecuali diskon dua puluh persen."
+      },
+      "audio": "kata/4e00-5f8b"
+    },
+    {
+      "hanzi": "特意",
+      "pinyin": "tèyì",
+      "arti": "khusus demi hal itu",
+      "contoh": {
+        "hanzi": "他特意来看我。",
+        "pinyin": "Tā tèyì lái kàn wǒ.",
+        "arti": "Dia khusus datang menjenguk saya."
+      },
+      "audio": "kata/7279-610f"
+    },
+    {
+      "hanzi": "特地",
+      "pinyin": "tèdì",
+      "arti": "sengaja khusus",
+      "contoh": {
+        "hanzi": "妈妈特地为我做了蛋糕。",
+        "pinyin": "Māma tèdì wèi wǒ zuò le dàngāo.",
+        "arti": "Ibu khusus membuat kue untuk saya."
+      },
+      "audio": "kata/7279-5730"
+    }
+  ]
+}

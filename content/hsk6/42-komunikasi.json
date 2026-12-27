@@ -1,0 +1,285 @@
+{
+  "id": "komunikasi",
+  "judul": "Komunikasi dan pengumuman",
+  "ringkasan": "Telepon, siaran, mikrofon, slogan, dan umpan balik.",
+  "tataBahasa": [
+    {
+      "judul": "Pihak lain dengan 另",
+      "pola": "另 + angka + penggolong / 另 + kata kerja",
+      "isi": "另 berarti “yang lain” di depan jumlah, dan “secara terpisah” di depan kata kerja.",
+      "contoh": [
+        {
+          "hanzi": "另一个电话打不通。",
+          "pinyin": "Lìng yí gè diànhuà dǎ bu tōng.",
+          "arti": "Telepon yang satu lagi tidak tersambung."
+        },
+        {
+          "hanzi": "我们另找时间谈。",
+          "pinyin": "Wǒmen lìng zhǎo shíjiān tán.",
+          "arti": "Kita cari waktu lain untuk berbicara."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "通讯",
+      "pinyin": "tōngxùn",
+      "arti": "telekomunikasi",
+      "contoh": {
+        "hanzi": "现代通讯非常方便。",
+        "pinyin": "Xiàndài tōngxùn fēicháng fāngbiàn.",
+        "arti": "Telekomunikasi modern sangat praktis."
+      },
+      "audio": "kata/901a-8baf"
+    },
+    {
+      "hanzi": "通信",
+      "pinyin": "tōngxìn",
+      "arti": "berkirim kabar; surat-menyurat",
+      "contoh": {
+        "hanzi": "他们通信十年了。",
+        "pinyin": "Tāmen tōngxìn shí nián le.",
+        "arti": "Mereka sudah sepuluh tahun berkirim surat."
+      },
+      "audio": "kata/901a-4fe1"
+    },
+    {
+      "hanzi": "通话",
+      "pinyin": "tōnghuà",
+      "arti": "berbicara lewat telepon",
+      "contoh": {
+        "hanzi": "我们每天晚上通话。",
+        "pinyin": "Wǒmen měi tiān wǎnshang tōnghuà.",
+        "arti": "Kami berteleponan setiap malam."
+      }
+    },
+    {
+      "hanzi": "热线",
+      "pinyin": "rèxiàn",
+      "arti": "saluran telepon layanan",
+      "contoh": {
+        "hanzi": "请拨打服务热线。",
+        "pinyin": "Qǐng bōdǎ fúwù rèxiàn.",
+        "arti": "Hubungi saluran layanan."
+      }
+    },
+    {
+      "hanzi": "传真",
+      "pinyin": "chuánzhēn",
+      "arti": "faks",
+      "contoh": {
+        "hanzi": "请把合同传真给我。",
+        "pinyin": "Qǐng bǎ hétóng chuánzhēn gěi wǒ.",
+        "arti": "Tolong fakskan kontraknya ke saya."
+      },
+      "audio": "kata/4f20-771f"
+    },
+    {
+      "hanzi": "话筒",
+      "pinyin": "huàtǒng",
+      "arti": "gagang telepon; mikrofon",
+      "contoh": {
+        "hanzi": "他拿起话筒说话。",
+        "pinyin": "Tā ná qǐ huàtǒng shuōhuà.",
+        "arti": "Dia mengangkat gagang telepon dan berbicara."
+      }
+    },
+    {
+      "hanzi": "麦克风",
+      "pinyin": "màikèfēng",
+      "arti": "mikrofon (serapan)",
+      "contoh": {
+        "hanzi": "麦克风没有声音。",
+        "pinyin": "Màikèfēng méiyǒu shēngyīn.",
+        "arti": "Mikrofonnya tidak bersuara."
+      }
+    },
+    {
+      "hanzi": "公告",
+      "pinyin": "gōnggào",
+      "arti": "pengumuman resmi",
+      "contoh": {
+        "hanzi": "学校发了一个公告。",
+        "pinyin": "Xuéxiào fā le yí gè gōnggào.",
+        "arti": "Sekolah mengeluarkan pengumuman resmi."
+      },
+      "audio": "kata/516c-544a"
+    },
+    {
+      "hanzi": "启事",
+      "pinyin": "qǐshì",
+      "arti": "pemberitahuan (iklan)",
+      "contoh": {
+        "hanzi": "门口贴着一张启事。",
+        "pinyin": "Ménkǒu tiē zhe yì zhāng qǐshì.",
+        "arti": "Di pintu tertempel sebuah pemberitahuan."
+      },
+      "audio": "kata/542f-4e8b"
+    },
+    {
+      "hanzi": "口号",
+      "pinyin": "kǒuhào",
+      "arti": "slogan",
+      "contoh": {
+        "hanzi": "他们大声喊口号。",
+        "pinyin": "Tāmen dàshēng hǎn kǒuhào.",
+        "arti": "Mereka meneriakkan slogan."
+      },
+      "audio": "kata/53e3-53f7"
+    },
+    {
+      "hanzi": "答复",
+      "pinyin": "dáfù",
+      "arti": "memberi jawaban resmi",
+      "contoh": {
+        "hanzi": "公司还没有答复我。",
+        "pinyin": "Gōngsī hái méiyǒu dáfù wǒ.",
+        "arti": "Perusahaan belum menjawab saya."
+      },
+      "audio": "kata/7b54-590d"
+    },
+    {
+      "hanzi": "反馈",
+      "pinyin": "fǎnkuì",
+      "arti": "umpan balik",
+      "contoh": {
+        "hanzi": "我们收到了客户的反馈。",
+        "pinyin": "Wǒmen shōudào le kèhù de fǎnkuì.",
+        "arti": "Kami menerima umpan balik klien."
+      },
+      "audio": "kata/53cd-9988"
+    },
+    {
+      "hanzi": "转换",
+      "pinyin": "zhuǎnhuàn",
+      "arti": "mengubah; beralih",
+      "contoh": {
+        "hanzi": "请转换一下话题。",
+        "pinyin": "Qǐng zhuǎnhuàn yíxià huàtí.",
+        "arti": "Gantilah topiknya."
+      },
+      "audio": "kata/8f6c-6362"
+    },
+    {
+      "hanzi": "传达",
+      "pinyin": "chuándá",
+      "arti": "menyampaikan (pesan, perintah)",
+      "contoh": {
+        "hanzi": "他传达了会议的内容。",
+        "pinyin": "Tā chuándá le huìyì de nèiróng.",
+        "arti": "Dia menyampaikan isi rapat."
+      },
+      "audio": "kata/4f20-8fbe"
+    },
+    {
+      "hanzi": "透露",
+      "pinyin": "tòulù",
+      "arti": "membocorkan; mengungkap",
+      "contoh": {
+        "hanzi": "他没有透露姓名。",
+        "pinyin": "Tā méiyǒu tòulù xìngmíng.",
+        "arti": "Dia tidak mengungkapkan namanya."
+      }
+    },
+    {
+      "hanzi": "公开",
+      "pinyin": "gōngkāi",
+      "arti": "terbuka untuk umum; mengumumkan",
+      "contoh": {
+        "hanzi": "考试成绩已经公开了。",
+        "pinyin": "Kǎoshì chéngjì yǐjīng gōngkāi le.",
+        "arti": "Hasil ujian sudah diumumkan."
+      },
+      "audio": "kata/516c-5f00"
+    },
+    {
+      "hanzi": "口头",
+      "pinyin": "kǒutóu",
+      "arti": "lisan; di mulut",
+      "contoh": {
+        "hanzi": "我们只有口头约定。",
+        "pinyin": "Wǒmen zhǐyǒu kǒutóu yuēdìng.",
+        "arti": "Kami hanya punya perjanjian lisan."
+      },
+      "audio": "kata/53e3-5934"
+    },
+    {
+      "hanzi": "书面",
+      "pinyin": "shūmiàn",
+      "arti": "tertulis",
+      "contoh": {
+        "hanzi": "请交一份书面报告。",
+        "pinyin": "Qǐng jiāo yí fèn shūmiàn bàogào.",
+        "arti": "Serahkan laporan tertulis."
+      },
+      "audio": "kata/4e66-9762"
+    },
+    {
+      "hanzi": "倾听",
+      "pinyin": "qīngtīng",
+      "arti": "mendengarkan dengan saksama",
+      "contoh": {
+        "hanzi": "好朋友会倾听你的心事。",
+        "pinyin": "Hǎo péngyou huì qīngtīng nǐ de xīnshì.",
+        "arti": "Teman baik akan mendengarkan isi hatimu."
+      },
+      "audio": "kata/503e-542c"
+    },
+    {
+      "hanzi": "听取",
+      "pinyin": "tīngqǔ",
+      "arti": "menyimak (pendapat)",
+      "contoh": {
+        "hanzi": "经理听取了大家的意见。",
+        "pinyin": "Jīnglǐ tīngqǔ le dàjiā de yìjiàn.",
+        "arti": "Manajer menyimak pendapat semua orang."
+      },
+      "audio": "kata/542c-53d6"
+    },
+    {
+      "hanzi": "争论",
+      "pinyin": "zhēnglùn",
+      "arti": "berdebat",
+      "contoh": {
+        "hanzi": "他们争论了一个晚上。",
+        "pinyin": "Tāmen zhēnglùn le yí gè wǎnshang.",
+        "arti": "Mereka berdebat semalaman."
+      },
+      "audio": "kata/4e89-8bba"
+    },
+    {
+      "hanzi": "争议",
+      "pinyin": "zhēngyì",
+      "arti": "kontroversi",
+      "contoh": {
+        "hanzi": "这件事有很大的争议。",
+        "pinyin": "Zhè jiàn shì yǒu hěn dà de zhēngyì.",
+        "arti": "Hal ini sangat kontroversial."
+      },
+      "audio": "kata/4e89-8bae"
+    },
+    {
+      "hanzi": "议论",
+      "pinyin": "yìlùn",
+      "arti": "membicarakan; bergunjing",
+      "contoh": {
+        "hanzi": "大家都在议论这件事。",
+        "pinyin": "Dàjiā dōu zài yìlùn zhè jiàn shì.",
+        "arti": "Semua orang membicarakan hal ini."
+      },
+      "audio": "kata/8bae-8bba"
+    },
+    {
+      "hanzi": "评论",
+      "pinyin": "pínglùn",
+      "arti": "komentar; mengulas",
+      "contoh": {
+        "hanzi": "很多人在网上评论这部电影。",
+        "pinyin": "Hěn duō rén zài wǎngshàng pínglùn zhè bù diànyǐng.",
+        "arti": "Banyak orang mengulas film ini di internet."
+      },
+      "audio": "kata/8bc4-8bba"
+    }
+  ]
+}

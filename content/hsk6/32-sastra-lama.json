@@ -1,0 +1,275 @@
+{
+  "id": "sastra-lama",
+  "judul": "Sastra dan tulisan",
+  "ringkasan": "Puisi, prosa, dongeng, naskah, dan pengarang.",
+  "tataBahasa": [
+    {
+      "judul": "Baik … maupun dengan 无论…都",
+      "pola": "无论 + pilihan atau kata tanya + 都",
+      "isi": "无论 berarti “tidak peduli”. Bagian setelahnya harus berupa pertanyaan atau pilihan.",
+      "contoh": [
+        {
+          "hanzi": "无论诗歌还是散文，他都喜欢。",
+          "pinyin": "Wúlùn shīgē háishi sǎnwén, tā dōu xǐhuan.",
+          "arti": "Baik puisi maupun prosa, dia suka."
+        },
+        {
+          "hanzi": "无论多忙，她都看书。",
+          "pinyin": "Wúlùn duō máng, tā dōu kànshū.",
+          "arti": "Sesibuk apa pun, dia tetap membaca."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "诗歌",
+      "pinyin": "shīgē",
+      "arti": "puisi",
+      "contoh": {
+        "hanzi": "他从小喜欢诗歌。",
+        "pinyin": "Tā cóngxiǎo xǐhuan shīgē.",
+        "arti": "Sejak kecil dia suka puisi."
+      },
+      "audio": "kata/8bd7-6b4c"
+    },
+    {
+      "hanzi": "诗词",
+      "pinyin": "shīcí",
+      "arti": "puisi klasik",
+      "contoh": {
+        "hanzi": "这本书介绍中国诗词。",
+        "pinyin": "Zhè běn shū jièshào Zhōngguó shīcí.",
+        "arti": "Buku ini memperkenalkan puisi klasik Tiongkok."
+      }
+    },
+    {
+      "hanzi": "散文",
+      "pinyin": "sǎnwén",
+      "arti": "prosa; esai",
+      "contoh": {
+        "hanzi": "她的散文写得很美。",
+        "pinyin": "Tā de sǎnwén xiě de hěn měi.",
+        "arti": "Prosanya indah."
+      },
+      "audio": "kata/6563-6587"
+    },
+    {
+      "hanzi": "童话",
+      "pinyin": "tónghuà",
+      "arti": "dongeng",
+      "contoh": {
+        "hanzi": "孩子们喜欢听童话。",
+        "pinyin": "Háizimen xǐhuan tīng tónghuà.",
+        "arti": "Anak-anak suka mendengar dongeng."
+      }
+    },
+    {
+      "hanzi": "文艺",
+      "pinyin": "wényì",
+      "arti": "seni dan sastra",
+      "contoh": {
+        "hanzi": "学校组织了文艺活动。",
+        "pinyin": "Xuéxiào zǔzhī le wényì huódòng.",
+        "arti": "Sekolah mengadakan kegiatan seni dan sastra."
+      },
+      "audio": "kata/6587-827a"
+    },
+    {
+      "hanzi": "著作",
+      "pinyin": "zhùzuò",
+      "arti": "karya tulis",
+      "contoh": {
+        "hanzi": "这是他最重要的著作。",
+        "pinyin": "Zhè shì tā zuì zhòngyào de zhùzuò.",
+        "arti": "Ini karya tulisnya yang terpenting."
+      },
+      "audio": "kata/8457-4f5c"
+    },
+    {
+      "hanzi": "书籍",
+      "pinyin": "shūjí",
+      "arti": "buku-buku",
+      "contoh": {
+        "hanzi": "图书馆有各种书籍。",
+        "pinyin": "Túshūguǎn yǒu gèzhǒng shūjí.",
+        "arti": "Perpustakaan punya berbagai buku."
+      },
+      "audio": "kata/4e66-7c4d"
+    },
+    {
+      "hanzi": "题材",
+      "pinyin": "tícái",
+      "arti": "tema cerita",
+      "contoh": {
+        "hanzi": "这部小说的题材很新。",
+        "pinyin": "Zhè bù xiǎoshuō de tícái hěn xīn.",
+        "arti": "Tema novel ini baru."
+      },
+      "audio": "kata/9898-6750"
+    },
+    {
+      "hanzi": "情节",
+      "pinyin": "qíngjié",
+      "arti": "alur cerita",
+      "contoh": {
+        "hanzi": "电影的情节很简单。",
+        "pinyin": "Diànyǐng de qíngjié hěn jiǎndān.",
+        "arti": "Alur filmnya sederhana."
+      },
+      "audio": "kata/60c5-8282"
+    },
+    {
+      "hanzi": "开头",
+      "pinyin": "kāitóu",
+      "arti": "bagian awal",
+      "contoh": {
+        "hanzi": "故事的开头很有意思。",
+        "pinyin": "Gùshi de kāitóu hěn yǒu yìsi.",
+        "arti": "Bagian awal ceritanya menarik."
+      },
+      "audio": "kata/5f00-5934"
+    },
+    {
+      "hanzi": "结尾",
+      "pinyin": "jiéwěi",
+      "arti": "bagian akhir",
+      "contoh": {
+        "hanzi": "我不喜欢这个结尾。",
+        "pinyin": "Wǒ bù xǐhuan zhège jiéwěi.",
+        "arti": "Saya tidak suka bagian akhirnya."
+      }
+    },
+    {
+      "hanzi": "稿件",
+      "pinyin": "gǎojiàn",
+      "arti": "kiriman naskah",
+      "contoh": {
+        "hanzi": "编辑每天看很多稿件。",
+        "pinyin": "Biānjí měi tiān kàn hěn duō gǎojiàn.",
+        "arti": "Editor membaca banyak naskah setiap hari."
+      },
+      "audio": "kata/7a3f-4ef6"
+    },
+    {
+      "hanzi": "稿子",
+      "pinyin": "gǎozi",
+      "arti": "draf tulisan",
+      "contoh": {
+        "hanzi": "我的稿子还没写完。",
+        "pinyin": "Wǒ de gǎozi hái méi xiě wán.",
+        "arti": "Draf saya belum selesai."
+      },
+      "audio": "kata/7a3f-5b50"
+    },
+    {
+      "hanzi": "编写",
+      "pinyin": "biānxiě",
+      "arti": "menyusun (buku)",
+      "contoh": {
+        "hanzi": "他编写了一本词典。",
+        "pinyin": "Tā biānxiě le yì běn cídiǎn.",
+        "arti": "Dia menyusun sebuah kamus."
+      }
+    },
+    {
+      "hanzi": "编辑",
+      "pinyin": "biānjí",
+      "arti": "menyunting; editor",
+      "contoh": {
+        "hanzi": "他在杂志社当编辑。",
+        "pinyin": "Tā zài zázhìshè dāng biānjí.",
+        "arti": "Dia menjadi editor di kantor majalah."
+      },
+      "audio": "kata/7f16-8f91"
+    },
+    {
+      "hanzi": "编",
+      "pinyin": "biān",
+      "arti": "mengarang; menganyam",
+      "contoh": {
+        "hanzi": "这个故事是他编的。",
+        "pinyin": "Zhège gùshi shì tā biān de.",
+        "arti": "Cerita ini karangannya."
+      },
+      "audio": "suku/bian1"
+    },
+    {
+      "hanzi": "修订",
+      "pinyin": "xiūdìng",
+      "arti": "merevisi (naskah)",
+      "contoh": {
+        "hanzi": "这本词典修订过三次。",
+        "pinyin": "Zhè běn cídiǎn xiūdìng guo sān cì.",
+        "arti": "Kamus ini pernah direvisi tiga kali."
+      },
+      "audio": "kata/4fee-8ba2"
+    },
+    {
+      "hanzi": "描写",
+      "pinyin": "miáoxiě",
+      "arti": "melukiskan (dengan kata)",
+      "contoh": {
+        "hanzi": "这篇文章描写了春天。",
+        "pinyin": "Zhè piān wénzhāng miáoxiě le chūntiān.",
+        "arti": "Tulisan ini melukiskan musim semi."
+      },
+      "audio": "kata/63cf-5199"
+    },
+    {
+      "hanzi": "描绘",
+      "pinyin": "miáohuì",
+      "arti": "menggambarkan",
+      "contoh": {
+        "hanzi": "他描绘了未来的城市。",
+        "pinyin": "Tā miáohuì le wèilái de chéngshì.",
+        "arti": "Dia menggambarkan kota masa depan."
+      },
+      "audio": "kata/63cf-7ed8"
+    },
+    {
+      "hanzi": "叙述",
+      "pinyin": "xùshù",
+      "arti": "menuturkan",
+      "contoh": {
+        "hanzi": "他叙述了事情的经过。",
+        "pinyin": "Tā xùshù le shìqing de jīngguò.",
+        "arti": "Dia menuturkan jalannya peristiwa."
+      },
+      "audio": "kata/53d9-8ff0"
+    },
+    {
+      "hanzi": "朗读",
+      "pinyin": "lǎngdú",
+      "arti": "membaca nyaring",
+      "contoh": {
+        "hanzi": "请大声朗读课文。",
+        "pinyin": "Qǐng dàshēng lǎngdú kèwén.",
+        "arti": "Bacalah teksnya dengan nyaring."
+      },
+      "audio": "kata/6717-8bfb"
+    },
+    {
+      "hanzi": "书写",
+      "pinyin": "shūxiě",
+      "arti": "menulis (tangan)",
+      "contoh": {
+        "hanzi": "他的书写很漂亮。",
+        "pinyin": "Tā de shūxiě hěn piàoliang.",
+        "arti": "Tulisan tangannya bagus."
+      },
+      "audio": "kata/4e66-5199"
+    },
+    {
+      "hanzi": "文献",
+      "pinyin": "wénxiàn",
+      "arti": "literatur; dokumen sejarah",
+      "contoh": {
+        "hanzi": "写论文要查很多文献。",
+        "pinyin": "Xiě lùnwén yào chá hěn duō wénxiàn.",
+        "arti": "Menulis skripsi harus mencari banyak literatur."
+      },
+      "audio": "kata/6587-732e"
+    }
+  ]
+}

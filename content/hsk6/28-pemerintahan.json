@@ -1,0 +1,266 @@
+{
+  "id": "pemerintahan",
+  "judul": "Negara dan warga",
+  "ringkasan": "Perdana menteri, menteri, warga negara, dan bendera.",
+  "tataBahasa": [
+    {
+      "judul": "Dianggap sebagai dengan 被…为",
+      "pola": "被 + kata kerja + 为 + sebutan",
+      "isi": "Pola resmi ini menyebut gelar atau sebutan yang diberikan orang lain.",
+      "contoh": [
+        {
+          "hanzi": "他被称为人民的英雄。",
+          "pinyin": "Tā bèi chēng wéi rénmín de yīngxióng.",
+          "arti": "Dia disebut pahlawan rakyat."
+        },
+        {
+          "hanzi": "她被选为总统。",
+          "pinyin": "Tā bèi xuǎn wéi zǒngtǒng.",
+          "arti": "Dia terpilih menjadi presiden."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "中央",
+      "pinyin": "zhōngyāng",
+      "arti": "pusat (pemerintah); tengah",
+      "contoh": {
+        "hanzi": "广场中央有一棵树。",
+        "pinyin": "Guǎngchǎng zhōngyāng yǒu yì kē shù.",
+        "arti": "Di tengah alun-alun ada pohon."
+      },
+      "audio": "kata/4e2d-592e"
+    },
+    {
+      "hanzi": "总理",
+      "pinyin": "zǒnglǐ",
+      "arti": "perdana menteri",
+      "contoh": {
+        "hanzi": "总理访问了灾区。",
+        "pinyin": "Zǒnglǐ fǎngwèn le zāiqū.",
+        "arti": "Perdana menteri mengunjungi daerah bencana."
+      },
+      "audio": "kata/603b-7406"
+    },
+    {
+      "hanzi": "大臣",
+      "pinyin": "dàchén",
+      "arti": "menteri (kerajaan)",
+      "contoh": {
+        "hanzi": "国王和大臣们在开会。",
+        "pinyin": "Guówáng hé dàchénmen zài kāihuì.",
+        "arti": "Raja dan para menteri sedang rapat."
+      },
+      "audio": "kata/5927-81e3"
+    },
+    {
+      "hanzi": "国王",
+      "pinyin": "guówáng",
+      "arti": "raja",
+      "contoh": {
+        "hanzi": "那个国家有国王。",
+        "pinyin": "Nàge guójiā yǒu guówáng.",
+        "arti": "Negara itu punya raja."
+      },
+      "audio": "kata/56fd-738b"
+    },
+    {
+      "hanzi": "大使",
+      "pinyin": "dàshǐ",
+      "arti": "duta besar",
+      "contoh": {
+        "hanzi": "大使参加了宴会。",
+        "pinyin": "Dàshǐ cānjiā le yànhuì.",
+        "arti": "Duta besar menghadiri perjamuan."
+      },
+      "audio": "kata/5927-4f7f"
+    },
+    {
+      "hanzi": "官",
+      "pinyin": "guān",
+      "arti": "pejabat (ringkas)",
+      "contoh": {
+        "hanzi": "他爷爷当过官。",
+        "pinyin": "Tā yéye dāng guo guān.",
+        "arti": "Kakeknya pernah menjadi pejabat."
+      },
+      "audio": "suku/guan1"
+    },
+    {
+      "hanzi": "官员",
+      "pinyin": "guānyuán",
+      "arti": "pejabat pemerintah",
+      "contoh": {
+        "hanzi": "几位官员来学校参观。",
+        "pinyin": "Jǐ wèi guānyuán lái xuéxiào cānguān.",
+        "arti": "Beberapa pejabat datang meninjau sekolah."
+      },
+      "audio": "kata/5b98-5458"
+    },
+    {
+      "hanzi": "官方",
+      "pinyin": "guānfāng",
+      "arti": "pihak resmi",
+      "contoh": {
+        "hanzi": "这是官方消息。",
+        "pinyin": "Zhè shì guānfāng xiāoxi.",
+        "arti": "Ini kabar resmi."
+      },
+      "audio": "kata/5b98-65b9"
+    },
+    {
+      "hanzi": "外交",
+      "pinyin": "wàijiāo",
+      "arti": "diplomasi",
+      "contoh": {
+        "hanzi": "两国建立了外交关系。",
+        "pinyin": "Liǎng guó jiànlì le wàijiāo guānxì.",
+        "arti": "Kedua negara membuka hubungan diplomatik."
+      },
+      "audio": "kata/5916-4ea4"
+    },
+    {
+      "hanzi": "联合国",
+      "pinyin": "Liánhéguó",
+      "arti": "Perserikatan Bangsa-Bangsa",
+      "contoh": {
+        "hanzi": "他在联合国工作。",
+        "pinyin": "Tā zài Liánhéguó gōngzuò.",
+        "arti": "Dia bekerja di Perserikatan Bangsa-Bangsa."
+      }
+    },
+    {
+      "hanzi": "祖国",
+      "pinyin": "zǔguó",
+      "arti": "tanah air",
+      "contoh": {
+        "hanzi": "他深深地爱着祖国。",
+        "pinyin": "Tā shēnshēn de ài zhe zǔguó.",
+        "arti": "Dia sangat mencintai tanah airnya."
+      },
+      "audio": "kata/7956-56fd"
+    },
+    {
+      "hanzi": "国旗",
+      "pinyin": "guóqí",
+      "arti": "bendera negara",
+      "contoh": {
+        "hanzi": "中国的国旗是红色的。",
+        "pinyin": "Zhōngguó de guóqí shì hóngsè de.",
+        "arti": "Bendera Tiongkok berwarna merah."
+      },
+      "audio": "kata/56fd-65d7"
+    },
+    {
+      "hanzi": "国歌",
+      "pinyin": "guógē",
+      "arti": "lagu kebangsaan",
+      "contoh": {
+        "hanzi": "大家站起来唱国歌。",
+        "pinyin": "Dàjiā zhàn qǐlái chàng guógē.",
+        "arti": "Semua berdiri menyanyikan lagu kebangsaan."
+      }
+    },
+    {
+      "hanzi": "国情",
+      "pinyin": "guóqíng",
+      "arti": "kondisi negara",
+      "contoh": {
+        "hanzi": "每个国家的国情不同。",
+        "pinyin": "Měi gè guójiā de guóqíng bùtóng.",
+        "arti": "Kondisi setiap negara berbeda."
+      },
+      "audio": "kata/56fd-60c5"
+    },
+    {
+      "hanzi": "公民",
+      "pinyin": "gōngmín",
+      "arti": "warga negara",
+      "contoh": {
+        "hanzi": "每个公民都要遵守法律。",
+        "pinyin": "Měi gè gōngmín dōu yào zūnshǒu fǎlǜ.",
+        "arti": "Setiap warga negara harus mematuhi hukum."
+      },
+      "audio": "kata/516c-6c11"
+    },
+    {
+      "hanzi": "移民",
+      "pinyin": "yímín",
+      "arti": "imigran; berimigrasi",
+      "contoh": {
+        "hanzi": "他们一家移民到了美国。",
+        "pinyin": "Tāmen yì jiā yímín dào le Měiguó.",
+        "arti": "Sekeluarga mereka pindah ke Amerika."
+      },
+      "audio": "kata/79fb-6c11"
+    },
+    {
+      "hanzi": "民主",
+      "pinyin": "mínzhǔ",
+      "arti": "demokrasi; demokratis",
+      "contoh": {
+        "hanzi": "这个决定很民主。",
+        "pinyin": "Zhège juédìng hěn mínzhǔ.",
+        "arti": "Keputusan ini demokratis."
+      },
+      "audio": "kata/6c11-4e3b"
+    },
+    {
+      "hanzi": "权力",
+      "pinyin": "quánlì",
+      "arti": "kekuasaan",
+      "contoh": {
+        "hanzi": "他手里有很大的权力。",
+        "pinyin": "Tā shǒu li yǒu hěn dà de quánlì.",
+        "arti": "Dia memegang kekuasaan besar."
+      },
+      "audio": "kata/6743-529b"
+    },
+    {
+      "hanzi": "投票",
+      "pinyin": "tóupiào",
+      "arti": "memberikan suara",
+      "contoh": {
+        "hanzi": "我们投票选班长。",
+        "pinyin": "Wǒmen tóupiào xuǎn bānzhǎng.",
+        "arti": "Kami memberikan suara untuk memilih ketua kelas."
+      },
+      "audio": "kata/6295-7968"
+    },
+    {
+      "hanzi": "当选",
+      "pinyin": "dāngxuǎn",
+      "arti": "terpilih",
+      "contoh": {
+        "hanzi": "他当选为总统。",
+        "pinyin": "Tā dāngxuǎn wéi zǒngtǒng.",
+        "arti": "Dia terpilih sebagai presiden."
+      },
+      "audio": "kata/5f53-9009"
+    },
+    {
+      "hanzi": "革命",
+      "pinyin": "gémìng",
+      "arti": "revolusi",
+      "contoh": {
+        "hanzi": "科技革命改变了世界。",
+        "pinyin": "Kējì gémìng gǎibiàn le shìjiè.",
+        "arti": "Revolusi teknologi mengubah dunia."
+      },
+      "audio": "kata/9769-547d"
+    },
+    {
+      "hanzi": "治理",
+      "pinyin": "zhìlǐ",
+      "arti": "menata; mengatur pemerintahan",
+      "contoh": {
+        "hanzi": "政府在治理这条河。",
+        "pinyin": "Zhèngfǔ zài zhìlǐ zhè tiáo hé.",
+        "arti": "Pemerintah sedang menata sungai ini."
+      },
+      "audio": "kata/6cbb-7406"
+    }
+  ]
+}

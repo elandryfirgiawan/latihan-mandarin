@@ -1,0 +1,282 @@
+{
+  "id": "wisata-alam",
+  "judul": "Perjalanan dan wisata",
+  "ringkasan": "Tur, tempat bersejarah, penginapan, dan petualangan.",
+  "tataBahasa": [
+    {
+      "judul": "Berputar mengelilingi dengan 转 zhuàn",
+      "pola": "转 zhuàn + tempat / 转 zhuǎn + arah",
+      "isi": "转 dibaca zhuàn saat berarti “berputar” atau “berjalan-jalan”. Dibaca zhuǎn, artinya “berbelok”.",
+      "contoh": [
+        {
+          "hanzi": "我们去公园转转吧。",
+          "pinyin": "Wǒmen qù gōngyuán zhuànzhuan ba.",
+          "arti": "Mari kita berjalan-jalan ke taman."
+        },
+        {
+          "hanzi": "到前面向左转。",
+          "pinyin": "Dào qiánmiàn xiàng zuǒ zhuǎn.",
+          "arti": "Di depan belok kiri."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "旅程",
+      "pinyin": "lǚchéng",
+      "arti": "perjalanan (jarak tempuh)",
+      "contoh": {
+        "hanzi": "旅程很长，但是很开心。",
+        "pinyin": "Lǚchéng hěn cháng, dànshì hěn kāixīn.",
+        "arti": "Perjalanannya panjang, tetapi menyenangkan."
+      }
+    },
+    {
+      "hanzi": "旅途",
+      "pinyin": "lǚtú",
+      "arti": "sepanjang perjalanan",
+      "contoh": {
+        "hanzi": "祝你旅途愉快！",
+        "pinyin": "Zhù nǐ lǚtú yúkuài!",
+        "arti": "Semoga perjalananmu menyenangkan!"
+      },
+      "audio": "kata/65c5-9014"
+    },
+    {
+      "hanzi": "出游",
+      "pinyin": "chūyóu",
+      "arti": "bepergian wisata",
+      "contoh": {
+        "hanzi": "周末很多家庭出游。",
+        "pinyin": "Zhōumò hěn duō jiātíng chūyóu.",
+        "arti": "Akhir pekan banyak keluarga bepergian."
+      }
+    },
+    {
+      "hanzi": "观光",
+      "pinyin": "guānguāng",
+      "arti": "melancong",
+      "contoh": {
+        "hanzi": "很多人来这里观光。",
+        "pinyin": "Hěn duō rén lái zhèlǐ guānguāng.",
+        "arti": "Banyak orang melancong ke sini."
+      },
+      "audio": "kata/89c2-5149"
+    },
+    {
+      "hanzi": "观赏",
+      "pinyin": "guānshǎng",
+      "arti": "menikmati pemandangan",
+      "contoh": {
+        "hanzi": "我们在山上观赏风景。",
+        "pinyin": "Wǒmen zài shān shang guānshǎng fēngjǐng.",
+        "arti": "Kami menikmati pemandangan di gunung."
+      },
+      "audio": "kata/89c2-8d4f"
+    },
+    {
+      "hanzi": "景观",
+      "pinyin": "jǐngguān",
+      "arti": "lanskap",
+      "contoh": {
+        "hanzi": "这里的自然景观很美。",
+        "pinyin": "Zhèlǐ de zìrán jǐngguān hěn měi.",
+        "arti": "Lanskap alam di sini indah."
+      }
+    },
+    {
+      "hanzi": "景象",
+      "pinyin": "jǐngxiàng",
+      "arti": "pemandangan (suasana)",
+      "contoh": {
+        "hanzi": "城市里一片热闹的景象。",
+        "pinyin": "Chéngshì li yí piàn rènao de jǐngxiàng.",
+        "arti": "Suasana kota tampak ramai."
+      },
+      "audio": "kata/666f-8c61"
+    },
+    {
+      "hanzi": "名胜",
+      "pinyin": "míngshèng",
+      "arti": "tempat terkenal",
+      "contoh": {
+        "hanzi": "他参观了很多名胜。",
+        "pinyin": "Tā cānguān le hěn duō míngshèng.",
+        "arti": "Dia mengunjungi banyak tempat terkenal."
+      },
+      "audio": "kata/540d-80dc"
+    },
+    {
+      "hanzi": "园林",
+      "pinyin": "yuánlín",
+      "arti": "taman klasik",
+      "contoh": {
+        "hanzi": "中国的园林很有名。",
+        "pinyin": "Zhōngguó de yuánlín hěn yǒumíng.",
+        "arti": "Taman klasik Tiongkok terkenal."
+      },
+      "audio": "kata/56ed-6797"
+    },
+    {
+      "hanzi": "游人",
+      "pinyin": "yóurén",
+      "arti": "pelancong",
+      "contoh": {
+        "hanzi": "公园里游人很多。",
+        "pinyin": "Gōngyuán li yóurén hěn duō.",
+        "arti": "Di taman banyak pelancong."
+      },
+      "audio": "kata/6e38-4eba"
+    },
+    {
+      "hanzi": "民宿",
+      "pinyin": "mínsù",
+      "arti": "homestay; penginapan rumahan",
+      "contoh": {
+        "hanzi": "我们住在山上的民宿。",
+        "pinyin": "Wǒmen zhù zài shān shang de mínsù.",
+        "arti": "Kami menginap di homestay di gunung."
+      }
+    },
+    {
+      "hanzi": "出境",
+      "pinyin": "chūjìng",
+      "arti": "keluar dari negara",
+      "contoh": {
+        "hanzi": "出境需要护照。",
+        "pinyin": "Chūjìng xūyào hùzhào.",
+        "arti": "Keluar negeri memerlukan paspor."
+      },
+      "audio": "kata/51fa-5883"
+    },
+    {
+      "hanzi": "入境",
+      "pinyin": "rùjìng",
+      "arti": "masuk ke negara",
+      "contoh": {
+        "hanzi": "入境时要检查行李。",
+        "pinyin": "Rùjìng shí yào jiǎnchá xíngli.",
+        "arti": "Saat masuk ke suatu negara, bagasi diperiksa."
+      },
+      "audio": "kata/5165-5883"
+    },
+    {
+      "hanzi": "托运",
+      "pinyin": "tuōyùn",
+      "arti": "menitipkan bagasi (pesawat)",
+      "contoh": {
+        "hanzi": "这个箱子需要托运。",
+        "pinyin": "Zhège xiāngzi xūyào tuōyùn.",
+        "arti": "Koper ini harus masuk bagasi."
+      }
+    },
+    {
+      "hanzi": "冒险",
+      "pinyin": "màoxiǎn",
+      "arti": "bertualang; mengambil risiko",
+      "contoh": {
+        "hanzi": "他喜欢冒险。",
+        "pinyin": "Tā xǐhuan màoxiǎn.",
+        "arti": "Dia suka bertualang."
+      },
+      "audio": "kata/5192-9669"
+    },
+    {
+      "hanzi": "探索",
+      "pinyin": "tànsuǒ",
+      "arti": "menjelajahi",
+      "contoh": {
+        "hanzi": "人类一直在探索太空。",
+        "pinyin": "Rénlèi yìzhí zài tànsuǒ tàikōng.",
+        "arti": "Manusia terus menjelajahi antariksa."
+      },
+      "audio": "kata/63a2-7d22"
+    },
+    {
+      "hanzi": "钓鱼",
+      "pinyin": "diàoyú",
+      "arti": "memancing",
+      "contoh": {
+        "hanzi": "爸爸周末去钓鱼。",
+        "pinyin": "Bàba zhōumò qù diàoyú.",
+        "arti": "Ayah pergi memancing pada akhir pekan."
+      }
+    },
+    {
+      "hanzi": "夏令营",
+      "pinyin": "xiàlìngyíng",
+      "arti": "perkemahan musim panas",
+      "contoh": {
+        "hanzi": "孩子参加了汉语夏令营。",
+        "pinyin": "Háizi cānjiā le Hànyǔ xiàlìngyíng.",
+        "arti": "Anak itu ikut perkemahan musim panas bahasa Mandarin."
+      }
+    },
+    {
+      "hanzi": "迷人",
+      "pinyin": "mírén",
+      "arti": "memikat",
+      "contoh": {
+        "hanzi": "这里的风光很迷人。",
+        "pinyin": "Zhèlǐ de fēngguāng hěn mírén.",
+        "arti": "Pemandangan di sini memikat."
+      }
+    },
+    {
+      "hanzi": "风光",
+      "pinyin": "fēngguāng",
+      "arti": "panorama",
+      "contoh": {
+        "hanzi": "他喜欢拍自然风光。",
+        "pinyin": "Tā xǐhuan pāi zìrán fēngguāng.",
+        "arti": "Dia suka memotret panorama alam."
+      },
+      "audio": "kata/98ce-5149"
+    },
+    {
+      "hanzi": "闻名",
+      "pinyin": "wénmíng",
+      "arti": "tersohor",
+      "contoh": {
+        "hanzi": "这座山世界闻名。",
+        "pinyin": "Zhè zuò shān shìjiè wénmíng.",
+        "arti": "Gunung ini tersohor di dunia."
+      },
+      "audio": "kata/95fb-540d"
+    },
+    {
+      "hanzi": "地道",
+      "pinyin": "dìdao",
+      "arti": "asli; autentik",
+      "contoh": {
+        "hanzi": "这家饭馆的中国菜很地道。",
+        "pinyin": "Zhè jiā fànguǎn de Zhōngguó cài hěn dìdao.",
+        "arti": "Masakan Tiongkok di rumah makan ini autentik."
+      },
+      "audio": "kata/5730-9053"
+    },
+    {
+      "hanzi": "野外",
+      "pinyin": "yěwài",
+      "arti": "alam terbuka",
+      "contoh": {
+        "hanzi": "他们在野外过了一夜。",
+        "pinyin": "Tāmen zài yěwài guò le yí yè.",
+        "arti": "Mereka bermalam di alam terbuka."
+      },
+      "audio": "kata/91ce-5916"
+    },
+    {
+      "hanzi": "漫长",
+      "pinyin": "màncháng",
+      "arti": "sangat panjang (waktu, jalan)",
+      "contoh": {
+        "hanzi": "冬天的夜晚很漫长。",
+        "pinyin": "Dōngtiān de yèwǎn hěn màncháng.",
+        "arti": "Malam musim dingin sangat panjang."
+      },
+      "audio": "kata/6f2b-957f"
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "id": "gerakan-badan",
+  "judul": "Gerakan tubuh",
+  "ringkasan": "Berlutut, jongkok, menginjak, menerkam, dan membuka mata.",
+  "tataBahasa": [
+    {
+      "judul": "Sambil dengan 着",
+      "pola": "kata kerja 1 + 着 + kata kerja 2",
+      "isi": "着 setelah kata kerja pertama menerangkan cara atau keadaan saat melakukan yang kedua.",
+      "contoh": [
+        {
+          "hanzi": "他蹲着看书。",
+          "pinyin": "Tā dūn zhe kànshū.",
+          "arti": "Dia membaca sambil jongkok."
+        },
+        {
+          "hanzi": "她闭着眼睛听音乐。",
+          "pinyin": "Tā bì zhe yǎnjing tīng yīnyuè.",
+          "arti": "Dia mendengarkan musik sambil memejamkan mata."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "蹲",
+      "pinyin": "dūn",
+      "arti": "jongkok",
+      "contoh": {
+        "hanzi": "他蹲在地上看蚂蚁。",
+        "pinyin": "Tā dūn zài dì shang kàn mǎyǐ.",
+        "arti": "Dia jongkok di tanah melihat semut."
+      },
+      "audio": "suku/dun1"
+    },
+    {
+      "hanzi": "跪",
+      "pinyin": "guì",
+      "arti": "berlutut",
+      "contoh": {
+        "hanzi": "他跪在地上找东西。",
+        "pinyin": "Tā guì zài dì shang zhǎo dōngxi.",
+        "arti": "Dia berlutut di lantai mencari sesuatu."
+      },
+      "audio": "suku/gui4"
+    },
+    {
+      "hanzi": "仰",
+      "pinyin": "yǎng",
+      "arti": "menengadah",
+      "contoh": {
+        "hanzi": "他仰着头看星星。",
+        "pinyin": "Tā yǎng zhe tóu kàn xīngxing.",
+        "arti": "Dia menengadah melihat bintang."
+      },
+      "audio": "suku/yang3"
+    },
+    {
+      "hanzi": "踩",
+      "pinyin": "cǎi",
+      "arti": "menginjak",
+      "contoh": {
+        "hanzi": "对不起，我踩到你的脚了。",
+        "pinyin": "Duìbuqǐ, wǒ cǎi dào nǐ de jiǎo le.",
+        "arti": "Maaf, saya menginjak kakimu."
+      },
+      "audio": "suku/cai3"
+    },
+    {
+      "hanzi": "迈",
+      "pinyin": "mài",
+      "arti": "melangkah",
+      "contoh": {
+        "hanzi": "他迈开大步往前走。",
+        "pinyin": "Tā mài kāi dàbù wǎng qián zǒu.",
+        "arti": "Dia melangkah lebar ke depan."
+      },
+      "audio": "suku/mai4"
+    },
+    {
+      "hanzi": "奔跑",
+      "pinyin": "bēnpǎo",
+      "arti": "berlari kencang",
+      "contoh": {
+        "hanzi": "孩子们在草地上奔跑。",
+        "pinyin": "Háizimen zài cǎodì shang bēnpǎo.",
+        "arti": "Anak-anak berlari kencang di rumput."
+      },
+      "audio": "kata/5954-8dd1"
+    },
+    {
+      "hanzi": "转身",
+      "pinyin": "zhuǎnshēn",
+      "arti": "membalikkan badan",
+      "contoh": {
+        "hanzi": "他转身走了。",
+        "pinyin": "Tā zhuǎnshēn zǒu le.",
+        "arti": "Dia membalikkan badan lalu pergi."
+      }
+    },
+    {
+      "hanzi": "回头",
+      "pinyin": "huítóu",
+      "arti": "menoleh; nanti",
+      "contoh": {
+        "hanzi": "她回头看了我一眼。",
+        "pinyin": "Tā huítóu kàn le wǒ yì yǎn.",
+        "arti": "Dia menoleh melirik saya."
+      },
+      "audio": "kata/56de-5934"
+    },
+    {
+      "hanzi": "旋转",
+      "pinyin": "xuánzhuǎn",
+      "arti": "berputar",
+      "contoh": {
+        "hanzi": "地球在不停地旋转。",
+        "pinyin": "Dìqiú zài bù tíng de xuánzhuǎn.",
+        "arti": "Bumi berputar tanpa henti."
+      },
+      "audio": "kata/65cb-8f6c"
+    },
+    {
+      "hanzi": "转动",
+      "pinyin": "zhuàndòng",
+      "arti": "memutar; bergerak memutar",
+      "contoh": {
+        "hanzi": "轮子开始转动。",
+        "pinyin": "Lúnzi kāishǐ zhuàndòng.",
+        "arti": "Rodanya mulai berputar."
+      },
+      "audio": "kata/8f6c-52a8"
+    },
+    {
+      "hanzi": "扑",
+      "pinyin": "pū",
+      "arti": "menerkam; menghambur",
+      "contoh": {
+        "hanzi": "小狗扑到我身上。",
+        "pinyin": "Xiǎogǒu pū dào wǒ shēnshang.",
+        "arti": "Anjing kecil menghambur ke badan saya."
+      },
+      "audio": "suku/pu1"
+    },
+    {
+      "hanzi": "闯",
+      "pinyin": "chuǎng",
+      "arti": "menerobos; menyerobot",
+      "contoh": {
+        "hanzi": "他闯了红灯。",
+        "pinyin": "Tā chuǎng le hóngdēng.",
+        "arti": "Dia menerobos lampu merah."
+      },
+      "audio": "suku/chuang3"
+    },
+    {
+      "hanzi": "穿过",
+      "pinyin": "chuānguò",
+      "arti": "menembus; melintasi",
+      "contoh": {
+        "hanzi": "我们穿过了一片森林。",
+        "pinyin": "Wǒmen chuānguò le yí piàn sēnlín.",
+        "arti": "Kami melintasi sebuah hutan."
+      }
+    },
+    {
+      "hanzi": "后退",
+      "pinyin": "hòutuì",
+      "arti": "mundur",
+      "contoh": {
+        "hanzi": "请大家后退一步。",
+        "pinyin": "Qǐng dàjiā hòutuì yí bù.",
+        "arti": "Semua mohon mundur selangkah."
+      },
+      "audio": "kata/540e-9000"
+    },
+    {
+      "hanzi": "跌",
+      "pinyin": "diē",
+      "arti": "terjatuh; merosot",
+      "contoh": {
+        "hanzi": "他不小心跌进了水里。",
+        "pinyin": "Tā bù xiǎoxīn diē jìn le shuǐ li.",
+        "arti": "Dia tidak sengaja terjatuh ke air."
+      },
+      "audio": "suku/die1"
+    },
+    {
+      "hanzi": "睁",
+      "pinyin": "zhēng",
+      "arti": "membuka (mata)",
+      "contoh": {
+        "hanzi": "他慢慢睁开了眼睛。",
+        "pinyin": "Tā mànmàn zhēng kāi le yǎnjing.",
+        "arti": "Dia perlahan membuka matanya."
+      },
+      "audio": "suku/zheng1"
+    },
+    {
+      "hanzi": "闭",
+      "pinyin": "bì",
+      "arti": "menutup (mata, mulut)",
+      "contoh": {
+        "hanzi": "请闭上眼睛。",
+        "pinyin": "Qǐng bì shàng yǎnjing.",
+        "arti": "Pejamkan matamu."
+      },
+      "audio": "suku/bi4"
+    },
+    {
+      "hanzi": "闪",
+      "pinyin": "shǎn",
+      "arti": "berkedip; menghindar cepat",
+      "contoh": {
+        "hanzi": "远处的灯在闪。",
+        "pinyin": "Yuǎnchù de dēng zài shǎn.",
+        "arti": "Lampu di kejauhan berkedip."
+      },
+      "audio": "suku/shan3"
+    },
+    {
+      "hanzi": "瞧",
+      "pinyin": "qiáo",
+      "arti": "menengok; lihat (lisan)",
+      "contoh": {
+        "hanzi": "你瞧，他来了。",
+        "pinyin": "Nǐ qiáo, tā lái le.",
+        "arti": "Lihat, dia datang."
+      },
+      "audio": "suku/qiao2"
+    },
+    {
+      "hanzi": "望",
+      "pinyin": "wàng",
+      "arti": "memandang jauh",
+      "contoh": {
+        "hanzi": "他望着远处的山。",
+        "pinyin": "Tā wàng zhe yuǎnchù de shān.",
+        "arti": "Dia memandang gunung di kejauhan."
+      },
+      "audio": "suku/wang4"
+    },
+    {
+      "hanzi": "歇",
+      "pinyin": "xiē",
+      "arti": "beristirahat sebentar",
+      "contoh": {
+        "hanzi": "走累了，我们歇一会儿吧。",
+        "pinyin": "Zǒu lèi le, wǒmen xiē yíhuìr ba.",
+        "arti": "Capek berjalan, mari istirahat sebentar."
+      },
+      "audio": "suku/xie1"
+    },
+    {
+      "hanzi": "吞",
+      "pinyin": "tūn",
+      "arti": "menelan",
+      "contoh": {
+        "hanzi": "他把药吞了下去。",
+        "pinyin": "Tā bǎ yào tūn le xiàqù.",
+        "arti": "Dia menelan obatnya."
+      },
+      "audio": "suku/tun1"
+    },
+    {
+      "hanzi": "举动",
+      "pinyin": "jǔdòng",
+      "arti": "gerak-gerik; tindakan",
+      "contoh": {
+        "hanzi": "他的举动很奇怪。",
+        "pinyin": "Tā de jǔdòng hěn qíguài.",
+        "arti": "Gerak-geriknya aneh."
+      },
+      "audio": "kata/4e3e-52a8"
+    },
+    {
+      "hanzi": "使劲",
+      "pinyin": "shǐjìn",
+      "arti": "mengerahkan tenaga",
+      "contoh": {
+        "hanzi": "他使劲推开了门。",
+        "pinyin": "Tā shǐjìn tuī kāi le mén.",
+        "arti": "Dia mendorong pintu sekuat tenaga."
+      },
+      "audio": "kata/4f7f-52b2"
+    }
+  ]
+}
