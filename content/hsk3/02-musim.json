@@ -1,0 +1,245 @@
+{
+  "id": "musim",
+  "judul": "Musim dan alam",
+  "ringkasan": "Empat musim, matahari, angin, gunung, dan laut.",
+  "tataBahasa": [
+    {
+      "judul": "Perubahan keadaan dengan 了",
+      "pola": "kalimat + 了",
+      "isi": "了 di akhir kalimat menandai keadaan yang baru berubah. 天气冷 hanya menyebut cuaca dingin, sedangkan 天气冷了 berarti cuaca sekarang menjadi dingin.",
+      "contoh": [
+        {
+          "hanzi": "天气冷了。",
+          "pinyin": "Tiānqì lěng le.",
+          "arti": "Cuaca sudah menjadi dingin."
+        },
+        {
+          "hanzi": "树上没有花了。",
+          "pinyin": "Shù shang méiyǒu huā le.",
+          "arti": "Di pohon sudah tidak ada bunga lagi."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "春天",
+      "pinyin": "chūntiān",
+      "arti": "musim semi",
+      "contoh": {
+        "hanzi": "春天来了。",
+        "pinyin": "Chūntiān lái le.",
+        "arti": "Musim semi sudah tiba."
+      },
+      "audio": "kata/6625-5929"
+    },
+    {
+      "hanzi": "夏天",
+      "pinyin": "xiàtiān",
+      "arti": "musim panas",
+      "contoh": {
+        "hanzi": "夏天我们去海边玩。",
+        "pinyin": "Xiàtiān wǒmen qù hǎibiān wán.",
+        "arti": "Musim panas kami bermain ke pantai."
+      },
+      "audio": "kata/590f-5929"
+    },
+    {
+      "hanzi": "秋天",
+      "pinyin": "qiūtiān",
+      "arti": "musim gugur",
+      "contoh": {
+        "hanzi": "秋天的天气很凉快。",
+        "pinyin": "Qiūtiān de tiānqì hěn liángkuai.",
+        "arti": "Cuaca musim gugur sejuk."
+      },
+      "audio": "kata/79cb-5929"
+    },
+    {
+      "hanzi": "冬天",
+      "pinyin": "dōngtiān",
+      "arti": "musim dingin",
+      "contoh": {
+        "hanzi": "冬天这里会下雪。",
+        "pinyin": "Dōngtiān zhèlǐ huì xià xuě.",
+        "arti": "Di musim dingin, di sini turun salju."
+      },
+      "audio": "kata/51ac-5929"
+    },
+    {
+      "hanzi": "季",
+      "pinyin": "jì",
+      "arti": "musim; triwulan",
+      "contoh": {
+        "hanzi": "一年有四季。",
+        "pinyin": "Yì nián yǒu sì jì.",
+        "arti": "Satu tahun ada empat musim."
+      },
+      "audio": "suku/ji4"
+    },
+    {
+      "hanzi": "季节",
+      "pinyin": "jìjié",
+      "arti": "musim",
+      "contoh": {
+        "hanzi": "你最喜欢哪个季节？",
+        "pinyin": "Nǐ zuì xǐhuan nǎge jìjié?",
+        "arti": "Musim apa yang paling kamu suka?"
+      },
+      "audio": "kata/5b63-8282"
+    },
+    {
+      "hanzi": "四季",
+      "pinyin": "sìjì",
+      "arti": "empat musim",
+      "contoh": {
+        "hanzi": "这里四季都很热。",
+        "pinyin": "Zhèlǐ sìjì dōu hěn rè.",
+        "arti": "Di sini panas sepanjang tahun."
+      },
+      "audio": "kata/56db-5b63"
+    },
+    {
+      "hanzi": "太阳",
+      "pinyin": "tàiyáng",
+      "arti": "matahari",
+      "contoh": {
+        "hanzi": "今天太阳很大。",
+        "pinyin": "Jīntiān tàiyáng hěn dà.",
+        "arti": "Hari ini mataharinya terik."
+      },
+      "audio": "kata/592a-9633"
+    },
+    {
+      "hanzi": "月亮",
+      "pinyin": "yuèliang",
+      "arti": "bulan (benda langit)",
+      "contoh": {
+        "hanzi": "今晚的月亮真漂亮。",
+        "pinyin": "Jīnwǎn de yuèliang zhēn piàoliang.",
+        "arti": "Bulan malam ini sungguh indah."
+      },
+      "audio": "kata/6708-4eae"
+    },
+    {
+      "hanzi": "风",
+      "pinyin": "fēng",
+      "arti": "angin",
+      "contoh": {
+        "hanzi": "外面风很大。",
+        "pinyin": "Wàimiàn fēng hěn dà.",
+        "arti": "Di luar anginnya kencang."
+      },
+      "audio": "suku/feng1"
+    },
+    {
+      "hanzi": "刮",
+      "pinyin": "guā",
+      "arti": "bertiup (angin)",
+      "contoh": {
+        "hanzi": "昨天刮大风了。",
+        "pinyin": "Zuótiān guā dà fēng le.",
+        "arti": "Kemarin angin bertiup kencang."
+      },
+      "audio": "suku/gua1"
+    },
+    {
+      "hanzi": "冰",
+      "pinyin": "bīng",
+      "arti": "es",
+      "contoh": {
+        "hanzi": "水变成冰了。",
+        "pinyin": "Shuǐ biànchéng bīng le.",
+        "arti": "Airnya berubah menjadi es."
+      },
+      "audio": "suku/bing1"
+    },
+    {
+      "hanzi": "凉快",
+      "pinyin": "liángkuai",
+      "arti": "sejuk",
+      "contoh": {
+        "hanzi": "晚上比白天凉快。",
+        "pinyin": "Wǎnshang bǐ báitiān liángkuai.",
+        "arti": "Malam hari lebih sejuk daripada siang."
+      },
+      "audio": "kata/51c9-5feb"
+    },
+    {
+      "hanzi": "山",
+      "pinyin": "shān",
+      "arti": "gunung",
+      "contoh": {
+        "hanzi": "我们周末去爬山。",
+        "pinyin": "Wǒmen zhōumò qù pá shān.",
+        "arti": "Akhir pekan kami mendaki gunung."
+      },
+      "audio": "suku/shan1"
+    },
+    {
+      "hanzi": "河",
+      "pinyin": "hé",
+      "arti": "sungai",
+      "contoh": {
+        "hanzi": "河里有很多鱼。",
+        "pinyin": "Hé li yǒu hěn duō yú.",
+        "arti": "Di sungai ada banyak ikan."
+      },
+      "audio": "suku/he2"
+    },
+    {
+      "hanzi": "海",
+      "pinyin": "hǎi",
+      "arti": "laut",
+      "contoh": {
+        "hanzi": "我第一次看见海。",
+        "pinyin": "Wǒ dì yī cì kànjiàn hǎi.",
+        "arti": "Ini pertama kalinya saya melihat laut."
+      },
+      "audio": "suku/hai3"
+    },
+    {
+      "hanzi": "树",
+      "pinyin": "shù",
+      "arti": "pohon",
+      "contoh": {
+        "hanzi": "学校里有很多树。",
+        "pinyin": "Xuéxiào li yǒu hěn duō shù.",
+        "arti": "Di sekolah ada banyak pohon."
+      },
+      "audio": "suku/shu4"
+    },
+    {
+      "hanzi": "草",
+      "pinyin": "cǎo",
+      "arti": "rumput",
+      "contoh": {
+        "hanzi": "羊在吃草。",
+        "pinyin": "Yáng zài chī cǎo.",
+        "arti": "Domba sedang makan rumput."
+      },
+      "audio": "suku/cao3"
+    },
+    {
+      "hanzi": "草地",
+      "pinyin": "cǎodì",
+      "arti": "padang rumput",
+      "contoh": {
+        "hanzi": "孩子们在草地上跑。",
+        "pinyin": "Háizimen zài cǎodì shang pǎo.",
+        "arti": "Anak-anak berlari di padang rumput."
+      },
+      "audio": "kata/8349-5730"
+    },
+    {
+      "hanzi": "开花",
+      "pinyin": "kāihuā",
+      "arti": "berbunga",
+      "contoh": {
+        "hanzi": "春天树都开花了。",
+        "pinyin": "Chūntiān shù dōu kāihuā le.",
+        "arti": "Di musim semi semua pohon berbunga."
+      }
+    }
+  ]
+}

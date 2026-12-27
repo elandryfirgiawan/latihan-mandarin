@@ -1,0 +1,245 @@
+{
+  "id": "perubahan",
+  "judul": "Perubahan dan pilihan",
+  "ringkasan": "Menjadi, terjadi, menemukan, dan memilih.",
+  "tataBahasa": [
+    {
+      "judul": "Hasil yang tercapai dengan 到",
+      "pola": "kata kerja + 到",
+      "isi": "到 setelah kata kerja berarti usahanya berhasil. 找 berarti mencari, 找到 berarti menemukan.",
+      "contoh": [
+        {
+          "hanzi": "我找到工作了。",
+          "pinyin": "Wǒ zhǎo dào gōngzuò le.",
+          "arti": "Saya sudah mendapat pekerjaan."
+        },
+        {
+          "hanzi": "我没买到票。",
+          "pinyin": "Wǒ méi mǎi dào piào.",
+          "arti": "Saya tidak berhasil membeli tiket."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "变",
+      "pinyin": "biàn",
+      "arti": "berubah",
+      "contoh": {
+        "hanzi": "天气变冷了。",
+        "pinyin": "Tiānqì biàn lěng le.",
+        "arti": "Cuacanya berubah dingin."
+      },
+      "audio": "suku/bian4"
+    },
+    {
+      "hanzi": "变成",
+      "pinyin": "biànchéng",
+      "arti": "berubah menjadi",
+      "contoh": {
+        "hanzi": "小树变成了大树。",
+        "pinyin": "Xiǎo shù biànchéng le dà shù.",
+        "arti": "Pohon kecil itu menjadi pohon besar."
+      },
+      "audio": "kata/53d8-6210"
+    },
+    {
+      "hanzi": "变化",
+      "pinyin": "biànhuà",
+      "arti": "perubahan",
+      "contoh": {
+        "hanzi": "这里的变化很大。",
+        "pinyin": "Zhèlǐ de biànhuà hěn dà.",
+        "arti": "Perubahan di sini besar."
+      },
+      "audio": "kata/53d8-5316"
+    },
+    {
+      "hanzi": "发生",
+      "pinyin": "fāshēng",
+      "arti": "terjadi",
+      "contoh": {
+        "hanzi": "发生了什么事？",
+        "pinyin": "Fāshēng le shénme shì?",
+        "arti": "Apa yang terjadi?"
+      },
+      "audio": "kata/53d1-751f"
+    },
+    {
+      "hanzi": "发现",
+      "pinyin": "fāxiàn",
+      "arti": "menemukan; menyadari",
+      "contoh": {
+        "hanzi": "我发现他不在家。",
+        "pinyin": "Wǒ fāxiàn tā bú zài jiā.",
+        "arti": "Saya baru sadar dia tidak di rumah."
+      },
+      "audio": "kata/53d1-73b0"
+    },
+    {
+      "hanzi": "发展",
+      "pinyin": "fāzhǎn",
+      "arti": "berkembang",
+      "contoh": {
+        "hanzi": "这个城市发展得很快。",
+        "pinyin": "Zhège chéngshì fāzhǎn de hěn kuài.",
+        "arti": "Kota ini berkembang cepat."
+      },
+      "audio": "kata/53d1-5c55"
+    },
+    {
+      "hanzi": "影响",
+      "pinyin": "yǐngxiǎng",
+      "arti": "memengaruhi; pengaruh",
+      "contoh": {
+        "hanzi": "别影响别人学习。",
+        "pinyin": "Bié yǐngxiǎng biérén xuéxí.",
+        "arti": "Jangan mengganggu orang lain belajar."
+      },
+      "audio": "kata/5f71-54cd"
+    },
+    {
+      "hanzi": "遇到",
+      "pinyin": "yùdào",
+      "arti": "menemui; menghadapi",
+      "contoh": {
+        "hanzi": "我遇到了一个问题。",
+        "pinyin": "Wǒ yùdào le yí gè wèntí.",
+        "arti": "Saya menghadapi sebuah masalah."
+      },
+      "audio": "kata/9047-5230"
+    },
+    {
+      "hanzi": "遇见",
+      "pinyin": "yùjiàn",
+      "arti": "bertemu tanpa sengaja",
+      "contoh": {
+        "hanzi": "我在路上遇见了老师。",
+        "pinyin": "Wǒ zài lùshang yùjiàn le lǎoshī.",
+        "arti": "Saya bertemu guru di jalan."
+      },
+      "audio": "kata/9047-89c1"
+    },
+    {
+      "hanzi": "得到",
+      "pinyin": "dédào",
+      "arti": "memperoleh",
+      "contoh": {
+        "hanzi": "他得到了一个好机会。",
+        "pinyin": "Tā dédào le yí gè hǎo jīhuì.",
+        "arti": "Dia memperoleh kesempatan bagus."
+      },
+      "audio": "kata/5f97-5230"
+    },
+    {
+      "hanzi": "受",
+      "pinyin": "shòu",
+      "arti": "terkena; menerima (perlakuan)",
+      "contoh": {
+        "hanzi": "这个节目很受欢迎。",
+        "pinyin": "Zhège jiémù hěn shòu huānyíng.",
+        "arti": "Acara ini sangat digemari."
+      },
+      "audio": "suku/shou4"
+    },
+    {
+      "hanzi": "受到",
+      "pinyin": "shòudào",
+      "arti": "mendapat (pengaruh, sambutan)",
+      "contoh": {
+        "hanzi": "他受到了大家的欢迎。",
+        "pinyin": "Tā shòudào le dàjiā de huānyíng.",
+        "arti": "Dia mendapat sambutan dari semua orang."
+      }
+    },
+    {
+      "hanzi": "机会",
+      "pinyin": "jīhuì",
+      "arti": "kesempatan",
+      "contoh": {
+        "hanzi": "这是一个好机会。",
+        "pinyin": "Zhè shì yí gè hǎo jīhuì.",
+        "arti": "Ini kesempatan yang bagus."
+      },
+      "audio": "kata/673a-4f1a"
+    },
+    {
+      "hanzi": "选",
+      "pinyin": "xuǎn",
+      "arti": "memilih (percakapan)",
+      "contoh": {
+        "hanzi": "你选哪个颜色？",
+        "pinyin": "Nǐ xuǎn nǎge yánsè?",
+        "arti": "Kamu pilih warna yang mana?"
+      },
+      "audio": "suku/xuan3"
+    },
+    {
+      "hanzi": "选择",
+      "pinyin": "xuǎnzé",
+      "arti": "pilihan; memilih",
+      "contoh": {
+        "hanzi": "这是我自己的选择。",
+        "pinyin": "Zhè shì wǒ zìjǐ de xuǎnzé.",
+        "arti": "Ini pilihan saya sendiri."
+      },
+      "audio": "kata/9009-62e9"
+    },
+    {
+      "hanzi": "坚持",
+      "pinyin": "jiānchí",
+      "arti": "bertahan; terus melakukan",
+      "contoh": {
+        "hanzi": "他坚持每天跑步。",
+        "pinyin": "Tā jiānchí měi tiān pǎobù.",
+        "arti": "Dia konsisten berlari setiap hari."
+      },
+      "audio": "kata/575a-6301"
+    },
+    {
+      "hanzi": "打算",
+      "pinyin": "dǎsuàn",
+      "arti": "berencana; rencana",
+      "contoh": {
+        "hanzi": "周末你打算做什么？",
+        "pinyin": "Zhōumò nǐ dǎsuàn zuò shénme?",
+        "arti": "Akhir pekan kamu berencana melakukan apa?"
+      },
+      "audio": "kata/6253-7b97"
+    },
+    {
+      "hanzi": "需要",
+      "pinyin": "xūyào",
+      "arti": "membutuhkan; perlu",
+      "contoh": {
+        "hanzi": "你需要帮忙吗？",
+        "pinyin": "Nǐ xūyào bāngmáng ma?",
+        "arti": "Kamu perlu bantuan?"
+      },
+      "audio": "kata/9700-8981"
+    },
+    {
+      "hanzi": "了解",
+      "pinyin": "liǎojiě",
+      "arti": "memahami; mengenal baik",
+      "contoh": {
+        "hanzi": "我很了解他。",
+        "pinyin": "Wǒ hěn liǎojiě tā.",
+        "arti": "Saya sangat mengenalnya."
+      },
+      "audio": "kata/4e86-89e3"
+    },
+    {
+      "hanzi": "记",
+      "pinyin": "jì",
+      "arti": "mencatat; mengingat",
+      "contoh": {
+        "hanzi": "我把号码记在本子上。",
+        "pinyin": "Wǒ bǎ hàomǎ jì zài běnzi shang.",
+        "arti": "Saya mencatat nomornya di buku."
+      },
+      "audio": "suku/ji4"
+    }
+  ]
+}

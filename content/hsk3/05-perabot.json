@@ -1,0 +1,271 @@
+{
+  "id": "perabot",
+  "judul": "Rumah dan perabot",
+  "ringkasan": "Alat rumah tangga, membersihkan, dan pindah rumah.",
+  "tataBahasa": [
+    {
+      "judul": "Memperlakukan benda dengan 把",
+      "pola": "pelaku + 把 + benda + kata kerja + hasil",
+      "isi": "把 (bǎ) memindahkan benda ke depan kata kerja untuk menekankan apa yang terjadi pada benda itu. Kata kerjanya tidak boleh berdiri sendiri, harus diikuti hasil, tempat, atau 了. Kata 不 dan 没 diletakkan sebelum 把.",
+      "contoh": [
+        {
+          "hanzi": "请把灯关上。",
+          "pinyin": "Qǐng bǎ dēng guān shàng.",
+          "arti": "Tolong matikan lampunya."
+        },
+        {
+          "hanzi": "我把牛奶放在冰箱里了。",
+          "pinyin": "Wǒ bǎ niúnǎi fàng zài bīngxiāng li le.",
+          "arti": "Saya sudah menaruh susunya di kulkas."
+        },
+        {
+          "hanzi": "他没把房间打扫干净。",
+          "pinyin": "Tā méi bǎ fángjiān dǎsǎo gānjìng.",
+          "arti": "Dia tidak membersihkan kamarnya sampai bersih."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "房子",
+      "pinyin": "fángzi",
+      "arti": "rumah",
+      "contoh": {
+        "hanzi": "他们买了一个新房子。",
+        "pinyin": "Tāmen mǎi le yí gè xīn fángzi.",
+        "arti": "Mereka membeli rumah baru."
+      },
+      "audio": "kata/623f-5b50"
+    },
+    {
+      "hanzi": "屋子",
+      "pinyin": "wūzi",
+      "arti": "ruangan; kamar",
+      "contoh": {
+        "hanzi": "屋子里没有人。",
+        "pinyin": "Wūzi li méiyǒu rén.",
+        "arti": "Di dalam ruangan tidak ada orang."
+      },
+      "audio": "kata/5c4b-5b50"
+    },
+    {
+      "hanzi": "室",
+      "pinyin": "shì",
+      "arti": "ruang",
+      "contoh": {
+        "hanzi": "会议室在五楼。",
+        "pinyin": "Huìyìshì zài wǔ lóu.",
+        "arti": "Ruang rapat ada di lantai lima."
+      },
+      "audio": "suku/shi4"
+    },
+    {
+      "hanzi": "灯",
+      "pinyin": "dēng",
+      "arti": "lampu",
+      "contoh": {
+        "hanzi": "别忘了关灯。",
+        "pinyin": "Bié wàng le guān dēng.",
+        "arti": "Jangan lupa mematikan lampu."
+      },
+      "audio": "suku/deng1"
+    },
+    {
+      "hanzi": "电",
+      "pinyin": "diàn",
+      "arti": "listrik",
+      "contoh": {
+        "hanzi": "我的手机没电了。",
+        "pinyin": "Wǒ de shǒujī méi diàn le.",
+        "arti": "Baterai ponsel saya habis."
+      },
+      "audio": "suku/dian4"
+    },
+    {
+      "hanzi": "空调",
+      "pinyin": "kōngtiáo",
+      "arti": "pendingin ruangan; AC",
+      "contoh": {
+        "hanzi": "太热了，开空调吧。",
+        "pinyin": "Tài rè le, kāi kōngtiáo ba.",
+        "arti": "Panas sekali, nyalakan AC-nya."
+      },
+      "audio": "kata/7a7a-8c03"
+    },
+    {
+      "hanzi": "冰箱",
+      "pinyin": "bīngxiāng",
+      "arti": "kulkas",
+      "contoh": {
+        "hanzi": "牛奶在冰箱里。",
+        "pinyin": "Niúnǎi zài bīngxiāng li.",
+        "arti": "Susunya ada di dalam kulkas."
+      }
+    },
+    {
+      "hanzi": "洗衣机",
+      "pinyin": "xǐyījī",
+      "arti": "mesin cuci",
+      "contoh": {
+        "hanzi": "洗衣机坏了。",
+        "pinyin": "Xǐyījī huài le.",
+        "arti": "Mesin cucinya rusak."
+      },
+      "audio": "kata/6d17-8863-673a"
+    },
+    {
+      "hanzi": "沙发",
+      "pinyin": "shāfā",
+      "arti": "sofa",
+      "contoh": {
+        "hanzi": "爸爸坐在沙发上看报纸。",
+        "pinyin": "Bàba zuò zài shāfā shang kàn bàozhǐ.",
+        "arti": "Ayah duduk di sofa membaca koran."
+      },
+      "audio": "kata/6c99-53d1"
+    },
+    {
+      "hanzi": "箱子",
+      "pinyin": "xiāngzi",
+      "arti": "kotak; koper",
+      "contoh": {
+        "hanzi": "这个箱子太大了。",
+        "pinyin": "Zhège xiāngzi tài dà le.",
+        "arti": "Koper ini terlalu besar."
+      },
+      "audio": "kata/7bb1-5b50"
+    },
+    {
+      "hanzi": "盘子",
+      "pinyin": "pánzi",
+      "arti": "piring",
+      "contoh": {
+        "hanzi": "请把盘子洗干净。",
+        "pinyin": "Qǐng bǎ pánzi xǐ gānjìng.",
+        "arti": "Tolong cuci piringnya sampai bersih."
+      },
+      "audio": "kata/76d8-5b50"
+    },
+    {
+      "hanzi": "碗",
+      "pinyin": "wǎn",
+      "arti": "mangkuk",
+      "contoh": {
+        "hanzi": "我吃了两碗米饭。",
+        "pinyin": "Wǒ chī le liǎng wǎn mǐfàn.",
+        "arti": "Saya makan dua mangkuk nasi."
+      },
+      "audio": "suku/wan3"
+    },
+    {
+      "hanzi": "筷子",
+      "pinyin": "kuàizi",
+      "arti": "sumpit",
+      "contoh": {
+        "hanzi": "你会用筷子吗？",
+        "pinyin": "Nǐ huì yòng kuàizi ma?",
+        "arti": "Kamu bisa memakai sumpit?"
+      },
+      "audio": "kata/7b77-5b50"
+    },
+    {
+      "hanzi": "勺子",
+      "pinyin": "sháozi",
+      "arti": "sendok",
+      "contoh": {
+        "hanzi": "请给我一个勺子。",
+        "pinyin": "Qǐng gěi wǒ yí gè sháozi.",
+        "arti": "Tolong beri saya sebuah sendok."
+      },
+      "audio": "kata/52fa-5b50"
+    },
+    {
+      "hanzi": "瓶子",
+      "pinyin": "píngzi",
+      "arti": "botol",
+      "contoh": {
+        "hanzi": "瓶子里还有水吗？",
+        "pinyin": "Píngzi li hái yǒu shuǐ ma?",
+        "arti": "Apakah masih ada air di dalam botol?"
+      },
+      "audio": "kata/74f6-5b50"
+    },
+    {
+      "hanzi": "搬",
+      "pinyin": "bān",
+      "arti": "memindahkan; mengangkat",
+      "contoh": {
+        "hanzi": "请帮我搬一下桌子。",
+        "pinyin": "Qǐng bāng wǒ bān yíxià zhuōzi.",
+        "arti": "Tolong bantu saya memindahkan meja."
+      },
+      "audio": "suku/ban1"
+    },
+    {
+      "hanzi": "搬家",
+      "pinyin": "bānjiā",
+      "arti": "pindah rumah",
+      "contoh": {
+        "hanzi": "我们下个月搬家。",
+        "pinyin": "Wǒmen xià gè yuè bānjiā.",
+        "arti": "Kami pindah rumah bulan depan."
+      }
+    },
+    {
+      "hanzi": "放",
+      "pinyin": "fàng",
+      "arti": "meletakkan",
+      "contoh": {
+        "hanzi": "书放在桌子上吧。",
+        "pinyin": "Shū fàng zài zhuōzi shang ba.",
+        "arti": "Letakkan saja bukunya di atas meja."
+      },
+      "audio": "suku/fang4"
+    },
+    {
+      "hanzi": "打扫",
+      "pinyin": "dǎsǎo",
+      "arti": "membersihkan",
+      "contoh": {
+        "hanzi": "周末我打扫房间。",
+        "pinyin": "Zhōumò wǒ dǎsǎo fángjiān.",
+        "arti": "Akhir pekan saya membersihkan kamar."
+      },
+      "audio": "kata/6253-626b"
+    },
+    {
+      "hanzi": "扫",
+      "pinyin": "sǎo",
+      "arti": "menyapu",
+      "contoh": {
+        "hanzi": "他在扫地。",
+        "pinyin": "Tā zài sǎo dì.",
+        "arti": "Dia sedang menyapu lantai."
+      },
+      "audio": "suku/sao3"
+    },
+    {
+      "hanzi": "干净",
+      "pinyin": "gānjìng",
+      "arti": "bersih",
+      "contoh": {
+        "hanzi": "这家宾馆很干净。",
+        "pinyin": "Zhè jiā bīnguǎn hěn gānjìng.",
+        "arti": "Hotel ini bersih."
+      },
+      "audio": "kata/5e72-51c0"
+    },
+    {
+      "hanzi": "脏",
+      "pinyin": "zāng",
+      "arti": "kotor",
+      "contoh": {
+        "hanzi": "你的手太脏了。",
+        "pinyin": "Nǐ de shǒu tài zāng le.",
+        "arti": "Tanganmu kotor sekali."
+      },
+      "audio": "suku/zang1"
+    }
+  ]
+}

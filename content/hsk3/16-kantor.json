@@ -1,0 +1,256 @@
+{
+  "id": "kantor",
+  "judul": "Kantor dan rapat",
+  "ringkasan": "Manajer, rapat, cara, dan keputusan.",
+  "tataBahasa": [
+    {
+      "judul": "Harus dengan 得 (děi)",
+      "pola": "得 děi + kata kerja",
+      "isi": "得 punya tiga bunyi. Dibaca de, ia menghubungkan kata kerja dengan penilaiannya. Dibaca děi, artinya harus dan dipakai dalam percakapan. Dibaca dé, artinya memperoleh. Bentuk ingkar dari děi adalah 不用, bukan 不得.",
+      "contoh": [
+        {
+          "hanzi": "我得走了。",
+          "pinyin": "Wǒ děi zǒu le.",
+          "arti": "Saya harus pergi."
+        },
+        {
+          "hanzi": "他得了第一名。",
+          "pinyin": "Tā dé le dì yī míng.",
+          "arti": "Dia mendapat peringkat pertama."
+        }
+      ]
+    },
+    {
+      "judul": "Akhiran untuk orang: 员 dan 家",
+      "pola": "kata + 员 / 家",
+      "isi": "员 dipakai untuk petugas atau anggota, 家 untuk ahli di suatu bidang.",
+      "contoh": [
+        {
+          "hanzi": "服务员",
+          "pinyin": "fúwùyuán",
+          "arti": "pelayan"
+        },
+        {
+          "hanzi": "运动员",
+          "pinyin": "yùndòngyuán",
+          "arti": "atlet"
+        },
+        {
+          "hanzi": "画家",
+          "pinyin": "huàjiā",
+          "arti": "pelukis"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "办公室",
+      "pinyin": "bàngōngshì",
+      "arti": "kantor; ruang kerja",
+      "contoh": {
+        "hanzi": "经理不在办公室。",
+        "pinyin": "Jīnglǐ bú zài bàngōngshì.",
+        "arti": "Manajer tidak ada di kantornya."
+      },
+      "audio": "kata/529e-516c-5ba4"
+    },
+    {
+      "hanzi": "经理",
+      "pinyin": "jīnglǐ",
+      "arti": "manajer",
+      "contoh": {
+        "hanzi": "他是我们公司的经理。",
+        "pinyin": "Tā shì wǒmen gōngsī de jīnglǐ.",
+        "arti": "Dia manajer perusahaan kami."
+      },
+      "audio": "kata/7ecf-7406"
+    },
+    {
+      "hanzi": "会议",
+      "pinyin": "huìyì",
+      "arti": "rapat; konferensi",
+      "contoh": {
+        "hanzi": "会议九点开始。",
+        "pinyin": "Huìyì jiǔ diǎn kāishǐ.",
+        "arti": "Rapat dimulai pukul sembilan."
+      },
+      "audio": "kata/4f1a-8bae"
+    },
+    {
+      "hanzi": "开会",
+      "pinyin": "kāihuì",
+      "arti": "mengadakan rapat",
+      "contoh": {
+        "hanzi": "他们正在开会。",
+        "pinyin": "Tāmen zhèngzài kāihuì.",
+        "arti": "Mereka sedang rapat."
+      },
+      "audio": "kata/5f00-4f1a"
+    },
+    {
+      "hanzi": "工作日",
+      "pinyin": "gōngzuòrì",
+      "arti": "hari kerja",
+      "contoh": {
+        "hanzi": "工作日我很忙。",
+        "pinyin": "Gōngzuòrì wǒ hěn máng.",
+        "arti": "Pada hari kerja saya sibuk."
+      }
+    },
+    {
+      "hanzi": "办",
+      "pinyin": "bàn",
+      "arti": "mengurus",
+      "contoh": {
+        "hanzi": "我去银行办卡。",
+        "pinyin": "Wǒ qù yínháng bàn kǎ.",
+        "arti": "Saya ke bank mengurus kartu."
+      },
+      "audio": "suku/ban4"
+    },
+    {
+      "hanzi": "办法",
+      "pinyin": "bànfǎ",
+      "arti": "jalan keluar; cara mengatasi",
+      "contoh": {
+        "hanzi": "我有一个好办法。",
+        "pinyin": "Wǒ yǒu yí gè hǎo bànfǎ.",
+        "arti": "Saya punya cara yang bagus."
+      },
+      "audio": "kata/529e-6cd5"
+    },
+    {
+      "hanzi": "方法",
+      "pinyin": "fāngfǎ",
+      "arti": "metode",
+      "contoh": {
+        "hanzi": "这个学习方法很好。",
+        "pinyin": "Zhège xuéxí fāngfǎ hěn hǎo.",
+        "arti": "Metode belajar ini bagus."
+      },
+      "audio": "kata/65b9-6cd5"
+    },
+    {
+      "hanzi": "解决",
+      "pinyin": "jiějué",
+      "arti": "menyelesaikan (masalah)",
+      "contoh": {
+        "hanzi": "问题已经解决了。",
+        "pinyin": "Wèntí yǐjīng jiějué le.",
+        "arti": "Masalahnya sudah teratasi."
+      },
+      "audio": "kata/89e3-51b3"
+    },
+    {
+      "hanzi": "决定",
+      "pinyin": "juédìng",
+      "arti": "memutuskan; keputusan",
+      "contoh": {
+        "hanzi": "我决定去中国留学。",
+        "pinyin": "Wǒ juédìng qù Zhōngguó liúxué.",
+        "arti": "Saya memutuskan untuk kuliah di Tiongkok."
+      },
+      "audio": "kata/51b3-5b9a"
+    },
+    {
+      "hanzi": "完成",
+      "pinyin": "wánchéng",
+      "arti": "menuntaskan",
+      "contoh": {
+        "hanzi": "我们完成了工作。",
+        "pinyin": "Wǒmen wánchéng le gōngzuò.",
+        "arti": "Kami sudah menuntaskan pekerjaan."
+      },
+      "audio": "kata/5b8c-6210"
+    },
+    {
+      "hanzi": "服务",
+      "pinyin": "fúwù",
+      "arti": "melayani; pelayanan",
+      "contoh": {
+        "hanzi": "这家酒店的服务很好。",
+        "pinyin": "Zhè jiā jiǔdiàn de fúwù hěn hǎo.",
+        "arti": "Pelayanan hotel ini bagus."
+      },
+      "audio": "kata/670d-52a1"
+    },
+    {
+      "hanzi": "名单",
+      "pinyin": "míngdān",
+      "arti": "daftar nama",
+      "contoh": {
+        "hanzi": "名单上没有我的名字。",
+        "pinyin": "Míngdān shang méiyǒu wǒ de míngzi.",
+        "arti": "Nama saya tidak ada di daftar."
+      },
+      "audio": "kata/540d-5355"
+    },
+    {
+      "hanzi": "参加",
+      "pinyin": "cānjiā",
+      "arti": "ikut serta; menghadiri",
+      "contoh": {
+        "hanzi": "你参加晚会吗？",
+        "pinyin": "Nǐ cānjiā wǎnhuì ma?",
+        "arti": "Kamu ikut acara malam itu?"
+      },
+      "audio": "kata/53c2-52a0"
+    },
+    {
+      "hanzi": "要求",
+      "pinyin": "yāoqiú",
+      "arti": "meminta; persyaratan",
+      "contoh": {
+        "hanzi": "老师要求我们每天复习。",
+        "pinyin": "Lǎoshī yāoqiú wǒmen měi tiān fùxí.",
+        "arti": "Guru meminta kami mengulang pelajaran setiap hari."
+      },
+      "audio": "kata/8981-6c42"
+    },
+    {
+      "hanzi": "同意",
+      "pinyin": "tóngyì",
+      "arti": "setuju",
+      "contoh": {
+        "hanzi": "妈妈同意我去旅游。",
+        "pinyin": "Māma tóngyì wǒ qù lǚyóu.",
+        "arti": "Ibu setuju saya pergi berwisata."
+      },
+      "audio": "kata/540c-610f"
+    },
+    {
+      "hanzi": "员",
+      "pinyin": "yuán",
+      "arti": "akhiran untuk anggota atau petugas",
+      "contoh": {
+        "hanzi": "她是饭馆的服务员。",
+        "pinyin": "Tā shì fànguǎn de fúwùyuán.",
+        "arti": "Dia pelayan rumah makan."
+      },
+      "audio": "suku/yuan2"
+    },
+    {
+      "hanzi": "重要",
+      "pinyin": "zhòngyào",
+      "arti": "penting",
+      "contoh": {
+        "hanzi": "这个会议很重要。",
+        "pinyin": "Zhège huìyì hěn zhòngyào.",
+        "arti": "Rapat ini penting."
+      },
+      "audio": "kata/91cd-8981"
+    },
+    {
+      "hanzi": "主要",
+      "pinyin": "zhǔyào",
+      "arti": "utama",
+      "contoh": {
+        "hanzi": "这是主要的问题。",
+        "pinyin": "Zhè shì zhǔyào de wèntí.",
+        "arti": "Ini masalah utamanya."
+      },
+      "audio": "kata/4e3b-8981"
+    }
+  ]
+}

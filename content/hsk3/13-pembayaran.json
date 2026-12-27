@@ -1,0 +1,250 @@
+{
+  "id": "pembayaran",
+  "judul": "Uang, ukuran, dan pembayaran",
+  "ringkasan": "Membayar dengan kartu, meminjam, dan menimbang.",
+  "tataBahasa": [
+    {
+      "judul": "Mengembalikan: 还 dibaca huán",
+      "pola": "还 + benda + 给 + orang",
+      "isi": "Dibaca hái, 还 berarti masih atau juga. Dibaca huán, artinya mengembalikan. 借 (meminjam) dan 还 (mengembalikan) adalah pasangan.",
+      "contoh": [
+        {
+          "hanzi": "我还给他钱。",
+          "pinyin": "Wǒ huán gěi tā qián.",
+          "arti": "Saya mengembalikan uang kepadanya."
+        },
+        {
+          "hanzi": "他还没还书。",
+          "pinyin": "Tā hái méi huán shū.",
+          "arti": "Dia belum mengembalikan bukunya."
+        }
+      ]
+    },
+    {
+      "judul": "Menyebut kurang sekian menit dengan 差",
+      "pola": "差 + menit + jam",
+      "isi": "Untuk menyebut jam sebelum bulat, 差 (chà) dan jumlah menitnya diletakkan sebelum jam. Seperempat jam disebut 一刻.",
+      "contoh": [
+        {
+          "hanzi": "差五分九点",
+          "pinyin": "chà wǔ fēn jiǔ diǎn",
+          "arti": "pukul sembilan kurang lima menit"
+        },
+        {
+          "hanzi": "差一刻七点",
+          "pinyin": "chà yí kè qī diǎn",
+          "arti": "pukul tujuh kurang seperempat"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "角",
+      "pinyin": "jiǎo",
+      "arti": "jiao (sepersepuluh yuan); sudut",
+      "contoh": {
+        "hanzi": "一元是十角。",
+        "pinyin": "Yì yuán shì shí jiǎo.",
+        "arti": "Satu yuan sama dengan sepuluh jiao."
+      },
+      "audio": "suku/jiao3"
+    },
+    {
+      "hanzi": "毛",
+      "pinyin": "máo",
+      "arti": "mao, sebutan percakapan untuk jiao; bulu",
+      "contoh": {
+        "hanzi": "这个三块五毛。",
+        "pinyin": "Zhège sān kuài wǔ máo.",
+        "arti": "Ini tiga yuan lima mao."
+      },
+      "audio": "suku/mao2"
+    },
+    {
+      "hanzi": "斤",
+      "pinyin": "jīn",
+      "arti": "jin (setengah kilogram)",
+      "contoh": {
+        "hanzi": "我买两斤苹果。",
+        "pinyin": "Wǒ mǎi liǎng jīn píngguǒ.",
+        "arti": "Saya membeli dua jin apel."
+      },
+      "audio": "suku/jin1"
+    },
+    {
+      "hanzi": "公斤",
+      "pinyin": "gōngjīn",
+      "arti": "kilogram",
+      "contoh": {
+        "hanzi": "这个箱子有二十公斤。",
+        "pinyin": "Zhège xiāngzi yǒu èrshí gōngjīn.",
+        "arti": "Koper ini beratnya dua puluh kilogram."
+      },
+      "audio": "kata/516c-65a4"
+    },
+    {
+      "hanzi": "米",
+      "pinyin": "mǐ",
+      "arti": "meter; beras",
+      "contoh": {
+        "hanzi": "他身高一米八。",
+        "pinyin": "Tā shēngāo yì mǐ bā.",
+        "arti": "Tinggi badannya satu meter delapan puluh."
+      },
+      "audio": "suku/mi3"
+    },
+    {
+      "hanzi": "一共",
+      "pinyin": "yígòng",
+      "arti": "semuanya; total",
+      "contoh": {
+        "hanzi": "一共多少钱？",
+        "pinyin": "Yígòng duōshao qián?",
+        "arti": "Semuanya berapa?"
+      },
+      "audio": "kata/4e00-5171"
+    },
+    {
+      "hanzi": "刷",
+      "pinyin": "shuā",
+      "arti": "menggesek (kartu); menyikat",
+      "contoh": {
+        "hanzi": "可以刷卡吗？",
+        "pinyin": "Kěyǐ shuā kǎ ma?",
+        "arti": "Bisa bayar dengan kartu?"
+      },
+      "audio": "suku/shua1"
+    },
+    {
+      "hanzi": "卡",
+      "pinyin": "kǎ",
+      "arti": "kartu",
+      "contoh": {
+        "hanzi": "我的卡不见了。",
+        "pinyin": "Wǒ de kǎ bújiàn le.",
+        "arti": "Kartu saya hilang."
+      },
+      "audio": "suku/ka3"
+    },
+    {
+      "hanzi": "银行卡",
+      "pinyin": "yínhángkǎ",
+      "arti": "kartu bank",
+      "contoh": {
+        "hanzi": "我忘了带银行卡。",
+        "pinyin": "Wǒ wàng le dài yínhángkǎ.",
+        "arti": "Saya lupa membawa kartu bank."
+      }
+    },
+    {
+      "hanzi": "信用卡",
+      "pinyin": "xìnyòngkǎ",
+      "arti": "kartu kredit",
+      "contoh": {
+        "hanzi": "这里能用信用卡吗？",
+        "pinyin": "Zhèlǐ néng yòng xìnyòngkǎ ma?",
+        "arti": "Apakah di sini bisa memakai kartu kredit?"
+      }
+    },
+    {
+      "hanzi": "借",
+      "pinyin": "jiè",
+      "arti": "meminjam; meminjamkan",
+      "contoh": {
+        "hanzi": "我可以借你的笔吗？",
+        "pinyin": "Wǒ kěyǐ jiè nǐ de bǐ ma?",
+        "arti": "Boleh saya pinjam penamu?"
+      },
+      "audio": "suku/jie4"
+    },
+    {
+      "hanzi": "加",
+      "pinyin": "jiā",
+      "arti": "menambah",
+      "contoh": {
+        "hanzi": "三加五是八。",
+        "pinyin": "Sān jiā wǔ shì bā.",
+        "arti": "Tiga ditambah lima sama dengan delapan."
+      },
+      "audio": "suku/jia1"
+    },
+    {
+      "hanzi": "差",
+      "pinyin": "chà",
+      "arti": "kurang; buruk",
+      "contoh": {
+        "hanzi": "现在差五分八点。",
+        "pinyin": "Xiànzài chà wǔ fēn bā diǎn.",
+        "arti": "Sekarang pukul delapan kurang lima menit."
+      },
+      "audio": "suku/cha4"
+    },
+    {
+      "hanzi": "用",
+      "pinyin": "yòng",
+      "arti": "memakai",
+      "contoh": {
+        "hanzi": "我用手机上网。",
+        "pinyin": "Wǒ yòng shǒujī shàngwǎng.",
+        "arti": "Saya berinternet dengan ponsel."
+      },
+      "audio": "suku/yong4"
+    },
+    {
+      "hanzi": "有用",
+      "pinyin": "yǒuyòng",
+      "arti": "berguna",
+      "contoh": {
+        "hanzi": "这本词典很有用。",
+        "pinyin": "Zhè běn cídiǎn hěn yǒuyòng.",
+        "arti": "Kamus ini berguna."
+      },
+      "audio": "kata/6709-7528"
+    },
+    {
+      "hanzi": "常用",
+      "pinyin": "cháng yòng",
+      "arti": "sering dipakai",
+      "contoh": {
+        "hanzi": "这些都是常用的词。",
+        "pinyin": "Zhèxiē dōu shì chángyòng de cí.",
+        "arti": "Ini semua kata yang sering dipakai."
+      },
+      "audio": "kata/5e38-7528"
+    },
+    {
+      "hanzi": "常见",
+      "pinyin": "cháng jiàn",
+      "arti": "sering dijumpai",
+      "contoh": {
+        "hanzi": "这种花很常见。",
+        "pinyin": "Zhè zhǒng huā hěn chángjiàn.",
+        "arti": "Bunga jenis ini sering dijumpai."
+      },
+      "audio": "kata/5e38-89c1"
+    },
+    {
+      "hanzi": "极",
+      "pinyin": "jí",
+      "arti": "teramat; sangat",
+      "contoh": {
+        "hanzi": "今天的天气好极了！",
+        "pinyin": "Jīntiān de tiānqì hǎo jí le!",
+        "arti": "Cuaca hari ini bagus sekali!"
+      },
+      "audio": "suku/ji2"
+    },
+    {
+      "hanzi": "更",
+      "pinyin": "gèng",
+      "arti": "lebih (lagi)",
+      "contoh": {
+        "hanzi": "今天比昨天更热。",
+        "pinyin": "Jīntiān bǐ zuótiān gèng rè.",
+        "arti": "Hari ini lebih panas lagi daripada kemarin."
+      },
+      "audio": "suku/geng4"
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "id": "pendapat",
+  "judul": "Pendapat dan keharusan",
+  "ringkasan": "Menurut saya, seharusnya, pasti, dan kira-kira.",
+  "tataBahasa": [
+    {
+      "judul": "Menurut saya: 认为, 觉得, dan 以为",
+      "pola": "orang + 认为 / 觉得 / 以为 + pendapat",
+      "isi": "觉得 santai, 认为 lebih resmi. 以为 dipakai untuk dugaan yang ternyata keliru.",
+      "contoh": [
+        {
+          "hanzi": "我觉得很好。",
+          "pinyin": "Wǒ juéde hěn hǎo.",
+          "arti": "Menurut saya bagus."
+        },
+        {
+          "hanzi": "我以为今天是星期天。",
+          "pinyin": "Wǒ yǐwéi jīntiān shì xīngqītiān.",
+          "arti": "Saya kira hari ini hari Minggu."
+        }
+      ]
+    },
+    {
+      "judul": "Makin lama makin",
+      "pola": "越 A 越 B, 越来越 + sifat",
+      "isi": "越…越… menghubungkan dua hal yang berubah bersama. 越来越 berarti makin lama makin.",
+      "contoh": [
+        {
+          "hanzi": "越多越好。",
+          "pinyin": "Yuè duō yuè hǎo.",
+          "arti": "Makin banyak makin baik."
+        },
+        {
+          "hanzi": "天气越来越热。",
+          "pinyin": "Tiānqì yuè lái yuè rè.",
+          "arti": "Cuaca makin lama makin panas."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "认为",
+      "pinyin": "rènwéi",
+      "arti": "berpendapat",
+      "contoh": {
+        "hanzi": "我认为他是对的。",
+        "pinyin": "Wǒ rènwéi tā shì duì de.",
+        "arti": "Saya berpendapat dia benar."
+      },
+      "audio": "kata/8ba4-4e3a"
+    },
+    {
+      "hanzi": "以为",
+      "pinyin": "yǐwéi",
+      "arti": "mengira (ternyata salah)",
+      "contoh": {
+        "hanzi": "我以为你是中国人。",
+        "pinyin": "Wǒ yǐwéi nǐ shì Zhōngguórén.",
+        "arti": "Saya kira kamu orang Tiongkok."
+      },
+      "audio": "kata/4ee5-4e3a"
+    },
+    {
+      "hanzi": "看来",
+      "pinyin": "kànlái",
+      "arti": "kelihatannya",
+      "contoh": {
+        "hanzi": "看来今天不会下雨了。",
+        "pinyin": "Kànlái jīntiān bú huì xià yǔ le.",
+        "arti": "Kelihatannya hari ini tidak akan hujan."
+      },
+      "audio": "kata/770b-6765"
+    },
+    {
+      "hanzi": "当然",
+      "pinyin": "dāngrán",
+      "arti": "tentu saja",
+      "contoh": {
+        "hanzi": "当然可以！",
+        "pinyin": "Dāngrán kěyǐ!",
+        "arti": "Tentu saja boleh!"
+      },
+      "audio": "kata/5f53-7136"
+    },
+    {
+      "hanzi": "一定",
+      "pinyin": "yídìng",
+      "arti": "pasti; harus",
+      "contoh": {
+        "hanzi": "我一定来。",
+        "pinyin": "Wǒ yídìng lái.",
+        "arti": "Saya pasti datang."
+      },
+      "audio": "kata/4e00-5b9a"
+    },
+    {
+      "hanzi": "应该",
+      "pinyin": "yīnggāi",
+      "arti": "seharusnya",
+      "contoh": {
+        "hanzi": "你应该多休息。",
+        "pinyin": "Nǐ yīnggāi duō xiūxi.",
+        "arti": "Kamu seharusnya lebih banyak beristirahat."
+      },
+      "audio": "kata/5e94-8be5"
+    },
+    {
+      "hanzi": "该",
+      "pinyin": "gāi",
+      "arti": "sudah waktunya; mesti",
+      "contoh": {
+        "hanzi": "我该走了。",
+        "pinyin": "Wǒ gāi zǒu le.",
+        "arti": "Saya sudah harus pergi."
+      },
+      "audio": "suku/gai1"
+    },
+    {
+      "hanzi": "必须",
+      "pinyin": "bìxū",
+      "arti": "wajib",
+      "contoh": {
+        "hanzi": "你必须参加考试。",
+        "pinyin": "Nǐ bìxū cānjiā kǎoshì.",
+        "arti": "Kamu wajib mengikuti ujian."
+      },
+      "audio": "kata/5fc5-987b"
+    },
+    {
+      "hanzi": "不用",
+      "pinyin": "búyòng",
+      "arti": "tidak usah",
+      "contoh": {
+        "hanzi": "不用担心。",
+        "pinyin": "Búyòng dānxīn.",
+        "arti": "Tidak usah khawatir."
+      },
+      "audio": "kata/4e0d-7528"
+    },
+    {
+      "hanzi": "行",
+      "pinyin": "xíng",
+      "arti": "oke; bisa",
+      "contoh": {
+        "hanzi": "行，没问题。",
+        "pinyin": "Xíng, méi wèntí.",
+        "arti": "Oke, tidak masalah."
+      },
+      "audio": "suku/xing2"
+    },
+    {
+      "hanzi": "不行",
+      "pinyin": "bùxíng",
+      "arti": "tidak boleh; tidak bisa",
+      "contoh": {
+        "hanzi": "今天不行，明天吧。",
+        "pinyin": "Jīntiān bùxíng, míngtiān ba.",
+        "arti": "Hari ini tidak bisa, besok saja."
+      },
+      "audio": "kata/4e0d-884c"
+    },
+    {
+      "hanzi": "最好",
+      "pinyin": "zuìhǎo",
+      "arti": "sebaiknya",
+      "contoh": {
+        "hanzi": "你最好早点儿睡。",
+        "pinyin": "Nǐ zuìhǎo zǎo diǎnr shuì.",
+        "arti": "Kamu sebaiknya tidur lebih awal."
+      },
+      "audio": "kata/6700-597d"
+    },
+    {
+      "hanzi": "大概",
+      "pinyin": "dàgài",
+      "arti": "kira-kira",
+      "contoh": {
+        "hanzi": "大概要半个小时。",
+        "pinyin": "Dàgài yào bàn gè xiǎoshí.",
+        "arti": "Kira-kira perlu setengah jam."
+      },
+      "audio": "kata/5927-6982"
+    },
+    {
+      "hanzi": "差不多",
+      "pinyin": "chàbuduō",
+      "arti": "hampir sama; lebih kurang",
+      "contoh": {
+        "hanzi": "他们差不多高。",
+        "pinyin": "Tāmen chàbuduō gāo.",
+        "arti": "Tinggi mereka hampir sama."
+      },
+      "audio": "kata/5dee-4e0d-591a"
+    },
+    {
+      "hanzi": "几乎",
+      "pinyin": "jīhū",
+      "arti": "nyaris; hampir",
+      "contoh": {
+        "hanzi": "我几乎每天都喝咖啡。",
+        "pinyin": "Wǒ jīhū měi tiān dōu hē kāfēi.",
+        "arti": "Saya hampir setiap hari minum kopi."
+      },
+      "audio": "kata/51e0-4e4e"
+    },
+    {
+      "hanzi": "特别",
+      "pinyin": "tèbié",
+      "arti": "sangat; istimewa",
+      "contoh": {
+        "hanzi": "这个地方特别漂亮。",
+        "pinyin": "Zhège dìfang tèbié piàoliang.",
+        "arti": "Tempat ini sangat indah."
+      },
+      "audio": "kata/7279-522b"
+    },
+    {
+      "hanzi": "挺",
+      "pinyin": "tǐng",
+      "arti": "cukup; lumayan",
+      "contoh": {
+        "hanzi": "这个电影挺好看的。",
+        "pinyin": "Zhège diànyǐng tǐng hǎokàn de.",
+        "arti": "Film ini lumayan bagus."
+      },
+      "audio": "suku/ting3"
+    },
+    {
+      "hanzi": "其实",
+      "pinyin": "qíshí",
+      "arti": "sebenarnya",
+      "contoh": {
+        "hanzi": "其实我不太喜欢他。",
+        "pinyin": "Qíshí wǒ bú tài xǐhuan tā.",
+        "arti": "Sebenarnya saya tidak terlalu menyukainya."
+      },
+      "audio": "kata/5176-5b9e"
+    },
+    {
+      "hanzi": "比较",
+      "pinyin": "bǐjiào",
+      "arti": "agak; relatif; membandingkan",
+      "contoh": {
+        "hanzi": "这个比较便宜。",
+        "pinyin": "Zhège bǐjiào piányi.",
+        "arti": "Yang ini lebih murah."
+      },
+      "audio": "kata/6bd4-8f83"
+    },
+    {
+      "hanzi": "越",
+      "pinyin": "yuè",
+      "arti": "makin",
+      "contoh": {
+        "hanzi": "雨越下越大。",
+        "pinyin": "Yǔ yuè xià yuè dà.",
+        "arti": "Hujan makin lama makin deras."
+      },
+      "audio": "suku/yue4"
+    }
+  ]
+}
