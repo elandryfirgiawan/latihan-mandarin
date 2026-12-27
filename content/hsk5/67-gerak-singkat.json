@@ -1,0 +1,212 @@
+{
+  "id": "gerak-singkat",
+  "judul": "Kata kerja pendek",
+  "ringkasan": "Melempar, menerjang, membalik, dan menyiram.",
+  "tataBahasa": [
+    {
+      "judul": "Sampai ke hasil dengan …住",
+      "pola": "kata kerja + 住",
+      "isi": "住 setelah kata kerja berarti hasilnya “tertahan” atau “melekat”: berhenti, terpegang, teringat.",
+      "contoh": [
+        {
+          "hanzi": "请记住这句话。",
+          "pinyin": "Qǐng jì zhù zhè jù huà.",
+          "arti": "Ingat baik-baik kalimat ini."
+        },
+        {
+          "hanzi": "车突然停住了。",
+          "pinyin": "Chē tūrán tíng zhù le.",
+          "arti": "Mobilnya tiba-tiba berhenti."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "投",
+      "pinyin": "tóu",
+      "arti": "melempar; menanamkan",
+      "contoh": {
+        "hanzi": "他投进了一个球。",
+        "pinyin": "Tā tóu jìn le yí gè qiú.",
+        "arti": "Dia memasukkan satu bola."
+      },
+      "audio": "suku/tou2"
+    },
+    {
+      "hanzi": "投入",
+      "pinyin": "tóurù",
+      "arti": "mencurahkan; menanamkan (modal)",
+      "contoh": {
+        "hanzi": "他全身心投入工作。",
+        "pinyin": "Tā quán shēnxīn tóurù gōngzuò.",
+        "arti": "Dia mencurahkan seluruh diri pada pekerjaan."
+      },
+      "audio": "kata/6295-5165"
+    },
+    {
+      "hanzi": "冲",
+      "pinyin": "chōng",
+      "arti": "menerjang; membilas",
+      "contoh": {
+        "hanzi": "他第一个冲了出去。",
+        "pinyin": "Tā dì yī gè chōng le chūqù.",
+        "arti": "Dia yang pertama menerjang keluar."
+      },
+      "audio": "suku/chong1"
+    },
+    {
+      "hanzi": "翻",
+      "pinyin": "fān",
+      "arti": "membalik; membuka-buka",
+      "contoh": {
+        "hanzi": "请翻到第二十页。",
+        "pinyin": "Qǐng fān dào dì èrshí yè.",
+        "arti": "Bukalah halaman dua puluh."
+      },
+      "audio": "suku/fan1"
+    },
+    {
+      "hanzi": "划",
+      "pinyin": "huá",
+      "arti": "mendayung; menggores",
+      "contoh": {
+        "hanzi": "我们在湖上划船。",
+        "pinyin": "Wǒmen zài hú shang huá chuán.",
+        "arti": "Kami mendayung perahu di danau."
+      },
+      "audio": "suku/hua2"
+    },
+    {
+      "hanzi": "洒",
+      "pinyin": "sǎ",
+      "arti": "menumpahkan; memercikkan",
+      "contoh": {
+        "hanzi": "水洒了一地。",
+        "pinyin": "Shuǐ sǎ le yí dì.",
+        "arti": "Airnya tumpah ke lantai."
+      },
+      "audio": "suku/sa3"
+    },
+    {
+      "hanzi": "断",
+      "pinyin": "duàn",
+      "arti": "putus; patah",
+      "contoh": {
+        "hanzi": "电话突然断了。",
+        "pinyin": "Diànhuà tūrán duàn le.",
+        "arti": "Teleponnya tiba-tiba terputus."
+      },
+      "audio": "suku/duan4"
+    },
+    {
+      "hanzi": "结",
+      "pinyin": "jié",
+      "arti": "mengikat; membentuk",
+      "contoh": {
+        "hanzi": "湖上结冰了。",
+        "pinyin": "Hú shang jié bīng le.",
+        "arti": "Danaunya membeku."
+      },
+      "audio": "suku/jie2"
+    },
+    {
+      "hanzi": "移",
+      "pinyin": "yí",
+      "arti": "menggeser (ringkas)",
+      "contoh": {
+        "hanzi": "请把桌子移一下。",
+        "pinyin": "Qǐng bǎ zhuōzi yí yíxià.",
+        "arti": "Tolong geser mejanya."
+      },
+      "audio": "suku/yi2"
+    },
+    {
+      "hanzi": "移动",
+      "pinyin": "yídòng",
+      "arti": "memindahkan; bergerak",
+      "contoh": {
+        "hanzi": "云在慢慢移动。",
+        "pinyin": "Yún zài mànmàn yídòng.",
+        "arti": "Awan bergerak perlahan."
+      },
+      "audio": "kata/79fb-52a8"
+    },
+    {
+      "hanzi": "行走",
+      "pinyin": "xíngzǒu",
+      "arti": "berjalan (tulisan)",
+      "contoh": {
+        "hanzi": "他受伤后不能行走。",
+        "pinyin": "Tā shòushāng hòu bù néng xíngzǒu.",
+        "arti": "Setelah cedera dia tidak bisa berjalan."
+      }
+    },
+    {
+      "hanzi": "登",
+      "pinyin": "dēng",
+      "arti": "mendaki; naik ke atas",
+      "contoh": {
+        "hanzi": "我们终于登上了山。",
+        "pinyin": "Wǒmen zhōngyú dēng shàng le shān.",
+        "arti": "Akhirnya kami berhasil naik ke gunung."
+      },
+      "audio": "suku/deng1"
+    },
+    {
+      "hanzi": "沉",
+      "pinyin": "chén",
+      "arti": "tenggelam; berat",
+      "contoh": {
+        "hanzi": "石头沉到了水底。",
+        "pinyin": "Shítou chén dào le shuǐ dǐ.",
+        "arti": "Batunya tenggelam ke dasar air."
+      },
+      "audio": "suku/chen2"
+    },
+    {
+      "hanzi": "止",
+      "pinyin": "zhǐ",
+      "arti": "berhenti; menghentikan",
+      "contoh": {
+        "hanzi": "他的血止住了。",
+        "pinyin": "Tā de xiě zhǐ zhù le.",
+        "arti": "Darahnya berhenti."
+      },
+      "audio": "suku/zhi3"
+    },
+    {
+      "hanzi": "守",
+      "pinyin": "shǒu",
+      "arti": "menjaga; berjaga",
+      "contoh": {
+        "hanzi": "妈妈守在孩子身边。",
+        "pinyin": "Māma shǒu zài háizi shēnbiān.",
+        "arti": "Ibu berjaga di sisi anaknya."
+      },
+      "audio": "suku/shou3"
+    },
+    {
+      "hanzi": "伤",
+      "pinyin": "shāng",
+      "arti": "luka; melukai",
+      "contoh": {
+        "hanzi": "他的伤已经好了。",
+        "pinyin": "Tā de shāng yǐjīng hǎo le.",
+        "arti": "Lukanya sudah sembuh."
+      },
+      "audio": "suku/shang1"
+    },
+    {
+      "hanzi": "赏",
+      "pinyin": "shǎng",
+      "arti": "menikmati (bunga, bulan)",
+      "contoh": {
+        "hanzi": "我们一起赏月。",
+        "pinyin": "Wǒmen yìqǐ shǎng yuè.",
+        "arti": "Kami menikmati bulan bersama."
+      },
+      "audio": "suku/shang3"
+    }
+  ]
+}

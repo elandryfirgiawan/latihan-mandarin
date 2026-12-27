@@ -1,0 +1,275 @@
+{
+  "id": "pers",
+  "judul": "Berita dan media massa",
+  "ringkasan": "Wawancara, liputan, stasiun televisi, dan opini.",
+  "tataBahasa": [
+    {
+      "judul": "Menurut sumber dengan 据…说",
+      "pola": "据 + sumber + 说",
+      "isi": "据 yang ada dalam 根据 dipakai sendiri dalam berita untuk menyebut sumber informasi.",
+      "contoh": [
+        {
+          "hanzi": "据他说，比赛取消了。",
+          "pinyin": "Jù tā shuō, bǐsài qǔxiāo le.",
+          "arti": "Menurut dia, pertandingannya dibatalkan."
+        },
+        {
+          "hanzi": "据说明天会下雪。",
+          "pinyin": "Jùshuō míngtiān huì xià xuě.",
+          "arti": "Katanya besok akan turun salju."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "媒体",
+      "pinyin": "méitǐ",
+      "arti": "media massa",
+      "contoh": {
+        "hanzi": "媒体报道了这件事。",
+        "pinyin": "Méitǐ bàodào le zhè jiàn shì.",
+        "arti": "Media memberitakan hal ini."
+      }
+    },
+    {
+      "hanzi": "报道",
+      "pinyin": "bàodào",
+      "arti": "memberitakan; berita",
+      "contoh": {
+        "hanzi": "这篇报道很详细。",
+        "pinyin": "Zhè piān bàodào hěn xiángxì.",
+        "arti": "Berita ini terperinci."
+      },
+      "audio": "kata/62a5-9053"
+    },
+    {
+      "hanzi": "采访",
+      "pinyin": "cǎifǎng",
+      "arti": "mewawancarai (wartawan)",
+      "contoh": {
+        "hanzi": "记者采访了那位作家。",
+        "pinyin": "Jìzhě cǎifǎng le nà wèi zuòjiā.",
+        "arti": "Wartawan mewawancarai penulis itu."
+      },
+      "audio": "kata/91c7-8bbf"
+    },
+    {
+      "hanzi": "电视台",
+      "pinyin": "diànshìtái",
+      "arti": "stasiun televisi",
+      "contoh": {
+        "hanzi": "她在电视台工作。",
+        "pinyin": "Tā zài diànshìtái gōngzuò.",
+        "arti": "Dia bekerja di stasiun televisi."
+      },
+      "audio": "kata/7535-89c6-53f0"
+    },
+    {
+      "hanzi": "标题",
+      "pinyin": "biāotí",
+      "arti": "judul berita; tajuk",
+      "contoh": {
+        "hanzi": "这个标题很吸引人。",
+        "pinyin": "Zhège biāotí hěn xīyǐn rén.",
+        "arti": "Judul ini menarik perhatian."
+      },
+      "audio": "kata/6807-9898"
+    },
+    {
+      "hanzi": "话题",
+      "pinyin": "huàtí",
+      "arti": "topik",
+      "contoh": {
+        "hanzi": "我们换个话题吧。",
+        "pinyin": "Wǒmen huàn gè huàtí ba.",
+        "arti": "Ayo ganti topik."
+      },
+      "audio": "kata/8bdd-9898"
+    },
+    {
+      "hanzi": "宣传",
+      "pinyin": "xuānchuán",
+      "arti": "mempromosikan; publisitas",
+      "contoh": {
+        "hanzi": "他们在宣传新电影。",
+        "pinyin": "Tāmen zài xuānchuán xīn diànyǐng.",
+        "arti": "Mereka sedang mempromosikan film baru."
+      },
+      "audio": "kata/5ba3-4f20"
+    },
+    {
+      "hanzi": "宣布",
+      "pinyin": "xuānbù",
+      "arti": "mengumumkan (resmi)",
+      "contoh": {
+        "hanzi": "老师宣布了比赛结果。",
+        "pinyin": "Lǎoshī xuānbù le bǐsài jiéguǒ.",
+        "arti": "Guru mengumumkan hasil pertandingan."
+      },
+      "audio": "kata/5ba3-5e03"
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōngbù",
+      "arti": "memublikasikan",
+      "contoh": {
+        "hanzi": "考试成绩已经公布了。",
+        "pinyin": "Kǎoshì chéngjì yǐjīng gōngbù le.",
+        "arti": "Hasil ujian sudah diumumkan."
+      },
+      "audio": "kata/516c-5e03"
+    },
+    {
+      "hanzi": "传播",
+      "pinyin": "chuánbō",
+      "arti": "menyebarkan",
+      "contoh": {
+        "hanzi": "消息传播得很快。",
+        "pinyin": "Xiāoxi chuánbō de hěn kuài.",
+        "arti": "Kabar itu menyebar cepat."
+      },
+      "audio": "kata/4f20-64ad"
+    },
+    {
+      "hanzi": "传",
+      "pinyin": "chuán",
+      "arti": "meneruskan; menular",
+      "contoh": {
+        "hanzi": "请把这本书传给后面的同学。",
+        "pinyin": "Qǐng bǎ zhè běn shū chuán gěi hòumiàn de tóngxué.",
+        "arti": "Teruskan buku ini ke teman di belakang."
+      },
+      "audio": "suku/chuan2"
+    },
+    {
+      "hanzi": "流传",
+      "pinyin": "liúchuán",
+      "arti": "tersebar turun-temurun",
+      "contoh": {
+        "hanzi": "这个故事流传了很久。",
+        "pinyin": "Zhège gùshi liúchuán le hěn jiǔ.",
+        "arti": "Cerita ini sudah lama turun-temurun."
+      },
+      "audio": "kata/6d41-4f20"
+    },
+    {
+      "hanzi": "收看",
+      "pinyin": "shōukàn",
+      "arti": "menonton siaran",
+      "contoh": {
+        "hanzi": "欢迎收看今天的节目。",
+        "pinyin": "Huānyíng shōukàn jīntiān de jiémù.",
+        "arti": "Selamat menyaksikan acara hari ini."
+      }
+    },
+    {
+      "hanzi": "据说",
+      "pinyin": "jùshuō",
+      "arti": "konon katanya",
+      "contoh": {
+        "hanzi": "据说这里以前是一条河。",
+        "pinyin": "Jùshuō zhèlǐ yǐqián shì yì tiáo hé.",
+        "arti": "Konon dulu di sini ada sungai."
+      },
+      "audio": "kata/636e-8bf4"
+    },
+    {
+      "hanzi": "打听",
+      "pinyin": "dǎting",
+      "arti": "mencari tahu; menanyakan",
+      "contoh": {
+        "hanzi": "我想打听一下他的情况。",
+        "pinyin": "Wǒ xiǎng dǎting yíxià tā de qíngkuàng.",
+        "arti": "Saya ingin menanyakan keadaannya."
+      },
+      "audio": "kata/6253-542c"
+    },
+    {
+      "hanzi": "询问",
+      "pinyin": "xúnwèn",
+      "arti": "bertanya (resmi)",
+      "contoh": {
+        "hanzi": "他向医生询问病情。",
+        "pinyin": "Tā xiàng yīshēng xúnwèn bìngqíng.",
+        "arti": "Dia menanyakan kondisi penyakit kepada dokter."
+      },
+      "audio": "kata/8be2-95ee"
+    },
+    {
+      "hanzi": "反映",
+      "pinyin": "fǎnyìng",
+      "arti": "mencerminkan; menyampaikan (masalah)",
+      "contoh": {
+        "hanzi": "这个电影反映了现实生活。",
+        "pinyin": "Zhège diànyǐng fǎnyìng le xiànshí shēnghuó.",
+        "arti": "Film ini mencerminkan kehidupan nyata."
+      },
+      "audio": "kata/53cd-6620"
+    },
+    {
+      "hanzi": "知名",
+      "pinyin": "zhīmíng",
+      "arti": "dikenal luas",
+      "contoh": {
+        "hanzi": "他是知名的画家。",
+        "pinyin": "Tā shì zhīmíng de huàjiā.",
+        "arti": "Dia pelukis yang dikenal luas."
+      }
+    },
+    {
+      "hanzi": "明星",
+      "pinyin": "míngxīng",
+      "arti": "bintang; selebritas",
+      "contoh": {
+        "hanzi": "他想成为电影明星。",
+        "pinyin": "Tā xiǎng chéngwéi diànyǐng míngxīng.",
+        "arti": "Dia ingin menjadi bintang film."
+      },
+      "audio": "kata/660e-661f"
+    },
+    {
+      "hanzi": "秘密",
+      "pinyin": "mìmì",
+      "arti": "rahasia",
+      "contoh": {
+        "hanzi": "这是我们的秘密。",
+        "pinyin": "Zhè shì wǒmen de mìmì.",
+        "arti": "Ini rahasia kita."
+      },
+      "audio": "kata/79d8-5bc6"
+    },
+    {
+      "hanzi": "图书",
+      "pinyin": "túshū",
+      "arti": "buku (umum); pustaka",
+      "contoh": {
+        "hanzi": "图书市场越来越大。",
+        "pinyin": "Túshū shìchǎng yuè lái yuè dà.",
+        "arti": "Pasar buku makin besar."
+      }
+    },
+    {
+      "hanzi": "出版",
+      "pinyin": "chūbǎn",
+      "arti": "menerbitkan (buku)",
+      "contoh": {
+        "hanzi": "他的新书出版了。",
+        "pinyin": "Tā de xīn shū chūbǎn le.",
+        "arti": "Buku barunya sudah terbit."
+      },
+      "audio": "kata/51fa-7248"
+    },
+    {
+      "hanzi": "印刷",
+      "pinyin": "yìnshuā",
+      "arti": "mencetak (buku)",
+      "contoh": {
+        "hanzi": "这本书印刷得很清楚。",
+        "pinyin": "Zhè běn shū yìnshuā de hěn qīngchu.",
+        "arti": "Buku ini tercetak jelas."
+      },
+      "audio": "kata/5370-5237"
+    }
+  ]
+}

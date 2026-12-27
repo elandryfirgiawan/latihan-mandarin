@@ -1,0 +1,266 @@
+{
+  "id": "watak",
+  "judul": "Watak dan sikap",
+  "ringkasan": "Baik hati, tegar, rajin, nakal, dan tulus.",
+  "tataBahasa": [
+    {
+      "judul": "Suka melakukan dengan 好 hào",
+      "pola": "好 hào + kata kerja",
+      "isi": "好 dibaca hào saat berarti “gemar” atau “cenderung suka”. Bandingkan dengan 爱好 (hobi).",
+      "contoh": [
+        {
+          "hanzi": "他从小就很好学。",
+          "pinyin": "Tā cóngxiǎo jiù hěn hàoxué.",
+          "arti": "Sejak kecil dia gemar belajar."
+        },
+        {
+          "hanzi": "孩子都有好奇心。",
+          "pinyin": "Háizi dōu yǒu hàoqíxīn.",
+          "arti": "Semua anak punya rasa ingin tahu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "善良",
+      "pinyin": "shànliáng",
+      "arti": "baik hati",
+      "contoh": {
+        "hanzi": "她是个善良的姑娘。",
+        "pinyin": "Tā shì gè shànliáng de gūniang.",
+        "arti": "Dia gadis yang baik hati."
+      },
+      "audio": "kata/5584-826f"
+    },
+    {
+      "hanzi": "坚强",
+      "pinyin": "jiānqiáng",
+      "arti": "tegar",
+      "contoh": {
+        "hanzi": "生病时他非常坚强。",
+        "pinyin": "Shēngbìng shí tā fēicháng jiānqiáng.",
+        "arti": "Saat sakit dia sangat tegar."
+      },
+      "audio": "kata/575a-5f3a"
+    },
+    {
+      "hanzi": "勤奋",
+      "pinyin": "qínfèn",
+      "arti": "tekun; rajin",
+      "contoh": {
+        "hanzi": "勤奋的人更容易成功。",
+        "pinyin": "Qínfèn de rén gèng róngyì chénggōng.",
+        "arti": "Orang yang tekun lebih mudah berhasil."
+      },
+      "audio": "kata/52e4-594b"
+    },
+    {
+      "hanzi": "乐观",
+      "pinyin": "lèguān",
+      "arti": "optimistis",
+      "contoh": {
+        "hanzi": "他对未来很乐观。",
+        "pinyin": "Tā duì wèilái hěn lèguān.",
+        "arti": "Dia optimistis tentang masa depan."
+      },
+      "audio": "kata/4e50-89c2"
+    },
+    {
+      "hanzi": "虚心",
+      "pinyin": "xūxīn",
+      "arti": "rendah hati (mau belajar)",
+      "contoh": {
+        "hanzi": "我们要虚心学习。",
+        "pinyin": "Wǒmen yào xūxīn xuéxí.",
+        "arti": "Kita harus belajar dengan rendah hati."
+      },
+      "audio": "kata/865a-5fc3"
+    },
+    {
+      "hanzi": "热心",
+      "pinyin": "rèxīn",
+      "arti": "suka menolong",
+      "contoh": {
+        "hanzi": "邻居大妈很热心。",
+        "pinyin": "Línjū dàmā hěn rèxīn.",
+        "arti": "Ibu tetangga suka menolong."
+      },
+      "audio": "kata/70ed-5fc3"
+    },
+    {
+      "hanzi": "真诚",
+      "pinyin": "zhēnchéng",
+      "arti": "tulus",
+      "contoh": {
+        "hanzi": "他的道歉很真诚。",
+        "pinyin": "Tā de dàoqiàn hěn zhēnchéng.",
+        "arti": "Permintaan maafnya tulus."
+      },
+      "audio": "kata/771f-8bda"
+    },
+    {
+      "hanzi": "亲切",
+      "pinyin": "qīnqiè",
+      "arti": "ramah dan akrab",
+      "contoh": {
+        "hanzi": "老师说话很亲切。",
+        "pinyin": "Lǎoshī shuōhuà hěn qīnqiè.",
+        "arti": "Guru berbicara dengan ramah."
+      },
+      "audio": "kata/4eb2-5207"
+    },
+    {
+      "hanzi": "严肃",
+      "pinyin": "yánsù",
+      "arti": "serius; tidak suka bercanda",
+      "contoh": {
+        "hanzi": "经理的表情很严肃。",
+        "pinyin": "Jīnglǐ de biǎoqíng hěn yánsù.",
+        "arti": "Raut wajah manajer serius."
+      },
+      "audio": "kata/4e25-8083"
+    },
+    {
+      "hanzi": "谨慎",
+      "pinyin": "jǐnshèn",
+      "arti": "berhati-hati (dalam bertindak)",
+      "contoh": {
+        "hanzi": "他做决定很谨慎。",
+        "pinyin": "Tā zuò juédìng hěn jǐnshèn.",
+        "arti": "Dia berhati-hati dalam mengambil keputusan."
+      },
+      "audio": "kata/8c28-614e"
+    },
+    {
+      "hanzi": "调皮",
+      "pinyin": "tiáopí",
+      "arti": "nakal; jail",
+      "contoh": {
+        "hanzi": "这个孩子很调皮。",
+        "pinyin": "Zhège háizi hěn tiáopí.",
+        "arti": "Anak ini nakal."
+      },
+      "audio": "kata/8c03-76ae"
+    },
+    {
+      "hanzi": "胆小",
+      "pinyin": "dǎnxiǎo",
+      "arti": "penakut",
+      "contoh": {
+        "hanzi": "她胆小，不敢一个人睡。",
+        "pinyin": "Tā dǎnxiǎo, bù gǎn yí gè rén shuì.",
+        "arti": "Dia penakut, tidak berani tidur sendirian."
+      }
+    },
+    {
+      "hanzi": "大胆",
+      "pinyin": "dàdǎn",
+      "arti": "berani; nekat",
+      "contoh": {
+        "hanzi": "这是一个大胆的想法。",
+        "pinyin": "Zhè shì yí gè dàdǎn de xiǎngfǎ.",
+        "arti": "Ini gagasan yang berani."
+      },
+      "audio": "kata/5927-80c6"
+    },
+    {
+      "hanzi": "好奇",
+      "pinyin": "hàoqí",
+      "arti": "penasaran",
+      "contoh": {
+        "hanzi": "孩子对什么都好奇。",
+        "pinyin": "Háizi duì shénme dōu hàoqí.",
+        "arti": "Anak-anak penasaran pada segala hal."
+      },
+      "audio": "kata/597d-5947"
+    },
+    {
+      "hanzi": "能干",
+      "pinyin": "nénggàn",
+      "arti": "cakap",
+      "contoh": {
+        "hanzi": "新来的秘书很能干。",
+        "pinyin": "Xīn lái de mìshū hěn nénggàn.",
+        "arti": "Sekretaris baru itu cakap."
+      },
+      "audio": "kata/80fd-5e72"
+    },
+    {
+      "hanzi": "成熟",
+      "pinyin": "chéngshú",
+      "arti": "matang; dewasa",
+      "contoh": {
+        "hanzi": "他比以前成熟多了。",
+        "pinyin": "Tā bǐ yǐqián chéngshú duō le.",
+        "arti": "Dia jauh lebih dewasa daripada dulu."
+      },
+      "audio": "kata/6210-719f"
+    },
+    {
+      "hanzi": "个性",
+      "pinyin": "gèxìng",
+      "arti": "kepribadian yang khas",
+      "contoh": {
+        "hanzi": "她很有个性。",
+        "pinyin": "Tā hěn yǒu gèxìng.",
+        "arti": "Dia punya kepribadian yang khas."
+      },
+      "audio": "kata/4e2a-6027"
+    },
+    {
+      "hanzi": "傻",
+      "pinyin": "shǎ",
+      "arti": "bodoh; tolol",
+      "contoh": {
+        "hanzi": "别傻了，他在开玩笑。",
+        "pinyin": "Bié shǎ le, tā zài kāi wánxiào.",
+        "arti": "Jangan bodoh, dia hanya bercanda."
+      },
+      "audio": "suku/sha3"
+    },
+    {
+      "hanzi": "丑",
+      "pinyin": "chǒu",
+      "arti": "jelek rupa",
+      "contoh": {
+        "hanzi": "他长得不帅，也不丑。",
+        "pinyin": "Tā zhǎng de bú shuài, yě bù chǒu.",
+        "arti": "Dia tidak tampan, juga tidak jelek."
+      },
+      "audio": "suku/chou3"
+    },
+    {
+      "hanzi": "敏感",
+      "pinyin": "mǐngǎn",
+      "arti": "peka; sensitif",
+      "contoh": {
+        "hanzi": "她的皮肤很敏感。",
+        "pinyin": "Tā de pífū hěn mǐngǎn.",
+        "arti": "Kulitnya sensitif."
+      },
+      "audio": "kata/654f-611f"
+    },
+    {
+      "hanzi": "消极",
+      "pinyin": "xiāojí",
+      "arti": "negatif; pasif",
+      "contoh": {
+        "hanzi": "不要有消极的想法。",
+        "pinyin": "Búyào yǒu xiāojí de xiǎngfǎ.",
+        "arti": "Jangan punya pikiran negatif."
+      },
+      "audio": "kata/6d88-6781"
+    },
+    {
+      "hanzi": "魅力",
+      "pinyin": "mèilì",
+      "arti": "daya tarik; pesona",
+      "contoh": {
+        "hanzi": "这个城市很有魅力。",
+        "pinyin": "Zhège chéngshì hěn yǒu mèilì.",
+        "arti": "Kota ini punya pesona."
+      }
+    }
+  ]
+}

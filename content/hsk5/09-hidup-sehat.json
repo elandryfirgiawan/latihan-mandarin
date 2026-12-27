@@ -1,0 +1,276 @@
+{
+  "id": "hidup-sehat",
+  "judul": "Hidup sehat",
+  "ringkasan": "Gizi, tidur, diet, dan kondisi tubuh.",
+  "tataBahasa": [
+    {
+      "judul": "Mengantuk dan terjebak dengan 困",
+      "pola": "困 (sifat atau kerja)",
+      "isi": "困 sebagai kata sifat berarti “mengantuk”. Sebagai kata kerja, 困在 berarti “terjebak di”.",
+      "contoh": [
+        {
+          "hanzi": "我困了，想睡觉。",
+          "pinyin": "Wǒ kùn le, xiǎng shuìjiào.",
+          "arti": "Saya mengantuk, mau tidur."
+        },
+        {
+          "hanzi": "他们被困在山里了。",
+          "pinyin": "Tāmen bèi kùn zài shān li le.",
+          "arti": "Mereka terjebak di gunung."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "营养",
+      "pinyin": "yíngyǎng",
+      "arti": "gizi",
+      "contoh": {
+        "hanzi": "鸡蛋很有营养。",
+        "pinyin": "Jīdàn hěn yǒu yíngyǎng.",
+        "arti": "Telur sangat bergizi."
+      },
+      "audio": "kata/8425-517b"
+    },
+    {
+      "hanzi": "饮食",
+      "pinyin": "yǐnshí",
+      "arti": "pola makan; makanan dan minuman",
+      "contoh": {
+        "hanzi": "健康的饮食很重要。",
+        "pinyin": "Jiànkāng de yǐnshí hěn zhòngyào.",
+        "arti": "Pola makan sehat itu penting."
+      },
+      "audio": "kata/996e-98df"
+    },
+    {
+      "hanzi": "消化",
+      "pinyin": "xiāohuà",
+      "arti": "mencerna",
+      "contoh": {
+        "hanzi": "吃得太快不容易消化。",
+        "pinyin": "Chī de tài kuài bù róngyì xiāohuà.",
+        "arti": "Makan terlalu cepat sulit dicerna."
+      },
+      "audio": "kata/6d88-5316"
+    },
+    {
+      "hanzi": "吸收",
+      "pinyin": "xīshōu",
+      "arti": "menyerap",
+      "contoh": {
+        "hanzi": "身体需要吸收营养。",
+        "pinyin": "Shēntǐ xūyào xīshōu yíngyǎng.",
+        "arti": "Tubuh perlu menyerap gizi."
+      },
+      "audio": "kata/5438-6536"
+    },
+    {
+      "hanzi": "热量",
+      "pinyin": "rèliàng",
+      "arti": "kalori; panas",
+      "contoh": {
+        "hanzi": "巧克力的热量很高。",
+        "pinyin": "Qiǎokèlì de rèliàng hěn gāo.",
+        "arti": "Kalori cokelat tinggi."
+      },
+      "audio": "kata/70ed-91cf"
+    },
+    {
+      "hanzi": "含量",
+      "pinyin": "hánliàng",
+      "arti": "kadar kandungan",
+      "contoh": {
+        "hanzi": "这种果汁糖的含量很高。",
+        "pinyin": "Zhè zhǒng guǒzhī táng de hánliàng hěn gāo.",
+        "arti": "Kadar gula jus ini tinggi."
+      },
+      "audio": "kata/542b-91cf"
+    },
+    {
+      "hanzi": "含有",
+      "pinyin": "hányǒu",
+      "arti": "mengandung",
+      "contoh": {
+        "hanzi": "牛奶含有丰富的营养。",
+        "pinyin": "Niúnǎi hányǒu fēngfù de yíngyǎng.",
+        "arti": "Susu mengandung banyak gizi."
+      },
+      "audio": "kata/542b-6709"
+    },
+    {
+      "hanzi": "含",
+      "pinyin": "hán",
+      "arti": "memuat; mengulum",
+      "contoh": {
+        "hanzi": "这个价格含早餐。",
+        "pinyin": "Zhège jiàgé hán zǎocān.",
+        "arti": "Harga ini sudah termasuk sarapan."
+      },
+      "audio": "suku/han2"
+    },
+    {
+      "hanzi": "水分",
+      "pinyin": "shuǐfèn",
+      "arti": "kadar air",
+      "contoh": {
+        "hanzi": "西瓜的水分很多。",
+        "pinyin": "Xīguā de shuǐfèn hěn duō.",
+        "arti": "Semangka banyak kandungan airnya."
+      },
+      "audio": "kata/6c34-5206"
+    },
+    {
+      "hanzi": "减肥",
+      "pinyin": "jiǎnféi",
+      "arti": "menurunkan berat badan",
+      "contoh": {
+        "hanzi": "他减肥成功了。",
+        "pinyin": "Tā jiǎnféi chénggōng le.",
+        "arti": "Dia berhasil menurunkan berat badan."
+      }
+    },
+    {
+      "hanzi": "睡眠",
+      "pinyin": "shuìmián",
+      "arti": "tidur (kata benda)",
+      "contoh": {
+        "hanzi": "睡眠不足影响工作。",
+        "pinyin": "Shuìmián bùzú yǐngxiǎng gōngzuò.",
+        "arti": "Kurang tidur mengganggu pekerjaan."
+      },
+      "audio": "kata/7761-7720"
+    },
+    {
+      "hanzi": "失眠",
+      "pinyin": "shīmián",
+      "arti": "insomnia; susah tidur",
+      "contoh": {
+        "hanzi": "他最近常常失眠。",
+        "pinyin": "Tā zuìjìn chángcháng shīmián.",
+        "arti": "Belakangan dia sering susah tidur."
+      },
+      "audio": "kata/5931-7720"
+    },
+    {
+      "hanzi": "熬夜",
+      "pinyin": "áoyè",
+      "arti": "begadang",
+      "contoh": {
+        "hanzi": "别再熬夜了。",
+        "pinyin": "Bié zài áoyè le.",
+        "arti": "Jangan begadang lagi."
+      }
+    },
+    {
+      "hanzi": "精力",
+      "pinyin": "jīnglì",
+      "arti": "energi; daya",
+      "contoh": {
+        "hanzi": "年轻人精力很好。",
+        "pinyin": "Niánqīng rén jīnglì hěn hǎo.",
+        "arti": "Anak muda punya banyak energi."
+      },
+      "audio": "kata/7cbe-529b"
+    },
+    {
+      "hanzi": "精神",
+      "pinyin": "jīngshen",
+      "arti": "bersemangat; segar",
+      "contoh": {
+        "hanzi": "他今天看起来很精神。",
+        "pinyin": "Tā jīntiān kàn qǐlái hěn jīngshen.",
+        "arti": "Dia terlihat segar hari ini."
+      },
+      "audio": "kata/7cbe-795e"
+    },
+    {
+      "hanzi": "脸色",
+      "pinyin": "liǎnsè",
+      "arti": "raut muka; rona wajah",
+      "contoh": {
+        "hanzi": "你的脸色不太好。",
+        "pinyin": "Nǐ de liǎnsè bú tài hǎo.",
+        "arti": "Wajahmu terlihat kurang sehat."
+      },
+      "audio": "kata/8138-8272"
+    },
+    {
+      "hanzi": "恢复",
+      "pinyin": "huīfù",
+      "arti": "memulihkan; pulih",
+      "contoh": {
+        "hanzi": "他的身体恢复得很快。",
+        "pinyin": "Tā de shēntǐ huīfù de hěn kuài.",
+        "arti": "Tubuhnya pulih dengan cepat."
+      },
+      "audio": "kata/6062-590d"
+    },
+    {
+      "hanzi": "预防",
+      "pinyin": "yùfáng",
+      "arti": "mencegah (penyakit, bahaya)",
+      "contoh": {
+        "hanzi": "多洗手可以预防感冒。",
+        "pinyin": "Duō xǐ shǒu kěyǐ yùfáng gǎnmào.",
+        "arti": "Sering cuci tangan bisa mencegah flu."
+      },
+      "audio": "kata/9884-9632"
+    },
+    {
+      "hanzi": "损害",
+      "pinyin": "sǔnhài",
+      "arti": "merusak (kesehatan, kepentingan)",
+      "contoh": {
+        "hanzi": "吸烟损害健康。",
+        "pinyin": "Xī yān sǔnhài jiànkāng.",
+        "arti": "Merokok merusak kesehatan."
+      },
+      "audio": "kata/635f-5bb3"
+    },
+    {
+      "hanzi": "有害",
+      "pinyin": "yǒu hài",
+      "arti": "berbahaya; merugikan",
+      "contoh": {
+        "hanzi": "熬夜对身体有害。",
+        "pinyin": "Áoyè duì shēntǐ yǒu hài.",
+        "arti": "Begadang merugikan tubuh."
+      },
+      "audio": "kata/6709-5bb3"
+    },
+    {
+      "hanzi": "有益",
+      "pinyin": "yǒuyì",
+      "arti": "bermanfaat",
+      "contoh": {
+        "hanzi": "散步对健康有益。",
+        "pinyin": "Sànbù duì jiànkāng yǒuyì.",
+        "arti": "Berjalan santai bermanfaat bagi kesehatan."
+      },
+      "audio": "kata/6709-76ca"
+    },
+    {
+      "hanzi": "缓解",
+      "pinyin": "huǎnjiě",
+      "arti": "meredakan",
+      "contoh": {
+        "hanzi": "音乐能缓解压力。",
+        "pinyin": "Yīnyuè néng huǎnjiě yālì.",
+        "arti": "Musik bisa meredakan stres."
+      }
+    },
+    {
+      "hanzi": "人体",
+      "pinyin": "réntǐ",
+      "arti": "tubuh manusia",
+      "contoh": {
+        "hanzi": "水对人体很重要。",
+        "pinyin": "Shuǐ duì réntǐ hěn zhòngyào.",
+        "arti": "Air penting bagi tubuh manusia."
+      },
+      "audio": "kata/4eba-4f53"
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "id": "bentang-alam",
+  "judul": "Bentang alam dan cuaca",
+  "ringkasan": "Danau, gurun, gempa, badai, dan kabut.",
+  "tataBahasa": [
+    {
+      "judul": "Dalam, tua, dan larut dengan 深",
+      "pola": "深 + benda / 深 + 地",
+      "isi": "深 bukan hanya “dalam”. Kata ini juga dipakai untuk warna tua dan perasaan yang mendalam.",
+      "contoh": [
+        {
+          "hanzi": "我喜欢深蓝色。",
+          "pinyin": "Wǒ xǐhuan shēn lánsè.",
+          "arti": "Saya suka biru tua."
+        },
+        {
+          "hanzi": "他深深地爱着家乡。",
+          "pinyin": "Tā shēnshēn de ài zhe jiāxiāng.",
+          "arti": "Dia sangat mencintai kampung halamannya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "湖",
+      "pinyin": "hú",
+      "arti": "danau",
+      "contoh": {
+        "hanzi": "湖边有一家咖啡店。",
+        "pinyin": "Hú biān yǒu yì jiā kāfēi diàn.",
+        "arti": "Di tepi danau ada kedai kopi."
+      },
+      "audio": "suku/hu2"
+    },
+    {
+      "hanzi": "池",
+      "pinyin": "chí",
+      "arti": "kolam",
+      "contoh": {
+        "hanzi": "池里有很多鱼。",
+        "pinyin": "Chí li yǒu hěn duō yú.",
+        "arti": "Di kolam ada banyak ikan."
+      },
+      "audio": "suku/chi2"
+    },
+    {
+      "hanzi": "河流",
+      "pinyin": "héliú",
+      "arti": "sungai (umum)",
+      "contoh": {
+        "hanzi": "这条河流经过三个省。",
+        "pinyin": "Zhè tiáo héliú jīngguò sān gè shěng.",
+        "arti": "Sungai ini melewati tiga provinsi."
+      },
+      "audio": "kata/6cb3-6d41"
+    },
+    {
+      "hanzi": "沙漠",
+      "pinyin": "shāmò",
+      "arti": "gurun",
+      "contoh": {
+        "hanzi": "沙漠里很少下雨。",
+        "pinyin": "Shāmò li hěn shǎo xià yǔ.",
+        "arti": "Di gurun jarang hujan."
+      },
+      "audio": "kata/6c99-6f20"
+    },
+    {
+      "hanzi": "沙子",
+      "pinyin": "shāzi",
+      "arti": "pasir",
+      "contoh": {
+        "hanzi": "孩子们在海边玩沙子。",
+        "pinyin": "Háizimen zài hǎibiān wán shāzi.",
+        "arti": "Anak-anak bermain pasir di pantai."
+      },
+      "audio": "kata/6c99-5b50"
+    },
+    {
+      "hanzi": "石头",
+      "pinyin": "shítou",
+      "arti": "batu",
+      "contoh": {
+        "hanzi": "小心脚下的石头。",
+        "pinyin": "Xiǎoxīn jiǎo xià de shítou.",
+        "arti": "Hati-hati batu di kakimu."
+      },
+      "audio": "kata/77f3-5934"
+    },
+    {
+      "hanzi": "陆地",
+      "pinyin": "lùdì",
+      "arti": "daratan",
+      "contoh": {
+        "hanzi": "他们终于看到了陆地。",
+        "pinyin": "Tāmen zhōngyú kàn dào le lùdì.",
+        "arti": "Akhirnya mereka melihat daratan."
+      },
+      "audio": "kata/9646-5730"
+    },
+    {
+      "hanzi": "土地",
+      "pinyin": "tǔdì",
+      "arti": "lahan; tanah",
+      "contoh": {
+        "hanzi": "这里的土地很适合种玉米。",
+        "pinyin": "Zhèlǐ de tǔdì hěn shìhé zhòng yùmǐ.",
+        "arti": "Lahan di sini cocok untuk menanam jagung."
+      },
+      "audio": "kata/571f-5730"
+    },
+    {
+      "hanzi": "地面",
+      "pinyin": "dìmiàn",
+      "arti": "permukaan tanah; lantai",
+      "contoh": {
+        "hanzi": "地面很湿，走路要小心。",
+        "pinyin": "Dìmiàn hěn shī, zǒulù yào xiǎoxīn.",
+        "arti": "Lantainya basah, berjalanlah hati-hati."
+      },
+      "audio": "kata/5730-9762"
+    },
+    {
+      "hanzi": "地理",
+      "pinyin": "dìlǐ",
+      "arti": "geografi",
+      "contoh": {
+        "hanzi": "我对中国地理很感兴趣。",
+        "pinyin": "Wǒ duì Zhōngguó dìlǐ hěn gǎn xìngqù.",
+        "arti": "Saya tertarik pada geografi Tiongkok."
+      },
+      "audio": "kata/5730-7406"
+    },
+    {
+      "hanzi": "地震",
+      "pinyin": "dìzhèn",
+      "arti": "gempa bumi",
+      "contoh": {
+        "hanzi": "昨晚发生了地震。",
+        "pinyin": "Zuówǎn fāshēng le dìzhèn.",
+        "arti": "Semalam terjadi gempa bumi."
+      },
+      "audio": "kata/5730-9707"
+    },
+    {
+      "hanzi": "天空",
+      "pinyin": "tiānkōng",
+      "arti": "langit",
+      "contoh": {
+        "hanzi": "天空中有很多云。",
+        "pinyin": "Tiānkōng zhōng yǒu hěn duō yún.",
+        "arti": "Di langit ada banyak awan."
+      },
+      "audio": "kata/5929-7a7a"
+    },
+    {
+      "hanzi": "天上",
+      "pinyin": "tiānshàng",
+      "arti": "di langit",
+      "contoh": {
+        "hanzi": "天上的星星真亮。",
+        "pinyin": "Tiānshàng de xīngxing zhēn liàng.",
+        "arti": "Bintang di langit terang sekali."
+      },
+      "audio": "kata/5929-4e0a"
+    },
+    {
+      "hanzi": "空中",
+      "pinyin": "kōngzhōng",
+      "arti": "di udara",
+      "contoh": {
+        "hanzi": "气球在空中飞。",
+        "pinyin": "Qìqiú zài kōngzhōng fēi.",
+        "arti": "Balon melayang di udara."
+      },
+      "audio": "kata/7a7a-4e2d"
+    },
+    {
+      "hanzi": "雾",
+      "pinyin": "wù",
+      "arti": "kabut",
+      "contoh": {
+        "hanzi": "今天早上雾很大。",
+        "pinyin": "Jīntiān zǎoshang wù hěn dà.",
+        "arti": "Pagi ini kabutnya tebal."
+      },
+      "audio": "suku/wu4"
+    },
+    {
+      "hanzi": "暴雨",
+      "pinyin": "bàoyǔ",
+      "arti": "hujan deras; badai hujan",
+      "contoh": {
+        "hanzi": "明天有暴雨，别出门。",
+        "pinyin": "Míngtiān yǒu bàoyǔ, bié chūmén.",
+        "arti": "Besok hujan deras, jangan keluar."
+      },
+      "audio": "kata/66b4-96e8"
+    },
+    {
+      "hanzi": "降水",
+      "pinyin": "jiàngshuǐ",
+      "arti": "curah hujan",
+      "contoh": {
+        "hanzi": "这里夏天降水很多。",
+        "pinyin": "Zhèlǐ xiàtiān jiàngshuǐ hěn duō.",
+        "arti": "Curah hujan di sini tinggi di musim panas."
+      }
+    },
+    {
+      "hanzi": "雨水",
+      "pinyin": "yǔshuǐ",
+      "arti": "air hujan",
+      "contoh": {
+        "hanzi": "雨水流进了河里。",
+        "pinyin": "Yǔshuǐ liú jìn le hé li.",
+        "arti": "Air hujan mengalir ke sungai."
+      },
+      "audio": "kata/96e8-6c34"
+    },
+    {
+      "hanzi": "升温",
+      "pinyin": "shēngwēn",
+      "arti": "suhu naik; memanas",
+      "contoh": {
+        "hanzi": "明天开始升温。",
+        "pinyin": "Míngtiān kāishǐ shēngwēn.",
+        "arti": "Suhu mulai naik besok."
+      }
+    },
+    {
+      "hanzi": "温暖",
+      "pinyin": "wēnnuǎn",
+      "arti": "hangat (juga perasaan)",
+      "contoh": {
+        "hanzi": "这里的冬天很温暖。",
+        "pinyin": "Zhèlǐ de dōngtiān hěn wēnnuǎn.",
+        "arti": "Musim dingin di sini hangat."
+      },
+      "audio": "kata/6e29-6696"
+    },
+    {
+      "hanzi": "预报",
+      "pinyin": "yùbào",
+      "arti": "prakiraan",
+      "contoh": {
+        "hanzi": "天气预报说明天有雪。",
+        "pinyin": "Tiānqì yùbào shuō míngtiān yǒu xuě.",
+        "arti": "Prakiraan cuaca mengatakan besok turun salju."
+      },
+      "audio": "kata/9884-62a5"
+    },
+    {
+      "hanzi": "湿",
+      "pinyin": "shī",
+      "arti": "basah",
+      "contoh": {
+        "hanzi": "我的衣服全湿了。",
+        "pinyin": "Wǒ de yīfu quán shī le.",
+        "arti": "Baju saya basah semua."
+      },
+      "audio": "suku/shi1"
+    },
+    {
+      "hanzi": "冻",
+      "pinyin": "dòng",
+      "arti": "membeku; kedinginan",
+      "contoh": {
+        "hanzi": "外面太冷，手都冻红了。",
+        "pinyin": "Wàimiàn tài lěng, shǒu dōu dòng hóng le.",
+        "arti": "Di luar dingin sekali, tangan sampai merah kedinginan."
+      },
+      "audio": "suku/dong4"
+    }
+  ]
+}

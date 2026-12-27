@@ -1,0 +1,289 @@
+{
+  "id": "kekerapan",
+  "judul": "Seberapa sering dan bagaimana",
+  "ringkasan": "Berulang kali, sewaktu-waktu, asal, dan sengaja sendiri.",
+  "tataBahasa": [
+    {
+      "judul": "Selalu dan bagaimanapun dengan 总",
+      "pola": "总 + kata kerja",
+      "isi": "总 berarti “selalu”, dan dapat pula berarti “bagaimanapun, pada akhirnya”.",
+      "contoh": [
+        {
+          "hanzi": "他总说没时间。",
+          "pinyin": "Tā zǒng shuō méi shíjiān.",
+          "arti": "Dia selalu bilang tidak ada waktu."
+        },
+        {
+          "hanzi": "你总会明白的。",
+          "pinyin": "Nǐ zǒng huì míngbai de.",
+          "arti": "Pada akhirnya kamu pasti mengerti."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "时常",
+      "pinyin": "shícháng",
+      "arti": "kerap",
+      "contoh": {
+        "hanzi": "我时常想起他。",
+        "pinyin": "Wǒ shícháng xiǎng qǐ tā.",
+        "arti": "Saya kerap teringat padanya."
+      },
+      "audio": "kata/65f6-5e38"
+    },
+    {
+      "hanzi": "通常",
+      "pinyin": "tōngcháng",
+      "arti": "lazimnya",
+      "contoh": {
+        "hanzi": "我通常走路上班。",
+        "pinyin": "Wǒ tōngcháng zǒulù shàngbān.",
+        "arti": "Lazimnya saya berjalan kaki ke kantor."
+      },
+      "audio": "kata/901a-5e38"
+    },
+    {
+      "hanzi": "从不",
+      "pinyin": "cóng bù",
+      "arti": "tidak pernah",
+      "contoh": {
+        "hanzi": "他从不说假话。",
+        "pinyin": "Tā cóng bù shuō jiǎhuà.",
+        "arti": "Dia tidak pernah berbohong."
+      }
+    },
+    {
+      "hanzi": "重复",
+      "pinyin": "chóngfù",
+      "arti": "mengulangi hal yang sama",
+      "contoh": {
+        "hanzi": "请重复一遍。",
+        "pinyin": "Qǐng chóngfù yí biàn.",
+        "arti": "Tolong ulangi."
+      },
+      "audio": "kata/91cd-590d"
+    },
+    {
+      "hanzi": "反复",
+      "pinyin": "fǎnfù",
+      "arti": "berulang-ulang",
+      "contoh": {
+        "hanzi": "他反复听这段录音。",
+        "pinyin": "Tā fǎnfù tīng zhè duàn lùyīn.",
+        "arti": "Dia mendengarkan rekaman ini berulang-ulang."
+      },
+      "audio": "kata/53cd-590d"
+    },
+    {
+      "hanzi": "随时",
+      "pinyin": "suíshí",
+      "arti": "sewaktu-waktu",
+      "contoh": {
+        "hanzi": "有问题随时找我。",
+        "pinyin": "Yǒu wèntí suíshí zhǎo wǒ.",
+        "arti": "Kalau ada masalah, hubungi saya kapan saja."
+      },
+      "audio": "kata/968f-65f6"
+    },
+    {
+      "hanzi": "随手",
+      "pinyin": "suíshǒu",
+      "arti": "sambil lalu; sekalian",
+      "contoh": {
+        "hanzi": "出门请随手关灯。",
+        "pinyin": "Chūmén qǐng suíshǒu guān dēng.",
+        "arti": "Saat keluar, sekalian matikan lampu."
+      },
+      "audio": "kata/968f-624b"
+    },
+    {
+      "hanzi": "随意",
+      "pinyin": "suíyì",
+      "arti": "sekehendak hati",
+      "contoh": {
+        "hanzi": "大家随意坐。",
+        "pinyin": "Dàjiā suíyì zuò.",
+        "arti": "Silakan duduk sekehendak hati."
+      },
+      "audio": "kata/968f-610f"
+    },
+    {
+      "hanzi": "随",
+      "pinyin": "suí",
+      "arti": "mengikuti",
+      "contoh": {
+        "hanzi": "他随父母去了国外。",
+        "pinyin": "Tā suí fùmǔ qù le guówài.",
+        "arti": "Dia mengikuti orang tuanya ke luar negeri."
+      },
+      "audio": "suku/sui2"
+    },
+    {
+      "hanzi": "悄悄",
+      "pinyin": "qiāoqiāo",
+      "arti": "diam-diam; pelan-pelan",
+      "contoh": {
+        "hanzi": "他悄悄离开了教室。",
+        "pinyin": "Tā qiāoqiāo líkāi le jiàoshì.",
+        "arti": "Dia diam-diam meninggalkan kelas."
+      },
+      "audio": "kata/6084-6084"
+    },
+    {
+      "hanzi": "亲自",
+      "pinyin": "qīnzì",
+      "arti": "secara langsung sendiri",
+      "contoh": {
+        "hanzi": "经理亲自来接我们。",
+        "pinyin": "Jīnglǐ qīnzì lái jiē wǒmen.",
+        "arti": "Manajer sendiri datang menjemput kami."
+      },
+      "audio": "kata/4eb2-81ea"
+    },
+    {
+      "hanzi": "独自",
+      "pinyin": "dúzì",
+      "arti": "seorang diri",
+      "contoh": {
+        "hanzi": "她独自去旅行。",
+        "pinyin": "Tā dúzì qù lǚxíng.",
+        "arti": "Dia bepergian seorang diri."
+      },
+      "audio": "kata/72ec-81ea"
+    },
+    {
+      "hanzi": "单独",
+      "pinyin": "dāndú",
+      "arti": "tersendiri; terpisah",
+      "contoh": {
+        "hanzi": "我想跟你单独谈谈。",
+        "pinyin": "Wǒ xiǎng gēn nǐ dāndú tán tan.",
+        "arti": "Saya ingin bicara berdua denganmu."
+      },
+      "audio": "kata/5355-72ec"
+    },
+    {
+      "hanzi": "主动",
+      "pinyin": "zhǔdòng",
+      "arti": "berinisiatif",
+      "contoh": {
+        "hanzi": "他主动帮助别人。",
+        "pinyin": "Tā zhǔdòng bāngzhù biérén.",
+        "arti": "Dia berinisiatif membantu orang lain."
+      },
+      "audio": "kata/4e3b-52a8"
+    },
+    {
+      "hanzi": "自动",
+      "pinyin": "zìdòng",
+      "arti": "otomatis",
+      "contoh": {
+        "hanzi": "这个门是自动的。",
+        "pinyin": "Zhège mén shì zìdòng de.",
+        "arti": "Pintu ini otomatis."
+      },
+      "audio": "kata/81ea-52a8"
+    },
+    {
+      "hanzi": "自觉",
+      "pinyin": "zìjué",
+      "arti": "sadar diri; berdisiplin sendiri",
+      "contoh": {
+        "hanzi": "请大家自觉排队。",
+        "pinyin": "Qǐng dàjiā zìjué páiduì.",
+        "arti": "Mohon mengantre dengan kesadaran sendiri."
+      },
+      "audio": "kata/81ea-89c9"
+    },
+    {
+      "hanzi": "专心",
+      "pinyin": "zhuānxīn",
+      "arti": "memusatkan perhatian",
+      "contoh": {
+        "hanzi": "上课要专心。",
+        "pinyin": "Shàngkè yào zhuānxīn.",
+        "arti": "Di kelas harus memusatkan perhatian."
+      },
+      "audio": "kata/4e13-5fc3"
+    },
+    {
+      "hanzi": "尽力",
+      "pinyin": "jìnlì",
+      "arti": "berusaha sekuat tenaga",
+      "contoh": {
+        "hanzi": "我会尽力的。",
+        "pinyin": "Wǒ huì jìnlì de.",
+        "arti": "Saya akan berusaha sekuat tenaga."
+      },
+      "audio": "kata/5c3d-529b"
+    },
+    {
+      "hanzi": "尽量",
+      "pinyin": "jǐnliàng",
+      "arti": "sedapat mungkin",
+      "contoh": {
+        "hanzi": "我尽量早点儿到。",
+        "pinyin": "Wǒ jǐnliàng zǎo diǎnr dào.",
+        "arti": "Sedapat mungkin saya datang lebih awal."
+      },
+      "audio": "kata/5c3d-91cf"
+    },
+    {
+      "hanzi": "全力",
+      "pinyin": "quánlì",
+      "arti": "segenap tenaga",
+      "contoh": {
+        "hanzi": "我们全力支持你。",
+        "pinyin": "Wǒmen quánlì zhīchí nǐ.",
+        "arti": "Kami mendukungmu sepenuh tenaga."
+      },
+      "audio": "kata/5168-529b"
+    },
+    {
+      "hanzi": "轻易",
+      "pinyin": "qīngyì",
+      "arti": "dengan mudah; gampang",
+      "contoh": {
+        "hanzi": "别轻易放弃。",
+        "pinyin": "Bié qīngyì fàngqì.",
+        "arti": "Jangan mudah menyerah."
+      },
+      "audio": "kata/8f7b-6613"
+    },
+    {
+      "hanzi": "犹豫",
+      "pinyin": "yóuyù",
+      "arti": "ragu-ragu",
+      "contoh": {
+        "hanzi": "他犹豫了一下才回答。",
+        "pinyin": "Tā yóuyù le yíxià cái huídá.",
+        "arti": "Dia ragu sejenak sebelum menjawab."
+      },
+      "audio": "kata/72b9-8c6b"
+    },
+    {
+      "hanzi": "等待",
+      "pinyin": "děngdài",
+      "arti": "menantikan",
+      "contoh": {
+        "hanzi": "我们在等待结果。",
+        "pinyin": "Wǒmen zài děngdài jiéguǒ.",
+        "arti": "Kami menantikan hasilnya."
+      },
+      "audio": "kata/7b49-5f85"
+    },
+    {
+      "hanzi": "等候",
+      "pinyin": "děnghòu",
+      "arti": "menunggu (resmi)",
+      "contoh": {
+        "hanzi": "请在大厅等候。",
+        "pinyin": "Qǐng zài dàtīng děnghòu.",
+        "arti": "Silakan menunggu di lobi."
+      },
+      "audio": "kata/7b49-5019"
+    }
+  ]
+}

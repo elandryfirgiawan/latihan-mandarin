@@ -1,0 +1,300 @@
+{
+  "id": "manfaat",
+  "judul": "Fungsi dan kegunaan",
+  "ringkasan": "Praktis, bermanfaat, layak pakai, dan membutuhkan.",
+  "tataBahasa": [
+    {
+      "judul": "Menghemat dengan 省",
+      "pola": "省 + yang dihemat",
+      "isi": "省 berarti “menghemat”. Sebagai kata benda, 省 adalah “provinsi”.",
+      "contoh": [
+        {
+          "hanzi": "坐公交车能省钱。",
+          "pinyin": "Zuò gōngjiāochē néng shěng qián.",
+          "arti": "Naik bus bisa menghemat uang."
+        },
+        {
+          "hanzi": "这样做很省时间。",
+          "pinyin": "Zhèyàng zuò hěn shěng shíjiān.",
+          "arti": "Cara ini menghemat waktu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "功能",
+      "pinyin": "gōngnéng",
+      "arti": "fungsi (alat)",
+      "contoh": {
+        "hanzi": "这个手机功能很多。",
+        "pinyin": "Zhège shǒujī gōngnéng hěn duō.",
+        "arti": "Ponsel ini banyak fungsinya."
+      },
+      "audio": "kata/529f-80fd"
+    },
+    {
+      "hanzi": "用途",
+      "pinyin": "yòngtú",
+      "arti": "kegunaan",
+      "contoh": {
+        "hanzi": "竹子的用途很广。",
+        "pinyin": "Zhúzi de yòngtú hěn guǎng.",
+        "arti": "Kegunaan bambu luas."
+      },
+      "audio": "kata/7528-9014"
+    },
+    {
+      "hanzi": "实用",
+      "pinyin": "shíyòng",
+      "arti": "praktis; berguna",
+      "contoh": {
+        "hanzi": "这份礼物很实用。",
+        "pinyin": "Zhè fèn lǐwù hěn shíyòng.",
+        "arti": "Hadiah ini praktis."
+      },
+      "audio": "kata/5b9e-7528"
+    },
+    {
+      "hanzi": "适用",
+      "pinyin": "shìyòng",
+      "arti": "berlaku untuk; dapat dipakai",
+      "contoh": {
+        "hanzi": "这个方法适用于所有人。",
+        "pinyin": "Zhège fāngfǎ shìyòng yú suǒyǒu rén.",
+        "arti": "Metode ini berlaku untuk semua orang."
+      }
+    },
+    {
+      "hanzi": "试用",
+      "pinyin": "shìyòng",
+      "arti": "mencoba memakai",
+      "contoh": {
+        "hanzi": "您可以免费试用一个月。",
+        "pinyin": "Nín kěyǐ miǎnfèi shìyòng yí gè yuè.",
+        "arti": "Anda bisa mencoba gratis selama sebulan."
+      },
+      "audio": "kata/8bd5-7528"
+    },
+    {
+      "hanzi": "应用",
+      "pinyin": "yìngyòng",
+      "arti": "aplikasi; menerapkan",
+      "contoh": {
+        "hanzi": "这个应用可以学汉语。",
+        "pinyin": "Zhège yìngyòng kěyǐ xué Hànyǔ.",
+        "arti": "Aplikasi ini bisa untuk belajar Mandarin."
+      },
+      "audio": "kata/5e94-7528"
+    },
+    {
+      "hanzi": "运用",
+      "pinyin": "yùnyòng",
+      "arti": "mempergunakan (ilmu)",
+      "contoh": {
+        "hanzi": "他会运用所学的知识。",
+        "pinyin": "Tā huì yùnyòng suǒ xué de zhīshi.",
+        "arti": "Dia bisa menerapkan ilmu yang dipelajari."
+      },
+      "audio": "kata/8fd0-7528"
+    },
+    {
+      "hanzi": "采用",
+      "pinyin": "cǎiyòng",
+      "arti": "memakai; mengadopsi",
+      "contoh": {
+        "hanzi": "学校采用了新教材。",
+        "pinyin": "Xuéxiào cǎiyòng le xīn jiàocái.",
+        "arti": "Sekolah memakai bahan ajar baru."
+      },
+      "audio": "kata/91c7-7528"
+    },
+    {
+      "hanzi": "操作",
+      "pinyin": "cāozuò",
+      "arti": "mengoperasikan",
+      "contoh": {
+        "hanzi": "这台机器操作很简单。",
+        "pinyin": "Zhè tái jīqì cāozuò hěn jiǎndān.",
+        "arti": "Mesin ini mudah dioperasikan."
+      },
+      "audio": "kata/64cd-4f5c"
+    },
+    {
+      "hanzi": "便利",
+      "pinyin": "biànlì",
+      "arti": "kemudahan; mudah",
+      "contoh": {
+        "hanzi": "地铁给生活带来了便利。",
+        "pinyin": "Dìtiě gěi shēnghuó dài lái le biànlì.",
+        "arti": "MRT membawa kemudahan dalam hidup."
+      },
+      "audio": "kata/4fbf-5229"
+    },
+    {
+      "hanzi": "灵活",
+      "pinyin": "línghuó",
+      "arti": "luwes; lincah",
+      "contoh": {
+        "hanzi": "工作时间很灵活。",
+        "pinyin": "Gōngzuò shíjiān hěn línghuó.",
+        "arti": "Jam kerjanya luwes."
+      },
+      "audio": "kata/7075-6d3b"
+    },
+    {
+      "hanzi": "有利",
+      "pinyin": "yǒulì",
+      "arti": "menguntungkan",
+      "contoh": {
+        "hanzi": "这个决定对我们有利。",
+        "pinyin": "Zhège juédìng duì wǒmen yǒulì.",
+        "arti": "Keputusan ini menguntungkan kita."
+      },
+      "audio": "kata/6709-5229"
+    },
+    {
+      "hanzi": "有力",
+      "pinyin": "yǒulì",
+      "arti": "kuat; bertenaga",
+      "contoh": {
+        "hanzi": "他的手很有力。",
+        "pinyin": "Tā de shǒu hěn yǒulì.",
+        "arti": "Tangannya kuat."
+      },
+      "audio": "kata/6709-529b"
+    },
+    {
+      "hanzi": "不利",
+      "pinyin": "búlì",
+      "arti": "merugikan; tidak menguntungkan",
+      "contoh": {
+        "hanzi": "天气对比赛不利。",
+        "pinyin": "Tiānqì duì bǐsài búlì.",
+        "arti": "Cuacanya tidak menguntungkan pertandingan."
+      },
+      "audio": "kata/4e0d-5229"
+    },
+    {
+      "hanzi": "优势",
+      "pinyin": "yōushì",
+      "arti": "keunggulan",
+      "contoh": {
+        "hanzi": "会说汉语是他的优势。",
+        "pinyin": "Huì shuō Hànyǔ shì tā de yōushì.",
+        "arti": "Bisa berbahasa Mandarin adalah keunggulannya."
+      },
+      "audio": "kata/4f18-52bf"
+    },
+    {
+      "hanzi": "长处",
+      "pinyin": "chángchù",
+      "arti": "kelebihan (seseorang)",
+      "contoh": {
+        "hanzi": "每个人都有自己的长处。",
+        "pinyin": "Měi gè rén dōu yǒu zìjǐ de chángchù.",
+        "arti": "Setiap orang punya kelebihan."
+      },
+      "audio": "kata/957f-5904"
+    },
+    {
+      "hanzi": "短处",
+      "pinyin": "duǎnchù",
+      "arti": "kekurangan (seseorang)",
+      "contoh": {
+        "hanzi": "他知道自己的短处。",
+        "pinyin": "Tā zhīdào zìjǐ de duǎnchù.",
+        "arti": "Dia tahu kekurangannya."
+      },
+      "audio": "kata/77ed-5904"
+    },
+    {
+      "hanzi": "毛病",
+      "pinyin": "máobìng",
+      "arti": "gangguan; kebiasaan buruk",
+      "contoh": {
+        "hanzi": "电脑又出毛病了。",
+        "pinyin": "Diànnǎo yòu chū máobìng le.",
+        "arti": "Komputernya bermasalah lagi."
+      },
+      "audio": "kata/6bdb-75c5"
+    },
+    {
+      "hanzi": "需求",
+      "pinyin": "xūqiú",
+      "arti": "kebutuhan; permintaan",
+      "contoh": {
+        "hanzi": "市场需求很大。",
+        "pinyin": "Shìchǎng xūqiú hěn dà.",
+        "arti": "Permintaan pasar besar."
+      },
+      "audio": "kata/9700-6c42"
+    },
+    {
+      "hanzi": "需",
+      "pinyin": "xū",
+      "arti": "perlu (tulisan)",
+      "contoh": {
+        "hanzi": "入场需带证件。",
+        "pinyin": "Rù chǎng xū dài zhèngjiàn.",
+        "arti": "Masuk perlu membawa identitas."
+      },
+      "audio": "suku/xu1"
+    },
+    {
+      "hanzi": "急需",
+      "pinyin": "jíxū",
+      "arti": "sangat membutuhkan",
+      "contoh": {
+        "hanzi": "医院急需护士。",
+        "pinyin": "Yīyuàn jíxū hùshi.",
+        "arti": "Rumah sakit sangat membutuhkan perawat."
+      },
+      "audio": "kata/6025-9700"
+    },
+    {
+      "hanzi": "必需",
+      "pinyin": "bìxū",
+      "arti": "sangat diperlukan (barang)",
+      "contoh": {
+        "hanzi": "手机成了生活必需品。",
+        "pinyin": "Shǒujī chéng le shēnghuó bìxū pǐn.",
+        "arti": "Ponsel menjadi kebutuhan hidup."
+      },
+      "audio": "kata/5fc5-9700"
+    },
+    {
+      "hanzi": "必要",
+      "pinyin": "bìyào",
+      "arti": "diperlukan; keharusan",
+      "contoh": {
+        "hanzi": "没有必要生气。",
+        "pinyin": "Méiyǒu bìyào shēngqì.",
+        "arti": "Tidak perlu marah."
+      },
+      "audio": "kata/5fc5-8981"
+    },
+    {
+      "hanzi": "必",
+      "pinyin": "bì",
+      "arti": "pasti; harus (ringkas)",
+      "contoh": {
+        "hanzi": "这本书是学生必读的。",
+        "pinyin": "Zhè běn shū shì xuésheng bì dú de.",
+        "arti": "Buku ini wajib dibaca siswa."
+      },
+      "audio": "suku/bi4"
+    },
+    {
+      "hanzi": "应当",
+      "pinyin": "yīngdāng",
+      "arti": "semestinya",
+      "contoh": {
+        "hanzi": "我们应当帮助别人。",
+        "pinyin": "Wǒmen yīngdāng bāngzhù biérén.",
+        "arti": "Semestinya kita membantu orang lain."
+      },
+      "audio": "kata/5e94-5f53"
+    }
+  ]
+}

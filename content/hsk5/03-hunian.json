@@ -1,0 +1,262 @@
+{
+  "id": "hunian",
+  "judul": "Tempat tinggal",
+  "ringkasan": "Apartemen, kamar tidur, perabot, dan perbaikan rumah.",
+  "tataBahasa": [
+    {
+      "judul": "Menghitung benda datar dengan 面",
+      "pola": "angka + 面 + benda",
+      "isi": "面 menjadi kata penggolong untuk benda yang punya permukaan rata, seperti cermin, dinding, dan bendera.",
+      "contoh": [
+        {
+          "hanzi": "墙上有一面镜子。",
+          "pinyin": "Qiáng shang yǒu yí miàn jìngzi.",
+          "arti": "Di dinding ada sebuah cermin."
+        },
+        {
+          "hanzi": "这面墙是白色的。",
+          "pinyin": "Zhè miàn qiáng shì báisè de.",
+          "arti": "Dinding ini berwarna putih."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "公寓",
+      "pinyin": "gōngyù",
+      "arti": "apartemen",
+      "contoh": {
+        "hanzi": "他租了一套公寓。",
+        "pinyin": "Tā zū le yí tào gōngyù.",
+        "arti": "Dia menyewa sebuah apartemen."
+      }
+    },
+    {
+      "hanzi": "宿舍",
+      "pinyin": "sùshè",
+      "arti": "asrama",
+      "contoh": {
+        "hanzi": "我们宿舍住四个人。",
+        "pinyin": "Wǒmen sùshè zhù sì gè rén.",
+        "arti": "Asrama kami diisi empat orang."
+      },
+      "audio": "kata/5bbf-820d"
+    },
+    {
+      "hanzi": "卧室",
+      "pinyin": "wòshì",
+      "arti": "kamar tidur",
+      "contoh": {
+        "hanzi": "卧室里只有一张床。",
+        "pinyin": "Wòshì li zhǐ yǒu yì zhāng chuáng.",
+        "arti": "Di kamar tidur hanya ada satu ranjang."
+      },
+      "audio": "kata/5367-5ba4"
+    },
+    {
+      "hanzi": "书房",
+      "pinyin": "shūfáng",
+      "arti": "ruang kerja; ruang baca",
+      "contoh": {
+        "hanzi": "爸爸在书房工作。",
+        "pinyin": "Bàba zài shūfáng gōngzuò.",
+        "arti": "Ayah bekerja di ruang baca."
+      }
+    },
+    {
+      "hanzi": "阳台",
+      "pinyin": "yángtái",
+      "arti": "balkon",
+      "contoh": {
+        "hanzi": "阳台上种了很多花。",
+        "pinyin": "Yángtái shang zhòng le hěn duō huā.",
+        "arti": "Di balkon ditanam banyak bunga."
+      }
+    },
+    {
+      "hanzi": "窗台",
+      "pinyin": "chuāngtái",
+      "arti": "ambang jendela",
+      "contoh": {
+        "hanzi": "小猫喜欢坐在窗台上。",
+        "pinyin": "Xiǎo māo xǐhuan zuò zài chuāngtái shang.",
+        "arti": "Anak kucing suka duduk di ambang jendela."
+      },
+      "audio": "kata/7a97-53f0"
+    },
+    {
+      "hanzi": "台阶",
+      "pinyin": "táijiē",
+      "arti": "anak tangga",
+      "contoh": {
+        "hanzi": "小心，前面有台阶。",
+        "pinyin": "Xiǎoxīn, qiánmiàn yǒu táijiē.",
+        "arti": "Hati-hati, di depan ada anak tangga."
+      },
+      "audio": "kata/53f0-9636"
+    },
+    {
+      "hanzi": "墙",
+      "pinyin": "qiáng",
+      "arti": "dinding",
+      "contoh": {
+        "hanzi": "墙上挂着一张照片。",
+        "pinyin": "Qiáng shang guà zhe yì zhāng zhàopiàn.",
+        "arti": "Di dinding tergantung sebuah foto."
+      },
+      "audio": "suku/qiang2"
+    },
+    {
+      "hanzi": "柜子",
+      "pinyin": "guìzi",
+      "arti": "lemari",
+      "contoh": {
+        "hanzi": "衣服都放在柜子里了。",
+        "pinyin": "Yīfu dōu fàng zài guìzi li le.",
+        "arti": "Bajunya sudah ditaruh di lemari."
+      },
+      "audio": "kata/67dc-5b50"
+    },
+    {
+      "hanzi": "书架",
+      "pinyin": "shūjià",
+      "arti": "rak buku",
+      "contoh": {
+        "hanzi": "书架上放满了书。",
+        "pinyin": "Shūjià shang fàng mǎn le shū.",
+        "arti": "Rak bukunya penuh buku."
+      },
+      "audio": "kata/4e66-67b6"
+    },
+    {
+      "hanzi": "台灯",
+      "pinyin": "táidēng",
+      "arti": "lampu meja",
+      "contoh": {
+        "hanzi": "台灯坏了，得买新的。",
+        "pinyin": "Táidēng huài le, děi mǎi xīn de.",
+        "arti": "Lampu mejanya rusak, harus beli yang baru."
+      }
+    },
+    {
+      "hanzi": "床单",
+      "pinyin": "chuángdān",
+      "arti": "seprai",
+      "contoh": {
+        "hanzi": "我每周换一次床单。",
+        "pinyin": "Wǒ měi zhōu huàn yí cì chuángdān.",
+        "arti": "Saya mengganti seprai seminggu sekali."
+      },
+      "audio": "kata/5e8a-5355"
+    },
+    {
+      "hanzi": "被子",
+      "pinyin": "bèizi",
+      "arti": "selimut",
+      "contoh": {
+        "hanzi": "天冷了，多盖一条被子。",
+        "pinyin": "Tiān lěng le, duō gài yì tiáo bèizi.",
+        "arti": "Udara dingin, pakai selimut tambahan."
+      },
+      "audio": "kata/88ab-5b50"
+    },
+    {
+      "hanzi": "玻璃",
+      "pinyin": "bōli",
+      "arti": "kaca",
+      "contoh": {
+        "hanzi": "小心玻璃，别碰！",
+        "pinyin": "Xiǎoxīn bōli, bié pèng!",
+        "arti": "Hati-hati kaca, jangan disentuh!"
+      },
+      "audio": "kata/73bb-7483"
+    },
+    {
+      "hanzi": "锁",
+      "pinyin": "suǒ",
+      "arti": "mengunci; gembok",
+      "contoh": {
+        "hanzi": "出门别忘了锁门。",
+        "pinyin": "Chūmén bié wàng le suǒ mén.",
+        "arti": "Jangan lupa mengunci pintu saat keluar."
+      },
+      "audio": "suku/suo3"
+    },
+    {
+      "hanzi": "盆",
+      "pinyin": "pén",
+      "arti": "baskom; pot",
+      "contoh": {
+        "hanzi": "盆里的花开了。",
+        "pinyin": "Pén li de huā kāi le.",
+        "arti": "Bunga di pot sudah mekar."
+      },
+      "audio": "suku/pen2"
+    },
+    {
+      "hanzi": "装修",
+      "pinyin": "zhuāngxiū",
+      "arti": "merenovasi",
+      "contoh": {
+        "hanzi": "新房子还在装修。",
+        "pinyin": "Xīn fángzi hái zài zhuāngxiū.",
+        "arti": "Rumah barunya masih direnovasi."
+      }
+    },
+    {
+      "hanzi": "装饰",
+      "pinyin": "zhuāngshì",
+      "arti": "menghias; hiasan",
+      "contoh": {
+        "hanzi": "我们用气球装饰客厅。",
+        "pinyin": "Wǒmen yòng qìqiú zhuāngshì kètīng.",
+        "arti": "Kami menghias ruang tamu dengan balon."
+      },
+      "audio": "kata/88c5-9970"
+    },
+    {
+      "hanzi": "住房",
+      "pinyin": "zhùfáng",
+      "arti": "perumahan; hunian",
+      "contoh": {
+        "hanzi": "大城市的住房很紧张。",
+        "pinyin": "Dà chéngshì de zhùfáng hěn jǐnzhāng.",
+        "arti": "Hunian di kota besar sangat terbatas."
+      },
+      "audio": "kata/4f4f-623f"
+    },
+    {
+      "hanzi": "居住",
+      "pinyin": "jūzhù",
+      "arti": "bermukim",
+      "contoh": {
+        "hanzi": "这里适合老年人居住。",
+        "pinyin": "Zhèlǐ shìhé lǎonián rén jūzhù.",
+        "arti": "Tempat ini cocok dihuni lansia."
+      },
+      "audio": "kata/5c45-4f4f"
+    },
+    {
+      "hanzi": "租金",
+      "pinyin": "zūjīn",
+      "arti": "uang sewa",
+      "contoh": {
+        "hanzi": "租金每三个月付一次。",
+        "pinyin": "Zūjīn měi sān gè yuè fù yí cì.",
+        "arti": "Uang sewa dibayar tiga bulan sekali."
+      },
+      "audio": "kata/79df-91d1"
+    },
+    {
+      "hanzi": "押金",
+      "pinyin": "yājīn",
+      "arti": "uang jaminan",
+      "contoh": {
+        "hanzi": "退房的时候会退还押金。",
+        "pinyin": "Tuì fáng de shíhou huì tuìhuán yājīn.",
+        "arti": "Uang jaminan dikembalikan saat keluar."
+      }
+    }
+  ]
+}

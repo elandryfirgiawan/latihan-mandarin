@@ -1,0 +1,271 @@
+{
+  "id": "perayaan",
+  "judul": "Perayaan dan upacara",
+  "ringkasan": "Malam tahun baru, hari jadi, pembukaan, dan keberuntungan.",
+  "tataBahasa": [
+    {
+      "judul": "Mengucapkan harapan dengan 祝",
+      "pola": "祝 + orang + harapan",
+      "isi": "Ucapan selamat dan doa dimulai dengan 祝, langsung diikuti orang dan harapannya.",
+      "contoh": [
+        {
+          "hanzi": "祝你生日快乐！",
+          "pinyin": "Zhù nǐ shēngrì kuàilè!",
+          "arti": "Selamat ulang tahun!"
+        },
+        {
+          "hanzi": "祝大家身体健康。",
+          "pinyin": "Zhù dàjiā shēntǐ jiànkāng.",
+          "arti": "Semoga semua sehat."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "除夕",
+      "pinyin": "chúxī",
+      "arti": "malam tahun baru Imlek",
+      "contoh": {
+        "hanzi": "除夕全家一起吃饭。",
+        "pinyin": "Chúxī quán jiā yìqǐ chī fàn.",
+        "arti": "Malam tahun baru Imlek seluruh keluarga makan bersama."
+      },
+      "audio": "kata/9664-5915"
+    },
+    {
+      "hanzi": "年夜饭",
+      "pinyin": "niányèfàn",
+      "arti": "jamuan malam tahun baru Imlek",
+      "contoh": {
+        "hanzi": "妈妈准备了丰富的年夜饭。",
+        "pinyin": "Māma zhǔnbèi le fēngfù de niányèfàn.",
+        "arti": "Ibu menyiapkan jamuan tahun baru yang berlimpah."
+      }
+    },
+    {
+      "hanzi": "元旦",
+      "pinyin": "Yuándàn",
+      "arti": "1 Januari",
+      "contoh": {
+        "hanzi": "元旦放一天假。",
+        "pinyin": "Yuándàn fàng yì tiān jià.",
+        "arti": "Tanggal 1 Januari libur sehari."
+      },
+      "audio": "kata/5143-65e6"
+    },
+    {
+      "hanzi": "国庆",
+      "pinyin": "guóqìng",
+      "arti": "hari nasional",
+      "contoh": {
+        "hanzi": "国庆节放七天假。",
+        "pinyin": "Guóqìng Jié fàng qī tiān jià.",
+        "arti": "Hari nasional libur tujuh hari."
+      }
+    },
+    {
+      "hanzi": "纪念",
+      "pinyin": "jìniàn",
+      "arti": "memperingati; kenang-kenangan",
+      "contoh": {
+        "hanzi": "我们拍照留作纪念。",
+        "pinyin": "Wǒmen pāizhào liú zuò jìniàn.",
+        "arti": "Kami berfoto untuk kenang-kenangan."
+      },
+      "audio": "kata/7eaa-5ff5"
+    },
+    {
+      "hanzi": "纪念日",
+      "pinyin": "jìniànrì",
+      "arti": "hari peringatan",
+      "contoh": {
+        "hanzi": "今天是他们的结婚纪念日。",
+        "pinyin": "Jīntiān shì tāmen de jiéhūn jìniànrì.",
+        "arti": "Hari ini ulang tahun pernikahan mereka."
+      }
+    },
+    {
+      "hanzi": "周年",
+      "pinyin": "zhōunián",
+      "arti": "ulang tahun ke- (peringatan)",
+      "contoh": {
+        "hanzi": "公司成立十周年了。",
+        "pinyin": "Gōngsī chénglì shí zhōunián le.",
+        "arti": "Perusahaan sudah berdiri sepuluh tahun."
+      },
+      "audio": "kata/5468-5e74"
+    },
+    {
+      "hanzi": "福",
+      "pinyin": "fú",
+      "arti": "berkah; keberuntungan",
+      "contoh": {
+        "hanzi": "门上贴着“福”字。",
+        "pinyin": "Mén shang tiē zhe \"fú\" zì.",
+        "arti": "Di pintu tertempel huruf \"berkah\"."
+      },
+      "audio": "suku/fu2"
+    },
+    {
+      "hanzi": "好运",
+      "pinyin": "hǎoyùn",
+      "arti": "nasib baik",
+      "contoh": {
+        "hanzi": "祝你好运！",
+        "pinyin": "Zhù nǐ hǎoyùn!",
+        "arti": "Semoga beruntung!"
+      }
+    },
+    {
+      "hanzi": "运气",
+      "pinyin": "yùnqi",
+      "arti": "keberuntungan; nasib",
+      "contoh": {
+        "hanzi": "我今天运气很好。",
+        "pinyin": "Wǒ jīntiān yùnqi hěn hǎo.",
+        "arti": "Saya beruntung hari ini."
+      },
+      "audio": "kata/8fd0-6c14"
+    },
+    {
+      "hanzi": "幸运",
+      "pinyin": "xìngyùn",
+      "arti": "beruntung",
+      "contoh": {
+        "hanzi": "能认识你我很幸运。",
+        "pinyin": "Néng rènshi nǐ wǒ hěn xìngyùn.",
+        "arti": "Saya beruntung bisa mengenalmu."
+      },
+      "audio": "kata/5e78-8fd0"
+    },
+    {
+      "hanzi": "不幸",
+      "pinyin": "búxìng",
+      "arti": "malang; kemalangan",
+      "contoh": {
+        "hanzi": "他遇到了不幸的事。",
+        "pinyin": "Tā yùdào le búxìng de shì.",
+        "arti": "Dia mengalami kemalangan."
+      },
+      "audio": "kata/4e0d-5e78"
+    },
+    {
+      "hanzi": "开幕",
+      "pinyin": "kāimù",
+      "arti": "dibuka (acara)",
+      "contoh": {
+        "hanzi": "展览明天开幕。",
+        "pinyin": "Zhǎnlǎn míngtiān kāimù.",
+        "arti": "Pameran dibuka besok."
+      },
+      "audio": "kata/5f00-5e55"
+    },
+    {
+      "hanzi": "开幕式",
+      "pinyin": "kāimùshì",
+      "arti": "upacara pembukaan",
+      "contoh": {
+        "hanzi": "开幕式非常精彩。",
+        "pinyin": "Kāimùshì fēicháng jīngcǎi.",
+        "arti": "Upacara pembukaannya memukau."
+      }
+    },
+    {
+      "hanzi": "闭幕式",
+      "pinyin": "bìmùshì",
+      "arti": "upacara penutupan",
+      "contoh": {
+        "hanzi": "闭幕式在晚上举行。",
+        "pinyin": "Bìmùshì zài wǎnshang jǔxíng.",
+        "arti": "Upacara penutupan diadakan malam hari."
+      },
+      "audio": "kata/95ed-5e55-5f0f"
+    },
+    {
+      "hanzi": "大会",
+      "pinyin": "dàhuì",
+      "arti": "sidang besar; kongres",
+      "contoh": {
+        "hanzi": "学校开了全体大会。",
+        "pinyin": "Xuéxiào kāi le quántǐ dàhuì.",
+        "arti": "Sekolah mengadakan rapat besar."
+      },
+      "audio": "kata/5927-4f1a"
+    },
+    {
+      "hanzi": "迎接",
+      "pinyin": "yíngjiē",
+      "arti": "menyambut",
+      "contoh": {
+        "hanzi": "我们准备迎接新年。",
+        "pinyin": "Wǒmen zhǔnbèi yíngjiē xīnnián.",
+        "arti": "Kami bersiap menyambut tahun baru."
+      },
+      "audio": "kata/8fce-63a5"
+    },
+    {
+      "hanzi": "迎",
+      "pinyin": "yíng",
+      "arti": "menyongsong",
+      "contoh": {
+        "hanzi": "他高兴地迎了出来。",
+        "pinyin": "Tā gāoxìng de yíng le chūlái.",
+        "arti": "Dia keluar menyongsong dengan gembira."
+      },
+      "audio": "suku/ying2"
+    },
+    {
+      "hanzi": "赠",
+      "pinyin": "zèng",
+      "arti": "memberi (hadiah; ringkas)",
+      "contoh": {
+        "hanzi": "买一赠一。",
+        "pinyin": "Mǎi yī zèng yī.",
+        "arti": "Beli satu gratis satu."
+      },
+      "audio": "suku/zeng4"
+    },
+    {
+      "hanzi": "赠送",
+      "pinyin": "zèngsòng",
+      "arti": "menghadiahkan",
+      "contoh": {
+        "hanzi": "商店赠送了一份小礼物。",
+        "pinyin": "Shāngdiàn zèngsòng le yí fèn xiǎo lǐwù.",
+        "arti": "Toko menghadiahkan sebuah kado kecil."
+      },
+      "audio": "kata/8d60-9001"
+    },
+    {
+      "hanzi": "合影",
+      "pinyin": "héyǐng",
+      "arti": "foto bersama",
+      "contoh": {
+        "hanzi": "这是我们班的合影。",
+        "pinyin": "Zhè shì wǒmen bān de héyǐng.",
+        "arti": "Ini foto bersama kelas kami."
+      }
+    },
+    {
+      "hanzi": "相册",
+      "pinyin": "xiàngcè",
+      "arti": "album foto",
+      "contoh": {
+        "hanzi": "相册里都是旧照片。",
+        "pinyin": "Xiàngcè li dōu shì jiù zhàopiàn.",
+        "arti": "Albumnya berisi foto-foto lama."
+      }
+    },
+    {
+      "hanzi": "亲朋好友",
+      "pinyin": "qīnpéng-hǎoyǒu",
+      "arti": "sanak saudara dan teman",
+      "contoh": {
+        "hanzi": "亲朋好友都来了。",
+        "pinyin": "Qīnpéng-hǎoyǒu dōu lái le.",
+        "arti": "Sanak saudara dan teman-teman semua datang."
+      }
+    }
+  ]
+}

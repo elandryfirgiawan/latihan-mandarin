@@ -1,0 +1,277 @@
+{
+  "id": "pembangunan",
+  "judul": "Membangun dan memperbaiki",
+  "ringkasan": "Bangunan, proyek, fasilitas, dan perawatan.",
+  "tataBahasa": [
+    {
+      "judul": "Terbuat dari dengan 用…做的",
+      "pola": "用 + bahan + 做的",
+      "isi": "Bahan suatu benda disebut dengan 用, dan kalimatnya biasanya memakai 是…的.",
+      "contoh": [
+        {
+          "hanzi": "这座桥是用石头做的。",
+          "pinyin": "Zhè zuò qiáo shì yòng shítou zuò de.",
+          "arti": "Jembatan ini terbuat dari batu."
+        },
+        {
+          "hanzi": "这张桌子是用木头做的。",
+          "pinyin": "Zhè zhāng zhuōzi shì yòng mùtou zuò de.",
+          "arti": "Meja ini terbuat dari kayu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "建筑",
+      "pinyin": "jiànzhù",
+      "arti": "bangunan; arsitektur",
+      "contoh": {
+        "hanzi": "这座建筑很有特色。",
+        "pinyin": "Zhè zuò jiànzhù hěn yǒu tèsè.",
+        "arti": "Bangunan ini punya ciri khas."
+      },
+      "audio": "kata/5efa-7b51"
+    },
+    {
+      "hanzi": "建",
+      "pinyin": "jiàn",
+      "arti": "mendirikan (ringkas)",
+      "contoh": {
+        "hanzi": "这里要建一个公园。",
+        "pinyin": "Zhèlǐ yào jiàn yí gè gōngyuán.",
+        "arti": "Di sini akan dibangun taman."
+      },
+      "audio": "suku/jian4"
+    },
+    {
+      "hanzi": "建造",
+      "pinyin": "jiànzào",
+      "arti": "membangun (gedung, kapal)",
+      "contoh": {
+        "hanzi": "这座桥建造了三年。",
+        "pinyin": "Zhè zuò qiáo jiànzào le sān nián.",
+        "arti": "Jembatan ini dibangun selama tiga tahun."
+      },
+      "audio": "kata/5efa-9020"
+    },
+    {
+      "hanzi": "建设",
+      "pinyin": "jiànshè",
+      "arti": "membangun (negara, kota); pembangunan",
+      "contoh": {
+        "hanzi": "大家一起建设家乡。",
+        "pinyin": "Dàjiā yìqǐ jiànshè jiāxiāng.",
+        "arti": "Bersama-sama membangun kampung halaman."
+      },
+      "audio": "kata/5efa-8bbe"
+    },
+    {
+      "hanzi": "建立",
+      "pinyin": "jiànlì",
+      "arti": "membentuk; mendirikan (hubungan, lembaga)",
+      "contoh": {
+        "hanzi": "两国建立了友好关系。",
+        "pinyin": "Liǎng guó jiànlì le yǒuhǎo guānxì.",
+        "arti": "Kedua negara membentuk hubungan persahabatan."
+      },
+      "audio": "kata/5efa-7acb"
+    },
+    {
+      "hanzi": "修建",
+      "pinyin": "xiūjiàn",
+      "arti": "membangun (jalan, rel)",
+      "contoh": {
+        "hanzi": "政府要修建一条铁路。",
+        "pinyin": "Zhèngfǔ yào xiūjiàn yì tiáo tiělù.",
+        "arti": "Pemerintah akan membangun jalur kereta."
+      },
+      "audio": "kata/4fee-5efa"
+    },
+    {
+      "hanzi": "工程",
+      "pinyin": "gōngchéng",
+      "arti": "proyek pembangunan",
+      "contoh": {
+        "hanzi": "这个工程很大。",
+        "pinyin": "Zhège gōngchéng hěn dà.",
+        "arti": "Proyek ini besar."
+      },
+      "audio": "kata/5de5-7a0b"
+    },
+    {
+      "hanzi": "设计",
+      "pinyin": "shèjì",
+      "arti": "merancang; desain",
+      "contoh": {
+        "hanzi": "这座楼是他设计的。",
+        "pinyin": "Zhè zuò lóu shì tā shèjì de.",
+        "arti": "Gedung ini dirancang olehnya."
+      },
+      "audio": "kata/8bbe-8ba1"
+    },
+    {
+      "hanzi": "设备",
+      "pinyin": "shèbèi",
+      "arti": "peralatan",
+      "contoh": {
+        "hanzi": "医院买了新设备。",
+        "pinyin": "Yīyuàn mǎi le xīn shèbèi.",
+        "arti": "Rumah sakit membeli peralatan baru."
+      },
+      "audio": "kata/8bbe-5907"
+    },
+    {
+      "hanzi": "设施",
+      "pinyin": "shèshī",
+      "arti": "fasilitas",
+      "contoh": {
+        "hanzi": "小区的设施很完善。",
+        "pinyin": "Xiǎoqū de shèshī hěn wánshàn.",
+        "arti": "Fasilitas kompleks ini lengkap."
+      },
+      "audio": "kata/8bbe-65bd"
+    },
+    {
+      "hanzi": "设立",
+      "pinyin": "shèlì",
+      "arti": "mengadakan; membentuk (lembaga)",
+      "contoh": {
+        "hanzi": "学校设立了奖学金。",
+        "pinyin": "Xuéxiào shèlì le jiǎngxuéjīn.",
+        "arti": "Sekolah mengadakan beasiswa."
+      },
+      "audio": "kata/8bbe-7acb"
+    },
+    {
+      "hanzi": "成立",
+      "pinyin": "chénglì",
+      "arti": "berdiri; dibentuk",
+      "contoh": {
+        "hanzi": "公司是去年成立的。",
+        "pinyin": "Gōngsī shì qùnián chénglì de.",
+        "arti": "Perusahaan ini berdiri tahun lalu."
+      },
+      "audio": "kata/6210-7acb"
+    },
+    {
+      "hanzi": "房屋",
+      "pinyin": "fángwū",
+      "arti": "bangunan rumah",
+      "contoh": {
+        "hanzi": "这些房屋都很旧。",
+        "pinyin": "Zhèxiē fángwū dōu hěn jiù.",
+        "arti": "Rumah-rumah ini tua."
+      },
+      "audio": "kata/623f-5c4b"
+    },
+    {
+      "hanzi": "物业",
+      "pinyin": "wùyè",
+      "arti": "pengelola gedung; properti",
+      "contoh": {
+        "hanzi": "灯坏了可以找物业。",
+        "pinyin": "Dēng huài le kěyǐ zhǎo wùyè.",
+        "arti": "Lampu rusak bisa menghubungi pengelola gedung."
+      }
+    },
+    {
+      "hanzi": "维修",
+      "pinyin": "wéixiū",
+      "arti": "perawatan; memperbaiki",
+      "contoh": {
+        "hanzi": "电梯正在维修。",
+        "pinyin": "Diàntī zhèngzài wéixiū.",
+        "arti": "Lift sedang diperbaiki."
+      },
+      "audio": "kata/7ef4-4fee"
+    },
+    {
+      "hanzi": "木头",
+      "pinyin": "mùtou",
+      "arti": "kayu",
+      "contoh": {
+        "hanzi": "这张桌子是木头做的。",
+        "pinyin": "Zhè zhāng zhuōzi shì mùtou zuò de.",
+        "arti": "Meja ini terbuat dari kayu."
+      },
+      "audio": "kata/6728-5934"
+    },
+    {
+      "hanzi": "更换",
+      "pinyin": "gēnghuàn",
+      "arti": "mengganti dengan yang baru",
+      "contoh": {
+        "hanzi": "空调需要更换。",
+        "pinyin": "Kōngtiáo xūyào gēnghuàn.",
+        "arti": "AC perlu diganti."
+      },
+      "audio": "kata/66f4-6362"
+    },
+    {
+      "hanzi": "固定",
+      "pinyin": "gùdìng",
+      "arti": "tetap; memasang kuat",
+      "contoh": {
+        "hanzi": "他没有固定的工作。",
+        "pinyin": "Tā méiyǒu gùdìng de gōngzuò.",
+        "arti": "Dia tidak punya pekerjaan tetap."
+      },
+      "audio": "kata/56fa-5b9a"
+    },
+    {
+      "hanzi": "漏",
+      "pinyin": "lòu",
+      "arti": "bocor",
+      "contoh": {
+        "hanzi": "屋子漏水了。",
+        "pinyin": "Wūzi lòu shuǐ le.",
+        "arti": "Rumahnya bocor."
+      },
+      "audio": "suku/lou4"
+    },
+    {
+      "hanzi": "关闭",
+      "pinyin": "guānbì",
+      "arti": "menutup (resmi)",
+      "contoh": {
+        "hanzi": "机场因为大雾关闭了。",
+        "pinyin": "Jīchǎng yīnwèi dà wù guānbì le.",
+        "arti": "Bandara ditutup karena kabut tebal."
+      },
+      "audio": "kata/5173-95ed"
+    },
+    {
+      "hanzi": "开通",
+      "pinyin": "kāitōng",
+      "arti": "membuka (jalur, layanan)",
+      "contoh": {
+        "hanzi": "新地铁明天开通。",
+        "pinyin": "Xīn dìtiě míngtiān kāitōng.",
+        "arti": "MRT baru dibuka besok."
+      }
+    },
+    {
+      "hanzi": "洞",
+      "pinyin": "dòng",
+      "arti": "lubang; gua",
+      "contoh": {
+        "hanzi": "墙上有一个洞。",
+        "pinyin": "Qiáng shang yǒu yí gè dòng.",
+        "arti": "Di dinding ada lubang."
+      },
+      "audio": "suku/dong4"
+    },
+    {
+      "hanzi": "占",
+      "pinyin": "zhàn",
+      "arti": "menempati; menduduki",
+      "contoh": {
+        "hanzi": "沙发占了很大地方。",
+        "pinyin": "Shāfā zhàn le hěn dà dìfang.",
+        "arti": "Sofanya memakan banyak tempat."
+      },
+      "audio": "suku/zhan4"
+    }
+  ]
+}

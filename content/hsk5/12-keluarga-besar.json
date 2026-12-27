@@ -1,0 +1,271 @@
+{
+  "id": "keluarga-besar",
+  "judul": "Keluarga dan pernikahan",
+  "ringkasan": "Pacaran, pengantin, suami istri, dan orang tersayang.",
+  "tataBahasa": [
+    {
+      "judul": "Menyebut anak ke berapa dengan 老",
+      "pola": "老 + angka",
+      "isi": "Dalam keluarga, 老大 adalah anak sulung, 老二 anak kedua, dan seterusnya.",
+      "contoh": [
+        {
+          "hanzi": "我是老大，他是老二。",
+          "pinyin": "Wǒ shì lǎodà, tā shì lǎo'èr.",
+          "arti": "Saya anak sulung, dia anak kedua."
+        },
+        {
+          "hanzi": "他家老三最聪明。",
+          "pinyin": "Tā jiā lǎosān zuì cōngming.",
+          "arti": "Anak ketiga di keluarganya paling pintar."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "恋爱",
+      "pinyin": "liàn'ài",
+      "arti": "berpacaran; percintaan",
+      "contoh": {
+        "hanzi": "他们大学时开始恋爱。",
+        "pinyin": "Tāmen dàxué shí kāishǐ liàn'ài.",
+        "arti": "Mereka mulai berpacaran saat kuliah."
+      },
+      "audio": "kata/604b-7231"
+    },
+    {
+      "hanzi": "失恋",
+      "pinyin": "shīliàn",
+      "arti": "patah hati; putus cinta",
+      "contoh": {
+        "hanzi": "他失恋了，心情很差。",
+        "pinyin": "Tā shīliàn le, xīnqíng hěn chà.",
+        "arti": "Dia patah hati, suasana hatinya buruk."
+      }
+    },
+    {
+      "hanzi": "分手",
+      "pinyin": "fēnshǒu",
+      "arti": "putus (hubungan)",
+      "contoh": {
+        "hanzi": "他们上个月分手了。",
+        "pinyin": "Tāmen shàng gè yuè fēnshǒu le.",
+        "arti": "Mereka putus bulan lalu."
+      }
+    },
+    {
+      "hanzi": "对象",
+      "pinyin": "duìxiàng",
+      "arti": "pacar; sasaran",
+      "contoh": {
+        "hanzi": "父母着急给他找对象。",
+        "pinyin": "Fùmǔ zháojí gěi tā zhǎo duìxiàng.",
+        "arti": "Orang tuanya ingin segera mencarikan pasangan untuknya."
+      },
+      "audio": "kata/5bf9-8c61"
+    },
+    {
+      "hanzi": "婚礼",
+      "pinyin": "hūnlǐ",
+      "arti": "pesta pernikahan",
+      "contoh": {
+        "hanzi": "婚礼在海边举行。",
+        "pinyin": "Hūnlǐ zài hǎibiān jǔxíng.",
+        "arti": "Pernikahan diadakan di tepi pantai."
+      }
+    },
+    {
+      "hanzi": "新郎",
+      "pinyin": "xīnláng",
+      "arti": "pengantin pria",
+      "contoh": {
+        "hanzi": "新郎今天很帅。",
+        "pinyin": "Xīnláng jīntiān hěn shuài.",
+        "arti": "Pengantin pria tampan hari ini."
+      },
+      "audio": "kata/65b0-90ce"
+    },
+    {
+      "hanzi": "新娘",
+      "pinyin": "xīnniáng",
+      "arti": "pengantin wanita",
+      "contoh": {
+        "hanzi": "新娘穿着白裙子。",
+        "pinyin": "Xīnniáng chuān zhe bái qúnzi.",
+        "arti": "Pengantin wanita memakai gaun putih."
+      },
+      "audio": "kata/65b0-5a18"
+    },
+    {
+      "hanzi": "新人",
+      "pinyin": "xīnrén",
+      "arti": "orang baru; kedua mempelai",
+      "contoh": {
+        "hanzi": "祝两位新人幸福！",
+        "pinyin": "Zhù liǎng wèi xīnrén xìngfú!",
+        "arti": "Semoga kedua mempelai bahagia!"
+      },
+      "audio": "kata/65b0-4eba"
+    },
+    {
+      "hanzi": "老公",
+      "pinyin": "lǎogōng",
+      "arti": "suami (percakapan)",
+      "contoh": {
+        "hanzi": "我老公在做饭。",
+        "pinyin": "Wǒ lǎogōng zài zuò fàn.",
+        "arti": "Suami saya sedang memasak."
+      }
+    },
+    {
+      "hanzi": "老婆",
+      "pinyin": "lǎopo",
+      "arti": "istri (percakapan)",
+      "contoh": {
+        "hanzi": "他老婆是律师。",
+        "pinyin": "Tā lǎopo shì lǜshī.",
+        "arti": "Istrinya pengacara."
+      },
+      "audio": "kata/8001-5a46"
+    },
+    {
+      "hanzi": "太太",
+      "pinyin": "tàitai",
+      "arti": "nyonya; istri",
+      "contoh": {
+        "hanzi": "张太太，请坐。",
+        "pinyin": "Zhāng tàitai, qǐng zuò.",
+        "arti": "Nyonya Zhang, silakan duduk."
+      },
+      "audio": "kata/592a-592a"
+    },
+    {
+      "hanzi": "夫妇",
+      "pinyin": "fūfù",
+      "arti": "pasangan suami istri (resmi)",
+      "contoh": {
+        "hanzi": "这对夫妇有两个孩子。",
+        "pinyin": "Zhè duì fūfù yǒu liǎng gè háizi.",
+        "arti": "Pasangan ini punya dua anak."
+      },
+      "audio": "kata/592b-5987"
+    },
+    {
+      "hanzi": "离婚",
+      "pinyin": "líhūn",
+      "arti": "bercerai",
+      "contoh": {
+        "hanzi": "他们离婚三年了。",
+        "pinyin": "Tāmen líhūn sān nián le.",
+        "arti": "Mereka sudah tiga tahun bercerai."
+      },
+      "audio": "kata/79bb-5a5a"
+    },
+    {
+      "hanzi": "儿女",
+      "pinyin": "érnǚ",
+      "arti": "putra-putri",
+      "contoh": {
+        "hanzi": "儿女都长大了。",
+        "pinyin": "Érnǚ dōu zhǎngdà le.",
+        "arti": "Putra-putrinya sudah besar."
+      },
+      "audio": "kata/513f-5973"
+    },
+    {
+      "hanzi": "子女",
+      "pinyin": "zǐnǚ",
+      "arti": "anak (resmi)",
+      "contoh": {
+        "hanzi": "他没有子女。",
+        "pinyin": "Tā méiyǒu zǐnǚ.",
+        "arti": "Dia tidak punya anak."
+      }
+    },
+    {
+      "hanzi": "外公",
+      "pinyin": "wàigōng",
+      "arti": "kakek dari pihak ibu",
+      "contoh": {
+        "hanzi": "外公住在农村。",
+        "pinyin": "Wàigōng zhù zài nóngcūn.",
+        "arti": "Kakek tinggal di pedesaan."
+      }
+    },
+    {
+      "hanzi": "外婆",
+      "pinyin": "wàipó",
+      "arti": "nenek dari pihak ibu",
+      "contoh": {
+        "hanzi": "外婆做的菜最好吃。",
+        "pinyin": "Wàipó zuò de cài zuì hǎochī.",
+        "arti": "Masakan nenek paling enak."
+      },
+      "audio": "kata/5916-5a46"
+    },
+    {
+      "hanzi": "姥姥",
+      "pinyin": "lǎolao",
+      "arti": "nenek dari pihak ibu (utara)",
+      "contoh": {
+        "hanzi": "姥姥给我讲故事。",
+        "pinyin": "Lǎolao gěi wǒ jiǎng gùshi.",
+        "arti": "Nenek menceritakan kisah kepada saya."
+      },
+      "audio": "kata/59e5-59e5"
+    },
+    {
+      "hanzi": "姥爷",
+      "pinyin": "lǎoye",
+      "arti": "kakek dari pihak ibu (utara)",
+      "contoh": {
+        "hanzi": "姥爷喜欢下午睡一会儿。",
+        "pinyin": "Lǎoye xǐhuan xiàwǔ shuì yíhuìr.",
+        "arti": "Kakek suka tidur sebentar di siang hari."
+      }
+    },
+    {
+      "hanzi": "宝贝",
+      "pinyin": "bǎobèi",
+      "arti": "sayang; anak kesayangan",
+      "contoh": {
+        "hanzi": "宝贝，该睡觉了。",
+        "pinyin": "Bǎobèi, gāi shuìjiào le.",
+        "arti": "Sayang, sudah waktunya tidur."
+      },
+      "audio": "kata/5b9d-8d1d"
+    },
+    {
+      "hanzi": "亲人",
+      "pinyin": "qīnrén",
+      "arti": "orang terdekat; keluarga",
+      "contoh": {
+        "hanzi": "过年时亲人都在身边。",
+        "pinyin": "Guònián shí qīnrén dōu zài shēnbiān.",
+        "arti": "Saat tahun baru semua keluarga berkumpul."
+      },
+      "audio": "kata/4eb2-4eba"
+    },
+    {
+      "hanzi": "亲情",
+      "pinyin": "qīnqíng",
+      "arti": "kasih sayang keluarga",
+      "contoh": {
+        "hanzi": "亲情是最珍贵的。",
+        "pinyin": "Qīnqíng shì zuì zhēnguì de.",
+        "arti": "Kasih sayang keluarga paling berharga."
+      }
+    },
+    {
+      "hanzi": "家务",
+      "pinyin": "jiāwù",
+      "arti": "pekerjaan rumah tangga",
+      "contoh": {
+        "hanzi": "他每天帮妈妈做家务。",
+        "pinyin": "Tā měi tiān bāng māma zuò jiāwù.",
+        "arti": "Dia membantu Ibu mengerjakan pekerjaan rumah setiap hari."
+      },
+      "audio": "kata/5bb6-52a1"
+    }
+  ]
+}
