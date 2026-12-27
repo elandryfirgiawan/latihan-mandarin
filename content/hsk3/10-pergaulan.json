@@ -1,0 +1,272 @@
+{
+  "id": "pergaulan",
+  "judul": "Kerabat dan pergaulan",
+  "ringkasan": "Tetangga, rekan kerja, bertamu, dan mengobrol.",
+  "tataBahasa": [
+    {
+      "judul": "Menekankan kapan, di mana, dan bagaimana",
+      "pola": "是 + keterangan + kata kerja + 的",
+      "isi": "Untuk kejadian yang sudah berlalu, 是…的 menekankan waktu, tempat, atau caranya, bukan kejadiannya. 是 boleh dihilangkan, tetapi 的 tidak.",
+      "contoh": [
+        {
+          "hanzi": "你是什么时候结婚的？",
+          "pinyin": "Nǐ shì shénme shíhou jiéhūn de?",
+          "arti": "Kapan kamu menikah?"
+        },
+        {
+          "hanzi": "我是坐飞机来的。",
+          "pinyin": "Wǒ shì zuò fēijī lái de.",
+          "arti": "Saya datang dengan pesawat."
+        }
+      ]
+    },
+    {
+      "judul": "咱们 dan 我们",
+      "pola": "咱们 = saya + kamu",
+      "isi": "咱们 selalu mencakup lawan bicara, sama seperti “kita”. 我们 bisa berarti “kami” ataupun “kita”.",
+      "contoh": [
+        {
+          "hanzi": "咱们走吧。",
+          "pinyin": "Zánmen zǒu ba.",
+          "arti": "Ayo kita pergi."
+        },
+        {
+          "hanzi": "我们走了，你呢？",
+          "pinyin": "Wǒmen zǒu le, nǐ ne?",
+          "arti": "Kami pergi dulu, bagaimana denganmu?"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "爱人",
+      "pinyin": "àiren",
+      "arti": "suami atau istri; pasangan",
+      "contoh": {
+        "hanzi": "这是我爱人。",
+        "pinyin": "Zhè shì wǒ àiren.",
+        "arti": "Ini pasangan saya."
+      },
+      "audio": "kata/7231-4eba"
+    },
+    {
+      "hanzi": "夫妻",
+      "pinyin": "fūqī",
+      "arti": "suami istri",
+      "contoh": {
+        "hanzi": "他们是一对夫妻。",
+        "pinyin": "Tāmen shì yí duì fūqī.",
+        "arti": "Mereka sepasang suami istri."
+      },
+      "audio": "kata/592b-59bb"
+    },
+    {
+      "hanzi": "阿姨",
+      "pinyin": "āyí",
+      "arti": "bibi; tante",
+      "contoh": {
+        "hanzi": "阿姨，您好！",
+        "pinyin": "Āyí, nín hǎo!",
+        "arti": "Halo, Tante!"
+      },
+      "audio": "kata/963f-59e8"
+    },
+    {
+      "hanzi": "叔叔",
+      "pinyin": "shūshu",
+      "arti": "paman; om",
+      "contoh": {
+        "hanzi": "叔叔在银行工作。",
+        "pinyin": "Shūshu zài yínháng gōngzuò.",
+        "arti": "Paman bekerja di bank."
+      },
+      "audio": "kata/53d4-53d4"
+    },
+    {
+      "hanzi": "姐妹",
+      "pinyin": "jiěmèi",
+      "arti": "kakak beradik perempuan",
+      "contoh": {
+        "hanzi": "她们是姐妹。",
+        "pinyin": "Tāmen shì jiěmèi.",
+        "arti": "Mereka kakak beradik."
+      }
+    },
+    {
+      "hanzi": "邻居",
+      "pinyin": "línjū",
+      "arti": "tetangga",
+      "contoh": {
+        "hanzi": "我的邻居很热情。",
+        "pinyin": "Wǒ de línjū hěn rèqíng.",
+        "arti": "Tetangga saya ramah."
+      },
+      "audio": "kata/90bb-5c45"
+    },
+    {
+      "hanzi": "同事",
+      "pinyin": "tóngshì",
+      "arti": "rekan kerja",
+      "contoh": {
+        "hanzi": "我跟同事一起吃午饭。",
+        "pinyin": "Wǒ gēn tóngshì yìqǐ chī wǔfàn.",
+        "arti": "Saya makan siang bersama rekan kerja."
+      },
+      "audio": "kata/540c-4e8b"
+    },
+    {
+      "hanzi": "客人",
+      "pinyin": "kèrén",
+      "arti": "tamu",
+      "contoh": {
+        "hanzi": "今天家里有客人。",
+        "pinyin": "Jīntiān jiā li yǒu kèrén.",
+        "arti": "Hari ini ada tamu di rumah."
+      },
+      "audio": "kata/5ba2-4eba"
+    },
+    {
+      "hanzi": "别人",
+      "pinyin": "biérén",
+      "arti": "orang lain",
+      "contoh": {
+        "hanzi": "别告诉别人。",
+        "pinyin": "Bié gàosu biérén.",
+        "arti": "Jangan beri tahu orang lain."
+      },
+      "audio": "kata/522b-4eba"
+    },
+    {
+      "hanzi": "咱们",
+      "pinyin": "zánmen",
+      "arti": "kita (termasuk lawan bicara)",
+      "contoh": {
+        "hanzi": "咱们一起去吧！",
+        "pinyin": "Zánmen yìqǐ qù ba!",
+        "arti": "Ayo kita pergi bersama!"
+      },
+      "audio": "kata/54b1-4eec"
+    },
+    {
+      "hanzi": "结婚",
+      "pinyin": "jiéhūn",
+      "arti": "menikah",
+      "contoh": {
+        "hanzi": "他们去年结婚了。",
+        "pinyin": "Tāmen qùnián jiéhūn le.",
+        "arti": "Mereka menikah tahun lalu."
+      },
+      "audio": "kata/7ed3-5a5a"
+    },
+    {
+      "hanzi": "出生",
+      "pinyin": "chūshēng",
+      "arti": "lahir",
+      "contoh": {
+        "hanzi": "我是在北方出生的。",
+        "pinyin": "Wǒ shì zài běifāng chūshēng de.",
+        "arti": "Saya lahir di wilayah utara."
+      },
+      "audio": "kata/51fa-751f"
+    },
+    {
+      "hanzi": "见面",
+      "pinyin": "jiànmiàn",
+      "arti": "bertemu",
+      "contoh": {
+        "hanzi": "我们几点见面？",
+        "pinyin": "Wǒmen jǐ diǎn jiànmiàn?",
+        "arti": "Kita bertemu pukul berapa?"
+      },
+      "audio": "kata/89c1-9762"
+    },
+    {
+      "hanzi": "做客",
+      "pinyin": "zuòkè",
+      "arti": "bertamu",
+      "contoh": {
+        "hanzi": "欢迎来我家做客。",
+        "pinyin": "Huānyíng lái wǒ jiā zuòkè.",
+        "arti": "Silakan bertamu ke rumah saya."
+      },
+      "audio": "kata/505a-5ba2"
+    },
+    {
+      "hanzi": "请客",
+      "pinyin": "qǐngkè",
+      "arti": "mentraktir",
+      "contoh": {
+        "hanzi": "今天我请客。",
+        "pinyin": "Jīntiān wǒ qǐngkè.",
+        "arti": "Hari ini saya yang traktir."
+      },
+      "audio": "kata/8bf7-5ba2"
+    },
+    {
+      "hanzi": "欢迎",
+      "pinyin": "huānyíng",
+      "arti": "menyambut; selamat datang",
+      "contoh": {
+        "hanzi": "欢迎你们！",
+        "pinyin": "Huānyíng nǐmen!",
+        "arti": "Selamat datang!"
+      },
+      "audio": "kata/6b22-8fce"
+    },
+    {
+      "hanzi": "礼物",
+      "pinyin": "lǐwù",
+      "arti": "hadiah",
+      "contoh": {
+        "hanzi": "这是给你的礼物。",
+        "pinyin": "Zhè shì gěi nǐ de lǐwù.",
+        "arti": "Ini hadiah untukmu."
+      },
+      "audio": "kata/793c-7269"
+    },
+    {
+      "hanzi": "聊",
+      "pinyin": "liáo",
+      "arti": "mengobrolkan; membicarakan",
+      "contoh": {
+        "hanzi": "你们在聊什么？",
+        "pinyin": "Nǐmen zài liáo shénme?",
+        "arti": "Kalian sedang membicarakan apa?"
+      },
+      "audio": "suku/liao2"
+    },
+    {
+      "hanzi": "聊天儿",
+      "pinyin": "liáotiānr",
+      "arti": "mengobrol",
+      "contoh": {
+        "hanzi": "我喜欢跟朋友聊天儿。",
+        "pinyin": "Wǒ xǐhuan gēn péngyou liáotiānr.",
+        "arti": "Saya suka mengobrol dengan teman."
+      }
+    },
+    {
+      "hanzi": "认得",
+      "pinyin": "rènde",
+      "arti": "mengenali",
+      "contoh": {
+        "hanzi": "你还认得我吗？",
+        "pinyin": "Nǐ hái rènde wǒ ma?",
+        "arti": "Kamu masih mengenali saya?"
+      },
+      "audio": "kata/8ba4-5f97"
+    },
+    {
+      "hanzi": "身边",
+      "pinyin": "shēnbiān",
+      "arti": "di sisi; di dekat seseorang",
+      "contoh": {
+        "hanzi": "他身边有很多朋友。",
+        "pinyin": "Tā shēnbiān yǒu hěn duō péngyou.",
+        "arti": "Di sekelilingnya ada banyak teman."
+      },
+      "audio": "kata/8eab-8fb9"
+    }
+  ]
+}

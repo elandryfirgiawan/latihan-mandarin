@@ -1,0 +1,271 @@
+{
+  "id": "penampilan",
+  "judul": "Penampilan dan bagian tubuh",
+  "ringkasan": "Menggambarkan orang: tinggi, gemuk, muda, dan mirip.",
+  "tataBahasa": [
+    {
+      "judul": "Menyebut selisih saat membandingkan",
+      "pola": "A + 比 + B + sifat + selisih",
+      "isi": "Dalam kalimat dengan 比, selisihnya diletakkan setelah kata sifat. 一点儿 berarti sedikit dan 得多 berarti jauh lebih. Jangan memakai 很 dalam pola ini; pakai 更 untuk “lebih lagi”.",
+      "contoh": [
+        {
+          "hanzi": "弟弟比我矮一点儿。",
+          "pinyin": "Dìdi bǐ wǒ ǎi yìdiǎnr.",
+          "arti": "Adik sedikit lebih pendek dari saya."
+        },
+        {
+          "hanzi": "他比我高得多。",
+          "pinyin": "Tā bǐ wǒ gāo de duō.",
+          "arti": "Dia jauh lebih tinggi dari saya."
+        }
+      ]
+    },
+    {
+      "judul": "长 punya dua bunyi",
+      "pola": "长 cháng / 长 zhǎng",
+      "isi": "Dibaca cháng, 长 berarti panjang. Dibaca zhǎng, artinya tumbuh atau berwujud. Dalam kata 校长 (kepala sekolah) juga dibaca zhǎng.",
+      "contoh": [
+        {
+          "hanzi": "她的头发很长。",
+          "pinyin": "Tā de tóufa hěn cháng.",
+          "arti": "Rambutnya panjang."
+        },
+        {
+          "hanzi": "孩子长高了。",
+          "pinyin": "Háizi zhǎng gāo le.",
+          "arti": "Anak itu sudah bertambah tinggi."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "矮",
+      "pinyin": "ǎi",
+      "arti": "pendek (tinggi badan)",
+      "contoh": {
+        "hanzi": "弟弟比我矮。",
+        "pinyin": "Dìdi bǐ wǒ ǎi.",
+        "arti": "Adik laki-laki lebih pendek dari saya."
+      },
+      "audio": "suku/ai3"
+    },
+    {
+      "hanzi": "胖",
+      "pinyin": "pàng",
+      "arti": "gemuk",
+      "contoh": {
+        "hanzi": "我最近胖了一点儿。",
+        "pinyin": "Wǒ zuìjìn pàng le yìdiǎnr.",
+        "arti": "Belakangan ini saya sedikit bertambah gemuk."
+      },
+      "audio": "suku/pang4"
+    },
+    {
+      "hanzi": "瘦",
+      "pinyin": "shòu",
+      "arti": "kurus",
+      "contoh": {
+        "hanzi": "她比以前瘦了。",
+        "pinyin": "Tā bǐ yǐqián shòu le.",
+        "arti": "Dia lebih kurus daripada dulu."
+      },
+      "audio": "suku/shou4"
+    },
+    {
+      "hanzi": "身高",
+      "pinyin": "shēngāo",
+      "arti": "tinggi badan",
+      "contoh": {
+        "hanzi": "你的身高是多少？",
+        "pinyin": "Nǐ de shēngāo shì duōshao?",
+        "arti": "Berapa tinggi badanmu?"
+      }
+    },
+    {
+      "hanzi": "头发",
+      "pinyin": "tóufa",
+      "arti": "rambut",
+      "contoh": {
+        "hanzi": "她的头发又黑又长。",
+        "pinyin": "Tā de tóufa yòu hēi yòu cháng.",
+        "arti": "Rambutnya hitam dan panjang."
+      },
+      "audio": "kata/5934-53d1"
+    },
+    {
+      "hanzi": "脸",
+      "pinyin": "liǎn",
+      "arti": "wajah",
+      "contoh": {
+        "hanzi": "先洗脸，再吃饭。",
+        "pinyin": "Xiān xǐ liǎn, zài chī fàn.",
+        "arti": "Cuci muka dulu, baru makan."
+      },
+      "audio": "suku/lian3"
+    },
+    {
+      "hanzi": "耳朵",
+      "pinyin": "ěrduo",
+      "arti": "telinga",
+      "contoh": {
+        "hanzi": "我的耳朵有点儿疼。",
+        "pinyin": "Wǒ de ěrduo yǒudiǎnr téng.",
+        "arti": "Telinga saya agak sakit."
+      },
+      "audio": "kata/8033-6735"
+    },
+    {
+      "hanzi": "嘴",
+      "pinyin": "zuǐ",
+      "arti": "mulut",
+      "contoh": {
+        "hanzi": "孩子的嘴很小。",
+        "pinyin": "Háizi de zuǐ hěn xiǎo.",
+        "arti": "Mulut anak itu kecil."
+      },
+      "audio": "suku/zui3"
+    },
+    {
+      "hanzi": "牙",
+      "pinyin": "yá",
+      "arti": "gigi",
+      "contoh": {
+        "hanzi": "我牙疼。",
+        "pinyin": "Wǒ yá téng.",
+        "arti": "Gigi saya sakit."
+      },
+      "audio": "suku/ya2"
+    },
+    {
+      "hanzi": "脚",
+      "pinyin": "jiǎo",
+      "arti": "kaki (telapak)",
+      "contoh": {
+        "hanzi": "走了一天，我的脚很疼。",
+        "pinyin": "Zǒu le yì tiān, wǒ de jiǎo hěn téng.",
+        "arti": "Setelah berjalan seharian, kaki saya sakit."
+      },
+      "audio": "suku/jiao3"
+    },
+    {
+      "hanzi": "腿",
+      "pinyin": "tuǐ",
+      "arti": "kaki (tungkai)",
+      "contoh": {
+        "hanzi": "他的腿很长。",
+        "pinyin": "Tā de tuǐ hěn cháng.",
+        "arti": "Kakinya panjang."
+      },
+      "audio": "suku/tui3"
+    },
+    {
+      "hanzi": "年轻",
+      "pinyin": "niánqīng",
+      "arti": "muda",
+      "contoh": {
+        "hanzi": "你看起来很年轻。",
+        "pinyin": "Nǐ kàn qǐlái hěn niánqīng.",
+        "arti": "Kamu terlihat muda."
+      },
+      "audio": "kata/5e74-8f7b"
+    },
+    {
+      "hanzi": "老",
+      "pinyin": "lǎo",
+      "arti": "tua; lama",
+      "contoh": {
+        "hanzi": "爷爷老了。",
+        "pinyin": "Yéye lǎo le.",
+        "arti": "Kakek sudah tua."
+      },
+      "audio": "suku/lao3"
+    },
+    {
+      "hanzi": "老人",
+      "pinyin": "lǎorén",
+      "arti": "orang tua; lansia",
+      "contoh": {
+        "hanzi": "我们应该帮助老人。",
+        "pinyin": "Wǒmen yīnggāi bāngzhù lǎorén.",
+        "arti": "Kita seharusnya membantu orang lanjut usia."
+      },
+      "audio": "kata/8001-4eba"
+    },
+    {
+      "hanzi": "大人",
+      "pinyin": "dàren",
+      "arti": "orang dewasa",
+      "contoh": {
+        "hanzi": "大人和孩子都喜欢这个节目。",
+        "pinyin": "Dàren hé háizi dōu xǐhuan zhège jiémù.",
+        "arti": "Orang dewasa dan anak-anak sama-sama suka acara ini."
+      },
+      "audio": "kata/5927-4eba"
+    },
+    {
+      "hanzi": "男人",
+      "pinyin": "nánrén",
+      "arti": "pria",
+      "contoh": {
+        "hanzi": "那个男人是我叔叔。",
+        "pinyin": "Nàge nánrén shì wǒ shūshu.",
+        "arti": "Pria itu paman saya."
+      },
+      "audio": "kata/7537-4eba"
+    },
+    {
+      "hanzi": "女人",
+      "pinyin": "nǚrén",
+      "arti": "wanita",
+      "contoh": {
+        "hanzi": "那个女人是谁？",
+        "pinyin": "Nàge nǚrén shì shéi?",
+        "arti": "Siapa wanita itu?"
+      },
+      "audio": "kata/5973-4eba"
+    },
+    {
+      "hanzi": "男生",
+      "pinyin": "nánshēng",
+      "arti": "siswa laki-laki",
+      "contoh": {
+        "hanzi": "我们班有十个男生。",
+        "pinyin": "Wǒmen bān yǒu shí gè nánshēng.",
+        "arti": "Kelas kami ada sepuluh siswa laki-laki."
+      }
+    },
+    {
+      "hanzi": "女生",
+      "pinyin": "nǚshēng",
+      "arti": "siswa perempuan",
+      "contoh": {
+        "hanzi": "女生都在教室里。",
+        "pinyin": "Nǚshēng dōu zài jiàoshì li.",
+        "arti": "Para siswa perempuan ada di kelas."
+      }
+    },
+    {
+      "hanzi": "像",
+      "pinyin": "xiàng",
+      "arti": "mirip; seperti",
+      "contoh": {
+        "hanzi": "你很像你妈妈。",
+        "pinyin": "Nǐ hěn xiàng nǐ māma.",
+        "arti": "Kamu sangat mirip ibumu."
+      },
+      "audio": "suku/xiang4"
+    },
+    {
+      "hanzi": "好像",
+      "pinyin": "hǎoxiàng",
+      "arti": "sepertinya; seolah-olah",
+      "contoh": {
+        "hanzi": "他好像不高兴。",
+        "pinyin": "Tā hǎoxiàng bù gāoxìng.",
+        "arti": "Sepertinya dia tidak senang."
+      },
+      "audio": "kata/597d-50cf"
+    }
+  ]
+}

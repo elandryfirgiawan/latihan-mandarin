@@ -1,0 +1,300 @@
+{
+  "id": "syarat",
+  "judul": "Jika, asalkan, dan selain",
+  "ringkasan": "Kata hubung untuk syarat, pilihan, dan tujuan.",
+  "tataBahasa": [
+    {
+      "judul": "Pasangan kata hubung",
+      "pola": "如果…就…, 只要…就…, 只有…才…",
+      "isi": "Kata hubung bahasa Mandarin sering berpasangan. 只要 berarti syaratnya cukup, 只有 berarti syaratnya mutlak. 就 dan 才 diletakkan setelah subjek.",
+      "contoh": [
+        {
+          "hanzi": "如果你来，我就很高兴。",
+          "pinyin": "Rúguǒ nǐ lái, wǒ jiù hěn gāoxìng.",
+          "arti": "Jika kamu datang, saya akan senang."
+        },
+        {
+          "hanzi": "只有你去，他才去。",
+          "pinyin": "Zhǐyǒu nǐ qù, tā cái qù.",
+          "arti": "Dia baru mau pergi hanya jika kamu pergi."
+        }
+      ]
+    },
+    {
+      "judul": "Kalimat pasif dengan 被",
+      "pola": "benda + 被 + pelaku + kata kerja + hasil",
+      "isi": "被 (bèi) menandai bahwa subjek dikenai tindakan. Pelakunya boleh tidak disebut. Kalimat ini sering dipakai untuk hal yang tidak diharapkan.",
+      "contoh": [
+        {
+          "hanzi": "我的伞被他带走了。",
+          "pinyin": "Wǒ de sǎn bèi tā dài zǒu le.",
+          "arti": "Payung saya terbawa olehnya."
+        },
+        {
+          "hanzi": "自行车被借走了。",
+          "pinyin": "Zìxíngchē bèi jiè zǒu le.",
+          "arti": "Sepedanya dipinjam orang."
+        }
+      ]
+    },
+    {
+      "judul": "Selain dengan 除了…以外",
+      "pola": "除了 A (以外), 都 / 还 / 也",
+      "isi": "Diikuti 都, artinya “kecuali”. Diikuti 还 atau 也, artinya “selain itu juga”.",
+      "contoh": [
+        {
+          "hanzi": "除了星期天，我每天都上班。",
+          "pinyin": "Chúle xīngqītiān, wǒ měi tiān dōu shàngbān.",
+          "arti": "Saya bekerja setiap hari kecuali Minggu."
+        },
+        {
+          "hanzi": "除了茶，我还喜欢咖啡。",
+          "pinyin": "Chúle chá, wǒ hái xǐhuan kāfēi.",
+          "arti": "Selain teh, saya juga suka kopi."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "如果",
+      "pinyin": "rúguǒ",
+      "arti": "jika",
+      "contoh": {
+        "hanzi": "如果下雨，我就不去了。",
+        "pinyin": "Rúguǒ xià yǔ, wǒ jiù bú qù le.",
+        "arti": "Jika hujan, saya tidak jadi pergi."
+      },
+      "audio": "kata/5982-679c"
+    },
+    {
+      "hanzi": "的话",
+      "pinyin": "dehuà",
+      "arti": "partikel pengandaian; kalau",
+      "contoh": {
+        "hanzi": "你有时间的话，来我家吧。",
+        "pinyin": "Nǐ yǒu shíjiān dehuà, lái wǒ jiā ba.",
+        "arti": "Kalau ada waktu, datanglah ke rumah saya."
+      }
+    },
+    {
+      "hanzi": "或",
+      "pinyin": "huò",
+      "arti": "atau (tulisan)",
+      "contoh": {
+        "hanzi": "请写姓名或电话号码。",
+        "pinyin": "Qǐng xiě xìngmíng huò diànhuà hàomǎ.",
+        "arti": "Tulislah nama atau nomor telepon."
+      },
+      "audio": "suku/huo4"
+    },
+    {
+      "hanzi": "或者",
+      "pinyin": "huòzhě",
+      "arti": "atau (dalam pernyataan)",
+      "contoh": {
+        "hanzi": "喝茶或者喝咖啡都可以。",
+        "pinyin": "Hē chá huòzhě hē kāfēi dōu kěyǐ.",
+        "arti": "Minum teh atau kopi, dua-duanya boleh."
+      },
+      "audio": "kata/6216-8005"
+    },
+    {
+      "hanzi": "而且",
+      "pinyin": "érqiě",
+      "arti": "lagi pula; dan juga",
+      "contoh": {
+        "hanzi": "这件衣服漂亮，而且很便宜。",
+        "pinyin": "Zhè jiàn yīfu piàoliang, érqiě hěn piányi.",
+        "arti": "Baju ini cantik, dan juga murah."
+      },
+      "audio": "kata/800c-4e14"
+    },
+    {
+      "hanzi": "不但",
+      "pinyin": "búdàn",
+      "arti": "tidak hanya",
+      "contoh": {
+        "hanzi": "她不但聪明，而且很努力。",
+        "pinyin": "Tā búdàn cōngmíng, érqiě hěn nǔlì.",
+        "arti": "Dia tidak hanya pintar, tetapi juga rajin."
+      },
+      "audio": "kata/4e0d-4f46"
+    },
+    {
+      "hanzi": "可是",
+      "pinyin": "kěshì",
+      "arti": "namun",
+      "contoh": {
+        "hanzi": "我想买，可是没带钱。",
+        "pinyin": "Wǒ xiǎng mǎi, kěshì méi dài qián.",
+        "arti": "Saya ingin membeli, namun tidak membawa uang."
+      },
+      "audio": "kata/53ef-662f"
+    },
+    {
+      "hanzi": "可",
+      "pinyin": "kě",
+      "arti": "namun (ringkas); boleh",
+      "contoh": {
+        "hanzi": "他很累，可还在工作。",
+        "pinyin": "Tā hěn lèi, kě hái zài gōngzuò.",
+        "arti": "Dia lelah, namun masih bekerja."
+      },
+      "audio": "suku/ke3"
+    },
+    {
+      "hanzi": "只是",
+      "pinyin": "zhǐshì",
+      "arti": "hanya; cuma",
+      "contoh": {
+        "hanzi": "我只是想看一下。",
+        "pinyin": "Wǒ zhǐshì xiǎng kàn yíxià.",
+        "arti": "Saya hanya ingin melihat sebentar."
+      },
+      "audio": "kata/53ea-662f"
+    },
+    {
+      "hanzi": "只要",
+      "pinyin": "zhǐyào",
+      "arti": "asalkan",
+      "contoh": {
+        "hanzi": "只要努力，就能学好。",
+        "pinyin": "Zhǐyào nǔlì, jiù néng xué hǎo.",
+        "arti": "Asalkan berusaha, pasti bisa menguasainya."
+      },
+      "audio": "kata/53ea-8981"
+    },
+    {
+      "hanzi": "只有",
+      "pinyin": "zhǐyǒu",
+      "arti": "hanya jika; hanya ada",
+      "contoh": {
+        "hanzi": "只有努力，才能学好。",
+        "pinyin": "Zhǐyǒu nǔlì, cái néng xué hǎo.",
+        "arti": "Hanya jika berusaha, baru bisa menguasainya."
+      },
+      "audio": "kata/53ea-6709"
+    },
+    {
+      "hanzi": "只能",
+      "pinyin": "zhǐ néng",
+      "arti": "hanya bisa; terpaksa",
+      "contoh": {
+        "hanzi": "没有车了，我们只能走路。",
+        "pinyin": "Méiyǒu chē le, wǒmen zhǐnéng zǒulù.",
+        "arti": "Sudah tidak ada kendaraan, kita terpaksa berjalan kaki."
+      },
+      "audio": "kata/53ea-80fd"
+    },
+    {
+      "hanzi": "除了",
+      "pinyin": "chúle",
+      "arti": "selain; kecuali",
+      "contoh": {
+        "hanzi": "除了他，大家都来了。",
+        "pinyin": "Chúle tā, dàjiā dōu lái le.",
+        "arti": "Semua datang kecuali dia."
+      }
+    },
+    {
+      "hanzi": "以外",
+      "pinyin": "yǐwài",
+      "arti": "di luar; selain itu",
+      "contoh": {
+        "hanzi": "除了汉语以外，我还会说别的外语。",
+        "pinyin": "Chúle Hànyǔ yǐwài, wǒ hái huì shuō biéde wàiyǔ.",
+        "arti": "Selain bahasa Mandarin, saya juga bisa bahasa asing lain."
+      },
+      "audio": "kata/4ee5-5916"
+    },
+    {
+      "hanzi": "为",
+      "pinyin": "wèi",
+      "arti": "demi; untuk (seseorang)",
+      "contoh": {
+        "hanzi": "妈妈为我们做饭。",
+        "pinyin": "Māma wèi wǒmen zuò fàn.",
+        "arti": "Ibu memasak untuk kami."
+      },
+      "audio": "suku/wei4"
+    },
+    {
+      "hanzi": "为了",
+      "pinyin": "wèile",
+      "arti": "supaya; demi tujuan",
+      "contoh": {
+        "hanzi": "为了健康，他每天跑步。",
+        "pinyin": "Wèile jiànkāng, tā měi tiān pǎobù.",
+        "arti": "Demi kesehatan, dia berlari setiap hari."
+      },
+      "audio": "kata/4e3a-4e86"
+    },
+    {
+      "hanzi": "根据",
+      "pinyin": "gēnjù",
+      "arti": "berdasarkan",
+      "contoh": {
+        "hanzi": "这个电影是根据真事拍的。",
+        "pinyin": "Zhège diànyǐng shì gēnjù zhēn shì pāi de.",
+        "arti": "Film ini dibuat berdasarkan kisah nyata."
+      },
+      "audio": "kata/6839-636e"
+    },
+    {
+      "hanzi": "关于",
+      "pinyin": "guānyú",
+      "arti": "tentang; mengenai",
+      "contoh": {
+        "hanzi": "这是一本关于历史的书。",
+        "pinyin": "Zhè shì yì běn guānyú lìshǐ de shū.",
+        "arti": "Ini buku tentang sejarah."
+      },
+      "audio": "kata/5173-4e8e"
+    },
+    {
+      "hanzi": "有关",
+      "pinyin": "yǒuguān",
+      "arti": "berkaitan dengan",
+      "contoh": {
+        "hanzi": "这件事跟你有关。",
+        "pinyin": "Zhè jiàn shì gēn nǐ yǒuguān.",
+        "arti": "Urusan ini berkaitan denganmu."
+      },
+      "audio": "kata/6709-5173"
+    },
+    {
+      "hanzi": "比如",
+      "pinyin": "bǐrú",
+      "arti": "misalnya",
+      "contoh": {
+        "hanzi": "我喜欢运动，比如跑步和游泳。",
+        "pinyin": "Wǒ xǐhuan yùndòng, bǐrú pǎobù hé yóuyǒng.",
+        "arti": "Saya suka olahraga, misalnya lari dan berenang."
+      },
+      "audio": "kata/6bd4-5982"
+    },
+    {
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "arti": "partikel yang mendahulukan objek",
+      "contoh": {
+        "hanzi": "请把门关上。",
+        "pinyin": "Qǐng bǎ mén guān shàng.",
+        "arti": "Tolong tutup pintunya."
+      },
+      "audio": "suku/ba3"
+    },
+    {
+      "hanzi": "被",
+      "pinyin": "bèi",
+      "arti": "penanda kalimat pasif; oleh",
+      "contoh": {
+        "hanzi": "我的蛋糕被弟弟吃了。",
+        "pinyin": "Wǒ de dàngāo bèi dìdi chī le.",
+        "arti": "Kue saya dimakan adik."
+      },
+      "audio": "suku/bei4"
+    }
+  ]
+}

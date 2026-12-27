@@ -1,0 +1,243 @@
+{
+  "id": "berangkat",
+  "judul": "Berangkat dan tiba",
+  "ringkasan": "Kereta cepat, paspor, bagasi, dan terlambat.",
+  "tataBahasa": [
+    {
+      "judul": "Hampir terjadi dengan 要…了",
+      "pola": "要 + kata kerja + 了",
+      "isi": "要…了 menyatakan sesuatu akan segera terjadi. Jika ada keterangan waktu, pakai 就要…了.",
+      "contoh": [
+        {
+          "hanzi": "飞机要起飞了。",
+          "pinyin": "Fēijī yào qǐfēi le.",
+          "arti": "Pesawatnya akan segera lepas landas."
+        },
+        {
+          "hanzi": "我明天就要离开了。",
+          "pinyin": "Wǒ míngtiān jiù yào líkāi le.",
+          "arti": "Besok saya akan pergi."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "汽车",
+      "pinyin": "qìchē",
+      "arti": "mobil",
+      "contoh": {
+        "hanzi": "他买了一辆新汽车。",
+        "pinyin": "Tā mǎi le yí liàng xīn qìchē.",
+        "arti": "Dia membeli sebuah mobil baru."
+      },
+      "audio": "kata/6c7d-8f66"
+    },
+    {
+      "hanzi": "自行车",
+      "pinyin": "zìxíngchē",
+      "arti": "sepeda",
+      "contoh": {
+        "hanzi": "我骑自行车上学。",
+        "pinyin": "Wǒ qí zìxíngchē shàngxué.",
+        "arti": "Saya bersepeda ke sekolah."
+      },
+      "audio": "kata/81ea-884c-8f66"
+    },
+    {
+      "hanzi": "骑",
+      "pinyin": "qí",
+      "arti": "menunggang; mengendarai (sepeda, kuda)",
+      "contoh": {
+        "hanzi": "弟弟在学骑车。",
+        "pinyin": "Dìdi zài xué qí chē.",
+        "arti": "Adik laki-laki sedang belajar bersepeda."
+      },
+      "audio": "suku/qi2"
+    },
+    {
+      "hanzi": "高铁",
+      "pinyin": "gāotiě",
+      "arti": "kereta cepat",
+      "contoh": {
+        "hanzi": "坐高铁很快。",
+        "pinyin": "Zuò gāotiě hěn kuài.",
+        "arti": "Naik kereta cepat itu cepat."
+      }
+    },
+    {
+      "hanzi": "船",
+      "pinyin": "chuán",
+      "arti": "kapal; perahu",
+      "contoh": {
+        "hanzi": "我们坐船去。",
+        "pinyin": "Wǒmen zuò chuán qù.",
+        "arti": "Kami pergi naik kapal."
+      },
+      "audio": "suku/chuan2"
+    },
+    {
+      "hanzi": "辆",
+      "pinyin": "liàng",
+      "arti": "kata penggolong untuk kendaraan",
+      "contoh": {
+        "hanzi": "门口有三辆车。",
+        "pinyin": "Ménkǒu yǒu sān liàng chē.",
+        "arti": "Di depan pintu ada tiga mobil."
+      },
+      "audio": "suku/liang4"
+    },
+    {
+      "hanzi": "司机",
+      "pinyin": "sījī",
+      "arti": "sopir",
+      "contoh": {
+        "hanzi": "司机在外面等我们。",
+        "pinyin": "Sījī zài wàimiàn děng wǒmen.",
+        "arti": "Sopirnya menunggu kita di luar."
+      },
+      "audio": "kata/53f8-673a"
+    },
+    {
+      "hanzi": "护照",
+      "pinyin": "hùzhào",
+      "arti": "paspor",
+      "contoh": {
+        "hanzi": "请给我看一下您的护照。",
+        "pinyin": "Qǐng gěi wǒ kàn yíxià nín de hùzhào.",
+        "arti": "Tolong perlihatkan paspor Anda."
+      },
+      "audio": "kata/62a4-7167"
+    },
+    {
+      "hanzi": "行李",
+      "pinyin": "xíngli",
+      "arti": "bagasi; barang bawaan",
+      "contoh": {
+        "hanzi": "我的行李很多。",
+        "pinyin": "Wǒ de xíngli hěn duō.",
+        "arti": "Barang bawaan saya banyak."
+      },
+      "audio": "kata/884c-674e"
+    },
+    {
+      "hanzi": "检票",
+      "pinyin": "jiǎnpiào",
+      "arti": "pemeriksaan tiket",
+      "contoh": {
+        "hanzi": "现在开始检票了。",
+        "pinyin": "Xiànzài kāishǐ jiǎnpiào le.",
+        "arti": "Pemeriksaan tiket sudah dimulai."
+      }
+    },
+    {
+      "hanzi": "起飞",
+      "pinyin": "qǐfēi",
+      "arti": "lepas landas",
+      "contoh": {
+        "hanzi": "飞机十点起飞。",
+        "pinyin": "Fēijī shí diǎn qǐfēi.",
+        "arti": "Pesawat lepas landas pukul sepuluh."
+      },
+      "audio": "kata/8d77-98de"
+    },
+    {
+      "hanzi": "出发",
+      "pinyin": "chūfā",
+      "arti": "berangkat",
+      "contoh": {
+        "hanzi": "我们明天早上出发。",
+        "pinyin": "Wǒmen míngtiān zǎoshang chūfā.",
+        "arti": "Kami berangkat besok pagi."
+      },
+      "audio": "kata/51fa-53d1"
+    },
+    {
+      "hanzi": "经过",
+      "pinyin": "jīngguò",
+      "arti": "melewati; proses",
+      "contoh": {
+        "hanzi": "公交车经过我家。",
+        "pinyin": "Gōngjiāochē jīngguò wǒ jiā.",
+        "arti": "Bus melewati rumah saya."
+      },
+      "audio": "kata/7ecf-8fc7"
+    },
+    {
+      "hanzi": "离开",
+      "pinyin": "líkāi",
+      "arti": "meninggalkan",
+      "contoh": {
+        "hanzi": "他昨天离开了这个城市。",
+        "pinyin": "Tā zuótiān líkāi le zhège chéngshì.",
+        "arti": "Kemarin dia meninggalkan kota ini."
+      },
+      "audio": "kata/79bb-5f00"
+    },
+    {
+      "hanzi": "迟到",
+      "pinyin": "chídào",
+      "arti": "datang terlambat",
+      "contoh": {
+        "hanzi": "对不起，我迟到了。",
+        "pinyin": "Duìbuqǐ, wǒ chídào le.",
+        "arti": "Maaf, saya terlambat."
+      },
+      "audio": "kata/8fdf-5230"
+    },
+    {
+      "hanzi": "晚点",
+      "pinyin": "wǎndiǎn",
+      "arti": "terlambat dari jadwal (kendaraan)",
+      "contoh": {
+        "hanzi": "火车晚点了。",
+        "pinyin": "Huǒchē wǎndiǎn le.",
+        "arti": "Keretanya terlambat."
+      }
+    },
+    {
+      "hanzi": "接",
+      "pinyin": "jiē",
+      "arti": "menjemput; menerima (telepon)",
+      "contoh": {
+        "hanzi": "我去机场接朋友。",
+        "pinyin": "Wǒ qù jīchǎng jiē péngyou.",
+        "arti": "Saya ke bandara menjemput teman."
+      },
+      "audio": "suku/jie1"
+    },
+    {
+      "hanzi": "带",
+      "pinyin": "dài",
+      "arti": "membawa",
+      "contoh": {
+        "hanzi": "别忘了带护照。",
+        "pinyin": "Bié wàng le dài hùzhào.",
+        "arti": "Jangan lupa membawa paspor."
+      },
+      "audio": "suku/dai4"
+    },
+    {
+      "hanzi": "丢",
+      "pinyin": "diū",
+      "arti": "hilang; kehilangan",
+      "contoh": {
+        "hanzi": "我的手机丢了。",
+        "pinyin": "Wǒ de shǒujī diū le.",
+        "arti": "Ponsel saya hilang."
+      },
+      "audio": "suku/diu1"
+    },
+    {
+      "hanzi": "到处",
+      "pinyin": "dàochù",
+      "arti": "di mana-mana",
+      "contoh": {
+        "hanzi": "到处都是人。",
+        "pinyin": "Dàochù dōu shì rén.",
+        "arti": "Di mana-mana ada orang."
+      },
+      "audio": "kata/5230-5904"
+    }
+  ]
+}

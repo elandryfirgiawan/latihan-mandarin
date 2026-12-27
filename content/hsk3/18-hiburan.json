@@ -1,0 +1,255 @@
+{
+  "id": "hiburan",
+  "judul": "Hiburan dan pertandingan",
+  "ringkasan": "Musik, pertunjukan, pertandingan, dan permainan.",
+  "tataBahasa": [
+    {
+      "judul": "Menilai dengan 好 dan 难",
+      "pola": "好 / 难 + kata kerja",
+      "isi": "好 atau 难 di depan kata kerja membentuk kata sifat: enak atau tidak enak dilakukan.",
+      "contoh": [
+        {
+          "hanzi": "这个歌很好听。",
+          "pinyin": "Zhège gē hěn hǎotīng.",
+          "arti": "Lagu ini enak didengar."
+        },
+        {
+          "hanzi": "那个电影很难看。",
+          "pinyin": "Nàge diànyǐng hěn nánkàn.",
+          "arti": "Film itu jelek."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "音乐",
+      "pinyin": "yīnyuè",
+      "arti": "musik",
+      "contoh": {
+        "hanzi": "我喜欢听音乐。",
+        "pinyin": "Wǒ xǐhuan tīng yīnyuè.",
+        "arti": "Saya suka mendengarkan musik."
+      },
+      "audio": "kata/97f3-4e50"
+    },
+    {
+      "hanzi": "节目",
+      "pinyin": "jiémù",
+      "arti": "acara; program",
+      "contoh": {
+        "hanzi": "这个节目很有意思。",
+        "pinyin": "Zhège jiémù hěn yǒu yìsi.",
+        "arti": "Acara ini menarik."
+      },
+      "audio": "kata/8282-76ee"
+    },
+    {
+      "hanzi": "表演",
+      "pinyin": "biǎoyǎn",
+      "arti": "pertunjukan; tampil",
+      "contoh": {
+        "hanzi": "孩子们在表演节目。",
+        "pinyin": "Háizimen zài biǎoyǎn jiémù.",
+        "arti": "Anak-anak sedang menampilkan pertunjukan."
+      },
+      "audio": "kata/8868-6f14"
+    },
+    {
+      "hanzi": "比赛",
+      "pinyin": "bǐsài",
+      "arti": "pertandingan; lomba",
+      "contoh": {
+        "hanzi": "明天有足球比赛。",
+        "pinyin": "Míngtiān yǒu zúqiú bǐsài.",
+        "arti": "Besok ada pertandingan sepak bola."
+      },
+      "audio": "kata/6bd4-8d5b"
+    },
+    {
+      "hanzi": "得分",
+      "pinyin": "défēn",
+      "arti": "mencetak angka; skor",
+      "contoh": {
+        "hanzi": "这次比赛他得分最高。",
+        "pinyin": "Zhè cì bǐsài tā défēn zuì gāo.",
+        "arti": "Skornya paling tinggi di pertandingan ini."
+      }
+    },
+    {
+      "hanzi": "球场",
+      "pinyin": "qiúchǎng",
+      "arti": "lapangan bola",
+      "contoh": {
+        "hanzi": "球场上人很多。",
+        "pinyin": "Qiúchǎng shang rén hěn duō.",
+        "arti": "Di lapangan banyak orang."
+      },
+      "audio": "kata/7403-573a"
+    },
+    {
+      "hanzi": "网球",
+      "pinyin": "wǎngqiú",
+      "arti": "tenis",
+      "contoh": {
+        "hanzi": "姐姐在学打网球。",
+        "pinyin": "Jiějie zài xué dǎ wǎngqiú.",
+        "arti": "Kakak perempuan sedang belajar main tenis."
+      },
+      "audio": "kata/7f51-7403"
+    },
+    {
+      "hanzi": "羽毛球",
+      "pinyin": "yǔmáoqiú",
+      "arti": "bulu tangkis",
+      "contoh": {
+        "hanzi": "咱们去打羽毛球吧。",
+        "pinyin": "Zánmen qù dǎ yǔmáoqiú ba.",
+        "arti": "Ayo kita main bulu tangkis."
+      },
+      "audio": "kata/7fbd-6bdb-7403"
+    },
+    {
+      "hanzi": "运动会",
+      "pinyin": "yùndònghuì",
+      "arti": "pekan olahraga",
+      "contoh": {
+        "hanzi": "学校下周开运动会。",
+        "pinyin": "Xuéxiào xià zhōu kāi yùndònghuì.",
+        "arti": "Minggu depan sekolah mengadakan pekan olahraga."
+      },
+      "audio": "kata/8fd0-52a8-4f1a"
+    },
+    {
+      "hanzi": "运动员",
+      "pinyin": "yùndòngyuán",
+      "arti": "atlet",
+      "contoh": {
+        "hanzi": "他是有名的运动员。",
+        "pinyin": "Tā shì yǒumíng de yùndòngyuán.",
+        "arti": "Dia atlet terkenal."
+      },
+      "audio": "kata/8fd0-52a8-5458"
+    },
+    {
+      "hanzi": "画家",
+      "pinyin": "huàjiā",
+      "arti": "pelukis",
+      "contoh": {
+        "hanzi": "她爷爷是画家。",
+        "pinyin": "Tā yéye shì huàjiā.",
+        "arti": "Kakeknya seorang pelukis."
+      },
+      "audio": "kata/753b-5bb6"
+    },
+    {
+      "hanzi": "故事",
+      "pinyin": "gùshi",
+      "arti": "cerita",
+      "contoh": {
+        "hanzi": "奶奶给我讲故事。",
+        "pinyin": "Nǎinai gěi wǒ jiǎng gùshi.",
+        "arti": "Nenek menceritakan kisah kepada saya."
+      },
+      "audio": "kata/6545-4e8b"
+    },
+    {
+      "hanzi": "游戏",
+      "pinyin": "yóuxì",
+      "arti": "permainan; gim",
+      "contoh": {
+        "hanzi": "弟弟在玩游戏。",
+        "pinyin": "Dìdi zài wán yóuxì.",
+        "arti": "Adik laki-laki sedang bermain gim."
+      },
+      "audio": "kata/6e38-620f"
+    },
+    {
+      "hanzi": "名人",
+      "pinyin": "míngrén",
+      "arti": "orang terkenal; selebritas",
+      "contoh": {
+        "hanzi": "我在街上看见一位名人。",
+        "pinyin": "Wǒ zài jiē shang kànjiàn yí wèi míngrén.",
+        "arti": "Saya melihat seorang selebritas di jalan."
+      },
+      "audio": "kata/540d-4eba"
+    },
+    {
+      "hanzi": "有名",
+      "pinyin": "yǒumíng",
+      "arti": "terkenal",
+      "contoh": {
+        "hanzi": "这家饭馆很有名。",
+        "pinyin": "Zhè jiā fànguǎn hěn yǒumíng.",
+        "arti": "Rumah makan ini terkenal."
+      },
+      "audio": "kata/6709-540d"
+    },
+    {
+      "hanzi": "晚会",
+      "pinyin": "wǎnhuì",
+      "arti": "acara malam; pesta",
+      "contoh": {
+        "hanzi": "新年晚会几点开始？",
+        "pinyin": "Xīnnián wǎnhuì jǐ diǎn kāishǐ?",
+        "arti": "Acara malam tahun baru mulai pukul berapa?"
+      },
+      "audio": "kata/665a-4f1a"
+    },
+    {
+      "hanzi": "文化",
+      "pinyin": "wénhuà",
+      "arti": "budaya",
+      "contoh": {
+        "hanzi": "我对中国文化感兴趣。",
+        "pinyin": "Wǒ duì Zhōngguó wénhuà gǎn xìngqù.",
+        "arti": "Saya tertarik pada budaya Tiongkok."
+      },
+      "audio": "kata/6587-5316"
+    },
+    {
+      "hanzi": "难听",
+      "pinyin": "nántīng",
+      "arti": "tidak enak didengar",
+      "contoh": {
+        "hanzi": "这个歌真难听。",
+        "pinyin": "Zhège gē zhēn nántīng.",
+        "arti": "Lagu ini sungguh tidak enak didengar."
+      }
+    },
+    {
+      "hanzi": "听说",
+      "pinyin": "tīngshuō",
+      "arti": "konon; dengar-dengar",
+      "contoh": {
+        "hanzi": "听说你要出国了。",
+        "pinyin": "Tīngshuō nǐ yào chūguó le.",
+        "arti": "Dengar-dengar kamu mau ke luar negeri."
+      },
+      "audio": "kata/542c-8bf4"
+    },
+    {
+      "hanzi": "声",
+      "pinyin": "shēng",
+      "arti": "suara; kata penggolong untuk bunyi",
+      "contoh": {
+        "hanzi": "请小声一点儿。",
+        "pinyin": "Qǐng xiǎo shēng yìdiǎnr.",
+        "arti": "Tolong pelankan suaranya."
+      },
+      "audio": "suku/sheng1"
+    },
+    {
+      "hanzi": "声音",
+      "pinyin": "shēngyīn",
+      "arti": "suara; bunyi",
+      "contoh": {
+        "hanzi": "外面有什么声音？",
+        "pinyin": "Wàimiàn yǒu shénme shēngyīn?",
+        "arti": "Suara apa itu di luar?"
+      },
+      "audio": "kata/58f0-97f3"
+    }
+  ]
+}

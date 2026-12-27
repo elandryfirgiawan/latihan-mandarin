@@ -1,0 +1,234 @@
+{
+  "id": "sehat",
+  "judul": "Menjaga kesehatan",
+  "ringkasan": "Demam, flu, rawat inap, dan kebiasaan sehat.",
+  "tataBahasa": [
+    {
+      "judul": "Lama kegiatan",
+      "pola": "kata kerja + 了 + lama waktu",
+      "isi": "Lama kegiatan diletakkan setelah kata kerja, bukan di awal kalimat. 一会儿 berarti sebentar.",
+      "contoh": [
+        {
+          "hanzi": "他住了三天院。",
+          "pinyin": "Tā zhù le sān tiān yuàn.",
+          "arti": "Dia dirawat selama tiga hari."
+        },
+        {
+          "hanzi": "你休息一会儿吧。",
+          "pinyin": "Nǐ xiūxi yíhuìr ba.",
+          "arti": "Istirahatlah sebentar."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "发烧",
+      "pinyin": "fāshāo",
+      "arti": "demam",
+      "contoh": {
+        "hanzi": "孩子发烧了。",
+        "pinyin": "Háizi fāshāo le.",
+        "arti": "Anak itu demam."
+      },
+      "audio": "kata/53d1-70e7"
+    },
+    {
+      "hanzi": "感冒",
+      "pinyin": "gǎnmào",
+      "arti": "flu; masuk angin",
+      "contoh": {
+        "hanzi": "我感冒了，头很疼。",
+        "pinyin": "Wǒ gǎnmào le, tóu hěn téng.",
+        "arti": "Saya flu, kepala saya sakit."
+      },
+      "audio": "kata/611f-5192"
+    },
+    {
+      "hanzi": "病人",
+      "pinyin": "bìngrén",
+      "arti": "pasien",
+      "contoh": {
+        "hanzi": "医院里有很多病人。",
+        "pinyin": "Yīyuàn li yǒu hěn duō bìngrén.",
+        "arti": "Di rumah sakit ada banyak pasien."
+      },
+      "audio": "kata/75c5-4eba"
+    },
+    {
+      "hanzi": "检查",
+      "pinyin": "jiǎnchá",
+      "arti": "memeriksa; pemeriksaan",
+      "contoh": {
+        "hanzi": "医生在检查我的眼睛。",
+        "pinyin": "Yīshēng zài jiǎnchá wǒ de yǎnjing.",
+        "arti": "Dokter sedang memeriksa mata saya."
+      },
+      "audio": "kata/68c0-67e5"
+    },
+    {
+      "hanzi": "住院",
+      "pinyin": "zhùyuàn",
+      "arti": "dirawat di rumah sakit",
+      "contoh": {
+        "hanzi": "奶奶住院了。",
+        "pinyin": "Nǎinai zhùyuàn le.",
+        "arti": "Nenek dirawat di rumah sakit."
+      },
+      "audio": "kata/4f4f-9662"
+    },
+    {
+      "hanzi": "出院",
+      "pinyin": "chūyuàn",
+      "arti": "keluar dari rumah sakit",
+      "contoh": {
+        "hanzi": "他明天可以出院。",
+        "pinyin": "Tā míngtiān kěyǐ chūyuàn.",
+        "arti": "Besok dia boleh pulang dari rumah sakit."
+      },
+      "audio": "kata/51fa-9662"
+    },
+    {
+      "hanzi": "健康",
+      "pinyin": "jiànkāng",
+      "arti": "sehat",
+      "contoh": {
+        "hanzi": "多运动对健康很好。",
+        "pinyin": "Duō yùndòng duì jiànkāng hěn hǎo.",
+        "arti": "Banyak berolahraga baik untuk kesehatan."
+      },
+      "audio": "kata/5065-5eb7"
+    },
+    {
+      "hanzi": "锻炼",
+      "pinyin": "duànliàn",
+      "arti": "berolahraga; melatih badan",
+      "contoh": {
+        "hanzi": "我每天锻炼半个小时。",
+        "pinyin": "Wǒ měi tiān duànliàn bàn gè xiǎoshí.",
+        "arti": "Saya berolahraga setengah jam setiap hari."
+      },
+      "audio": "kata/953b-70bc"
+    },
+    {
+      "hanzi": "洗澡",
+      "pinyin": "xǐzǎo",
+      "arti": "mandi",
+      "contoh": {
+        "hanzi": "我睡觉前洗澡。",
+        "pinyin": "Wǒ shuìjiào qián xǐzǎo.",
+        "arti": "Saya mandi sebelum tidur."
+      },
+      "audio": "kata/6d17-6fa1"
+    },
+    {
+      "hanzi": "照顾",
+      "pinyin": "zhàogù",
+      "arti": "merawat; menjaga",
+      "contoh": {
+        "hanzi": "姐姐在家照顾奶奶。",
+        "pinyin": "Jiějie zài jiā zhàogù nǎinai.",
+        "arti": "Kakak perempuan merawat Nenek di rumah."
+      },
+      "audio": "kata/7167-987e"
+    },
+    {
+      "hanzi": "休假",
+      "pinyin": "xiūjià",
+      "arti": "cuti",
+      "contoh": {
+        "hanzi": "他这个星期休假。",
+        "pinyin": "Tā zhège xīngqī xiūjià.",
+        "arti": "Dia cuti minggu ini."
+      }
+    },
+    {
+      "hanzi": "请假",
+      "pinyin": "qǐngjià",
+      "arti": "minta izin tidak masuk",
+      "contoh": {
+        "hanzi": "我病了，想请假。",
+        "pinyin": "Wǒ bìng le, xiǎng qǐngjià.",
+        "arti": "Saya sakit dan ingin minta izin."
+      },
+      "audio": "kata/8bf7-5047"
+    },
+    {
+      "hanzi": "急",
+      "pinyin": "jí",
+      "arti": "mendesak; terburu-buru",
+      "contoh": {
+        "hanzi": "别急，还有时间。",
+        "pinyin": "Bié jí, hái yǒu shíjiān.",
+        "arti": "Jangan terburu-buru, masih ada waktu."
+      },
+      "audio": "suku/ji2"
+    },
+    {
+      "hanzi": "着急",
+      "pinyin": "zháojí",
+      "arti": "cemas; gelisah",
+      "contoh": {
+        "hanzi": "妈妈很着急。",
+        "pinyin": "Māma hěn zháojí.",
+        "arti": "Ibu sangat cemas."
+      },
+      "audio": "kata/7740-6025"
+    },
+    {
+      "hanzi": "小心",
+      "pinyin": "xiǎoxīn",
+      "arti": "hati-hati",
+      "contoh": {
+        "hanzi": "路上小心！",
+        "pinyin": "Lùshang xiǎoxīn!",
+        "arti": "Hati-hati di jalan!"
+      },
+      "audio": "kata/5c0f-5fc3"
+    },
+    {
+      "hanzi": "注意",
+      "pinyin": "zhùyì",
+      "arti": "memperhatikan",
+      "contoh": {
+        "hanzi": "请注意身体。",
+        "pinyin": "Qǐng zhùyì shēntǐ.",
+        "arti": "Jagalah kesehatanmu."
+      },
+      "audio": "kata/6ce8-610f"
+    },
+    {
+      "hanzi": "安全",
+      "pinyin": "ānquán",
+      "arti": "aman",
+      "contoh": {
+        "hanzi": "这里很安全。",
+        "pinyin": "Zhèlǐ hěn ānquán.",
+        "arti": "Di sini aman."
+      },
+      "audio": "kata/5b89-5168"
+    },
+    {
+      "hanzi": "生活",
+      "pinyin": "shēnghuó",
+      "arti": "hidup; kehidupan",
+      "contoh": {
+        "hanzi": "我喜欢这里的生活。",
+        "pinyin": "Wǒ xǐhuan zhèlǐ de shēnghuó.",
+        "arti": "Saya suka kehidupan di sini."
+      },
+      "audio": "kata/751f-6d3b"
+    },
+    {
+      "hanzi": "习惯",
+      "pinyin": "xíguàn",
+      "arti": "terbiasa; kebiasaan",
+      "contoh": {
+        "hanzi": "我已经习惯早起了。",
+        "pinyin": "Wǒ yǐjīng xíguàn zǎo qǐ le.",
+        "arti": "Saya sudah terbiasa bangun pagi."
+      },
+      "audio": "kata/4e60-60ef"
+    }
+  ]
+}

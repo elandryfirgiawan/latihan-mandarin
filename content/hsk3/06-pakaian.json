@@ -1,0 +1,234 @@
+{
+  "id": "pakaian",
+  "judul": "Pakaian dan ukuran",
+  "ringkasan": "Mencoba baju, sepatu, warna, dan ukuran.",
+  "tataBahasa": [
+    {
+      "judul": "Keadaan yang berlangsung dengan 着",
+      "pola": "kata kerja + 着",
+      "isi": "着 (zhe) setelah kata kerja menunjukkan keadaan yang sedang bertahan, misalnya sedang dipakai, terbuka, atau duduk.",
+      "contoh": [
+        {
+          "hanzi": "她穿着一条蓝裙子。",
+          "pinyin": "Tā chuān zhe yì tiáo lán qúnzi.",
+          "arti": "Dia memakai rok biru."
+        },
+        {
+          "hanzi": "门开着。",
+          "pinyin": "Mén kāi zhe.",
+          "arti": "Pintunya terbuka."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "衬衫",
+      "pinyin": "chènshān",
+      "arti": "kemeja",
+      "contoh": {
+        "hanzi": "他穿着白色的衬衫。",
+        "pinyin": "Tā chuān zhe báisè de chènshān.",
+        "arti": "Dia memakai kemeja putih."
+      },
+      "audio": "kata/886c-886b"
+    },
+    {
+      "hanzi": "裙子",
+      "pinyin": "qúnzi",
+      "arti": "rok; gaun",
+      "contoh": {
+        "hanzi": "这条裙子多少钱？",
+        "pinyin": "Zhè tiáo qúnzi duōshao qián?",
+        "arti": "Rok ini berapa harganya?"
+      },
+      "audio": "kata/88d9-5b50"
+    },
+    {
+      "hanzi": "短裤",
+      "pinyin": "duǎnkù",
+      "arti": "celana pendek",
+      "contoh": {
+        "hanzi": "夏天我喜欢穿短裤。",
+        "pinyin": "Xiàtiān wǒ xǐhuan chuān duǎnkù.",
+        "arti": "Musim panas saya suka memakai celana pendek."
+      }
+    },
+    {
+      "hanzi": "上衣",
+      "pinyin": "shàngyī",
+      "arti": "baju atasan",
+      "contoh": {
+        "hanzi": "这件上衣很合适。",
+        "pinyin": "Zhè jiàn shàngyī hěn héshì.",
+        "arti": "Baju atasan ini pas."
+      },
+      "audio": "kata/4e0a-8863"
+    },
+    {
+      "hanzi": "大衣",
+      "pinyin": "dàyī",
+      "arti": "mantel",
+      "contoh": {
+        "hanzi": "外面冷，穿上大衣吧。",
+        "pinyin": "Wàimiàn lěng, chuān shàng dàyī ba.",
+        "arti": "Di luar dingin, pakailah mantel."
+      },
+      "audio": "kata/5927-8863"
+    },
+    {
+      "hanzi": "雨衣",
+      "pinyin": "yǔyī",
+      "arti": "jas hujan",
+      "contoh": {
+        "hanzi": "我忘了带雨衣。",
+        "pinyin": "Wǒ wàng le dài yǔyī.",
+        "arti": "Saya lupa membawa jas hujan."
+      },
+      "audio": "kata/96e8-8863"
+    },
+    {
+      "hanzi": "鞋",
+      "pinyin": "xié",
+      "arti": "sepatu",
+      "contoh": {
+        "hanzi": "我想买一双新鞋。",
+        "pinyin": "Wǒ xiǎng mǎi yì shuāng xīn xié.",
+        "arti": "Saya ingin membeli sepasang sepatu baru."
+      },
+      "audio": "suku/xie2"
+    },
+    {
+      "hanzi": "双",
+      "pinyin": "shuāng",
+      "arti": "pasang (kata penggolong)",
+      "contoh": {
+        "hanzi": "桌子上有两双筷子。",
+        "pinyin": "Zhuōzi shang yǒu liǎng shuāng kuàizi.",
+        "arti": "Di atas meja ada dua pasang sumpit."
+      },
+      "audio": "suku/shuang1"
+    },
+    {
+      "hanzi": "伞",
+      "pinyin": "sǎn",
+      "arti": "payung",
+      "contoh": {
+        "hanzi": "下雨了，你带伞了吗？",
+        "pinyin": "Xià yǔ le, nǐ dài sǎn le ma?",
+        "arti": "Hujan, kamu membawa payung?"
+      },
+      "audio": "suku/san3"
+    },
+    {
+      "hanzi": "短",
+      "pinyin": "duǎn",
+      "arti": "pendek",
+      "contoh": {
+        "hanzi": "她的头发很短。",
+        "pinyin": "Tā de tóufa hěn duǎn.",
+        "arti": "Rambutnya pendek."
+      },
+      "audio": "suku/duan3"
+    },
+    {
+      "hanzi": "旧",
+      "pinyin": "jiù",
+      "arti": "lama; usang",
+      "contoh": {
+        "hanzi": "这个手机太旧了。",
+        "pinyin": "Zhège shǒujī tài jiù le.",
+        "arti": "Ponsel ini sudah terlalu lama."
+      },
+      "audio": "suku/jiu4"
+    },
+    {
+      "hanzi": "黄色",
+      "pinyin": "huángsè",
+      "arti": "kuning",
+      "contoh": {
+        "hanzi": "她喜欢黄色的花。",
+        "pinyin": "Tā xǐhuan huángsè de huā.",
+        "arti": "Dia suka bunga kuning."
+      },
+      "audio": "kata/9ec4-8272"
+    },
+    {
+      "hanzi": "蓝",
+      "pinyin": "lán",
+      "arti": "biru",
+      "contoh": {
+        "hanzi": "今天的天很蓝。",
+        "pinyin": "Jīntiān de tiān hěn lán.",
+        "arti": "Langit hari ini biru."
+      },
+      "audio": "suku/lan2"
+    },
+    {
+      "hanzi": "换",
+      "pinyin": "huàn",
+      "arti": "mengganti; menukar",
+      "contoh": {
+        "hanzi": "我想换一件大的。",
+        "pinyin": "Wǒ xiǎng huàn yí jiàn dà de.",
+        "arti": "Saya ingin menukar dengan yang besar."
+      },
+      "audio": "suku/huan4"
+    },
+    {
+      "hanzi": "试",
+      "pinyin": "shì",
+      "arti": "mencoba",
+      "contoh": {
+        "hanzi": "我可以试一下吗？",
+        "pinyin": "Wǒ kěyǐ shì yíxià ma?",
+        "arti": "Boleh saya coba?"
+      },
+      "audio": "suku/shi4"
+    },
+    {
+      "hanzi": "合适",
+      "pinyin": "héshì",
+      "arti": "cocok; pas",
+      "contoh": {
+        "hanzi": "这双鞋很合适。",
+        "pinyin": "Zhè shuāng xié hěn héshì.",
+        "arti": "Sepatu ini pas."
+      },
+      "audio": "kata/5408-9002"
+    },
+    {
+      "hanzi": "大小",
+      "pinyin": "dàxiǎo",
+      "arti": "ukuran",
+      "contoh": {
+        "hanzi": "这件衣服大小正合适。",
+        "pinyin": "Zhè jiàn yīfu dàxiǎo zhèng héshì.",
+        "arti": "Ukuran baju ini tepat."
+      },
+      "audio": "kata/5927-5c0f"
+    },
+    {
+      "hanzi": "难看",
+      "pinyin": "nánkàn",
+      "arti": "jelek dilihat",
+      "contoh": {
+        "hanzi": "这个颜色太难看了。",
+        "pinyin": "Zhège yánsè tài nánkàn le.",
+        "arti": "Warna ini jelek sekali."
+      },
+      "audio": "kata/96be-770b"
+    },
+    {
+      "hanzi": "牙刷",
+      "pinyin": "yáshuā",
+      "arti": "sikat gigi",
+      "contoh": {
+        "hanzi": "我要买一个新牙刷。",
+        "pinyin": "Wǒ yào mǎi yí gè xīn yáshuā.",
+        "arti": "Saya mau membeli sikat gigi baru."
+      },
+      "audio": "kata/7259-5237"
+    }
+  ]
+}
