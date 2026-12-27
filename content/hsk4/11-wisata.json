@@ -1,0 +1,236 @@
+{
+  "id": "wisata",
+  "judul": "Berwisata",
+  "ringkasan": "Pemandu, visa, penginapan, dan tempat wisata.",
+  "tataBahasa": [
+    {
+      "judul": "Datang untuk tujuan tertentu",
+      "pola": "来 / 去 + tempat + kata kerja",
+      "isi": "Tujuan perjalanan langsung diletakkan setelah tempatnya, tanpa kata “untuk”.",
+      "contoh": [
+        {
+          "hanzi": "我来中国旅行。",
+          "pinyin": "Wǒ lái Zhōngguó lǚxíng.",
+          "arti": "Saya datang ke Tiongkok untuk bepergian."
+        },
+        {
+          "hanzi": "他去使馆办签证。",
+          "pinyin": "Tā qù shǐguǎn bàn qiānzhèng.",
+          "arti": "Dia ke kedutaan untuk mengurus visa."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "旅行",
+      "pinyin": "lǚxíng",
+      "arti": "bepergian; perjalanan",
+      "contoh": {
+        "hanzi": "我想去国外旅行。",
+        "pinyin": "Wǒ xiǎng qù guówài lǚxíng.",
+        "arti": "Saya ingin bepergian ke luar negeri."
+      },
+      "audio": "kata/65c5-884c"
+    },
+    {
+      "hanzi": "旅馆",
+      "pinyin": "lǚguǎn",
+      "arti": "losmen; penginapan kecil",
+      "contoh": {
+        "hanzi": "我们住在一家小旅馆。",
+        "pinyin": "Wǒmen zhù zài yì jiā xiǎo lǚguǎn.",
+        "arti": "Kami menginap di losmen kecil."
+      },
+      "audio": "kata/65c5-9986"
+    },
+    {
+      "hanzi": "旅客",
+      "pinyin": "lǚkè",
+      "arti": "penumpang; pelancong",
+      "contoh": {
+        "hanzi": "请各位旅客注意安全。",
+        "pinyin": "Qǐng gèwèi lǚkè zhùyì ānquán.",
+        "arti": "Para penumpang dimohon memperhatikan keselamatan."
+      },
+      "audio": "kata/65c5-5ba2"
+    },
+    {
+      "hanzi": "导游",
+      "pinyin": "dǎoyóu",
+      "arti": "pemandu wisata",
+      "contoh": {
+        "hanzi": "导游给我们介绍了历史。",
+        "pinyin": "Dǎoyóu gěi wǒmen jièshào le lìshǐ.",
+        "arti": "Pemandu wisata memperkenalkan sejarahnya kepada kami."
+      },
+      "audio": "kata/5bfc-6e38"
+    },
+    {
+      "hanzi": "景点",
+      "pinyin": "jǐngdiǎn",
+      "arti": "objek wisata",
+      "contoh": {
+        "hanzi": "这个景点很有名。",
+        "pinyin": "Zhège jǐngdiǎn hěn yǒumíng.",
+        "arti": "Objek wisata ini terkenal."
+      }
+    },
+    {
+      "hanzi": "景区",
+      "pinyin": "jǐngqū",
+      "arti": "kawasan wisata",
+      "contoh": {
+        "hanzi": "景区里不能开车。",
+        "pinyin": "Jǐngqū li bù néng kāichē.",
+        "arti": "Di kawasan wisata tidak boleh membawa mobil."
+      }
+    },
+    {
+      "hanzi": "美景",
+      "pinyin": "měijǐng",
+      "arti": "pemandangan indah",
+      "contoh": {
+        "hanzi": "我拍了很多美景。",
+        "pinyin": "Wǒ pāi le hěn duō měijǐng.",
+        "arti": "Saya memotret banyak pemandangan indah."
+      }
+    },
+    {
+      "hanzi": "度假",
+      "pinyin": "dùjià",
+      "arti": "berlibur",
+      "contoh": {
+        "hanzi": "他们去海边度假了。",
+        "pinyin": "Tāmen qù hǎibiān dùjià le.",
+        "arti": "Mereka berlibur ke pantai."
+      }
+    },
+    {
+      "hanzi": "游玩",
+      "pinyin": "yóuwán",
+      "arti": "bersenang-senang; bertamasya",
+      "contoh": {
+        "hanzi": "很多人来这里游玩。",
+        "pinyin": "Hěn duō rén lái zhèlǐ yóuwán.",
+        "arti": "Banyak orang bertamasya ke sini."
+      }
+    },
+    {
+      "hanzi": "参观",
+      "pinyin": "cānguān",
+      "arti": "mengunjungi (tempat)",
+      "contoh": {
+        "hanzi": "我们参观了一个工厂。",
+        "pinyin": "Wǒmen cānguān le yí gè gōngchǎng.",
+        "arti": "Kami mengunjungi sebuah pabrik."
+      },
+      "audio": "kata/53c2-89c2"
+    },
+    {
+      "hanzi": "首都",
+      "pinyin": "shǒudū",
+      "arti": "ibu kota",
+      "contoh": {
+        "hanzi": "北京是中国的首都。",
+        "pinyin": "Běijīng shì Zhōngguó de shǒudū.",
+        "arti": "Beijing adalah ibu kota Tiongkok."
+      },
+      "audio": "kata/9996-90fd"
+    },
+    {
+      "hanzi": "亚洲",
+      "pinyin": "Yàzhōu",
+      "arti": "Asia",
+      "contoh": {
+        "hanzi": "亚洲有很多国家。",
+        "pinyin": "Yàzhōu yǒu hěn duō guójiā.",
+        "arti": "Asia punya banyak negara."
+      }
+    },
+    {
+      "hanzi": "签证",
+      "pinyin": "qiānzhèng",
+      "arti": "visa",
+      "contoh": {
+        "hanzi": "我的签证还没办好。",
+        "pinyin": "Wǒ de qiānzhèng hái méi bàn hǎo.",
+        "arti": "Visa saya belum selesai diurus."
+      },
+      "audio": "kata/7b7e-8bc1"
+    },
+    {
+      "hanzi": "国籍",
+      "pinyin": "guójí",
+      "arti": "kewarganegaraan",
+      "contoh": {
+        "hanzi": "请写上您的国籍。",
+        "pinyin": "Qǐng xiě shàng nín de guójí.",
+        "arti": "Tuliskan kewarganegaraan Anda."
+      },
+      "audio": "kata/56fd-7c4d"
+    },
+    {
+      "hanzi": "使馆",
+      "pinyin": "shǐguǎn",
+      "arti": "kedutaan",
+      "contoh": {
+        "hanzi": "我去使馆办签证。",
+        "pinyin": "Wǒ qù shǐguǎn bàn qiānzhèng.",
+        "arti": "Saya ke kedutaan mengurus visa."
+      }
+    },
+    {
+      "hanzi": "入住",
+      "pinyin": "rùzhù",
+      "arti": "masuk menginap; check-in",
+      "contoh": {
+        "hanzi": "下午两点可以入住。",
+        "pinyin": "Xiàwǔ liǎng diǎn kěyǐ rùzhù.",
+        "arti": "Bisa check-in pukul dua siang."
+      }
+    },
+    {
+      "hanzi": "订",
+      "pinyin": "dìng",
+      "arti": "memesan (tiket, kamar)",
+      "contoh": {
+        "hanzi": "我想订一个房间。",
+        "pinyin": "Wǒ xiǎng dìng yí gè fángjiān.",
+        "arti": "Saya ingin memesan kamar."
+      },
+      "audio": "suku/ding4"
+    },
+    {
+      "hanzi": "假日",
+      "pinyin": "jiàrì",
+      "arti": "hari libur",
+      "contoh": {
+        "hanzi": "假日里商场人很多。",
+        "pinyin": "Jiàrì li shāngchǎng rén hěn duō.",
+        "arti": "Pada hari libur mal penuh orang."
+      }
+    },
+    {
+      "hanzi": "节假日",
+      "pinyin": "jiéjiàrì",
+      "arti": "hari besar dan hari libur",
+      "contoh": {
+        "hanzi": "节假日不收费。",
+        "pinyin": "Jiéjiàrì bù shōufèi.",
+        "arti": "Pada hari besar dan hari libur tidak dipungut biaya."
+      }
+    },
+    {
+      "hanzi": "放松",
+      "pinyin": "fàngsōng",
+      "arti": "bersantai; mengendurkan",
+      "contoh": {
+        "hanzi": "周末应该放松一下。",
+        "pinyin": "Zhōumò yīnggāi fàngsōng yíxià.",
+        "arti": "Akhir pekan sebaiknya bersantai sejenak."
+      },
+      "audio": "kata/653e-677e"
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "id": "kelancaran",
+  "judul": "Lancar atau terhambat",
+  "ringkasan": "Sekalian, sembarang, tegang, normal, dan kembali.",
+  "tataBahasa": [
+    {
+      "judul": "Kurang dari pembanding dengan 不如",
+      "pola": "A + 不如 + B (+ sifat)",
+      "isi": "A 不如 B berarti A kalah dari B. Kata sifatnya boleh tidak disebut.",
+      "contoh": [
+        {
+          "hanzi": "这家店不如那家便宜。",
+          "pinyin": "Zhè jiā diàn bùrú nà jiā piányi.",
+          "arti": "Toko ini tidak semurah toko itu."
+        },
+        {
+          "hanzi": "走路不如骑车快。",
+          "pinyin": "Zǒulù bùrú qí chē kuài.",
+          "arti": "Berjalan kaki tidak secepat bersepeda."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "重新",
+      "pinyin": "chóngxīn",
+      "arti": "dari awal lagi",
+      "contoh": {
+        "hanzi": "请重新写一遍。",
+        "pinyin": "Qǐng chóngxīn xiě yí biàn.",
+        "arti": "Tolong tulis ulang dari awal."
+      },
+      "audio": "kata/91cd-65b0"
+    },
+    {
+      "hanzi": "顺便",
+      "pinyin": "shùnbiàn",
+      "arti": "sekalian",
+      "contoh": {
+        "hanzi": "你去超市，顺便买点儿水果。",
+        "pinyin": "Nǐ qù chāoshì, shùnbiàn mǎi diǎnr shuǐguǒ.",
+        "arti": "Kamu ke supermarket, sekalian beli buah."
+      },
+      "audio": "kata/987a-4fbf"
+    },
+    {
+      "hanzi": "顺利",
+      "pinyin": "shùnlì",
+      "arti": "lancar",
+      "contoh": {
+        "hanzi": "祝你工作顺利！",
+        "pinyin": "Zhù nǐ gōngzuò shùnlì!",
+        "arti": "Semoga pekerjaanmu lancar!"
+      },
+      "audio": "kata/987a-5229"
+    },
+    {
+      "hanzi": "顺序",
+      "pinyin": "shùnxù",
+      "arti": "urutan",
+      "contoh": {
+        "hanzi": "请按顺序排队。",
+        "pinyin": "Qǐng àn shùnxù páiduì.",
+        "arti": "Harap mengantre sesuai urutan."
+      },
+      "audio": "kata/987a-5e8f"
+    },
+    {
+      "hanzi": "随便",
+      "pinyin": "suíbiàn",
+      "arti": "sesuka hati; sembarangan",
+      "contoh": {
+        "hanzi": "请随便坐。",
+        "pinyin": "Qǐng suíbiàn zuò.",
+        "arti": "Silakan duduk di mana saja."
+      },
+      "audio": "kata/968f-4fbf"
+    },
+    {
+      "hanzi": "正常",
+      "pinyin": "zhèngcháng",
+      "arti": "normal",
+      "contoh": {
+        "hanzi": "他的体温很正常。",
+        "pinyin": "Tā de tǐwēn hěn zhèngcháng.",
+        "arti": "Suhu badannya normal."
+      },
+      "audio": "kata/6b63-5e38"
+    },
+    {
+      "hanzi": "正好",
+      "pinyin": "zhènghǎo",
+      "arti": "pas sekali; kebetulan",
+      "contoh": {
+        "hanzi": "我正好有时间。",
+        "pinyin": "Wǒ zhènghǎo yǒu shíjiān.",
+        "arti": "Kebetulan saya ada waktu."
+      },
+      "audio": "kata/6b63-597d"
+    },
+    {
+      "hanzi": "直接",
+      "pinyin": "zhíjiē",
+      "arti": "langsung",
+      "contoh": {
+        "hanzi": "你直接去找他吧。",
+        "pinyin": "Nǐ zhíjiē qù zhǎo tā ba.",
+        "arti": "Langsung saja temui dia."
+      },
+      "audio": "kata/76f4-63a5"
+    },
+    {
+      "hanzi": "专门",
+      "pinyin": "zhuānmén",
+      "arti": "khusus",
+      "contoh": {
+        "hanzi": "我专门来看你。",
+        "pinyin": "Wǒ zhuānmén lái kàn nǐ.",
+        "arti": "Saya khusus datang menjengukmu."
+      },
+      "audio": "kata/4e13-95e8"
+    },
+    {
+      "hanzi": "轻松",
+      "pinyin": "qīngsōng",
+      "arti": "santai; ringan",
+      "contoh": {
+        "hanzi": "这个工作很轻松。",
+        "pinyin": "Zhège gōngzuò hěn qīngsōng.",
+        "arti": "Pekerjaan ini santai."
+      },
+      "audio": "kata/8f7b-677e"
+    },
+    {
+      "hanzi": "紧张",
+      "pinyin": "jǐnzhāng",
+      "arti": "gugup; tegang",
+      "contoh": {
+        "hanzi": "考试前我很紧张。",
+        "pinyin": "Kǎoshì qián wǒ hěn jǐnzhāng.",
+        "arti": "Sebelum ujian saya gugup."
+      },
+      "audio": "kata/7d27-5f20"
+    },
+    {
+      "hanzi": "辛苦",
+      "pinyin": "xīnkǔ",
+      "arti": "berjerih payah",
+      "contoh": {
+        "hanzi": "您辛苦了！",
+        "pinyin": "Nín xīnkǔ le!",
+        "arti": "Terima kasih atas jerih payah Anda!"
+      },
+      "audio": "kata/8f9b-82e6"
+    },
+    {
+      "hanzi": "好好",
+      "pinyin": "hǎohǎo",
+      "arti": "baik-baik; sepuasnya",
+      "contoh": {
+        "hanzi": "你要好好休息。",
+        "pinyin": "Nǐ yào hǎohǎo xiūxi.",
+        "arti": "Kamu harus istirahat baik-baik."
+      }
+    },
+    {
+      "hanzi": "仍",
+      "pinyin": "réng",
+      "arti": "tetap (tulisan)",
+      "contoh": {
+        "hanzi": "雨仍在下。",
+        "pinyin": "Yǔ réng zài xià.",
+        "arti": "Hujan masih turun."
+      },
+      "audio": "suku/reng2"
+    },
+    {
+      "hanzi": "仍然",
+      "pinyin": "réngrán",
+      "arti": "tetap saja; masih",
+      "contoh": {
+        "hanzi": "他仍然住在那儿。",
+        "pinyin": "Tā réngrán zhù zài nàr.",
+        "arti": "Dia masih tinggal di sana."
+      },
+      "audio": "kata/4ecd-7136"
+    },
+    {
+      "hanzi": "强",
+      "pinyin": "qiáng",
+      "arti": "kuat",
+      "contoh": {
+        "hanzi": "他的自学能力很强。",
+        "pinyin": "Tā de zìxué nénglì hěn qiáng.",
+        "arti": "Kemampuan belajar mandirinya kuat."
+      },
+      "audio": "suku/qiang2"
+    },
+    {
+      "hanzi": "少见",
+      "pinyin": "shǎojiàn",
+      "arti": "jarang dijumpai",
+      "contoh": {
+        "hanzi": "这种动物很少见。",
+        "pinyin": "Zhè zhǒng dòngwù hěn shǎojiàn.",
+        "arti": "Hewan ini jarang dijumpai."
+      }
+    },
+    {
+      "hanzi": "不如",
+      "pinyin": "bùrú",
+      "arti": "tidak sebaik; lebih baik",
+      "contoh": {
+        "hanzi": "我的汉语不如他。",
+        "pinyin": "Wǒ de Hànyǔ bùrú tā.",
+        "arti": "Bahasa Mandarin saya tidak sebaik dia."
+      },
+      "audio": "kata/4e0d-5982"
+    },
+    {
+      "hanzi": "不满",
+      "pinyin": "bùmǎn",
+      "arti": "tidak puas",
+      "contoh": {
+        "hanzi": "顾客对服务不满。",
+        "pinyin": "Gùkè duì fúwù bùmǎn.",
+        "arti": "Pelanggan tidak puas dengan pelayanannya."
+      },
+      "audio": "kata/4e0d-6ee1"
+    },
+    {
+      "hanzi": "不便",
+      "pinyin": "búbiàn",
+      "arti": "tidak nyaman; menyulitkan",
+      "contoh": {
+        "hanzi": "住在郊区出行不便。",
+        "pinyin": "Zhù zài jiāoqū chūxíng búbiàn.",
+        "arti": "Tinggal di pinggiran kota menyulitkan bepergian."
+      }
+    }
+  ]
+}

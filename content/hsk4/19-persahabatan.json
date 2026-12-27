@@ -1,0 +1,255 @@
+{
+  "id": "persahabatan",
+  "judul": "Cinta dan persahabatan",
+  "ringkasan": "Janji temu, undangan, maaf, dan salah paham.",
+  "tataBahasa": [
+    {
+      "judul": "Pasif lisan dengan 让 dan 叫",
+      "pola": "benda + 让 / 叫 + pelaku + kata kerja",
+      "isi": "Dalam percakapan, 让 dan 叫 bisa menggantikan 被. Bedanya, setelah 让 dan 叫 pelakunya harus disebut.",
+      "contoh": [
+        {
+          "hanzi": "我的伞让人拿走了。",
+          "pinyin": "Wǒ de sǎn ràng rén ná zǒu le.",
+          "arti": "Payung saya diambil orang."
+        },
+        {
+          "hanzi": "蛋糕叫弟弟吃了。",
+          "pinyin": "Dàngāo jiào dìdi chī le.",
+          "arti": "Kuenya dimakan adik."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "爱情",
+      "pinyin": "àiqíng",
+      "arti": "cinta (asmara)",
+      "contoh": {
+        "hanzi": "这是一个爱情故事。",
+        "pinyin": "Zhè shì yí gè àiqíng gùshi.",
+        "arti": "Ini kisah cinta."
+      },
+      "audio": "kata/7231-60c5"
+    },
+    {
+      "hanzi": "爱心",
+      "pinyin": "àixīn",
+      "arti": "kasih; kepedulian",
+      "contoh": {
+        "hanzi": "她很有爱心。",
+        "pinyin": "Tā hěn yǒu àixīn.",
+        "arti": "Dia penuh kasih."
+      }
+    },
+    {
+      "hanzi": "浪漫",
+      "pinyin": "làngmàn",
+      "arti": "romantis",
+      "contoh": {
+        "hanzi": "他们的约会很浪漫。",
+        "pinyin": "Tāmen de yuēhuì hěn làngmàn.",
+        "arti": "Kencan mereka romantis."
+      },
+      "audio": "kata/6d6a-6f2b"
+    },
+    {
+      "hanzi": "幸福",
+      "pinyin": "xìngfú",
+      "arti": "bahagia; kebahagiaan",
+      "contoh": {
+        "hanzi": "祝你们幸福！",
+        "pinyin": "Zhù nǐmen xìngfú!",
+        "arti": "Semoga kalian bahagia!"
+      },
+      "audio": "kata/5e78-798f"
+    },
+    {
+      "hanzi": "友情",
+      "pinyin": "yǒuqíng",
+      "arti": "rasa persahabatan",
+      "contoh": {
+        "hanzi": "友情比钱更重要。",
+        "pinyin": "Yǒuqíng bǐ qián gèng zhòngyào.",
+        "arti": "Persahabatan lebih penting daripada uang."
+      },
+      "audio": "kata/53cb-60c5"
+    },
+    {
+      "hanzi": "友谊",
+      "pinyin": "yǒuyì",
+      "arti": "persahabatan (resmi)",
+      "contoh": {
+        "hanzi": "我们的友谊有十年了。",
+        "pinyin": "Wǒmen de yǒuyì yǒu shí nián le.",
+        "arti": "Persahabatan kami sudah sepuluh tahun."
+      },
+      "audio": "kata/53cb-8c0a"
+    },
+    {
+      "hanzi": "约会",
+      "pinyin": "yuēhuì",
+      "arti": "kencan; janji temu",
+      "contoh": {
+        "hanzi": "他今晚有约会。",
+        "pinyin": "Tā jīnwǎn yǒu yuēhuì.",
+        "arti": "Malam ini dia ada kencan."
+      },
+      "audio": "kata/7ea6-4f1a"
+    },
+    {
+      "hanzi": "约",
+      "pinyin": "yuē",
+      "arti": "membuat janji; mengajak",
+      "contoh": {
+        "hanzi": "我约了朋友吃饭。",
+        "pinyin": "Wǒ yuē le péngyou chī fàn.",
+        "arti": "Saya sudah berjanji makan dengan teman."
+      },
+      "audio": "suku/yue1"
+    },
+    {
+      "hanzi": "聚会",
+      "pinyin": "jùhuì",
+      "arti": "acara kumpul",
+      "contoh": {
+        "hanzi": "周末有同学聚会。",
+        "pinyin": "Zhōumò yǒu tóngxué jùhuì.",
+        "arti": "Akhir pekan ada acara kumpul teman sekolah."
+      },
+      "audio": "kata/805a-4f1a"
+    },
+    {
+      "hanzi": "邀请",
+      "pinyin": "yāoqǐng",
+      "arti": "mengundang; undangan",
+      "contoh": {
+        "hanzi": "他邀请我去他家。",
+        "pinyin": "Tā yāoqǐng wǒ qù tā jiā.",
+        "arti": "Dia mengundang saya ke rumahnya."
+      },
+      "audio": "kata/9080-8bf7"
+    },
+    {
+      "hanzi": "客气",
+      "pinyin": "kèqi",
+      "arti": "sungkan; santun",
+      "contoh": {
+        "hanzi": "别客气，多吃点儿。",
+        "pinyin": "Bié kèqi, duō chī diǎnr.",
+        "arti": "Jangan sungkan, makan yang banyak."
+      },
+      "audio": "kata/5ba2-6c14"
+    },
+    {
+      "hanzi": "打招呼",
+      "pinyin": "dǎ zhāohu",
+      "arti": "menyapa",
+      "contoh": {
+        "hanzi": "他跟我打招呼。",
+        "pinyin": "Tā gēn wǒ dǎ zhāohu.",
+        "arti": "Dia menyapa saya."
+      },
+      "audio": "kata/6253-62db-547c"
+    },
+    {
+      "hanzi": "打扰",
+      "pinyin": "dǎrǎo",
+      "arti": "mengganggu",
+      "contoh": {
+        "hanzi": "对不起，打扰一下。",
+        "pinyin": "Duìbuqǐ, dǎrǎo yíxià.",
+        "arti": "Maaf, permisi mengganggu sebentar."
+      },
+      "audio": "kata/6253-6270"
+    },
+    {
+      "hanzi": "麻烦",
+      "pinyin": "máfan",
+      "arti": "merepotkan; repot",
+      "contoh": {
+        "hanzi": "麻烦您帮我一下。",
+        "pinyin": "Máfan nín bāng wǒ yíxià.",
+        "arti": "Maaf merepotkan, tolong bantu saya."
+      },
+      "audio": "kata/9ebb-70e6"
+    },
+    {
+      "hanzi": "抱歉",
+      "pinyin": "bàoqiàn",
+      "arti": "merasa bersalah; mohon maaf",
+      "contoh": {
+        "hanzi": "很抱歉，我来晚了。",
+        "pinyin": "Hěn bàoqiàn, wǒ lái wǎn le.",
+        "arti": "Mohon maaf, saya datang terlambat."
+      },
+      "audio": "kata/62b1-6b49"
+    },
+    {
+      "hanzi": "道歉",
+      "pinyin": "dàoqiàn",
+      "arti": "meminta maaf",
+      "contoh": {
+        "hanzi": "你应该向她道歉。",
+        "pinyin": "Nǐ yīnggāi xiàng tā dàoqiàn.",
+        "arti": "Kamu seharusnya meminta maaf padanya."
+      },
+      "audio": "kata/9053-6b49"
+    },
+    {
+      "hanzi": "原谅",
+      "pinyin": "yuánliàng",
+      "arti": "memaafkan",
+      "contoh": {
+        "hanzi": "请原谅我。",
+        "pinyin": "Qǐng yuánliàng wǒ.",
+        "arti": "Tolong maafkan saya."
+      },
+      "audio": "kata/539f-8c05"
+    },
+    {
+      "hanzi": "误会",
+      "pinyin": "wùhuì",
+      "arti": "salah paham",
+      "contoh": {
+        "hanzi": "这是一个误会。",
+        "pinyin": "Zhè shì yí gè wùhuì.",
+        "arti": "Ini kesalahpahaman."
+      },
+      "audio": "kata/8bef-4f1a"
+    },
+    {
+      "hanzi": "拒绝",
+      "pinyin": "jùjué",
+      "arti": "menolak",
+      "contoh": {
+        "hanzi": "他拒绝了我的邀请。",
+        "pinyin": "Tā jùjué le wǒ de yāoqǐng.",
+        "arti": "Dia menolak undangan saya."
+      },
+      "audio": "kata/62d2-7edd"
+    },
+    {
+      "hanzi": "答应",
+      "pinyin": "dāying",
+      "arti": "menyanggupi; mengiakan",
+      "contoh": {
+        "hanzi": "妈妈答应给我买手机。",
+        "pinyin": "Māma dāying gěi wǒ mǎi shǒujī.",
+        "arti": "Ibu menyanggupi membelikan saya ponsel."
+      },
+      "audio": "kata/7b54-5e94"
+    },
+    {
+      "hanzi": "嗯",
+      "pinyin": "ǹg",
+      "arti": "ya; hmm (seruan)",
+      "contoh": {
+        "hanzi": "嗯，我知道了。",
+        "pinyin": "Ǹg, wǒ zhīdào le.",
+        "arti": "Ya, saya mengerti."
+      }
+    }
+  ]
+}

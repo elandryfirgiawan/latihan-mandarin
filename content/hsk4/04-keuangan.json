@@ -1,0 +1,242 @@
+{
+  "id": "keuangan",
+  "judul": "Penghasilan dan pengeluaran",
+  "ringkasan": "Gaji, sewa, menabung, dan menghemat.",
+  "tataBahasa": [
+    {
+      "judul": "Meskipun … tetap dengan 再…也",
+      "pola": "再 + sifat + 也",
+      "isi": "再 sebelum kata sifat, diikuti 也, berarti “sesangat apa pun … tetap”.",
+      "contoh": [
+        {
+          "hanzi": "房租再贵，我也要住在市区。",
+          "pinyin": "Fángzū zài guì, wǒ yě yào zhù zài shìqū.",
+          "arti": "Semahal apa pun sewanya, saya tetap mau tinggal di dalam kota."
+        },
+        {
+          "hanzi": "工作再忙，也要休息。",
+          "pinyin": "Gōngzuò zài máng, yě yào xiūxi.",
+          "arti": "Sesibuk apa pun kerja, tetap harus istirahat."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "费",
+      "pinyin": "fèi",
+      "arti": "biaya (akhiran); memboros",
+      "contoh": {
+        "hanzi": "这个月的电费很高。",
+        "pinyin": "Zhège yuè de diàn fèi hěn gāo.",
+        "arti": "Biaya listrik bulan ini tinggi."
+      },
+      "audio": "suku/fei4"
+    },
+    {
+      "hanzi": "费用",
+      "pinyin": "fèiyong",
+      "arti": "pengeluaran; biaya",
+      "contoh": {
+        "hanzi": "旅行的费用是多少？",
+        "pinyin": "Lǚxíng de fèiyong shì duōshao?",
+        "arti": "Berapa biaya perjalanannya?"
+      },
+      "audio": "kata/8d39-7528"
+    },
+    {
+      "hanzi": "付",
+      "pinyin": "fù",
+      "arti": "membayar",
+      "contoh": {
+        "hanzi": "我来付钱。",
+        "pinyin": "Wǒ lái fù qián.",
+        "arti": "Biar saya yang membayar."
+      },
+      "audio": "suku/fu4"
+    },
+    {
+      "hanzi": "支付",
+      "pinyin": "zhīfù",
+      "arti": "pembayaran; melakukan pembayaran",
+      "contoh": {
+        "hanzi": "可以用手机支付。",
+        "pinyin": "Kěyǐ yòng shǒujī zhīfù.",
+        "arti": "Bisa membayar dengan ponsel."
+      },
+      "audio": "kata/652f-4ed8"
+    },
+    {
+      "hanzi": "收费",
+      "pinyin": "shōufèi",
+      "arti": "memungut biaya",
+      "contoh": {
+        "hanzi": "这个停车场收费吗？",
+        "pinyin": "Zhège tíngchēchǎng shōufèi ma?",
+        "arti": "Apakah tempat parkir ini berbayar?"
+      }
+    },
+    {
+      "hanzi": "收入",
+      "pinyin": "shōurù",
+      "arti": "penghasilan",
+      "contoh": {
+        "hanzi": "他的收入不低。",
+        "pinyin": "Tā de shōurù bù dī.",
+        "arti": "Penghasilannya tidak rendah."
+      },
+      "audio": "kata/6536-5165"
+    },
+    {
+      "hanzi": "工资",
+      "pinyin": "gōngzī",
+      "arti": "gaji",
+      "contoh": {
+        "hanzi": "公司每个月十号发工资。",
+        "pinyin": "Gōngsī měi gè yuè shí hào fā gōngzī.",
+        "arti": "Perusahaan membayar gaji setiap tanggal sepuluh."
+      },
+      "audio": "kata/5de5-8d44"
+    },
+    {
+      "hanzi": "奖金",
+      "pinyin": "jiǎngjīn",
+      "arti": "bonus; uang hadiah",
+      "contoh": {
+        "hanzi": "年底有奖金。",
+        "pinyin": "Niándǐ yǒu jiǎngjīn.",
+        "arti": "Ada bonus di akhir tahun."
+      },
+      "audio": "kata/5956-91d1"
+    },
+    {
+      "hanzi": "赚",
+      "pinyin": "zhuàn",
+      "arti": "mendapat untung; menghasilkan uang",
+      "contoh": {
+        "hanzi": "他努力工作赚钱。",
+        "pinyin": "Tā nǔlì gōngzuò zhuàn qián.",
+        "arti": "Dia bekerja keras mencari uang."
+      },
+      "audio": "suku/zhuan4"
+    },
+    {
+      "hanzi": "零花钱",
+      "pinyin": "línghuāqián",
+      "arti": "uang jajan",
+      "contoh": {
+        "hanzi": "妈妈每周给我零花钱。",
+        "pinyin": "Māma měi zhōu gěi wǒ línghuāqián.",
+        "arti": "Ibu memberi saya uang jajan setiap minggu."
+      }
+    },
+    {
+      "hanzi": "红包",
+      "pinyin": "hóngbāo",
+      "arti": "angpau",
+      "contoh": {
+        "hanzi": "孩子们过年收到很多红包。",
+        "pinyin": "Háizimen guònián shōudào hěn duō hóngbāo.",
+        "arti": "Anak-anak menerima banyak angpau saat tahun baru."
+      }
+    },
+    {
+      "hanzi": "房租",
+      "pinyin": "fángzū",
+      "arti": "uang sewa rumah",
+      "contoh": {
+        "hanzi": "这里的房租很贵。",
+        "pinyin": "Zhèlǐ de fángzū hěn guì.",
+        "arti": "Uang sewa rumah di sini mahal."
+      },
+      "audio": "kata/623f-79df"
+    },
+    {
+      "hanzi": "租",
+      "pinyin": "zū",
+      "arti": "menyewa",
+      "contoh": {
+        "hanzi": "我想租一个房子。",
+        "pinyin": "Wǒ xiǎng zū yí gè fángzi.",
+        "arti": "Saya ingin menyewa rumah."
+      },
+      "audio": "suku/zu1"
+    },
+    {
+      "hanzi": "出租",
+      "pinyin": "chūzū",
+      "arti": "menyewakan",
+      "contoh": {
+        "hanzi": "这个房子出租吗？",
+        "pinyin": "Zhège fángzi chūzū ma?",
+        "arti": "Apakah rumah ini disewakan?"
+      },
+      "audio": "kata/51fa-79df"
+    },
+    {
+      "hanzi": "房东",
+      "pinyin": "fángdōng",
+      "arti": "pemilik rumah sewa",
+      "contoh": {
+        "hanzi": "我的房东人很好。",
+        "pinyin": "Wǒ de fángdōng rén hěn hǎo.",
+        "arti": "Pemilik rumah sewaan saya baik."
+      },
+      "audio": "kata/623f-4e1c"
+    },
+    {
+      "hanzi": "节约",
+      "pinyin": "jiéyuē",
+      "arti": "berhemat",
+      "contoh": {
+        "hanzi": "我们要节约用水。",
+        "pinyin": "Wǒmen yào jiéyuē yòng shuǐ.",
+        "arti": "Kita harus menghemat air."
+      },
+      "audio": "kata/8282-7ea6"
+    },
+    {
+      "hanzi": "浪费",
+      "pinyin": "làngfèi",
+      "arti": "memboroskan",
+      "contoh": {
+        "hanzi": "别浪费时间。",
+        "pinyin": "Bié làngfèi shíjiān.",
+        "arti": "Jangan membuang waktu."
+      },
+      "audio": "kata/6d6a-8d39"
+    },
+    {
+      "hanzi": "存",
+      "pinyin": "cún",
+      "arti": "menyimpan; menabung",
+      "contoh": {
+        "hanzi": "我每个月存一点儿钱。",
+        "pinyin": "Wǒ měi gè yuè cún yìdiǎnr qián.",
+        "arti": "Saya menabung sedikit uang setiap bulan."
+      },
+      "audio": "suku/cun2"
+    },
+    {
+      "hanzi": "经济",
+      "pinyin": "jīngjì",
+      "arti": "ekonomi",
+      "contoh": {
+        "hanzi": "这个国家的经济发展很快。",
+        "pinyin": "Zhège guójiā de jīngjì fāzhǎn hěn kuài.",
+        "arti": "Ekonomi negara ini berkembang cepat."
+      },
+      "audio": "kata/7ecf-6d4e"
+    },
+    {
+      "hanzi": "密码",
+      "pinyin": "mìmǎ",
+      "arti": "kata sandi; PIN",
+      "contoh": {
+        "hanzi": "别告诉别人你的密码。",
+        "pinyin": "Bié gàosu biérén nǐ de mìmǎ.",
+        "arti": "Jangan beri tahu kata sandimu kepada orang lain."
+      }
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "id": "pertentangan",
+  "judul": "Meskipun, karena, dan bahkan",
+  "ringkasan": "Kata hubung untuk pertentangan, sebab, dan tambahan.",
+  "tataBahasa": [
+    {
+      "judul": "Pasangan kata hubung tingkat lanjut",
+      "pola": "既然…就…, 即使…也…, 无论…都…",
+      "isi": "既然 untuk alasan yang sudah diketahui bersama, 即使 untuk pengandaian yang tidak mengubah hasil, dan 无论 atau 不管 untuk keadaan apa pun.",
+      "contoh": [
+        {
+          "hanzi": "既然你累了，就休息吧。",
+          "pinyin": "Jìrán nǐ lèi le, jiù xiūxi ba.",
+          "arti": "Karena kamu lelah, istirahatlah."
+        },
+        {
+          "hanzi": "即使失败，我也不后悔。",
+          "pinyin": "Jíshǐ shībài, wǒ yě bú hòuhuǐ.",
+          "arti": "Sekalipun gagal, saya tidak menyesal."
+        },
+        {
+          "hanzi": "无论谁来，我都欢迎。",
+          "pinyin": "Wúlùn shéi lái, wǒ dōu huānyíng.",
+          "arti": "Siapa pun yang datang, saya sambut."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "不管",
+      "pinyin": "bùguǎn",
+      "arti": "tidak peduli; biar pun",
+      "contoh": {
+        "hanzi": "不管多忙，他都运动。",
+        "pinyin": "Bùguǎn duō máng, tā dōu yùndòng.",
+        "arti": "Sesibuk apa pun, dia tetap berolahraga."
+      },
+      "audio": "kata/4e0d-7ba1"
+    },
+    {
+      "hanzi": "无论",
+      "pinyin": "wúlùn",
+      "arti": "apa pun; bagaimanapun",
+      "contoh": {
+        "hanzi": "无论你去哪儿，我都支持你。",
+        "pinyin": "Wúlùn nǐ qù nǎr, wǒ dōu zhīchí nǐ.",
+        "arti": "Ke mana pun kamu pergi, saya mendukungmu."
+      },
+      "audio": "kata/65e0-8bba"
+    },
+    {
+      "hanzi": "不论",
+      "pinyin": "búlùn",
+      "arti": "entah; tanpa memandang",
+      "contoh": {
+        "hanzi": "不论大小，都很好吃。",
+        "pinyin": "Búlùn dàxiǎo, dōu hěn hǎochī.",
+        "arti": "Besar atau kecil, semuanya enak."
+      },
+      "audio": "kata/4e0d-8bba"
+    },
+    {
+      "hanzi": "不仅",
+      "pinyin": "bùjǐn",
+      "arti": "bukan hanya",
+      "contoh": {
+        "hanzi": "她不仅会唱歌，还会弹琴。",
+        "pinyin": "Tā bùjǐn huì chànggē, hái huì tán qín.",
+        "arti": "Dia bukan hanya bisa menyanyi, tetapi juga bermain piano."
+      },
+      "audio": "kata/4e0d-4ec5"
+    },
+    {
+      "hanzi": "不光",
+      "pinyin": "bùguāng",
+      "arti": "tidak cuma",
+      "contoh": {
+        "hanzi": "不光我喜欢，大家都喜欢。",
+        "pinyin": "Bùguāng wǒ xǐhuan, dàjiā dōu xǐhuan.",
+        "arti": "Tidak cuma saya yang suka, semua orang suka."
+      }
+    },
+    {
+      "hanzi": "不过",
+      "pinyin": "búguò",
+      "arti": "hanya saja; tetapi",
+      "contoh": {
+        "hanzi": "菜很好吃，不过有点儿贵。",
+        "pinyin": "Cài hěn hǎochī, búguò yǒudiǎnr guì.",
+        "arti": "Masakannya enak, hanya saja agak mahal."
+      },
+      "audio": "kata/4e0d-8fc7"
+    },
+    {
+      "hanzi": "而",
+      "pinyin": "ér",
+      "arti": "sedangkan; dan",
+      "contoh": {
+        "hanzi": "他喜欢海，而我喜欢山。",
+        "pinyin": "Tā xǐhuan hǎi, ér wǒ xǐhuan shān.",
+        "arti": "Dia suka laut, sedangkan saya suka gunung."
+      },
+      "audio": "suku/er2"
+    },
+    {
+      "hanzi": "却",
+      "pinyin": "què",
+      "arti": "justru; malah",
+      "contoh": {
+        "hanzi": "天很冷，他却穿得很少。",
+        "pinyin": "Tiān hěn lěng, tā què chuān de hěn shǎo.",
+        "arti": "Udara dingin, tetapi dia malah berpakaian tipis."
+      },
+      "audio": "suku/que4"
+    },
+    {
+      "hanzi": "然而",
+      "pinyin": "rán'ér",
+      "arti": "akan tetapi",
+      "contoh": {
+        "hanzi": "他很努力，然而失败了。",
+        "pinyin": "Tā hěn nǔlì, rán'ér shībài le.",
+        "arti": "Dia berusaha keras, akan tetapi gagal."
+      },
+      "audio": "kata/7136-800c"
+    },
+    {
+      "hanzi": "否则",
+      "pinyin": "fǒuzé",
+      "arti": "kalau tidak",
+      "contoh": {
+        "hanzi": "快走，否则来不及了。",
+        "pinyin": "Kuài zǒu, fǒuzé láibují le.",
+        "arti": "Cepat jalan, kalau tidak nanti tidak sempat."
+      },
+      "audio": "kata/5426-5219"
+    },
+    {
+      "hanzi": "即使",
+      "pinyin": "jíshǐ",
+      "arti": "sekalipun",
+      "contoh": {
+        "hanzi": "即使下雨，我也要去。",
+        "pinyin": "Jíshǐ xià yǔ, wǒ yě yào qù.",
+        "arti": "Sekalipun hujan, saya tetap pergi."
+      },
+      "audio": "kata/5373-4f7f"
+    },
+    {
+      "hanzi": "尽管",
+      "pinyin": "jǐnguǎn",
+      "arti": "walaupun; silakan saja",
+      "contoh": {
+        "hanzi": "尽管很累，他还是来了。",
+        "pinyin": "Jǐnguǎn hěn lèi, tā háishi lái le.",
+        "arti": "Walaupun lelah, dia tetap datang."
+      },
+      "audio": "kata/5c3d-7ba1"
+    },
+    {
+      "hanzi": "既",
+      "pinyin": "jì",
+      "arti": "baik … (maupun)",
+      "contoh": {
+        "hanzi": "这个菜既好吃又便宜。",
+        "pinyin": "Zhège cài jì hǎochī yòu piányi.",
+        "arti": "Masakan ini enak sekaligus murah."
+      },
+      "audio": "suku/ji4"
+    },
+    {
+      "hanzi": "既然",
+      "pinyin": "jìrán",
+      "arti": "karena (sudah begitu)",
+      "contoh": {
+        "hanzi": "既然来了，就多玩几天吧。",
+        "pinyin": "Jìrán lái le, jiù duō wán jǐ tiān ba.",
+        "arti": "Karena sudah datang, bermainlah beberapa hari lagi."
+      },
+      "audio": "kata/65e2-7136"
+    },
+    {
+      "hanzi": "要是",
+      "pinyin": "yàoshi",
+      "arti": "kalau (percakapan)",
+      "contoh": {
+        "hanzi": "要是有时间，我就去。",
+        "pinyin": "Yàoshi yǒu shíjiān, wǒ jiù qù.",
+        "arti": "Kalau ada waktu, saya pergi."
+      },
+      "audio": "kata/8981-662f"
+    },
+    {
+      "hanzi": "由于",
+      "pinyin": "yóuyú",
+      "arti": "disebabkan oleh",
+      "contoh": {
+        "hanzi": "由于天气不好，航班取消了。",
+        "pinyin": "Yóuyú tiānqì bù hǎo, hángbān qǔxiāo le.",
+        "arti": "Karena cuaca buruk, penerbangan dibatalkan."
+      },
+      "audio": "kata/7531-4e8e"
+    },
+    {
+      "hanzi": "因此",
+      "pinyin": "yīncǐ",
+      "arti": "oleh karena itu",
+      "contoh": {
+        "hanzi": "他病了，因此没来。",
+        "pinyin": "Tā bìng le, yīncǐ méi lái.",
+        "arti": "Dia sakit, oleh karena itu tidak datang."
+      },
+      "audio": "kata/56e0-6b64"
+    },
+    {
+      "hanzi": "并",
+      "pinyin": "bìng",
+      "arti": "(tidak) sama sekali; sekaligus",
+      "contoh": {
+        "hanzi": "我并不认识他。",
+        "pinyin": "Wǒ bìng bú rènshi tā.",
+        "arti": "Saya sama sekali tidak mengenalnya."
+      },
+      "audio": "suku/bing4"
+    },
+    {
+      "hanzi": "并且",
+      "pinyin": "bìngqiě",
+      "arti": "dan juga; serta",
+      "contoh": {
+        "hanzi": "他会说汉语，并且说得很好。",
+        "pinyin": "Tā huì shuō Hànyǔ, bìngqiě shuō de hěn hǎo.",
+        "arti": "Dia bisa berbahasa Mandarin, dan juga fasih."
+      },
+      "audio": "kata/5e76-4e14"
+    },
+    {
+      "hanzi": "与",
+      "pinyin": "yǔ",
+      "arti": "dengan; dan (tulisan)",
+      "contoh": {
+        "hanzi": "健康与生活习惯有关。",
+        "pinyin": "Jiànkāng yǔ shēnghuó xíguàn yǒuguān.",
+        "arti": "Kesehatan berkaitan dengan kebiasaan hidup."
+      },
+      "audio": "suku/yu3"
+    },
+    {
+      "hanzi": "此外",
+      "pinyin": "cǐwài",
+      "arti": "selain itu",
+      "contoh": {
+        "hanzi": "他会弹琴，此外还会画画。",
+        "pinyin": "Tā huì tán qín, cǐwài hái huì huà huà.",
+        "arti": "Dia bisa bermain piano, selain itu juga melukis."
+      },
+      "audio": "kata/6b64-5916"
+    },
+    {
+      "hanzi": "另外",
+      "pinyin": "lìngwài",
+      "arti": "di samping itu; yang lain",
+      "contoh": {
+        "hanzi": "另外，我还有一个问题。",
+        "pinyin": "Lìngwài, wǒ hái yǒu yí gè wèntí.",
+        "arti": "Di samping itu, saya masih punya satu pertanyaan."
+      },
+      "audio": "kata/53e6-5916"
+    }
+  ]
+}

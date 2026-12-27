@@ -1,0 +1,291 @@
+{
+  "id": "kata-tugas",
+  "judul": "Kata tugas dalam kalimat",
+  "ringkasan": "Berdasarkan, oleh, melalui, untuk, dan apa pun.",
+  "tataBahasa": [
+    {
+      "judul": "Bahkan dengan 连…也 / 都",
+      "pola": "连 + contoh ekstrem + 也 / 都",
+      "isi": "连 menonjolkan contoh yang paling mengejutkan.",
+      "contoh": [
+        {
+          "hanzi": "连孩子都知道。",
+          "pinyin": "Lián háizi dōu zhīdào.",
+          "arti": "Bahkan anak kecil pun tahu."
+        },
+        {
+          "hanzi": "他忙得连饭也没吃。",
+          "pinyin": "Tā máng de lián fàn yě méi chī.",
+          "arti": "Dia sibuk sampai makan pun tidak."
+        }
+      ]
+    },
+    {
+      "judul": "Bagi seseorang dengan 对…来说",
+      "pola": "对 / 对于 + orang + 来说",
+      "isi": "Pola ini menyebut sudut pandang seseorang dan diletakkan di awal kalimat.",
+      "contoh": [
+        {
+          "hanzi": "对我来说，汉字很有趣。",
+          "pinyin": "Duì wǒ lái shuō, Hànzì hěn yǒuqù.",
+          "arti": "Bagi saya, huruf Mandarin menarik."
+        },
+        {
+          "hanzi": "对孩子来说，这太难了。",
+          "pinyin": "Duì háizi lái shuō, zhè tài nán le.",
+          "arti": "Bagi anak-anak, ini terlalu sulit."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "按",
+      "pinyin": "àn",
+      "arti": "menurut; menekan",
+      "contoh": {
+        "hanzi": "请按这里。",
+        "pinyin": "Qǐng àn zhèlǐ.",
+        "arti": "Tekan di sini."
+      },
+      "audio": "suku/an4"
+    },
+    {
+      "hanzi": "按照",
+      "pinyin": "ànzhào",
+      "arti": "mengikuti; sesuai",
+      "contoh": {
+        "hanzi": "按照计划，我们明天出发。",
+        "pinyin": "Ànzhào jìhuà, wǒmen míngtiān chūfā.",
+        "arti": "Sesuai rencana, kami berangkat besok."
+      },
+      "audio": "kata/6309-7167"
+    },
+    {
+      "hanzi": "对于",
+      "pinyin": "duìyú",
+      "arti": "bagi; terhadap",
+      "contoh": {
+        "hanzi": "对于我来说，这很重要。",
+        "pinyin": "Duìyú wǒ lái shuō, zhè hěn zhòngyào.",
+        "arti": "Bagi saya, ini penting."
+      },
+      "audio": "kata/5bf9-4e8e"
+    },
+    {
+      "hanzi": "由",
+      "pinyin": "yóu",
+      "arti": "oleh (pihak yang bertugas)",
+      "contoh": {
+        "hanzi": "这件事由我负责。",
+        "pinyin": "Zhè jiàn shì yóu wǒ fùzé.",
+        "arti": "Hal ini menjadi tanggung jawab saya."
+      },
+      "audio": "suku/you2"
+    },
+    {
+      "hanzi": "连",
+      "pinyin": "lián",
+      "arti": "sampai-sampai; menyambung",
+      "contoh": {
+        "hanzi": "他连自己的名字都不会写。",
+        "pinyin": "Tā lián zìjǐ de míngzi dōu bú huì xiě.",
+        "arti": "Dia bahkan tidak bisa menulis namanya sendiri."
+      },
+      "audio": "suku/lian2"
+    },
+    {
+      "hanzi": "便于",
+      "pinyin": "biànyú",
+      "arti": "memudahkan untuk",
+      "contoh": {
+        "hanzi": "这个包很轻，便于旅行。",
+        "pinyin": "Zhège bāo hěn qīng, biànyú lǚxíng.",
+        "arti": "Tas ini ringan, memudahkan untuk bepergian."
+      },
+      "audio": "kata/4fbf-4e8e"
+    },
+    {
+      "hanzi": "用于",
+      "pinyin": "yòngyú",
+      "arti": "digunakan untuk",
+      "contoh": {
+        "hanzi": "这些钱用于买书。",
+        "pinyin": "Zhèxiē qián yòngyú mǎi shū.",
+        "arti": "Uang ini digunakan untuk membeli buku."
+      }
+    },
+    {
+      "hanzi": "用来",
+      "pinyin": "yònglái",
+      "arti": "dipakai untuk",
+      "contoh": {
+        "hanzi": "这个盒子用来装药。",
+        "pinyin": "Zhège hézi yònglái zhuāng yào.",
+        "arti": "Kotak ini dipakai untuk menyimpan obat."
+      }
+    },
+    {
+      "hanzi": "通过",
+      "pinyin": "tōngguò",
+      "arti": "melalui; lulus",
+      "contoh": {
+        "hanzi": "我通过朋友认识了他。",
+        "pinyin": "Wǒ tōngguò péngyou rènshi le tā.",
+        "arti": "Saya mengenalnya melalui teman."
+      },
+      "audio": "kata/901a-8fc7"
+    },
+    {
+      "hanzi": "从中",
+      "pinyin": "cóngzhōng",
+      "arti": "dari situ",
+      "contoh": {
+        "hanzi": "他从中学到了很多。",
+        "pinyin": "Tā cóngzhōng xué dào le hěn duō.",
+        "arti": "Dari situ dia belajar banyak."
+      },
+      "audio": "kata/4ece-4e2d"
+    },
+    {
+      "hanzi": "其中",
+      "pinyin": "qízhōng",
+      "arti": "di antaranya",
+      "contoh": {
+        "hanzi": "我有三个朋友，其中一个是医生。",
+        "pinyin": "Wǒ yǒu sān gè péngyou, qízhōng yí gè shì yīshēng.",
+        "arti": "Saya punya tiga teman, salah satunya dokter."
+      },
+      "audio": "kata/5176-4e2d"
+    },
+    {
+      "hanzi": "此",
+      "pinyin": "cǐ",
+      "arti": "ini (tulisan)",
+      "contoh": {
+        "hanzi": "此时大家都很安静。",
+        "pinyin": "Cǐ shí dàjiā dōu hěn ānjìng.",
+        "arti": "Pada saat ini semua orang diam."
+      },
+      "audio": "suku/ci3"
+    },
+    {
+      "hanzi": "此次",
+      "pinyin": "cǐ cì",
+      "arti": "kali ini (resmi)",
+      "contoh": {
+        "hanzi": "此次活动非常成功。",
+        "pinyin": "Cǐ cì huódòng fēicháng chénggōng.",
+        "arti": "Kegiatan kali ini sangat sukses."
+      }
+    },
+    {
+      "hanzi": "任何",
+      "pinyin": "rènhé",
+      "arti": "mana pun; apa pun",
+      "contoh": {
+        "hanzi": "任何人都可以参加。",
+        "pinyin": "Rènhé rén dōu kěyǐ cānjiā.",
+        "arti": "Siapa pun boleh ikut."
+      },
+      "audio": "kata/4efb-4f55"
+    },
+    {
+      "hanzi": "另",
+      "pinyin": "lìng",
+      "arti": "lain",
+      "contoh": {
+        "hanzi": "另一个问题更难。",
+        "pinyin": "Lìng yí gè wèntí gèng nán.",
+        "arti": "Masalah yang satu lagi lebih sulit."
+      },
+      "audio": "suku/ling4"
+    },
+    {
+      "hanzi": "自",
+      "pinyin": "zì",
+      "arti": "sejak; dari (tulisan)",
+      "contoh": {
+        "hanzi": "自明天起，图书馆不开门。",
+        "pinyin": "Zì míngtiān qǐ, túshūguǎn bù kāimén.",
+        "arti": "Mulai besok perpustakaan tutup."
+      },
+      "audio": "suku/zi4"
+    },
+    {
+      "hanzi": "使",
+      "pinyin": "shǐ",
+      "arti": "membuat (seseorang)",
+      "contoh": {
+        "hanzi": "这个消息使他很高兴。",
+        "pinyin": "Zhège xiāoxi shǐ tā hěn gāoxìng.",
+        "arti": "Kabar ini membuatnya senang."
+      },
+      "audio": "suku/shi3"
+    },
+    {
+      "hanzi": "叫作",
+      "pinyin": "jiàozuò",
+      "arti": "dinamakan",
+      "contoh": {
+        "hanzi": "这种花叫作什么？",
+        "pinyin": "Zhè zhǒng huā jiàozuò shénme?",
+        "arti": "Bunga ini dinamakan apa?"
+      }
+    },
+    {
+      "hanzi": "之",
+      "pinyin": "zhī",
+      "arti": "partikel kepunyaan (tulisan)",
+      "contoh": {
+        "hanzi": "这是他成功的原因之一。",
+        "pinyin": "Zhè shì tā chénggōng de yuányīn zhī yī.",
+        "arti": "Ini salah satu sebab kesuksesannya."
+      },
+      "audio": "suku/zhi1"
+    },
+    {
+      "hanzi": "者",
+      "pinyin": "zhě",
+      "arti": "akhiran untuk orang; pelaku",
+      "contoh": {
+        "hanzi": "他是一位科学工作者。",
+        "pinyin": "Tā shì yí wèi kēxué gōngzuòzhě.",
+        "arti": "Dia pekerja di bidang ilmu pengetahuan."
+      },
+      "audio": "suku/zhe3"
+    },
+    {
+      "hanzi": "就是",
+      "pinyin": "jiùshì",
+      "arti": "justru; yaitu",
+      "contoh": {
+        "hanzi": "这就是我的家。",
+        "pinyin": "Zhè jiùshì wǒ de jiā.",
+        "arti": "Inilah rumah saya."
+      },
+      "audio": "kata/5c31-662f"
+    },
+    {
+      "hanzi": "再说",
+      "pinyin": "zàishuō",
+      "arti": "lagi pula; dibicarakan nanti",
+      "contoh": {
+        "hanzi": "太晚了，再说我也累了。",
+        "pinyin": "Tài wǎn le, zàishuō wǒ yě lèi le.",
+        "arti": "Sudah malam, lagi pula saya juga lelah."
+      },
+      "audio": "kata/518d-8bf4"
+    },
+    {
+      "hanzi": "有着",
+      "pinyin": "yǒuzhe",
+      "arti": "memiliki (sifat, sejarah)",
+      "contoh": {
+        "hanzi": "中国有着很长的历史。",
+        "pinyin": "Zhōngguó yǒuzhe hěn cháng de lìshǐ.",
+        "arti": "Tiongkok memiliki sejarah panjang."
+      }
+    }
+  ]
+}

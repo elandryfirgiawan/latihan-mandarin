@@ -1,0 +1,252 @@
+{
+  "id": "naik-turun",
+  "judul": "Naik, turun, dan berubah",
+  "ringkasan": "Cepat, bertambah, berkurang, dan mencapai.",
+  "tataBahasa": [
+    {
+      "judul": "Naik sampai dan naik sebanyak",
+      "pola": "增加到 + jumlah, 增加了 + jumlah",
+      "isi": "到 menyebut jumlah akhir, 了 menyebut selisihnya. Aturan ini juga berlaku untuk 降低 dan 减少.",
+      "contoh": [
+        {
+          "hanzi": "人数增加到二十人。",
+          "pinyin": "Rénshù zēngjiā dào èrshí rén.",
+          "arti": "Jumlahnya naik menjadi dua puluh orang."
+        },
+        {
+          "hanzi": "人数增加了二十人。",
+          "pinyin": "Rénshù zēngjiā le èrshí rén.",
+          "arti": "Jumlahnya bertambah dua puluh orang."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "赶紧",
+      "pinyin": "gǎnjǐn",
+      "arti": "cepat-cepat",
+      "contoh": {
+        "hanzi": "下雨了，赶紧回家吧。",
+        "pinyin": "Xià yǔ le, gǎnjǐn huí jiā ba.",
+        "arti": "Hujan, cepat pulang."
+      },
+      "audio": "kata/8d76-7d27"
+    },
+    {
+      "hanzi": "赶快",
+      "pinyin": "gǎnkuài",
+      "arti": "lekas",
+      "contoh": {
+        "hanzi": "赶快起床，要迟到了！",
+        "pinyin": "Gǎnkuài qǐchuáng, yào chídào le!",
+        "arti": "Lekas bangun, nanti terlambat!"
+      },
+      "audio": "kata/8d76-5feb"
+    },
+    {
+      "hanzi": "快速",
+      "pinyin": "kuàisù",
+      "arti": "berlangsung cepat; pesat",
+      "contoh": {
+        "hanzi": "这个城市正在快速发展。",
+        "pinyin": "Zhège chéngshì zhèngzài kuàisù fāzhǎn.",
+        "arti": "Kota ini sedang berkembang pesat."
+      },
+      "audio": "kata/5feb-901f"
+    },
+    {
+      "hanzi": "速度",
+      "pinyin": "sùdù",
+      "arti": "kecepatan",
+      "contoh": {
+        "hanzi": "他走路的速度很快。",
+        "pinyin": "Tā zǒulù de sùdù hěn kuài.",
+        "arti": "Kecepatan jalannya tinggi."
+      },
+      "audio": "kata/901f-5ea6"
+    },
+    {
+      "hanzi": "加快",
+      "pinyin": "jiākuài",
+      "arti": "mempercepat",
+      "contoh": {
+        "hanzi": "我们要加快速度。",
+        "pinyin": "Wǒmen yào jiākuài sùdù.",
+        "arti": "Kita harus mempercepat laju."
+      }
+    },
+    {
+      "hanzi": "加强",
+      "pinyin": "jiāqiáng",
+      "arti": "memperkuat",
+      "contoh": {
+        "hanzi": "学校要加强管理。",
+        "pinyin": "Xuéxiào yào jiāqiáng guǎnlǐ.",
+        "arti": "Sekolah harus memperkuat pengelolaan."
+      },
+      "audio": "kata/52a0-5f3a"
+    },
+    {
+      "hanzi": "加上",
+      "pinyin": "jiāshàng",
+      "arti": "ditambah lagi",
+      "contoh": {
+        "hanzi": "天冷，加上下雨，没人出门。",
+        "pinyin": "Tiān lěng, jiāshàng xià yǔ, méi rén chūmén.",
+        "arti": "Udara dingin, ditambah lagi hujan, tidak ada yang keluar."
+      }
+    },
+    {
+      "hanzi": "增加",
+      "pinyin": "zēngjiā",
+      "arti": "menambah; bertambah",
+      "contoh": {
+        "hanzi": "公司增加了十个人。",
+        "pinyin": "Gōngsī zēngjiā le shí gè rén.",
+        "arti": "Perusahaan menambah sepuluh orang."
+      },
+      "audio": "kata/589e-52a0"
+    },
+    {
+      "hanzi": "增长",
+      "pinyin": "zēngzhǎng",
+      "arti": "tumbuh; meningkat",
+      "contoh": {
+        "hanzi": "人口增长得很快。",
+        "pinyin": "Rénkǒu zēngzhǎng de hěn kuài.",
+        "arti": "Penduduk tumbuh dengan cepat."
+      },
+      "audio": "kata/589e-957f"
+    },
+    {
+      "hanzi": "降",
+      "pinyin": "jiàng",
+      "arti": "turun",
+      "contoh": {
+        "hanzi": "气温降了五度。",
+        "pinyin": "Qìwēn jiàng le wǔ dù.",
+        "arti": "Suhu turun lima derajat."
+      },
+      "audio": "suku/jiang4"
+    },
+    {
+      "hanzi": "降低",
+      "pinyin": "jiàngdī",
+      "arti": "menurunkan",
+      "contoh": {
+        "hanzi": "商店降低了价格。",
+        "pinyin": "Shāngdiàn jiàngdī le jiàgé.",
+        "arti": "Toko menurunkan harga."
+      },
+      "audio": "kata/964d-4f4e"
+    },
+    {
+      "hanzi": "下降",
+      "pinyin": "xiàjiàng",
+      "arti": "merosot; menurun",
+      "contoh": {
+        "hanzi": "他的成绩下降了。",
+        "pinyin": "Tā de chéngjì xiàjiàng le.",
+        "arti": "Nilainya menurun."
+      },
+      "audio": "kata/4e0b-964d"
+    },
+    {
+      "hanzi": "低于",
+      "pinyin": "dīyú",
+      "arti": "lebih rendah daripada",
+      "contoh": {
+        "hanzi": "今天的气温低于昨天。",
+        "pinyin": "Jīntiān de qìwēn dīyú zuótiān.",
+        "arti": "Suhu hari ini lebih rendah daripada kemarin."
+      }
+    },
+    {
+      "hanzi": "高于",
+      "pinyin": "gāoyú",
+      "arti": "lebih tinggi daripada",
+      "contoh": {
+        "hanzi": "他的收入高于我。",
+        "pinyin": "Tā de shōurù gāoyú wǒ.",
+        "arti": "Penghasilannya lebih tinggi daripada saya."
+      }
+    },
+    {
+      "hanzi": "达到",
+      "pinyin": "dádào",
+      "arti": "mencapai",
+      "contoh": {
+        "hanzi": "他达到了自己的目标。",
+        "pinyin": "Tā dádào le zìjǐ de mùbiāo.",
+        "arti": "Dia mencapai targetnya."
+      },
+      "audio": "kata/8fbe-5230"
+    },
+    {
+      "hanzi": "改",
+      "pinyin": "gǎi",
+      "arti": "mengoreksi; mengganti",
+      "contoh": {
+        "hanzi": "老师在改作业。",
+        "pinyin": "Lǎoshī zài gǎi zuòyè.",
+        "arti": "Guru sedang mengoreksi tugas."
+      },
+      "audio": "suku/gai3"
+    },
+    {
+      "hanzi": "改变",
+      "pinyin": "gǎibiàn",
+      "arti": "mengubah",
+      "contoh": {
+        "hanzi": "我改变了主意。",
+        "pinyin": "Wǒ gǎibiàn le zhǔyi.",
+        "arti": "Saya mengubah pikiran."
+      },
+      "audio": "kata/6539-53d8"
+    },
+    {
+      "hanzi": "成为",
+      "pinyin": "chéngwéi",
+      "arti": "menjadi",
+      "contoh": {
+        "hanzi": "他想成为一名律师。",
+        "pinyin": "Tā xiǎng chéngwéi yì míng lǜshī.",
+        "arti": "Dia ingin menjadi pengacara."
+      },
+      "audio": "kata/6210-4e3a"
+    },
+    {
+      "hanzi": "作为",
+      "pinyin": "zuòwéi",
+      "arti": "sebagai",
+      "contoh": {
+        "hanzi": "作为父母，要关心孩子。",
+        "pinyin": "Zuòwéi fùmǔ, yào guānxīn háizi.",
+        "arti": "Sebagai orang tua, kita harus peduli pada anak."
+      },
+      "audio": "kata/4f5c-4e3a"
+    },
+    {
+      "hanzi": "产生",
+      "pinyin": "chǎnshēng",
+      "arti": "menimbulkan; muncul",
+      "contoh": {
+        "hanzi": "他对音乐产生了兴趣。",
+        "pinyin": "Tā duì yīnyuè chǎnshēng le xìngqù.",
+        "arti": "Muncul minatnya pada musik."
+      },
+      "audio": "kata/4ea7-751f"
+    },
+    {
+      "hanzi": "推出",
+      "pinyin": "tuīchū",
+      "arti": "meluncurkan",
+      "contoh": {
+        "hanzi": "公司推出了新手机。",
+        "pinyin": "Gōngsī tuīchū le xīn shǒujī.",
+        "arti": "Perusahaan meluncurkan ponsel baru."
+      }
+    }
+  ]
+}

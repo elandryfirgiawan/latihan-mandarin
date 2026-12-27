@@ -1,0 +1,257 @@
+{
+  "id": "sifat",
+  "judul": "Sifat orang",
+  "ringkasan": "Lincah, jujur, berani, malas, dan percaya diri.",
+  "tataBahasa": [
+    {
+      "judul": "Sama sekali tidak",
+      "pola": "一点儿 + 也 / 都 + 不 / 没",
+      "isi": "Pola ini mempertegas bentuk ingkar. 一点儿 diletakkan sebelum 也 atau 都.",
+      "contoh": [
+        {
+          "hanzi": "他一点儿也不骄傲。",
+          "pinyin": "Tā yìdiǎnr yě bù jiāo'ào.",
+          "arti": "Dia sama sekali tidak sombong."
+        },
+        {
+          "hanzi": "我一点儿都不怕。",
+          "pinyin": "Wǒ yìdiǎnr dōu bú pà.",
+          "arti": "Saya sama sekali tidak takut."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "性格",
+      "pinyin": "xìnggé",
+      "arti": "kepribadian",
+      "contoh": {
+        "hanzi": "他们俩性格不同。",
+        "pinyin": "Tāmen liǎ xìnggé bùtóng.",
+        "arti": "Kepribadian mereka berdua berbeda."
+      },
+      "audio": "kata/6027-683c"
+    },
+    {
+      "hanzi": "活泼",
+      "pinyin": "huópō",
+      "arti": "lincah; periang",
+      "contoh": {
+        "hanzi": "我妹妹很活泼。",
+        "pinyin": "Wǒ mèimei hěn huópō.",
+        "arti": "Adik perempuan saya periang."
+      },
+      "audio": "kata/6d3b-6cfc"
+    },
+    {
+      "hanzi": "诚实",
+      "pinyin": "chéngshí",
+      "arti": "jujur",
+      "contoh": {
+        "hanzi": "他是个诚实的孩子。",
+        "pinyin": "Tā shì gè chéngshí de háizi.",
+        "arti": "Dia anak yang jujur."
+      },
+      "audio": "kata/8bda-5b9e"
+    },
+    {
+      "hanzi": "勇敢",
+      "pinyin": "yǒnggǎn",
+      "arti": "pemberani",
+      "contoh": {
+        "hanzi": "你真勇敢！",
+        "pinyin": "Nǐ zhēn yǒnggǎn!",
+        "arti": "Kamu sungguh pemberani!"
+      },
+      "audio": "kata/52c7-6562"
+    },
+    {
+      "hanzi": "幽默",
+      "pinyin": "yōumò",
+      "arti": "humoris",
+      "contoh": {
+        "hanzi": "我们老师很幽默。",
+        "pinyin": "Wǒmen lǎoshī hěn yōumò.",
+        "arti": "Guru kami humoris."
+      },
+      "audio": "kata/5e7d-9ed8"
+    },
+    {
+      "hanzi": "粗心",
+      "pinyin": "cūxīn",
+      "arti": "ceroboh",
+      "contoh": {
+        "hanzi": "他做题太粗心了。",
+        "pinyin": "Tā zuò tí tài cūxīn le.",
+        "arti": "Dia terlalu ceroboh mengerjakan soal."
+      },
+      "audio": "kata/7c97-5fc3"
+    },
+    {
+      "hanzi": "细心",
+      "pinyin": "xìxīn",
+      "arti": "teliti; telaten",
+      "contoh": {
+        "hanzi": "护士工作要细心。",
+        "pinyin": "Hùshi gōngzuò yào xìxīn.",
+        "arti": "Pekerjaan perawat harus teliti."
+      },
+      "audio": "kata/7ec6-5fc3"
+    },
+    {
+      "hanzi": "耐心",
+      "pinyin": "nàixīn",
+      "arti": "sabar; kesabaran",
+      "contoh": {
+        "hanzi": "老师耐心地回答问题。",
+        "pinyin": "Lǎoshī nàixīn de huídá wèntí.",
+        "arti": "Guru menjawab pertanyaan dengan sabar."
+      },
+      "audio": "kata/8010-5fc3"
+    },
+    {
+      "hanzi": "骄傲",
+      "pinyin": "jiāo'ào",
+      "arti": "bangga; sombong",
+      "contoh": {
+        "hanzi": "父母为他感到骄傲。",
+        "pinyin": "Fùmǔ wèi tā gǎndào jiāo'ào.",
+        "arti": "Orang tuanya bangga padanya."
+      },
+      "audio": "kata/9a84-50b2"
+    },
+    {
+      "hanzi": "害羞",
+      "pinyin": "hàixiū",
+      "arti": "pemalu",
+      "contoh": {
+        "hanzi": "她有点儿害羞。",
+        "pinyin": "Tā yǒudiǎnr hàixiū.",
+        "arti": "Dia agak pemalu."
+      },
+      "audio": "kata/5bb3-7f9e"
+    },
+    {
+      "hanzi": "懒",
+      "pinyin": "lǎn",
+      "arti": "malas",
+      "contoh": {
+        "hanzi": "弟弟很懒，不爱运动。",
+        "pinyin": "Dìdi hěn lǎn, bú ài yùndòng.",
+        "arti": "Adik malas dan tidak suka berolahraga."
+      },
+      "audio": "suku/lan3"
+    },
+    {
+      "hanzi": "笨",
+      "pinyin": "bèn",
+      "arti": "bodoh; canggung",
+      "contoh": {
+        "hanzi": "你一点儿也不笨。",
+        "pinyin": "Nǐ yìdiǎnr yě bú bèn.",
+        "arti": "Kamu sama sekali tidak bodoh."
+      },
+      "audio": "suku/ben4"
+    },
+    {
+      "hanzi": "礼貌",
+      "pinyin": "lǐmào",
+      "arti": "sopan santun; sopan",
+      "contoh": {
+        "hanzi": "对老人要有礼貌。",
+        "pinyin": "Duì lǎorén yào yǒu lǐmào.",
+        "arti": "Harus sopan kepada orang tua."
+      },
+      "audio": "kata/793c-8c8c"
+    },
+    {
+      "hanzi": "冷静",
+      "pinyin": "lěngjìng",
+      "arti": "tenang (tidak panik)",
+      "contoh": {
+        "hanzi": "遇到问题要冷静。",
+        "pinyin": "Yùdào wèntí yào lěngjìng.",
+        "arti": "Saat menghadapi masalah harus tenang."
+      },
+      "audio": "kata/51b7-9759"
+    },
+    {
+      "hanzi": "友好",
+      "pinyin": "yǒuhǎo",
+      "arti": "bersahabat",
+      "contoh": {
+        "hanzi": "他对大家很友好。",
+        "pinyin": "Tā duì dàjiā hěn yǒuhǎo.",
+        "arti": "Dia bersahabat dengan semua orang."
+      },
+      "audio": "kata/53cb-597d"
+    },
+    {
+      "hanzi": "优秀",
+      "pinyin": "yōuxiù",
+      "arti": "unggul; sangat baik",
+      "contoh": {
+        "hanzi": "她是优秀的学生。",
+        "pinyin": "Tā shì yōuxiù de xuésheng.",
+        "arti": "Dia siswa unggul."
+      },
+      "audio": "kata/4f18-79c0"
+    },
+    {
+      "hanzi": "优点",
+      "pinyin": "yōudiǎn",
+      "arti": "kelebihan",
+      "contoh": {
+        "hanzi": "他最大的优点是努力。",
+        "pinyin": "Tā zuì dà de yōudiǎn shì nǔlì.",
+        "arti": "Kelebihan terbesarnya adalah rajin."
+      },
+      "audio": "kata/4f18-70b9"
+    },
+    {
+      "hanzi": "缺点",
+      "pinyin": "quēdiǎn",
+      "arti": "kekurangan; kelemahan",
+      "contoh": {
+        "hanzi": "每个人都有缺点。",
+        "pinyin": "Měi gè rén dōu yǒu quēdiǎn.",
+        "arti": "Setiap orang punya kekurangan."
+      },
+      "audio": "kata/7f3a-70b9"
+    },
+    {
+      "hanzi": "自信",
+      "pinyin": "zìxìn",
+      "arti": "percaya diri",
+      "contoh": {
+        "hanzi": "说汉语要自信。",
+        "pinyin": "Shuō Hànyǔ yào zìxìn.",
+        "arti": "Berbahasa Mandarin harus percaya diri."
+      },
+      "audio": "kata/81ea-4fe1"
+    },
+    {
+      "hanzi": "信心",
+      "pinyin": "xìnxīn",
+      "arti": "keyakinan",
+      "contoh": {
+        "hanzi": "我对这次考试有信心。",
+        "pinyin": "Wǒ duì zhè cì kǎoshì yǒu xìnxīn.",
+        "arti": "Saya yakin dengan ujian kali ini."
+      },
+      "audio": "kata/4fe1-5fc3"
+    },
+    {
+      "hanzi": "厉害",
+      "pinyin": "lìhai",
+      "arti": "hebat; parah",
+      "contoh": {
+        "hanzi": "你太厉害了！",
+        "pinyin": "Nǐ tài lìhai le!",
+        "arti": "Kamu hebat sekali!"
+      },
+      "audio": "kata/5389-5bb3"
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "id": "bacaan",
+  "judul": "Bahasa dan bacaan",
+  "ringkasan": "Menerjemahkan, artikel, novel, dan penjelasan.",
+  "tataBahasa": [
+    {
+      "judul": "的, 地, dan 得",
+      "pola": "的 + benda, 地 + kata kerja, kata kerja + 得",
+      "isi": "Ketiganya dibaca de. 的 diletakkan sebelum kata benda, 地 mengubah sifat menjadi cara melakukan sesuatu, dan 得 menghubungkan kata kerja dengan penilaiannya.",
+      "contoh": [
+        {
+          "hanzi": "流利的汉语",
+          "pinyin": "liúlì de Hànyǔ",
+          "arti": "bahasa Mandarin yang fasih"
+        },
+        {
+          "hanzi": "他流利地回答了问题。",
+          "pinyin": "Tā liúlì de huídá le wèntí.",
+          "arti": "Dia menjawab pertanyaan dengan lancar."
+        },
+        {
+          "hanzi": "他说得很流利。",
+          "pinyin": "Tā shuō de hěn liúlì.",
+          "arti": "Dia berbicara dengan fasih."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "普通话",
+      "pinyin": "pǔtōnghuà",
+      "arti": "bahasa Mandarin baku",
+      "contoh": {
+        "hanzi": "他的普通话很好听。",
+        "pinyin": "Tā de pǔtōnghuà hěn hǎotīng.",
+        "arti": "Bahasa Mandarin bakunya enak didengar."
+      },
+      "audio": "kata/666e-901a-8bdd"
+    },
+    {
+      "hanzi": "翻译",
+      "pinyin": "fānyì",
+      "arti": "menerjemahkan; penerjemah",
+      "contoh": {
+        "hanzi": "请把这句话翻译一下。",
+        "pinyin": "Qǐng bǎ zhè jù huà fānyì yíxià.",
+        "arti": "Tolong terjemahkan kalimat ini."
+      },
+      "audio": "kata/7ffb-8bd1"
+    },
+    {
+      "hanzi": "流利",
+      "pinyin": "liúlì",
+      "arti": "fasih; lancar",
+      "contoh": {
+        "hanzi": "她说汉语说得很流利。",
+        "pinyin": "Tā shuō Hànyǔ shuō de hěn liúlì.",
+        "arti": "Dia berbahasa Mandarin dengan fasih."
+      },
+      "audio": "kata/6d41-5229"
+    },
+    {
+      "hanzi": "文字",
+      "pinyin": "wénzì",
+      "arti": "aksara; teks",
+      "contoh": {
+        "hanzi": "书上的文字太小了。",
+        "pinyin": "Shū shang de wénzì tài xiǎo le.",
+        "arti": "Tulisan di buku ini terlalu kecil."
+      },
+      "audio": "kata/6587-5b57"
+    },
+    {
+      "hanzi": "文章",
+      "pinyin": "wénzhāng",
+      "arti": "artikel; tulisan",
+      "contoh": {
+        "hanzi": "这篇文章很有趣。",
+        "pinyin": "Zhè piān wénzhāng hěn yǒuqù.",
+        "arti": "Artikel ini menarik."
+      },
+      "audio": "kata/6587-7ae0"
+    },
+    {
+      "hanzi": "篇",
+      "pinyin": "piān",
+      "arti": "kata penggolong untuk tulisan",
+      "contoh": {
+        "hanzi": "我写了一篇日记。",
+        "pinyin": "Wǒ xiě le yì piān rìjì.",
+        "arti": "Saya menulis satu catatan harian."
+      },
+      "audio": "suku/pian1"
+    },
+    {
+      "hanzi": "内容",
+      "pinyin": "nèiróng",
+      "arti": "isi",
+      "contoh": {
+        "hanzi": "这本书的内容很丰富。",
+        "pinyin": "Zhè běn shū de nèiróng hěn fēngfù.",
+        "arti": "Isi buku ini kaya."
+      },
+      "audio": "kata/5185-5bb9"
+    },
+    {
+      "hanzi": "读者",
+      "pinyin": "dúzhě",
+      "arti": "pembaca",
+      "contoh": {
+        "hanzi": "这本杂志的读者很多。",
+        "pinyin": "Zhè běn zázhì de dúzhě hěn duō.",
+        "arti": "Pembaca majalah ini banyak."
+      },
+      "audio": "kata/8bfb-8005"
+    },
+    {
+      "hanzi": "作者",
+      "pinyin": "zuòzhě",
+      "arti": "pengarang",
+      "contoh": {
+        "hanzi": "这本书的作者是谁？",
+        "pinyin": "Zhè běn shū de zuòzhě shì shéi?",
+        "arti": "Siapa pengarang buku ini?"
+      },
+      "audio": "kata/4f5c-8005"
+    },
+    {
+      "hanzi": "作品",
+      "pinyin": "zuòpǐn",
+      "arti": "karya",
+      "contoh": {
+        "hanzi": "这是她的第一部作品。",
+        "pinyin": "Zhè shì tā de dì yī bù zuòpǐn.",
+        "arti": "Ini karya pertamanya."
+      },
+      "audio": "kata/4f5c-54c1"
+    },
+    {
+      "hanzi": "小说",
+      "pinyin": "xiǎoshuō",
+      "arti": "novel",
+      "contoh": {
+        "hanzi": "我爱看小说。",
+        "pinyin": "Wǒ ài kàn xiǎoshuō.",
+        "arti": "Saya suka membaca novel."
+      },
+      "audio": "kata/5c0f-8bf4"
+    },
+    {
+      "hanzi": "杂志",
+      "pinyin": "zázhì",
+      "arti": "majalah",
+      "contoh": {
+        "hanzi": "桌子上有几本杂志。",
+        "pinyin": "Zhuōzi shang yǒu jǐ běn zázhì.",
+        "arti": "Di atas meja ada beberapa majalah."
+      },
+      "audio": "kata/6742-5fd7"
+    },
+    {
+      "hanzi": "日记",
+      "pinyin": "rìjì",
+      "arti": "buku harian",
+      "contoh": {
+        "hanzi": "她每天写日记。",
+        "pinyin": "Tā měi tiān xiě rìjì.",
+        "arti": "Dia menulis buku harian setiap hari."
+      },
+      "audio": "kata/65e5-8bb0"
+    },
+    {
+      "hanzi": "例子",
+      "pinyin": "lìzi",
+      "arti": "contoh",
+      "contoh": {
+        "hanzi": "请给我一个例子。",
+        "pinyin": "Qǐng gěi wǒ yí gè lìzi.",
+        "arti": "Tolong beri saya satu contoh."
+      },
+      "audio": "kata/4f8b-5b50"
+    },
+    {
+      "hanzi": "例如",
+      "pinyin": "lìrú",
+      "arti": "contohnya; misalnya",
+      "contoh": {
+        "hanzi": "我喜欢很多水果，例如苹果和葡萄。",
+        "pinyin": "Wǒ xǐhuan hěn duō shuǐguǒ, lìrú píngguǒ hé pútao.",
+        "arti": "Saya suka banyak buah, misalnya apel dan anggur."
+      },
+      "audio": "kata/4f8b-5982"
+    },
+    {
+      "hanzi": "举例",
+      "pinyin": "jǔlì",
+      "arti": "memberi contoh",
+      "contoh": {
+        "hanzi": "请举例说明。",
+        "pinyin": "Qǐng jǔlì shuōmíng.",
+        "arti": "Jelaskan dengan memberi contoh."
+      }
+    },
+    {
+      "hanzi": "解释",
+      "pinyin": "jiěshì",
+      "arti": "menjelaskan; penjelasan",
+      "contoh": {
+        "hanzi": "老师解释了这个词的意思。",
+        "pinyin": "Lǎoshī jiěshì le zhège cí de yìsi.",
+        "arti": "Guru menjelaskan arti kata ini."
+      },
+      "audio": "kata/89e3-91ca"
+    },
+    {
+      "hanzi": "说明",
+      "pinyin": "shuōmíng",
+      "arti": "menerangkan; keterangan",
+      "contoh": {
+        "hanzi": "他说明了自己的想法。",
+        "pinyin": "Tā shuōmíng le zìjǐ de xiǎngfǎ.",
+        "arti": "Dia menerangkan pemikirannya."
+      },
+      "audio": "kata/8bf4-660e"
+    },
+    {
+      "hanzi": "说明书",
+      "pinyin": "shuōmíngshū",
+      "arti": "buku petunjuk",
+      "contoh": {
+        "hanzi": "请先看说明书。",
+        "pinyin": "Qǐng xiān kàn shuōmíngshū.",
+        "arti": "Baca dulu buku petunjuknya."
+      }
+    },
+    {
+      "hanzi": "说法",
+      "pinyin": "shuōfǎ",
+      "arti": "cara mengatakan; versi",
+      "contoh": {
+        "hanzi": "这个词有两种说法。",
+        "pinyin": "Zhège cí yǒu liǎng zhǒng shuōfǎ.",
+        "arti": "Ada dua cara mengatakan kata ini."
+      },
+      "audio": "kata/8bf4-6cd5"
+    },
+    {
+      "hanzi": "意见",
+      "pinyin": "yìjiàn",
+      "arti": "pendapat; masukan",
+      "contoh": {
+        "hanzi": "你有什么意见吗？",
+        "pinyin": "Nǐ yǒu shénme yìjiàn ma?",
+        "arti": "Kamu punya masukan?"
+      },
+      "audio": "kata/610f-89c1"
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "id": "cara-belajar",
+  "judul": "Cara belajar yang baik",
+  "ringkasan": "Dasar, belajar sendiri, merangkum, dan berdiskusi.",
+  "tataBahasa": [
+    {
+      "judul": "Ketika dengan 当…的时候",
+      "pola": "当 + kejadian + 的时候",
+      "isi": "当 boleh ditambahkan di depan 的时候 agar kalimat lebih resmi. Artinya “ketika”.",
+      "contoh": [
+        {
+          "hanzi": "当你不懂的时候，可以问我。",
+          "pinyin": "Dāng nǐ bù dǒng de shíhou, kěyǐ wèn wǒ.",
+          "arti": "Ketika tidak mengerti, kamu bisa bertanya kepada saya."
+        },
+        {
+          "hanzi": "当我自习的时候，手机关机。",
+          "pinyin": "Dāng wǒ zìxí de shíhou, shǒujī guānjī.",
+          "arti": "Ketika saya belajar mandiri, ponsel saya matikan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "知识",
+      "pinyin": "zhīshi",
+      "arti": "pengetahuan",
+      "contoh": {
+        "hanzi": "他的知识很丰富。",
+        "pinyin": "Tā de zhīshi hěn fēngfù.",
+        "arti": "Pengetahuannya luas."
+      },
+      "audio": "kata/77e5-8bc6"
+    },
+    {
+      "hanzi": "基础",
+      "pinyin": "jīchǔ",
+      "arti": "dasar; fondasi",
+      "contoh": {
+        "hanzi": "他的汉语基础很好。",
+        "pinyin": "Tā de Hànyǔ jīchǔ hěn hǎo.",
+        "arti": "Dasar bahasa Mandarinnya bagus."
+      },
+      "audio": "kata/57fa-7840"
+    },
+    {
+      "hanzi": "自学",
+      "pinyin": "zìxué",
+      "arti": "belajar otodidak",
+      "contoh": {
+        "hanzi": "我自学汉语一年了。",
+        "pinyin": "Wǒ zìxué Hànyǔ yì nián le.",
+        "arti": "Saya belajar Mandarin sendiri selama setahun."
+      },
+      "audio": "kata/81ea-5b66"
+    },
+    {
+      "hanzi": "自习",
+      "pinyin": "zìxí",
+      "arti": "belajar mandiri (tanpa guru)",
+      "contoh": {
+        "hanzi": "晚上我们在教室自习。",
+        "pinyin": "Wǎnshang wǒmen zài jiàoshì zìxí.",
+        "arti": "Malam hari kami belajar mandiri di kelas."
+      }
+    },
+    {
+      "hanzi": "积累",
+      "pinyin": "jīlěi",
+      "arti": "mengumpulkan sedikit demi sedikit",
+      "contoh": {
+        "hanzi": "学语言要积累词语。",
+        "pinyin": "Xué yǔyán yào jīlěi cíyǔ.",
+        "arti": "Belajar bahasa perlu mengumpulkan kosakata sedikit demi sedikit."
+      },
+      "audio": "kata/79ef-7d2f"
+    },
+    {
+      "hanzi": "总结",
+      "pinyin": "zǒngjié",
+      "arti": "merangkum; kesimpulan",
+      "contoh": {
+        "hanzi": "请总结一下这篇课文。",
+        "pinyin": "Qǐng zǒngjié yíxià zhè piān kèwén.",
+        "arti": "Tolong rangkum bacaan ini."
+      },
+      "audio": "kata/603b-7ed3"
+    },
+    {
+      "hanzi": "重点",
+      "pinyin": "zhòngdiǎn",
+      "arti": "poin penting",
+      "contoh": {
+        "hanzi": "这是今天的重点。",
+        "pinyin": "Zhè shì jīntiān de zhòngdiǎn.",
+        "arti": "Ini poin penting hari ini."
+      },
+      "audio": "kata/91cd-70b9"
+    },
+    {
+      "hanzi": "仔细",
+      "pinyin": "zǐxì",
+      "arti": "cermat",
+      "contoh": {
+        "hanzi": "请仔细看题。",
+        "pinyin": "Qǐng zǐxì kàn tí.",
+        "arti": "Baca soalnya dengan cermat."
+      },
+      "audio": "kata/4ed4-7ec6"
+    },
+    {
+      "hanzi": "详细",
+      "pinyin": "xiángxì",
+      "arti": "terperinci",
+      "contoh": {
+        "hanzi": "他介绍得很详细。",
+        "pinyin": "Tā jièshào de hěn xiángxì.",
+        "arti": "Dia memperkenalkannya dengan terperinci."
+      },
+      "audio": "kata/8be6-7ec6"
+    },
+    {
+      "hanzi": "方式",
+      "pinyin": "fāngshì",
+      "arti": "cara; bentuk",
+      "contoh": {
+        "hanzi": "每个人的学习方式不同。",
+        "pinyin": "Měi gè rén de xuéxí fāngshì bùtóng.",
+        "arti": "Cara belajar setiap orang berbeda."
+      },
+      "audio": "kata/65b9-5f0f"
+    },
+    {
+      "hanzi": "效果",
+      "pinyin": "xiàoguǒ",
+      "arti": "efek; hasil",
+      "contoh": {
+        "hanzi": "这个方法效果很好。",
+        "pinyin": "Zhège fāngfǎ xiàoguǒ hěn hǎo.",
+        "arti": "Hasil metode ini bagus."
+      },
+      "audio": "kata/6548-679c"
+    },
+    {
+      "hanzi": "点名",
+      "pinyin": "diǎnmíng",
+      "arti": "mengabsen; memanggil nama",
+      "contoh": {
+        "hanzi": "老师每天上课点名。",
+        "pinyin": "Lǎoshī měi tiān shàngkè diǎnmíng.",
+        "arti": "Guru mengabsen setiap kali mengajar."
+      },
+      "audio": "kata/70b9-540d"
+    },
+    {
+      "hanzi": "举",
+      "pinyin": "jǔ",
+      "arti": "mengangkat (tangan)",
+      "contoh": {
+        "hanzi": "有问题请举手。",
+        "pinyin": "Yǒu wèntí qǐng jǔ shǒu.",
+        "arti": "Kalau ada pertanyaan, angkat tangan."
+      },
+      "audio": "suku/ju3"
+    },
+    {
+      "hanzi": "提",
+      "pinyin": "tí",
+      "arti": "mengajukan; menjinjing",
+      "contoh": {
+        "hanzi": "我想提一个问题。",
+        "pinyin": "Wǒ xiǎng tí yí gè wèntí.",
+        "arti": "Saya ingin mengajukan satu pertanyaan."
+      },
+      "audio": "suku/ti2"
+    },
+    {
+      "hanzi": "提出",
+      "pinyin": "tíchū",
+      "arti": "mengemukakan",
+      "contoh": {
+        "hanzi": "他提出了一个好办法。",
+        "pinyin": "Tā tíchū le yí gè hǎo bànfǎ.",
+        "arti": "Dia mengemukakan cara yang bagus."
+      }
+    },
+    {
+      "hanzi": "提到",
+      "pinyin": "tídào",
+      "arti": "menyebut; menyinggung",
+      "contoh": {
+        "hanzi": "他常常提到你。",
+        "pinyin": "Tā chángcháng tídào nǐ.",
+        "arti": "Dia sering menyebutmu."
+      }
+    },
+    {
+      "hanzi": "讨论",
+      "pinyin": "tǎolùn",
+      "arti": "berdiskusi",
+      "contoh": {
+        "hanzi": "我们讨论了两个小时。",
+        "pinyin": "Wǒmen tǎolùn le liǎng gè xiǎoshí.",
+        "arti": "Kami berdiskusi dua jam."
+      },
+      "audio": "kata/8ba8-8bba"
+    },
+    {
+      "hanzi": "交流",
+      "pinyin": "jiāoliú",
+      "arti": "bertukar pikiran; berkomunikasi",
+      "contoh": {
+        "hanzi": "我想跟中国朋友交流。",
+        "pinyin": "Wǒ xiǎng gēn Zhōngguó péngyou jiāoliú.",
+        "arti": "Saya ingin berkomunikasi dengan teman Tiongkok."
+      },
+      "audio": "kata/4ea4-6d41"
+    },
+    {
+      "hanzi": "互相",
+      "pinyin": "hùxiāng",
+      "arti": "saling",
+      "contoh": {
+        "hanzi": "同学们互相帮助。",
+        "pinyin": "Tóngxuémen hùxiāng bāngzhù.",
+        "arti": "Teman-teman sekelas saling membantu."
+      },
+      "audio": "kata/4e92-76f8"
+    },
+    {
+      "hanzi": "相互",
+      "pinyin": "xiānghù",
+      "arti": "satu sama lain",
+      "contoh": {
+        "hanzi": "我们要相互理解。",
+        "pinyin": "Wǒmen yào xiānghù lǐjiě.",
+        "arti": "Kita harus memahami satu sama lain."
+      },
+      "audio": "kata/76f8-4e92"
+    }
+  ]
+}
