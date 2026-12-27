@@ -1,0 +1,253 @@
+{
+  "id": "suhu",
+  "judul": "Suhu dan udara",
+  "ringkasan": "Panas, dingin, awan, dan malam.",
+  "tataBahasa": [
+    {
+      "judul": "Keadaan mendadak dengan 一下",
+      "pola": "一下 + (就) + kata kerja",
+      "isi": "Selain “sebentar”, 一下 sebelum kata kerja berarti seketika atau sekaligus.",
+      "contoh": [
+        {
+          "hanzi": "天一下就黑了。",
+          "pinyin": "Tiān yíxià jiù hēi le.",
+          "arti": "Langit seketika gelap."
+        },
+        {
+          "hanzi": "气温一下降了十度。",
+          "pinyin": "Qìwēn yíxià jiàng le shí dù.",
+          "arti": "Suhu sekaligus turun sepuluh derajat."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "气温",
+      "pinyin": "qìwēn",
+      "arti": "suhu udara",
+      "contoh": {
+        "hanzi": "明天气温会下降。",
+        "pinyin": "Míngtiān qìwēn huì xiàjiàng.",
+        "arti": "Besok suhu udara akan turun."
+      },
+      "audio": "kata/6c14-6e29"
+    },
+    {
+      "hanzi": "温度",
+      "pinyin": "wēndù",
+      "arti": "suhu; temperatur",
+      "contoh": {
+        "hanzi": "房间的温度太低了。",
+        "pinyin": "Fángjiān de wēndù tài dī le.",
+        "arti": "Suhu kamarnya terlalu rendah."
+      },
+      "audio": "kata/6e29-5ea6"
+    },
+    {
+      "hanzi": "高温",
+      "pinyin": "gāowēn",
+      "arti": "suhu tinggi",
+      "contoh": {
+        "hanzi": "最近几天都是高温天气。",
+        "pinyin": "Zuìjìn jǐ tiān dōu shì gāowēn tiānqì.",
+        "arti": "Beberapa hari ini cuacanya bersuhu tinggi."
+      },
+      "audio": "kata/9ad8-6e29"
+    },
+    {
+      "hanzi": "低温",
+      "pinyin": "dīwēn",
+      "arti": "suhu rendah",
+      "contoh": {
+        "hanzi": "这种花怕低温。",
+        "pinyin": "Zhè zhǒng huā pà dīwēn.",
+        "arti": "Bunga ini tidak tahan suhu rendah."
+      },
+      "audio": "kata/4f4e-6e29"
+    },
+    {
+      "hanzi": "降温",
+      "pinyin": "jiàngwēn",
+      "arti": "suhu turun",
+      "contoh": {
+        "hanzi": "后天要降温了。",
+        "pinyin": "Hòutiān yào jiàngwēn le.",
+        "arti": "Lusa suhunya akan turun."
+      }
+    },
+    {
+      "hanzi": "摄氏度",
+      "pinyin": "shèshìdù",
+      "arti": "derajat Celsius",
+      "contoh": {
+        "hanzi": "今天三十摄氏度。",
+        "pinyin": "Jīntiān sānshí shèshìdù.",
+        "arti": "Hari ini tiga puluh derajat Celsius."
+      }
+    },
+    {
+      "hanzi": "零下",
+      "pinyin": "líng xià",
+      "arti": "di bawah nol",
+      "contoh": {
+        "hanzi": "昨晚零下五摄氏度。",
+        "pinyin": "Zuówǎn língxià wǔ shèshìdù.",
+        "arti": "Semalam lima derajat di bawah nol."
+      }
+    },
+    {
+      "hanzi": "气候",
+      "pinyin": "qìhòu",
+      "arti": "iklim",
+      "contoh": {
+        "hanzi": "这里的气候很适合种茶。",
+        "pinyin": "Zhèlǐ de qìhòu hěn shìhé zhòng chá.",
+        "arti": "Iklim di sini cocok untuk menanam teh."
+      },
+      "audio": "kata/6c14-5019"
+    },
+    {
+      "hanzi": "云",
+      "pinyin": "yún",
+      "arti": "awan",
+      "contoh": {
+        "hanzi": "天上没有一片云。",
+        "pinyin": "Tiān shang méiyǒu yí piàn yún.",
+        "arti": "Tidak ada sepotong awan pun di langit."
+      },
+      "audio": "suku/yun2"
+    },
+    {
+      "hanzi": "阳光",
+      "pinyin": "yángguāng",
+      "arti": "sinar matahari",
+      "contoh": {
+        "hanzi": "今天阳光真好。",
+        "pinyin": "Jīntiān yángguāng zhēn hǎo.",
+        "arti": "Sinar matahari hari ini bagus."
+      },
+      "audio": "kata/9633-5149"
+    },
+    {
+      "hanzi": "暖和",
+      "pinyin": "nuǎnhuo",
+      "arti": "hangat",
+      "contoh": {
+        "hanzi": "春天来了，天气暖和了。",
+        "pinyin": "Chūntiān lái le, tiānqì nuǎnhuo le.",
+        "arti": "Musim semi tiba, cuaca menghangat."
+      },
+      "audio": "kata/6696-548c"
+    },
+    {
+      "hanzi": "凉",
+      "pinyin": "liáng",
+      "arti": "dingin; sejuk",
+      "contoh": {
+        "hanzi": "菜凉了，快吃吧。",
+        "pinyin": "Cài liáng le, kuài chī ba.",
+        "arti": "Makanannya sudah dingin, cepat makan."
+      },
+      "audio": "suku/liang2"
+    },
+    {
+      "hanzi": "寒冷",
+      "pinyin": "hánlěng",
+      "arti": "sangat dingin (tulisan)",
+      "contoh": {
+        "hanzi": "东北的冬天非常寒冷。",
+        "pinyin": "Dōngběi de dōngtiān fēicháng hánlěng.",
+        "arti": "Musim dingin di timur laut sangat dingin."
+      },
+      "audio": "kata/5bd2-51b7"
+    },
+    {
+      "hanzi": "吹",
+      "pinyin": "chuī",
+      "arti": "meniup; berembus",
+      "contoh": {
+        "hanzi": "风吹得很舒服。",
+        "pinyin": "Fēng chuī de hěn shūfu.",
+        "arti": "Angin berembus dengan nyaman."
+      },
+      "audio": "suku/chui1"
+    },
+    {
+      "hanzi": "空气",
+      "pinyin": "kōngqì",
+      "arti": "udara",
+      "contoh": {
+        "hanzi": "这里的空气很新鲜。",
+        "pinyin": "Zhèlǐ de kōngqì hěn xīnxiān.",
+        "arti": "Udara di sini segar."
+      },
+      "audio": "kata/7a7a-6c14"
+    },
+    {
+      "hanzi": "星星",
+      "pinyin": "xīngxing",
+      "arti": "bintang",
+      "contoh": {
+        "hanzi": "晚上能看见很多星星。",
+        "pinyin": "Wǎnshang néng kànjiàn hěn duō xīngxing.",
+        "arti": "Malam hari bisa melihat banyak bintang."
+      },
+      "audio": "kata/661f-661f"
+    },
+    {
+      "hanzi": "亮",
+      "pinyin": "liàng",
+      "arti": "terang; menyala",
+      "contoh": {
+        "hanzi": "天亮了。",
+        "pinyin": "Tiān liàng le.",
+        "arti": "Hari sudah terang."
+      },
+      "audio": "suku/liang4"
+    },
+    {
+      "hanzi": "停",
+      "pinyin": "tíng",
+      "arti": "berhenti",
+      "contoh": {
+        "hanzi": "雨终于停了。",
+        "pinyin": "Yǔ zhōngyú tíng le.",
+        "arti": "Hujan akhirnya berhenti."
+      },
+      "audio": "suku/ting2"
+    },
+    {
+      "hanzi": "夜",
+      "pinyin": "yè",
+      "arti": "malam (ringkas)",
+      "contoh": {
+        "hanzi": "他一夜没睡。",
+        "pinyin": "Tā yí yè méi shuì.",
+        "arti": "Dia tidak tidur semalaman."
+      },
+      "audio": "suku/ye4"
+    },
+    {
+      "hanzi": "夜晚",
+      "pinyin": "yèwǎn",
+      "arti": "malam hari (tulisan)",
+      "contoh": {
+        "hanzi": "夜晚的城市很美。",
+        "pinyin": "Yèwǎn de chéngshì hěn měi.",
+        "arti": "Kota di malam hari itu indah."
+      },
+      "audio": "kata/591c-665a"
+    },
+    {
+      "hanzi": "晚安",
+      "pinyin": "wǎn'ān",
+      "arti": "selamat malam",
+      "contoh": {
+        "hanzi": "晚安，做个好梦！",
+        "pinyin": "Wǎn'ān, zuò gè hǎo mèng!",
+        "arti": "Selamat malam, mimpi indah!"
+      }
+    }
+  ]
+}

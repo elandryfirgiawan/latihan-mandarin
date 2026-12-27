@@ -1,0 +1,279 @@
+{
+  "id": "penggolong",
+  "judul": "Kata penggolong dan ukuran",
+  "ringkasan": "Menghitung benda, serta berat, dalam, dan halus.",
+  "tataBahasa": [
+    {
+      "judul": "Dua bunyi: 重 dan 空",
+      "pola": "重 zhòng / chóng, 空 kōng / kòng",
+      "isi": "重 dibaca zhòng untuk “berat” dan chóng untuk “mengulang”, seperti dalam 重新. 空 dibaca kōng untuk “kosong” dan kòng untuk “waktu luang”.",
+      "contoh": [
+        {
+          "hanzi": "这个背包很重。",
+          "pinyin": "Zhège bēibāo hěn zhòng.",
+          "arti": "Ransel ini berat."
+        },
+        {
+          "hanzi": "你明天有空吗？",
+          "pinyin": "Nǐ míngtiān yǒu kòng ma?",
+          "arti": "Kamu besok ada waktu luang?"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "场",
+      "pinyin": "chǎng",
+      "arti": "kata penggolong untuk acara atau hujan",
+      "contoh": {
+        "hanzi": "昨晚下了一场大雨。",
+        "pinyin": "Zuówǎn xià le yì chǎng dà yǔ.",
+        "arti": "Semalam turun hujan lebat."
+      },
+      "audio": "suku/chang3"
+    },
+    {
+      "hanzi": "步",
+      "pinyin": "bù",
+      "arti": "langkah",
+      "contoh": {
+        "hanzi": "再走几步就到了。",
+        "pinyin": "Zài zǒu jǐ bù jiù dào le.",
+        "arti": "Beberapa langkah lagi sampai."
+      },
+      "audio": "suku/bu4"
+    },
+    {
+      "hanzi": "部",
+      "pinyin": "bù",
+      "arti": "kata penggolong untuk film atau karya",
+      "contoh": {
+        "hanzi": "我看了一部新电影。",
+        "pinyin": "Wǒ kàn le yí bù xīn diànyǐng.",
+        "arti": "Saya menonton sebuah film baru."
+      },
+      "audio": "suku/bu4"
+    },
+    {
+      "hanzi": "台",
+      "pinyin": "tái",
+      "arti": "kata penggolong untuk mesin",
+      "contoh": {
+        "hanzi": "办公室有三台电脑。",
+        "pinyin": "Bàngōngshì yǒu sān tái diànnǎo.",
+        "arti": "Di kantor ada tiga komputer."
+      },
+      "audio": "suku/tai2"
+    },
+    {
+      "hanzi": "首",
+      "pinyin": "shǒu",
+      "arti": "kata penggolong untuk lagu atau puisi",
+      "contoh": {
+        "hanzi": "我会唱一首中文歌。",
+        "pinyin": "Wǒ huì chàng yì shǒu Zhōngwén gē.",
+        "arti": "Saya bisa menyanyikan sebuah lagu Mandarin."
+      },
+      "audio": "suku/shou3"
+    },
+    {
+      "hanzi": "项",
+      "pinyin": "xiàng",
+      "arti": "butir; kata penggolong untuk tugas",
+      "contoh": {
+        "hanzi": "这是一项重要的工作。",
+        "pinyin": "Zhè shì yí xiàng zhòngyào de gōngzuò.",
+        "arti": "Ini pekerjaan penting."
+      },
+      "audio": "suku/xiang4"
+    },
+    {
+      "hanzi": "幅",
+      "pinyin": "fú",
+      "arti": "kata penggolong untuk lukisan",
+      "contoh": {
+        "hanzi": "客厅里挂着一幅画。",
+        "pinyin": "Kètīng li guà zhe yì fú huà.",
+        "arti": "Di ruang tamu tergantung sebuah lukisan."
+      },
+      "audio": "suku/fu2"
+    },
+    {
+      "hanzi": "片",
+      "pinyin": "piàn",
+      "arti": "keping; lembar tipis",
+      "contoh": {
+        "hanzi": "我吃了两片面包。",
+        "pinyin": "Wǒ chī le liǎng piàn miànbāo.",
+        "arti": "Saya makan dua lembar roti."
+      },
+      "audio": "suku/pian4"
+    },
+    {
+      "hanzi": "顿",
+      "pinyin": "dùn",
+      "arti": "kata penggolong untuk waktu makan",
+      "contoh": {
+        "hanzi": "我一天吃三顿饭。",
+        "pinyin": "Wǒ yì tiān chī sān dùn fàn.",
+        "arti": "Saya makan tiga kali sehari."
+      },
+      "audio": "suku/dun4"
+    },
+    {
+      "hanzi": "列",
+      "pinyin": "liè",
+      "arti": "deret; kata penggolong untuk kereta",
+      "contoh": {
+        "hanzi": "一列火车开过来了。",
+        "pinyin": "Yí liè huǒchē kāi guòlái le.",
+        "arti": "Sebuah kereta datang."
+      },
+      "audio": "suku/lie4"
+    },
+    {
+      "hanzi": "排",
+      "pinyin": "pái",
+      "arti": "baris; menyusun",
+      "contoh": {
+        "hanzi": "我坐在第一排。",
+        "pinyin": "Wǒ zuò zài dì yī pái.",
+        "arti": "Saya duduk di baris pertama."
+      },
+      "audio": "suku/pai2"
+    },
+    {
+      "hanzi": "牌",
+      "pinyin": "pái",
+      "arti": "kartu permainan; papan nama",
+      "contoh": {
+        "hanzi": "他们在玩牌。",
+        "pinyin": "Tāmen zài wán pái.",
+        "arti": "Mereka sedang bermain kartu."
+      },
+      "audio": "suku/pai2"
+    },
+    {
+      "hanzi": "牌子",
+      "pinyin": "páizi",
+      "arti": "merek; papan",
+      "contoh": {
+        "hanzi": "你的手机是什么牌子的？",
+        "pinyin": "Nǐ de shǒujī shì shénme páizi de?",
+        "arti": "Ponselmu merek apa?"
+      },
+      "audio": "kata/724c-5b50"
+    },
+    {
+      "hanzi": "道",
+      "pinyin": "dào",
+      "arti": "kata penggolong untuk soal atau masakan",
+      "contoh": {
+        "hanzi": "这道题很简单。",
+        "pinyin": "Zhè dào tí hěn jiǎndān.",
+        "arti": "Soal ini sederhana."
+      },
+      "audio": "suku/dao4"
+    },
+    {
+      "hanzi": "量",
+      "pinyin": "liáng",
+      "arti": "mengukur",
+      "contoh": {
+        "hanzi": "请量一下体温。",
+        "pinyin": "Qǐng liáng yíxià tǐwēn.",
+        "arti": "Silakan ukur suhu badan."
+      },
+      "audio": "suku/liang2"
+    },
+    {
+      "hanzi": "满",
+      "pinyin": "mǎn",
+      "arti": "penuh",
+      "contoh": {
+        "hanzi": "教室里坐满了学生。",
+        "pinyin": "Jiàoshì li zuò mǎn le xuésheng.",
+        "arti": "Kelasnya penuh dengan siswa."
+      },
+      "audio": "suku/man3"
+    },
+    {
+      "hanzi": "空",
+      "pinyin": "kōng",
+      "arti": "kosong",
+      "contoh": {
+        "hanzi": "这个盒子是空的。",
+        "pinyin": "Zhège hézi shì kōng de.",
+        "arti": "Kotak ini kosong."
+      },
+      "audio": "suku/kong1"
+    },
+    {
+      "hanzi": "重",
+      "pinyin": "zhòng",
+      "arti": "berat",
+      "contoh": {
+        "hanzi": "行李太重了。",
+        "pinyin": "Xíngli tài zhòng le.",
+        "arti": "Barang bawaannya terlalu berat."
+      },
+      "audio": "suku/zhong4"
+    },
+    {
+      "hanzi": "轻",
+      "pinyin": "qīng",
+      "arti": "ringan",
+      "contoh": {
+        "hanzi": "这个电脑很轻。",
+        "pinyin": "Zhège diànnǎo hěn qīng.",
+        "arti": "Komputer ini ringan."
+      },
+      "audio": "suku/qing1"
+    },
+    {
+      "hanzi": "粗",
+      "pinyin": "cū",
+      "arti": "tebal bulat; kasar",
+      "contoh": {
+        "hanzi": "这棵树很粗。",
+        "pinyin": "Zhè kē shù hěn cū.",
+        "arti": "Batang pohon ini besar."
+      },
+      "audio": "suku/cu1"
+    },
+    {
+      "hanzi": "细",
+      "pinyin": "xì",
+      "arti": "halus; ramping",
+      "contoh": {
+        "hanzi": "面条儿又细又长。",
+        "pinyin": "Miàntiáor yòu xì yòu cháng.",
+        "arti": "Mi itu tipis dan panjang."
+      },
+      "audio": "suku/xi4"
+    },
+    {
+      "hanzi": "深",
+      "pinyin": "shēn",
+      "arti": "dalam",
+      "contoh": {
+        "hanzi": "这条河很深。",
+        "pinyin": "Zhè tiáo hé hěn shēn.",
+        "arti": "Sungai ini dalam."
+      },
+      "audio": "suku/shen1"
+    },
+    {
+      "hanzi": "低",
+      "pinyin": "dī",
+      "arti": "rendah",
+      "contoh": {
+        "hanzi": "他说话的声音很低。",
+        "pinyin": "Tā shuōhuà de shēngyīn hěn dī.",
+        "arti": "Suara bicaranya rendah."
+      },
+      "audio": "suku/di1"
+    }
+  ]
+}

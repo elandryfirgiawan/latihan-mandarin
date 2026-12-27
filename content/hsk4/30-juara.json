@@ -1,0 +1,254 @@
+{
+  "id": "juara",
+  "judul": "Tim dan pertandingan",
+  "ringkasan": "Pelatih, kapten, menang, kalah, dan hadiah.",
+  "tataBahasa": [
+    {
+      "judul": "Menyebut skor",
+      "pola": "angka + 比 + angka",
+      "isi": "Skor pertandingan memakai 比 di antara kedua angka. Kata ini sama dengan 比 untuk membandingkan.",
+      "contoh": [
+        {
+          "hanzi": "我们三比一赢了。",
+          "pinyin": "Wǒmen sān bǐ yī yíng le.",
+          "arti": "Kami menang tiga satu."
+        },
+        {
+          "hanzi": "现在是二比二。",
+          "pinyin": "Xiànzài shì èr bǐ èr.",
+          "arti": "Sekarang dua sama."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "乒乓球",
+      "pinyin": "pīngpāngqiú",
+      "arti": "tenis meja",
+      "contoh": {
+        "hanzi": "中国人喜欢打乒乓球。",
+        "pinyin": "Zhōngguórén xǐhuan dǎ pīngpāngqiú.",
+        "arti": "Orang Tiongkok suka bermain tenis meja."
+      },
+      "audio": "kata/4e52-4e53-7403"
+    },
+    {
+      "hanzi": "排球",
+      "pinyin": "páiqiú",
+      "arti": "voli",
+      "contoh": {
+        "hanzi": "女儿在学校打排球。",
+        "pinyin": "Nǚ'ér zài xuéxiào dǎ páiqiú.",
+        "arti": "Putri saya bermain voli di sekolah."
+      },
+      "audio": "kata/6392-7403"
+    },
+    {
+      "hanzi": "球队",
+      "pinyin": "qiúduì",
+      "arti": "tim (olahraga bola)",
+      "contoh": {
+        "hanzi": "你喜欢哪个球队？",
+        "pinyin": "Nǐ xǐhuan nǎge qiúduì?",
+        "arti": "Kamu suka tim mana?"
+      },
+      "audio": "kata/7403-961f"
+    },
+    {
+      "hanzi": "球迷",
+      "pinyin": "qiúmí",
+      "arti": "penggemar bola",
+      "contoh": {
+        "hanzi": "他是个球迷。",
+        "pinyin": "Tā shì gè qiúmí.",
+        "arti": "Dia penggemar bola."
+      },
+      "audio": "kata/7403-8ff7"
+    },
+    {
+      "hanzi": "队",
+      "pinyin": "duì",
+      "arti": "regu; barisan",
+      "contoh": {
+        "hanzi": "我们队有十一个人。",
+        "pinyin": "Wǒmen duì yǒu shíyī gè rén.",
+        "arti": "Regu kami ada sebelas orang."
+      },
+      "audio": "suku/dui4"
+    },
+    {
+      "hanzi": "队员",
+      "pinyin": "duìyuán",
+      "arti": "anggota tim",
+      "contoh": {
+        "hanzi": "队员们都很努力。",
+        "pinyin": "Duìyuánmen dōu hěn nǔlì.",
+        "arti": "Para anggota tim bekerja keras."
+      },
+      "audio": "kata/961f-5458"
+    },
+    {
+      "hanzi": "队长",
+      "pinyin": "duìzhǎng",
+      "arti": "kapten",
+      "contoh": {
+        "hanzi": "他是我们的队长。",
+        "pinyin": "Tā shì wǒmen de duìzhǎng.",
+        "arti": "Dia kapten kami."
+      },
+      "audio": "kata/961f-957f"
+    },
+    {
+      "hanzi": "教练",
+      "pinyin": "jiàoliàn",
+      "arti": "pelatih",
+      "contoh": {
+        "hanzi": "教练对我们很严格。",
+        "pinyin": "Jiàoliàn duì wǒmen hěn yángé.",
+        "arti": "Pelatih tegas kepada kami."
+      },
+      "audio": "kata/6559-7ec3"
+    },
+    {
+      "hanzi": "赢",
+      "pinyin": "yíng",
+      "arti": "menang",
+      "contoh": {
+        "hanzi": "今天我们赢了。",
+        "pinyin": "Jīntiān wǒmen yíng le.",
+        "arti": "Hari ini kami menang."
+      },
+      "audio": "suku/ying2"
+    },
+    {
+      "hanzi": "赢得",
+      "pinyin": "yíngdé",
+      "arti": "memenangkan",
+      "contoh": {
+        "hanzi": "他赢得了比赛。",
+        "pinyin": "Tā yíngdé le bǐsài.",
+        "arti": "Dia memenangkan pertandingan."
+      },
+      "audio": "kata/8d62-5f97"
+    },
+    {
+      "hanzi": "输",
+      "pinyin": "shū",
+      "arti": "kalah",
+      "contoh": {
+        "hanzi": "我们输了两个球。",
+        "pinyin": "Wǒmen shū le liǎng gè qiú.",
+        "arti": "Kami kalah dua gol."
+      },
+      "audio": "suku/shu1"
+    },
+    {
+      "hanzi": "打败",
+      "pinyin": "dǎbài",
+      "arti": "mengalahkan",
+      "contoh": {
+        "hanzi": "他们打败了去年的第一名。",
+        "pinyin": "Tāmen dǎbài le qùnián de dì yī míng.",
+        "arti": "Mereka mengalahkan juara tahun lalu."
+      },
+      "audio": "kata/6253-8d25"
+    },
+    {
+      "hanzi": "参赛",
+      "pinyin": "cānsài",
+      "arti": "ikut bertanding",
+      "contoh": {
+        "hanzi": "参赛的人很多。",
+        "pinyin": "Cānsài de rén hěn duō.",
+        "arti": "Peserta lombanya banyak."
+      }
+    },
+    {
+      "hanzi": "大赛",
+      "pinyin": "dàsài",
+      "arti": "kejuaraan; lomba besar",
+      "contoh": {
+        "hanzi": "她在歌手大赛中唱得最好。",
+        "pinyin": "Tā zài gēshǒu dàsài zhōng chàng de zuì hǎo.",
+        "arti": "Dia bernyanyi paling baik di lomba penyanyi."
+      }
+    },
+    {
+      "hanzi": "获奖",
+      "pinyin": "huòjiǎng",
+      "arti": "meraih penghargaan",
+      "contoh": {
+        "hanzi": "她的作品获奖了。",
+        "pinyin": "Tā de zuòpǐn huòjiǎng le.",
+        "arti": "Karyanya meraih penghargaan."
+      }
+    },
+    {
+      "hanzi": "奖",
+      "pinyin": "jiǎng",
+      "arti": "hadiah; penghargaan",
+      "contoh": {
+        "hanzi": "他得了一等奖。",
+        "pinyin": "Tā dé le yī děng jiǎng.",
+        "arti": "Dia mendapat hadiah pertama."
+      },
+      "audio": "suku/jiang3"
+    },
+    {
+      "hanzi": "获得",
+      "pinyin": "huòdé",
+      "arti": "memperoleh; meraih",
+      "contoh": {
+        "hanzi": "他获得了成功。",
+        "pinyin": "Tā huòdé le chénggōng.",
+        "arti": "Dia meraih kesuksesan."
+      },
+      "audio": "kata/83b7-5f97"
+    },
+    {
+      "hanzi": "操场",
+      "pinyin": "cāochǎng",
+      "arti": "lapangan sekolah",
+      "contoh": {
+        "hanzi": "同学们在操场上跑步。",
+        "pinyin": "Tóngxuémen zài cāochǎng shang pǎobù.",
+        "arti": "Para siswa berlari di lapangan sekolah."
+      },
+      "audio": "kata/64cd-573a"
+    },
+    {
+      "hanzi": "动作",
+      "pinyin": "dòngzuò",
+      "arti": "gerakan",
+      "contoh": {
+        "hanzi": "这个动作很难。",
+        "pinyin": "Zhège dòngzuò hěn nán.",
+        "arti": "Gerakan ini sulit."
+      },
+      "audio": "kata/52a8-4f5c"
+    },
+    {
+      "hanzi": "功夫",
+      "pinyin": "gōngfu",
+      "arti": "kung fu; keahlian",
+      "contoh": {
+        "hanzi": "我想学中国功夫。",
+        "pinyin": "Wǒ xiǎng xué Zhōngguó gōngfu.",
+        "arti": "Saya ingin belajar kung fu."
+      },
+      "audio": "kata/529f-592b"
+    },
+    {
+      "hanzi": "秒",
+      "pinyin": "miǎo",
+      "arti": "detik",
+      "contoh": {
+        "hanzi": "他跑了十二秒。",
+        "pinyin": "Tā pǎo le shí'èr miǎo.",
+        "arti": "Dia berlari dalam dua belas detik."
+      },
+      "audio": "suku/miao3"
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "id": "penegas",
+  "judul": "Kata penegas",
+  "ringkasan": "Sangat, sedikit, cukup, nyaris, dan sungguh.",
+  "tataBahasa": [
+    {
+      "judul": "Nyaris dengan 差点儿",
+      "pola": "差点儿 + kejadian buruk",
+      "isi": "差点儿 berarti hal itu hampir terjadi tetapi tidak jadi. Untuk hal buruk, 差点儿 dan 差点儿没 punya arti yang sama.",
+      "contoh": [
+        {
+          "hanzi": "我差点儿忘了。",
+          "pinyin": "Wǒ chàdiǎnr wàng le.",
+          "arti": "Saya nyaris lupa."
+        },
+        {
+          "hanzi": "他差点儿没赶上火车。",
+          "pinyin": "Tā chàdiǎnr méi gǎnshàng huǒchē.",
+          "arti": "Dia nyaris ketinggalan kereta."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "稍",
+      "pinyin": "shāo",
+      "arti": "sedikit (singkat)",
+      "contoh": {
+        "hanzi": "请稍等。",
+        "pinyin": "Qǐng shāo děng.",
+        "arti": "Mohon tunggu sebentar."
+      },
+      "audio": "suku/shao1"
+    },
+    {
+      "hanzi": "稍微",
+      "pinyin": "shāowēi",
+      "arti": "agak; sedikit",
+      "contoh": {
+        "hanzi": "这件衣服稍微大了点儿。",
+        "pinyin": "Zhè jiàn yīfu shāowēi dà le diǎnr.",
+        "arti": "Baju ini agak kebesaran."
+      },
+      "audio": "kata/7a0d-5fae"
+    },
+    {
+      "hanzi": "更加",
+      "pinyin": "gèngjiā",
+      "arti": "makin; lebih lagi",
+      "contoh": {
+        "hanzi": "我们的关系更加好了。",
+        "pinyin": "Wǒmen de guānxì gèngjiā hǎo le.",
+        "arti": "Hubungan kami makin baik."
+      },
+      "audio": "kata/66f4-52a0"
+    },
+    {
+      "hanzi": "十分",
+      "pinyin": "shífēn",
+      "arti": "teramat",
+      "contoh": {
+        "hanzi": "这里的风景十分美丽。",
+        "pinyin": "Zhèlǐ de fēngjǐng shífēn měilì.",
+        "arti": "Pemandangan di sini teramat indah."
+      },
+      "audio": "kata/5341-5206"
+    },
+    {
+      "hanzi": "完全",
+      "pinyin": "wánquán",
+      "arti": "sepenuhnya",
+      "contoh": {
+        "hanzi": "我完全同意。",
+        "pinyin": "Wǒ wánquán tóngyì.",
+        "arti": "Saya sepenuhnya setuju."
+      },
+      "audio": "kata/5b8c-5168"
+    },
+    {
+      "hanzi": "尤其",
+      "pinyin": "yóuqí",
+      "arti": "terutama",
+      "contoh": {
+        "hanzi": "我喜欢水果，尤其是葡萄。",
+        "pinyin": "Wǒ xǐhuan shuǐguǒ, yóuqí shì pútao.",
+        "arti": "Saya suka buah, terutama anggur."
+      },
+      "audio": "kata/5c24-5176"
+    },
+    {
+      "hanzi": "多么",
+      "pinyin": "duōme",
+      "arti": "betapa",
+      "contoh": {
+        "hanzi": "多么美的地方啊！",
+        "pinyin": "Duōme měi de dìfang a!",
+        "arti": "Betapa indahnya tempat ini!"
+      },
+      "audio": "kata/591a-4e48"
+    },
+    {
+      "hanzi": "差点儿",
+      "pinyin": "chàdiǎnr",
+      "arti": "nyaris",
+      "contoh": {
+        "hanzi": "我差点儿迟到。",
+        "pinyin": "Wǒ chàdiǎnr chídào.",
+        "arti": "Saya nyaris terlambat."
+      },
+      "audio": "kata/5dee-70b9-513f"
+    },
+    {
+      "hanzi": "基本",
+      "pinyin": "jīběn",
+      "arti": "dasar; pokok",
+      "contoh": {
+        "hanzi": "这是最基本的要求。",
+        "pinyin": "Zhè shì zuì jīběn de yāoqiú.",
+        "arti": "Ini persyaratan paling dasar."
+      },
+      "audio": "kata/57fa-672c"
+    },
+    {
+      "hanzi": "基本上",
+      "pinyin": "jīběnshàng",
+      "arti": "pada dasarnya",
+      "contoh": {
+        "hanzi": "工作基本上完成了。",
+        "pinyin": "Gōngzuò jīběnshàng wánchéng le.",
+        "arti": "Pekerjaan pada dasarnya sudah selesai."
+      }
+    },
+    {
+      "hanzi": "仅",
+      "pinyin": "jǐn",
+      "arti": "hanya (tulisan)",
+      "contoh": {
+        "hanzi": "这里仅收现金。",
+        "pinyin": "Zhèlǐ jǐn shōu xiànjīn.",
+        "arti": "Di sini hanya menerima uang tunai."
+      },
+      "audio": "suku/jin3"
+    },
+    {
+      "hanzi": "仅仅",
+      "pinyin": "jǐnjǐn",
+      "arti": "cuma",
+      "contoh": {
+        "hanzi": "这仅仅是开始。",
+        "pinyin": "Zhè jǐnjǐn shì kāishǐ.",
+        "arti": "Ini baru permulaan."
+      },
+      "audio": "kata/4ec5-4ec5"
+    },
+    {
+      "hanzi": "光",
+      "pinyin": "guāng",
+      "arti": "hanya; cahaya",
+      "contoh": {
+        "hanzi": "别光说不做。",
+        "pinyin": "Bié guāng shuō bú zuò.",
+        "arti": "Jangan hanya bicara tanpa berbuat."
+      },
+      "audio": "suku/guang1"
+    },
+    {
+      "hanzi": "大大",
+      "pinyin": "dàdà",
+      "arti": "secara besar-besaran",
+      "contoh": {
+        "hanzi": "成绩大大提高了。",
+        "pinyin": "Chéngjì dàdà tígāo le.",
+        "arti": "Nilainya meningkat pesat."
+      },
+      "audio": "kata/5927-5927"
+    },
+    {
+      "hanzi": "实在",
+      "pinyin": "shízài",
+      "arti": "benar-benar",
+      "contoh": {
+        "hanzi": "我实在太累了。",
+        "pinyin": "Wǒ shízài tài lèi le.",
+        "arti": "Saya benar-benar lelah."
+      },
+      "audio": "kata/5b9e-5728"
+    },
+    {
+      "hanzi": "确实",
+      "pinyin": "quèshí",
+      "arti": "memang",
+      "contoh": {
+        "hanzi": "这个问题确实很难。",
+        "pinyin": "Zhège wèntí quèshí hěn nán.",
+        "arti": "Masalah ini memang sulit."
+      },
+      "audio": "kata/786e-5b9e"
+    },
+    {
+      "hanzi": "千万",
+      "pinyin": "qiānwàn",
+      "arti": "sekali-kali (dengan jangan); harus",
+      "contoh": {
+        "hanzi": "路上千万要小心。",
+        "pinyin": "Lùshang qiānwàn yào xiǎoxīn.",
+        "arti": "Di jalan harus benar-benar hati-hati."
+      },
+      "audio": "kata/5343-4e07"
+    },
+    {
+      "hanzi": "普遍",
+      "pinyin": "pǔbiàn",
+      "arti": "umum; merata",
+      "contoh": {
+        "hanzi": "这个问题很普遍。",
+        "pinyin": "Zhège wèntí hěn pǔbiàn.",
+        "arti": "Masalah ini umum terjadi."
+      },
+      "audio": "kata/666e-904d"
+    },
+    {
+      "hanzi": "甚至",
+      "pinyin": "shènzhì",
+      "arti": "bahkan",
+      "contoh": {
+        "hanzi": "他忙得甚至没时间吃饭。",
+        "pinyin": "Tā máng de shènzhì méi shíjiān chī fàn.",
+        "arti": "Dia sibuk, bahkan tidak sempat makan."
+      },
+      "audio": "kata/751a-81f3"
+    },
+    {
+      "hanzi": "够",
+      "pinyin": "gòu",
+      "arti": "cukup",
+      "contoh": {
+        "hanzi": "这些钱够了。",
+        "pinyin": "Zhèxiē qián gòu le.",
+        "arti": "Uang ini cukup."
+      },
+      "audio": "suku/gou4"
+    },
+    {
+      "hanzi": "不够",
+      "pinyin": "búgòu",
+      "arti": "kurang; belum cukup",
+      "contoh": {
+        "hanzi": "时间不够了。",
+        "pinyin": "Shíjiān búgòu le.",
+        "arti": "Waktunya tidak cukup."
+      },
+      "audio": "kata/4e0d-591f"
+    }
+  ]
+}

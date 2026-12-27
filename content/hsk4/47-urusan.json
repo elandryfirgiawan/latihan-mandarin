@@ -1,0 +1,243 @@
+{
+  "id": "urusan",
+  "judul": "Mengurus keperluan",
+  "ringkasan": "Menghubungi, jadwal, tamu datang, dan menghitung.",
+  "tataBahasa": [
+    {
+      "judul": "Menganggap dengan 算 dan 当",
+      "pola": "算 + penilaian, 把 A 当 B",
+      "isi": "算 berarti “bisa dianggap”. 把…当 berarti memperlakukan sesuatu sebagai hal lain; dalam arti ini 当 dibaca dàng.",
+      "contoh": [
+        {
+          "hanzi": "今天不算冷。",
+          "pinyin": "Jīntiān bú suàn lěng.",
+          "arti": "Hari ini tidak bisa dibilang dingin."
+        },
+        {
+          "hanzi": "我把他当朋友。",
+          "pinyin": "Wǒ bǎ tā dàng péngyou.",
+          "arti": "Saya menganggapnya teman."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "联系",
+      "pinyin": "liánxì",
+      "arti": "menghubungi; kontak",
+      "contoh": {
+        "hanzi": "有问题请联系我。",
+        "pinyin": "Yǒu wèntí qǐng liánxì wǒ.",
+        "arti": "Kalau ada masalah, hubungi saya."
+      },
+      "audio": "kata/8054-7cfb"
+    },
+    {
+      "hanzi": "通知",
+      "pinyin": "tōngzhī",
+      "arti": "memberi tahu; pengumuman",
+      "contoh": {
+        "hanzi": "你通知大家了吗？",
+        "pinyin": "Nǐ tōngzhī dàjiā le ma?",
+        "arti": "Kamu sudah memberi tahu semua orang?"
+      },
+      "audio": "kata/901a-77e5"
+    },
+    {
+      "hanzi": "时间表",
+      "pinyin": "shíjiānbiǎo",
+      "arti": "jadwal",
+      "contoh": {
+        "hanzi": "请看一下时间表。",
+        "pinyin": "Qǐng kàn yíxià shíjiānbiǎo.",
+        "arti": "Silakan lihat jadwalnya."
+      }
+    },
+    {
+      "hanzi": "上门",
+      "pinyin": "shàngmén",
+      "arti": "mendatangi rumah",
+      "contoh": {
+        "hanzi": "师傅明天上门修空调。",
+        "pinyin": "Shīfu míngtiān shàngmén xiū kōngtiáo.",
+        "arti": "Tukang akan datang ke rumah besok untuk memperbaiki AC."
+      }
+    },
+    {
+      "hanzi": "外出",
+      "pinyin": "wàichū",
+      "arti": "pergi ke luar",
+      "contoh": {
+        "hanzi": "他外出办事了。",
+        "pinyin": "Tā wàichū bànshì le.",
+        "arti": "Dia pergi ke luar mengurus sesuatu."
+      },
+      "audio": "kata/5916-51fa"
+    },
+    {
+      "hanzi": "到来",
+      "pinyin": "dàolái",
+      "arti": "kedatangan; tiba",
+      "contoh": {
+        "hanzi": "我们在等春天的到来。",
+        "pinyin": "Wǒmen zài děng chūntiān de dàolái.",
+        "arti": "Kami menanti datangnya musim semi."
+      },
+      "audio": "kata/5230-6765"
+    },
+    {
+      "hanzi": "等到",
+      "pinyin": "děngdào",
+      "arti": "menunggu sampai",
+      "contoh": {
+        "hanzi": "我等到十点他才来。",
+        "pinyin": "Wǒ děngdào shí diǎn tā cái lái.",
+        "arti": "Saya menunggu sampai pukul sepuluh baru dia datang."
+      },
+      "audio": "kata/7b49-5230"
+    },
+    {
+      "hanzi": "准",
+      "pinyin": "zhǔn",
+      "arti": "akurat; mengizinkan",
+      "contoh": {
+        "hanzi": "你的表准吗？",
+        "pinyin": "Nǐ de biǎo zhǔn ma?",
+        "arti": "Jam tanganmu akurat?"
+      },
+      "audio": "suku/zhun3"
+    },
+    {
+      "hanzi": "对方",
+      "pinyin": "duìfāng",
+      "arti": "pihak lain; lawan bicara",
+      "contoh": {
+        "hanzi": "要尊重对方的意见。",
+        "pinyin": "Yào zūnzhòng duìfāng de yìjiàn.",
+        "arti": "Hormati pendapat pihak lain."
+      },
+      "audio": "kata/5bf9-65b9"
+    },
+    {
+      "hanzi": "做法",
+      "pinyin": "zuòfǎ",
+      "arti": "cara melakukan",
+      "contoh": {
+        "hanzi": "这个菜的做法很简单。",
+        "pinyin": "Zhège cài de zuòfǎ hěn jiǎndān.",
+        "arti": "Cara membuat masakan ini sederhana."
+      },
+      "audio": "kata/505a-6cd5"
+    },
+    {
+      "hanzi": "算",
+      "pinyin": "suàn",
+      "arti": "menghitung; dianggap",
+      "contoh": {
+        "hanzi": "你算一下多少钱。",
+        "pinyin": "Nǐ suàn yíxià duōshao qián.",
+        "arti": "Coba hitung berapa harganya."
+      },
+      "audio": "suku/suan4"
+    },
+    {
+      "hanzi": "谈",
+      "pinyin": "tán",
+      "arti": "membicarakan",
+      "contoh": {
+        "hanzi": "我们谈谈工作吧。",
+        "pinyin": "Wǒmen tán tan gōngzuò ba.",
+        "arti": "Mari kita bicarakan pekerjaan."
+      },
+      "audio": "suku/tan2"
+    },
+    {
+      "hanzi": "通",
+      "pinyin": "tōng",
+      "arti": "tersambung; tembus",
+      "contoh": {
+        "hanzi": "他的电话打不通。",
+        "pinyin": "Tā de diànhuà dǎ bu tōng.",
+        "arti": "Teleponnya tidak tersambung."
+      },
+      "audio": "suku/tong1"
+    },
+    {
+      "hanzi": "气",
+      "pinyin": "qì",
+      "arti": "udara; membuat marah",
+      "contoh": {
+        "hanzi": "别气妈妈了。",
+        "pinyin": "Bié qì māma le.",
+        "arti": "Jangan membuat Ibu marah."
+      },
+      "audio": "suku/qi4"
+    },
+    {
+      "hanzi": "干活儿",
+      "pinyin": "gànhuór",
+      "arti": "bekerja (tenaga)",
+      "contoh": {
+        "hanzi": "他干活儿很快。",
+        "pinyin": "Tā gànhuór hěn kuài.",
+        "arti": "Dia bekerja dengan cepat."
+      },
+      "audio": "kata/5e72-6d3b-513f"
+    },
+    {
+      "hanzi": "前后",
+      "pinyin": "qiánhòu",
+      "arti": "sekitar (waktu); depan belakang",
+      "contoh": {
+        "hanzi": "春节前后票很贵。",
+        "pinyin": "Chūnjié qiánhòu piào hěn guì.",
+        "arti": "Sekitar Tahun Baru Imlek tiketnya mahal."
+      },
+      "audio": "kata/524d-540e"
+    },
+    {
+      "hanzi": "眼前",
+      "pinyin": "yǎnqián",
+      "arti": "di depan mata",
+      "contoh": {
+        "hanzi": "美丽的大海就在眼前。",
+        "pinyin": "Měilì de dà hǎi jiù zài yǎnqián.",
+        "arti": "Laut yang indah ada di depan mata."
+      },
+      "audio": "kata/773c-524d"
+    },
+    {
+      "hanzi": "迟",
+      "pinyin": "chí",
+      "arti": "terlambat (tulisan)",
+      "contoh": {
+        "hanzi": "对不起，我来迟了。",
+        "pinyin": "Duìbuqǐ, wǒ lái chí le.",
+        "arti": "Maaf, saya datang terlambat."
+      },
+      "audio": "suku/chi2"
+    },
+    {
+      "hanzi": "大厅",
+      "pinyin": "dàtīng",
+      "arti": "aula; lobi",
+      "contoh": {
+        "hanzi": "我在大厅等你。",
+        "pinyin": "Wǒ zài dàtīng děng nǐ.",
+        "arti": "Saya menunggumu di lobi."
+      }
+    },
+    {
+      "hanzi": "厕所",
+      "pinyin": "cèsuǒ",
+      "arti": "WC",
+      "contoh": {
+        "hanzi": "请问厕所在哪儿？",
+        "pinyin": "Qǐngwèn cèsuǒ zài nǎr?",
+        "arti": "Permisi, WC di mana?"
+      },
+      "audio": "kata/5395-6240"
+    }
+  ]
+}

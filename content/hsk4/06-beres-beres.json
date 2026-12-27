@@ -1,0 +1,257 @@
+{
+  "id": "beres-beres",
+  "judul": "Merapikan rumah",
+  "ringkasan": "Jendela, halaman, sampah, dan memperbaiki barang.",
+  "tataBahasa": [
+    {
+      "judul": "Arah pemindahan benda",
+      "pola": "把 + benda + kata kerja + 进 / 出 / 上 + 来 / 去",
+      "isi": "Kata arah setelah kata kerja menunjukkan ke mana benda bergerak. 来 berarti ke arah pembicara dan 去 menjauhinya.",
+      "contoh": [
+        {
+          "hanzi": "请把垃圾拿出去。",
+          "pinyin": "Qǐng bǎ lājī ná chūqù.",
+          "arti": "Tolong bawa sampahnya keluar."
+        },
+        {
+          "hanzi": "他把桌子搬进来了。",
+          "pinyin": "Tā bǎ zhuōzi bān jìnlái le.",
+          "arti": "Dia sudah memindahkan meja ke dalam."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "客厅",
+      "pinyin": "kètīng",
+      "arti": "ruang tamu",
+      "contoh": {
+        "hanzi": "客厅里有一个大沙发。",
+        "pinyin": "Kètīng li yǒu yí gè dà shāfā.",
+        "arti": "Di ruang tamu ada sofa besar."
+      },
+      "audio": "kata/5ba2-5385"
+    },
+    {
+      "hanzi": "窗",
+      "pinyin": "chuāng",
+      "arti": "jendela (ringkas)",
+      "contoh": {
+        "hanzi": "请关一下窗。",
+        "pinyin": "Qǐng guān yíxià chuāng.",
+        "arti": "Tolong tutup jendelanya."
+      },
+      "audio": "suku/chuang1"
+    },
+    {
+      "hanzi": "窗户",
+      "pinyin": "chuānghu",
+      "arti": "jendela",
+      "contoh": {
+        "hanzi": "窗户开着呢。",
+        "pinyin": "Chuānghu kāi zhe ne.",
+        "arti": "Jendelanya terbuka."
+      },
+      "audio": "kata/7a97-6237"
+    },
+    {
+      "hanzi": "院子",
+      "pinyin": "yuànzi",
+      "arti": "halaman rumah",
+      "contoh": {
+        "hanzi": "院子里有两棵树。",
+        "pinyin": "Yuànzi li yǒu liǎng kē shù.",
+        "arti": "Di halaman ada dua pohon."
+      },
+      "audio": "kata/9662-5b50"
+    },
+    {
+      "hanzi": "家具",
+      "pinyin": "jiājù",
+      "arti": "perabot",
+      "contoh": {
+        "hanzi": "这些家具都是新的。",
+        "pinyin": "Zhèxiē jiājù dōu shì xīn de.",
+        "arti": "Perabot ini semuanya baru."
+      },
+      "audio": "kata/5bb6-5177"
+    },
+    {
+      "hanzi": "桶",
+      "pinyin": "tǒng",
+      "arti": "ember; tong",
+      "contoh": {
+        "hanzi": "桶里没有水了。",
+        "pinyin": "Tǒng li méiyǒu shuǐ le.",
+        "arti": "Embernya sudah tidak ada air."
+      },
+      "audio": "suku/tong3"
+    },
+    {
+      "hanzi": "刀",
+      "pinyin": "dāo",
+      "arti": "pisau",
+      "contoh": {
+        "hanzi": "小心，刀很快。",
+        "pinyin": "Xiǎoxīn, dāo hěn kuài.",
+        "arti": "Hati-hati, pisaunya tajam."
+      },
+      "audio": "suku/dao1"
+    },
+    {
+      "hanzi": "收拾",
+      "pinyin": "shōushi",
+      "arti": "membereskan",
+      "contoh": {
+        "hanzi": "我在收拾行李。",
+        "pinyin": "Wǒ zài shōushi xíngli.",
+        "arti": "Saya sedang membereskan koper."
+      },
+      "audio": "kata/6536-62fe"
+    },
+    {
+      "hanzi": "整理",
+      "pinyin": "zhěnglǐ",
+      "arti": "merapikan; menata",
+      "contoh": {
+        "hanzi": "请把桌子整理一下。",
+        "pinyin": "Qǐng bǎ zhuōzi zhěnglǐ yíxià.",
+        "arti": "Tolong rapikan mejanya."
+      },
+      "audio": "kata/6574-7406"
+    },
+    {
+      "hanzi": "擦",
+      "pinyin": "cā",
+      "arti": "mengelap; menghapus",
+      "contoh": {
+        "hanzi": "他在擦窗户。",
+        "pinyin": "Tā zài cā chuānghu.",
+        "arti": "Dia sedang mengelap jendela."
+      },
+      "audio": "suku/ca1"
+    },
+    {
+      "hanzi": "挂",
+      "pinyin": "guà",
+      "arti": "menggantung",
+      "contoh": {
+        "hanzi": "把大衣挂在这儿吧。",
+        "pinyin": "Bǎ dàyī guà zài zhèr ba.",
+        "arti": "Gantung saja mantelnya di sini."
+      },
+      "audio": "suku/gua4"
+    },
+    {
+      "hanzi": "扔",
+      "pinyin": "rēng",
+      "arti": "membuang; melempar",
+      "contoh": {
+        "hanzi": "别把水瓶扔在地上。",
+        "pinyin": "Bié bǎ shuǐpíng rēng zài dì shang.",
+        "arti": "Jangan buang botol air di lantai."
+      },
+      "audio": "suku/reng1"
+    },
+    {
+      "hanzi": "垃圾",
+      "pinyin": "lājī",
+      "arti": "sampah",
+      "contoh": {
+        "hanzi": "垃圾应该放在哪儿？",
+        "pinyin": "Lājī yīnggāi fàng zài nǎr?",
+        "arti": "Sampahnya harus ditaruh di mana?"
+      },
+      "audio": "kata/5783-573e"
+    },
+    {
+      "hanzi": "敲",
+      "pinyin": "qiāo",
+      "arti": "mengetuk",
+      "contoh": {
+        "hanzi": "有人在敲门。",
+        "pinyin": "Yǒu rén zài qiāo mén.",
+        "arti": "Ada yang mengetuk pintu."
+      },
+      "audio": "suku/qiao1"
+    },
+    {
+      "hanzi": "修",
+      "pinyin": "xiū",
+      "arti": "membetulkan",
+      "contoh": {
+        "hanzi": "爸爸会修车。",
+        "pinyin": "Bàba huì xiū chē.",
+        "arti": "Ayah bisa membetulkan mobil."
+      },
+      "audio": "suku/xiu1"
+    },
+    {
+      "hanzi": "修理",
+      "pinyin": "xiūlǐ",
+      "arti": "mereparasi",
+      "contoh": {
+        "hanzi": "空调需要修理。",
+        "pinyin": "Kōngtiáo xūyào xiūlǐ.",
+        "arti": "AC-nya perlu direparasi."
+      },
+      "audio": "kata/4fee-7406"
+    },
+    {
+      "hanzi": "乱",
+      "pinyin": "luàn",
+      "arti": "berantakan",
+      "contoh": {
+        "hanzi": "你的房间太乱了。",
+        "pinyin": "Nǐ de fángjiān tài luàn le.",
+        "arti": "Kamarmu berantakan sekali."
+      },
+      "audio": "suku/luan4"
+    },
+    {
+      "hanzi": "破",
+      "pinyin": "pò",
+      "arti": "robek; pecah",
+      "contoh": {
+        "hanzi": "我的裤子破了。",
+        "pinyin": "Wǒ de kùzi pò le.",
+        "arti": "Celana saya robek."
+      },
+      "audio": "suku/po4"
+    },
+    {
+      "hanzi": "弄",
+      "pinyin": "nòng",
+      "arti": "membuat jadi; mengutak-atik",
+      "contoh": {
+        "hanzi": "谁把我的书弄脏了？",
+        "pinyin": "Shéi bǎ wǒ de shū nòng zāng le?",
+        "arti": "Siapa yang mengotori buku saya?"
+      },
+      "audio": "suku/nong4"
+    },
+    {
+      "hanzi": "抬",
+      "pinyin": "tái",
+      "arti": "mengangkat bersama-sama",
+      "contoh": {
+        "hanzi": "我们把沙发抬进去。",
+        "pinyin": "Wǒmen bǎ shāfā tái jìnqù.",
+        "arti": "Kita angkat sofanya ke dalam."
+      },
+      "audio": "suku/tai2"
+    },
+    {
+      "hanzi": "装",
+      "pinyin": "zhuāng",
+      "arti": "memasukkan; memasang",
+      "contoh": {
+        "hanzi": "书都装进箱子里了。",
+        "pinyin": "Shū dōu zhuāng jìn xiāngzi li le.",
+        "arti": "Bukunya sudah dimasukkan ke kotak."
+      },
+      "audio": "suku/zhuang1"
+    }
+  ]
+}
