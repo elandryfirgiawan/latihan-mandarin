@@ -1,0 +1,213 @@
+{
+  "id": "ujian",
+  "judul": "Kelas dan ujian",
+  "ringkasan": "Belajar, mengingat, lupa, dan mengerjakan soal.",
+  "tataBahasa": [
+    {
+      "judul": "Hasil tindakan dengan 完, 懂, dan 错",
+      "pola": "kata kerja + 完 / 懂 / 错",
+      "isi": "Kata kedua menjelaskan hasilnya: 写完 selesai menulis, 听懂 mendengar dan mengerti, 写错 salah menulis. Untuk hasil yang tidak tercapai, pakai 没.",
+      "contoh": [
+        {
+          "hanzi": "我写完了。",
+          "pinyin": "Wǒ xiě wán le.",
+          "arti": "Saya sudah selesai menulis."
+        },
+        {
+          "hanzi": "我没听懂。",
+          "pinyin": "Wǒ méi tīng dǒng.",
+          "arti": "Saya tidak mengerti yang saya dengar."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "高中",
+      "pinyin": "gāozhōng",
+      "arti": "SMA",
+      "contoh": {
+        "hanzi": "哥哥在上高中。",
+        "pinyin": "Gēge zài shàng gāozhōng.",
+        "arti": "Kakak laki-laki sedang bersekolah di SMA."
+      },
+      "audio": "kata/9ad8-4e2d"
+    },
+    {
+      "hanzi": "班",
+      "pinyin": "bān",
+      "arti": "kelas; giliran kerja",
+      "contoh": {
+        "hanzi": "我们班有二十个学生。",
+        "pinyin": "Wǒmen bān yǒu èrshí gè xuéshēng.",
+        "arti": "Kelas kami ada dua puluh murid."
+      },
+      "audio": "suku/ban1"
+    },
+    {
+      "hanzi": "开学",
+      "pinyin": "kāixué",
+      "arti": "mulai masuk sekolah",
+      "contoh": {
+        "hanzi": "我们九月开学。",
+        "pinyin": "Wǒmen jiǔ yuè kāixué.",
+        "arti": "Sekolah kami mulai bulan September."
+      },
+      "audio": "kata/5f00-5b66"
+    },
+    {
+      "hanzi": "教",
+      "pinyin": "jiāo",
+      "arti": "mengajar",
+      "contoh": {
+        "hanzi": "她教我们汉语。",
+        "pinyin": "Tā jiāo wǒmen Hànyǔ.",
+        "arti": "Dia mengajari kami bahasa Mandarin."
+      },
+      "audio": "suku/jiao1"
+    },
+    {
+      "hanzi": "考",
+      "pinyin": "kǎo",
+      "arti": "menguji; mengikuti ujian",
+      "contoh": {
+        "hanzi": "明天考汉语。",
+        "pinyin": "Míngtiān kǎo Hànyǔ.",
+        "arti": "Besok ujian bahasa Mandarin."
+      },
+      "audio": "suku/kao3"
+    },
+    {
+      "hanzi": "考试",
+      "pinyin": "kǎoshì",
+      "arti": "ujian",
+      "contoh": {
+        "hanzi": "明天有考试。",
+        "pinyin": "Míngtiān yǒu kǎoshì.",
+        "arti": "Besok ada ujian."
+      },
+      "audio": "kata/8003-8bd5"
+    },
+    {
+      "hanzi": "题",
+      "pinyin": "tí",
+      "arti": "soal",
+      "contoh": {
+        "hanzi": "这个题怎么做？",
+        "pinyin": "Zhège tí zěnme zuò?",
+        "arti": "Bagaimana mengerjakan soal ini?"
+      },
+      "audio": "suku/ti2"
+    },
+    {
+      "hanzi": "词",
+      "pinyin": "cí",
+      "arti": "kata",
+      "contoh": {
+        "hanzi": "这个词是什么意思？",
+        "pinyin": "Zhège cí shì shénme yìsi?",
+        "arti": "Apa arti kata ini?"
+      },
+      "audio": "suku/ci2"
+    },
+    {
+      "hanzi": "意思",
+      "pinyin": "yìsi",
+      "arti": "arti; maksud",
+      "contoh": {
+        "hanzi": "我不懂你的意思。",
+        "pinyin": "Wǒ bù dǒng nǐ de yìsi.",
+        "arti": "Saya tidak mengerti maksudmu."
+      },
+      "audio": "kata/610f-601d"
+    },
+    {
+      "hanzi": "懂",
+      "pinyin": "dǒng",
+      "arti": "mengerti",
+      "contoh": {
+        "hanzi": "你听懂了吗？",
+        "pinyin": "Nǐ tīng dǒng le ma?",
+        "arti": "Kamu mengerti (yang kamu dengar)?"
+      },
+      "audio": "suku/dong3"
+    },
+    {
+      "hanzi": "错",
+      "pinyin": "cuò",
+      "arti": "salah",
+      "contoh": {
+        "hanzi": "对不起，我错了。",
+        "pinyin": "Duìbuqǐ, wǒ cuò le.",
+        "arti": "Maaf, saya salah."
+      },
+      "audio": "suku/cuo4"
+    },
+    {
+      "hanzi": "开始",
+      "pinyin": "kāishǐ",
+      "arti": "mulai",
+      "contoh": {
+        "hanzi": "电影开始了。",
+        "pinyin": "Diànyǐng kāishǐ le.",
+        "arti": "Filmnya sudah mulai."
+      },
+      "audio": "kata/5f00-59cb"
+    },
+    {
+      "hanzi": "准备",
+      "pinyin": "zhǔnbèi",
+      "arti": "menyiapkan; bersiap",
+      "contoh": {
+        "hanzi": "我在准备考试。",
+        "pinyin": "Wǒ zài zhǔnbèi kǎoshì.",
+        "arti": "Saya sedang mempersiapkan ujian."
+      },
+      "audio": "kata/51c6-5907"
+    },
+    {
+      "hanzi": "完",
+      "pinyin": "wán",
+      "arti": "selesai",
+      "contoh": {
+        "hanzi": "我写完了。",
+        "pinyin": "Wǒ xiě wán le.",
+        "arti": "Saya sudah selesai menulis."
+      },
+      "audio": "suku/wan2"
+    },
+    {
+      "hanzi": "记得",
+      "pinyin": "jìde",
+      "arti": "ingat",
+      "contoh": {
+        "hanzi": "你还记得我吗？",
+        "pinyin": "Nǐ hái jìde wǒ ma?",
+        "arti": "Kamu masih ingat saya?"
+      },
+      "audio": "kata/8bb0-5f97"
+    },
+    {
+      "hanzi": "忘",
+      "pinyin": "wàng",
+      "arti": "lupa",
+      "contoh": {
+        "hanzi": "别忘了买牛奶。",
+        "pinyin": "Bié wàng le mǎi niúnǎi.",
+        "arti": "Jangan lupa membeli susu."
+      },
+      "audio": "suku/wang4"
+    },
+    {
+      "hanzi": "事情",
+      "pinyin": "shìqing",
+      "arti": "urusan; perkara",
+      "contoh": {
+        "hanzi": "我有一件事情要告诉你。",
+        "pinyin": "Wǒ yǒu yí jiàn shìqing yào gàosu nǐ.",
+        "arti": "Ada satu hal yang mau saya beritahukan kepadamu."
+      },
+      "audio": "kata/4e8b-60c5"
+    }
+  ]
+}

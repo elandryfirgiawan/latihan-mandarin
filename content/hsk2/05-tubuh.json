@@ -1,0 +1,169 @@
+{
+  "id": "tubuh",
+  "judul": "Tubuh dan kesehatan",
+  "ringkasan": "Menjelaskan rasa sakit, lelah, dan keadaan badan.",
+  "tataBahasa": [
+    {
+      "judul": "Menyebut bagian yang sakit",
+      "pola": "bagian tubuh + 疼",
+      "isi": "Subjeknya orang, lalu bagian tubuhnya, lalu 疼. Tidak perlu 很 atau 是 di antaranya.",
+      "contoh": [
+        {
+          "hanzi": "我头疼。",
+          "pinyin": "Wǒ tóu téng.",
+          "arti": "Kepala saya sakit."
+        },
+        {
+          "hanzi": "他眼睛疼。",
+          "pinyin": "Tā yǎnjing téng.",
+          "arti": "Matanya sakit."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "身体",
+      "pinyin": "shēntǐ",
+      "arti": "tubuh; kesehatan",
+      "contoh": {
+        "hanzi": "爷爷身体很好。",
+        "pinyin": "Yéye shēntǐ hěn hǎo.",
+        "arti": "Kesehatan Kakek baik."
+      },
+      "audio": "kata/8eab-4f53"
+    },
+    {
+      "hanzi": "头",
+      "pinyin": "tóu",
+      "arti": "kepala",
+      "contoh": {
+        "hanzi": "我头疼。",
+        "pinyin": "Wǒ tóu téng.",
+        "arti": "Kepala saya sakit."
+      },
+      "audio": "suku/tou2"
+    },
+    {
+      "hanzi": "手",
+      "pinyin": "shǒu",
+      "arti": "tangan",
+      "contoh": {
+        "hanzi": "你的手很冷。",
+        "pinyin": "Nǐ de shǒu hěn lěng.",
+        "arti": "Tanganmu dingin."
+      },
+      "audio": "suku/shou3"
+    },
+    {
+      "hanzi": "眼睛",
+      "pinyin": "yǎnjing",
+      "arti": "mata",
+      "contoh": {
+        "hanzi": "她的眼睛很大。",
+        "pinyin": "Tā de yǎnjing hěn dà.",
+        "arti": "Matanya besar."
+      },
+      "audio": "kata/773c-775b"
+    },
+    {
+      "hanzi": "疼",
+      "pinyin": "téng",
+      "arti": "sakit; nyeri",
+      "contoh": {
+        "hanzi": "你哪里疼？",
+        "pinyin": "Nǐ nǎlǐ téng?",
+        "arti": "Bagian mana yang sakit?"
+      },
+      "audio": "suku/teng2"
+    },
+    {
+      "hanzi": "药",
+      "pinyin": "yào",
+      "arti": "obat",
+      "contoh": {
+        "hanzi": "你吃药了吗？",
+        "pinyin": "Nǐ chī yào le ma?",
+        "arti": "Kamu sudah minum obat?"
+      },
+      "audio": "suku/yao4"
+    },
+    {
+      "hanzi": "累",
+      "pinyin": "lèi",
+      "arti": "lelah",
+      "contoh": {
+        "hanzi": "今天太累了。",
+        "pinyin": "Jīntiān tài lèi le.",
+        "arti": "Hari ini lelah sekali."
+      },
+      "audio": "suku/lei4"
+    },
+    {
+      "hanzi": "舒服",
+      "pinyin": "shūfu",
+      "arti": "nyaman; enak badan",
+      "contoh": {
+        "hanzi": "我今天不舒服。",
+        "pinyin": "Wǒ jīntiān bù shūfu.",
+        "arti": "Hari ini saya tidak enak badan."
+      },
+      "audio": "kata/8212-670d"
+    },
+    {
+      "hanzi": "洗",
+      "pinyin": "xǐ",
+      "arti": "mencuci",
+      "contoh": {
+        "hanzi": "吃饭前要洗手。",
+        "pinyin": "Chī fàn qián yào xǐ shǒu.",
+        "arti": "Sebelum makan harus mencuci tangan."
+      },
+      "audio": "suku/xi3"
+    },
+    {
+      "hanzi": "个子",
+      "pinyin": "gèzi",
+      "arti": "tinggi badan; postur",
+      "contoh": {
+        "hanzi": "他个子很高。",
+        "pinyin": "Tā gèzi hěn gāo.",
+        "arti": "Badannya tinggi."
+      },
+      "audio": "kata/4e2a-5b50"
+    },
+    {
+      "hanzi": "高",
+      "pinyin": "gāo",
+      "arti": "tinggi",
+      "contoh": {
+        "hanzi": "哥哥比我高。",
+        "pinyin": "Gēge bǐ wǒ gāo.",
+        "arti": "Kakak laki-laki lebih tinggi dari saya."
+      },
+      "audio": "suku/gao1"
+    },
+    {
+      "hanzi": "笑",
+      "pinyin": "xiào",
+      "arti": "tertawa; tersenyum",
+      "contoh": {
+        "hanzi": "孩子笑了。",
+        "pinyin": "Háizi xiào le.",
+        "arti": "Anak itu tertawa."
+      },
+      "audio": "suku/xiao4"
+    },
+    {
+      "hanzi": "坏",
+      "pinyin": "huài",
+      "arti": "rusak; buruk",
+      "contoh": {
+        "hanzi": "我的手机坏了。",
+        "pinyin": "Wǒ de shǒujī huài le.",
+        "arti": "Ponsel saya rusak."
+      },
+      "audio": "suku/huai4"
+    }
+  ]
+}
