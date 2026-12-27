@@ -1,0 +1,210 @@
+{
+  "id": "kerabat",
+  "judul": "Keluarga besar dan perkenalan",
+  "ringkasan": "Kakek, nenek, suami, istri, ulang tahun, dan nama.",
+  "tataBahasa": [
+    {
+      "judul": "Bertanya nama dengan sopan",
+      "pola": "您贵姓？ · 我姓…",
+      "isi": "Kepada orang yang baru dikenal atau lebih tua, tanyakan nama keluarganya dengan 您贵姓. Jawab dengan 我姓, tanpa 贵.",
+      "contoh": [
+        {
+          "hanzi": "您贵姓？",
+          "pinyin": "Nín guì xìng?",
+          "arti": "Siapa nama keluarga Anda?"
+        },
+        {
+          "hanzi": "我姓白，叫白雪。",
+          "pinyin": "Wǒ xìng Bái, jiào Bái Xuě.",
+          "arti": "Nama keluarga saya Bai, nama lengkap saya Bai Xue."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "爷爷",
+      "pinyin": "yéye",
+      "arti": "kakek (dari ayah)",
+      "contoh": {
+        "hanzi": "爷爷在看书。",
+        "pinyin": "Yéye zài kàn shū.",
+        "arti": "Kakek sedang membaca buku."
+      },
+      "audio": "kata/7237-7237"
+    },
+    {
+      "hanzi": "奶奶",
+      "pinyin": "nǎinai",
+      "arti": "nenek (dari ayah)",
+      "contoh": {
+        "hanzi": "奶奶做的菜最好吃。",
+        "pinyin": "Nǎinai zuò de cài zuì hǎochī.",
+        "arti": "Masakan Nenek paling enak."
+      },
+      "audio": "kata/5976-5976"
+    },
+    {
+      "hanzi": "丈夫",
+      "pinyin": "zhàngfu",
+      "arti": "suami",
+      "contoh": {
+        "hanzi": "她丈夫是老师。",
+        "pinyin": "Tā zhàngfu shì lǎoshī.",
+        "arti": "Suaminya seorang guru."
+      },
+      "audio": "kata/4e08-592b"
+    },
+    {
+      "hanzi": "妻子",
+      "pinyin": "qīzi",
+      "arti": "istri",
+      "contoh": {
+        "hanzi": "他妻子在医院工作。",
+        "pinyin": "Tā qīzi zài yīyuàn gōngzuò.",
+        "arti": "Istrinya bekerja di rumah sakit."
+      },
+      "audio": "kata/59bb-5b50"
+    },
+    {
+      "hanzi": "男孩儿",
+      "pinyin": "nánháir",
+      "arti": "anak laki-laki",
+      "contoh": {
+        "hanzi": "那个男孩儿是谁？",
+        "pinyin": "Nàge nánháir shì shéi?",
+        "arti": "Siapa anak laki-laki itu?"
+      }
+    },
+    {
+      "hanzi": "女孩儿",
+      "pinyin": "nǚháir",
+      "arti": "anak perempuan",
+      "contoh": {
+        "hanzi": "这个女孩儿喜欢跳舞。",
+        "pinyin": "Zhège nǚháir xǐhuan tiàowǔ.",
+        "arti": "Anak perempuan ini suka menari."
+      }
+    },
+    {
+      "hanzi": "小孩儿",
+      "pinyin": "xiǎoháir",
+      "arti": "anak kecil",
+      "contoh": {
+        "hanzi": "小孩儿都爱玩。",
+        "pinyin": "Xiǎoháir dōu ài wán.",
+        "arti": "Anak kecil semua suka bermain."
+      },
+      "audio": "kata/5c0f-5b69-513f"
+    },
+    {
+      "hanzi": "小时候",
+      "pinyin": "xiǎoshíhou",
+      "arti": "waktu kecil",
+      "contoh": {
+        "hanzi": "我小时候住在这里。",
+        "pinyin": "Wǒ xiǎoshíhou zhù zài zhèlǐ.",
+        "arti": "Waktu kecil saya tinggal di sini."
+      }
+    },
+    {
+      "hanzi": "从小",
+      "pinyin": "cóngxiǎo",
+      "arti": "sejak kecil",
+      "contoh": {
+        "hanzi": "她从小就喜欢跳舞。",
+        "pinyin": "Tā cóngxiǎo jiù xǐhuan tiàowǔ.",
+        "arti": "Dia suka menari sejak kecil."
+      },
+      "audio": "kata/4ece-5c0f"
+    },
+    {
+      "hanzi": "姓",
+      "pinyin": "xìng",
+      "arti": "bermarga; nama keluarga",
+      "contoh": {
+        "hanzi": "您贵姓？",
+        "pinyin": "Nín guì xìng?",
+        "arti": "Siapa nama keluarga Anda?"
+      },
+      "audio": "suku/xing4"
+    },
+    {
+      "hanzi": "姓名",
+      "pinyin": "xìngmíng",
+      "arti": "nama lengkap",
+      "contoh": {
+        "hanzi": "请写你的姓名。",
+        "pinyin": "Qǐng xiě nǐ de xìngmíng.",
+        "arti": "Silakan tulis nama lengkapmu."
+      },
+      "audio": "kata/59d3-540d"
+    },
+    {
+      "hanzi": "介绍",
+      "pinyin": "jièshào",
+      "arti": "memperkenalkan",
+      "contoh": {
+        "hanzi": "我来介绍一下。",
+        "pinyin": "Wǒ lái jièshào yíxià.",
+        "arti": "Saya perkenalkan sebentar."
+      },
+      "audio": "kata/4ecb-7ecd"
+    },
+    {
+      "hanzi": "自己",
+      "pinyin": "zìjǐ",
+      "arti": "diri sendiri",
+      "contoh": {
+        "hanzi": "我自己做饭。",
+        "pinyin": "Wǒ zìjǐ zuò fàn.",
+        "arti": "Saya memasak sendiri."
+      },
+      "audio": "kata/81ea-5df1"
+    },
+    {
+      "hanzi": "生日",
+      "pinyin": "shēngrì",
+      "arti": "ulang tahun",
+      "contoh": {
+        "hanzi": "今天是我的生日。",
+        "pinyin": "Jīntiān shì wǒ de shēngrì.",
+        "arti": "Hari ini ulang tahun saya."
+      },
+      "audio": "kata/751f-65e5"
+    },
+    {
+      "hanzi": "快乐",
+      "pinyin": "kuàilè",
+      "arti": "bahagia",
+      "contoh": {
+        "hanzi": "生日快乐！",
+        "pinyin": "Shēngrì kuàilè!",
+        "arti": "Selamat ulang tahun!"
+      },
+      "audio": "kata/5feb-4e50"
+    },
+    {
+      "hanzi": "送",
+      "pinyin": "sòng",
+      "arti": "memberi (hadiah); mengantar",
+      "contoh": {
+        "hanzi": "他送我一本书。",
+        "pinyin": "Tā sòng wǒ yì běn shū.",
+        "arti": "Dia memberi saya sebuah buku."
+      },
+      "audio": "suku/song4"
+    },
+    {
+      "hanzi": "过年",
+      "pinyin": "guònián",
+      "arti": "merayakan tahun baru",
+      "contoh": {
+        "hanzi": "我们回家过年。",
+        "pinyin": "Wǒmen huí jiā guònián.",
+        "arti": "Kami pulang untuk merayakan tahun baru."
+      },
+      "audio": "kata/8fc7-5e74"
+    }
+  ]
+}

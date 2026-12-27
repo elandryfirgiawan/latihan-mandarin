@@ -1,0 +1,254 @@
+{
+  "id": "penghubung",
+  "judul": "Menghubungkan kalimat",
+  "ringkasan": "Karena, jadi, walaupun, tetapi, dan membandingkan.",
+  "tataBahasa": [
+    {
+      "judul": "Kata hubung berpasangan",
+      "pola": "因为…所以… · 虽然…但是…",
+      "isi": "Dalam bahasa Indonesia cukup satu kata hubung. Dalam bahasa Mandarin keduanya biasa dipakai bersama.",
+      "contoh": [
+        {
+          "hanzi": "因为下雨，所以我没去。",
+          "pinyin": "Yīnwèi xià yǔ, suǒyǐ wǒ méi qù.",
+          "arti": "Karena hujan, saya tidak pergi."
+        },
+        {
+          "hanzi": "虽然很贵，但是很好吃。",
+          "pinyin": "Suīrán hěn guì, dànshì hěn hǎochī.",
+          "arti": "Walaupun mahal, rasanya enak."
+        }
+      ]
+    },
+    {
+      "judul": "Membandingkan dengan 比",
+      "pola": "A + 比 + B + kata sifat",
+      "isi": "Jangan menambahkan 很 sebelum kata sifatnya.",
+      "contoh": [
+        {
+          "hanzi": "我比他高。",
+          "pinyin": "Wǒ bǐ tā gāo.",
+          "arti": "Saya lebih tinggi dari dia."
+        },
+        {
+          "hanzi": "今天比昨天热。",
+          "pinyin": "Jīntiān bǐ zuótiān rè.",
+          "arti": "Hari ini lebih panas daripada kemarin."
+        }
+      ]
+    },
+    {
+      "judul": "“Kalau begitu” dengan 那",
+      "pola": "那 + kalimat",
+      "isi": "Di awal kalimat, 那 tidak berarti “itu”, tetapi “kalau begitu”.",
+      "contoh": [
+        {
+          "hanzi": "那我们走吧。",
+          "pinyin": "Nà wǒmen zǒu ba.",
+          "arti": "Kalau begitu, ayo kita pergi."
+        },
+        {
+          "hanzi": "那你呢？",
+          "pinyin": "Nà nǐ ne?",
+          "arti": "Kalau kamu bagaimana?"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "因为",
+      "pinyin": "yīnwèi",
+      "arti": "karena",
+      "contoh": {
+        "hanzi": "因为下雨，我没出门。",
+        "pinyin": "Yīnwèi xià yǔ, wǒ méi chūmén.",
+        "arti": "Karena hujan, saya tidak keluar rumah."
+      },
+      "audio": "kata/56e0-4e3a"
+    },
+    {
+      "hanzi": "所以",
+      "pinyin": "suǒyǐ",
+      "arti": "jadi; oleh karena itu",
+      "contoh": {
+        "hanzi": "我病了，所以没去上班。",
+        "pinyin": "Wǒ bìng le, suǒyǐ méi qù shàngbān.",
+        "arti": "Saya sakit, jadi tidak masuk kerja."
+      },
+      "audio": "kata/6240-4ee5"
+    },
+    {
+      "hanzi": "为什么",
+      "pinyin": "wèi shénme",
+      "arti": "mengapa",
+      "contoh": {
+        "hanzi": "你为什么学汉语？",
+        "pinyin": "Nǐ wèi shénme xué Hànyǔ?",
+        "arti": "Mengapa kamu belajar bahasa Mandarin?"
+      },
+      "audio": "kata/4e3a-4ec0-4e48"
+    },
+    {
+      "hanzi": "虽然",
+      "pinyin": "suīrán",
+      "arti": "walaupun",
+      "contoh": {
+        "hanzi": "虽然很累，但是我很高兴。",
+        "pinyin": "Suīrán hěn lèi, dànshì wǒ hěn gāoxìng.",
+        "arti": "Walaupun lelah, saya senang."
+      },
+      "audio": "kata/867d-7136"
+    },
+    {
+      "hanzi": "但是",
+      "pinyin": "dànshì",
+      "arti": "tetapi",
+      "contoh": {
+        "hanzi": "我想去，但是没有时间。",
+        "pinyin": "Wǒ xiǎng qù, dànshì méiyǒu shíjiān.",
+        "arti": "Saya ingin pergi, tetapi tidak ada waktu."
+      },
+      "audio": "kata/4f46-662f"
+    },
+    {
+      "hanzi": "但",
+      "pinyin": "dàn",
+      "arti": "tetapi (lebih ringkas)",
+      "contoh": {
+        "hanzi": "这件衣服好看，但太贵了。",
+        "pinyin": "Zhè jiàn yīfu hǎokàn, dàn tài guì le.",
+        "arti": "Baju ini bagus, tetapi terlalu mahal."
+      },
+      "audio": "suku/dan4"
+    },
+    {
+      "hanzi": "还是",
+      "pinyin": "háishi",
+      "arti": "atau (dalam pertanyaan); lebih baik; masih",
+      "contoh": {
+        "hanzi": "你喝茶还是喝咖啡？",
+        "pinyin": "Nǐ hē chá háishi hē kāfēi?",
+        "arti": "Kamu minum teh atau kopi?"
+      },
+      "audio": "kata/8fd8-662f"
+    },
+    {
+      "hanzi": "跟",
+      "pinyin": "gēn",
+      "arti": "bersama; dengan; mengikuti",
+      "contoh": {
+        "hanzi": "我跟朋友一起去。",
+        "pinyin": "Wǒ gēn péngyou yìqǐ qù.",
+        "arti": "Saya pergi bersama teman."
+      },
+      "audio": "suku/gen1"
+    },
+    {
+      "hanzi": "比",
+      "pinyin": "bǐ",
+      "arti": "dibandingkan; lebih daripada",
+      "contoh": {
+        "hanzi": "今天比昨天冷。",
+        "pinyin": "Jīntiān bǐ zuótiān lěng.",
+        "arti": "Hari ini lebih dingin daripada kemarin."
+      },
+      "audio": "suku/bi3"
+    },
+    {
+      "hanzi": "这么",
+      "pinyin": "zhème",
+      "arti": "begini; se...ini",
+      "contoh": {
+        "hanzi": "今天怎么这么热？",
+        "pinyin": "Jīntiān zěnme zhème rè?",
+        "arti": "Kenapa hari ini sepanas ini?"
+      },
+      "audio": "kata/8fd9-4e48"
+    },
+    {
+      "hanzi": "那么",
+      "pinyin": "nàme",
+      "arti": "begitu; se...itu; kalau begitu",
+      "contoh": {
+        "hanzi": "他没有你那么高。",
+        "pinyin": "Tā méiyǒu nǐ nàme gāo.",
+        "arti": "Dia tidak setinggi kamu."
+      },
+      "audio": "kata/90a3-4e48"
+    },
+    {
+      "hanzi": "这样",
+      "pinyin": "zhèyàng",
+      "arti": "seperti ini",
+      "contoh": {
+        "hanzi": "这个字这样写。",
+        "pinyin": "Zhège zì zhèyàng xiě.",
+        "arti": "Huruf ini ditulis seperti ini."
+      },
+      "audio": "kata/8fd9-6837"
+    },
+    {
+      "hanzi": "那样",
+      "pinyin": "nàyàng",
+      "arti": "seperti itu",
+      "contoh": {
+        "hanzi": "别那样说。",
+        "pinyin": "Bié nàyàng shuō.",
+        "arti": "Jangan berkata seperti itu."
+      },
+      "audio": "kata/90a3-6837"
+    },
+    {
+      "hanzi": "不错",
+      "pinyin": "búcuò",
+      "arti": "lumayan bagus",
+      "contoh": {
+        "hanzi": "你的汉语很不错。",
+        "pinyin": "Nǐ de Hànyǔ hěn búcuò.",
+        "arti": "Bahasa Mandarinmu cukup bagus."
+      },
+      "audio": "kata/4e0d-9519"
+    },
+    {
+      "hanzi": "得",
+      "pinyin": "de",
+      "arti": "partikel penilai cara melakukan",
+      "contoh": {
+        "hanzi": "她写得很漂亮。",
+        "pinyin": "Tā xiě de hěn piàoliang.",
+        "arti": "Tulisannya indah."
+      }
+    },
+    {
+      "hanzi": "地",
+      "pinyin": "de",
+      "arti": "partikel pembentuk keterangan cara",
+      "contoh": {
+        "hanzi": "他高兴地笑了。",
+        "pinyin": "Tā gāoxìng de xiào le.",
+        "arti": "Dia tertawa dengan gembira."
+      }
+    },
+    {
+      "hanzi": "着",
+      "pinyin": "zhe",
+      "arti": "partikel keadaan yang berlangsung",
+      "contoh": {
+        "hanzi": "门开着。",
+        "pinyin": "Mén kāi zhe.",
+        "arti": "Pintunya terbuka."
+      }
+    },
+    {
+      "hanzi": "啊",
+      "pinyin": "a",
+      "arti": "partikel penegas perasaan",
+      "contoh": {
+        "hanzi": "真好看啊！",
+        "pinyin": "Zhēn hǎokàn a!",
+        "arti": "Bagus sekali!"
+      }
+    }
+  ]
+}

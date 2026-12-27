@@ -1,0 +1,197 @@
+{
+  "id": "warna",
+  "judul": "Warna dan barang",
+  "ringkasan": "Pakaian, tas, alat tulis, serta warnanya.",
+  "tataBahasa": [
+    {
+      "judul": "Menyebut warna benda",
+      "pola": "warna + 的 + benda",
+      "isi": "Warna diletakkan sebelum benda dan dihubungkan dengan 的. Jika bendanya sudah jelas, benda itu boleh dihilangkan.",
+      "contoh": [
+        {
+          "hanzi": "白色的手机",
+          "pinyin": "báisè de shǒujī",
+          "arti": "ponsel putih"
+        },
+        {
+          "hanzi": "我要红色的。",
+          "pinyin": "Wǒ yào hóngsè de.",
+          "arti": "Saya mau yang merah."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "颜色",
+      "pinyin": "yánsè",
+      "arti": "warna",
+      "contoh": {
+        "hanzi": "你喜欢什么颜色？",
+        "pinyin": "Nǐ xǐhuan shénme yánsè?",
+        "arti": "Kamu suka warna apa?"
+      },
+      "audio": "kata/989c-8272"
+    },
+    {
+      "hanzi": "白色",
+      "pinyin": "báisè",
+      "arti": "putih",
+      "contoh": {
+        "hanzi": "我想买白色的手机。",
+        "pinyin": "Wǒ xiǎng mǎi báisè de shǒujī.",
+        "arti": "Saya ingin membeli ponsel warna putih."
+      }
+    },
+    {
+      "hanzi": "黑色",
+      "pinyin": "hēisè",
+      "arti": "hitam",
+      "contoh": {
+        "hanzi": "他有一个黑色的包。",
+        "pinyin": "Tā yǒu yí gè hēisè de bāo.",
+        "arti": "Dia punya tas hitam."
+      }
+    },
+    {
+      "hanzi": "红色",
+      "pinyin": "hóngsè",
+      "arti": "merah",
+      "contoh": {
+        "hanzi": "她穿红色的衣服。",
+        "pinyin": "Tā chuān hóngsè de yīfu.",
+        "arti": "Dia memakai baju merah."
+      }
+    },
+    {
+      "hanzi": "绿色",
+      "pinyin": "lǜsè",
+      "arti": "hijau",
+      "contoh": {
+        "hanzi": "绿色的苹果好吃吗？",
+        "pinyin": "Lǜsè de píngguǒ hǎochī ma?",
+        "arti": "Apakah apel hijau enak?"
+      }
+    },
+    {
+      "hanzi": "裤子",
+      "pinyin": "kùzi",
+      "arti": "celana",
+      "contoh": {
+        "hanzi": "这条裤子太长了。",
+        "pinyin": "Zhè tiáo kùzi tài cháng le.",
+        "arti": "Celana ini terlalu panjang."
+      },
+      "audio": "kata/88e4-5b50"
+    },
+    {
+      "hanzi": "手表",
+      "pinyin": "shǒubiǎo",
+      "arti": "jam tangan",
+      "contoh": {
+        "hanzi": "这是爸爸的手表。",
+        "pinyin": "Zhè shì bàba de shǒubiǎo.",
+        "arti": "Ini jam tangan Ayah."
+      },
+      "audio": "kata/624b-8868"
+    },
+    {
+      "hanzi": "书包",
+      "pinyin": "shūbāo",
+      "arti": "tas sekolah",
+      "contoh": {
+        "hanzi": "书包里有很多书。",
+        "pinyin": "Shūbāo li yǒu hěn duō shū.",
+        "arti": "Di dalam tas sekolah ada banyak buku."
+      },
+      "audio": "kata/4e66-5305"
+    },
+    {
+      "hanzi": "包",
+      "pinyin": "bāo",
+      "arti": "tas; membungkus",
+      "contoh": {
+        "hanzi": "我的包在哪儿？",
+        "pinyin": "Wǒ de bāo zài nǎr?",
+        "arti": "Tas saya di mana?"
+      },
+      "audio": "suku/bao1"
+    },
+    {
+      "hanzi": "笔",
+      "pinyin": "bǐ",
+      "arti": "alat tulis; pena",
+      "contoh": {
+        "hanzi": "你有笔吗？",
+        "pinyin": "Nǐ yǒu bǐ ma?",
+        "arti": "Kamu punya pena?"
+      },
+      "audio": "suku/bi3"
+    },
+    {
+      "hanzi": "本子",
+      "pinyin": "běnzi",
+      "arti": "buku tulis",
+      "contoh": {
+        "hanzi": "请打开本子。",
+        "pinyin": "Qǐng dǎkāi běnzi.",
+        "arti": "Silakan buka buku tulisnya."
+      },
+      "audio": "kata/672c-5b50"
+    },
+    {
+      "hanzi": "床",
+      "pinyin": "chuáng",
+      "arti": "tempat tidur",
+      "contoh": {
+        "hanzi": "这个床很舒服。",
+        "pinyin": "Zhège chuáng hěn shūfu.",
+        "arti": "Tempat tidur ini nyaman."
+      },
+      "audio": "suku/chuang2"
+    },
+    {
+      "hanzi": "花",
+      "pinyin": "huā",
+      "arti": "bunga; menghabiskan (uang, waktu)",
+      "contoh": {
+        "hanzi": "这些花真漂亮。",
+        "pinyin": "Zhèxiē huā zhēn piàoliang.",
+        "arti": "Bunga-bunga ini sungguh indah."
+      },
+      "audio": "suku/hua1"
+    },
+    {
+      "hanzi": "长",
+      "pinyin": "cháng",
+      "arti": "panjang",
+      "contoh": {
+        "hanzi": "这条裤子很长。",
+        "pinyin": "Zhè tiáo kùzi hěn cháng.",
+        "arti": "Celana ini panjang."
+      },
+      "audio": "suku/chang2"
+    },
+    {
+      "hanzi": "拿",
+      "pinyin": "ná",
+      "arti": "mengambil; memegang",
+      "contoh": {
+        "hanzi": "他手里拿着手机。",
+        "pinyin": "Tā shǒu li ná zhe shǒujī.",
+        "arti": "Dia memegang ponsel di tangannya."
+      },
+      "audio": "suku/na2"
+    },
+    {
+      "hanzi": "打开",
+      "pinyin": "dǎkāi",
+      "arti": "membuka; menyalakan",
+      "contoh": {
+        "hanzi": "请打开书。",
+        "pinyin": "Qǐng dǎkāi shū.",
+        "arti": "Silakan buka bukunya."
+      }
+    }
+  ]
+}

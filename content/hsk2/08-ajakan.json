@@ -1,0 +1,217 @@
+{
+  "id": "ajakan",
+  "judul": "Minuman, cuaca, dan ajakan",
+  "ringkasan": "Mengajak, menunggu, membantu, dan membicarakan cuaca.",
+  "tataBahasa": [
+    {
+      "judul": "Untuk siapa dengan 给",
+      "pola": "subjek + 给 + orang + kata kerja",
+      "isi": "给 juga berarti “untuk” atau “kepada”, dan diletakkan sebelum kata kerja.",
+      "contoh": [
+        {
+          "hanzi": "我给妈妈打电话。",
+          "pinyin": "Wǒ gěi māma dǎ diànhuà.",
+          "arti": "Saya menelepon Ibu."
+        },
+        {
+          "hanzi": "我给你做饭。",
+          "pinyin": "Wǒ gěi nǐ zuò fàn.",
+          "arti": "Saya memasak untukmu."
+        }
+      ]
+    },
+    {
+      "judul": "Memesan makanan dengan 点",
+      "pola": "点 + makanan",
+      "isi": "Selain berarti “pukul”, 点 juga berarti memesan makanan di restoran.",
+      "contoh": [
+        {
+          "hanzi": "我们点菜吧。",
+          "pinyin": "Wǒmen diǎn cài ba.",
+          "arti": "Ayo kita pesan makanan."
+        },
+        {
+          "hanzi": "我想点一个鱼。",
+          "pinyin": "Wǒ xiǎng diǎn yí gè yú.",
+          "arti": "Saya ingin memesan satu ikan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "咖啡",
+      "pinyin": "kāfēi",
+      "arti": "kopi",
+      "contoh": {
+        "hanzi": "你喝咖啡吗？",
+        "pinyin": "Nǐ hē kāfēi ma?",
+        "arti": "Kamu minum kopi?"
+      },
+      "audio": "kata/5496-5561"
+    },
+    {
+      "hanzi": "奶茶",
+      "pinyin": "nǎichá",
+      "arti": "teh susu",
+      "contoh": {
+        "hanzi": "我想喝奶茶。",
+        "pinyin": "Wǒ xiǎng hē nǎichá.",
+        "arti": "Saya ingin minum teh susu."
+      }
+    },
+    {
+      "hanzi": "红茶",
+      "pinyin": "hóngchá",
+      "arti": "teh hitam",
+      "contoh": {
+        "hanzi": "我不喝红茶。",
+        "pinyin": "Wǒ bù hē hóngchá.",
+        "arti": "Saya tidak minum teh hitam."
+      },
+      "audio": "kata/7ea2-8336"
+    },
+    {
+      "hanzi": "绿茶",
+      "pinyin": "lǜchá",
+      "arti": "teh hijau",
+      "contoh": {
+        "hanzi": "爷爷喜欢喝绿茶。",
+        "pinyin": "Yéye xǐhuan hē lǜchá.",
+        "arti": "Kakek suka minum teh hijau."
+      }
+    },
+    {
+      "hanzi": "肉",
+      "pinyin": "ròu",
+      "arti": "daging",
+      "contoh": {
+        "hanzi": "我不吃肉。",
+        "pinyin": "Wǒ bù chī ròu.",
+        "arti": "Saya tidak makan daging."
+      },
+      "audio": "suku/rou4"
+    },
+    {
+      "hanzi": "鱼",
+      "pinyin": "yú",
+      "arti": "ikan",
+      "contoh": {
+        "hanzi": "妈妈做的鱼很好吃。",
+        "pinyin": "Māma zuò de yú hěn hǎochī.",
+        "arti": "Ikan buatan Ibu enak."
+      },
+      "audio": "suku/yu2"
+    },
+    {
+      "hanzi": "鸟",
+      "pinyin": "niǎo",
+      "arti": "burung",
+      "contoh": {
+        "hanzi": "外面有一只小鸟。",
+        "pinyin": "Wàimiàn yǒu yì zhī xiǎo niǎo.",
+        "arti": "Di luar ada seekor burung kecil."
+      },
+      "audio": "suku/niao3"
+    },
+    {
+      "hanzi": "晴",
+      "pinyin": "qíng",
+      "arti": "cerah",
+      "contoh": {
+        "hanzi": "今天是晴天。",
+        "pinyin": "Jīntiān shì qíngtiān.",
+        "arti": "Hari ini cerah."
+      },
+      "audio": "suku/qing2"
+    },
+    {
+      "hanzi": "阴",
+      "pinyin": "yīn",
+      "arti": "mendung",
+      "contoh": {
+        "hanzi": "昨天是阴天。",
+        "pinyin": "Zuótiān shì yīntiān.",
+        "arti": "Kemarin mendung."
+      },
+      "audio": "suku/yin1"
+    },
+    {
+      "hanzi": "一起",
+      "pinyin": "yìqǐ",
+      "arti": "bersama-sama",
+      "contoh": {
+        "hanzi": "我们一起去吧。",
+        "pinyin": "Wǒmen yìqǐ qù ba.",
+        "arti": "Ayo kita pergi bersama."
+      },
+      "audio": "kata/4e00-8d77"
+    },
+    {
+      "hanzi": "等",
+      "pinyin": "děng",
+      "arti": "menunggu",
+      "contoh": {
+        "hanzi": "我在等公交车。",
+        "pinyin": "Wǒ zài děng gōngjiāochē.",
+        "arti": "Saya sedang menunggu bus."
+      },
+      "audio": "suku/deng3"
+    },
+    {
+      "hanzi": "一会儿",
+      "pinyin": "yíhuìr",
+      "arti": "sebentar; sesaat",
+      "contoh": {
+        "hanzi": "请等一会儿。",
+        "pinyin": "Qǐng děng yíhuìr.",
+        "arti": "Tolong tunggu sebentar."
+      },
+      "audio": "kata/4e00-4f1a-513f"
+    },
+    {
+      "hanzi": "让",
+      "pinyin": "ràng",
+      "arti": "menyuruh; membiarkan",
+      "contoh": {
+        "hanzi": "妈妈不让我出去。",
+        "pinyin": "Māma bú ràng wǒ chūqù.",
+        "arti": "Ibu tidak mengizinkan saya keluar."
+      },
+      "audio": "suku/rang4"
+    },
+    {
+      "hanzi": "告诉",
+      "pinyin": "gàosu",
+      "arti": "memberi tahu",
+      "contoh": {
+        "hanzi": "请告诉我他的电话。",
+        "pinyin": "Qǐng gàosu wǒ tā de diànhuà.",
+        "arti": "Tolong beri tahu saya nomor teleponnya."
+      },
+      "audio": "kata/544a-8bc9"
+    },
+    {
+      "hanzi": "帮",
+      "pinyin": "bāng",
+      "arti": "membantu",
+      "contoh": {
+        "hanzi": "我帮你拿吧。",
+        "pinyin": "Wǒ bāng nǐ ná ba.",
+        "arti": "Biar saya bantu bawakan."
+      },
+      "audio": "suku/bang1"
+    },
+    {
+      "hanzi": "帮忙",
+      "pinyin": "bāngmáng",
+      "arti": "membantu (tanpa objek)",
+      "contoh": {
+        "hanzi": "谢谢你来帮忙。",
+        "pinyin": "Xièxie nǐ lái bāngmáng.",
+        "arti": "Terima kasih sudah datang membantu."
+      },
+      "audio": "kata/5e2e-5fd9"
+    }
+  ]
+}

@@ -1,14 +1,34 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import type { Langkah } from '@/components/Jalur';
 import type { Pelajaran } from './tipe';
 
-const folder = path.join(process.cwd(), 'content', 'hsk1');
+export type Tingkat = { id: string; nama: string; pengantar: string; pelajaran: Pelajaran[] };
 
-/** Semua pelajaran HSK 1, urut sesuai nomor di nama file. Hanya untuk komponen server. */
-export const pelajaran: Pelajaran[] = fs
-  .readdirSync(folder)
-  .filter((f) => f.endsWith('.json'))
-  .sort()
-  .map((f) => JSON.parse(fs.readFileSync(path.join(folder, f), 'utf8')));
+const baca = (id: string): Pelajaran[] => {
+  const folder = path.join(process.cwd(), 'content', id);
+  return fs
+    .readdirSync(folder)
+    .filter((f) => f.endsWith('.json'))
+    .sort()
+    .map((f) => JSON.parse(fs.readFileSync(path.join(folder, f), 'utf8')));
+};
 
-export const semuaKata = pelajaran.flatMap((p) => p.kata.map((k) => ({ ...k, pelajaran: p.id })));
+/** Semua tingkat, urut dari yang termudah. Hanya untuk komponen server. */
+export const semuaTingkat: Tingkat[] = [
+  {
+    id: 'hsk1',
+    nama: 'HSK 1',
+    pengantar: '300 kata pertama, sesuai silabus HSK 3.0 terbitan 2025. Kerjakan berurutan: baca katanya, latih dengan kartu, tulis hurufnya, lalu ikuti kuis.',
+  },
+  {
+    id: 'hsk2',
+    nama: 'HSK 2',
+    pengantar: '197 kata baru untuk bepergian, bercerita, dan menghubungkan kalimat. Contoh kalimatnya hanya memakai huruf dari HSK 1 dan HSK 2.',
+  },
+].map((t) => ({ ...t, pelajaran: baca(t.id) }));
+
+export const langkahTingkat = (t: Tingkat): Langkah[] =>
+  t.pelajaran.map((p) => ({ id: p.id, href: `/${t.id}/${p.id}`, judul: p.judul, ringkasan: p.ringkasan }));
+
+export const semuaKata = semuaTingkat.flatMap((t) => t.pelajaran.flatMap((p) => p.kata.map((k) => ({ ...k, tingkat: t.nama }))));

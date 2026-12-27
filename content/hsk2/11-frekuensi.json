@@ -1,0 +1,207 @@
+{
+  "id": "frekuensi",
+  "judul": "Waktu dan kebiasaan",
+  "ringkasan": "Setiap, sering, sudah, segera, cepat, dan lambat.",
+  "tataBahasa": [
+    {
+      "judul": "Segera terjadi dengan 快要…了",
+      "pola": "快要 + kejadian + 了",
+      "isi": "Pola ini berarti sesuatu hampir terjadi. 快要 boleh disingkat menjadi 快.",
+      "contoh": [
+        {
+          "hanzi": "快要下雨了。",
+          "pinyin": "Kuàiyào xià yǔ le.",
+          "arti": "Sebentar lagi hujan."
+        },
+        {
+          "hanzi": "我快到家了。",
+          "pinyin": "Wǒ kuài dào jiā le.",
+          "arti": "Saya hampir sampai di rumah."
+        }
+      ]
+    },
+    {
+      "judul": "Penekanan dengan 好",
+      "pola": "好 + kata sifat / jumlah",
+      "isi": "Sebelum kata sifat, 好 bisa berarti “sangat” dengan nada kagum. 好多 berarti banyak sekali.",
+      "contoh": [
+        {
+          "hanzi": "好漂亮啊！",
+          "pinyin": "Hǎo piàoliang a!",
+          "arti": "Cantik sekali!"
+        },
+        {
+          "hanzi": "这里有好多人。",
+          "pinyin": "Zhèlǐ yǒu hǎo duō rén.",
+          "arti": "Di sini banyak sekali orang."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "时",
+      "pinyin": "shí",
+      "arti": "saat; ketika (tulisan)",
+      "contoh": {
+        "hanzi": "上课时不要说话。",
+        "pinyin": "Shàngkè shí búyào shuōhuà.",
+        "arti": "Saat pelajaran jangan berbicara."
+      },
+      "audio": "suku/shi2"
+    },
+    {
+      "hanzi": "有时",
+      "pinyin": "yǒushí",
+      "arti": "kadang-kadang",
+      "contoh": {
+        "hanzi": "我有时在家吃饭。",
+        "pinyin": "Wǒ yǒushí zài jiā chī fàn.",
+        "arti": "Kadang-kadang saya makan di rumah."
+      },
+      "audio": "kata/6709-65f6"
+    },
+    {
+      "hanzi": "周",
+      "pinyin": "zhōu",
+      "arti": "minggu; pekan",
+      "contoh": {
+        "hanzi": "我下周去旅游。",
+        "pinyin": "Wǒ xià zhōu qù lǚyóu.",
+        "arti": "Minggu depan saya pergi berwisata."
+      },
+      "audio": "suku/zhou1"
+    },
+    {
+      "hanzi": "每",
+      "pinyin": "měi",
+      "arti": "setiap",
+      "contoh": {
+        "hanzi": "我每天学习汉语。",
+        "pinyin": "Wǒ měi tiān xuéxí Hànyǔ.",
+        "arti": "Saya belajar bahasa Mandarin setiap hari."
+      },
+      "audio": "suku/mei3"
+    },
+    {
+      "hanzi": "经常",
+      "pinyin": "jīngcháng",
+      "arti": "sering",
+      "contoh": {
+        "hanzi": "他经常运动。",
+        "pinyin": "Tā jīngcháng yùndòng.",
+        "arti": "Dia sering berolahraga."
+      },
+      "audio": "kata/7ecf-5e38"
+    },
+    {
+      "hanzi": "已经",
+      "pinyin": "yǐjīng",
+      "arti": "sudah",
+      "contoh": {
+        "hanzi": "我已经吃饭了。",
+        "pinyin": "Wǒ yǐjīng chī fàn le.",
+        "arti": "Saya sudah makan."
+      },
+      "audio": "kata/5df2-7ecf"
+    },
+    {
+      "hanzi": "正",
+      "pinyin": "zhèng",
+      "arti": "tepat sedang",
+      "contoh": {
+        "hanzi": "我正想给你打电话。",
+        "pinyin": "Wǒ zhèng xiǎng gěi nǐ dǎ diànhuà.",
+        "arti": "Saya baru saja mau meneleponmu."
+      },
+      "audio": "suku/zheng4"
+    },
+    {
+      "hanzi": "快要",
+      "pinyin": "kuàiyào",
+      "arti": "segera; hampir",
+      "contoh": {
+        "hanzi": "快要下雨了。",
+        "pinyin": "Kuàiyào xià yǔ le.",
+        "arti": "Sebentar lagi hujan."
+      }
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "arti": "langsung; segera; justru",
+      "contoh": {
+        "hanzi": "我现在就来。",
+        "pinyin": "Wǒ xiànzài jiù lái.",
+        "arti": "Saya datang sekarang juga."
+      },
+      "audio": "suku/jiu4"
+    },
+    {
+      "hanzi": "快",
+      "pinyin": "kuài",
+      "arti": "cepat; hampir",
+      "contoh": {
+        "hanzi": "你走得太快了。",
+        "pinyin": "Nǐ zǒu de tài kuài le.",
+        "arti": "Kamu berjalan terlalu cepat."
+      },
+      "audio": "suku/kuai4"
+    },
+    {
+      "hanzi": "慢",
+      "pinyin": "màn",
+      "arti": "lambat",
+      "contoh": {
+        "hanzi": "请说慢一点儿。",
+        "pinyin": "Qǐng shuō màn yìdiǎnr.",
+        "arti": "Tolong bicara lebih pelan."
+      },
+      "audio": "suku/man4"
+    },
+    {
+      "hanzi": "希望",
+      "pinyin": "xīwàng",
+      "arti": "berharap",
+      "contoh": {
+        "hanzi": "我希望明天是晴天。",
+        "pinyin": "Wǒ xīwàng míngtiān shì qíngtiān.",
+        "arti": "Saya berharap besok cerah."
+      },
+      "audio": "kata/5e0c-671b"
+    },
+    {
+      "hanzi": "可能",
+      "pinyin": "kěnéng",
+      "arti": "mungkin",
+      "contoh": {
+        "hanzi": "他今天可能不来了。",
+        "pinyin": "Tā jīntiān kěnéng bù lái le.",
+        "arti": "Hari ini dia mungkin tidak jadi datang."
+      },
+      "audio": "kata/53ef-80fd"
+    },
+    {
+      "hanzi": "别",
+      "pinyin": "bié",
+      "arti": "jangan",
+      "contoh": {
+        "hanzi": "别说话！",
+        "pinyin": "Bié shuōhuà!",
+        "arti": "Jangan berbicara!"
+      },
+      "audio": "suku/bie2"
+    },
+    {
+      "hanzi": "不好意思",
+      "pinyin": "bù hǎoyìsi",
+      "arti": "maaf; permisi; malu",
+      "contoh": {
+        "hanzi": "不好意思，我来晚了。",
+        "pinyin": "Bù hǎoyìsi, wǒ lái wǎn le.",
+        "arti": "Maaf, saya datang terlambat."
+      },
+      "audio": "kata/4e0d-597d-610f-601d"
+    }
+  ]
+}

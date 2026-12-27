@@ -1,0 +1,213 @@
+{
+  "id": "olahraga",
+  "judul": "Olahraga dan hobi",
+  "ringkasan": "Berlari, berenang, menari, dan permainan bola.",
+  "tataBahasa": [
+    {
+      "judul": "Bermain bola: 打 atau 踢",
+      "pola": "打 + bola tangan · 踢 + bola kaki",
+      "isi": "Olahraga dengan tangan memakai 打, sedangkan sepak bola memakai 踢.",
+      "contoh": [
+        {
+          "hanzi": "打篮球",
+          "pinyin": "dǎ lánqiú",
+          "arti": "bermain bola basket"
+        },
+        {
+          "hanzi": "踢足球",
+          "pinyin": "tī zúqiú",
+          "arti": "bermain sepak bola"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "运动",
+      "pinyin": "yùndòng",
+      "arti": "olahraga; berolahraga",
+      "contoh": {
+        "hanzi": "你喜欢什么运动？",
+        "pinyin": "Nǐ xǐhuan shénme yùndòng?",
+        "arti": "Kamu suka olahraga apa?"
+      },
+      "audio": "kata/8fd0-52a8"
+    },
+    {
+      "hanzi": "跑",
+      "pinyin": "pǎo",
+      "arti": "berlari",
+      "contoh": {
+        "hanzi": "他跑得很快。",
+        "pinyin": "Tā pǎo de hěn kuài.",
+        "arti": "Dia berlari dengan cepat."
+      },
+      "audio": "suku/pao3"
+    },
+    {
+      "hanzi": "跑步",
+      "pinyin": "pǎobù",
+      "arti": "lari; joging",
+      "contoh": {
+        "hanzi": "我每天早上跑步。",
+        "pinyin": "Wǒ měi tiān zǎoshang pǎobù.",
+        "arti": "Saya joging setiap pagi."
+      },
+      "audio": "kata/8dd1-6b65"
+    },
+    {
+      "hanzi": "球",
+      "pinyin": "qiú",
+      "arti": "bola",
+      "contoh": {
+        "hanzi": "孩子们在玩球。",
+        "pinyin": "Háizimen zài wán qiú.",
+        "arti": "Anak-anak sedang bermain bola."
+      },
+      "audio": "suku/qiu2"
+    },
+    {
+      "hanzi": "足球",
+      "pinyin": "zúqiú",
+      "arti": "sepak bola",
+      "contoh": {
+        "hanzi": "我爱看足球。",
+        "pinyin": "Wǒ ài kàn zúqiú.",
+        "arti": "Saya gemar menonton sepak bola."
+      },
+      "audio": "kata/8db3-7403"
+    },
+    {
+      "hanzi": "篮球",
+      "pinyin": "lánqiú",
+      "arti": "bola basket",
+      "contoh": {
+        "hanzi": "他会打篮球。",
+        "pinyin": "Tā huì dǎ lánqiú.",
+        "arti": "Dia bisa bermain bola basket."
+      },
+      "audio": "kata/7bee-7403"
+    },
+    {
+      "hanzi": "踢",
+      "pinyin": "tī",
+      "arti": "menendang",
+      "contoh": {
+        "hanzi": "我们去踢足球吧。",
+        "pinyin": "Wǒmen qù tī zúqiú ba.",
+        "arti": "Ayo kita main sepak bola."
+      },
+      "audio": "suku/ti1"
+    },
+    {
+      "hanzi": "打",
+      "pinyin": "dǎ",
+      "arti": "memukul; memainkan (bola tangan)",
+      "contoh": {
+        "hanzi": "你会打球吗？",
+        "pinyin": "Nǐ huì dǎ qiú ma?",
+        "arti": "Kamu bisa bermain bola?"
+      },
+      "audio": "suku/da3"
+    },
+    {
+      "hanzi": "游泳",
+      "pinyin": "yóuyǒng",
+      "arti": "berenang",
+      "contoh": {
+        "hanzi": "妹妹在学游泳。",
+        "pinyin": "Mèimei zài xué yóuyǒng.",
+        "arti": "Adik perempuan sedang belajar berenang."
+      },
+      "audio": "kata/6e38-6cf3"
+    },
+    {
+      "hanzi": "游",
+      "pinyin": "yóu",
+      "arti": "berenang; bepergian",
+      "contoh": {
+        "hanzi": "小鱼游得很快。",
+        "pinyin": "Xiǎo yú yóu de hěn kuài.",
+        "arti": "Ikan kecil itu berenang dengan cepat."
+      },
+      "audio": "suku/you2"
+    },
+    {
+      "hanzi": "跳舞",
+      "pinyin": "tiàowǔ",
+      "arti": "menari",
+      "contoh": {
+        "hanzi": "她跳舞跳得很好。",
+        "pinyin": "Tā tiàowǔ tiào de hěn hǎo.",
+        "arti": "Dia menari dengan bagus."
+      },
+      "audio": "kata/8df3-821e"
+    },
+    {
+      "hanzi": "画",
+      "pinyin": "huà",
+      "arti": "menggambar; gambar",
+      "contoh": {
+        "hanzi": "弟弟在画小狗。",
+        "pinyin": "Dìdi zài huà xiǎo gǒu.",
+        "arti": "Adik laki-laki sedang menggambar anjing kecil."
+      },
+      "audio": "suku/hua4"
+    },
+    {
+      "hanzi": "动",
+      "pinyin": "dòng",
+      "arti": "bergerak",
+      "contoh": {
+        "hanzi": "别动！",
+        "pinyin": "Bié dòng!",
+        "arti": "Jangan bergerak!"
+      },
+      "audio": "suku/dong4"
+    },
+    {
+      "hanzi": "爱好",
+      "pinyin": "àihào",
+      "arti": "hobi",
+      "contoh": {
+        "hanzi": "你的爱好是什么？",
+        "pinyin": "Nǐ de àihào shì shénme?",
+        "arti": "Apa hobimu?"
+      },
+      "audio": "kata/7231-597d"
+    },
+    {
+      "hanzi": "有意思",
+      "pinyin": "yǒu yìsi",
+      "arti": "menarik",
+      "contoh": {
+        "hanzi": "这本书很有意思。",
+        "pinyin": "Zhè běn shū hěn yǒu yìsi.",
+        "arti": "Buku ini menarik."
+      },
+      "audio": "kata/6709-610f-601d"
+    },
+    {
+      "hanzi": "没意思",
+      "pinyin": "méi yìsi",
+      "arti": "membosankan",
+      "contoh": {
+        "hanzi": "这个电影没意思。",
+        "pinyin": "Zhège diànyǐng méi yìsi.",
+        "arti": "Film ini membosankan."
+      },
+      "audio": "kata/6ca1-610f-601d"
+    },
+    {
+      "hanzi": "最",
+      "pinyin": "zuì",
+      "arti": "paling",
+      "contoh": {
+        "hanzi": "我最喜欢游泳。",
+        "pinyin": "Wǒ zuì xǐhuan yóuyǒng.",
+        "arti": "Saya paling suka berenang."
+      },
+      "audio": "suku/zui4"
+    }
+  ]
+}

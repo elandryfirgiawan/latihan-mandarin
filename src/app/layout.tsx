@@ -4,7 +4,7 @@ import '@fontsource-variable/source-sans-3';
 import './globals.css';
 import { Pesan } from '@/components/Suara';
 
-const deskripsi = 'Belajar bahasa Mandarin dari nol dalam bahasa Indonesia: pinyin, nada, menulis Hanzi, dan 300 kata HSK 1. Gratis dan open source.';
+const deskripsi = 'Belajar bahasa Mandarin dari nol dalam bahasa Indonesia: pinyin, nada, menulis Hanzi, dan kosakata HSK 1 dan 2. Gratis dan open source.';
 const host = process.env.VERCEL_PROJECT_PRODUCTION_URL;
 
 export const metadata: Metadata = {
@@ -28,6 +28,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           <nav aria-label="Utama">
             <Link href="/#dasar">Dasar</Link>
             <Link href="/hsk1">HSK 1</Link>
+            <Link href="/hsk2">HSK 2</Link>
             <Link href="/ulasan">Ulasan</Link>
             <Link href="/kata">Kata</Link>
           </nav>
