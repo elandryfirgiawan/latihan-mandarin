@@ -1,0 +1,307 @@
+{
+  "id": "sistem",
+  "judul": "Sistem, struktur, dan inti",
+  "ringkasan": "Mekanisme, tahapan, unsur, dan titik pusat.",
+  "tataBahasa": [
+    {
+      "judul": "Atas dasar dengan 以…为",
+      "pola": "以 + A + 为 + B",
+      "isi": "以 A 为 B berarti “menjadikan A sebagai B”.",
+      "contoh": [
+        {
+          "hanzi": "公司以客户为核心。",
+          "pinyin": "Gōngsī yǐ kèhù wéi héxīn.",
+          "arti": "Perusahaan menjadikan klien sebagai inti."
+        },
+        {
+          "hanzi": "这里以农业为主。",
+          "pinyin": "Zhèlǐ yǐ nóngyè wéi zhǔ.",
+          "arti": "Di sini pertanian yang utama."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "体系",
+      "pinyin": "tǐxì",
+      "arti": "sistem (menyeluruh)",
+      "contoh": {
+        "hanzi": "我国有完整的教育体系。",
+        "pinyin": "Wǒguó yǒu wánzhěng de jiàoyù tǐxì.",
+        "arti": "Negara kami punya sistem pendidikan yang lengkap."
+      },
+      "audio": "kata/4f53-7cfb"
+    },
+    {
+      "hanzi": "机制",
+      "pinyin": "jīzhì",
+      "arti": "mekanisme",
+      "contoh": {
+        "hanzi": "公司建立了新的管理机制。",
+        "pinyin": "Gōngsī jiànlì le xīn de guǎnlǐ jīzhì.",
+        "arti": "Perusahaan membentuk mekanisme pengelolaan baru."
+      }
+    },
+    {
+      "hanzi": "运行",
+      "pinyin": "yùnxíng",
+      "arti": "beroperasi; berjalan (mesin, sistem)",
+      "contoh": {
+        "hanzi": "电脑系统运行正常。",
+        "pinyin": "Diànnǎo xìtǒng yùnxíng zhèngcháng.",
+        "arti": "Sistem komputer berjalan normal."
+      },
+      "audio": "kata/8fd0-884c"
+    },
+    {
+      "hanzi": "构造",
+      "pinyin": "gòuzào",
+      "arti": "konstruksi; susunan",
+      "contoh": {
+        "hanzi": "这台机器的构造很复杂。",
+        "pinyin": "Zhè tái jīqì de gòuzào hěn fùzá.",
+        "arti": "Susunan mesin ini rumit."
+      },
+      "audio": "kata/6784-9020"
+    },
+    {
+      "hanzi": "核心",
+      "pinyin": "héxīn",
+      "arti": "inti",
+      "contoh": {
+        "hanzi": "这是问题的核心。",
+        "pinyin": "Zhè shì wèntí de héxīn.",
+        "arti": "Ini inti masalahnya."
+      },
+      "audio": "kata/6838-5fc3"
+    },
+    {
+      "hanzi": "焦点",
+      "pinyin": "jiāodiǎn",
+      "arti": "titik fokus; sorotan",
+      "contoh": {
+        "hanzi": "他成了大家谈论的焦点。",
+        "pinyin": "Tā chéng le dàjiā tánlùn de jiāodiǎn.",
+        "arti": "Dia menjadi sorotan pembicaraan."
+      },
+      "audio": "kata/7126-70b9"
+    },
+    {
+      "hanzi": "要素",
+      "pinyin": "yàosù",
+      "arti": "unsur pokok",
+      "contoh": {
+        "hanzi": "时间是成功的要素。",
+        "pinyin": "Shíjiān shì chénggōng de yàosù.",
+        "arti": "Waktu adalah unsur pokok kesuksesan."
+      },
+      "audio": "kata/8981-7d20"
+    },
+    {
+      "hanzi": "实质",
+      "pinyin": "shízhì",
+      "arti": "esensi; substansi",
+      "contoh": {
+        "hanzi": "问题的实质是什么？",
+        "pinyin": "Wèntí de shízhì shì shénme?",
+        "arti": "Apa esensi masalahnya?"
+      },
+      "audio": "kata/5b9e-8d28"
+    },
+    {
+      "hanzi": "内涵",
+      "pinyin": "nèihán",
+      "arti": "makna dalam",
+      "contoh": {
+        "hanzi": "这首诗很有内涵。",
+        "pinyin": "Zhè shǒu shī hěn yǒu nèihán.",
+        "arti": "Puisi ini bermakna dalam."
+      }
+    },
+    {
+      "hanzi": "理念",
+      "pinyin": "lǐniàn",
+      "arti": "gagasan dasar; filosofi",
+      "contoh": {
+        "hanzi": "我喜欢这家公司的理念。",
+        "pinyin": "Wǒ xǐhuan zhè jiā gōngsī de lǐniàn.",
+        "arti": "Saya suka filosofi perusahaan ini."
+      }
+    },
+    {
+      "hanzi": "形态",
+      "pinyin": "xíngtài",
+      "arti": "wujud; bentuk",
+      "contoh": {
+        "hanzi": "水有三种形态。",
+        "pinyin": "Shuǐ yǒu sān zhǒng xíngtài.",
+        "arti": "Air punya tiga wujud."
+      },
+      "audio": "kata/5f62-6001"
+    },
+    {
+      "hanzi": "特性",
+      "pinyin": "tèxìng",
+      "arti": "sifat khas",
+      "contoh": {
+        "hanzi": "每种材料有不同的特性。",
+        "pinyin": "Měi zhǒng cáiliào yǒu bùtóng de tèxìng.",
+        "arti": "Setiap bahan punya sifat khas berbeda."
+      },
+      "audio": "kata/7279-6027"
+    },
+    {
+      "hanzi": "物体",
+      "pinyin": "wùtǐ",
+      "arti": "benda",
+      "contoh": {
+        "hanzi": "这个物体很重。",
+        "pinyin": "Zhège wùtǐ hěn zhòng.",
+        "arti": "Benda ini berat."
+      },
+      "audio": "kata/7269-4f53"
+    },
+    {
+      "hanzi": "万物",
+      "pinyin": "wànwù",
+      "arti": "segala makhluk dan benda",
+      "contoh": {
+        "hanzi": "春天万物生长。",
+        "pinyin": "Chūntiān wànwù shēngzhǎng.",
+        "arti": "Musim semi segala sesuatu tumbuh."
+      }
+    },
+    {
+      "hanzi": "步骤",
+      "pinyin": "bùzhòu",
+      "arti": "langkah-langkah (urutan)",
+      "contoh": {
+        "hanzi": "请按步骤操作。",
+        "pinyin": "Qǐng àn bùzhòu cāozuò.",
+        "arti": "Lakukan sesuai langkah-langkahnya."
+      },
+      "audio": "kata/6b65-9aa4"
+    },
+    {
+      "hanzi": "工序",
+      "pinyin": "gōngxù",
+      "arti": "tahap pengerjaan",
+      "contoh": {
+        "hanzi": "做瓷器有很多工序。",
+        "pinyin": "Zuò cíqì yǒu hěn duō gōngxù.",
+        "arti": "Membuat porselen punya banyak tahap pengerjaan."
+      },
+      "audio": "kata/5de5-5e8f"
+    },
+    {
+      "hanzi": "途径",
+      "pinyin": "tújìng",
+      "arti": "jalan; saluran (cara)",
+      "contoh": {
+        "hanzi": "读书是学习的好途径。",
+        "pinyin": "Dúshū shì xuéxí de hǎo tújìng.",
+        "arti": "Membaca adalah jalan belajar yang baik."
+      },
+      "audio": "kata/9014-5f84"
+    },
+    {
+      "hanzi": "渠道",
+      "pinyin": "qúdào",
+      "arti": "jalur; kanal",
+      "contoh": {
+        "hanzi": "公司有很多销售渠道。",
+        "pinyin": "Gōngsī yǒu hěn duō xiāoshòu qúdào.",
+        "arti": "Perusahaan punya banyak kanal penjualan."
+      },
+      "audio": "kata/6e20-9053"
+    },
+    {
+      "hanzi": "档案",
+      "pinyin": "dàng'àn",
+      "arti": "arsip",
+      "contoh": {
+        "hanzi": "学校保存着学生的档案。",
+        "pinyin": "Xuéxiào bǎocún zhe xuésheng de dàng'àn.",
+        "arti": "Sekolah menyimpan arsip siswa."
+      },
+      "audio": "kata/6863-6848"
+    },
+    {
+      "hanzi": "简介",
+      "pinyin": "jiǎnjiè",
+      "arti": "ringkasan pengenalan",
+      "contoh": {
+        "hanzi": "请看电影简介。",
+        "pinyin": "Qǐng kàn diànyǐng jiǎnjiè.",
+        "arti": "Silakan baca ringkasan filmnya."
+      }
+    },
+    {
+      "hanzi": "前提",
+      "pinyin": "qiántí",
+      "arti": "prasyarat",
+      "contoh": {
+        "hanzi": "安全是工作的前提。",
+        "pinyin": "Ānquán shì gōngzuò de qiántí.",
+        "arti": "Keselamatan adalah prasyarat bekerja."
+      },
+      "audio": "kata/524d-63d0"
+    },
+    {
+      "hanzi": "限度",
+      "pinyin": "xiàndù",
+      "arti": "batas maksimum",
+      "contoh": {
+        "hanzi": "人的力量有限度。",
+        "pinyin": "Rén de lìliàng yǒu xiàndù.",
+        "arti": "Kekuatan manusia ada batasnya."
+      },
+      "audio": "kata/9650-5ea6"
+    },
+    {
+      "hanzi": "局限",
+      "pinyin": "júxiàn",
+      "arti": "keterbatasan; terbatas pada",
+      "contoh": {
+        "hanzi": "别局限于自己的经验。",
+        "pinyin": "Bié júxiàn yú zìjǐ de jīngyàn.",
+        "arti": "Jangan terbatas pada pengalaman sendiri."
+      },
+      "audio": "kata/5c40-9650"
+    },
+    {
+      "hanzi": "限",
+      "pinyin": "xiàn",
+      "arti": "membatasi (ringkas)",
+      "contoh": {
+        "hanzi": "每人限买两张票。",
+        "pinyin": "Měi rén xiàn mǎi liǎng zhāng piào.",
+        "arti": "Setiap orang dibatasi membeli dua tiket."
+      },
+      "audio": "suku/xian4"
+    },
+    {
+      "hanzi": "约束",
+      "pinyin": "yuēshù",
+      "arti": "mengekang; kekangan",
+      "contoh": {
+        "hanzi": "制度约束着每个人。",
+        "pinyin": "Zhìdù yuēshù zhe měi gè rén.",
+        "arti": "Aturan mengikat setiap orang."
+      },
+      "audio": "kata/7ea6-675f"
+    },
+    {
+      "hanzi": "人为",
+      "pinyin": "rénwéi",
+      "arti": "akibat ulah manusia",
+      "contoh": {
+        "hanzi": "这是人为造成的事故。",
+        "pinyin": "Zhè shì rénwéi zàochéng de shìgù.",
+        "arti": "Ini kecelakaan akibat ulah manusia."
+      },
+      "audio": "kata/4eba-4e3a"
+    }
+  ]
+}

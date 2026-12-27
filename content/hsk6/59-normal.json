@@ -1,0 +1,306 @@
+{
+  "id": "normal",
+  "judul": "Biasa, murni, dan pantas",
+  "ringkasan": "Resmi, setara, wajar, polos, dan cepat.",
+  "tataBahasa": [
+    {
+      "judul": "Kurang lebih sama dengan 差不多",
+      "pola": "A 跟 B 差不多 + sifat",
+      "isi": "差不多 menyatakan dua hal hampir sama.",
+      "contoh": [
+        {
+          "hanzi": "他跟我差不多高。",
+          "pinyin": "Tā gēn wǒ chàbuduō gāo.",
+          "arti": "Tingginya hampir sama dengan saya."
+        },
+        {
+          "hanzi": "这两个地方差不多大。",
+          "pinyin": "Zhè liǎng gè dìfang chàbuduō dà.",
+          "arti": "Kedua tempat ini hampir sama besar."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "平凡",
+      "pinyin": "píngfán",
+      "arti": "biasa saja; sederhana",
+      "contoh": {
+        "hanzi": "他过着平凡的生活。",
+        "pinyin": "Tā guò zhe píngfán de shēnghuó.",
+        "arti": "Dia menjalani hidup yang biasa."
+      },
+      "audio": "kata/5e73-51e1"
+    },
+    {
+      "hanzi": "平等",
+      "pinyin": "píngděng",
+      "arti": "setara; sederajat",
+      "contoh": {
+        "hanzi": "男女是平等的。",
+        "pinyin": "Nánnǚ shì píngděng de.",
+        "arti": "Laki-laki dan perempuan setara."
+      },
+      "audio": "kata/5e73-7b49"
+    },
+    {
+      "hanzi": "正规",
+      "pinyin": "zhèngguī",
+      "arti": "resmi; sesuai standar",
+      "contoh": {
+        "hanzi": "这是一家正规医院。",
+        "pinyin": "Zhè shì yì jiā zhèngguī yīyuàn.",
+        "arti": "Ini rumah sakit resmi."
+      },
+      "audio": "kata/6b63-89c4"
+    },
+    {
+      "hanzi": "正面",
+      "pinyin": "zhèngmiàn",
+      "arti": "sisi depan; positif",
+      "contoh": {
+        "hanzi": "请写在纸的正面。",
+        "pinyin": "Qǐng xiě zài zhǐ de zhèngmiàn.",
+        "arti": "Tulislah di sisi depan kertas."
+      },
+      "audio": "kata/6b63-9762"
+    },
+    {
+      "hanzi": "负面",
+      "pinyin": "fùmiàn",
+      "arti": "negatif",
+      "contoh": {
+        "hanzi": "这件事有负面影响。",
+        "pinyin": "Zhè jiàn shì yǒu fùmiàn yǐngxiǎng.",
+        "arti": "Hal ini berdampak negatif."
+      }
+    },
+    {
+      "hanzi": "恰当",
+      "pinyin": "qiàdàng",
+      "arti": "tepat; pantas",
+      "contoh": {
+        "hanzi": "这个词用得很恰当。",
+        "pinyin": "Zhège cí yòng de hěn qiàdàng.",
+        "arti": "Kata ini dipakai dengan tepat."
+      },
+      "audio": "kata/6070-5f53"
+    },
+    {
+      "hanzi": "适宜",
+      "pinyin": "shìyí",
+      "arti": "cocok; ideal",
+      "contoh": {
+        "hanzi": "这里气候适宜。",
+        "pinyin": "Zhèlǐ qìhòu shìyí.",
+        "arti": "Iklim di sini ideal."
+      },
+      "audio": "kata/9002-5b9c"
+    },
+    {
+      "hanzi": "适度",
+      "pinyin": "shìdù",
+      "arti": "tidak berlebihan; secukupnya",
+      "contoh": {
+        "hanzi": "运动要适度。",
+        "pinyin": "Yùndòng yào shìdù.",
+        "arti": "Olahraga jangan berlebihan."
+      }
+    },
+    {
+      "hanzi": "纯",
+      "pinyin": "chún",
+      "arti": "murni",
+      "contoh": {
+        "hanzi": "这是纯牛奶。",
+        "pinyin": "Zhè shì chún niúnǎi.",
+        "arti": "Ini susu murni."
+      },
+      "audio": "suku/chun2"
+    },
+    {
+      "hanzi": "单纯",
+      "pinyin": "dānchún",
+      "arti": "polos; semata-mata",
+      "contoh": {
+        "hanzi": "她是一个单纯的女孩儿。",
+        "pinyin": "Tā shì yí gè dānchún de nǚháir.",
+        "arti": "Dia gadis yang polos."
+      },
+      "audio": "kata/5355-7eaf"
+    },
+    {
+      "hanzi": "异常",
+      "pinyin": "yìcháng",
+      "arti": "tidak normal; luar biasa",
+      "contoh": {
+        "hanzi": "机器的声音有点儿异常。",
+        "pinyin": "Jīqì de shēngyīn yǒudiǎnr yìcháng.",
+        "arti": "Suara mesinnya agak tidak normal."
+      },
+      "audio": "kata/5f02-5e38"
+    },
+    {
+      "hanzi": "有序",
+      "pinyin": "yǒuxù",
+      "arti": "tertib teratur",
+      "contoh": {
+        "hanzi": "大家有序地上车。",
+        "pinyin": "Dàjiā yǒuxù de shàng chē.",
+        "arti": "Semua naik dengan tertib."
+      }
+    },
+    {
+      "hanzi": "和谐",
+      "pinyin": "héxié",
+      "arti": "harmonis",
+      "contoh": {
+        "hanzi": "他们的家庭很和谐。",
+        "pinyin": "Tāmen de jiātíng hěn héxié.",
+        "arti": "Keluarga mereka harmonis."
+      },
+      "audio": "kata/548c-8c10"
+    },
+    {
+      "hanzi": "圆满",
+      "pinyin": "yuánmǎn",
+      "arti": "tuntas dan memuaskan",
+      "contoh": {
+        "hanzi": "会议圆满结束了。",
+        "pinyin": "Huìyì yuánmǎn jiéshù le.",
+        "arti": "Rapatnya berakhir dengan memuaskan."
+      },
+      "audio": "kata/5706-6ee1"
+    },
+    {
+      "hanzi": "健全",
+      "pinyin": "jiànquán",
+      "arti": "sehat; lengkap (sistem)",
+      "contoh": {
+        "hanzi": "公司的制度很健全。",
+        "pinyin": "Gōngsī de zhìdù hěn jiànquán.",
+        "arti": "Sistem perusahaan ini lengkap."
+      },
+      "audio": "kata/5065-5168"
+    },
+    {
+      "hanzi": "便捷",
+      "pinyin": "biànjié",
+      "arti": "praktis dan cepat",
+      "contoh": {
+        "hanzi": "这里交通便捷。",
+        "pinyin": "Zhèlǐ jiāotōng biànjié.",
+        "arti": "Transportasi di sini praktis dan cepat."
+      }
+    },
+    {
+      "hanzi": "快捷",
+      "pinyin": "kuàijié",
+      "arti": "cepat (layanan)",
+      "contoh": {
+        "hanzi": "网上付款很快捷。",
+        "pinyin": "Wǎngshàng fùkuǎn hěn kuàijié.",
+        "arti": "Pembayaran daring cepat."
+      }
+    },
+    {
+      "hanzi": "迫切",
+      "pinyin": "pòqiè",
+      "arti": "sangat mendesak",
+      "contoh": {
+        "hanzi": "他们迫切需要帮助。",
+        "pinyin": "Tāmen pòqiè xūyào bāngzhù.",
+        "arti": "Mereka sangat memerlukan bantuan."
+      },
+      "audio": "kata/8feb-5207"
+    },
+    {
+      "hanzi": "活跃",
+      "pinyin": "huóyuè",
+      "arti": "aktif; hidup (suasana)",
+      "contoh": {
+        "hanzi": "他在课堂上很活跃。",
+        "pinyin": "Tā zài kètáng shang hěn huóyuè.",
+        "arti": "Dia aktif di kelas."
+      },
+      "audio": "kata/6d3b-8dc3"
+    },
+    {
+      "hanzi": "热门",
+      "pinyin": "rèmén",
+      "arti": "populer; banyak diminati",
+      "contoh": {
+        "hanzi": "这是一个热门专业。",
+        "pinyin": "Zhè shì yí gè rèmén zhuānyè.",
+        "arti": "Ini jurusan yang populer."
+      }
+    },
+    {
+      "hanzi": "杂",
+      "pinyin": "zá",
+      "arti": "campur aduk",
+      "contoh": {
+        "hanzi": "房间里的东西很杂。",
+        "pinyin": "Fángjiān li de dōngxi hěn zá.",
+        "arti": "Barang di kamar campur aduk."
+      },
+      "audio": "suku/za2"
+    },
+    {
+      "hanzi": "混乱",
+      "pinyin": "hùnluàn",
+      "arti": "kacau",
+      "contoh": {
+        "hanzi": "当时现场很混乱。",
+        "pinyin": "Dāngshí xiànchǎng hěn hùnluàn.",
+        "arti": "Waktu itu lokasinya kacau."
+      },
+      "audio": "kata/6df7-4e71"
+    },
+    {
+      "hanzi": "封闭",
+      "pinyin": "fēngbì",
+      "arti": "menutup rapat; terisolasi",
+      "contoh": {
+        "hanzi": "这条路因为大雪封闭了。",
+        "pinyin": "Zhè tiáo lù yīnwèi dàxuě fēngbì le.",
+        "arti": "Jalan ini ditutup karena salju tebal."
+      },
+      "audio": "kata/5c01-95ed"
+    },
+    {
+      "hanzi": "拥挤",
+      "pinyin": "yōngjǐ",
+      "arti": "berdesakan",
+      "contoh": {
+        "hanzi": "早上的地铁很拥挤。",
+        "pinyin": "Zǎoshang de dìtiě hěn yōngjǐ.",
+        "arti": "MRT pagi hari berdesakan."
+      },
+      "audio": "kata/62e5-6324"
+    },
+    {
+      "hanzi": "细致",
+      "pinyin": "xìzhì",
+      "arti": "teliti; cermat",
+      "contoh": {
+        "hanzi": "她工作非常细致。",
+        "pinyin": "Tā gōngzuò fēicháng xìzhì.",
+        "arti": "Dia bekerja dengan sangat teliti."
+      },
+      "audio": "kata/7ec6-81f4"
+    },
+    {
+      "hanzi": "周到",
+      "pinyin": "zhōudào",
+      "arti": "penuh perhatian (layanan)",
+      "contoh": {
+        "hanzi": "这家酒店服务很周到。",
+        "pinyin": "Zhè jiā jiǔdiàn fúwù hěn zhōudào.",
+        "arti": "Pelayanan hotel ini penuh perhatian."
+      },
+      "audio": "kata/5468-5230"
+    }
+  ]
+}

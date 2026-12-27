@@ -1,0 +1,270 @@
+{
+  "id": "musik-lukis",
+  "judul": "Musik, lukisan, dan panggung",
+  "ringkasan": "Alat musik, opera, lawak, model, dan pahatan.",
+  "tataBahasa": [
+    {
+      "judul": "Dalam hal dengan 在…上",
+      "pola": "在 + bidang + 上",
+      "isi": "在…上 tidak hanya untuk tempat, tetapi juga untuk bidang atau segi.",
+      "contoh": [
+        {
+          "hanzi": "他在音乐上很有才能。",
+          "pinyin": "Tā zài yīnyuè shang hěn yǒu cáinéng.",
+          "arti": "Dia berbakat dalam musik."
+        },
+        {
+          "hanzi": "这幅画在颜色上很特别。",
+          "pinyin": "Zhè fú huà zài yánsè shang hěn tèbié.",
+          "arti": "Lukisan ini istimewa dalam hal warna."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "乐器",
+      "pinyin": "yuèqì",
+      "arti": "alat musik",
+      "contoh": {
+        "hanzi": "你会什么乐器？",
+        "pinyin": "Nǐ huì shénme yuèqì?",
+        "arti": "Kamu bisa memainkan alat musik apa?"
+      },
+      "audio": "kata/4e50-5668"
+    },
+    {
+      "hanzi": "乐曲",
+      "pinyin": "yuèqǔ",
+      "arti": "gubahan musik",
+      "contoh": {
+        "hanzi": "这首乐曲很动听。",
+        "pinyin": "Zhè shǒu yuèqǔ hěn dòngtīng.",
+        "arti": "Gubahan musik ini merdu."
+      },
+      "audio": "kata/4e50-66f2"
+    },
+    {
+      "hanzi": "曲",
+      "pinyin": "qǔ",
+      "arti": "lagu; melodi",
+      "contoh": {
+        "hanzi": "他写了一首新曲。",
+        "pinyin": "Tā xiě le yì shǒu xīn qǔ.",
+        "arti": "Dia menulis lagu baru."
+      },
+      "audio": "suku/qu3"
+    },
+    {
+      "hanzi": "动听",
+      "pinyin": "dòngtīng",
+      "arti": "merdu",
+      "contoh": {
+        "hanzi": "她的歌声很动听。",
+        "pinyin": "Tā de gēshēng hěn dòngtīng.",
+        "arti": "Suara nyanyiannya merdu."
+      }
+    },
+    {
+      "hanzi": "民歌",
+      "pinyin": "míngē",
+      "arti": "lagu rakyat",
+      "contoh": {
+        "hanzi": "奶奶会唱很多民歌。",
+        "pinyin": "Nǎinai huì chàng hěn duō míngē.",
+        "arti": "Nenek bisa menyanyikan banyak lagu rakyat."
+      }
+    },
+    {
+      "hanzi": "歌唱",
+      "pinyin": "gēchàng",
+      "arti": "bernyanyi; memuji dengan lagu",
+      "contoh": {
+        "hanzi": "他们歌唱美好的生活。",
+        "pinyin": "Tāmen gēchàng měihǎo de shēnghuó.",
+        "arti": "Mereka menyanyikan kehidupan yang indah."
+      },
+      "audio": "kata/6b4c-5531"
+    },
+    {
+      "hanzi": "演奏",
+      "pinyin": "yǎnzòu",
+      "arti": "memainkan (musik)",
+      "contoh": {
+        "hanzi": "他演奏了一首乐曲。",
+        "pinyin": "Tā yǎnzòu le yì shǒu yuèqǔ.",
+        "arti": "Dia memainkan sebuah gubahan musik."
+      },
+      "audio": "kata/6f14-594f"
+    },
+    {
+      "hanzi": "节奏",
+      "pinyin": "jiézòu",
+      "arti": "irama; ritme",
+      "contoh": {
+        "hanzi": "城市的生活节奏很快。",
+        "pinyin": "Chéngshì de shēnghuó jiézòu hěn kuài.",
+        "arti": "Ritme hidup di kota cepat."
+      },
+      "audio": "kata/8282-594f"
+    },
+    {
+      "hanzi": "戏曲",
+      "pinyin": "xìqǔ",
+      "arti": "opera tradisional",
+      "contoh": {
+        "hanzi": "爷爷爱听戏曲。",
+        "pinyin": "Yéye ài tīng xìqǔ.",
+        "arti": "Kakek suka mendengar opera tradisional."
+      }
+    },
+    {
+      "hanzi": "相声",
+      "pinyin": "xiàngsheng",
+      "arti": "lawak dialog",
+      "contoh": {
+        "hanzi": "他说的相声很好笑。",
+        "pinyin": "Tā shuō de xiàngsheng hěn hǎoxiào.",
+        "arti": "Lawakannya lucu."
+      },
+      "audio": "kata/76f8-58f0"
+    },
+    {
+      "hanzi": "喜剧",
+      "pinyin": "xǐjù",
+      "arti": "komedi",
+      "contoh": {
+        "hanzi": "这部喜剧很有意思。",
+        "pinyin": "Zhè bù xǐjù hěn yǒu yìsi.",
+        "arti": "Komedi ini menarik."
+      }
+    },
+    {
+      "hanzi": "悲剧",
+      "pinyin": "bēijù",
+      "arti": "tragedi",
+      "contoh": {
+        "hanzi": "这场悲剧让人难过。",
+        "pinyin": "Zhè chǎng bēijù ràng rén nánguò.",
+        "arti": "Tragedi ini membuat sedih."
+      },
+      "audio": "kata/60b2-5267"
+    },
+    {
+      "hanzi": "剧本",
+      "pinyin": "jùběn",
+      "arti": "naskah drama",
+      "contoh": {
+        "hanzi": "他写了一个电影剧本。",
+        "pinyin": "Tā xiě le yí gè diànyǐng jùběn.",
+        "arti": "Dia menulis naskah film."
+      },
+      "audio": "kata/5267-672c"
+    },
+    {
+      "hanzi": "绘画",
+      "pinyin": "huìhuà",
+      "arti": "seni lukis",
+      "contoh": {
+        "hanzi": "她在大学学绘画。",
+        "pinyin": "Tā zài dàxué xué huìhuà.",
+        "arti": "Dia belajar seni lukis di universitas."
+      }
+    },
+    {
+      "hanzi": "书画",
+      "pinyin": "shūhuà",
+      "arti": "kaligrafi dan lukisan",
+      "contoh": {
+        "hanzi": "他家里有很多书画。",
+        "pinyin": "Tā jiāli yǒu hěn duō shūhuà.",
+        "arti": "Di rumahnya ada banyak kaligrafi dan lukisan."
+      }
+    },
+    {
+      "hanzi": "图案",
+      "pinyin": "tú'àn",
+      "arti": "motif; pola hias",
+      "contoh": {
+        "hanzi": "裙子上有花的图案。",
+        "pinyin": "Qúnzi shang yǒu huā de tú'àn.",
+        "arti": "Di roknya ada motif bunga."
+      },
+      "audio": "kata/56fe-6848"
+    },
+    {
+      "hanzi": "造型",
+      "pinyin": "zàoxíng",
+      "arti": "bentuk; gaya tampilan",
+      "contoh": {
+        "hanzi": "这座楼的造型很独特。",
+        "pinyin": "Zhè zuò lóu de zàoxíng hěn dútè.",
+        "arti": "Bentuk gedung ini unik."
+      },
+      "audio": "kata/9020-578b"
+    },
+    {
+      "hanzi": "塑造",
+      "pinyin": "sùzào",
+      "arti": "membentuk; menokohkan",
+      "contoh": {
+        "hanzi": "他塑造了很多经典角色。",
+        "pinyin": "Tā sùzào le hěn duō jīngdiǎn juésè.",
+        "arti": "Dia menghidupkan banyak tokoh klasik."
+      },
+      "audio": "kata/5851-9020"
+    },
+    {
+      "hanzi": "审美",
+      "pinyin": "shěnměi",
+      "arti": "cita rasa keindahan",
+      "contoh": {
+        "hanzi": "每个人的审美不同。",
+        "pinyin": "Měi gè rén de shěnměi bùtóng.",
+        "arti": "Selera keindahan setiap orang berbeda."
+      },
+      "audio": "kata/5ba1-7f8e"
+    },
+    {
+      "hanzi": "美观",
+      "pinyin": "měiguān",
+      "arti": "enak dipandang",
+      "contoh": {
+        "hanzi": "这种设计美观又实用。",
+        "pinyin": "Zhè zhǒng shèjì měiguān yòu shíyòng.",
+        "arti": "Desain ini enak dipandang dan praktis."
+      },
+      "audio": "kata/7f8e-89c2"
+    },
+    {
+      "hanzi": "模特儿",
+      "pinyin": "mótèr",
+      "arti": "model (orang); peragawati",
+      "contoh": {
+        "hanzi": "她是一名模特儿。",
+        "pinyin": "Tā shì yì míng mótèr.",
+        "arti": "Dia seorang model."
+      }
+    },
+    {
+      "hanzi": "艺人",
+      "pinyin": "yìrén",
+      "arti": "artis; seniman",
+      "contoh": {
+        "hanzi": "他是很受欢迎的艺人。",
+        "pinyin": "Tā shì hěn shòu huānyíng de yìrén.",
+        "arti": "Dia artis yang digemari."
+      }
+    },
+    {
+      "hanzi": "大师",
+      "pinyin": "dàshī",
+      "arti": "maestro",
+      "contoh": {
+        "hanzi": "他是有名的绘画大师。",
+        "pinyin": "Tā shì yǒumíng de huìhuà dàshī.",
+        "arti": "Dia maestro lukis ternama."
+      }
+    }
+  ]
+}

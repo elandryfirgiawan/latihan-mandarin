@@ -1,0 +1,284 @@
+{
+  "id": "waktu-lampau",
+  "judul": "Kapan terjadinya",
+  "ringkasan": "Dahulu, kini, kelak, dan awal hingga akhir.",
+  "tataBahasa": [
+    {
+      "judul": "Pada saat dengan 时",
+      "pola": "kalimat + 时",
+      "isi": "时 adalah bentuk tulisan dari 的时候. Setelah angka, 时 berarti “pukul” dalam jadwal resmi.",
+      "contoh": [
+        {
+          "hanzi": "起飞时请关手机。",
+          "pinyin": "Qǐfēi shí qǐng guān shǒujī.",
+          "arti": "Matikan ponsel saat lepas landas."
+        },
+        {
+          "hanzi": "会议上午九时开始。",
+          "pinyin": "Huìyì shàngwǔ jiǔ shí kāishǐ.",
+          "arti": "Rapat dimulai pukul sembilan pagi."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "当初",
+      "pinyin": "dāngchū",
+      "arti": "dulu pada awalnya",
+      "contoh": {
+        "hanzi": "当初我不想学汉语。",
+        "pinyin": "Dāngchū wǒ bù xiǎng xué Hànyǔ.",
+        "arti": "Dulu pada awalnya saya tidak mau belajar Mandarin."
+      },
+      "audio": "kata/5f53-521d"
+    },
+    {
+      "hanzi": "起初",
+      "pinyin": "qǐchū",
+      "arti": "mula-mula",
+      "contoh": {
+        "hanzi": "起初他不同意。",
+        "pinyin": "Qǐchū tā bù tóngyì.",
+        "arti": "Mula-mula dia tidak setuju."
+      },
+      "audio": "kata/8d77-521d"
+    },
+    {
+      "hanzi": "原先",
+      "pinyin": "yuánxiān",
+      "arti": "semula",
+      "contoh": {
+        "hanzi": "原先这里是一片农田。",
+        "pinyin": "Yuánxiān zhèlǐ shì yí piàn nóngtián.",
+        "arti": "Semula di sini lahan pertanian."
+      },
+      "audio": "kata/539f-5148"
+    },
+    {
+      "hanzi": "先前",
+      "pinyin": "xiānqián",
+      "arti": "sebelumnya",
+      "contoh": {
+        "hanzi": "他先前来过这里。",
+        "pinyin": "Tā xiānqián lái guo zhèlǐ.",
+        "arti": "Dia sebelumnya pernah ke sini."
+      },
+      "audio": "kata/5148-524d"
+    },
+    {
+      "hanzi": "以往",
+      "pinyin": "yǐwǎng",
+      "arti": "di masa lalu; biasanya dulu",
+      "contoh": {
+        "hanzi": "今年的冬天比以往冷。",
+        "pinyin": "Jīnnián de dōngtiān bǐ yǐwǎng lěng.",
+        "arti": "Musim dingin tahun ini lebih dingin daripada dulu."
+      },
+      "audio": "kata/4ee5-5f80"
+    },
+    {
+      "hanzi": "往年",
+      "pinyin": "wǎngnián",
+      "arti": "tahun-tahun lalu",
+      "contoh": {
+        "hanzi": "往年这时候已经下雪了。",
+        "pinyin": "Wǎngnián zhè shíhou yǐjīng xià xuě le.",
+        "arti": "Tahun-tahun lalu pada saat ini sudah turun salju."
+      },
+      "audio": "kata/5f80-5e74"
+    },
+    {
+      "hanzi": "历年",
+      "pinyin": "lìnián",
+      "arti": "dari tahun ke tahun",
+      "contoh": {
+        "hanzi": "这是历年的考试题。",
+        "pinyin": "Zhè shì lìnián de kǎoshì tí.",
+        "arti": "Ini soal ujian dari tahun ke tahun."
+      },
+      "audio": "kata/5386-5e74"
+    },
+    {
+      "hanzi": "近来",
+      "pinyin": "jìnlái",
+      "arti": "belakangan ini",
+      "contoh": {
+        "hanzi": "近来你身体怎么样？",
+        "pinyin": "Jìnlái nǐ shēntǐ zěnmeyàng?",
+        "arti": "Belakangan ini bagaimana kesehatanmu?"
+      },
+      "audio": "kata/8fd1-6765"
+    },
+    {
+      "hanzi": "日前",
+      "pinyin": "rìqián",
+      "arti": "beberapa hari lalu",
+      "contoh": {
+        "hanzi": "他日前去了上海。",
+        "pinyin": "Tā rìqián qù le Shànghǎi.",
+        "arti": "Beberapa hari lalu dia pergi ke Shanghai."
+      }
+    },
+    {
+      "hanzi": "当下",
+      "pinyin": "dāngxià",
+      "arti": "saat ini juga",
+      "contoh": {
+        "hanzi": "我们要过好当下的生活。",
+        "pinyin": "Wǒmen yào guò hǎo dāngxià de shēnghuó.",
+        "arti": "Kita harus menjalani hidup saat ini dengan baik."
+      }
+    },
+    {
+      "hanzi": "此刻",
+      "pinyin": "cǐkè",
+      "arti": "detik ini",
+      "contoh": {
+        "hanzi": "此刻他正在飞机上。",
+        "pinyin": "Cǐkè tā zhèngzài fēijī shang.",
+        "arti": "Saat ini dia sedang di pesawat."
+      },
+      "audio": "kata/6b64-523b"
+    },
+    {
+      "hanzi": "当天",
+      "pinyin": "dàngtiān",
+      "arti": "pada hari itu juga",
+      "contoh": {
+        "hanzi": "我们当天就回来了。",
+        "pinyin": "Wǒmen dàngtiān jiù huílái le.",
+        "arti": "Kami kembali hari itu juga."
+      },
+      "audio": "kata/5f53-5929"
+    },
+    {
+      "hanzi": "日后",
+      "pinyin": "rìhòu",
+      "arti": "kelak",
+      "contoh": {
+        "hanzi": "这些知识日后会有用。",
+        "pinyin": "Zhèxiē zhīshi rìhòu huì yǒuyòng.",
+        "arti": "Pengetahuan ini kelak akan berguna."
+      }
+    },
+    {
+      "hanzi": "往后",
+      "pinyin": "wǎnghòu",
+      "arti": "ke depannya",
+      "contoh": {
+        "hanzi": "往后的日子会更好。",
+        "pinyin": "Wǎnghòu de rìzi huì gèng hǎo.",
+        "arti": "Hari-hari ke depan akan lebih baik."
+      },
+      "audio": "kata/5f80-540e"
+    },
+    {
+      "hanzi": "事后",
+      "pinyin": "shìhòu",
+      "arti": "sesudah kejadian",
+      "contoh": {
+        "hanzi": "事后他向我道歉了。",
+        "pinyin": "Shìhòu tā xiàng wǒ dàoqiàn le.",
+        "arti": "Sesudah kejadian itu dia meminta maaf kepada saya."
+      }
+    },
+    {
+      "hanzi": "过后",
+      "pinyin": "guòhòu",
+      "arti": "setelah itu; nanti",
+      "contoh": {
+        "hanzi": "雨过后空气很新鲜。",
+        "pinyin": "Yǔ guòhòu kōngqì hěn xīnxiān.",
+        "arti": "Setelah hujan udara segar."
+      },
+      "audio": "kata/8fc7-540e"
+    },
+    {
+      "hanzi": "前期",
+      "pinyin": "qiánqī",
+      "arti": "tahap awal",
+      "contoh": {
+        "hanzi": "前期准备非常重要。",
+        "pinyin": "Qiánqī zhǔnbèi fēicháng zhòngyào.",
+        "arti": "Persiapan tahap awal sangat penting."
+      },
+      "audio": "kata/524d-671f"
+    },
+    {
+      "hanzi": "后期",
+      "pinyin": "hòuqī",
+      "arti": "tahap akhir",
+      "contoh": {
+        "hanzi": "电影的后期制作要半年。",
+        "pinyin": "Diànyǐng de hòuqī zhìzuò yào bàn nián.",
+        "arti": "Tahap akhir produksi film perlu setengah tahun."
+      },
+      "audio": "kata/540e-671f"
+    },
+    {
+      "hanzi": "其间",
+      "pinyin": "qíjiān",
+      "arti": "selama itu; di antaranya",
+      "contoh": {
+        "hanzi": "他在北京三年，其间学会了汉语。",
+        "pinyin": "Tā zài Běijīng sān nián, qíjiān xuéhuì le Hànyǔ.",
+        "arti": "Dia tiga tahun di Beijing, selama itu belajar bahasa Mandarin."
+      },
+      "audio": "kata/5176-95f4"
+    },
+    {
+      "hanzi": "过时",
+      "pinyin": "guòshí",
+      "arti": "ketinggalan zaman",
+      "contoh": {
+        "hanzi": "这种衣服过时了。",
+        "pinyin": "Zhè zhǒng yīfu guòshí le.",
+        "arti": "Baju seperti ini sudah ketinggalan zaman."
+      }
+    },
+    {
+      "hanzi": "实时",
+      "pinyin": "shíshí",
+      "arti": "langsung (real time)",
+      "contoh": {
+        "hanzi": "手机上可以看实时路况。",
+        "pinyin": "Shǒujī shang kěyǐ kàn shíshí lùkuàng.",
+        "arti": "Di ponsel bisa melihat kondisi jalan secara langsung."
+      }
+    },
+    {
+      "hanzi": "中旬",
+      "pinyin": "zhōngxún",
+      "arti": "pertengahan bulan (tanggal 11–20)",
+      "contoh": {
+        "hanzi": "我们六月中旬考试。",
+        "pinyin": "Wǒmen liù yuè zhōngxún kǎoshì.",
+        "arti": "Kami ujian pada pertengahan Juni."
+      },
+      "audio": "kata/4e2d-65ec"
+    },
+    {
+      "hanzi": "上旬",
+      "pinyin": "shàngxún",
+      "arti": "sepuluh hari pertama bulan",
+      "contoh": {
+        "hanzi": "他五月上旬回国。",
+        "pinyin": "Tā wǔ yuè shàngxún huíguó.",
+        "arti": "Dia pulang ke negaranya awal Mei."
+      },
+      "audio": "kata/4e0a-65ec"
+    },
+    {
+      "hanzi": "下旬",
+      "pinyin": "xiàxún",
+      "arti": "sepuluh hari terakhir bulan",
+      "contoh": {
+        "hanzi": "三月下旬天气变暖。",
+        "pinyin": "Sān yuè xiàxún tiānqì biàn nuǎn.",
+        "arti": "Akhir Maret cuaca menghangat."
+      },
+      "audio": "kata/4e0b-65ec"
+    }
+  ]
+}

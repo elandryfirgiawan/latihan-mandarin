@@ -1,0 +1,317 @@
+{
+  "id": "kaitan-kalimat",
+  "judul": "Menghubungkan kalimat",
+  "ringkasan": "Supaya, asalkan, meskipun, kecuali, dan karena itu.",
+  "tataBahasa": [
+    {
+      "judul": "Mungkin atau atau dengan 或",
+      "pola": "或 / 或许",
+      "isi": "或 berarti “atau” dalam tulisan. Sebagai keterangan, artinya “barangkali”, lebih sering dalam bentuk 或许.",
+      "contoh": [
+        {
+          "hanzi": "今天或明天都可以。",
+          "pinyin": "Jīntiān huò míngtiān dōu kěyǐ.",
+          "arti": "Hari ini atau besok sama-sama bisa."
+        },
+        {
+          "hanzi": "他明日或能到达。",
+          "pinyin": "Tā míngrì huò néng dàodá.",
+          "arti": "Dia barangkali bisa tiba besok."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "以便",
+      "pinyin": "yǐbiàn",
+      "arti": "supaya mudah",
+      "contoh": {
+        "hanzi": "请留下电话，以便联系。",
+        "pinyin": "Qǐng liú xià diànhuà, yǐbiàn liánxì.",
+        "arti": "Tinggalkan nomor telepon supaya mudah dihubungi."
+      },
+      "audio": "kata/4ee5-4fbf"
+    },
+    {
+      "hanzi": "以免",
+      "pinyin": "yǐmiǎn",
+      "arti": "agar jangan sampai",
+      "contoh": {
+        "hanzi": "多穿衣服，以免感冒。",
+        "pinyin": "Duō chuān yīfu, yǐmiǎn gǎnmào.",
+        "arti": "Pakailah baju lebih, agar tidak masuk angin."
+      },
+      "audio": "kata/4ee5-514d"
+    },
+    {
+      "hanzi": "即便",
+      "pinyin": "jíbiàn",
+      "arti": "sekalipun",
+      "contoh": {
+        "hanzi": "即便失败，我也不后悔。",
+        "pinyin": "Jíbiàn shībài, wǒ yě bú hòuhuǐ.",
+        "arti": "Sekalipun gagal, saya tidak menyesal."
+      },
+      "audio": "kata/5373-4fbf"
+    },
+    {
+      "hanzi": "就算",
+      "pinyin": "jiùsuàn",
+      "arti": "biarpun",
+      "contoh": {
+        "hanzi": "就算下雨，我也要去。",
+        "pinyin": "Jiùsuàn xià yǔ, wǒ yě yào qù.",
+        "arti": "Biarpun hujan, saya tetap pergi."
+      },
+      "audio": "kata/5c31-7b97"
+    },
+    {
+      "hanzi": "凡是",
+      "pinyin": "fánshì",
+      "arti": "semua yang",
+      "contoh": {
+        "hanzi": "凡是学生都可以参加。",
+        "pinyin": "Fánshì xuésheng dōu kěyǐ cānjiā.",
+        "arti": "Semua siswa boleh ikut."
+      },
+      "audio": "kata/51e1-662f"
+    },
+    {
+      "hanzi": "除非",
+      "pinyin": "chúfēi",
+      "arti": "kecuali jika",
+      "contoh": {
+        "hanzi": "除非你来，不然我不去。",
+        "pinyin": "Chúfēi nǐ lái, bùrán wǒ bú qù.",
+        "arti": "Saya tidak pergi, kecuali kamu datang."
+      },
+      "audio": "kata/9664-975e"
+    },
+    {
+      "hanzi": "除",
+      "pinyin": "chú",
+      "arti": "selain; menghilangkan",
+      "contoh": {
+        "hanzi": "除他以外，大家都来了。",
+        "pinyin": "Chú tā yǐwài, dàjiā dōu lái le.",
+        "arti": "Selain dia, semua sudah datang."
+      },
+      "audio": "suku/chu2"
+    },
+    {
+      "hanzi": "与其",
+      "pinyin": "yǔqí",
+      "arti": "daripada",
+      "contoh": {
+        "hanzi": "与其等车，不如走路。",
+        "pinyin": "Yǔqí děng chē, bùrú zǒulù.",
+        "arti": "Daripada menunggu bus, lebih baik jalan kaki."
+      },
+      "audio": "kata/4e0e-5176"
+    },
+    {
+      "hanzi": "要么",
+      "pinyin": "yàome",
+      "arti": "entah ... atau",
+      "contoh": {
+        "hanzi": "要么你去，要么我去。",
+        "pinyin": "Yàome nǐ qù, yàome wǒ qù.",
+        "arti": "Entah kamu yang pergi, atau saya."
+      },
+      "audio": "kata/8981-4e48"
+    },
+    {
+      "hanzi": "之所以",
+      "pinyin": "zhīsuǒyǐ",
+      "arti": "sebabnya mengapa",
+      "contoh": {
+        "hanzi": "他之所以成功，是因为努力。",
+        "pinyin": "Tā zhīsuǒyǐ chénggōng, shì yīnwèi nǔlì.",
+        "arti": "Dia berhasil karena berusaha keras."
+      }
+    },
+    {
+      "hanzi": "为此",
+      "pinyin": "wèicǐ",
+      "arti": "untuk itu; karena itu",
+      "contoh": {
+        "hanzi": "他想出国留学，为此努力学习。",
+        "pinyin": "Tā xiǎng chūguó liúxué, wèicǐ nǔlì xuéxí.",
+        "arti": "Dia ingin kuliah di luar negeri, untuk itu dia giat belajar."
+      }
+    },
+    {
+      "hanzi": "进而",
+      "pinyin": "jìn'ér",
+      "arti": "kemudian lebih jauh",
+      "contoh": {
+        "hanzi": "先学会听，进而学会说。",
+        "pinyin": "Xiān xuéhuì tīng, jìn'ér xuéhuì shuō.",
+        "arti": "Belajar mendengar dahulu, kemudian belajar berbicara."
+      },
+      "audio": "kata/8fdb-800c"
+    },
+    {
+      "hanzi": "则",
+      "pinyin": "zé",
+      "arti": "maka; sedangkan",
+      "contoh": {
+        "hanzi": "哥哥喜欢运动，弟弟则喜欢看书。",
+        "pinyin": "Gēge xǐhuan yùndòng, dìdi zé xǐhuan kànshū.",
+        "arti": "Kakak suka olahraga, sedangkan adik suka membaca."
+      },
+      "audio": "suku/ze2"
+    },
+    {
+      "hanzi": "虽",
+      "pinyin": "suī",
+      "arti": "walaupun (ringkas)",
+      "contoh": {
+        "hanzi": "房子虽小，但很干净。",
+        "pinyin": "Fángzi suī xiǎo, dàn hěn gānjìng.",
+        "arti": "Rumahnya walaupun kecil, tetapi bersih."
+      },
+      "audio": "suku/sui1"
+    },
+    {
+      "hanzi": "因",
+      "pinyin": "yīn",
+      "arti": "karena (tulisan)",
+      "contoh": {
+        "hanzi": "飞机因大雾晚点。",
+        "pinyin": "Fēijī yīn dà wù wǎndiǎn.",
+        "arti": "Pesawat terlambat karena kabut tebal."
+      },
+      "audio": "suku/yin1"
+    },
+    {
+      "hanzi": "于",
+      "pinyin": "yú",
+      "arti": "di; pada (tulisan)",
+      "contoh": {
+        "hanzi": "他生于一九九零年。",
+        "pinyin": "Tā shēng yú yī jiǔ jiǔ líng nián.",
+        "arti": "Dia lahir pada tahun 1990."
+      },
+      "audio": "suku/yu2"
+    },
+    {
+      "hanzi": "至于",
+      "pinyin": "zhìyú",
+      "arti": "adapun; mengenai",
+      "contoh": {
+        "hanzi": "至于价格，我们再谈。",
+        "pinyin": "Zhìyú jiàgé, wǒmen zài tán.",
+        "arti": "Mengenai harga, kita bicarakan lagi."
+      },
+      "audio": "kata/81f3-4e8e"
+    },
+    {
+      "hanzi": "由来",
+      "pinyin": "yóulái",
+      "arti": "asal mula",
+      "contoh": {
+        "hanzi": "你知道这个名字的由来吗？",
+        "pinyin": "Nǐ zhīdào zhège míngzi de yóulái ma?",
+        "arti": "Kamu tahu asal mula nama ini?"
+      }
+    },
+    {
+      "hanzi": "出于",
+      "pinyin": "chūyú",
+      "arti": "didorong oleh; karena",
+      "contoh": {
+        "hanzi": "他出于好心帮了我。",
+        "pinyin": "Tā chūyú hǎoxīn bāng le wǒ.",
+        "arti": "Dia membantu saya karena niat baik."
+      }
+    },
+    {
+      "hanzi": "源于",
+      "pinyin": "yuányú",
+      "arti": "bersumber dari",
+      "contoh": {
+        "hanzi": "这部电影源于真实的故事。",
+        "pinyin": "Zhè bù diànyǐng yuányú zhēnshí de gùshi.",
+        "arti": "Film ini bersumber dari kisah nyata."
+      }
+    },
+    {
+      "hanzi": "限于",
+      "pinyin": "xiànyú",
+      "arti": "terbatas pada",
+      "contoh": {
+        "hanzi": "限于时间，今天就讲到这里。",
+        "pinyin": "Xiànyú shíjiān, jīntiān jiù jiǎng dào zhèlǐ.",
+        "arti": "Karena keterbatasan waktu, hari ini cukup sampai di sini."
+      },
+      "audio": "kata/9650-4e8e"
+    },
+    {
+      "hanzi": "透过",
+      "pinyin": "tòuguò",
+      "arti": "melalui; menembus",
+      "contoh": {
+        "hanzi": "阳光透过窗户照进来。",
+        "pinyin": "Yángguāng tòuguò chuānghu zhào jìnlái.",
+        "arti": "Sinar matahari masuk menembus jendela."
+      }
+    },
+    {
+      "hanzi": "借助",
+      "pinyin": "jièzhù",
+      "arti": "dengan bantuan",
+      "contoh": {
+        "hanzi": "他借助词典看中文书。",
+        "pinyin": "Tā jièzhù cídiǎn kàn Zhōngwén shū.",
+        "arti": "Dia membaca buku Mandarin dengan bantuan kamus."
+      },
+      "audio": "kata/501f-52a9"
+    },
+    {
+      "hanzi": "趁",
+      "pinyin": "chèn",
+      "arti": "mumpung; selagi",
+      "contoh": {
+        "hanzi": "趁天气好，我们出去玩儿吧。",
+        "pinyin": "Chèn tiānqì hǎo, wǒmen chūqù wánr ba.",
+        "arti": "Mumpung cuaca bagus, mari kita keluar."
+      },
+      "audio": "suku/chen4"
+    },
+    {
+      "hanzi": "多亏",
+      "pinyin": "duōkuī",
+      "arti": "untunglah berkat",
+      "contoh": {
+        "hanzi": "多亏你帮忙，我才能完成。",
+        "pinyin": "Duōkuī nǐ bāngmáng, wǒ cái néng wánchéng.",
+        "arti": "Untunglah berkat bantuanmu saya bisa selesai."
+      },
+      "audio": "kata/591a-4e8f"
+    },
+    {
+      "hanzi": "比方",
+      "pinyin": "bǐfang",
+      "arti": "contohnya; perumpamaan",
+      "contoh": {
+        "hanzi": "他打了个比方。",
+        "pinyin": "Tā dǎ le gè bǐfang.",
+        "arti": "Dia membuat perumpamaan."
+      },
+      "audio": "kata/6bd4-65b9"
+    },
+    {
+      "hanzi": "犹如",
+      "pinyin": "yóurú",
+      "arti": "bagaikan",
+      "contoh": {
+        "hanzi": "这里的风景犹如图画。",
+        "pinyin": "Zhèlǐ de fēngjǐng yóurú túhuà.",
+        "arti": "Pemandangan di sini bagaikan lukisan."
+      },
+      "audio": "kata/72b9-5982"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "id": "bertani",
+  "judul": "Desa dan pertanian",
+  "ringkasan": "Sawah, menabur benih, panen, dan kehidupan desa.",
+  "tataBahasa": [
+    {
+      "judul": "Berbuah dengan 结 jiē",
+      "pola": "结 jiē + buah",
+      "isi": "结 dibaca jiē saat berarti “berbuah”. Dibaca jié, artinya “mengikat” atau “membentuk”.",
+      "contoh": [
+        {
+          "hanzi": "树上结了很多苹果。",
+          "pinyin": "Shù shang jiē le hěn duō píngguǒ.",
+          "arti": "Pohonnya berbuah banyak apel."
+        },
+        {
+          "hanzi": "这种树三年才结果。",
+          "pinyin": "Zhè zhǒng shù sān nián cái jiēguǒ.",
+          "arti": "Pohon ini baru berbuah setelah tiga tahun."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "田",
+      "pinyin": "tián",
+      "arti": "sawah; ladang",
+      "contoh": {
+        "hanzi": "农民在田里工作。",
+        "pinyin": "Nóngmín zài tián li gōngzuò.",
+        "arti": "Petani bekerja di sawah."
+      },
+      "audio": "suku/tian2"
+    },
+    {
+      "hanzi": "农田",
+      "pinyin": "nóngtián",
+      "arti": "lahan pertanian",
+      "contoh": {
+        "hanzi": "村子周围都是农田。",
+        "pinyin": "Cūnzi zhōuwéi dōu shì nóngtián.",
+        "arti": "Sekeliling desa adalah lahan pertanian."
+      },
+      "audio": "kata/519c-7530"
+    },
+    {
+      "hanzi": "农产品",
+      "pinyin": "nóngchǎnpǐn",
+      "arti": "hasil pertanian",
+      "contoh": {
+        "hanzi": "网上可以买到农产品。",
+        "pinyin": "Wǎngshàng kěyǐ mǎi dào nóngchǎnpǐn.",
+        "arti": "Hasil pertanian bisa dibeli di internet."
+      },
+      "audio": "kata/519c-4ea7-54c1"
+    },
+    {
+      "hanzi": "种地",
+      "pinyin": "zhòngdì",
+      "arti": "bertani; menggarap ladang",
+      "contoh": {
+        "hanzi": "他爸爸在农村种地。",
+        "pinyin": "Tā bàba zài nóngcūn zhòngdì.",
+        "arti": "Ayahnya bertani di desa."
+      },
+      "audio": "kata/79cd-5730"
+    },
+    {
+      "hanzi": "播种",
+      "pinyin": "bōzhǒng",
+      "arti": "menabur benih",
+      "contoh": {
+        "hanzi": "春天是播种的季节。",
+        "pinyin": "Chūntiān shì bōzhǒng de jìjié.",
+        "arti": "Musim semi adalah musim menabur benih."
+      },
+      "audio": "kata/64ad-79cd"
+    },
+    {
+      "hanzi": "丰收",
+      "pinyin": "fēngshōu",
+      "arti": "panen raya",
+      "contoh": {
+        "hanzi": "今年水稻丰收了。",
+        "pinyin": "Jīnnián shuǐdào fēngshōu le.",
+        "arti": "Tahun ini padi panen raya."
+      },
+      "audio": "kata/4e30-6536"
+    },
+    {
+      "hanzi": "村庄",
+      "pinyin": "cūnzhuāng",
+      "arti": "perkampungan",
+      "contoh": {
+        "hanzi": "山下有一个小村庄。",
+        "pinyin": "Shān xià yǒu yí gè xiǎo cūnzhuāng.",
+        "arti": "Di kaki gunung ada perkampungan kecil."
+      },
+      "audio": "kata/6751-5e84"
+    },
+    {
+      "hanzi": "城镇",
+      "pinyin": "chéngzhèn",
+      "arti": "kota kecil; perkotaan",
+      "contoh": {
+        "hanzi": "很多农民搬到了城镇。",
+        "pinyin": "Hěn duō nóngmín bān dào le chéngzhèn.",
+        "arti": "Banyak petani pindah ke kota."
+      },
+      "audio": "kata/57ce-9547"
+    },
+    {
+      "hanzi": "镇",
+      "pinyin": "zhèn",
+      "arti": "kota kecamatan; meredakan",
+      "contoh": {
+        "hanzi": "我住在一个小镇上。",
+        "pinyin": "Wǒ zhù zài yí gè xiǎo zhèn shang.",
+        "arti": "Saya tinggal di sebuah kota kecil."
+      },
+      "audio": "suku/zhen4"
+    },
+    {
+      "hanzi": "郊外",
+      "pinyin": "jiāowài",
+      "arti": "pinggiran kota",
+      "contoh": {
+        "hanzi": "周末我们去郊外玩儿。",
+        "pinyin": "Zhōumò wǒmen qù jiāowài wánr.",
+        "arti": "Akhir pekan kami bermain ke pinggiran kota."
+      }
+    },
+    {
+      "hanzi": "水库",
+      "pinyin": "shuǐkù",
+      "arti": "waduk",
+      "contoh": {
+        "hanzi": "这个水库很大。",
+        "pinyin": "Zhège shuǐkù hěn dà.",
+        "arti": "Waduk ini besar."
+      },
+      "audio": "kata/6c34-5e93"
+    },
+    {
+      "hanzi": "井",
+      "pinyin": "jǐng",
+      "arti": "sumur",
+      "contoh": {
+        "hanzi": "村里有一口老井。",
+        "pinyin": "Cūn li yǒu yì kǒu lǎo jǐng.",
+        "arti": "Di desa ada sebuah sumur tua."
+      },
+      "audio": "suku/jing3"
+    },
+    {
+      "hanzi": "沟",
+      "pinyin": "gōu",
+      "arti": "parit; selokan",
+      "contoh": {
+        "hanzi": "路边有一条小沟。",
+        "pinyin": "Lùbiān yǒu yì tiáo xiǎo gōu.",
+        "arti": "Di tepi jalan ada parit kecil."
+      },
+      "audio": "suku/gou1"
+    },
+    {
+      "hanzi": "割",
+      "pinyin": "gē",
+      "arti": "memotong (rumput, padi)",
+      "contoh": {
+        "hanzi": "他在割草。",
+        "pinyin": "Tā zài gē cǎo.",
+        "arti": "Dia sedang memotong rumput."
+      },
+      "audio": "suku/ge1"
+    },
+    {
+      "hanzi": "砍",
+      "pinyin": "kǎn",
+      "arti": "menebang; membacok",
+      "contoh": {
+        "hanzi": "不要乱砍树木。",
+        "pinyin": "Búyào luàn kǎn shùmù.",
+        "arti": "Jangan sembarangan menebang pohon."
+      },
+      "audio": "suku/kan3"
+    },
+    {
+      "hanzi": "拾",
+      "pinyin": "shí",
+      "arti": "memungut",
+      "contoh": {
+        "hanzi": "孩子们在海边拾东西。",
+        "pinyin": "Háizimen zài hǎibiān shí dōngxi.",
+        "arti": "Anak-anak memungut benda di tepi laut."
+      },
+      "audio": "suku/shi2"
+    },
+    {
+      "hanzi": "勤劳",
+      "pinyin": "qínláo",
+      "arti": "rajin bekerja",
+      "contoh": {
+        "hanzi": "这里的人民很勤劳。",
+        "pinyin": "Zhèlǐ de rénmín hěn qínláo.",
+        "arti": "Rakyat di sini rajin bekerja."
+      },
+      "audio": "kata/52e4-52b3"
+    },
+    {
+      "hanzi": "朴素",
+      "pinyin": "pǔsù",
+      "arti": "sederhana; bersahaja",
+      "contoh": {
+        "hanzi": "他的生活很朴素。",
+        "pinyin": "Tā de shēnghuó hěn pǔsù.",
+        "arti": "Hidupnya sederhana."
+      },
+      "audio": "kata/6734-7d20"
+    },
+    {
+      "hanzi": "贫困",
+      "pinyin": "pínkùn",
+      "arti": "miskin",
+      "contoh": {
+        "hanzi": "政府帮助贫困家庭。",
+        "pinyin": "Zhèngfǔ bāngzhù pínkùn jiātíng.",
+        "arti": "Pemerintah membantu keluarga miskin."
+      },
+      "audio": "kata/8d2b-56f0"
+    },
+    {
+      "hanzi": "富裕",
+      "pinyin": "fùyù",
+      "arti": "makmur; berkecukupan",
+      "contoh": {
+        "hanzi": "村民的生活越来越富裕。",
+        "pinyin": "Cūnmín de shēnghuó yuè lái yuè fùyù.",
+        "arti": "Kehidupan warga desa makin makmur."
+      },
+      "audio": "kata/5bcc-88d5"
+    },
+    {
+      "hanzi": "天然",
+      "pinyin": "tiānrán",
+      "arti": "alami",
+      "contoh": {
+        "hanzi": "这是天然的食品。",
+        "pinyin": "Zhè shì tiānrán de shípǐn.",
+        "arti": "Ini makanan alami."
+      },
+      "audio": "kata/5929-7136"
+    },
+    {
+      "hanzi": "有机",
+      "pinyin": "yǒujī",
+      "arti": "organik",
+      "contoh": {
+        "hanzi": "超市里有有机蔬菜。",
+        "pinyin": "Chāoshì li yǒu yǒujī shūcài.",
+        "arti": "Di supermarket ada sayuran organik."
+      },
+      "audio": "kata/6709-673a"
+    }
+  ]
+}

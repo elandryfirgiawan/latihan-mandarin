@@ -1,0 +1,270 @@
+{
+  "id": "uang-keluarga",
+  "judul": "Keuangan pribadi",
+  "ringkasan": "Pinjaman, tabungan, kuitansi, bunga, dan saham.",
+  "tataBahasa": [
+    {
+      "judul": "Mengambil dari rekening dengan 支",
+      "pola": "支 (kerja) / 支 (penggolong)",
+      "isi": "支 adalah kata penggolong pena dan lagu. Sebagai kata kerja, artinya “menopang” atau “mengambil uang”.",
+      "contoh": [
+        {
+          "hanzi": "他支着头想问题。",
+          "pinyin": "Tā zhī zhe tóu xiǎng wèntí.",
+          "arti": "Dia menopang kepala sambil berpikir."
+        },
+        {
+          "hanzi": "我想支一些钱。",
+          "pinyin": "Wǒ xiǎng zhī yìxiē qián.",
+          "arti": "Saya ingin mengambil sejumlah uang."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "财产",
+      "pinyin": "cáichǎn",
+      "arti": "harta benda",
+      "contoh": {
+        "hanzi": "这是他的个人财产。",
+        "pinyin": "Zhè shì tā de gèrén cáichǎn.",
+        "arti": "Ini harta pribadinya."
+      },
+      "audio": "kata/8d22-4ea7"
+    },
+    {
+      "hanzi": "财富",
+      "pinyin": "cáifù",
+      "arti": "kekayaan",
+      "contoh": {
+        "hanzi": "健康是最大的财富。",
+        "pinyin": "Jiànkāng shì zuì dà de cáifù.",
+        "arti": "Kesehatan adalah kekayaan terbesar."
+      },
+      "audio": "kata/8d22-5bcc"
+    },
+    {
+      "hanzi": "财物",
+      "pinyin": "cáiwù",
+      "arti": "barang berharga",
+      "contoh": {
+        "hanzi": "请保管好自己的财物。",
+        "pinyin": "Qǐng bǎoguǎn hǎo zìjǐ de cáiwù.",
+        "arti": "Jagalah barang berharga Anda."
+      }
+    },
+    {
+      "hanzi": "金钱",
+      "pinyin": "jīnqián",
+      "arti": "uang; harta",
+      "contoh": {
+        "hanzi": "金钱买不到时间。",
+        "pinyin": "Jīnqián mǎi bu dào shíjiān.",
+        "arti": "Uang tidak bisa membeli waktu."
+      },
+      "audio": "kata/91d1-94b1"
+    },
+    {
+      "hanzi": "金额",
+      "pinyin": "jīn'é",
+      "arti": "jumlah uang",
+      "contoh": {
+        "hanzi": "请写清楚金额。",
+        "pinyin": "Qǐng xiě qīngchu jīn'é.",
+        "arti": "Tuliskan jumlah uangnya dengan jelas."
+      },
+      "audio": "kata/91d1-989d"
+    },
+    {
+      "hanzi": "余额",
+      "pinyin": "yú'é",
+      "arti": "saldo",
+      "contoh": {
+        "hanzi": "我的卡里余额不足。",
+        "pinyin": "Wǒ de kǎ li yú'é bùzú.",
+        "arti": "Saldo di kartu saya tidak cukup."
+      }
+    },
+    {
+      "hanzi": "储蓄",
+      "pinyin": "chǔxù",
+      "arti": "tabungan; menabung",
+      "contoh": {
+        "hanzi": "他有储蓄的习惯。",
+        "pinyin": "Tā yǒu chǔxù de xíguàn.",
+        "arti": "Dia punya kebiasaan menabung."
+      },
+      "audio": "kata/50a8-84c4"
+    },
+    {
+      "hanzi": "贷款",
+      "pinyin": "dàikuǎn",
+      "arti": "pinjaman bank; meminjam",
+      "contoh": {
+        "hanzi": "他们贷款买了房子。",
+        "pinyin": "Tāmen dàikuǎn mǎi le fángzi.",
+        "arti": "Mereka membeli rumah dengan pinjaman bank."
+      },
+      "audio": "kata/8d37-6b3e"
+    },
+    {
+      "hanzi": "利息",
+      "pinyin": "lìxī",
+      "arti": "bunga (uang)",
+      "contoh": {
+        "hanzi": "银行的利息很低。",
+        "pinyin": "Yínháng de lìxī hěn dī.",
+        "arti": "Bunga bank rendah."
+      },
+      "audio": "kata/5229-606f"
+    },
+    {
+      "hanzi": "汇款",
+      "pinyin": "huìkuǎn",
+      "arti": "mengirim uang; transfer",
+      "contoh": {
+        "hanzi": "我每个月给家里汇款。",
+        "pinyin": "Wǒ měi gè yuè gěi jiāli huìkuǎn.",
+        "arti": "Saya mengirim uang ke rumah setiap bulan."
+      },
+      "audio": "kata/6c47-6b3e"
+    },
+    {
+      "hanzi": "汇",
+      "pinyin": "huì",
+      "arti": "menyetor lewat transfer; berkumpul",
+      "contoh": {
+        "hanzi": "他汇了三千块钱。",
+        "pinyin": "Tā huì le sān qiān kuài qián.",
+        "arti": "Dia mentransfer tiga ribu yuan."
+      },
+      "audio": "suku/hui4"
+    },
+    {
+      "hanzi": "账单",
+      "pinyin": "zhàngdān",
+      "arti": "tagihan",
+      "contoh": {
+        "hanzi": "服务员，请给我账单。",
+        "pinyin": "Fúwùyuán, qǐng gěi wǒ zhàngdān.",
+        "arti": "Pelayan, minta tagihannya."
+      }
+    },
+    {
+      "hanzi": "支出",
+      "pinyin": "zhīchū",
+      "arti": "pengeluaran",
+      "contoh": {
+        "hanzi": "这个月的支出太多了。",
+        "pinyin": "Zhège yuè de zhīchū tài duō le.",
+        "arti": "Pengeluaran bulan ini terlalu banyak."
+      },
+      "audio": "kata/652f-51fa"
+    },
+    {
+      "hanzi": "收益",
+      "pinyin": "shōuyì",
+      "arti": "hasil (keuntungan investasi)",
+      "contoh": {
+        "hanzi": "这项投资收益很高。",
+        "pinyin": "Zhè xiàng tóuzī shōuyì hěn gāo.",
+        "arti": "Hasil investasi ini tinggi."
+      },
+      "audio": "kata/6536-76ca"
+    },
+    {
+      "hanzi": "理财",
+      "pinyin": "lǐcái",
+      "arti": "mengelola keuangan",
+      "contoh": {
+        "hanzi": "年轻人应该学会理财。",
+        "pinyin": "Niánqīng rén yīnggāi xuéhuì lǐcái.",
+        "arti": "Anak muda harus bisa mengelola keuangan."
+      }
+    },
+    {
+      "hanzi": "投资",
+      "pinyin": "tóuzī",
+      "arti": "berinvestasi; investasi",
+      "contoh": {
+        "hanzi": "他在农业上投资了很多钱。",
+        "pinyin": "Tā zài nóngyè shang tóuzī le hěn duō qián.",
+        "arti": "Dia berinvestasi banyak di pertanian."
+      },
+      "audio": "kata/6295-8d44"
+    },
+    {
+      "hanzi": "股票",
+      "pinyin": "gǔpiào",
+      "arti": "saham",
+      "contoh": {
+        "hanzi": "他不懂股票。",
+        "pinyin": "Tā bù dǒng gǔpiào.",
+        "arti": "Dia tidak paham saham."
+      },
+      "audio": "kata/80a1-7968"
+    },
+    {
+      "hanzi": "股市",
+      "pinyin": "gǔshì",
+      "arti": "pasar saham",
+      "contoh": {
+        "hanzi": "股市今天下跌了。",
+        "pinyin": "Gǔshì jīntiān xiàdiē le.",
+        "arti": "Pasar saham hari ini turun."
+      }
+    },
+    {
+      "hanzi": "炒股",
+      "pinyin": "chǎogǔ",
+      "arti": "bermain saham",
+      "contoh": {
+        "hanzi": "爸爸不让我炒股。",
+        "pinyin": "Bàba bú ràng wǒ chǎogǔ.",
+        "arti": "Ayah melarang saya bermain saham."
+      }
+    },
+    {
+      "hanzi": "彩票",
+      "pinyin": "cǎipiào",
+      "arti": "lotre",
+      "contoh": {
+        "hanzi": "他买彩票中了奖。",
+        "pinyin": "Tā mǎi cǎipiào zhòng le jiǎng.",
+        "arti": "Dia membeli lotre dan menang."
+      }
+    },
+    {
+      "hanzi": "中奖",
+      "pinyin": "zhòngjiǎng",
+      "arti": "memenangkan undian",
+      "contoh": {
+        "hanzi": "我从来没中奖过。",
+        "pinyin": "Wǒ cónglái méi zhòngjiǎng guo.",
+        "arti": "Saya tidak pernah memenangkan undian."
+      }
+    },
+    {
+      "hanzi": "退税",
+      "pinyin": "tuìshuì",
+      "arti": "pengembalian pajak",
+      "contoh": {
+        "hanzi": "外国游客可以退税。",
+        "pinyin": "Wàiguó yóukè kěyǐ tuìshuì.",
+        "arti": "Wisatawan asing bisa mendapat pengembalian pajak."
+      }
+    },
+    {
+      "hanzi": "欺骗",
+      "pinyin": "qīpiàn",
+      "arti": "menipu",
+      "contoh": {
+        "hanzi": "不要欺骗朋友。",
+        "pinyin": "Búyào qīpiàn péngyou.",
+        "arti": "Jangan menipu teman."
+      },
+      "audio": "kata/6b3a-9a97"
+    }
+  ]
+}

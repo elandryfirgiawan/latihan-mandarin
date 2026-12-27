@@ -1,0 +1,264 @@
+{
+  "id": "bersih-cuci",
+  "judul": "Membersihkan dan mencuci",
+  "ringkasan": "Bersih, bernoda, menjemur, dan mendisinfeksi.",
+  "tataBahasa": [
+    {
+      "judul": "Tanah dan kampungan dengan 土",
+      "pola": "土 (benda atau sifat)",
+      "isi": "土 berarti “tanah”. Sebagai kata sifat dalam percakapan, artinya “kampungan, ketinggalan zaman”.",
+      "contoh": [
+        {
+          "hanzi": "他鞋上都是土。",
+          "pinyin": "Tā xié shang dōu shì tǔ.",
+          "arti": "Sepatunya penuh tanah."
+        },
+        {
+          "hanzi": "这件衣服有点儿土。",
+          "pinyin": "Zhè jiàn yīfu yǒudiǎnr tǔ.",
+          "arti": "Baju ini agak kampungan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "清洁",
+      "pinyin": "qīngjié",
+      "arti": "kebersihan; higienis",
+      "contoh": {
+        "hanzi": "请保持教室清洁。",
+        "pinyin": "Qǐng bǎochí jiàoshì qīngjié.",
+        "arti": "Jagalah kebersihan kelas."
+      },
+      "audio": "kata/6e05-6d01"
+    },
+    {
+      "hanzi": "清理",
+      "pinyin": "qīnglǐ",
+      "arti": "membereskan; membersihkan sisa",
+      "contoh": {
+        "hanzi": "他在清理旧文件。",
+        "pinyin": "Tā zài qīnglǐ jiù wénjiàn.",
+        "arti": "Dia sedang membereskan berkas lama."
+      },
+      "audio": "kata/6e05-7406"
+    },
+    {
+      "hanzi": "清扫",
+      "pinyin": "qīngsǎo",
+      "arti": "menyapu bersih",
+      "contoh": {
+        "hanzi": "工人们在清扫街道。",
+        "pinyin": "Gōngrénmen zài qīngsǎo jiēdào.",
+        "arti": "Para pekerja menyapu jalan."
+      }
+    },
+    {
+      "hanzi": "清洗",
+      "pinyin": "qīngxǐ",
+      "arti": "mencuci bersih",
+      "contoh": {
+        "hanzi": "水果要清洗干净。",
+        "pinyin": "Shuǐguǒ yào qīngxǐ gānjìng.",
+        "arti": "Buah harus dicuci bersih."
+      }
+    },
+    {
+      "hanzi": "洗漱",
+      "pinyin": "xǐshù",
+      "arti": "cuci muka dan gosok gigi",
+      "contoh": {
+        "hanzi": "他每天六点起床洗漱。",
+        "pinyin": "Tā měi tiān liù diǎn qǐchuáng xǐshù.",
+        "arti": "Dia bangun pukul enam lalu cuci muka dan gosok gigi."
+      }
+    },
+    {
+      "hanzi": "消毒",
+      "pinyin": "xiāodú",
+      "arti": "mendisinfeksi",
+      "contoh": {
+        "hanzi": "医院每天都要消毒。",
+        "pinyin": "Yīyuàn měi tiān dōu yào xiāodú.",
+        "arti": "Rumah sakit didisinfeksi setiap hari."
+      },
+      "audio": "kata/6d88-6bd2"
+    },
+    {
+      "hanzi": "灰尘",
+      "pinyin": "huīchén",
+      "arti": "debu",
+      "contoh": {
+        "hanzi": "桌子上有很多灰尘。",
+        "pinyin": "Zhuōzi shang yǒu hěn duō huīchén.",
+        "arti": "Di atas meja banyak debu."
+      },
+      "audio": "kata/7070-5c18"
+    },
+    {
+      "hanzi": "污水",
+      "pinyin": "wūshuǐ",
+      "arti": "air limbah",
+      "contoh": {
+        "hanzi": "工厂不能排放污水。",
+        "pinyin": "Gōngchǎng bù néng páifàng wūshuǐ.",
+        "arti": "Pabrik tidak boleh membuang air limbah."
+      }
+    },
+    {
+      "hanzi": "晾",
+      "pinyin": "liàng",
+      "arti": "menjemur; mengangin-anginkan",
+      "contoh": {
+        "hanzi": "衣服晾在阳台上。",
+        "pinyin": "Yīfu liàng zài yángtái shang.",
+        "arti": "Bajunya dijemur di balkon."
+      },
+      "audio": "suku/liang4"
+    },
+    {
+      "hanzi": "净",
+      "pinyin": "jìng",
+      "arti": "bersih; melulu",
+      "contoh": {
+        "hanzi": "手要洗净再吃饭。",
+        "pinyin": "Shǒu yào xǐ jìng zài chī fàn.",
+        "arti": "Cuci tangan sampai bersih sebelum makan."
+      },
+      "audio": "suku/jing4"
+    },
+    {
+      "hanzi": "清",
+      "pinyin": "qīng",
+      "arti": "jernih; bersih",
+      "contoh": {
+        "hanzi": "河里的水很清。",
+        "pinyin": "Hé li de shuǐ hěn qīng.",
+        "arti": "Air sungainya jernih."
+      },
+      "audio": "suku/qing1"
+    },
+    {
+      "hanzi": "泥",
+      "pinyin": "ní",
+      "arti": "lumpur",
+      "contoh": {
+        "hanzi": "他的鞋上都是泥。",
+        "pinyin": "Tā de xié shang dōu shì ní.",
+        "arti": "Sepatunya penuh lumpur."
+      },
+      "audio": "suku/ni2"
+    },
+    {
+      "hanzi": "埋",
+      "pinyin": "mái",
+      "arti": "mengubur",
+      "contoh": {
+        "hanzi": "小狗把东西埋在土里。",
+        "pinyin": "Xiǎogǒu bǎ dōngxi mái zài tǔ li.",
+        "arti": "Anjing kecil mengubur barang di tanah."
+      },
+      "audio": "suku/mai2"
+    },
+    {
+      "hanzi": "挖",
+      "pinyin": "wā",
+      "arti": "menggali",
+      "contoh": {
+        "hanzi": "他们在院子里挖了一个洞。",
+        "pinyin": "Tāmen zài yuànzi li wā le yí gè dòng.",
+        "arti": "Mereka menggali lubang di halaman."
+      },
+      "audio": "suku/wa1"
+    },
+    {
+      "hanzi": "铺",
+      "pinyin": "pū",
+      "arti": "membentangkan; menghamparkan",
+      "contoh": {
+        "hanzi": "地上铺着白布。",
+        "pinyin": "Dì shang pū zhe bái bù.",
+        "arti": "Di lantai terhampar kain putih."
+      },
+      "audio": "suku/pu1"
+    },
+    {
+      "hanzi": "布",
+      "pinyin": "bù",
+      "arti": "kain",
+      "contoh": {
+        "hanzi": "这块布很柔软。",
+        "pinyin": "Zhè kuài bù hěn róuruǎn.",
+        "arti": "Kain ini lembut."
+      },
+      "audio": "suku/bu4"
+    },
+    {
+      "hanzi": "棉",
+      "pinyin": "mián",
+      "arti": "kapas; katun",
+      "contoh": {
+        "hanzi": "这件衣服是纯棉的。",
+        "pinyin": "Zhè jiàn yīfu shì chúnmián de.",
+        "arti": "Baju ini katun murni."
+      },
+      "audio": "suku/mian2"
+    },
+    {
+      "hanzi": "柔软",
+      "pinyin": "róuruǎn",
+      "arti": "empuk; lembut",
+      "contoh": {
+        "hanzi": "这个枕头很柔软。",
+        "pinyin": "Zhège zhěntou hěn róuruǎn.",
+        "arti": "Bantal ini empuk."
+      },
+      "audio": "kata/67d4-8f6f"
+    },
+    {
+      "hanzi": "染",
+      "pinyin": "rǎn",
+      "arti": "mewarnai; tertular",
+      "contoh": {
+        "hanzi": "她把头发染成了棕色。",
+        "pinyin": "Tā bǎ tóufa rǎn chéng le zōngsè.",
+        "arti": "Dia mewarnai rambutnya menjadi cokelat."
+      },
+      "audio": "suku/ran3"
+    },
+    {
+      "hanzi": "棕色",
+      "pinyin": "zōngsè",
+      "arti": "warna cokelat",
+      "contoh": {
+        "hanzi": "他穿着一双棕色的皮鞋。",
+        "pinyin": "Tā chuān zhe yì shuāng zōngsè de píxié.",
+        "arti": "Dia memakai sepatu kulit cokelat."
+      },
+      "audio": "kata/68d5-8272"
+    },
+    {
+      "hanzi": "针",
+      "pinyin": "zhēn",
+      "arti": "jarum",
+      "contoh": {
+        "hanzi": "我找不到针了。",
+        "pinyin": "Wǒ zhǎo bu dào zhēn le.",
+        "arti": "Saya tidak menemukan jarumnya."
+      },
+      "audio": "suku/zhen1"
+    },
+    {
+      "hanzi": "线",
+      "pinyin": "xiàn",
+      "arti": "benang; garis",
+      "contoh": {
+        "hanzi": "请给我一根红线。",
+        "pinyin": "Qǐng gěi wǒ yì gēn hóng xiàn.",
+        "arti": "Beri saya sehelai benang merah."
+      },
+      "audio": "suku/xian4"
+    }
+  ]
+}

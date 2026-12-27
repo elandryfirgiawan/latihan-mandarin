@@ -1,0 +1,281 @@
+{
+  "id": "sejarah-kuno",
+  "judul": "Sejarah dan zaman kuno",
+  "ringkasan": "Dinasti, kaisar, legenda, dan peninggalan.",
+  "tataBahasa": [
+    {
+      "judul": "Bertanggal sejak dengan 早在…就",
+      "pola": "早在 + waktu + 就",
+      "isi": "早在…就 menekankan bahwa sesuatu sudah terjadi jauh sebelumnya.",
+      "contoh": [
+        {
+          "hanzi": "早在两千年前，人们就喝茶。",
+          "pinyin": "Zǎo zài liǎng qiān nián qián, rénmen jiù hē chá.",
+          "arti": "Sejak dua ribu tahun lalu orang sudah minum teh."
+        },
+        {
+          "hanzi": "早在去年，我就认识他了。",
+          "pinyin": "Zǎo zài qùnián, wǒ jiù rènshi tā le.",
+          "arti": "Sejak tahun lalu saya sudah mengenalnya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "朝代",
+      "pinyin": "cháodài",
+      "arti": "dinasti",
+      "contoh": {
+        "hanzi": "这座桥是哪个朝代建的？",
+        "pinyin": "Zhè zuò qiáo shì nǎge cháodài jiàn de?",
+        "arti": "Jembatan ini dibangun pada dinasti apa?"
+      },
+      "audio": "kata/671d-4ee3"
+    },
+    {
+      "hanzi": "皇帝",
+      "pinyin": "huángdì",
+      "arti": "kaisar",
+      "contoh": {
+        "hanzi": "这位皇帝活了八十岁。",
+        "pinyin": "Zhè wèi huángdì huó le bāshí suì.",
+        "arti": "Kaisar ini hidup sampai delapan puluh tahun."
+      },
+      "audio": "kata/7687-5e1d"
+    },
+    {
+      "hanzi": "王子",
+      "pinyin": "wángzǐ",
+      "arti": "pangeran",
+      "contoh": {
+        "hanzi": "王子骑着一匹白马。",
+        "pinyin": "Wángzǐ qí zhe yì pǐ bái mǎ.",
+        "arti": "Sang pangeran menunggang kuda putih."
+      }
+    },
+    {
+      "hanzi": "公主",
+      "pinyin": "gōngzhǔ",
+      "arti": "putri raja",
+      "contoh": {
+        "hanzi": "公主住在很高的塔里。",
+        "pinyin": "Gōngzhǔ zhù zài hěn gāo de tǎ li.",
+        "arti": "Sang putri tinggal di menara tinggi."
+      }
+    },
+    {
+      "hanzi": "宫",
+      "pinyin": "gōng",
+      "arti": "istana",
+      "contoh": {
+        "hanzi": "皇帝住在宫里。",
+        "pinyin": "Huángdì zhù zài gōng li.",
+        "arti": "Kaisar tinggal di istana."
+      },
+      "audio": "suku/gong1"
+    },
+    {
+      "hanzi": "塔",
+      "pinyin": "tǎ",
+      "arti": "menara; pagoda",
+      "contoh": {
+        "hanzi": "山上有一座古塔。",
+        "pinyin": "Shān shang yǒu yí zuò gǔ tǎ.",
+        "arti": "Di gunung ada pagoda kuno."
+      },
+      "audio": "suku/ta3"
+    },
+    {
+      "hanzi": "古人",
+      "pinyin": "gǔrén",
+      "arti": "orang zaman dahulu",
+      "contoh": {
+        "hanzi": "古人很有智慧。",
+        "pinyin": "Gǔrén hěn yǒu zhìhuì.",
+        "arti": "Orang zaman dahulu bijaksana."
+      },
+      "audio": "kata/53e4-4eba"
+    },
+    {
+      "hanzi": "古典",
+      "pinyin": "gǔdiǎn",
+      "arti": "klasik",
+      "contoh": {
+        "hanzi": "她喜欢古典音乐。",
+        "pinyin": "Tā xǐhuan gǔdiǎn yīnyuè.",
+        "arti": "Dia suka musik klasik."
+      },
+      "audio": "kata/53e4-5178"
+    },
+    {
+      "hanzi": "古迹",
+      "pinyin": "gǔjì",
+      "arti": "situs kuno",
+      "contoh": {
+        "hanzi": "北京有很多名胜古迹。",
+        "pinyin": "Běijīng yǒu hěn duō míngshèng gǔjì.",
+        "arti": "Beijing punya banyak objek wisata dan situs kuno."
+      }
+    },
+    {
+      "hanzi": "遗址",
+      "pinyin": "yízhǐ",
+      "arti": "reruntuhan; situs bekas",
+      "contoh": {
+        "hanzi": "这里是古城的遗址。",
+        "pinyin": "Zhèlǐ shì gǔchéng de yízhǐ.",
+        "arti": "Di sini reruntuhan kota kuno."
+      },
+      "audio": "kata/9057-5740"
+    },
+    {
+      "hanzi": "遗产",
+      "pinyin": "yíchǎn",
+      "arti": "warisan",
+      "contoh": {
+        "hanzi": "这里是世界文化遗产。",
+        "pinyin": "Zhèlǐ shì shìjiè wénhuà yíchǎn.",
+        "arti": "Ini warisan budaya dunia."
+      },
+      "audio": "kata/9057-4ea7"
+    },
+    {
+      "hanzi": "文物",
+      "pinyin": "wénwù",
+      "arti": "benda bersejarah",
+      "contoh": {
+        "hanzi": "博物馆里有很多文物。",
+        "pinyin": "Bówùguǎn li yǒu hěn duō wénwù.",
+        "arti": "Di museum ada banyak benda bersejarah."
+      },
+      "audio": "kata/6587-7269"
+    },
+    {
+      "hanzi": "国宝",
+      "pinyin": "guóbǎo",
+      "arti": "pusaka negara",
+      "contoh": {
+        "hanzi": "大熊猫是中国的国宝。",
+        "pinyin": "Dàxióngmāo shì Zhōngguó de guóbǎo.",
+        "arti": "Panda adalah pusaka negara Tiongkok."
+      }
+    },
+    {
+      "hanzi": "考古",
+      "pinyin": "kǎogǔ",
+      "arti": "arkeologi",
+      "contoh": {
+        "hanzi": "他对考古很有兴趣。",
+        "pinyin": "Tā duì kǎogǔ hěn yǒu xìngqù.",
+        "arti": "Dia tertarik pada arkeologi."
+      },
+      "audio": "kata/8003-53e4"
+    },
+    {
+      "hanzi": "化石",
+      "pinyin": "huàshí",
+      "arti": "fosil",
+      "contoh": {
+        "hanzi": "他们发现了动物化石。",
+        "pinyin": "Tāmen fāxiàn le dòngwù huàshí.",
+        "arti": "Mereka menemukan fosil hewan."
+      },
+      "audio": "kata/5316-77f3"
+    },
+    {
+      "hanzi": "瓷器",
+      "pinyin": "cíqì",
+      "arti": "porselen",
+      "contoh": {
+        "hanzi": "中国的瓷器很有名。",
+        "pinyin": "Zhōngguó de cíqì hěn yǒumíng.",
+        "arti": "Porselen Tiongkok terkenal."
+      }
+    },
+    {
+      "hanzi": "文明",
+      "pinyin": "wénmíng",
+      "arti": "peradaban; beradab",
+      "contoh": {
+        "hanzi": "中国有五千年的文明。",
+        "pinyin": "Zhōngguó yǒu wǔ qiān nián de wénmíng.",
+        "arti": "Tiongkok punya peradaban lima ribu tahun."
+      },
+      "audio": "kata/6587-660e"
+    },
+    {
+      "hanzi": "原始",
+      "pinyin": "yuánshǐ",
+      "arti": "primitif; asli",
+      "contoh": {
+        "hanzi": "山里有一片原始森林。",
+        "pinyin": "Shān li yǒu yí piàn yuánshǐ sēnlín.",
+        "arti": "Di gunung ada hutan perawan."
+      },
+      "audio": "kata/539f-59cb"
+    },
+    {
+      "hanzi": "起源",
+      "pinyin": "qǐyuán",
+      "arti": "asal-usul; bermula",
+      "contoh": {
+        "hanzi": "茶起源于中国。",
+        "pinyin": "Chá qǐyuán yú Zhōngguó.",
+        "arti": "Teh berasal dari Tiongkok."
+      },
+      "audio": "kata/8d77-6e90"
+    },
+    {
+      "hanzi": "传承",
+      "pinyin": "chuánchéng",
+      "arti": "mewariskan (tradisi)",
+      "contoh": {
+        "hanzi": "我们要传承传统文化。",
+        "pinyin": "Wǒmen yào chuánchéng chuántǒng wénhuà.",
+        "arti": "Kita harus mewariskan budaya tradisional."
+      }
+    },
+    {
+      "hanzi": "相传",
+      "pinyin": "xiāngchuán",
+      "arti": "konon; turun-temurun",
+      "contoh": {
+        "hanzi": "相传这里住过一位皇帝。",
+        "pinyin": "Xiāngchuán zhèlǐ zhù guo yí wèi huángdì.",
+        "arti": "Konon di sini pernah tinggal seorang kaisar."
+      }
+    },
+    {
+      "hanzi": "公元",
+      "pinyin": "gōngyuán",
+      "arti": "Masehi",
+      "contoh": {
+        "hanzi": "这座城建于公元八百年。",
+        "pinyin": "Zhè zuò chéng jiàn yú gōngyuán bā bǎi nián.",
+        "arti": "Kota ini dibangun pada tahun 800 Masehi."
+      }
+    },
+    {
+      "hanzi": "当代",
+      "pinyin": "dāngdài",
+      "arti": "masa kini; kontemporer",
+      "contoh": {
+        "hanzi": "他是当代著名作家。",
+        "pinyin": "Tā shì dāngdài zhùmíng zuòjiā.",
+        "arti": "Dia penulis kontemporer terkenal."
+      },
+      "audio": "kata/5f53-4ee3"
+    },
+    {
+      "hanzi": "当今",
+      "pinyin": "dāngjīn",
+      "arti": "dewasa ini",
+      "contoh": {
+        "hanzi": "当今社会变化很快。",
+        "pinyin": "Dāngjīn shèhuì biànhuà hěn kuài.",
+        "arti": "Masyarakat dewasa ini berubah cepat."
+      }
+    }
+  ]
+}

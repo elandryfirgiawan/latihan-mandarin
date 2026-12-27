@@ -1,0 +1,298 @@
+{
+  "id": "kerap-kala",
+  "judul": "Seberapa sering",
+  "ringkasan": "Terus-menerus, berkali-kali, bergiliran, dan mendadak.",
+  "tataBahasa": [
+    {
+      "judul": "Sampai sekarang belum dengan 至今",
+      "pola": "至今 + 没 / 还",
+      "isi": "至今 berarti “sampai saat ini”.",
+      "contoh": [
+        {
+          "hanzi": "他至今没有结婚。",
+          "pinyin": "Tā zhìjīn méiyǒu jiéhūn.",
+          "arti": "Dia sampai sekarang belum menikah."
+        },
+        {
+          "hanzi": "我至今还记得那天。",
+          "pinyin": "Wǒ zhìjīn hái jìde nà tiān.",
+          "arti": "Sampai kini saya masih ingat hari itu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "一向",
+      "pinyin": "yíxiàng",
+      "arti": "selalu begitu dari dulu",
+      "contoh": {
+        "hanzi": "他一向准时。",
+        "pinyin": "Tā yíxiàng zhǔnshí.",
+        "arti": "Dia selalu tepat waktu."
+      },
+      "audio": "kata/4e00-5411"
+    },
+    {
+      "hanzi": "一贯",
+      "pinyin": "yíguàn",
+      "arti": "konsisten dari dulu",
+      "contoh": {
+        "hanzi": "这是他一贯的态度。",
+        "pinyin": "Zhè shì tā yíguàn de tàidù.",
+        "arti": "Ini sikapnya yang konsisten."
+      },
+      "audio": "kata/4e00-8d2f"
+    },
+    {
+      "hanzi": "一再",
+      "pinyin": "yízài",
+      "arti": "berulang kali",
+      "contoh": {
+        "hanzi": "他一再说明原因。",
+        "pinyin": "Tā yízài shuōmíng yuányīn.",
+        "arti": "Dia berulang kali menjelaskan alasannya."
+      },
+      "audio": "kata/4e00-518d"
+    },
+    {
+      "hanzi": "再三",
+      "pinyin": "zàisān",
+      "arti": "berkali-kali (mempertimbangkan)",
+      "contoh": {
+        "hanzi": "我再三考虑后决定去。",
+        "pinyin": "Wǒ zàisān kǎolǜ hòu juédìng qù.",
+        "arti": "Setelah berkali-kali mempertimbangkan, saya memutuskan pergi."
+      },
+      "audio": "kata/518d-4e09"
+    },
+    {
+      "hanzi": "不时",
+      "pinyin": "bùshí",
+      "arti": "sesekali",
+      "contoh": {
+        "hanzi": "他不时看看手表。",
+        "pinyin": "Tā bùshí kànkan shǒubiǎo.",
+        "arti": "Dia sesekali melihat jam tangannya."
+      },
+      "audio": "kata/4e0d-65f6"
+    },
+    {
+      "hanzi": "频繁",
+      "pinyin": "pínfán",
+      "arti": "sering sekali",
+      "contoh": {
+        "hanzi": "他最近出差很频繁。",
+        "pinyin": "Tā zuìjìn chūchāi hěn pínfán.",
+        "arti": "Akhir-akhir ini dia sering dinas."
+      },
+      "audio": "kata/9891-7e41"
+    },
+    {
+      "hanzi": "频率",
+      "pinyin": "pínlǜ",
+      "arti": "frekuensi",
+      "contoh": {
+        "hanzi": "锻炼的频率是每周三次。",
+        "pinyin": "Duànliàn de pínlǜ shì měi zhōu sān cì.",
+        "arti": "Frekuensi olahraganya tiga kali seminggu."
+      },
+      "audio": "kata/9891-7387"
+    },
+    {
+      "hanzi": "次数",
+      "pinyin": "cìshù",
+      "arti": "jumlah kali",
+      "contoh": {
+        "hanzi": "他迟到的次数很多。",
+        "pinyin": "Tā chídào de cìshù hěn duō.",
+        "arti": "Dia sudah banyak kali terlambat."
+      },
+      "audio": "kata/6b21-6570"
+    },
+    {
+      "hanzi": "接连",
+      "pinyin": "jiēlián",
+      "arti": "berturut-turut",
+      "contoh": {
+        "hanzi": "他接连赢了三场比赛。",
+        "pinyin": "Tā jiēlián yíng le sān chǎng bǐsài.",
+        "arti": "Dia menang tiga pertandingan berturut-turut."
+      },
+      "audio": "kata/63a5-8fde"
+    },
+    {
+      "hanzi": "轮流",
+      "pinyin": "lúnliú",
+      "arti": "bergiliran",
+      "contoh": {
+        "hanzi": "我们轮流做饭。",
+        "pinyin": "Wǒmen lúnliú zuò fàn.",
+        "arti": "Kami memasak bergiliran."
+      },
+      "audio": "kata/8f6e-6d41"
+    },
+    {
+      "hanzi": "轮",
+      "pinyin": "lún",
+      "arti": "giliran; putaran",
+      "contoh": {
+        "hanzi": "轮到你说了。",
+        "pinyin": "Lún dào nǐ shuō le.",
+        "arti": "Sekarang giliranmu bicara."
+      },
+      "audio": "suku/lun2"
+    },
+    {
+      "hanzi": "日益",
+      "pinyin": "rìyì",
+      "arti": "kian hari kian",
+      "contoh": {
+        "hanzi": "交通日益方便。",
+        "pinyin": "Jiāotōng rìyì fāngbiàn.",
+        "arti": "Transportasi kian hari kian mudah."
+      },
+      "audio": "kata/65e5-76ca"
+    },
+    {
+      "hanzi": "从未",
+      "pinyin": "cóngwèi",
+      "arti": "belum pernah",
+      "contoh": {
+        "hanzi": "我从未去过南方。",
+        "pinyin": "Wǒ cóngwèi qù guo nánfāng.",
+        "arti": "Saya belum pernah ke selatan."
+      },
+      "audio": "kata/4ece-672a"
+    },
+    {
+      "hanzi": "不曾",
+      "pinyin": "bùcéng",
+      "arti": "tidak pernah (dahulu)",
+      "contoh": {
+        "hanzi": "他不曾说过这样的话。",
+        "pinyin": "Tā bùcéng shuō guo zhèyàng de huà.",
+        "arti": "Dia tidak pernah berkata seperti itu."
+      },
+      "audio": "kata/4e0d-66fe"
+    },
+    {
+      "hanzi": "未",
+      "pinyin": "wèi",
+      "arti": "belum; tidak (tulisan)",
+      "contoh": {
+        "hanzi": "这个问题还未解决。",
+        "pinyin": "Zhège wèntí hái wèi jiějué.",
+        "arti": "Masalah ini belum terselesaikan."
+      },
+      "audio": "suku/wei4"
+    },
+    {
+      "hanzi": "仍旧",
+      "pinyin": "réngjiù",
+      "arti": "masih seperti dulu",
+      "contoh": {
+        "hanzi": "他仍旧住在老房子里。",
+        "pinyin": "Tā réngjiù zhù zài lǎo fángzi li.",
+        "arti": "Dia masih tinggal di rumah lama."
+      },
+      "audio": "kata/4ecd-65e7"
+    },
+    {
+      "hanzi": "依旧",
+      "pinyin": "yījiù",
+      "arti": "tetap seperti semula",
+      "contoh": {
+        "hanzi": "十年过去了，她依旧年轻。",
+        "pinyin": "Shí nián guòqù le, tā yījiù niánqīng.",
+        "arti": "Sepuluh tahun berlalu, dia tetap muda."
+      },
+      "audio": "kata/4f9d-65e7"
+    },
+    {
+      "hanzi": "不止",
+      "pinyin": "bùzhǐ",
+      "arti": "tidak berhenti; lebih dari",
+      "contoh": {
+        "hanzi": "他去过不止一次。",
+        "pinyin": "Tā qù guo bùzhǐ yí cì.",
+        "arti": "Dia pernah ke sana lebih dari sekali."
+      },
+      "audio": "kata/4e0d-6b62"
+    },
+    {
+      "hanzi": "不已",
+      "pinyin": "bùyǐ",
+      "arti": "tak henti-hentinya",
+      "contoh": {
+        "hanzi": "大家激动不已。",
+        "pinyin": "Dàjiā jīdòng bùyǐ.",
+        "arti": "Semua tak henti-hentinya bersemangat."
+      }
+    },
+    {
+      "hanzi": "匆忙",
+      "pinyin": "cōngmáng",
+      "arti": "terburu-buru",
+      "contoh": {
+        "hanzi": "他走得很匆忙。",
+        "pinyin": "Tā zǒu de hěn cōngmáng.",
+        "arti": "Dia pergi terburu-buru."
+      },
+      "audio": "kata/5306-5fd9"
+    },
+    {
+      "hanzi": "匆匆",
+      "pinyin": "cōngcōng",
+      "arti": "tergesa-gesa (sekilas)",
+      "contoh": {
+        "hanzi": "他匆匆吃了几口就走了。",
+        "pinyin": "Tā cōngcōng chī le jǐ kǒu jiù zǒu le.",
+        "arti": "Dia makan beberapa suap dengan tergesa lalu pergi."
+      },
+      "audio": "kata/5306-5306"
+    },
+    {
+      "hanzi": "赶忙",
+      "pinyin": "gǎnmáng",
+      "arti": "buru-buru; lekas",
+      "contoh": {
+        "hanzi": "客人来了，他赶忙去开门。",
+        "pinyin": "Kèrén lái le, tā gǎnmáng qù kāi mén.",
+        "arti": "Tamu datang, dia lekas membuka pintu."
+      },
+      "audio": "kata/8d76-5fd9"
+    },
+    {
+      "hanzi": "急切",
+      "pinyin": "jíqiè",
+      "arti": "mendesak; tidak sabar",
+      "contoh": {
+        "hanzi": "她急切地想知道结果。",
+        "pinyin": "Tā jíqiè de xiǎng zhīdào jiéguǒ.",
+        "arti": "Dia tidak sabar ingin tahu hasilnya."
+      },
+      "audio": "kata/6025-5207"
+    },
+    {
+      "hanzi": "飞速",
+      "pinyin": "fēisù",
+      "arti": "secepat kilat",
+      "contoh": {
+        "hanzi": "网络在飞速发展。",
+        "pinyin": "Wǎngluò zài fēisù fāzhǎn.",
+        "arti": "Internet berkembang secepat kilat."
+      }
+    },
+    {
+      "hanzi": "突发",
+      "pinyin": "tūfā",
+      "arti": "terjadi mendadak",
+      "contoh": {
+        "hanzi": "我们要应对突发情况。",
+        "pinyin": "Wǒmen yào yìngduì tūfā qíngkuàng.",
+        "arti": "Kita harus menghadapi keadaan mendadak."
+      }
+    }
+  ]
+}

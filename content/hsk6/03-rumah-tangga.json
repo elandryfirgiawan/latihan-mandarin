@@ -1,0 +1,262 @@
+{
+  "id": "rumah-tangga",
+  "judul": "Barang dan rumah",
+  "ringkasan": "Bantal, stopkontak, pemanas air, dan bagian gedung.",
+  "tataBahasa": [
+    {
+      "judul": "Menghitung pintu dengan 扇 shàn",
+      "pola": "angka + 扇 shàn + 门",
+      "isi": "扇 dibaca shàn sebagai kata penggolong pintu dan jendela. Dibaca shān, artinya “mengipas”.",
+      "contoh": [
+        {
+          "hanzi": "请关上那扇门。",
+          "pinyin": "Qǐng guān shàng nà shàn mén.",
+          "arti": "Tolong tutup pintu itu."
+        },
+        {
+          "hanzi": "房间里有两扇窗户。",
+          "pinyin": "Fángjiān li yǒu liǎng shàn chuānghu.",
+          "arti": "Kamarnya punya dua jendela."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "枕头",
+      "pinyin": "zhěntou",
+      "arti": "bantal",
+      "contoh": {
+        "hanzi": "这个枕头太高了。",
+        "pinyin": "Zhège zhěntou tài gāo le.",
+        "arti": "Bantal ini terlalu tinggi."
+      },
+      "audio": "kata/6795-5934"
+    },
+    {
+      "hanzi": "插座",
+      "pinyin": "chāzuò",
+      "arti": "stopkontak",
+      "contoh": {
+        "hanzi": "墙上有两个插座。",
+        "pinyin": "Qiáng shang yǒu liǎng gè chāzuò.",
+        "arti": "Di dinding ada dua stopkontak."
+      }
+    },
+    {
+      "hanzi": "开关",
+      "pinyin": "kāiguān",
+      "arti": "sakelar",
+      "contoh": {
+        "hanzi": "开关在门旁边。",
+        "pinyin": "Kāiguān zài mén pángbiān.",
+        "arti": "Sakelarnya di samping pintu."
+      },
+      "audio": "kata/5f00-5173"
+    },
+    {
+      "hanzi": "电源",
+      "pinyin": "diànyuán",
+      "arti": "sumber listrik",
+      "contoh": {
+        "hanzi": "出门前请关掉电源。",
+        "pinyin": "Chūmén qián qǐng guāndiào diànyuán.",
+        "arti": "Matikan sumber listrik sebelum keluar."
+      },
+      "audio": "kata/7535-6e90"
+    },
+    {
+      "hanzi": "热水器",
+      "pinyin": "rèshuǐqì",
+      "arti": "pemanas air",
+      "contoh": {
+        "hanzi": "热水器坏了，不能洗澡。",
+        "pinyin": "Rèshuǐqì huài le, bù néng xǐzǎo.",
+        "arti": "Pemanas airnya rusak, tidak bisa mandi."
+      }
+    },
+    {
+      "hanzi": "暖气",
+      "pinyin": "nuǎnqì",
+      "arti": "pemanas ruangan",
+      "contoh": {
+        "hanzi": "北方的冬天有暖气。",
+        "pinyin": "Běifāng de dōngtiān yǒu nuǎnqì.",
+        "arti": "Musim dingin di utara ada pemanas ruangan."
+      },
+      "audio": "kata/6696-6c14"
+    },
+    {
+      "hanzi": "浴室",
+      "pinyin": "yùshì",
+      "arti": "kamar mandi",
+      "contoh": {
+        "hanzi": "浴室在二楼。",
+        "pinyin": "Yùshì zài èr lóu.",
+        "arti": "Kamar mandinya di lantai dua."
+      },
+      "audio": "kata/6d74-5ba4"
+    },
+    {
+      "hanzi": "走廊",
+      "pinyin": "zǒuláng",
+      "arti": "koridor",
+      "contoh": {
+        "hanzi": "走廊里很安静。",
+        "pinyin": "Zǒuláng li hěn ānjìng.",
+        "arti": "Koridornya tenang."
+      },
+      "audio": "kata/8d70-5eca"
+    },
+    {
+      "hanzi": "楼道",
+      "pinyin": "lóudào",
+      "arti": "lorong gedung",
+      "contoh": {
+        "hanzi": "请不要在楼道里放自行车。",
+        "pinyin": "Qǐng búyào zài lóudào li fàng zìxíngchē.",
+        "arti": "Jangan menaruh sepeda di lorong gedung."
+      },
+      "audio": "kata/697c-9053"
+    },
+    {
+      "hanzi": "墙壁",
+      "pinyin": "qiángbì",
+      "arti": "tembok; dinding",
+      "contoh": {
+        "hanzi": "墙壁上挂着一幅画。",
+        "pinyin": "Qiángbì shang guà zhe yì fú huà.",
+        "arti": "Di dinding tergantung sebuah lukisan."
+      },
+      "audio": "kata/5899-58c1"
+    },
+    {
+      "hanzi": "角落",
+      "pinyin": "jiǎoluò",
+      "arti": "pojok",
+      "contoh": {
+        "hanzi": "猫躲在角落里。",
+        "pinyin": "Māo duǒ zài jiǎoluò li.",
+        "arti": "Kucingnya bersembunyi di pojok."
+      },
+      "audio": "kata/89d2-843d"
+    },
+    {
+      "hanzi": "住宅",
+      "pinyin": "zhùzhái",
+      "arti": "tempat tinggal; hunian",
+      "contoh": {
+        "hanzi": "这是新建的住宅区。",
+        "pinyin": "Zhè shì xīn jiàn de zhùzháiqū.",
+        "arti": "Ini kawasan hunian yang baru dibangun."
+      },
+      "audio": "kata/4f4f-5b85"
+    },
+    {
+      "hanzi": "家居",
+      "pinyin": "jiājū",
+      "arti": "perlengkapan rumah",
+      "contoh": {
+        "hanzi": "他开了一家家居店。",
+        "pinyin": "Tā kāi le yì jiā jiājūdiàn.",
+        "arti": "Dia membuka toko perlengkapan rumah."
+      }
+    },
+    {
+      "hanzi": "家园",
+      "pinyin": "jiāyuán",
+      "arti": "kampung halaman; rumah bersama",
+      "contoh": {
+        "hanzi": "地球是我们共同的家园。",
+        "pinyin": "Dìqiú shì wǒmen gòngtóng de jiāyuán.",
+        "arti": "Bumi adalah rumah kita bersama."
+      }
+    },
+    {
+      "hanzi": "户",
+      "pinyin": "hù",
+      "arti": "rumah tangga (kata penggolong)",
+      "contoh": {
+        "hanzi": "这座楼住着五十户人家。",
+        "pinyin": "Zhè zuò lóu zhù zhe wǔshí hù rénjiā.",
+        "arti": "Gedung ini dihuni lima puluh keluarga."
+      },
+      "audio": "suku/hu4"
+    },
+    {
+      "hanzi": "栋",
+      "pinyin": "dòng",
+      "arti": "kata penggolong untuk gedung",
+      "contoh": {
+        "hanzi": "那栋楼有二十层。",
+        "pinyin": "Nà dòng lóu yǒu èrshí céng.",
+        "arti": "Gedung itu dua puluh lantai."
+      },
+      "audio": "suku/dong4"
+    },
+    {
+      "hanzi": "隔壁",
+      "pinyin": "gébì",
+      "arti": "sebelah rumah",
+      "contoh": {
+        "hanzi": "隔壁住着一位老师。",
+        "pinyin": "Gébì zhù zhe yí wèi lǎoshī.",
+        "arti": "Di sebelah tinggal seorang guru."
+      },
+      "audio": "kata/9694-58c1"
+    },
+    {
+      "hanzi": "自来水",
+      "pinyin": "zìláishuǐ",
+      "arti": "air ledeng",
+      "contoh": {
+        "hanzi": "自来水不能直接喝。",
+        "pinyin": "Zìláishuǐ bù néng zhíjiē hē.",
+        "arti": "Air ledeng tidak bisa langsung diminum."
+      },
+      "audio": "kata/81ea-6765-6c34"
+    },
+    {
+      "hanzi": "摆",
+      "pinyin": "bǎi",
+      "arti": "menata; meletakkan",
+      "contoh": {
+        "hanzi": "桌子上摆着鲜花。",
+        "pinyin": "Zhuōzi shang bǎi zhe xiānhuā.",
+        "arti": "Di atas meja tertata bunga segar."
+      },
+      "audio": "suku/bai3"
+    },
+    {
+      "hanzi": "摆放",
+      "pinyin": "bǎifàng",
+      "arti": "menempatkan dengan rapi",
+      "contoh": {
+        "hanzi": "书摆放得很整齐。",
+        "pinyin": "Shū bǎifàng de hěn zhěngqí.",
+        "arti": "Bukunya ditata rapi."
+      }
+    },
+    {
+      "hanzi": "布置",
+      "pinyin": "bùzhì",
+      "arti": "menghias; mengatur ruangan",
+      "contoh": {
+        "hanzi": "我们一起布置教室。",
+        "pinyin": "Wǒmen yìqǐ bùzhì jiàoshì.",
+        "arti": "Kami menghias kelas bersama."
+      },
+      "audio": "kata/5e03-7f6e"
+    },
+    {
+      "hanzi": "拆除",
+      "pinyin": "chāichú",
+      "arti": "membongkar",
+      "contoh": {
+        "hanzi": "旧房子已经拆除了。",
+        "pinyin": "Jiù fángzi yǐjīng chāichú le.",
+        "arti": "Rumah tua itu sudah dibongkar."
+      }
+    }
+  ]
+}

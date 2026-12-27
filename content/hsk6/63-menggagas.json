@@ -1,0 +1,284 @@
+{
+  "id": "menggagas",
+  "judul": "Mendirikan dan memimpin",
+  "ringkasan": "Merintis, memprakarsai, memandu, dan mengusulkan.",
+  "tataBahasa": [
+    {
+      "judul": "Di bawah bimbingan dengan 在…下",
+      "pola": "在 + bantuan atau syarat + 下",
+      "isi": "在…下 menyebut keadaan yang memungkinkan sesuatu terjadi.",
+      "contoh": [
+        {
+          "hanzi": "在老师的带领下，我们赢了。",
+          "pinyin": "Zài lǎoshī de dàilǐng xià, wǒmen yíng le.",
+          "arti": "Di bawah pimpinan guru, kami menang."
+        },
+        {
+          "hanzi": "在朋友的帮助下，他成功了。",
+          "pinyin": "Zài péngyou de bāngzhù xià, tā chénggōng le.",
+          "arti": "Dengan bantuan teman, dia berhasil."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "创办",
+      "pinyin": "chuàngbàn",
+      "arti": "mendirikan (sekolah, usaha)",
+      "contoh": {
+        "hanzi": "他创办了一所学校。",
+        "pinyin": "Tā chuàngbàn le yì suǒ xuéxiào.",
+        "arti": "Dia mendirikan sebuah sekolah."
+      },
+      "audio": "kata/521b-529e"
+    },
+    {
+      "hanzi": "创建",
+      "pinyin": "chuàngjiàn",
+      "arti": "membentuk dari awal",
+      "contoh": {
+        "hanzi": "他们创建了一个网站。",
+        "pinyin": "Tāmen chuàngjiàn le yí gè wǎngzhàn.",
+        "arti": "Mereka membuat sebuah situs."
+      },
+      "audio": "kata/521b-5efa"
+    },
+    {
+      "hanzi": "创立",
+      "pinyin": "chuànglì",
+      "arti": "membangun; merintis berdirinya",
+      "contoh": {
+        "hanzi": "这个品牌创立于一九八零年。",
+        "pinyin": "Zhège pǐnpái chuànglì yú yī jiǔ bā líng nián.",
+        "arti": "Merek ini berdiri pada tahun 1980."
+      },
+      "audio": "kata/521b-7acb"
+    },
+    {
+      "hanzi": "创意",
+      "pinyin": "chuàngyì",
+      "arti": "ide kreatif",
+      "contoh": {
+        "hanzi": "这个广告很有创意。",
+        "pinyin": "Zhège guǎnggào hěn yǒu chuàngyì.",
+        "arti": "Iklan ini kreatif."
+      }
+    },
+    {
+      "hanzi": "开创",
+      "pinyin": "kāichuàng",
+      "arti": "memelopori",
+      "contoh": {
+        "hanzi": "他开创了新的事业。",
+        "pinyin": "Tā kāichuàng le xīn de shìyè.",
+        "arti": "Dia memelopori usaha baru."
+      }
+    },
+    {
+      "hanzi": "开设",
+      "pinyin": "kāishè",
+      "arti": "membuka (kelas, cabang)",
+      "contoh": {
+        "hanzi": "学校开设了汉语课。",
+        "pinyin": "Xuéxiào kāishè le Hànyǔ kè.",
+        "arti": "Sekolah membuka kelas bahasa Mandarin."
+      },
+      "audio": "kata/5f00-8bbe"
+    },
+    {
+      "hanzi": "开启",
+      "pinyin": "kāiqǐ",
+      "arti": "membuka; mengaktifkan",
+      "contoh": {
+        "hanzi": "请开启手机的定位。",
+        "pinyin": "Qǐng kāiqǐ shǒujī de dìngwèi.",
+        "arti": "Aktifkan lokasi di ponsel."
+      }
+    },
+    {
+      "hanzi": "启动",
+      "pinyin": "qǐdòng",
+      "arti": "menghidupkan; memulai (proyek)",
+      "contoh": {
+        "hanzi": "这个项目已经启动了。",
+        "pinyin": "Zhège xiàngmù yǐjīng qǐdòng le.",
+        "arti": "Proyek ini sudah dimulai."
+      }
+    },
+    {
+      "hanzi": "发动",
+      "pinyin": "fādòng",
+      "arti": "menyalakan (mesin); menggerakkan",
+      "contoh": {
+        "hanzi": "他发动了汽车。",
+        "pinyin": "Tā fādòng le qìchē.",
+        "arti": "Dia menyalakan mobil."
+      },
+      "audio": "kata/53d1-52a8"
+    },
+    {
+      "hanzi": "打造",
+      "pinyin": "dǎzào",
+      "arti": "menempa; membangun (merek, citra)",
+      "contoh": {
+        "hanzi": "他们想打造一个新品牌。",
+        "pinyin": "Tāmen xiǎng dǎzào yí gè xīn pǐnpái.",
+        "arti": "Mereka ingin membangun merek baru."
+      }
+    },
+    {
+      "hanzi": "主办",
+      "pinyin": "zhǔbàn",
+      "arti": "menyelenggarakan (tuan rumah)",
+      "contoh": {
+        "hanzi": "北京主办了这次大会。",
+        "pinyin": "Běijīng zhǔbàn le zhè cì dàhuì.",
+        "arti": "Beijing menjadi tuan rumah konferensi ini."
+      },
+      "audio": "kata/4e3b-529e"
+    },
+    {
+      "hanzi": "承办",
+      "pinyin": "chéngbàn",
+      "arti": "menjadi pelaksana acara",
+      "contoh": {
+        "hanzi": "我们公司承办了这次活动。",
+        "pinyin": "Wǒmen gōngsī chéngbàn le zhè cì huódòng.",
+        "arti": "Perusahaan kami menjadi pelaksana acara ini."
+      },
+      "audio": "kata/627f-529e"
+    },
+    {
+      "hanzi": "主导",
+      "pinyin": "zhǔdǎo",
+      "arti": "memegang kendali utama",
+      "contoh": {
+        "hanzi": "他在团队中起主导作用。",
+        "pinyin": "Tā zài tuánduì zhōng qǐ zhǔdǎo zuòyòng.",
+        "arti": "Dia berperan memimpin dalam tim."
+      },
+      "audio": "kata/4e3b-5bfc"
+    },
+    {
+      "hanzi": "率领",
+      "pinyin": "shuàilǐng",
+      "arti": "mengepalai (rombongan)",
+      "contoh": {
+        "hanzi": "他率领球队参加比赛。",
+        "pinyin": "Tā shuàilǐng qiúduì cānjiā bǐsài.",
+        "arti": "Dia mengepalai tim ikut pertandingan."
+      },
+      "audio": "kata/7387-9886"
+    },
+    {
+      "hanzi": "带领",
+      "pinyin": "dàilǐng",
+      "arti": "membimbing jalan; memimpin",
+      "contoh": {
+        "hanzi": "老师带领学生参观工厂。",
+        "pinyin": "Lǎoshī dàilǐng xuésheng cānguān gōngchǎng.",
+        "arti": "Guru memimpin siswa meninjau pabrik."
+      },
+      "audio": "kata/5e26-9886"
+    },
+    {
+      "hanzi": "引导",
+      "pinyin": "yǐndǎo",
+      "arti": "mengarahkan",
+      "contoh": {
+        "hanzi": "家长要正确引导孩子。",
+        "pinyin": "Jiāzhǎng yào zhèngquè yǐndǎo háizi.",
+        "arti": "Orang tua harus mengarahkan anak dengan benar."
+      },
+      "audio": "kata/5f15-5bfc"
+    },
+    {
+      "hanzi": "率先",
+      "pinyin": "shuàixiān",
+      "arti": "lebih dulu dari yang lain",
+      "contoh": {
+        "hanzi": "她率先到达终点。",
+        "pinyin": "Tā shuàixiān dàodá zhōngdiǎn.",
+        "arti": "Dia lebih dulu mencapai garis akhir."
+      }
+    },
+    {
+      "hanzi": "指定",
+      "pinyin": "zhǐdìng",
+      "arti": "menunjuk; menetapkan",
+      "contoh": {
+        "hanzi": "请在指定的地方停车。",
+        "pinyin": "Qǐng zài zhǐdìng de dìfang tíngchē.",
+        "arti": "Parkirlah di tempat yang ditetapkan."
+      },
+      "audio": "kata/6307-5b9a"
+    },
+    {
+      "hanzi": "命令",
+      "pinyin": "mìnglìng",
+      "arti": "perintah; memerintahkan",
+      "contoh": {
+        "hanzi": "这是上级的命令。",
+        "pinyin": "Zhè shì shàngjí de mìnglìng.",
+        "arti": "Ini perintah atasan."
+      },
+      "audio": "kata/547d-4ee4"
+    },
+    {
+      "hanzi": "号召",
+      "pinyin": "hàozhào",
+      "arti": "menyerukan",
+      "contoh": {
+        "hanzi": "学校号召大家节约用水。",
+        "pinyin": "Xuéxiào hàozhào dàjiā jiéyuē yòng shuǐ.",
+        "arti": "Sekolah menyerukan agar semua hemat air."
+      },
+      "audio": "kata/53f7-53ec"
+    },
+    {
+      "hanzi": "主张",
+      "pinyin": "zhǔzhāng",
+      "arti": "berpendirian; usul",
+      "contoh": {
+        "hanzi": "他主张明天出发。",
+        "pinyin": "Tā zhǔzhāng míngtiān chūfā.",
+        "arti": "Dia mengusulkan berangkat besok."
+      },
+      "audio": "kata/4e3b-5f20"
+    },
+    {
+      "hanzi": "服从",
+      "pinyin": "fúcóng",
+      "arti": "patuh",
+      "contoh": {
+        "hanzi": "军人要服从命令。",
+        "pinyin": "Jūnrén yào fúcóng mìnglìng.",
+        "arti": "Tentara harus patuh pada perintah."
+      },
+      "audio": "kata/670d-4ece"
+    },
+    {
+      "hanzi": "采纳",
+      "pinyin": "cǎinà",
+      "arti": "menerima (saran)",
+      "contoh": {
+        "hanzi": "公司采纳了我的意见。",
+        "pinyin": "Gōngsī cǎinà le wǒ de yìjiàn.",
+        "arti": "Perusahaan menerima saran saya."
+      },
+      "audio": "kata/91c7-7eb3"
+    },
+    {
+      "hanzi": "履行",
+      "pinyin": "lǚxíng",
+      "arti": "melaksanakan (kewajiban)",
+      "contoh": {
+        "hanzi": "双方都要履行合同。",
+        "pinyin": "Shuāngfāng dōu yào lǚxíng hétóng.",
+        "arti": "Kedua pihak harus melaksanakan kontrak."
+      },
+      "audio": "kata/5c65-884c"
+    }
+  ]
+}

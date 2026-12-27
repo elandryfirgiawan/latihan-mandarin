@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { test } from 'node:test';
 
-const JUMLAH = { hsk1: 300, hsk2: 197, hsk3: 491, hsk4: 990, hsk5: 1579 };
+const JUMLAH = { hsk1: 300, hsk2: 197, hsk3: 491, hsk4: 990, hsk5: 1579, hsk6: 1777 };
 const baca = (id) => {
   const folder = new URL(`../content/${id}/`, import.meta.url);
   return fs.readdirSync(folder).sort().map((f) => JSON.parse(fs.readFileSync(new URL(f, folder), 'utf8')));

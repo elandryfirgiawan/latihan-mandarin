@@ -1,0 +1,283 @@
+{
+  "id": "lalu-lintas-lanjut",
+  "judul": "Kendaraan dan jalan",
+  "ringkasan": "Sepeda motor, dermaga, belok, rem, dan jalur.",
+  "tataBahasa": [
+    {
+      "judul": "Menghadap dan kencang dengan 冲 chòng",
+      "pola": "冲 chòng + arah / 冲 chōng",
+      "isi": "冲 dibaca chòng saat berarti “menghadap ke” atau “terhadap”. Dibaca chōng, artinya “menerjang”.",
+      "contoh": [
+        {
+          "hanzi": "他冲我笑了笑。",
+          "pinyin": "Tā chòng wǒ xiào le xiào.",
+          "arti": "Dia tersenyum kepada saya."
+        },
+        {
+          "hanzi": "我家的门冲南。",
+          "pinyin": "Wǒ jiā de mén chòng nán.",
+          "arti": "Pintu rumah saya menghadap selatan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "摩托车",
+      "pinyin": "mótuōchē",
+      "arti": "sepeda motor",
+      "contoh": {
+        "hanzi": "他骑摩托车上班。",
+        "pinyin": "Tā qí mótuōchē shàngbān.",
+        "arti": "Dia naik sepeda motor ke kantor."
+      },
+      "audio": "kata/6469-6258-8f66"
+    },
+    {
+      "hanzi": "机动车",
+      "pinyin": "jīdòngchē",
+      "arti": "kendaraan bermotor",
+      "contoh": {
+        "hanzi": "这条路不许机动车进入。",
+        "pinyin": "Zhè tiáo lù bùxǔ jīdòngchē jìnrù.",
+        "arti": "Kendaraan bermotor dilarang masuk jalan ini."
+      }
+    },
+    {
+      "hanzi": "货车",
+      "pinyin": "huòchē",
+      "arti": "truk barang",
+      "contoh": {
+        "hanzi": "货车停在工厂门口。",
+        "pinyin": "Huòchē tíng zài gōngchǎng ménkǒu.",
+        "arti": "Truk barang berhenti di depan pabrik."
+      }
+    },
+    {
+      "hanzi": "客车",
+      "pinyin": "kèchē",
+      "arti": "bus penumpang",
+      "contoh": {
+        "hanzi": "这辆客车去北京。",
+        "pinyin": "Zhè liàng kèchē qù Běijīng.",
+        "arti": "Bus ini ke Beijing."
+      },
+      "audio": "kata/5ba2-8f66"
+    },
+    {
+      "hanzi": "轮船",
+      "pinyin": "lúnchuán",
+      "arti": "kapal besar",
+      "contoh": {
+        "hanzi": "我们坐轮船去岛上。",
+        "pinyin": "Wǒmen zuò lúnchuán qù dǎo shang.",
+        "arti": "Kami naik kapal ke pulau."
+      },
+      "audio": "kata/8f6e-8239"
+    },
+    {
+      "hanzi": "船只",
+      "pinyin": "chuánzhī",
+      "arti": "kapal-kapal",
+      "contoh": {
+        "hanzi": "港口里停着很多船只。",
+        "pinyin": "Gǎngkǒu li tíng zhe hěn duō chuánzhī.",
+        "arti": "Di pelabuhan berlabuh banyak kapal."
+      },
+      "audio": "kata/8239-53ea"
+    },
+    {
+      "hanzi": "艘",
+      "pinyin": "sōu",
+      "arti": "kata penggolong untuk kapal",
+      "contoh": {
+        "hanzi": "海上有一艘大船。",
+        "pinyin": "Hǎi shang yǒu yì sōu dà chuán.",
+        "arti": "Di laut ada sebuah kapal besar."
+      },
+      "audio": "suku/sou1"
+    },
+    {
+      "hanzi": "港口",
+      "pinyin": "gǎngkǒu",
+      "arti": "pelabuhan",
+      "contoh": {
+        "hanzi": "这是中国最大的港口。",
+        "pinyin": "Zhè shì Zhōngguó zuì dà de gǎngkǒu.",
+        "arti": "Ini pelabuhan terbesar di Tiongkok."
+      },
+      "audio": "kata/6e2f-53e3"
+    },
+    {
+      "hanzi": "码头",
+      "pinyin": "mǎtóu",
+      "arti": "dermaga",
+      "contoh": {
+        "hanzi": "他在码头等船。",
+        "pinyin": "Tā zài mǎtóu děng chuán.",
+        "arti": "Dia menunggu kapal di dermaga."
+      },
+      "audio": "kata/7801-5934"
+    },
+    {
+      "hanzi": "航空",
+      "pinyin": "hángkōng",
+      "arti": "penerbangan",
+      "contoh": {
+        "hanzi": "他在航空公司工作。",
+        "pinyin": "Tā zài hángkōng gōngsī gōngzuò.",
+        "arti": "Dia bekerja di maskapai penerbangan."
+      },
+      "audio": "kata/822a-7a7a"
+    },
+    {
+      "hanzi": "轨道",
+      "pinyin": "guǐdào",
+      "arti": "rel; orbit",
+      "contoh": {
+        "hanzi": "地铁轨道正在维修。",
+        "pinyin": "Dìtiě guǐdào zhèngzài wéixiū.",
+        "arti": "Rel MRT sedang diperbaiki."
+      },
+      "audio": "kata/8f68-9053"
+    },
+    {
+      "hanzi": "桥梁",
+      "pinyin": "qiáoliáng",
+      "arti": "jembatan (bangunan)",
+      "contoh": {
+        "hanzi": "这座桥梁有一百年历史。",
+        "pinyin": "Zhè zuò qiáoliáng yǒu yì bǎi nián lìshǐ.",
+        "arti": "Jembatan ini berusia seratus tahun."
+      },
+      "audio": "kata/6865-6881"
+    },
+    {
+      "hanzi": "路面",
+      "pinyin": "lùmiàn",
+      "arti": "permukaan jalan",
+      "contoh": {
+        "hanzi": "雪后路面很滑。",
+        "pinyin": "Xuě hòu lùmiàn hěn huá.",
+        "arti": "Setelah turun salju permukaan jalan licin."
+      },
+      "audio": "kata/8def-9762"
+    },
+    {
+      "hanzi": "路况",
+      "pinyin": "lùkuàng",
+      "arti": "kondisi jalan",
+      "contoh": {
+        "hanzi": "今天路况很好。",
+        "pinyin": "Jīntiān lùkuàng hěn hǎo.",
+        "arti": "Kondisi jalan hari ini baik."
+      }
+    },
+    {
+      "hanzi": "路程",
+      "pinyin": "lùchéng",
+      "arti": "jarak tempuh",
+      "contoh": {
+        "hanzi": "从这里到学校有十公里的路程。",
+        "pinyin": "Cóng zhèlǐ dào xuéxiào yǒu shí gōnglǐ de lùchéng.",
+        "arti": "Jarak dari sini ke sekolah sepuluh kilometer."
+      },
+      "audio": "kata/8def-7a0b"
+    },
+    {
+      "hanzi": "人行道",
+      "pinyin": "rénxíngdào",
+      "arti": "trotoar",
+      "contoh": {
+        "hanzi": "请走人行道。",
+        "pinyin": "Qǐng zǒu rénxíngdào.",
+        "arti": "Silakan berjalan di trotoar."
+      }
+    },
+    {
+      "hanzi": "拐弯",
+      "pinyin": "guǎiwān",
+      "arti": "membelok",
+      "contoh": {
+        "hanzi": "前面路口拐弯就到了。",
+        "pinyin": "Qiánmiàn lùkǒu guǎiwān jiù dào le.",
+        "arti": "Belok di persimpangan depan, langsung sampai."
+      }
+    },
+    {
+      "hanzi": "拐",
+      "pinyin": "guǎi",
+      "arti": "berbelok",
+      "contoh": {
+        "hanzi": "往左拐就是银行。",
+        "pinyin": "Wǎng zuǒ guǎi jiù shì yínháng.",
+        "arti": "Belok kiri, di situ banknya."
+      },
+      "audio": "suku/guai3"
+    },
+    {
+      "hanzi": "刹车",
+      "pinyin": "shāchē",
+      "arti": "mengerem; rem",
+      "contoh": {
+        "hanzi": "他马上刹车了。",
+        "pinyin": "Tā mǎshàng shāchē le.",
+        "arti": "Dia segera mengerem."
+      },
+      "audio": "kata/5239-8f66"
+    },
+    {
+      "hanzi": "倒车",
+      "pinyin": "dǎochē",
+      "arti": "berganti kendaraan; transit",
+      "contoh": {
+        "hanzi": "坐地铁去那儿不用倒车。",
+        "pinyin": "Zuò dìtiě qù nàr búyòng dǎochē.",
+        "arti": "Naik MRT ke sana tidak perlu berganti kendaraan."
+      }
+    },
+    {
+      "hanzi": "时速",
+      "pinyin": "shísù",
+      "arti": "kecepatan per jam",
+      "contoh": {
+        "hanzi": "高铁时速三百公里。",
+        "pinyin": "Gāotiě shísù sān bǎi gōnglǐ.",
+        "arti": "Kecepatan kereta cepat tiga ratus kilometer per jam."
+      }
+    },
+    {
+      "hanzi": "畅通",
+      "pinyin": "chàngtōng",
+      "arti": "lancar (lalu lintas)",
+      "contoh": {
+        "hanzi": "这条路一直很畅通。",
+        "pinyin": "Zhè tiáo lù yìzhí hěn chàngtōng.",
+        "arti": "Jalan ini selalu lancar."
+      },
+      "audio": "kata/7545-901a"
+    },
+    {
+      "hanzi": "通道",
+      "pinyin": "tōngdào",
+      "arti": "jalan tembus; lorong lewat",
+      "contoh": {
+        "hanzi": "这是安全通道。",
+        "pinyin": "Zhè shì ānquán tōngdào.",
+        "arti": "Ini jalur evakuasi."
+      },
+      "audio": "kata/901a-9053"
+    },
+    {
+      "hanzi": "抵达",
+      "pinyin": "dǐdá",
+      "arti": "tiba di (resmi)",
+      "contoh": {
+        "hanzi": "飞机准时抵达北京。",
+        "pinyin": "Fēijī zhǔnshí dǐdá Běijīng.",
+        "arti": "Pesawat tiba di Beijing tepat waktu."
+      },
+      "audio": "kata/62b5-8fbe"
+    }
+  ]
+}

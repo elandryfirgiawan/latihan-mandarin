@@ -1,0 +1,274 @@
+{
+  "id": "urusan-kerja",
+  "judul": "Mencari dan menjalani kerja",
+  "ringkasan": "Melamar, merekrut, giliran jaga, dan lembur.",
+  "tataBahasa": [
+    {
+      "judul": "Wakil dengan 副",
+      "pola": "副 + jabatan",
+      "isi": "副 di depan jabatan berarti “wakil”. Sebagai kata penggolong, artinya “sepasang”.",
+      "contoh": [
+        {
+          "hanzi": "他是公司的副经理。",
+          "pinyin": "Tā shì gōngsī de fù jīnglǐ.",
+          "arti": "Dia wakil manajer perusahaan."
+        },
+        {
+          "hanzi": "今天副校长来了。",
+          "pinyin": "Jīntiān fù xiàozhǎng lái le.",
+          "arti": "Hari ini wakil kepala sekolah datang."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "求职",
+      "pinyin": "qiúzhí",
+      "arti": "mencari pekerjaan",
+      "contoh": {
+        "hanzi": "大学生求职不容易。",
+        "pinyin": "Dàxuéshēng qiúzhí bù róngyì.",
+        "arti": "Mahasiswa tidak mudah mencari pekerjaan."
+      }
+    },
+    {
+      "hanzi": "录用",
+      "pinyin": "lùyòng",
+      "arti": "menerima sebagai pegawai",
+      "contoh": {
+        "hanzi": "他被一家大公司录用了。",
+        "pinyin": "Tā bèi yì jiā dà gōngsī lùyòng le.",
+        "arti": "Dia diterima bekerja di perusahaan besar."
+      },
+      "audio": "kata/5f55-7528"
+    },
+    {
+      "hanzi": "招",
+      "pinyin": "zhāo",
+      "arti": "merekrut; melambai",
+      "contoh": {
+        "hanzi": "我们公司在招人。",
+        "pinyin": "Wǒmen gōngsī zài zhāo rén.",
+        "arti": "Perusahaan kami sedang merekrut orang."
+      },
+      "audio": "suku/zhao1"
+    },
+    {
+      "hanzi": "招收",
+      "pinyin": "zhāoshōu",
+      "arti": "menerima (siswa, pegawai)",
+      "contoh": {
+        "hanzi": "学校今年招收五百名学生。",
+        "pinyin": "Xuéxiào jīnnián zhāoshōu wǔ bǎi míng xuésheng.",
+        "arti": "Sekolah tahun ini menerima lima ratus siswa."
+      },
+      "audio": "kata/62db-6536"
+    },
+    {
+      "hanzi": "从业",
+      "pinyin": "cóngyè",
+      "arti": "berkecimpung di suatu bidang",
+      "contoh": {
+        "hanzi": "他从业已经二十年了。",
+        "pinyin": "Tā cóngyè yǐjīng èrshí nián le.",
+        "arti": "Dia sudah dua puluh tahun berkecimpung di bidang ini."
+      }
+    },
+    {
+      "hanzi": "兼职",
+      "pinyin": "jiānzhí",
+      "arti": "kerja paruh waktu; rangkap jabatan",
+      "contoh": {
+        "hanzi": "她周末在咖啡店兼职。",
+        "pinyin": "Tā zhōumò zài kāfēidiàn jiānzhí.",
+        "arti": "Dia kerja paruh waktu di kafe pada akhir pekan."
+      }
+    },
+    {
+      "hanzi": "值班",
+      "pinyin": "zhíbān",
+      "arti": "piket; bertugas jaga",
+      "contoh": {
+        "hanzi": "今晚谁值班？",
+        "pinyin": "Jīnwǎn shéi zhíbān?",
+        "arti": "Siapa yang piket malam ini?"
+      },
+      "audio": "kata/503c-73ed"
+    },
+    {
+      "hanzi": "打卡",
+      "pinyin": "dǎkǎ",
+      "arti": "absen masuk; mencatat kehadiran",
+      "contoh": {
+        "hanzi": "上班要先打卡。",
+        "pinyin": "Shàngbān yào xiān dǎkǎ.",
+        "arti": "Masuk kerja harus absen dahulu."
+      }
+    },
+    {
+      "hanzi": "分工",
+      "pinyin": "fēngōng",
+      "arti": "membagi tugas",
+      "contoh": {
+        "hanzi": "我们分工合作，很快就完成了。",
+        "pinyin": "Wǒmen fēngōng hézuò, hěn kuài jiù wánchéng le.",
+        "arti": "Kami berbagi tugas dan cepat selesai."
+      },
+      "audio": "kata/5206-5de5"
+    },
+    {
+      "hanzi": "调动",
+      "pinyin": "diàodòng",
+      "arti": "memindahkan; mengerahkan",
+      "contoh": {
+        "hanzi": "他的工作有了调动。",
+        "pinyin": "Tā de gōngzuò yǒu le diàodòng.",
+        "arti": "Dia dipindahtugaskan."
+      },
+      "audio": "kata/8c03-52a8"
+    },
+    {
+      "hanzi": "指挥",
+      "pinyin": "zhǐhuī",
+      "arti": "memimpin; mengomandani",
+      "contoh": {
+        "hanzi": "警察在路口指挥交通。",
+        "pinyin": "Jǐngchá zài lùkǒu zhǐhuī jiāotōng.",
+        "arti": "Polisi mengatur lalu lintas di persimpangan."
+      },
+      "audio": "kata/6307-6325"
+    },
+    {
+      "hanzi": "指示",
+      "pinyin": "zhǐshì",
+      "arti": "petunjuk; memberi instruksi",
+      "contoh": {
+        "hanzi": "请按照老师的指示做。",
+        "pinyin": "Qǐng ànzhào lǎoshī de zhǐshì zuò.",
+        "arti": "Lakukan sesuai petunjuk guru."
+      },
+      "audio": "kata/6307-793a"
+    },
+    {
+      "hanzi": "汇报",
+      "pinyin": "huìbào",
+      "arti": "melapor (ke atasan)",
+      "contoh": {
+        "hanzi": "他向经理汇报工作。",
+        "pinyin": "Tā xiàng jīnglǐ huìbào gōngzuò.",
+        "arti": "Dia melaporkan pekerjaannya kepada manajer."
+      },
+      "audio": "kata/6c47-62a5"
+    },
+    {
+      "hanzi": "转交",
+      "pinyin": "zhuǎnjiāo",
+      "arti": "menyampaikan; menitipkan",
+      "contoh": {
+        "hanzi": "请把这封信转交给他。",
+        "pinyin": "Qǐng bǎ zhè fēng xìn zhuǎnjiāo gěi tā.",
+        "arti": "Tolong sampaikan surat ini kepadanya."
+      },
+      "audio": "kata/8f6c-4ea4"
+    },
+    {
+      "hanzi": "委托",
+      "pinyin": "wěituō",
+      "arti": "menguasakan; menitipkan urusan",
+      "contoh": {
+        "hanzi": "我委托朋友卖房子。",
+        "pinyin": "Wǒ wěituō péngyou mài fángzi.",
+        "arti": "Saya menguasakan penjualan rumah kepada teman."
+      },
+      "audio": "kata/59d4-6258"
+    },
+    {
+      "hanzi": "代理",
+      "pinyin": "dàilǐ",
+      "arti": "bertindak mewakili; keagenan",
+      "contoh": {
+        "hanzi": "他代理经理的工作。",
+        "pinyin": "Tā dàilǐ jīnglǐ de gōngzuò.",
+        "arti": "Dia mewakili pekerjaan manajer."
+      },
+      "audio": "kata/4ee3-7406"
+    },
+    {
+      "hanzi": "事务",
+      "pinyin": "shìwù",
+      "arti": "urusan (kantor)",
+      "contoh": {
+        "hanzi": "他每天要处理很多事务。",
+        "pinyin": "Tā měi tiān yào chǔlǐ hěn duō shìwù.",
+        "arti": "Setiap hari dia mengurus banyak urusan."
+      },
+      "audio": "kata/4e8b-52a1"
+    },
+    {
+      "hanzi": "事项",
+      "pinyin": "shìxiàng",
+      "arti": "butir hal",
+      "contoh": {
+        "hanzi": "请看注意事项。",
+        "pinyin": "Qǐng kàn zhùyì shìxiàng.",
+        "arti": "Silakan baca hal-hal yang perlu diperhatikan."
+      },
+      "audio": "kata/4e8b-9879"
+    },
+    {
+      "hanzi": "流程",
+      "pinyin": "liúchéng",
+      "arti": "alur kerja",
+      "contoh": {
+        "hanzi": "申请的流程很简单。",
+        "pinyin": "Shēnqǐng de liúchéng hěn jiǎndān.",
+        "arti": "Alur pengajuannya sederhana."
+      }
+    },
+    {
+      "hanzi": "期限",
+      "pinyin": "qīxiàn",
+      "arti": "batas waktu",
+      "contoh": {
+        "hanzi": "合同的期限是两年。",
+        "pinyin": "Hétóng de qīxiàn shì liǎng nián.",
+        "arti": "Jangka waktu kontraknya dua tahun."
+      },
+      "audio": "kata/671f-9650"
+    },
+    {
+      "hanzi": "截止",
+      "pinyin": "jiézhǐ",
+      "arti": "berakhir (batas waktu)",
+      "contoh": {
+        "hanzi": "报名今天截止。",
+        "pinyin": "Bàomíng jīntiān jiézhǐ.",
+        "arti": "Pendaftaran ditutup hari ini."
+      },
+      "audio": "kata/622a-6b62"
+    },
+    {
+      "hanzi": "拖延",
+      "pinyin": "tuōyán",
+      "arti": "menunda-nunda",
+      "contoh": {
+        "hanzi": "他做事总是拖延。",
+        "pinyin": "Tā zuòshì zǒngshì tuōyán.",
+        "arti": "Dia selalu menunda-nunda pekerjaan."
+      },
+      "audio": "kata/62d6-5ef6"
+    },
+    {
+      "hanzi": "繁忙",
+      "pinyin": "fánmáng",
+      "arti": "padat kesibukan",
+      "contoh": {
+        "hanzi": "他的工作非常繁忙。",
+        "pinyin": "Tā de gōngzuò fēicháng fánmáng.",
+        "arti": "Pekerjaannya sangat padat."
+      },
+      "audio": "kata/7e41-5fd9"
+    }
+  ]
+}

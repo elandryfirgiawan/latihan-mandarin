@@ -1,0 +1,288 @@
+{
+  "id": "perusahaan",
+  "judul": "Perusahaan dan perdagangan",
+  "ringkasan": "Pabrikan, transaksi, laba rugi, dan pasar.",
+  "tataBahasa": [
+    {
+      "judul": "Beralih menjadi dengan 由…转",
+      "pola": "由 + awal + 转 + akhir",
+      "isi": "由 menandai titik awal perubahan. Pola ini lazim dalam berita ekonomi.",
+      "contoh": [
+        {
+          "hanzi": "天气由冷转暖。",
+          "pinyin": "Tiānqì yóu lěng zhuǎn nuǎn.",
+          "arti": "Cuaca berubah dari dingin menjadi hangat."
+        },
+        {
+          "hanzi": "他由失败转向成功。",
+          "pinyin": "Tā yóu shībài zhuǎnxiàng chénggōng.",
+          "arti": "Dia beralih dari kegagalan ke kesuksesan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "厂家",
+      "pinyin": "chǎngjiā",
+      "arti": "pihak pabrik",
+      "contoh": {
+        "hanzi": "我们直接跟厂家联系。",
+        "pinyin": "Wǒmen zhíjiē gēn chǎngjiā liánxì.",
+        "arti": "Kami langsung menghubungi pihak pabrik."
+      },
+      "audio": "kata/5382-5bb6"
+    },
+    {
+      "hanzi": "厂商",
+      "pinyin": "chǎngshāng",
+      "arti": "perusahaan produsen",
+      "contoh": {
+        "hanzi": "很多厂商参加了展览。",
+        "pinyin": "Hěn duō chǎngshāng cānjiā le zhǎnlǎn.",
+        "arti": "Banyak produsen ikut pameran."
+      },
+      "audio": "kata/5382-5546"
+    },
+    {
+      "hanzi": "集团",
+      "pinyin": "jítuán",
+      "arti": "grup perusahaan",
+      "contoh": {
+        "hanzi": "他在一家大集团工作。",
+        "pinyin": "Tā zài yì jiā dà jítuán gōngzuò.",
+        "arti": "Dia bekerja di grup perusahaan besar."
+      },
+      "audio": "kata/96c6-56e2"
+    },
+    {
+      "hanzi": "贸易",
+      "pinyin": "màoyì",
+      "arti": "perdagangan",
+      "contoh": {
+        "hanzi": "两国之间的贸易增长很快。",
+        "pinyin": "Liǎng guó zhījiān de màoyì zēngzhǎng hěn kuài.",
+        "arti": "Perdagangan kedua negara tumbuh pesat."
+      },
+      "audio": "kata/8d38-6613"
+    },
+    {
+      "hanzi": "经商",
+      "pinyin": "jīngshāng",
+      "arti": "berbisnis; berdagang",
+      "contoh": {
+        "hanzi": "他家三代人都经商。",
+        "pinyin": "Tā jiā sān dài rén dōu jīngshāng.",
+        "arti": "Tiga generasi keluarganya berdagang."
+      },
+      "audio": "kata/7ecf-5546"
+    },
+    {
+      "hanzi": "成交",
+      "pinyin": "chéngjiāo",
+      "arti": "transaksi disepakati",
+      "contoh": {
+        "hanzi": "这套房子昨天成交了。",
+        "pinyin": "Zhè tào fángzi zuótiān chéngjiāo le.",
+        "arti": "Rumah ini terjual kemarin."
+      },
+      "audio": "kata/6210-4ea4"
+    },
+    {
+      "hanzi": "谈判",
+      "pinyin": "tánpàn",
+      "arti": "berunding; negosiasi",
+      "contoh": {
+        "hanzi": "双方正在谈判。",
+        "pinyin": "Shuāngfāng zhèngzài tánpàn.",
+        "arti": "Kedua pihak sedang berunding."
+      },
+      "audio": "kata/8c08-5224"
+    },
+    {
+      "hanzi": "采购",
+      "pinyin": "cǎigòu",
+      "arti": "membeli dalam jumlah besar",
+      "contoh": {
+        "hanzi": "他负责采购办公用品。",
+        "pinyin": "Tā fùzé cǎigòu bàngōng yòngpǐn.",
+        "arti": "Dia bertanggung jawab membeli perlengkapan kantor."
+      },
+      "audio": "kata/91c7-8d2d"
+    },
+    {
+      "hanzi": "收购",
+      "pinyin": "shōugòu",
+      "arti": "membeli; mengakuisisi",
+      "contoh": {
+        "hanzi": "那家公司被收购了。",
+        "pinyin": "Nà jiā gōngsī bèi shōugòu le.",
+        "arti": "Perusahaan itu diakuisisi."
+      },
+      "audio": "kata/6536-8d2d"
+    },
+    {
+      "hanzi": "供应",
+      "pinyin": "gōngyìng",
+      "arti": "memasok; persediaan",
+      "contoh": {
+        "hanzi": "这里全天供应热水。",
+        "pinyin": "Zhèlǐ quántiān gōngyìng rèshuǐ.",
+        "arti": "Di sini air panas tersedia sepanjang hari."
+      },
+      "audio": "kata/4f9b-5e94"
+    },
+    {
+      "hanzi": "供给",
+      "pinyin": "gōngjǐ",
+      "arti": "menyuplai",
+      "contoh": {
+        "hanzi": "身体需要足够的能量供给。",
+        "pinyin": "Shēntǐ xūyào zúgòu de néngliàng gōngjǐ.",
+        "arti": "Tubuh perlu suplai energi yang cukup."
+      },
+      "audio": "kata/4f9b-7ed9"
+    },
+    {
+      "hanzi": "亏损",
+      "pinyin": "kuīsǔn",
+      "arti": "merugi",
+      "contoh": {
+        "hanzi": "公司去年亏损了。",
+        "pinyin": "Gōngsī qùnián kuīsǔn le.",
+        "arti": "Perusahaan merugi tahun lalu."
+      },
+      "audio": "kata/4e8f-635f"
+    },
+    {
+      "hanzi": "破产",
+      "pinyin": "pòchǎn",
+      "arti": "bangkrut",
+      "contoh": {
+        "hanzi": "那家工厂破产了。",
+        "pinyin": "Nà jiā gōngchǎng pòchǎn le.",
+        "arti": "Pabrik itu bangkrut."
+      },
+      "audio": "kata/7834-4ea7"
+    },
+    {
+      "hanzi": "倒闭",
+      "pinyin": "dǎobì",
+      "arti": "gulung tikar",
+      "contoh": {
+        "hanzi": "很多小店倒闭了。",
+        "pinyin": "Hěn duō xiǎo diàn dǎobì le.",
+        "arti": "Banyak toko kecil gulung tikar."
+      },
+      "audio": "kata/5012-95ed"
+    },
+    {
+      "hanzi": "运营",
+      "pinyin": "yùnyíng",
+      "arti": "mengoperasikan (usaha)",
+      "contoh": {
+        "hanzi": "这条地铁明年开始运营。",
+        "pinyin": "Zhè tiáo dìtiě míngnián kāishǐ yùnyíng.",
+        "arti": "Jalur MRT ini mulai beroperasi tahun depan."
+      }
+    },
+    {
+      "hanzi": "上市",
+      "pinyin": "shàngshì",
+      "arti": "masuk pasar; melantai di bursa",
+      "contoh": {
+        "hanzi": "新手机下个月上市。",
+        "pinyin": "Xīn shǒujī xià gè yuè shàngshì.",
+        "arti": "Ponsel baru dipasarkan bulan depan."
+      }
+    },
+    {
+      "hanzi": "资本",
+      "pinyin": "zīběn",
+      "arti": "modal",
+      "contoh": {
+        "hanzi": "开公司需要资本。",
+        "pinyin": "Kāi gōngsī xūyào zīběn.",
+        "arti": "Mendirikan perusahaan perlu modal."
+      },
+      "audio": "kata/8d44-672c"
+    },
+    {
+      "hanzi": "资产",
+      "pinyin": "zīchǎn",
+      "arti": "aset",
+      "contoh": {
+        "hanzi": "这家公司的资产很多。",
+        "pinyin": "Zhè jiā gōngsī de zīchǎn hěn duō.",
+        "arti": "Aset perusahaan ini banyak."
+      },
+      "audio": "kata/8d44-4ea7"
+    },
+    {
+      "hanzi": "金融",
+      "pinyin": "jīnróng",
+      "arti": "keuangan (sektor)",
+      "contoh": {
+        "hanzi": "上海是金融中心。",
+        "pinyin": "Shànghǎi shì jīnróng zhōngxīn.",
+        "arti": "Shanghai adalah pusat keuangan."
+      },
+      "audio": "kata/91d1-878d"
+    },
+    {
+      "hanzi": "财务",
+      "pinyin": "cáiwù",
+      "arti": "keuangan (administrasi)",
+      "contoh": {
+        "hanzi": "她在公司管财务。",
+        "pinyin": "Tā zài gōngsī guǎn cáiwù.",
+        "arti": "Dia mengurus keuangan perusahaan."
+      },
+      "audio": "kata/8d22-52a1"
+    },
+    {
+      "hanzi": "会计",
+      "pinyin": "kuàijì",
+      "arti": "akuntan; akuntansi",
+      "contoh": {
+        "hanzi": "我姐姐是会计。",
+        "pinyin": "Wǒ jiějie shì kuàijì.",
+        "arti": "Kakak saya akuntan."
+      },
+      "audio": "kata/4f1a-8ba1"
+    },
+    {
+      "hanzi": "基金",
+      "pinyin": "jījīn",
+      "arti": "dana; reksa dana",
+      "contoh": {
+        "hanzi": "他们成立了一个教育基金。",
+        "pinyin": "Tāmen chénglì le yí gè jiàoyù jījīn.",
+        "arti": "Mereka mendirikan dana pendidikan."
+      },
+      "audio": "kata/57fa-91d1"
+    },
+    {
+      "hanzi": "货币",
+      "pinyin": "huòbì",
+      "arti": "mata uang",
+      "contoh": {
+        "hanzi": "这个国家用什么货币？",
+        "pinyin": "Zhège guójiā yòng shénme huòbì?",
+        "arti": "Mata uang apa yang dipakai negara ini?"
+      },
+      "audio": "kata/8d27-5e01"
+    },
+    {
+      "hanzi": "流通",
+      "pinyin": "liútōng",
+      "arti": "beredar",
+      "contoh": {
+        "hanzi": "这种货币已经不流通了。",
+        "pinyin": "Zhè zhǒng huòbì yǐjīng bù liútōng le.",
+        "arti": "Mata uang ini sudah tidak beredar."
+      },
+      "audio": "kata/6d41-901a"
+    }
+  ]
+}

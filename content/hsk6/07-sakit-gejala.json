@@ -1,0 +1,273 @@
+{
+  "id": "sakit-gejala",
+  "judul": "Sakit dan gejala",
+  "ringkasan": "Menular, meradang, gatal, bengkak, dan pusing.",
+  "tataBahasa": [
+    {
+      "judul": "Terkena sesuatu dengan 中 zhòng",
+      "pola": "中 zhòng + hal buruk atau sasaran",
+      "isi": "中 dibaca zhòng saat berarti “terkena” atau “tepat mengenai”, seperti pada 中毒, 中暑, dan 中奖.",
+      "contoh": [
+        {
+          "hanzi": "他中了病毒。",
+          "pinyin": "Tā zhòng le bìngdú.",
+          "arti": "Dia terkena virus."
+        },
+        {
+          "hanzi": "你猜中了！",
+          "pinyin": "Nǐ cāi zhòng le!",
+          "arti": "Tebakanmu tepat!"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "病毒",
+      "pinyin": "bìngdú",
+      "arti": "virus",
+      "contoh": {
+        "hanzi": "这种病毒传染得很快。",
+        "pinyin": "Zhè zhǒng bìngdú chuánrǎn de hěn kuài.",
+        "arti": "Virus ini menular dengan cepat."
+      },
+      "audio": "kata/75c5-6bd2"
+    },
+    {
+      "hanzi": "细菌",
+      "pinyin": "xìjūn",
+      "arti": "bakteri",
+      "contoh": {
+        "hanzi": "手上有很多细菌。",
+        "pinyin": "Shǒu shang yǒu hěn duō xìjūn.",
+        "arti": "Di tangan ada banyak bakteri."
+      },
+      "audio": "kata/7ec6-83cc"
+    },
+    {
+      "hanzi": "传染",
+      "pinyin": "chuánrǎn",
+      "arti": "menular",
+      "contoh": {
+        "hanzi": "感冒会传染给别人。",
+        "pinyin": "Gǎnmào huì chuánrǎn gěi biérén.",
+        "arti": "Flu bisa menular ke orang lain."
+      },
+      "audio": "kata/4f20-67d3"
+    },
+    {
+      "hanzi": "传染病",
+      "pinyin": "chuánrǎnbìng",
+      "arti": "penyakit menular",
+      "contoh": {
+        "hanzi": "冬天容易得传染病。",
+        "pinyin": "Dōngtiān róngyì dé chuánrǎnbìng.",
+        "arti": "Musim dingin mudah terkena penyakit menular."
+      }
+    },
+    {
+      "hanzi": "感染",
+      "pinyin": "gǎnrǎn",
+      "arti": "terinfeksi",
+      "contoh": {
+        "hanzi": "他的伤口感染了。",
+        "pinyin": "Tā de shāngkǒu gǎnrǎn le.",
+        "arti": "Lukanya terinfeksi."
+      },
+      "audio": "kata/611f-67d3"
+    },
+    {
+      "hanzi": "伤口",
+      "pinyin": "shāngkǒu",
+      "arti": "luka terbuka",
+      "contoh": {
+        "hanzi": "别让伤口碰到水。",
+        "pinyin": "Bié ràng shāngkǒu pèng dào shuǐ.",
+        "arti": "Jangan sampai lukanya terkena air."
+      },
+      "audio": "kata/4f24-53e3"
+    },
+    {
+      "hanzi": "发病",
+      "pinyin": "fābìng",
+      "arti": "jatuh sakit; kambuh",
+      "contoh": {
+        "hanzi": "这种病春天容易发病。",
+        "pinyin": "Zhè zhǒng bìng chūntiān róngyì fābìng.",
+        "arti": "Penyakit ini mudah kambuh pada musim semi."
+      },
+      "audio": "kata/53d1-75c5"
+    },
+    {
+      "hanzi": "发炎",
+      "pinyin": "fāyán",
+      "arti": "meradang",
+      "contoh": {
+        "hanzi": "我的嗓子发炎了。",
+        "pinyin": "Wǒ de sǎngzi fāyán le.",
+        "arti": "Tenggorokan saya meradang."
+      },
+      "audio": "kata/53d1-708e"
+    },
+    {
+      "hanzi": "炎症",
+      "pinyin": "yánzhèng",
+      "arti": "peradangan",
+      "contoh": {
+        "hanzi": "吃药以后炎症好多了。",
+        "pinyin": "Chī yào yǐhòu yánzhèng hǎo duō le.",
+        "arti": "Setelah minum obat peradangannya jauh membaik."
+      }
+    },
+    {
+      "hanzi": "肺炎",
+      "pinyin": "fèiyán",
+      "arti": "radang paru-paru",
+      "contoh": {
+        "hanzi": "他得了肺炎，正在住院。",
+        "pinyin": "Tā dé le fèiyán, zhèngzài zhùyuàn.",
+        "arti": "Dia terkena radang paru-paru dan sedang dirawat inap."
+      },
+      "audio": "kata/80ba-708e"
+    },
+    {
+      "hanzi": "症状",
+      "pinyin": "zhèngzhuàng",
+      "arti": "gejala penyakit",
+      "contoh": {
+        "hanzi": "你有什么症状？",
+        "pinyin": "Nǐ yǒu shénme zhèngzhuàng?",
+        "arti": "Apa gejala yang Anda rasakan?"
+      },
+      "audio": "kata/75c7-72b6"
+    },
+    {
+      "hanzi": "恶心",
+      "pinyin": "ěxin",
+      "arti": "mual; menjijikkan",
+      "contoh": {
+        "hanzi": "我有点儿恶心。",
+        "pinyin": "Wǒ yǒudiǎnr ěxin.",
+        "arti": "Saya agak mual."
+      },
+      "audio": "kata/6076-5fc3"
+    },
+    {
+      "hanzi": "晕",
+      "pinyin": "yūn",
+      "arti": "pusing; pingsan",
+      "contoh": {
+        "hanzi": "我头很晕，想躺一会儿。",
+        "pinyin": "Wǒ tóu hěn yūn, xiǎng tǎng yíhuìr.",
+        "arti": "Kepala saya pusing, ingin berbaring sebentar."
+      },
+      "audio": "suku/yun1"
+    },
+    {
+      "hanzi": "晕车",
+      "pinyin": "yùnchē",
+      "arti": "mabuk perjalanan",
+      "contoh": {
+        "hanzi": "她坐车容易晕车。",
+        "pinyin": "Tā zuò chē róngyì yùnchē.",
+        "arti": "Dia mudah mabuk perjalanan."
+      }
+    },
+    {
+      "hanzi": "中暑",
+      "pinyin": "zhòngshǔ",
+      "arti": "kena sengatan panas",
+      "contoh": {
+        "hanzi": "天太热，小心中暑。",
+        "pinyin": "Tiān tài rè, xiǎoxīn zhòngshǔ.",
+        "arti": "Cuaca panas sekali, hati-hati kena sengatan panas."
+      }
+    },
+    {
+      "hanzi": "中毒",
+      "pinyin": "zhòngdú",
+      "arti": "keracunan",
+      "contoh": {
+        "hanzi": "他吃坏东西中毒了。",
+        "pinyin": "Tā chī huài dōngxi zhòngdú le.",
+        "arti": "Dia keracunan karena makan makanan rusak."
+      }
+    },
+    {
+      "hanzi": "毒",
+      "pinyin": "dú",
+      "arti": "racun; beracun",
+      "contoh": {
+        "hanzi": "这种花有毒。",
+        "pinyin": "Zhè zhǒng huā yǒu dú.",
+        "arti": "Bunga ini beracun."
+      },
+      "audio": "suku/du2"
+    },
+    {
+      "hanzi": "肿",
+      "pinyin": "zhǒng",
+      "arti": "bengkak",
+      "contoh": {
+        "hanzi": "他的脚肿了。",
+        "pinyin": "Tā de jiǎo zhǒng le.",
+        "arti": "Kakinya bengkak."
+      },
+      "audio": "suku/zhong3"
+    },
+    {
+      "hanzi": "痒",
+      "pinyin": "yǎng",
+      "arti": "gatal",
+      "contoh": {
+        "hanzi": "我的背很痒。",
+        "pinyin": "Wǒ de bèi hěn yǎng.",
+        "arti": "Punggung saya gatal."
+      },
+      "audio": "suku/yang3"
+    },
+    {
+      "hanzi": "吐",
+      "pinyin": "tù",
+      "arti": "muntah; meludah",
+      "contoh": {
+        "hanzi": "他晕车，吐了两次。",
+        "pinyin": "Tā yùnchē, tù le liǎng cì.",
+        "arti": "Dia mabuk perjalanan dan muntah dua kali."
+      },
+      "audio": "suku/tu4"
+    },
+    {
+      "hanzi": "疲劳",
+      "pinyin": "píláo",
+      "arti": "letih; kelelahan",
+      "contoh": {
+        "hanzi": "他看起来很疲劳。",
+        "pinyin": "Tā kàn qǐlái hěn píláo.",
+        "arti": "Dia terlihat letih."
+      },
+      "audio": "kata/75b2-52b3"
+    },
+    {
+      "hanzi": "不适",
+      "pinyin": "búshì",
+      "arti": "tidak enak badan; tidak nyaman",
+      "contoh": {
+        "hanzi": "如有不适，请马上告诉医生。",
+        "pinyin": "Rú yǒu búshì, qǐng mǎshàng gàosu yīshēng.",
+        "arti": "Jika merasa tidak enak badan, segera beri tahu dokter."
+      }
+    },
+    {
+      "hanzi": "近视",
+      "pinyin": "jìnshì",
+      "arti": "rabun jauh",
+      "contoh": {
+        "hanzi": "他近视，要戴眼镜。",
+        "pinyin": "Tā jìnshì, yào dài yǎnjìng.",
+        "arti": "Dia rabun jauh dan harus memakai kacamata."
+      },
+      "audio": "kata/8fd1-89c6"
+    }
+  ]
+}
