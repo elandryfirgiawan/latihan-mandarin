@@ -1,0 +1,211 @@
+{
+  "id": "bahasa",
+  "judul": "Bahasa dan kemampuan",
+  "ringkasan": "Bisa, boleh, tahu, dan ingin.",
+  "tataBahasa": [
+    {
+      "judul": "Tiga macam “bisa”",
+      "pola": "会 / 能 / 可以 + kata kerja",
+      "isi": "会 untuk kemampuan yang dipelajari, 能 untuk mampu atau sempat, dan 可以 untuk izin.",
+      "contoh": [
+        {
+          "hanzi": "我会写汉字。",
+          "pinyin": "Wǒ huì xiě Hànzì.",
+          "arti": "Saya bisa menulis Hanzi."
+        },
+        {
+          "hanzi": "我可以坐这儿吗？",
+          "pinyin": "Wǒ kěyǐ zuò zhèr ma?",
+          "arti": "Boleh saya duduk di sini?"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "中国",
+      "pinyin": "Zhōngguó",
+      "arti": "Tiongkok",
+      "contoh": {
+        "hanzi": "我想去中国。",
+        "pinyin": "Wǒ xiǎng qù Zhōngguó.",
+        "arti": "Saya ingin ke Tiongkok."
+      }
+    },
+    {
+      "hanzi": "中文",
+      "pinyin": "Zhōngwén",
+      "arti": "bahasa Mandarin (lisan dan tulisan)",
+      "contoh": {
+        "hanzi": "这是中文书。",
+        "pinyin": "Zhè shì Zhōngwén shū.",
+        "arti": "Ini buku berbahasa Mandarin."
+      },
+      "audio": "kata/4e2d-6587"
+    },
+    {
+      "hanzi": "汉语",
+      "pinyin": "Hànyǔ",
+      "arti": "bahasa Mandarin",
+      "contoh": {
+        "hanzi": "你会说汉语吗？",
+        "pinyin": "Nǐ huì shuō Hànyǔ ma?",
+        "arti": "Apakah kamu bisa berbahasa Mandarin?"
+      },
+      "audio": "kata/6c49-8bed"
+    },
+    {
+      "hanzi": "汉字",
+      "pinyin": "Hànzì",
+      "arti": "Hanzi; aksara Mandarin",
+      "contoh": {
+        "hanzi": "汉字很漂亮。",
+        "pinyin": "Hànzì hěn piàoliang.",
+        "arti": "Hanzi itu indah."
+      },
+      "audio": "kata/6c49-5b57"
+    },
+    {
+      "hanzi": "国",
+      "pinyin": "guó",
+      "arti": "negara",
+      "contoh": {
+        "hanzi": "你是哪国人？",
+        "pinyin": "Nǐ shì nǎ guó rén?",
+        "arti": "Kamu orang negara mana?"
+      },
+      "audio": "suku/guo2"
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "arti": "berkata; berbicara",
+      "contoh": {
+        "hanzi": "他说什么？",
+        "pinyin": "Tā shuō shénme?",
+        "arti": "Dia bilang apa?"
+      },
+      "audio": "suku/shuo1"
+    },
+    {
+      "hanzi": "说话",
+      "pinyin": "shuōhuà",
+      "arti": "berbicara",
+      "contoh": {
+        "hanzi": "他们在说话。",
+        "pinyin": "Tāmen zài shuōhuà.",
+        "arti": "Mereka sedang berbicara."
+      }
+    },
+    {
+      "hanzi": "听",
+      "pinyin": "tīng",
+      "arti": "mendengarkan",
+      "contoh": {
+        "hanzi": "我在听老师说话。",
+        "pinyin": "Wǒ zài tīng lǎoshī shuōhuà.",
+        "arti": "Saya sedang mendengarkan guru berbicara."
+      },
+      "audio": "suku/ting1"
+    },
+    {
+      "hanzi": "听见",
+      "pinyin": "tīngjiàn",
+      "arti": "terdengar; mendengar",
+      "contoh": {
+        "hanzi": "你听见了吗？",
+        "pinyin": "Nǐ tīngjiàn le ma?",
+        "arti": "Kamu dengar?"
+      },
+      "audio": "kata/542c-89c1"
+    },
+    {
+      "hanzi": "会",
+      "pinyin": "huì",
+      "arti": "bisa (karena belajar); akan",
+      "contoh": {
+        "hanzi": "她会开车。",
+        "pinyin": "Tā huì kāichē.",
+        "arti": "Dia bisa menyetir."
+      },
+      "audio": "suku/hui4"
+    },
+    {
+      "hanzi": "能",
+      "pinyin": "néng",
+      "arti": "bisa; mampu; sempat",
+      "contoh": {
+        "hanzi": "你明天能来吗？",
+        "pinyin": "Nǐ míngtiān néng lái ma?",
+        "arti": "Kamu bisa datang besok?"
+      },
+      "audio": "suku/neng2"
+    },
+    {
+      "hanzi": "可以",
+      "pinyin": "kěyǐ",
+      "arti": "boleh; bisa",
+      "contoh": {
+        "hanzi": "我可以坐这儿吗？",
+        "pinyin": "Wǒ kěyǐ zuò zhèr ma?",
+        "arti": "Boleh saya duduk di sini?"
+      },
+      "audio": "kata/53ef-4ee5"
+    },
+    {
+      "hanzi": "知道",
+      "pinyin": "zhīdào",
+      "arti": "tahu",
+      "contoh": {
+        "hanzi": "我知道他是谁。",
+        "pinyin": "Wǒ zhīdào tā shì shéi.",
+        "arti": "Saya tahu siapa dia."
+      },
+      "audio": "kata/77e5-9053"
+    },
+    {
+      "hanzi": "觉得",
+      "pinyin": "juéde",
+      "arti": "merasa; berpendapat",
+      "contoh": {
+        "hanzi": "我觉得汉语很好听。",
+        "pinyin": "Wǒ juéde Hànyǔ hěn hǎotīng.",
+        "arti": "Menurut saya bahasa Mandarin enak didengar."
+      },
+      "audio": "kata/89c9-5f97"
+    },
+    {
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "arti": "ingin; berpikir; rindu",
+      "contoh": {
+        "hanzi": "我想学中文。",
+        "pinyin": "Wǒ xiǎng xué Zhōngwén.",
+        "arti": "Saya ingin belajar bahasa Mandarin."
+      },
+      "audio": "suku/xiang3"
+    },
+    {
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "arti": "apa",
+      "contoh": {
+        "hanzi": "你在做什么？",
+        "pinyin": "Nǐ zài zuò shénme?",
+        "arti": "Kamu sedang apa?"
+      },
+      "audio": "kata/4ec0-4e48"
+    },
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "arti": "bagaimana (caranya); mengapa",
+      "contoh": {
+        "hanzi": "这个菜怎么做？",
+        "pinyin": "Zhège cài zěnme zuò?",
+        "arti": "Bagaimana cara membuat masakan ini?"
+      },
+      "audio": "kata/600e-4e48"
+    }
+  ]
+}

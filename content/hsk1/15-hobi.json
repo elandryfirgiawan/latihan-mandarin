@@ -1,0 +1,246 @@
+{
+  "id": "hobi",
+  "judul": "Hobi dan menggambarkan sesuatu",
+  "ringkasan": "Menonton, bernyanyi, bermain, serta besar, kecil, dan indah.",
+  "tataBahasa": [
+    {
+      "judul": "Menilai cara melakukan sesuatu",
+      "pola": "kata kerja + 得 + 很 + kata sifat",
+      "isi": "得 (de) menghubungkan kata kerja dengan penilaiannya. Bunyinya sama dengan 的, tetapi hurufnya berbeda.",
+      "contoh": [
+        {
+          "hanzi": "她唱得很好。",
+          "pinyin": "Tā chàng de hěn hǎo.",
+          "arti": "Dia menyanyi dengan bagus."
+        },
+        {
+          "hanzi": "你说得很好。",
+          "pinyin": "Nǐ shuō de hěn hǎo.",
+          "arti": "Kamu berbicara dengan baik."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan",
+      "arti": "suka",
+      "contoh": {
+        "hanzi": "你喜欢什么？",
+        "pinyin": "Nǐ xǐhuan shénme?",
+        "arti": "Kamu suka apa?"
+      },
+      "audio": "kata/559c-6b22"
+    },
+    {
+      "hanzi": "看",
+      "pinyin": "kàn",
+      "arti": "melihat; menonton; membaca",
+      "contoh": {
+        "hanzi": "我在看书。",
+        "pinyin": "Wǒ zài kàn shū.",
+        "arti": "Saya sedang membaca buku."
+      },
+      "audio": "suku/kan4"
+    },
+    {
+      "hanzi": "看见",
+      "pinyin": "kànjiàn",
+      "arti": "terlihat; melihat",
+      "contoh": {
+        "hanzi": "我看见他了。",
+        "pinyin": "Wǒ kànjiàn tā le.",
+        "arti": "Saya melihatnya."
+      },
+      "audio": "kata/770b-89c1"
+    },
+    {
+      "hanzi": "见",
+      "pinyin": "jiàn",
+      "arti": "bertemu; melihat",
+      "contoh": {
+        "hanzi": "我想见你。",
+        "pinyin": "Wǒ xiǎng jiàn nǐ.",
+        "arti": "Saya ingin bertemu denganmu."
+      },
+      "audio": "suku/jian4"
+    },
+    {
+      "hanzi": "唱",
+      "pinyin": "chàng",
+      "arti": "menyanyi",
+      "contoh": {
+        "hanzi": "你会唱中文歌吗？",
+        "pinyin": "Nǐ huì chàng Zhōngwén gē ma?",
+        "arti": "Kamu bisa menyanyikan lagu Mandarin?"
+      },
+      "audio": "suku/chang4"
+    },
+    {
+      "hanzi": "歌",
+      "pinyin": "gē",
+      "arti": "lagu",
+      "contoh": {
+        "hanzi": "这个歌很好听。",
+        "pinyin": "Zhège gē hěn hǎotīng.",
+        "arti": "Lagu ini enak didengar."
+      },
+      "audio": "suku/ge1"
+    },
+    {
+      "hanzi": "电影",
+      "pinyin": "diànyǐng",
+      "arti": "film",
+      "contoh": {
+        "hanzi": "我们去看电影吧。",
+        "pinyin": "Wǒmen qù kàn diànyǐng ba.",
+        "arti": "Ayo kita menonton film."
+      },
+      "audio": "kata/7535-5f71"
+    },
+    {
+      "hanzi": "电影院",
+      "pinyin": "diànyǐngyuàn",
+      "arti": "bioskop",
+      "contoh": {
+        "hanzi": "电影院在哪里？",
+        "pinyin": "Diànyǐngyuàn zài nǎlǐ?",
+        "arti": "Bioskop di mana?"
+      },
+      "audio": "kata/7535-5f71-9662"
+    },
+    {
+      "hanzi": "玩",
+      "pinyin": "wán",
+      "arti": "bermain",
+      "contoh": {
+        "hanzi": "孩子们在外边玩。",
+        "pinyin": "Háizimen zài wàibian wán.",
+        "arti": "Anak-anak bermain di luar."
+      },
+      "audio": "suku/wan2"
+    },
+    {
+      "hanzi": "好玩儿",
+      "pinyin": "hǎowánr",
+      "arti": "seru; menyenangkan",
+      "contoh": {
+        "hanzi": "这里很好玩儿。",
+        "pinyin": "Zhèlǐ hěn hǎowánr.",
+        "arti": "Tempat ini seru."
+      },
+      "audio": "kata/597d-73a9-513f"
+    },
+    {
+      "hanzi": "好看",
+      "pinyin": "hǎokàn",
+      "arti": "bagus dilihat; menarik",
+      "contoh": {
+        "hanzi": "这个电影很好看。",
+        "pinyin": "Zhège diànyǐng hěn hǎokàn.",
+        "arti": "Film ini bagus."
+      },
+      "audio": "kata/597d-770b"
+    },
+    {
+      "hanzi": "好听",
+      "pinyin": "hǎotīng",
+      "arti": "enak didengar",
+      "contoh": {
+        "hanzi": "她唱歌很好听。",
+        "pinyin": "Tā chànggē hěn hǎotīng.",
+        "arti": "Nyanyiannya enak didengar."
+      },
+      "audio": "kata/597d-542c"
+    },
+    {
+      "hanzi": "漂亮",
+      "pinyin": "piàoliang",
+      "arti": "cantik; indah",
+      "contoh": {
+        "hanzi": "你的衣服真漂亮。",
+        "pinyin": "Nǐ de yīfu zhēn piàoliang.",
+        "arti": "Bajumu sungguh cantik."
+      },
+      "audio": "kata/6f02-4eae"
+    },
+    {
+      "hanzi": "高兴",
+      "pinyin": "gāoxìng",
+      "arti": "senang",
+      "contoh": {
+        "hanzi": "认识你很高兴。",
+        "pinyin": "Rènshi nǐ hěn gāoxìng.",
+        "arti": "Senang berkenalan denganmu."
+      },
+      "audio": "kata/9ad8-5174"
+    },
+    {
+      "hanzi": "大",
+      "pinyin": "dà",
+      "arti": "besar",
+      "contoh": {
+        "hanzi": "中国很大。",
+        "pinyin": "Zhōngguó hěn dà.",
+        "arti": "Tiongkok itu luas."
+      },
+      "audio": "suku/da4"
+    },
+    {
+      "hanzi": "小",
+      "pinyin": "xiǎo",
+      "arti": "kecil",
+      "contoh": {
+        "hanzi": "这个杯子太小了。",
+        "pinyin": "Zhège bēizi tài xiǎo le.",
+        "arti": "Gelas ini terlalu kecil."
+      },
+      "audio": "suku/xiao3"
+    },
+    {
+      "hanzi": "多",
+      "pinyin": "duō",
+      "arti": "banyak",
+      "contoh": {
+        "hanzi": "我有很多书。",
+        "pinyin": "Wǒ yǒu hěn duō shū.",
+        "arti": "Saya punya banyak buku."
+      },
+      "audio": "suku/duo1"
+    },
+    {
+      "hanzi": "少",
+      "pinyin": "shǎo",
+      "arti": "sedikit",
+      "contoh": {
+        "hanzi": "今天人很少。",
+        "pinyin": "Jīntiān rén hěn shǎo.",
+        "arti": "Hari ini orangnya sedikit."
+      },
+      "audio": "suku/shao3"
+    },
+    {
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "arti": "melakukan; membuat",
+      "contoh": {
+        "hanzi": "你会做中国菜吗？",
+        "pinyin": "Nǐ huì zuò Zhōngguó cài ma?",
+        "arti": "Kamu bisa membuat masakan Tiongkok?"
+      },
+      "audio": "suku/zuo4"
+    },
+    {
+      "hanzi": "事",
+      "pinyin": "shì",
+      "arti": "urusan; hal",
+      "contoh": {
+        "hanzi": "我今天有事。",
+        "pinyin": "Wǒ jīntiān yǒu shì.",
+        "arti": "Hari ini saya ada urusan."
+      },
+      "audio": "suku/shi4"
+    }
+  ]
+}

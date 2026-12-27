@@ -1,0 +1,242 @@
+{
+  "id": "orang",
+  "judul": "Orang dan kata ganti",
+  "ringkasan": "Saya, kamu, dia, kami, dan siapa milik siapa.",
+  "tataBahasa": [
+    {
+      "judul": "Kepemilikan dengan 的",
+      "pola": "pemilik + 的 + benda",
+      "isi": "Urutannya terbalik dari bahasa Indonesia: pemilik disebut lebih dulu. Untuk keluarga dan orang dekat, 的 boleh dihilangkan.",
+      "contoh": [
+        {
+          "hanzi": "我的书",
+          "pinyin": "wǒ de shū",
+          "arti": "buku saya"
+        },
+        {
+          "hanzi": "我妈妈",
+          "pinyin": "wǒ māma",
+          "arti": "ibu saya"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "他",
+      "pinyin": "tā",
+      "arti": "dia (laki-laki)",
+      "contoh": {
+        "hanzi": "他是中国人。",
+        "pinyin": "Tā shì Zhōngguórén.",
+        "arti": "Dia orang Tiongkok."
+      },
+      "audio": "suku/ta1"
+    },
+    {
+      "hanzi": "她",
+      "pinyin": "tā",
+      "arti": "dia (perempuan)",
+      "contoh": {
+        "hanzi": "她是我姐姐。",
+        "pinyin": "Tā shì wǒ jiějie.",
+        "arti": "Dia kakak perempuan saya."
+      },
+      "audio": "suku/ta1"
+    },
+    {
+      "hanzi": "它",
+      "pinyin": "tā",
+      "arti": "ia; dia (benda atau hewan)",
+      "contoh": {
+        "hanzi": "我有一只猫，它很小。",
+        "pinyin": "Wǒ yǒu yì zhī māo, tā hěn xiǎo.",
+        "arti": "Saya punya seekor kucing, ia kecil."
+      },
+      "audio": "suku/ta1"
+    },
+    {
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "arti": "kami; kita",
+      "contoh": {
+        "hanzi": "我们是朋友。",
+        "pinyin": "Wǒmen shì péngyou.",
+        "arti": "Kami berteman."
+      },
+      "audio": "kata/6211-4eec"
+    },
+    {
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "arti": "kalian",
+      "contoh": {
+        "hanzi": "你们去哪儿？",
+        "pinyin": "Nǐmen qù nǎr?",
+        "arti": "Kalian mau ke mana?"
+      },
+      "audio": "kata/4f60-4eec"
+    },
+    {
+      "hanzi": "他们",
+      "pinyin": "tāmen",
+      "arti": "mereka",
+      "contoh": {
+        "hanzi": "他们都是学生。",
+        "pinyin": "Tāmen dōu shì xuéshēng.",
+        "arti": "Mereka semua pelajar."
+      },
+      "audio": "kata/4ed6-4eec"
+    },
+    {
+      "hanzi": "她们",
+      "pinyin": "tāmen",
+      "arti": "mereka (semua perempuan)",
+      "contoh": {
+        "hanzi": "她们在唱歌。",
+        "pinyin": "Tāmen zài chànggē.",
+        "arti": "Mereka sedang bernyanyi."
+      },
+      "audio": "kata/5979-4eec"
+    },
+    {
+      "hanzi": "它们",
+      "pinyin": "tāmen",
+      "arti": "mereka (benda atau hewan)",
+      "contoh": {
+        "hanzi": "它们是我的狗。",
+        "pinyin": "Tāmen shì wǒ de gǒu.",
+        "arti": "Mereka anjing saya."
+      },
+      "audio": "kata/5b83-4eec"
+    },
+    {
+      "hanzi": "们",
+      "pinyin": "men",
+      "arti": "akhiran jamak untuk orang",
+      "contoh": {
+        "hanzi": "老师们都很忙。",
+        "pinyin": "Lǎoshīmen dōu hěn máng.",
+        "arti": "Para guru semuanya sibuk."
+      }
+    },
+    {
+      "hanzi": "人",
+      "pinyin": "rén",
+      "arti": "orang",
+      "contoh": {
+        "hanzi": "这里人很多。",
+        "pinyin": "Zhèlǐ rén hěn duō.",
+        "arti": "Di sini banyak orang."
+      },
+      "audio": "suku/ren2"
+    },
+    {
+      "hanzi": "大家",
+      "pinyin": "dàjiā",
+      "arti": "semua orang",
+      "contoh": {
+        "hanzi": "大家好！",
+        "pinyin": "Dàjiā hǎo!",
+        "arti": "Halo semuanya!"
+      },
+      "audio": "kata/5927-5bb6"
+    },
+    {
+      "hanzi": "朋友",
+      "pinyin": "péngyou",
+      "arti": "teman",
+      "contoh": {
+        "hanzi": "他是我的好朋友。",
+        "pinyin": "Tā shì wǒ de hǎo péngyou.",
+        "arti": "Dia teman baik saya."
+      },
+      "audio": "kata/670b-53cb"
+    },
+    {
+      "hanzi": "男朋友",
+      "pinyin": "nánpéngyou",
+      "arti": "pacar (laki-laki)",
+      "contoh": {
+        "hanzi": "她男朋友是医生。",
+        "pinyin": "Tā nánpéngyou shì yīshēng.",
+        "arti": "Pacarnya seorang dokter."
+      }
+    },
+    {
+      "hanzi": "女朋友",
+      "pinyin": "nǚpéngyou",
+      "arti": "pacar (perempuan)",
+      "contoh": {
+        "hanzi": "我没有女朋友。",
+        "pinyin": "Wǒ méiyǒu nǚpéngyou.",
+        "arti": "Saya tidak punya pacar."
+      }
+    },
+    {
+      "hanzi": "小朋友",
+      "pinyin": "xiǎopéngyǒu",
+      "arti": "anak kecil",
+      "contoh": {
+        "hanzi": "小朋友，你几岁？",
+        "pinyin": "Xiǎopéngyǒu, nǐ jǐ suì?",
+        "arti": "Adik kecil, umurmu berapa?"
+      },
+      "audio": "kata/5c0f-670b-53cb"
+    },
+    {
+      "hanzi": "男",
+      "pinyin": "nán",
+      "arti": "laki-laki",
+      "contoh": {
+        "hanzi": "那个男老师是谁？",
+        "pinyin": "Nàge nán lǎoshī shì shéi?",
+        "arti": "Siapa guru laki-laki itu?"
+      },
+      "audio": "suku/nan2"
+    },
+    {
+      "hanzi": "女",
+      "pinyin": "nǚ",
+      "arti": "perempuan",
+      "contoh": {
+        "hanzi": "我们学校有很多女学生。",
+        "pinyin": "Wǒmen xuéxiào yǒu hěn duō nǚ xuéshēng.",
+        "arti": "Sekolah kami punya banyak murid perempuan."
+      },
+      "audio": "suku/nv3"
+    },
+    {
+      "hanzi": "谁",
+      "pinyin": "shéi/shuí",
+      "arti": "siapa",
+      "contoh": {
+        "hanzi": "他是谁？",
+        "pinyin": "Tā shì shéi?",
+        "arti": "Dia siapa?"
+      },
+      "audio": "suku/shei2"
+    },
+    {
+      "hanzi": "的",
+      "pinyin": "de",
+      "arti": "partikel kepemilikan dan penjelas",
+      "contoh": {
+        "hanzi": "这是我的书。",
+        "pinyin": "Zhè shì wǒ de shū.",
+        "arti": "Ini buku saya."
+      }
+    },
+    {
+      "hanzi": "认识",
+      "pinyin": "rènshi",
+      "arti": "mengenal",
+      "contoh": {
+        "hanzi": "我认识他。",
+        "pinyin": "Wǒ rènshi tā.",
+        "arti": "Saya mengenalnya."
+      },
+      "audio": "kata/8ba4-8bc6"
+    }
+  ]
+}

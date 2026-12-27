@@ -1,0 +1,211 @@
+{
+  "id": "rumah",
+  "judul": "Rumah dan benda sehari-hari",
+  "ringkasan": "Letak benda, perabot, dan alat elektronik.",
+  "tataBahasa": [
+    {
+      "judul": "Letak benda",
+      "pola": "benda + 在 + tempat + 上 / 里 / 下",
+      "isi": "Kata posisi diletakkan sesudah tempatnya. “Di atas meja” menjadi “di meja atas”.",
+      "contoh": [
+        {
+          "hanzi": "书在桌子上。",
+          "pinyin": "Shū zài zhuōzi shang.",
+          "arti": "Buku ada di atas meja."
+        },
+        {
+          "hanzi": "杯子里有水。",
+          "pinyin": "Bēizi li yǒu shuǐ.",
+          "arti": "Di dalam gelas ada air."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "住",
+      "pinyin": "zhù",
+      "arti": "tinggal",
+      "contoh": {
+        "hanzi": "我住在中国。",
+        "pinyin": "Wǒ zhù zài Zhōngguó.",
+        "arti": "Saya tinggal di Tiongkok."
+      },
+      "audio": "suku/zhu4"
+    },
+    {
+      "hanzi": "房间",
+      "pinyin": "fángjiān",
+      "arti": "kamar",
+      "contoh": {
+        "hanzi": "我的房间很小。",
+        "pinyin": "Wǒ de fángjiān hěn xiǎo.",
+        "arti": "Kamar saya kecil."
+      },
+      "audio": "kata/623f-95f4"
+    },
+    {
+      "hanzi": "桌子",
+      "pinyin": "zhuōzi",
+      "arti": "meja",
+      "contoh": {
+        "hanzi": "书在桌子上。",
+        "pinyin": "Shū zài zhuōzi shang.",
+        "arti": "Buku ada di atas meja."
+      },
+      "audio": "kata/684c-5b50"
+    },
+    {
+      "hanzi": "椅子",
+      "pinyin": "yǐzi",
+      "arti": "kursi",
+      "contoh": {
+        "hanzi": "房间里有两个椅子。",
+        "pinyin": "Fángjiān li yǒu liǎng gè yǐzi.",
+        "arti": "Di dalam kamar ada dua kursi."
+      },
+      "audio": "kata/6905-5b50"
+    },
+    {
+      "hanzi": "电视",
+      "pinyin": "diànshì",
+      "arti": "televisi",
+      "contoh": {
+        "hanzi": "爸爸在看电视。",
+        "pinyin": "Bàba zài kàn diànshì.",
+        "arti": "Ayah sedang menonton televisi."
+      },
+      "audio": "kata/7535-89c6"
+    },
+    {
+      "hanzi": "电脑",
+      "pinyin": "diànnǎo",
+      "arti": "komputer",
+      "contoh": {
+        "hanzi": "我想买一个新电脑。",
+        "pinyin": "Wǒ xiǎng mǎi yí gè xīn diànnǎo.",
+        "arti": "Saya ingin membeli komputer baru."
+      },
+      "audio": "kata/7535-8111"
+    },
+    {
+      "hanzi": "手机",
+      "pinyin": "shǒujī",
+      "arti": "ponsel",
+      "contoh": {
+        "hanzi": "我的手机在哪儿？",
+        "pinyin": "Wǒ de shǒujī zài nǎr?",
+        "arti": "Ponsel saya di mana?"
+      }
+    },
+    {
+      "hanzi": "电话",
+      "pinyin": "diànhuà",
+      "arti": "telepon",
+      "contoh": {
+        "hanzi": "这是我的电话。",
+        "pinyin": "Zhè shì wǒ de diànhuà.",
+        "arti": "Ini telepon saya."
+      },
+      "audio": "kata/7535-8bdd"
+    },
+    {
+      "hanzi": "打电话",
+      "pinyin": "dǎ diànhuà",
+      "arti": "menelepon",
+      "contoh": {
+        "hanzi": "妈妈在打电话。",
+        "pinyin": "Māma zài dǎ diànhuà.",
+        "arti": "Ibu sedang menelepon."
+      }
+    },
+    {
+      "hanzi": "里",
+      "pinyin": "lǐ",
+      "arti": "dalam",
+      "contoh": {
+        "hanzi": "杯子里有水。",
+        "pinyin": "Bēizi li yǒu shuǐ.",
+        "arti": "Di dalam gelas ada air."
+      },
+      "audio": "suku/li3"
+    },
+    {
+      "hanzi": "外",
+      "pinyin": "wài",
+      "arti": "luar",
+      "contoh": {
+        "hanzi": "他在国外工作。",
+        "pinyin": "Tā zài guówài gōngzuò.",
+        "arti": "Dia bekerja di luar negeri."
+      },
+      "audio": "suku/wai4"
+    },
+    {
+      "hanzi": "外边",
+      "pinyin": "wàibian",
+      "arti": "di luar",
+      "contoh": {
+        "hanzi": "外边很冷。",
+        "pinyin": "Wàibian hěn lěng.",
+        "arti": "Di luar dingin."
+      },
+      "audio": "kata/5916-8fb9"
+    },
+    {
+      "hanzi": "边",
+      "pinyin": "biān",
+      "arti": "sisi; tepi",
+      "contoh": {
+        "hanzi": "他坐在我这边。",
+        "pinyin": "Tā zuò zài wǒ zhè biān.",
+        "arti": "Dia duduk di sisi saya."
+      },
+      "audio": "suku/bian1"
+    },
+    {
+      "hanzi": "上",
+      "pinyin": "shàng",
+      "arti": "atas; naik; menghadiri",
+      "contoh": {
+        "hanzi": "手机在桌子上。",
+        "pinyin": "Shǒujī zài zhuōzi shang.",
+        "arti": "Ponsel ada di atas meja."
+      },
+      "audio": "suku/shang4"
+    },
+    {
+      "hanzi": "下",
+      "pinyin": "xià",
+      "arti": "bawah; turun; berikutnya",
+      "contoh": {
+        "hanzi": "小狗在椅子下。",
+        "pinyin": "Xiǎo gǒu zài yǐzi xià.",
+        "arti": "Anak anjing ada di bawah kursi."
+      },
+      "audio": "suku/xia4"
+    },
+    {
+      "hanzi": "口",
+      "pinyin": "kǒu",
+      "arti": "mulut; kata penggolong anggota keluarga",
+      "contoh": {
+        "hanzi": "他家有三口人。",
+        "pinyin": "Tā jiā yǒu sān kǒu rén.",
+        "arti": "Keluarganya ada tiga orang."
+      },
+      "audio": "suku/kou3"
+    },
+    {
+      "hanzi": "本",
+      "pinyin": "běn",
+      "arti": "kata penggolong untuk buku",
+      "contoh": {
+        "hanzi": "桌子上有一本书。",
+        "pinyin": "Zhuōzi shang yǒu yì běn shū.",
+        "arti": "Di atas meja ada sebuah buku."
+      },
+      "audio": "suku/ben3"
+    }
+  ]
+}

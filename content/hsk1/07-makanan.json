@@ -1,0 +1,256 @@
+{
+  "id": "makanan",
+  "judul": "Makan dan minum",
+  "ringkasan": "Nama makanan, minuman, dan cara memesan.",
+  "tataBahasa": [
+    {
+      "judul": "Ingin dan mau",
+      "pola": "subjek + 想 / 要 + kata kerja",
+      "isi": "想 (xiǎng) menyatakan keinginan dengan halus. 要 (yào) lebih tegas dan biasa dipakai saat memesan.",
+      "contoh": [
+        {
+          "hanzi": "我想喝水。",
+          "pinyin": "Wǒ xiǎng hē shuǐ.",
+          "arti": "Saya ingin minum air."
+        },
+        {
+          "hanzi": "我要一个米饭。",
+          "pinyin": "Wǒ yào yí gè mǐfàn.",
+          "arti": "Saya pesan satu nasi."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "arti": "makan",
+      "contoh": {
+        "hanzi": "你想吃什么？",
+        "pinyin": "Nǐ xiǎng chī shénme?",
+        "arti": "Kamu ingin makan apa?"
+      },
+      "audio": "suku/chi1"
+    },
+    {
+      "hanzi": "喝",
+      "pinyin": "hē",
+      "arti": "minum",
+      "contoh": {
+        "hanzi": "我喜欢喝茶。",
+        "pinyin": "Wǒ xǐhuan hē chá.",
+        "arti": "Saya suka minum teh."
+      },
+      "audio": "suku/he1"
+    },
+    {
+      "hanzi": "饭",
+      "pinyin": "fàn",
+      "arti": "nasi; makanan",
+      "contoh": {
+        "hanzi": "我们去吃饭吧。",
+        "pinyin": "Wǒmen qù chī fàn ba.",
+        "arti": "Ayo kita pergi makan."
+      },
+      "audio": "suku/fan4"
+    },
+    {
+      "hanzi": "早饭",
+      "pinyin": "zǎofàn",
+      "arti": "sarapan",
+      "contoh": {
+        "hanzi": "你吃早饭了吗？",
+        "pinyin": "Nǐ chī zǎofàn le ma?",
+        "arti": "Kamu sudah sarapan?"
+      },
+      "audio": "kata/65e9-996d"
+    },
+    {
+      "hanzi": "午饭",
+      "pinyin": "wǔfàn",
+      "arti": "makan siang",
+      "contoh": {
+        "hanzi": "午饭吃饺子。",
+        "pinyin": "Wǔfàn chī jiǎozi.",
+        "arti": "Makan siangnya pangsit."
+      },
+      "audio": "kata/5348-996d"
+    },
+    {
+      "hanzi": "晚饭",
+      "pinyin": "wǎnfàn",
+      "arti": "makan malam",
+      "contoh": {
+        "hanzi": "妈妈在做晚饭。",
+        "pinyin": "Māma zài zuò wǎnfàn.",
+        "arti": "Ibu sedang membuat makan malam."
+      },
+      "audio": "kata/665a-996d"
+    },
+    {
+      "hanzi": "米饭",
+      "pinyin": "mǐfàn",
+      "arti": "nasi putih",
+      "contoh": {
+        "hanzi": "我要一个米饭。",
+        "pinyin": "Wǒ yào yí gè mǐfàn.",
+        "arti": "Saya pesan satu nasi."
+      },
+      "audio": "kata/7c73-996d"
+    },
+    {
+      "hanzi": "面条儿",
+      "pinyin": "miàntiáor",
+      "arti": "mi",
+      "contoh": {
+        "hanzi": "这里的面条儿很好吃。",
+        "pinyin": "Zhèlǐ de miàntiáor hěn hǎochī.",
+        "arti": "Mi di sini enak."
+      },
+      "audio": "kata/9762-6761-513f"
+    },
+    {
+      "hanzi": "面包",
+      "pinyin": "miànbāo",
+      "arti": "roti",
+      "contoh": {
+        "hanzi": "早上我吃面包。",
+        "pinyin": "Zǎoshang wǒ chī miànbāo.",
+        "arti": "Pagi hari saya makan roti."
+      },
+      "audio": "kata/9762-5305"
+    },
+    {
+      "hanzi": "包子",
+      "pinyin": "bāozi",
+      "arti": "bakpao",
+      "contoh": {
+        "hanzi": "包子多少钱一个？",
+        "pinyin": "Bāozi duōshao qián yí gè?",
+        "arti": "Bakpao berapa harganya satu?"
+      },
+      "audio": "kata/5305-5b50"
+    },
+    {
+      "hanzi": "饺子",
+      "pinyin": "jiǎozi",
+      "arti": "pangsit Tiongkok",
+      "contoh": {
+        "hanzi": "我会做饺子。",
+        "pinyin": "Wǒ huì zuò jiǎozi.",
+        "arti": "Saya bisa membuat pangsit."
+      },
+      "audio": "kata/997a-5b50"
+    },
+    {
+      "hanzi": "鸡蛋",
+      "pinyin": "jīdàn",
+      "arti": "telur ayam",
+      "contoh": {
+        "hanzi": "我买了十个鸡蛋。",
+        "pinyin": "Wǒ mǎi le shí gè jīdàn.",
+        "arti": "Saya membeli sepuluh telur."
+      },
+      "audio": "kata/9e21-86cb"
+    },
+    {
+      "hanzi": "菜",
+      "pinyin": "cài",
+      "arti": "lauk; masakan; sayur",
+      "contoh": {
+        "hanzi": "妈妈做的菜很好吃。",
+        "pinyin": "Māma zuò de cài hěn hǎochī.",
+        "arti": "Masakan Ibu enak."
+      },
+      "audio": "suku/cai4"
+    },
+    {
+      "hanzi": "水果",
+      "pinyin": "shuǐguǒ",
+      "arti": "buah",
+      "contoh": {
+        "hanzi": "你喜欢吃什么水果？",
+        "pinyin": "Nǐ xǐhuan chī shénme shuǐguǒ?",
+        "arti": "Kamu suka makan buah apa?"
+      },
+      "audio": "kata/6c34-679c"
+    },
+    {
+      "hanzi": "苹果",
+      "pinyin": "píngguǒ",
+      "arti": "apel",
+      "contoh": {
+        "hanzi": "这个苹果很大。",
+        "pinyin": "Zhège píngguǒ hěn dà.",
+        "arti": "Apel ini besar."
+      },
+      "audio": "kata/82f9-679c"
+    },
+    {
+      "hanzi": "牛奶",
+      "pinyin": "niúnǎi",
+      "arti": "susu sapi",
+      "contoh": {
+        "hanzi": "弟弟在喝牛奶。",
+        "pinyin": "Dìdi zài hē niúnǎi.",
+        "arti": "Adik laki-laki sedang minum susu."
+      },
+      "audio": "kata/725b-5976"
+    },
+    {
+      "hanzi": "茶",
+      "pinyin": "chá",
+      "arti": "teh",
+      "contoh": {
+        "hanzi": "请喝茶。",
+        "pinyin": "Qǐng hē chá.",
+        "arti": "Silakan minum teh."
+      },
+      "audio": "suku/cha2"
+    },
+    {
+      "hanzi": "水",
+      "pinyin": "shuǐ",
+      "arti": "air",
+      "contoh": {
+        "hanzi": "我想喝水。",
+        "pinyin": "Wǒ xiǎng hē shuǐ.",
+        "arti": "Saya ingin minum air."
+      },
+      "audio": "suku/shui3"
+    },
+    {
+      "hanzi": "杯子",
+      "pinyin": "bēizi",
+      "arti": "gelas; cangkir",
+      "contoh": {
+        "hanzi": "这个杯子是谁的？",
+        "pinyin": "Zhège bēizi shì shéi de?",
+        "arti": "Gelas ini milik siapa?"
+      },
+      "audio": "kata/676f-5b50"
+    },
+    {
+      "hanzi": "好吃",
+      "pinyin": "hǎochī",
+      "arti": "enak (makanan)",
+      "contoh": {
+        "hanzi": "中国菜很好吃。",
+        "pinyin": "Zhōngguó cài hěn hǎochī.",
+        "arti": "Masakan Tiongkok enak."
+      },
+      "audio": "kata/597d-5403"
+    },
+    {
+      "hanzi": "做饭",
+      "pinyin": "zuò fàn",
+      "arti": "memasak",
+      "contoh": {
+        "hanzi": "爸爸会做饭。",
+        "pinyin": "Bàba huì zuò fàn.",
+        "arti": "Ayah bisa memasak."
+      }
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": "jam",
+  "judul": "Jam dan kegiatan harian",
+  "ringkasan": "Menyebut jam, bagian hari, bangun, dan tidur.",
+  "tataBahasa": [
+    {
+      "judul": "Menyebut jam",
+      "pola": "angka + 点 + menit + 分",
+      "isi": "半 berarti lewat setengah jam. Hati-hati: 八点半 adalah 8.30, yang dalam bahasa Indonesia disebut “setengah sembilan”.",
+      "contoh": [
+        {
+          "hanzi": "九点十分",
+          "pinyin": "jiǔ diǎn shí fēn",
+          "arti": "pukul 9.10"
+        },
+        {
+          "hanzi": "八点半",
+          "pinyin": "bā diǎn bàn",
+          "arti": "pukul 8.30"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "arti": "pukul",
+      "contoh": {
+        "hanzi": "我七点吃早饭。",
+        "pinyin": "Wǒ qī diǎn chī zǎofàn.",
+        "arti": "Saya sarapan pukul tujuh."
+      },
+      "audio": "suku/dian3"
+    },
+    {
+      "hanzi": "分",
+      "pinyin": "fēn",
+      "arti": "menit (pada jam)",
+      "contoh": {
+        "hanzi": "现在九点十分。",
+        "pinyin": "Xiànzài jiǔ diǎn shí fēn.",
+        "arti": "Sekarang pukul sembilan lewat sepuluh."
+      },
+      "audio": "suku/fen1"
+    },
+    {
+      "hanzi": "分钟",
+      "pinyin": "fēnzhōng",
+      "arti": "menit (lamanya)",
+      "contoh": {
+        "hanzi": "我休息十分钟。",
+        "pinyin": "Wǒ xiūxi shí fēnzhōng.",
+        "arti": "Saya beristirahat sepuluh menit."
+      },
+      "audio": "kata/5206-949f"
+    },
+    {
+      "hanzi": "小时",
+      "pinyin": "xiǎoshí",
+      "arti": "jam (lamanya)",
+      "contoh": {
+        "hanzi": "我学习了一个小时。",
+        "pinyin": "Wǒ xuéxí le yí gè xiǎoshí.",
+        "arti": "Saya sudah belajar satu jam."
+      },
+      "audio": "kata/5c0f-65f6"
+    },
+    {
+      "hanzi": "早上",
+      "pinyin": "zǎoshang",
+      "arti": "pagi",
+      "contoh": {
+        "hanzi": "早上好！",
+        "pinyin": "Zǎoshang hǎo!",
+        "arti": "Selamat pagi!"
+      }
+    },
+    {
+      "hanzi": "上午",
+      "pinyin": "shàngwǔ",
+      "arti": "pagi menjelang siang",
+      "contoh": {
+        "hanzi": "他上午有课。",
+        "pinyin": "Tā shàngwǔ yǒu kè.",
+        "arti": "Dia ada kelas pagi ini."
+      },
+      "audio": "kata/4e0a-5348"
+    },
+    {
+      "hanzi": "中午",
+      "pinyin": "zhōngwǔ",
+      "arti": "tengah hari",
+      "contoh": {
+        "hanzi": "我们中午吃米饭。",
+        "pinyin": "Wǒmen zhōngwǔ chī mǐfàn.",
+        "arti": "Kami makan nasi tengah hari."
+      },
+      "audio": "kata/4e2d-5348"
+    },
+    {
+      "hanzi": "下午",
+      "pinyin": "xiàwǔ",
+      "arti": "siang; sore",
+      "contoh": {
+        "hanzi": "下午我去书店。",
+        "pinyin": "Xiàwǔ wǒ qù shūdiàn.",
+        "arti": "Sore ini saya ke toko buku."
+      },
+      "audio": "kata/4e0b-5348"
+    },
+    {
+      "hanzi": "晚上",
+      "pinyin": "wǎnshang",
+      "arti": "malam",
+      "contoh": {
+        "hanzi": "晚上我们看电视。",
+        "pinyin": "Wǎnshang wǒmen kàn diànshì.",
+        "arti": "Malam hari kami menonton televisi."
+      },
+      "audio": "kata/665a-4e0a"
+    },
+    {
+      "hanzi": "白天",
+      "pinyin": "báitiān",
+      "arti": "siang hari (saat terang)",
+      "contoh": {
+        "hanzi": "他白天睡觉，晚上工作。",
+        "pinyin": "Tā báitiān shuìjiào, wǎnshang gōngzuò.",
+        "arti": "Dia tidur siang hari dan bekerja malam hari."
+      },
+      "audio": "kata/767d-5929"
+    },
+    {
+      "hanzi": "早",
+      "pinyin": "zǎo",
+      "arti": "pagi-pagi; awal",
+      "contoh": {
+        "hanzi": "今天我起床很早。",
+        "pinyin": "Jīntiān wǒ qǐchuáng hěn zǎo.",
+        "arti": "Hari ini saya bangun pagi-pagi."
+      },
+      "audio": "suku/zao3"
+    },
+    {
+      "hanzi": "晚",
+      "pinyin": "wǎn",
+      "arti": "terlambat; larut",
+      "contoh": {
+        "hanzi": "太晚了，睡觉吧。",
+        "pinyin": "Tài wǎn le, shuìjiào ba.",
+        "arti": "Sudah larut, tidurlah."
+      },
+      "audio": "suku/wan3"
+    },
+    {
+      "hanzi": "起床",
+      "pinyin": "qǐchuáng",
+      "arti": "bangun tidur",
+      "contoh": {
+        "hanzi": "你几点起床？",
+        "pinyin": "Nǐ jǐ diǎn qǐchuáng?",
+        "arti": "Kamu bangun pukul berapa?"
+      },
+      "audio": "kata/8d77-5e8a"
+    },
+    {
+      "hanzi": "睡",
+      "pinyin": "shuì",
+      "arti": "tidur",
+      "contoh": {
+        "hanzi": "孩子睡了。",
+        "pinyin": "Háizi shuì le.",
+        "arti": "Anak itu sudah tidur."
+      },
+      "audio": "suku/shui4"
+    },
+    {
+      "hanzi": "睡觉",
+      "pinyin": "shuìjiào",
+      "arti": "tidur",
+      "contoh": {
+        "hanzi": "我十点睡觉。",
+        "pinyin": "Wǒ shí diǎn shuìjiào.",
+        "arti": "Saya tidur pukul sepuluh."
+      },
+      "audio": "kata/7761-89c9"
+    },
+    {
+      "hanzi": "休息",
+      "pinyin": "xiūxi",
+      "arti": "beristirahat",
+      "contoh": {
+        "hanzi": "你休息一下吧。",
+        "pinyin": "Nǐ xiūxi yíxià ba.",
+        "arti": "Istirahatlah sebentar."
+      },
+      "audio": "kata/4f11-606f"
+    },
+    {
+      "hanzi": "再",
+      "pinyin": "zài",
+      "arti": "lagi; kemudian",
+      "contoh": {
+        "hanzi": "请再说一下。",
+        "pinyin": "Qǐng zài shuō yíxià.",
+        "arti": "Tolong katakan sekali lagi."
+      },
+      "audio": "suku/zai4"
+    },
+    {
+      "hanzi": "正在",
+      "pinyin": "zhèngzài",
+      "arti": "sedang",
+      "contoh": {
+        "hanzi": "他正在吃饭。",
+        "pinyin": "Tā zhèngzài chī fàn.",
+        "arti": "Dia sedang makan."
+      },
+      "audio": "kata/6b63-5728"
+    }
+  ]
+}
