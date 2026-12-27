@@ -1,0 +1,224 @@
+{
+  "id": "letak",
+  "judul": "Letak dan jarak",
+  "ringkasan": "Kiri, kanan, depan, belakang, serta dekat dan jauh.",
+  "tataBahasa": [
+    {
+      "judul": "Menyebut jarak dengan 离",
+      "pola": "A + 离 + B + 远 / 近",
+      "isi": "离 (lí) menyatakan jarak antara dua tempat. Untuk bertanya seberapa jauh, pakai 多远. Di sini 多 berarti “seberapa”, bukan “banyak”.",
+      "contoh": [
+        {
+          "hanzi": "我家离学校很近。",
+          "pinyin": "Wǒ jiā lí xuéxiào hěn jìn.",
+          "arti": "Rumah saya dekat dari sekolah."
+        },
+        {
+          "hanzi": "你家离这儿多远？",
+          "pinyin": "Nǐ jiā lí zhèr duō yuǎn?",
+          "arti": "Seberapa jauh rumahmu dari sini?"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "左",
+      "pinyin": "zuǒ",
+      "arti": "kiri",
+      "contoh": {
+        "hanzi": "请往左走。",
+        "pinyin": "Qǐng wǎng zuǒ zǒu.",
+        "arti": "Silakan jalan ke arah kiri."
+      },
+      "audio": "suku/zuo3"
+    },
+    {
+      "hanzi": "左边",
+      "pinyin": "zuǒbian",
+      "arti": "sebelah kiri",
+      "contoh": {
+        "hanzi": "洗手间在左边。",
+        "pinyin": "Xǐshǒujiān zài zuǒbian.",
+        "arti": "Toilet ada di sebelah kiri."
+      },
+      "audio": "kata/5de6-8fb9"
+    },
+    {
+      "hanzi": "右",
+      "pinyin": "yòu",
+      "arti": "kanan",
+      "contoh": {
+        "hanzi": "往右走就到了。",
+        "pinyin": "Wǎng yòu zǒu jiù dào le.",
+        "arti": "Jalan ke kanan, langsung sampai."
+      },
+      "audio": "suku/you4"
+    },
+    {
+      "hanzi": "右边",
+      "pinyin": "yòubian",
+      "arti": "sebelah kanan",
+      "contoh": {
+        "hanzi": "我坐在他右边。",
+        "pinyin": "Wǒ zuò zài tā yòubian.",
+        "arti": "Saya duduk di sebelah kanannya."
+      },
+      "audio": "kata/53f3-8fb9"
+    },
+    {
+      "hanzi": "前面",
+      "pinyin": "qiánmiàn",
+      "arti": "bagian depan",
+      "contoh": {
+        "hanzi": "前面有一家饭馆。",
+        "pinyin": "Qiánmiàn yǒu yì jiā fànguǎn.",
+        "arti": "Di depan ada sebuah rumah makan."
+      },
+      "audio": "kata/524d-9762"
+    },
+    {
+      "hanzi": "后面",
+      "pinyin": "hòumiàn",
+      "arti": "bagian belakang",
+      "contoh": {
+        "hanzi": "学校后面是医院。",
+        "pinyin": "Xuéxiào hòumiàn shì yīyuàn.",
+        "arti": "Di belakang sekolah ada rumah sakit."
+      },
+      "audio": "kata/540e-9762"
+    },
+    {
+      "hanzi": "上面",
+      "pinyin": "shàngmiàn",
+      "arti": "bagian atas",
+      "contoh": {
+        "hanzi": "书上面有一个手机。",
+        "pinyin": "Shū shàngmiàn yǒu yí gè shǒujī.",
+        "arti": "Di atas buku ada sebuah ponsel."
+      },
+      "audio": "kata/4e0a-9762"
+    },
+    {
+      "hanzi": "下面",
+      "pinyin": "xiàmiàn",
+      "arti": "bagian bawah",
+      "contoh": {
+        "hanzi": "猫在桌子下面。",
+        "pinyin": "Māo zài zhuōzi xiàmiàn.",
+        "arti": "Kucing ada di bawah meja."
+      },
+      "audio": "kata/4e0b-9762"
+    },
+    {
+      "hanzi": "里面",
+      "pinyin": "lǐmiàn",
+      "arti": "bagian dalam",
+      "contoh": {
+        "hanzi": "包里面有什么？",
+        "pinyin": "Bāo lǐmiàn yǒu shénme?",
+        "arti": "Di dalam tas ada apa?"
+      },
+      "audio": "kata/91cc-9762"
+    },
+    {
+      "hanzi": "外面",
+      "pinyin": "wàimiàn",
+      "arti": "bagian luar",
+      "contoh": {
+        "hanzi": "外面很冷。",
+        "pinyin": "Wàimiàn hěn lěng.",
+        "arti": "Di luar dingin."
+      },
+      "audio": "kata/5916-9762"
+    },
+    {
+      "hanzi": "旁边",
+      "pinyin": "pángbiān",
+      "arti": "di samping; sebelah",
+      "contoh": {
+        "hanzi": "商店旁边有药店。",
+        "pinyin": "Shāngdiàn pángbiān yǒu yàodiàn.",
+        "arti": "Di samping toko ada apotek."
+      },
+      "audio": "kata/65c1-8fb9"
+    },
+    {
+      "hanzi": "面",
+      "pinyin": "miàn",
+      "arti": "akhiran penunjuk sisi",
+      "contoh": {
+        "hanzi": "我家在学校对面。",
+        "pinyin": "Wǒ jiā zài xuéxiào duìmiàn.",
+        "arti": "Rumah saya di seberang sekolah."
+      },
+      "audio": "suku/mian4"
+    },
+    {
+      "hanzi": "门",
+      "pinyin": "mén",
+      "arti": "pintu",
+      "contoh": {
+        "hanzi": "请开一下门。",
+        "pinyin": "Qǐng kāi yíxià mén.",
+        "arti": "Tolong buka pintunya."
+      },
+      "audio": "suku/men2"
+    },
+    {
+      "hanzi": "门口",
+      "pinyin": "ménkǒu",
+      "arti": "depan pintu; pintu masuk",
+      "contoh": {
+        "hanzi": "我在学校门口等你。",
+        "pinyin": "Wǒ zài xuéxiào ménkǒu děng nǐ.",
+        "arti": "Saya menunggumu di depan pintu sekolah."
+      },
+      "audio": "kata/95e8-53e3"
+    },
+    {
+      "hanzi": "近",
+      "pinyin": "jìn",
+      "arti": "dekat",
+      "contoh": {
+        "hanzi": "我家很近。",
+        "pinyin": "Wǒ jiā hěn jìn.",
+        "arti": "Rumah saya dekat."
+      },
+      "audio": "suku/jin4"
+    },
+    {
+      "hanzi": "远",
+      "pinyin": "yuǎn",
+      "arti": "jauh",
+      "contoh": {
+        "hanzi": "机场太远了。",
+        "pinyin": "Jīchǎng tài yuǎn le.",
+        "arti": "Bandara terlalu jauh."
+      },
+      "audio": "suku/yuan3"
+    },
+    {
+      "hanzi": "离",
+      "pinyin": "lí",
+      "arti": "berjarak dari",
+      "contoh": {
+        "hanzi": "我家离学校不远。",
+        "pinyin": "Wǒ jiā lí xuéxiào bù yuǎn.",
+        "arti": "Rumah saya tidak jauh dari sekolah."
+      },
+      "audio": "suku/li2"
+    },
+    {
+      "hanzi": "往",
+      "pinyin": "wǎng",
+      "arti": "ke arah",
+      "contoh": {
+        "hanzi": "请往前走。",
+        "pinyin": "Qǐng wǎng qián zǒu.",
+        "arti": "Silakan jalan ke depan."
+      },
+      "audio": "suku/wang3"
+    }
+  ]
+}

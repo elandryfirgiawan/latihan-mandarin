@@ -1,0 +1,208 @@
+{
+  "id": "transportasi",
+  "judul": "Transportasi dan bepergian",
+  "ringkasan": "Naik bus, kereta bawah tanah, dan pesawat.",
+  "tataBahasa": [
+    {
+      "judul": "Dari dan ke dengan 从…到",
+      "pola": "从 + asal + 到 + tujuan",
+      "isi": "从 (cóng) berarti dari dan 到 (dào) berarti sampai. Pola ini berlaku untuk tempat dan waktu, dan diletakkan sebelum kata kerja.",
+      "contoh": [
+        {
+          "hanzi": "我从学校到车站走路去。",
+          "pinyin": "Wǒ cóng xuéxiào dào chēzhàn zǒulù qù.",
+          "arti": "Saya berjalan kaki dari sekolah ke stasiun."
+        },
+        {
+          "hanzi": "我从八点到十点上课。",
+          "pinyin": "Wǒ cóng bā diǎn dào shí diǎn shàngkè.",
+          "arti": "Saya belajar dari pukul delapan sampai sepuluh."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "地铁",
+      "pinyin": "dìtiě",
+      "arti": "kereta bawah tanah; MRT",
+      "contoh": {
+        "hanzi": "我坐地铁上班。",
+        "pinyin": "Wǒ zuò dìtiě shàngbān.",
+        "arti": "Saya naik MRT ke tempat kerja."
+      },
+      "audio": "kata/5730-94c1"
+    },
+    {
+      "hanzi": "公交车",
+      "pinyin": "gōngjiāochē",
+      "arti": "bus kota",
+      "contoh": {
+        "hanzi": "公交车来了！",
+        "pinyin": "Gōngjiāochē lái le!",
+        "arti": "Busnya datang!"
+      }
+    },
+    {
+      "hanzi": "打车",
+      "pinyin": "dǎchē",
+      "arti": "naik taksi",
+      "contoh": {
+        "hanzi": "我们打车去吧。",
+        "pinyin": "Wǒmen dǎchē qù ba.",
+        "arti": "Kita naik taksi saja."
+      }
+    },
+    {
+      "hanzi": "车站",
+      "pinyin": "chēzhàn",
+      "arti": "stasiun; halte",
+      "contoh": {
+        "hanzi": "车站在哪儿？",
+        "pinyin": "Chēzhàn zài nǎr?",
+        "arti": "Di mana stasiunnya?"
+      },
+      "audio": "kata/8f66-7ad9"
+    },
+    {
+      "hanzi": "站",
+      "pinyin": "zhàn",
+      "arti": "stasiun; perhentian",
+      "contoh": {
+        "hanzi": "我们在下一站下车。",
+        "pinyin": "Wǒmen zài xià yí zhàn xià chē.",
+        "arti": "Kita turun di perhentian berikutnya."
+      },
+      "audio": "suku/zhan4"
+    },
+    {
+      "hanzi": "机场",
+      "pinyin": "jīchǎng",
+      "arti": "bandara",
+      "contoh": {
+        "hanzi": "他去机场了。",
+        "pinyin": "Tā qù jīchǎng le.",
+        "arti": "Dia pergi ke bandara."
+      },
+      "audio": "kata/673a-573a"
+    },
+    {
+      "hanzi": "机票",
+      "pinyin": "jīpiào",
+      "arti": "tiket pesawat",
+      "contoh": {
+        "hanzi": "机票很贵。",
+        "pinyin": "Jīpiào hěn guì.",
+        "arti": "Tiket pesawat mahal."
+      }
+    },
+    {
+      "hanzi": "票",
+      "pinyin": "piào",
+      "arti": "tiket",
+      "contoh": {
+        "hanzi": "你买票了吗？",
+        "pinyin": "Nǐ mǎi piào le ma?",
+        "arti": "Kamu sudah membeli tiket?"
+      },
+      "audio": "suku/piao4"
+    },
+    {
+      "hanzi": "路",
+      "pinyin": "lù",
+      "arti": "jalan",
+      "contoh": {
+        "hanzi": "这条路很长。",
+        "pinyin": "Zhè tiáo lù hěn cháng.",
+        "arti": "Jalan ini panjang."
+      },
+      "audio": "suku/lu4"
+    },
+    {
+      "hanzi": "路上",
+      "pinyin": "lùshang",
+      "arti": "di jalan; dalam perjalanan",
+      "contoh": {
+        "hanzi": "路上车很多。",
+        "pinyin": "Lùshang chē hěn duō.",
+        "arti": "Di jalan banyak mobil."
+      },
+      "audio": "kata/8def-4e0a"
+    },
+    {
+      "hanzi": "走",
+      "pinyin": "zǒu",
+      "arti": "berjalan; pergi",
+      "contoh": {
+        "hanzi": "我们走吧！",
+        "pinyin": "Wǒmen zǒu ba!",
+        "arti": "Ayo kita pergi!"
+      },
+      "audio": "suku/zou3"
+    },
+    {
+      "hanzi": "走路",
+      "pinyin": "zǒulù",
+      "arti": "berjalan kaki",
+      "contoh": {
+        "hanzi": "我每天走路去学校。",
+        "pinyin": "Wǒ měi tiān zǒulù qù xuéxiào.",
+        "arti": "Setiap hari saya berjalan kaki ke sekolah."
+      }
+    },
+    {
+      "hanzi": "飞",
+      "pinyin": "fēi",
+      "arti": "terbang",
+      "contoh": {
+        "hanzi": "小鸟飞走了。",
+        "pinyin": "Xiǎo niǎo fēi zǒu le.",
+        "arti": "Burung kecil itu terbang pergi."
+      },
+      "audio": "suku/fei1"
+    },
+    {
+      "hanzi": "从",
+      "pinyin": "cóng",
+      "arti": "dari",
+      "contoh": {
+        "hanzi": "你从哪里来？",
+        "pinyin": "Nǐ cóng nǎlǐ lái?",
+        "arti": "Kamu datang dari mana?"
+      },
+      "audio": "suku/cong2"
+    },
+    {
+      "hanzi": "旅游",
+      "pinyin": "lǚyóu",
+      "arti": "berwisata",
+      "contoh": {
+        "hanzi": "我想去中国旅游。",
+        "pinyin": "Wǒ xiǎng qù Zhōngguó lǚyóu.",
+        "arti": "Saya ingin berwisata ke Tiongkok."
+      },
+      "audio": "kata/65c5-6e38"
+    },
+    {
+      "hanzi": "外国",
+      "pinyin": "wàiguó",
+      "arti": "luar negeri; negara asing",
+      "contoh": {
+        "hanzi": "他有很多外国朋友。",
+        "pinyin": "Tā yǒu hěn duō wàiguó péngyou.",
+        "arti": "Dia punya banyak teman dari luar negeri."
+      },
+      "audio": "kata/5916-56fd"
+    },
+    {
+      "hanzi": "出国",
+      "pinyin": "chūguó",
+      "arti": "pergi ke luar negeri",
+      "contoh": {
+        "hanzi": "姐姐明年出国。",
+        "pinyin": "Jiějie míngnián chūguó.",
+        "arti": "Kakak perempuan pergi ke luar negeri tahun depan."
+      }
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 ## Memperbaiki materi
 
-Buka file pelajaran di `content/hsk1/`, ubah isinya, lalu kirim pull request. Setiap kata berbentuk seperti ini:
+Buka file pelajaran di `content/hsk1/` atau `content/hsk2/`, ubah isinya, lalu kirim pull request. Setiap kata berbentuk seperti ini:
 
 ```json
 {
@@ -14,7 +14,7 @@ Buka file pelajaran di `content/hsk1/`, ubah isinya, lalu kirim pull request. Se
 }
 ```
 
-- Contoh kalimat harus memuat katanya dan hanya memakai huruf dari daftar HSK 1.
+- Contoh kalimat harus memuat katanya dan hanya memakai huruf dari tingkat itu dan tingkat di bawahnya.
 - Tulis perubahan nada 不 dan 一 sesuai pengucapannya, misalnya `bú shì` dan `yí gè`.
 - `audio` boleh dihapus. Tanpa rekaman, kata dibacakan oleh suara perangkat pengguna.
 - Jalankan `npm test` sebelum mengirim.

@@ -1,0 +1,197 @@
+{
+  "id": "kota",
+  "judul": "Di kota",
+  "ringkasan": "Tempat umum, bangunan, tiket masuk, dan internet.",
+  "tataBahasa": [
+    {
+      "judul": "Kata penggolong baru",
+      "pola": "angka + 间 / 条 / 位 / 名 + benda",
+      "isi": "间 untuk ruangan, 条 untuk benda panjang seperti celana dan jalan, 位 untuk orang dengan sopan, dan 名 untuk orang menurut profesinya.",
+      "contoh": [
+        {
+          "hanzi": "一条路",
+          "pinyin": "yì tiáo lù",
+          "arti": "sebuah jalan"
+        },
+        {
+          "hanzi": "两位老师",
+          "pinyin": "liǎng wèi lǎoshī",
+          "arti": "dua orang guru"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "商场",
+      "pinyin": "shāngchǎng",
+      "arti": "pusat perbelanjaan; mal",
+      "contoh": {
+        "hanzi": "商场里人很多。",
+        "pinyin": "Shāngchǎng li rén hěn duō.",
+        "arti": "Di mal banyak orang."
+      },
+      "audio": "kata/5546-573a"
+    },
+    {
+      "hanzi": "饭馆",
+      "pinyin": "fànguǎn",
+      "arti": "rumah makan",
+      "contoh": {
+        "hanzi": "这家饭馆很有名。",
+        "pinyin": "Zhè jiā fànguǎn hěn yǒumíng.",
+        "arti": "Rumah makan ini terkenal."
+      },
+      "audio": "kata/996d-9986"
+    },
+    {
+      "hanzi": "酒店",
+      "pinyin": "jiǔdiàn",
+      "arti": "hotel",
+      "contoh": {
+        "hanzi": "我们住在酒店。",
+        "pinyin": "Wǒmen zhù zài jiǔdiàn.",
+        "arti": "Kami menginap di hotel."
+      },
+      "audio": "kata/9152-5e97"
+    },
+    {
+      "hanzi": "药店",
+      "pinyin": "yàodiàn",
+      "arti": "apotek",
+      "contoh": {
+        "hanzi": "药店几点开门？",
+        "pinyin": "Yàodiàn jǐ diǎn kāi mén?",
+        "arti": "Apotek buka pukul berapa?"
+      }
+    },
+    {
+      "hanzi": "洗手间",
+      "pinyin": "xǐshǒujiān",
+      "arti": "toilet; kamar kecil",
+      "contoh": {
+        "hanzi": "请问，洗手间在哪儿？",
+        "pinyin": "Qǐngwèn, xǐshǒujiān zài nǎr?",
+        "arti": "Permisi, di mana toiletnya?"
+      }
+    },
+    {
+      "hanzi": "楼",
+      "pinyin": "lóu",
+      "arti": "gedung bertingkat; lantai",
+      "contoh": {
+        "hanzi": "我家在三楼。",
+        "pinyin": "Wǒ jiā zài sān lóu.",
+        "arti": "Rumah saya di lantai tiga."
+      },
+      "audio": "suku/lou2"
+    },
+    {
+      "hanzi": "间",
+      "pinyin": "jiān",
+      "arti": "kata penggolong untuk ruangan",
+      "contoh": {
+        "hanzi": "这间房间很大。",
+        "pinyin": "Zhè jiān fángjiān hěn dà.",
+        "arti": "Kamar ini besar."
+      },
+      "audio": "suku/jian1"
+    },
+    {
+      "hanzi": "教室",
+      "pinyin": "jiàoshì",
+      "arti": "ruang kelas",
+      "contoh": {
+        "hanzi": "学生们在教室里。",
+        "pinyin": "Xuéshēngmen zài jiàoshì li.",
+        "arti": "Para murid ada di ruang kelas."
+      },
+      "audio": "kata/6559-5ba4"
+    },
+    {
+      "hanzi": "门票",
+      "pinyin": "ménpiào",
+      "arti": "tiket masuk",
+      "contoh": {
+        "hanzi": "门票多少钱？",
+        "pinyin": "Ménpiào duōshao qián?",
+        "arti": "Tiket masuknya berapa?"
+      }
+    },
+    {
+      "hanzi": "网上",
+      "pinyin": "wǎngshang",
+      "arti": "di internet; daring",
+      "contoh": {
+        "hanzi": "我在网上买衣服。",
+        "pinyin": "Wǒ zài wǎngshang mǎi yīfu.",
+        "arti": "Saya membeli baju di internet."
+      }
+    },
+    {
+      "hanzi": "上网",
+      "pinyin": "shàngwǎng",
+      "arti": "berselancar di internet",
+      "contoh": {
+        "hanzi": "他每天晚上上网。",
+        "pinyin": "Tā měi tiān wǎnshang shàngwǎng.",
+        "arti": "Dia berinternet setiap malam."
+      }
+    },
+    {
+      "hanzi": "位",
+      "pinyin": "wèi",
+      "arti": "kata penggolong untuk orang (sopan)",
+      "contoh": {
+        "hanzi": "请问，几位？",
+        "pinyin": "Qǐngwèn, jǐ wèi?",
+        "arti": "Permisi, untuk berapa orang?"
+      },
+      "audio": "suku/wei4"
+    },
+    {
+      "hanzi": "名",
+      "pinyin": "míng",
+      "arti": "nama; kata penggolong untuk profesi",
+      "contoh": {
+        "hanzi": "他是一名医生。",
+        "pinyin": "Tā shì yì míng yīshēng.",
+        "arti": "Dia seorang dokter."
+      },
+      "audio": "suku/ming2"
+    },
+    {
+      "hanzi": "条",
+      "pinyin": "tiáo",
+      "arti": "kata penggolong untuk benda panjang",
+      "contoh": {
+        "hanzi": "我买了一条裤子。",
+        "pinyin": "Wǒ mǎi le yì tiáo kùzi.",
+        "arti": "Saya membeli sepotong celana."
+      },
+      "audio": "suku/tiao2"
+    },
+    {
+      "hanzi": "万",
+      "pinyin": "wàn",
+      "arti": "sepuluh ribu",
+      "contoh": {
+        "hanzi": "这个包一万块。",
+        "pinyin": "Zhège bāo yí wàn kuài.",
+        "arti": "Tas ini sepuluh ribu yuan."
+      },
+      "audio": "suku/wan4"
+    },
+    {
+      "hanzi": "次",
+      "pinyin": "cì",
+      "arti": "kali (jumlah kejadian)",
+      "contoh": {
+        "hanzi": "我去过一次中国。",
+        "pinyin": "Wǒ qù guo yí cì Zhōngguó.",
+        "arti": "Saya pernah sekali pergi ke Tiongkok."
+      },
+      "audio": "suku/ci4"
+    }
+  ]
+}
