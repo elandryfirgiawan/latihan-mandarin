@@ -1,0 +1,268 @@
+{
+  "id": "liburan",
+  "judul": "Liburan dan waktu yang lewat",
+  "ringkasan": "Hari raya, akhir pekan, lusa, dulu, dan nanti.",
+  "tataBahasa": [
+    {
+      "judul": "Sebelum dan setelah: 以前 dan 以后",
+      "pola": "kejadian + 以前 / 以后",
+      "isi": "Berbeda dari bahasa Indonesia, kejadiannya disebut dulu, baru 以前 atau 以后. Jika berdiri sendiri, 以前 berarti dulu dan 以后 berarti nanti.",
+      "contoh": [
+        {
+          "hanzi": "睡觉以前我看书。",
+          "pinyin": "Shuìjiào yǐqián wǒ kàn shū.",
+          "arti": "Sebelum tidur saya membaca buku."
+        },
+        {
+          "hanzi": "下班以后我去锻炼。",
+          "pinyin": "Xiàbān yǐhòu wǒ qù duànliàn.",
+          "arti": "Setelah pulang kerja saya berolahraga."
+        }
+      ]
+    },
+    {
+      "judul": "Masa lalu dengan 过去",
+      "pola": "过去 sebagai kata benda",
+      "isi": "Selain berarti “pergi ke sana”, 过去 bisa berarti masa lalu, mirip dengan 以前.",
+      "contoh": [
+        {
+          "hanzi": "过去这里没有地铁。",
+          "pinyin": "Guòqù zhèlǐ méiyǒu dìtiě.",
+          "arti": "Dahulu di sini tidak ada MRT."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "节",
+      "pinyin": "jié",
+      "arti": "perayaan; kata penggolong untuk jam pelajaran",
+      "contoh": {
+        "hanzi": "今天有四节课。",
+        "pinyin": "Jīntiān yǒu sì jié kè.",
+        "arti": "Hari ini ada empat jam pelajaran."
+      },
+      "audio": "suku/jie2"
+    },
+    {
+      "hanzi": "节日",
+      "pinyin": "jiérì",
+      "arti": "hari raya",
+      "contoh": {
+        "hanzi": "这是中国的重要节日。",
+        "pinyin": "Zhè shì Zhōngguó de zhòngyào jiérì.",
+        "arti": "Ini hari raya penting di Tiongkok."
+      },
+      "audio": "kata/8282-65e5"
+    },
+    {
+      "hanzi": "过节",
+      "pinyin": "guòjié",
+      "arti": "merayakan hari raya",
+      "contoh": {
+        "hanzi": "你们怎么过节？",
+        "pinyin": "Nǐmen zěnme guòjié?",
+        "arti": "Bagaimana kalian merayakan hari raya?"
+      }
+    },
+    {
+      "hanzi": "放假",
+      "pinyin": "fàngjià",
+      "arti": "libur",
+      "contoh": {
+        "hanzi": "我们明天放假。",
+        "pinyin": "Wǒmen míngtiān fàngjià.",
+        "arti": "Besok kami libur."
+      },
+      "audio": "kata/653e-5047"
+    },
+    {
+      "hanzi": "假期",
+      "pinyin": "jiàqī",
+      "arti": "masa liburan",
+      "contoh": {
+        "hanzi": "假期你想去哪儿？",
+        "pinyin": "Jiàqī nǐ xiǎng qù nǎr?",
+        "arti": "Liburan nanti kamu ingin ke mana?"
+      },
+      "audio": "kata/5047-671f"
+    },
+    {
+      "hanzi": "周末",
+      "pinyin": "zhōumò",
+      "arti": "akhir pekan",
+      "contoh": {
+        "hanzi": "周末你做什么？",
+        "pinyin": "Zhōumò nǐ zuò shénme?",
+        "arti": "Akhir pekan kamu melakukan apa?"
+      },
+      "audio": "kata/5468-672b"
+    },
+    {
+      "hanzi": "新年",
+      "pinyin": "xīnnián",
+      "arti": "tahun baru",
+      "contoh": {
+        "hanzi": "新年快乐！",
+        "pinyin": "Xīnnián kuàilè!",
+        "arti": "Selamat tahun baru!"
+      },
+      "audio": "kata/65b0-5e74"
+    },
+    {
+      "hanzi": "后年",
+      "pinyin": "hòunián",
+      "arti": "dua tahun lagi",
+      "contoh": {
+        "hanzi": "妹妹后年上大学。",
+        "pinyin": "Mèimei hòunián shàng dàxué.",
+        "arti": "Adik perempuan masuk universitas dua tahun lagi."
+      },
+      "audio": "kata/540e-5e74"
+    },
+    {
+      "hanzi": "前年",
+      "pinyin": "qiánnián",
+      "arti": "dua tahun lalu",
+      "contoh": {
+        "hanzi": "我是前年来的。",
+        "pinyin": "Wǒ shì qiánnián lái de.",
+        "arti": "Saya datang dua tahun lalu."
+      },
+      "audio": "kata/524d-5e74"
+    },
+    {
+      "hanzi": "后天",
+      "pinyin": "hòutiān",
+      "arti": "lusa",
+      "contoh": {
+        "hanzi": "后天是星期天。",
+        "pinyin": "Hòutiān shì xīngqītiān.",
+        "arti": "Lusa hari Minggu."
+      },
+      "audio": "kata/540e-5929"
+    },
+    {
+      "hanzi": "前天",
+      "pinyin": "qiántiān",
+      "arti": "kemarin lusa",
+      "contoh": {
+        "hanzi": "我前天见过他。",
+        "pinyin": "Wǒ qiántiān jiàn guo tā.",
+        "arti": "Saya bertemu dengannya kemarin lusa."
+      },
+      "audio": "kata/524d-5929"
+    },
+    {
+      "hanzi": "刻",
+      "pinyin": "kè",
+      "arti": "seperempat jam",
+      "contoh": {
+        "hanzi": "现在三点一刻。",
+        "pinyin": "Xiànzài sān diǎn yí kè.",
+        "arti": "Sekarang pukul tiga seperempat."
+      },
+      "audio": "suku/ke4"
+    },
+    {
+      "hanzi": "半天",
+      "pinyin": "bàntiān",
+      "arti": "setengah hari; lama sekali",
+      "contoh": {
+        "hanzi": "我等了你半天。",
+        "pinyin": "Wǒ děng le nǐ bàntiān.",
+        "arti": "Saya menunggumu lama sekali."
+      },
+      "audio": "kata/534a-5929"
+    },
+    {
+      "hanzi": "好久",
+      "pinyin": "hǎojiǔ",
+      "arti": "sudah lama",
+      "contoh": {
+        "hanzi": "好久不见！",
+        "pinyin": "Hǎojiǔ bú jiàn!",
+        "arti": "Lama tidak bertemu!"
+      },
+      "audio": "kata/597d-4e45"
+    },
+    {
+      "hanzi": "久",
+      "pinyin": "jiǔ",
+      "arti": "lama",
+      "contoh": {
+        "hanzi": "你来中国多久了？",
+        "pinyin": "Nǐ lái Zhōngguó duō jiǔ le?",
+        "arti": "Sudah berapa lama kamu di Tiongkok?"
+      },
+      "audio": "suku/jiu3"
+    },
+    {
+      "hanzi": "不久",
+      "pinyin": "bùjiǔ",
+      "arti": "tidak lama",
+      "contoh": {
+        "hanzi": "他不久就回来。",
+        "pinyin": "Tā bùjiǔ jiù huílái.",
+        "arti": "Tidak lama lagi dia kembali."
+      },
+      "audio": "kata/4e0d-4e45"
+    },
+    {
+      "hanzi": "最近",
+      "pinyin": "zuìjìn",
+      "arti": "akhir-akhir ini",
+      "contoh": {
+        "hanzi": "你最近忙吗？",
+        "pinyin": "Nǐ zuìjìn máng ma?",
+        "arti": "Akhir-akhir ini kamu sibuk?"
+      },
+      "audio": "kata/6700-8fd1"
+    },
+    {
+      "hanzi": "平时",
+      "pinyin": "píngshí",
+      "arti": "biasanya; sehari-hari",
+      "contoh": {
+        "hanzi": "我平时六点起床。",
+        "pinyin": "Wǒ píngshí liù diǎn qǐchuáng.",
+        "arti": "Biasanya saya bangun pukul enam."
+      },
+      "audio": "kata/5e73-65f6"
+    },
+    {
+      "hanzi": "最后",
+      "pinyin": "zuìhòu",
+      "arti": "terakhir; akhirnya",
+      "contoh": {
+        "hanzi": "这是最后一个问题。",
+        "pinyin": "Zhè shì zuìhòu yí gè wèntí.",
+        "arti": "Ini pertanyaan terakhir."
+      },
+      "audio": "kata/6700-540e"
+    },
+    {
+      "hanzi": "以前",
+      "pinyin": "yǐqián",
+      "arti": "dulu; sebelum",
+      "contoh": {
+        "hanzi": "我以前住在南方。",
+        "pinyin": "Wǒ yǐqián zhù zài nánfāng.",
+        "arti": "Dulu saya tinggal di wilayah selatan."
+      },
+      "audio": "kata/4ee5-524d"
+    },
+    {
+      "hanzi": "以后",
+      "pinyin": "yǐhòu",
+      "arti": "nanti; setelah",
+      "contoh": {
+        "hanzi": "下课以后我去图书馆。",
+        "pinyin": "Xiàkè yǐhòu wǒ qù túshūguǎn.",
+        "arti": "Setelah pelajaran saya ke perpustakaan."
+      },
+      "audio": "kata/4ee5-540e"
+    }
+  ]
+}

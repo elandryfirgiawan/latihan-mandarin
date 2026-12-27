@@ -1,0 +1,195 @@
+{
+  "id": "hewan",
+  "judul": "Hewan dan taman",
+  "ringkasan": "Hewan ternak, kebun binatang, dan taman.",
+  "tataBahasa": [
+    {
+      "judul": "Kata penggolong untuk hewan: 只 dan 头",
+      "pola": "angka + 只 / 头 + hewan",
+      "isi": "只 (zhī) dipakai untuk kebanyakan hewan. Hewan ternak besar seperti sapi memakai 头 (tóu), yang juga berarti kepala. Dengan nada ketiga, 只 (zhǐ) adalah kata lain yang berarti “hanya”.",
+      "contoh": [
+        {
+          "hanzi": "两只羊",
+          "pinyin": "liǎng zhī yáng",
+          "arti": "dua ekor domba"
+        },
+        {
+          "hanzi": "一头牛",
+          "pinyin": "yì tóu niú",
+          "arti": "seekor sapi"
+        },
+        {
+          "hanzi": "我只有一只猫。",
+          "pinyin": "Wǒ zhǐ yǒu yì zhī māo.",
+          "arti": "Saya hanya punya seekor kucing."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "动物",
+      "pinyin": "dòngwù",
+      "arti": "hewan; binatang",
+      "contoh": {
+        "hanzi": "你喜欢什么动物？",
+        "pinyin": "Nǐ xǐhuan shénme dòngwù?",
+        "arti": "Kamu suka hewan apa?"
+      },
+      "audio": "kata/52a8-7269"
+    },
+    {
+      "hanzi": "动物园",
+      "pinyin": "dòngwùyuán",
+      "arti": "kebun binatang",
+      "contoh": {
+        "hanzi": "我们去动物园看大熊猫。",
+        "pinyin": "Wǒmen qù dòngwùyuán kàn dàxióngmāo.",
+        "arti": "Kami ke kebun binatang melihat panda."
+      },
+      "audio": "kata/52a8-7269-56ed"
+    },
+    {
+      "hanzi": "大熊猫",
+      "pinyin": "dàxióngmāo",
+      "arti": "panda raksasa",
+      "contoh": {
+        "hanzi": "大熊猫真可爱！",
+        "pinyin": "Dàxióngmāo zhēn kě'ài!",
+        "arti": "Panda sungguh lucu!"
+      }
+    },
+    {
+      "hanzi": "马",
+      "pinyin": "mǎ",
+      "arti": "kuda",
+      "contoh": {
+        "hanzi": "你会骑马吗？",
+        "pinyin": "Nǐ huì qí mǎ ma?",
+        "arti": "Kamu bisa menunggang kuda?"
+      },
+      "audio": "suku/ma3"
+    },
+    {
+      "hanzi": "牛",
+      "pinyin": "niú",
+      "arti": "sapi",
+      "contoh": {
+        "hanzi": "牛在河边喝水。",
+        "pinyin": "Niú zài hébiān hē shuǐ.",
+        "arti": "Sapi sedang minum di tepi sungai."
+      },
+      "audio": "suku/niu2"
+    },
+    {
+      "hanzi": "羊",
+      "pinyin": "yáng",
+      "arti": "domba; kambing",
+      "contoh": {
+        "hanzi": "爷爷养了十只羊。",
+        "pinyin": "Yéye yǎng le shí zhī yáng.",
+        "arti": "Kakek memelihara sepuluh ekor domba."
+      },
+      "audio": "suku/yang2"
+    },
+    {
+      "hanzi": "鸡",
+      "pinyin": "jī",
+      "arti": "ayam",
+      "contoh": {
+        "hanzi": "他家养了几只鸡。",
+        "pinyin": "Tā jiā yǎng le jǐ zhī jī.",
+        "arti": "Keluarganya memelihara beberapa ekor ayam."
+      },
+      "audio": "suku/ji1"
+    },
+    {
+      "hanzi": "养",
+      "pinyin": "yǎng",
+      "arti": "memelihara; membesarkan",
+      "contoh": {
+        "hanzi": "我想养一只小狗。",
+        "pinyin": "Wǒ xiǎng yǎng yì zhī xiǎo gǒu.",
+        "arti": "Saya ingin memelihara seekor anjing kecil."
+      },
+      "audio": "suku/yang3"
+    },
+    {
+      "hanzi": "可爱",
+      "pinyin": "kě'ài",
+      "arti": "lucu; menggemaskan",
+      "contoh": {
+        "hanzi": "你的猫真可爱。",
+        "pinyin": "Nǐ de māo zhēn kě'ài.",
+        "arti": "Kucingmu sungguh menggemaskan."
+      },
+      "audio": "kata/53ef-7231"
+    },
+    {
+      "hanzi": "公园",
+      "pinyin": "gōngyuán",
+      "arti": "taman umum",
+      "contoh": {
+        "hanzi": "爷爷每天去公园锻炼。",
+        "pinyin": "Yéye měi tiān qù gōngyuán duànliàn.",
+        "arti": "Kakek berolahraga di taman setiap hari."
+      },
+      "audio": "kata/516c-56ed"
+    },
+    {
+      "hanzi": "花园",
+      "pinyin": "huāyuán",
+      "arti": "taman bunga",
+      "contoh": {
+        "hanzi": "她家有一个小花园。",
+        "pinyin": "Tā jiā yǒu yí gè xiǎo huāyuán.",
+        "arti": "Di rumahnya ada taman bunga kecil."
+      },
+      "audio": "kata/82b1-56ed"
+    },
+    {
+      "hanzi": "园",
+      "pinyin": "yuán",
+      "arti": "taman; kebun",
+      "contoh": {
+        "hanzi": "这个园里有很多花。",
+        "pinyin": "Zhège yuán li yǒu hěn duō huā.",
+        "arti": "Di kebun ini ada banyak bunga."
+      },
+      "audio": "suku/yuan2"
+    },
+    {
+      "hanzi": "游客",
+      "pinyin": "yóukè",
+      "arti": "wisatawan",
+      "contoh": {
+        "hanzi": "这里的游客很多。",
+        "pinyin": "Zhèlǐ de yóukè hěn duō.",
+        "arti": "Wisatawan di sini banyak."
+      },
+      "audio": "kata/6e38-5ba2"
+    },
+    {
+      "hanzi": "爬",
+      "pinyin": "pá",
+      "arti": "memanjat; mendaki",
+      "contoh": {
+        "hanzi": "小猫爬到树上了。",
+        "pinyin": "Xiǎo māo pá dào shù shang le.",
+        "arti": "Anak kucing itu memanjat ke atas pohon."
+      },
+      "audio": "suku/pa2"
+    },
+    {
+      "hanzi": "跳",
+      "pinyin": "tiào",
+      "arti": "melompat",
+      "contoh": {
+        "hanzi": "小狗跳得很高。",
+        "pinyin": "Xiǎo gǒu tiào de hěn gāo.",
+        "arti": "Anjing kecil itu melompat tinggi."
+      },
+      "audio": "suku/tiao4"
+    }
+  ]
+}

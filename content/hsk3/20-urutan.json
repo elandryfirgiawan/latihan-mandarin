@@ -1,0 +1,263 @@
+{
+  "id": "urutan",
+  "judul": "Urutan kejadian",
+  "ringkasan": "Baru saja, lalu, akhirnya, selalu, dan lagi.",
+  "tataBahasa": [
+    {
+      "judul": "Terlalu cepat atau terlambat: 就 dan 才",
+      "pola": "waktu + 就 / 才 + kata kerja",
+      "isi": "就 menunjukkan sesuatu terjadi lebih cepat dari perkiraan, 才 menunjukkan lebih lambat. Kalimat dengan 才 biasanya tidak memakai 了.",
+      "contoh": [
+        {
+          "hanzi": "他六点就来了。",
+          "pinyin": "Tā liù diǎn jiù lái le.",
+          "arti": "Pukul enam dia sudah datang."
+        },
+        {
+          "hanzi": "他十点才来。",
+          "pinyin": "Tā shí diǎn cái lái.",
+          "arti": "Dia baru datang pukul sepuluh."
+        }
+      ]
+    },
+    {
+      "judul": "“Lagi” dengan 又 dan 再",
+      "pola": "又 + sudah terjadi, 再 + belum terjadi",
+      "isi": "Keduanya berarti “lagi”. 又 untuk hal yang sudah berulang, 再 untuk hal yang akan diulang.",
+      "contoh": [
+        {
+          "hanzi": "昨天又下雨了。",
+          "pinyin": "Zuótiān yòu xià yǔ le.",
+          "arti": "Kemarin hujan lagi."
+        },
+        {
+          "hanzi": "请明天再来。",
+          "pinyin": "Qǐng míngtiān zài lái.",
+          "arti": "Silakan datang lagi besok."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "刚",
+      "pinyin": "gāng",
+      "arti": "baru (saja)",
+      "contoh": {
+        "hanzi": "我刚到家。",
+        "pinyin": "Wǒ gāng dào jiā.",
+        "arti": "Saya baru sampai di rumah."
+      },
+      "audio": "suku/gang1"
+    },
+    {
+      "hanzi": "刚才",
+      "pinyin": "gāngcái",
+      "arti": "tadi",
+      "contoh": {
+        "hanzi": "刚才谁来了？",
+        "pinyin": "Gāngcái shéi lái le?",
+        "arti": "Siapa yang datang tadi?"
+      },
+      "audio": "kata/521a-624d"
+    },
+    {
+      "hanzi": "刚刚",
+      "pinyin": "gānggāng",
+      "arti": "barusan",
+      "contoh": {
+        "hanzi": "他刚刚出去了。",
+        "pinyin": "Tā gānggāng chūqù le.",
+        "arti": "Dia barusan keluar."
+      },
+      "audio": "kata/521a-521a"
+    },
+    {
+      "hanzi": "先",
+      "pinyin": "xiān",
+      "arti": "dulu; lebih dahulu",
+      "contoh": {
+        "hanzi": "你先吃吧。",
+        "pinyin": "Nǐ xiān chī ba.",
+        "arti": "Kamu makan dulu saja."
+      },
+      "audio": "suku/xian1"
+    },
+    {
+      "hanzi": "然后",
+      "pinyin": "ránhòu",
+      "arti": "kemudian; lalu",
+      "contoh": {
+        "hanzi": "先洗手，然后吃饭。",
+        "pinyin": "Xiān xǐ shǒu, ránhòu chī fàn.",
+        "arti": "Cuci tangan dulu, lalu makan."
+      },
+      "audio": "kata/7136-540e"
+    },
+    {
+      "hanzi": "后来",
+      "pinyin": "hòulái",
+      "arti": "belakangan; setelah itu (lampau)",
+      "contoh": {
+        "hanzi": "后来他们结婚了。",
+        "pinyin": "Hòulái tāmen jiéhūn le.",
+        "arti": "Setelah itu mereka menikah."
+      },
+      "audio": "kata/540e-6765"
+    },
+    {
+      "hanzi": "终于",
+      "pinyin": "zhōngyú",
+      "arti": "akhirnya (setelah lama)",
+      "contoh": {
+        "hanzi": "我终于找到了！",
+        "pinyin": "Wǒ zhōngyú zhǎo dào le!",
+        "arti": "Akhirnya saya menemukannya!"
+      },
+      "audio": "kata/7ec8-4e8e"
+    },
+    {
+      "hanzi": "突然",
+      "pinyin": "tūrán",
+      "arti": "tiba-tiba",
+      "contoh": {
+        "hanzi": "突然下雨了。",
+        "pinyin": "Tūrán xià yǔ le.",
+        "arti": "Tiba-tiba hujan."
+      },
+      "audio": "kata/7a81-7136"
+    },
+    {
+      "hanzi": "马上",
+      "pinyin": "mǎshàng",
+      "arti": "segera",
+      "contoh": {
+        "hanzi": "我马上就来。",
+        "pinyin": "Wǒ mǎshàng jiù lái.",
+        "arti": "Saya segera datang."
+      },
+      "audio": "kata/9a6c-4e0a"
+    },
+    {
+      "hanzi": "一直",
+      "pinyin": "yìzhí",
+      "arti": "terus-menerus; lurus terus",
+      "contoh": {
+        "hanzi": "他一直在学习。",
+        "pinyin": "Tā yìzhí zài xuéxí.",
+        "arti": "Dia terus belajar."
+      },
+      "audio": "kata/4e00-76f4"
+    },
+    {
+      "hanzi": "直到",
+      "pinyin": "zhídào",
+      "arti": "hingga; sampai",
+      "contoh": {
+        "hanzi": "他直到晚上才回家。",
+        "pinyin": "Tā zhídào wǎnshang cái huí jiā.",
+        "arti": "Dia baru pulang pada malam hari."
+      },
+      "audio": "kata/76f4-5230"
+    },
+    {
+      "hanzi": "总",
+      "pinyin": "zǒng",
+      "arti": "selalu; secara keseluruhan",
+      "contoh": {
+        "hanzi": "你怎么总迟到？",
+        "pinyin": "Nǐ zěnme zǒng chídào?",
+        "arti": "Kenapa kamu selalu terlambat?"
+      },
+      "audio": "suku/zong3"
+    },
+    {
+      "hanzi": "总是",
+      "pinyin": "zǒngshì",
+      "arti": "selalu",
+      "contoh": {
+        "hanzi": "她总是很开心。",
+        "pinyin": "Tā zǒngshì hěn kāixīn.",
+        "arti": "Dia selalu gembira."
+      },
+      "audio": "kata/603b-662f"
+    },
+    {
+      "hanzi": "常",
+      "pinyin": "cháng",
+      "arti": "sering (ringkas)",
+      "contoh": {
+        "hanzi": "我常去那家饭馆。",
+        "pinyin": "Wǒ cháng qù nà jiā fànguǎn.",
+        "arti": "Saya sering ke rumah makan itu."
+      },
+      "audio": "suku/chang2"
+    },
+    {
+      "hanzi": "常常",
+      "pinyin": "chángcháng",
+      "arti": "sering kali",
+      "contoh": {
+        "hanzi": "我们常常一起吃饭。",
+        "pinyin": "Wǒmen chángcháng yìqǐ chī fàn.",
+        "arti": "Kami sering makan bersama."
+      },
+      "audio": "kata/5e38-5e38"
+    },
+    {
+      "hanzi": "又",
+      "pinyin": "yòu",
+      "arti": "lagi (sudah terjadi)",
+      "contoh": {
+        "hanzi": "他又迟到了。",
+        "pinyin": "Tā yòu chídào le.",
+        "arti": "Dia terlambat lagi."
+      },
+      "audio": "suku/you4"
+    },
+    {
+      "hanzi": "才",
+      "pinyin": "cái",
+      "arti": "baru (lebih lambat dari harapan); hanya",
+      "contoh": {
+        "hanzi": "他十点才起床。",
+        "pinyin": "Tā shí diǎn cái qǐchuáng.",
+        "arti": "Dia baru bangun pukul sepuluh."
+      },
+      "audio": "suku/cai2"
+    },
+    {
+      "hanzi": "起",
+      "pinyin": "qǐ",
+      "arti": "bangun; mulai",
+      "contoh": {
+        "hanzi": "你明天几点起？",
+        "pinyin": "Nǐ míngtiān jǐ diǎn qǐ?",
+        "arti": "Besok kamu bangun pukul berapa?"
+      },
+      "audio": "suku/qi3"
+    },
+    {
+      "hanzi": "结束",
+      "pinyin": "jiéshù",
+      "arti": "berakhir",
+      "contoh": {
+        "hanzi": "比赛结束了。",
+        "pinyin": "Bǐsài jiéshù le.",
+        "arti": "Pertandingannya sudah berakhir."
+      },
+      "audio": "kata/7ed3-675f"
+    },
+    {
+      "hanzi": "忘记",
+      "pinyin": "wàngjì",
+      "arti": "melupakan",
+      "contoh": {
+        "hanzi": "我不会忘记你。",
+        "pinyin": "Wǒ bú huì wàngjì nǐ.",
+        "arti": "Saya tidak akan melupakanmu."
+      },
+      "audio": "kata/5fd8-8bb0"
+    }
+  ]
+}

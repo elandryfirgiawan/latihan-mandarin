@@ -1,0 +1,284 @@
+{
+  "id": "tugas",
+  "judul": "Belajar dan mengerjakan tugas",
+  "ringkasan": "Pekerjaan rumah, latihan, nilai, serta mudah dan sulit.",
+  "tataBahasa": [
+    {
+      "judul": "Bisa atau tidak bisa tercapai",
+      "pola": "kata kerja + 得 / 不 + hasil",
+      "isi": "Sisipkan 得 di antara kata kerja dan hasilnya untuk “bisa tercapai”, dan 不 untuk “tidak bisa tercapai”. Dalam pola ini 得 dan 不 diucapkan ringan.",
+      "contoh": [
+        {
+          "hanzi": "我听得懂。",
+          "pinyin": "Wǒ tīng de dǒng.",
+          "arti": "Saya bisa memahaminya."
+        },
+        {
+          "hanzi": "黑板上的字我看不清楚。",
+          "pinyin": "Hēibǎn shang de zì wǒ kàn bu qīngchu.",
+          "arti": "Tulisan di papan tulis tidak terlihat jelas oleh saya."
+        }
+      ]
+    },
+    {
+      "judul": "Berapa kali: 次, 遍, dan 回",
+      "pola": "kata kerja + angka + 次 / 遍 / 回",
+      "isi": "次 dan 回 menghitung berapa kali sesuatu terjadi; 回 lebih santai. 遍 menekankan dari awal sampai akhir, seperti membaca satu teks penuh.",
+      "contoh": [
+        {
+          "hanzi": "请再读一遍。",
+          "pinyin": "Qǐng zài dú yí biàn.",
+          "arti": "Tolong baca sekali lagi dari awal."
+        },
+        {
+          "hanzi": "这个地方我来过两回。",
+          "pinyin": "Zhège dìfang wǒ lái guo liǎng huí.",
+          "arti": "Saya sudah dua kali ke tempat ini."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "作业",
+      "pinyin": "zuòyè",
+      "arti": "pekerjaan rumah; tugas",
+      "contoh": {
+        "hanzi": "你写完作业了吗？",
+        "pinyin": "Nǐ xiě wán zuòyè le ma?",
+        "arti": "Kamu sudah selesai mengerjakan PR?"
+      },
+      "audio": "kata/4f5c-4e1a"
+    },
+    {
+      "hanzi": "练",
+      "pinyin": "liàn",
+      "arti": "melatih",
+      "contoh": {
+        "hanzi": "我每天练字。",
+        "pinyin": "Wǒ měi tiān liàn zì.",
+        "arti": "Saya melatih tulisan setiap hari."
+      },
+      "audio": "suku/lian4"
+    },
+    {
+      "hanzi": "练习",
+      "pinyin": "liànxí",
+      "arti": "berlatih; latihan",
+      "contoh": {
+        "hanzi": "我们来练习对话。",
+        "pinyin": "Wǒmen lái liànxí duìhuà.",
+        "arti": "Mari kita berlatih percakapan."
+      },
+      "audio": "kata/7ec3-4e60"
+    },
+    {
+      "hanzi": "复习",
+      "pinyin": "fùxí",
+      "arti": "mengulang pelajaran",
+      "contoh": {
+        "hanzi": "考试前要复习。",
+        "pinyin": "Kǎoshì qián yào fùxí.",
+        "arti": "Sebelum ujian harus mengulang pelajaran."
+      },
+      "audio": "kata/590d-4e60"
+    },
+    {
+      "hanzi": "成绩",
+      "pinyin": "chéngjì",
+      "arti": "nilai; hasil",
+      "contoh": {
+        "hanzi": "他的成绩很好。",
+        "pinyin": "Tā de chéngjì hěn hǎo.",
+        "arti": "Nilainya bagus."
+      },
+      "audio": "kata/6210-7ee9"
+    },
+    {
+      "hanzi": "水平",
+      "pinyin": "shuǐpíng",
+      "arti": "tingkat kemampuan",
+      "contoh": {
+        "hanzi": "你的汉语水平很高。",
+        "pinyin": "Nǐ de Hànyǔ shuǐpíng hěn gāo.",
+        "arti": "Kemampuan bahasa Mandarinmu tinggi."
+      },
+      "audio": "kata/6c34-5e73"
+    },
+    {
+      "hanzi": "提高",
+      "pinyin": "tígāo",
+      "arti": "meningkatkan",
+      "contoh": {
+        "hanzi": "我想提高汉语水平。",
+        "pinyin": "Wǒ xiǎng tígāo Hànyǔ shuǐpíng.",
+        "arti": "Saya ingin meningkatkan kemampuan bahasa Mandarin."
+      },
+      "audio": "kata/63d0-9ad8"
+    },
+    {
+      "hanzi": "努力",
+      "pinyin": "nǔlì",
+      "arti": "rajin; berusaha keras",
+      "contoh": {
+        "hanzi": "她学习很努力。",
+        "pinyin": "Tā xuéxí hěn nǔlì.",
+        "arti": "Dia belajar dengan rajin."
+      },
+      "audio": "kata/52aa-529b"
+    },
+    {
+      "hanzi": "认真",
+      "pinyin": "rènzhēn",
+      "arti": "sungguh-sungguh",
+      "contoh": {
+        "hanzi": "请认真听课。",
+        "pinyin": "Qǐng rènzhēn tīng kè.",
+        "arti": "Tolong dengarkan pelajaran dengan sungguh-sungguh."
+      },
+      "audio": "kata/8ba4-771f"
+    },
+    {
+      "hanzi": "明白",
+      "pinyin": "míngbai",
+      "arti": "paham; jelas",
+      "contoh": {
+        "hanzi": "我明白你的意思。",
+        "pinyin": "Wǒ míngbai nǐ de yìsi.",
+        "arti": "Saya paham maksudmu."
+      },
+      "audio": "kata/660e-767d"
+    },
+    {
+      "hanzi": "懂得",
+      "pinyin": "dǒngde",
+      "arti": "mengerti (cara, nilai)",
+      "contoh": {
+        "hanzi": "他懂得怎么照顾孩子。",
+        "pinyin": "Tā dǒngde zěnme zhàogù háizi.",
+        "arti": "Dia mengerti cara merawat anak."
+      },
+      "audio": "kata/61c2-5f97"
+    },
+    {
+      "hanzi": "清楚",
+      "pinyin": "qīngchu",
+      "arti": "jelas; terang",
+      "contoh": {
+        "hanzi": "我听不清楚。",
+        "pinyin": "Wǒ tīng bu qīngchu.",
+        "arti": "Saya tidak mendengar dengan jelas."
+      },
+      "audio": "kata/6e05-695a"
+    },
+    {
+      "hanzi": "难",
+      "pinyin": "nán",
+      "arti": "sulit",
+      "contoh": {
+        "hanzi": "这个题太难了。",
+        "pinyin": "Zhège tí tài nán le.",
+        "arti": "Soal ini terlalu sulit."
+      },
+      "audio": "suku/nan2"
+    },
+    {
+      "hanzi": "难题",
+      "pinyin": "nántí",
+      "arti": "soal sulit; masalah sulit",
+      "contoh": {
+        "hanzi": "这是一个难题。",
+        "pinyin": "Zhè shì yí gè nántí.",
+        "arti": "Ini soal yang sulit."
+      },
+      "audio": "kata/96be-9898"
+    },
+    {
+      "hanzi": "容易",
+      "pinyin": "róngyì",
+      "arti": "mudah",
+      "contoh": {
+        "hanzi": "这个字很容易写。",
+        "pinyin": "Zhège zì hěn róngyì xiě.",
+        "arti": "Huruf ini mudah ditulis."
+      },
+      "audio": "kata/5bb9-6613"
+    },
+    {
+      "hanzi": "简单",
+      "pinyin": "jiǎndān",
+      "arti": "sederhana",
+      "contoh": {
+        "hanzi": "这个菜做起来很简单。",
+        "pinyin": "Zhège cài zuò qǐlái hěn jiǎndān.",
+        "arti": "Masakan ini sederhana cara membuatnya."
+      },
+      "audio": "kata/7b80-5355"
+    },
+    {
+      "hanzi": "句",
+      "pinyin": "jù",
+      "arti": "kata penggolong untuk kalimat",
+      "contoh": {
+        "hanzi": "他说了一句话。",
+        "pinyin": "Tā shuō le yí jù huà.",
+        "arti": "Dia mengucapkan satu kalimat."
+      }
+    },
+    {
+      "hanzi": "句子",
+      "pinyin": "jùzi",
+      "arti": "kalimat",
+      "contoh": {
+        "hanzi": "请用这个词写一个句子。",
+        "pinyin": "Qǐng yòng zhège cí xiě yí gè jùzi.",
+        "arti": "Tulislah satu kalimat dengan kata ini."
+      },
+      "audio": "kata/53e5-5b50"
+    },
+    {
+      "hanzi": "页",
+      "pinyin": "yè",
+      "arti": "halaman",
+      "contoh": {
+        "hanzi": "请打开第十页。",
+        "pinyin": "Qǐng dǎkāi dì shí yè.",
+        "arti": "Silakan buka halaman sepuluh."
+      },
+      "audio": "suku/ye4"
+    },
+    {
+      "hanzi": "段",
+      "pinyin": "duàn",
+      "arti": "bagian; paragraf; ruas",
+      "contoh": {
+        "hanzi": "请读第一段。",
+        "pinyin": "Qǐng dú dì yī duàn.",
+        "arti": "Silakan baca paragraf pertama."
+      },
+      "audio": "suku/duan4"
+    },
+    {
+      "hanzi": "遍",
+      "pinyin": "biàn",
+      "arti": "kali (dari awal sampai akhir)",
+      "contoh": {
+        "hanzi": "请再说一遍。",
+        "pinyin": "Qǐng zài shuō yí biàn.",
+        "arti": "Tolong ulangi sekali lagi."
+      },
+      "audio": "suku/bian4"
+    },
+    {
+      "hanzi": "回答",
+      "pinyin": "huídá",
+      "arti": "menjawab; jawaban",
+      "contoh": {
+        "hanzi": "请回答我的问题。",
+        "pinyin": "Qǐng huídá wǒ de wèntí.",
+        "arti": "Tolong jawab pertanyaan saya."
+      },
+      "audio": "kata/56de-7b54"
+    }
+  ]
+}

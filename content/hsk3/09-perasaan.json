@@ -1,0 +1,246 @@
+{
+  "id": "perasaan",
+  "judul": "Perasaan dan sifat",
+  "ringkasan": "Senang, sedih, marah, takut, dan percaya.",
+  "tataBahasa": [
+    {
+      "judul": "Perasaan terhadap sesuatu dengan 对",
+      "pola": "对 + orang / hal + 很 + sifat",
+      "isi": "对 (duì) berarti terhadap atau pada. Pola ini memakai kata seperti 满意, 热情, dan 感兴趣, dan bagian 对 diletakkan sebelum kata sifatnya.",
+      "contoh": [
+        {
+          "hanzi": "她对我很热情。",
+          "pinyin": "Tā duì wǒ hěn rèqíng.",
+          "arti": "Dia ramah kepada saya."
+        },
+        {
+          "hanzi": "我对音乐不感兴趣。",
+          "pinyin": "Wǒ duì yīnyuè bù gǎn xìngqù.",
+          "arti": "Saya tidak tertarik pada musik."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "开心",
+      "pinyin": "kāixīn",
+      "arti": "gembira",
+      "contoh": {
+        "hanzi": "今天玩得很开心。",
+        "pinyin": "Jīntiān wán de hěn kāixīn.",
+        "arti": "Hari ini bermain dengan gembira."
+      },
+      "audio": "kata/5f00-5fc3"
+    },
+    {
+      "hanzi": "难过",
+      "pinyin": "nánguò",
+      "arti": "sedih",
+      "contoh": {
+        "hanzi": "别难过了。",
+        "pinyin": "Bié nánguò le.",
+        "arti": "Jangan sedih lagi."
+      },
+      "audio": "kata/96be-8fc7"
+    },
+    {
+      "hanzi": "生气",
+      "pinyin": "shēngqì",
+      "arti": "marah",
+      "contoh": {
+        "hanzi": "老师生气了。",
+        "pinyin": "Lǎoshī shēngqì le.",
+        "arti": "Guru marah."
+      },
+      "audio": "kata/751f-6c14"
+    },
+    {
+      "hanzi": "害怕",
+      "pinyin": "hàipà",
+      "arti": "ketakutan; merasa takut",
+      "contoh": {
+        "hanzi": "我害怕一个人出门。",
+        "pinyin": "Wǒ hàipà yí gè rén chūmén.",
+        "arti": "Saya takut keluar rumah sendirian."
+      },
+      "audio": "kata/5bb3-6015"
+    },
+    {
+      "hanzi": "怕",
+      "pinyin": "pà",
+      "arti": "takut; khawatir",
+      "contoh": {
+        "hanzi": "我不怕冷。",
+        "pinyin": "Wǒ bú pà lěng.",
+        "arti": "Saya tidak takut dingin."
+      },
+      "audio": "suku/pa4"
+    },
+    {
+      "hanzi": "担心",
+      "pinyin": "dānxīn",
+      "arti": "cemas akan; mengkhawatirkan",
+      "contoh": {
+        "hanzi": "别担心，我没事。",
+        "pinyin": "Bié dānxīn, wǒ méishì.",
+        "arti": "Jangan khawatir, saya tidak apa-apa."
+      },
+      "audio": "kata/62c5-5fc3"
+    },
+    {
+      "hanzi": "放心",
+      "pinyin": "fàngxīn",
+      "arti": "tenang; tidak khawatir",
+      "contoh": {
+        "hanzi": "你放心吧，我会照顾他。",
+        "pinyin": "Nǐ fàngxīn ba, wǒ huì zhàogù tā.",
+        "arti": "Tenang saja, saya akan menjaganya."
+      },
+      "audio": "kata/653e-5fc3"
+    },
+    {
+      "hanzi": "满意",
+      "pinyin": "mǎnyì",
+      "arti": "puas",
+      "contoh": {
+        "hanzi": "经理对我的工作很满意。",
+        "pinyin": "Jīnglǐ duì wǒ de gōngzuò hěn mǎnyì.",
+        "arti": "Manajer puas dengan pekerjaan saya."
+      },
+      "audio": "kata/6ee1-610f"
+    },
+    {
+      "hanzi": "感到",
+      "pinyin": "gǎndào",
+      "arti": "merasa",
+      "contoh": {
+        "hanzi": "我感到很高兴。",
+        "pinyin": "Wǒ gǎndào hěn gāoxìng.",
+        "arti": "Saya merasa senang."
+      },
+      "audio": "kata/611f-5230"
+    },
+    {
+      "hanzi": "哭",
+      "pinyin": "kū",
+      "arti": "menangis",
+      "contoh": {
+        "hanzi": "那个孩子为什么哭了？",
+        "pinyin": "Nàge háizi wèi shénme kū le?",
+        "arti": "Mengapa anak itu menangis?"
+      },
+      "audio": "suku/ku1"
+    },
+    {
+      "hanzi": "奇怪",
+      "pinyin": "qíguài",
+      "arti": "aneh",
+      "contoh": {
+        "hanzi": "这个声音很奇怪。",
+        "pinyin": "Zhège shēngyīn hěn qíguài.",
+        "arti": "Suara ini aneh."
+      },
+      "audio": "kata/5947-602a"
+    },
+    {
+      "hanzi": "热情",
+      "pinyin": "rèqíng",
+      "arti": "ramah; hangat",
+      "contoh": {
+        "hanzi": "这里的人很热情。",
+        "pinyin": "Zhèlǐ de rén hěn rèqíng.",
+        "arti": "Orang-orang di sini ramah."
+      },
+      "audio": "kata/70ed-60c5"
+    },
+    {
+      "hanzi": "聪明",
+      "pinyin": "cōngmíng",
+      "arti": "pintar",
+      "contoh": {
+        "hanzi": "你的孩子真聪明。",
+        "pinyin": "Nǐ de háizi zhēn cōngmíng.",
+        "arti": "Anakmu sungguh pintar."
+      },
+      "audio": "kata/806a-660e"
+    },
+    {
+      "hanzi": "关心",
+      "pinyin": "guānxīn",
+      "arti": "peduli; memperhatikan",
+      "contoh": {
+        "hanzi": "谢谢你关心我。",
+        "pinyin": "Xièxie nǐ guānxīn wǒ.",
+        "arti": "Terima kasih sudah peduli pada saya."
+      },
+      "audio": "kata/5173-5fc3"
+    },
+    {
+      "hanzi": "喜爱",
+      "pinyin": "xǐ'ài",
+      "arti": "menyukai; menggemari",
+      "contoh": {
+        "hanzi": "大熊猫很受孩子们喜爱。",
+        "pinyin": "Dàxióngmāo hěn shòu háizimen xǐ'ài.",
+        "arti": "Panda sangat disukai anak-anak."
+      },
+      "audio": "kata/559c-7231"
+    },
+    {
+      "hanzi": "感兴趣",
+      "pinyin": "gǎn xìngqù",
+      "arti": "tertarik",
+      "contoh": {
+        "hanzi": "我对历史很感兴趣。",
+        "pinyin": "Wǒ duì lìshǐ hěn gǎn xìngqù.",
+        "arti": "Saya sangat tertarik pada sejarah."
+      },
+      "audio": "kata/611f-5174-8da3"
+    },
+    {
+      "hanzi": "兴趣",
+      "pinyin": "xìngqù",
+      "arti": "minat",
+      "contoh": {
+        "hanzi": "他的兴趣很多。",
+        "pinyin": "Tā de xìngqù hěn duō.",
+        "arti": "Minatnya banyak."
+      },
+      "audio": "kata/5174-8da3"
+    },
+    {
+      "hanzi": "心里",
+      "pinyin": "xīnlǐ",
+      "arti": "dalam hati",
+      "contoh": {
+        "hanzi": "我心里很难过。",
+        "pinyin": "Wǒ xīnlǐ hěn nánguò.",
+        "arti": "Dalam hati saya sangat sedih."
+      },
+      "audio": "kata/5fc3-91cc"
+    },
+    {
+      "hanzi": "相信",
+      "pinyin": "xiāngxìn",
+      "arti": "percaya",
+      "contoh": {
+        "hanzi": "我相信你。",
+        "pinyin": "Wǒ xiāngxìn nǐ.",
+        "arti": "Saya percaya padamu."
+      },
+      "audio": "kata/76f8-4fe1"
+    },
+    {
+      "hanzi": "愿意",
+      "pinyin": "yuànyì",
+      "arti": "bersedia; mau",
+      "contoh": {
+        "hanzi": "你愿意帮我吗？",
+        "pinyin": "Nǐ yuànyì bāng wǒ ma?",
+        "arti": "Kamu bersedia membantu saya?"
+      },
+      "audio": "kata/613f-610f"
+    }
+  ]
+}

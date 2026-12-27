@@ -1,0 +1,255 @@
+{
+  "id": "kampus",
+  "judul": "Sekolah dan perlengkapannya",
+  "ringkasan": "Jenjang, mata pelajaran, kamus, dan alat tulis.",
+  "tataBahasa": [
+    {
+      "judul": "Sama atau tidak sama dengan 跟…一样",
+      "pola": "A + 跟 + B + 一样 (+ sifat)",
+      "isi": "Untuk menyatakan dua hal sama, pakai 跟…一样. Kata sifat boleh ditambahkan setelahnya. Bentuk ingkarnya 不一样.",
+      "contoh": [
+        {
+          "hanzi": "我的词典跟你的一样。",
+          "pinyin": "Wǒ de cídiǎn gēn nǐ de yíyàng.",
+          "arti": "Kamus saya sama dengan kamusmu."
+        },
+        {
+          "hanzi": "数学跟外语一样难。",
+          "pinyin": "Shùxué gēn wàiyǔ yíyàng nán.",
+          "arti": "Matematika sama sulitnya dengan bahasa asing."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "年级",
+      "pinyin": "niánjí",
+      "arti": "tingkat kelas",
+      "contoh": {
+        "hanzi": "我弟弟上三年级。",
+        "pinyin": "Wǒ dìdi shàng sān niánjí.",
+        "arti": "Adik laki-laki saya kelas tiga."
+      },
+      "audio": "kata/5e74-7ea7"
+    },
+    {
+      "hanzi": "班级",
+      "pinyin": "bānjí",
+      "arti": "kelas (kelompok murid)",
+      "contoh": {
+        "hanzi": "我们班级有三十个人。",
+        "pinyin": "Wǒmen bānjí yǒu sānshí gè rén.",
+        "arti": "Kelas kami ada tiga puluh orang."
+      }
+    },
+    {
+      "hanzi": "初中",
+      "pinyin": "chūzhōng",
+      "arti": "SMP",
+      "contoh": {
+        "hanzi": "她在初中教数学。",
+        "pinyin": "Tā zài chūzhōng jiāo shùxué.",
+        "arti": "Dia mengajar matematika di SMP."
+      },
+      "audio": "kata/521d-4e2d"
+    },
+    {
+      "hanzi": "学期",
+      "pinyin": "xuéqī",
+      "arti": "semester",
+      "contoh": {
+        "hanzi": "新学期开始了。",
+        "pinyin": "Xīn xuéqī kāishǐ le.",
+        "arti": "Semester baru sudah dimulai."
+      },
+      "audio": "kata/5b66-671f"
+    },
+    {
+      "hanzi": "校园",
+      "pinyin": "xiàoyuán",
+      "arti": "lingkungan sekolah; kampus",
+      "contoh": {
+        "hanzi": "我们的校园很大。",
+        "pinyin": "Wǒmen de xiàoyuán hěn dà.",
+        "arti": "Kampus kami luas."
+      },
+      "audio": "kata/6821-56ed"
+    },
+    {
+      "hanzi": "校长",
+      "pinyin": "xiàozhǎng",
+      "arti": "kepala sekolah; rektor",
+      "contoh": {
+        "hanzi": "校长在办公室。",
+        "pinyin": "Xiàozhǎng zài bàngōngshì.",
+        "arti": "Kepala sekolah ada di kantornya."
+      },
+      "audio": "kata/6821-957f"
+    },
+    {
+      "hanzi": "课本",
+      "pinyin": "kèběn",
+      "arti": "buku pelajaran",
+      "contoh": {
+        "hanzi": "请打开课本。",
+        "pinyin": "Qǐng dǎkāi kèběn.",
+        "arti": "Silakan buka buku pelajaran."
+      },
+      "audio": "kata/8bfe-672c"
+    },
+    {
+      "hanzi": "课文",
+      "pinyin": "kèwén",
+      "arti": "teks pelajaran; bacaan",
+      "contoh": {
+        "hanzi": "请读一下课文。",
+        "pinyin": "Qǐng dú yíxià kèwén.",
+        "arti": "Silakan baca teksnya."
+      },
+      "audio": "kata/8bfe-6587"
+    },
+    {
+      "hanzi": "词典",
+      "pinyin": "cídiǎn",
+      "arti": "kamus kata",
+      "contoh": {
+        "hanzi": "我可以用词典吗？",
+        "pinyin": "Wǒ kěyǐ yòng cídiǎn ma?",
+        "arti": "Boleh saya memakai kamus?"
+      },
+      "audio": "kata/8bcd-5178"
+    },
+    {
+      "hanzi": "字典",
+      "pinyin": "zìdiǎn",
+      "arti": "kamus aksara",
+      "contoh": {
+        "hanzi": "不认识的字可以查字典。",
+        "pinyin": "Bú rènshi de zì kěyǐ chá zìdiǎn.",
+        "arti": "Huruf yang tidak dikenal bisa dicari di kamus."
+      },
+      "audio": "kata/5b57-5178"
+    },
+    {
+      "hanzi": "黑板",
+      "pinyin": "hēibǎn",
+      "arti": "papan tulis",
+      "contoh": {
+        "hanzi": "老师在黑板上写字。",
+        "pinyin": "Lǎoshī zài hēibǎn shang xiě zì.",
+        "arti": "Guru menulis di papan tulis."
+      },
+      "audio": "kata/9ed1-677f"
+    },
+    {
+      "hanzi": "铅笔",
+      "pinyin": "qiānbǐ",
+      "arti": "pensil",
+      "contoh": {
+        "hanzi": "我用铅笔画画。",
+        "pinyin": "Wǒ yòng qiānbǐ huà huà.",
+        "arti": "Saya menggambar dengan pensil."
+      },
+      "audio": "kata/94c5-7b14"
+    },
+    {
+      "hanzi": "笔记",
+      "pinyin": "bǐjì",
+      "arti": "catatan",
+      "contoh": {
+        "hanzi": "上课要写笔记。",
+        "pinyin": "Shàngkè yào xiě bǐjì.",
+        "arti": "Saat pelajaran harus membuat catatan."
+      },
+      "audio": "kata/7b14-8bb0"
+    },
+    {
+      "hanzi": "笔记本",
+      "pinyin": "bǐjìběn",
+      "arti": "buku catatan; laptop",
+      "contoh": {
+        "hanzi": "我的笔记本在书包里。",
+        "pinyin": "Wǒ de bǐjìběn zài shūbāo li.",
+        "arti": "Buku catatan saya ada di dalam tas."
+      }
+    },
+    {
+      "hanzi": "数学",
+      "pinyin": "shùxué",
+      "arti": "matematika",
+      "contoh": {
+        "hanzi": "我觉得数学很难。",
+        "pinyin": "Wǒ juéde shùxué hěn nán.",
+        "arti": "Menurut saya matematika sulit."
+      },
+      "audio": "kata/6570-5b66"
+    },
+    {
+      "hanzi": "历史",
+      "pinyin": "lìshǐ",
+      "arti": "sejarah",
+      "contoh": {
+        "hanzi": "他喜欢中国历史。",
+        "pinyin": "Tā xǐhuan Zhōngguó lìshǐ.",
+        "arti": "Dia suka sejarah Tiongkok."
+      },
+      "audio": "kata/5386-53f2"
+    },
+    {
+      "hanzi": "体育",
+      "pinyin": "tǐyù",
+      "arti": "olahraga (mata pelajaran); pendidikan jasmani",
+      "contoh": {
+        "hanzi": "下午有体育课。",
+        "pinyin": "Xiàwǔ yǒu tǐyù kè.",
+        "arti": "Siang ini ada pelajaran olahraga."
+      },
+      "audio": "kata/4f53-80b2"
+    },
+    {
+      "hanzi": "外语",
+      "pinyin": "wàiyǔ",
+      "arti": "bahasa asing",
+      "contoh": {
+        "hanzi": "你会说几种外语？",
+        "pinyin": "Nǐ huì shuō jǐ zhǒng wàiyǔ?",
+        "arti": "Kamu bisa berapa bahasa asing?"
+      },
+      "audio": "kata/5916-8bed"
+    },
+    {
+      "hanzi": "留学",
+      "pinyin": "liúxué",
+      "arti": "kuliah di luar negeri",
+      "contoh": {
+        "hanzi": "我想去中国留学。",
+        "pinyin": "Wǒ xiǎng qù Zhōngguó liúxué.",
+        "arti": "Saya ingin kuliah di Tiongkok."
+      },
+      "audio": "kata/7559-5b66"
+    },
+    {
+      "hanzi": "留学生",
+      "pinyin": "liúxuéshēng",
+      "arti": "mahasiswa asing",
+      "contoh": {
+        "hanzi": "我们学校有很多留学生。",
+        "pinyin": "Wǒmen xuéxiào yǒu hěn duō liúxuéshēng.",
+        "arti": "Sekolah kami punya banyak mahasiswa asing."
+      },
+      "audio": "kata/7559-5b66-751f"
+    },
+    {
+      "hanzi": "放学",
+      "pinyin": "fàngxué",
+      "arti": "pulang sekolah",
+      "contoh": {
+        "hanzi": "孩子们四点放学。",
+        "pinyin": "Háizimen sì diǎn fàngxué.",
+        "arti": "Anak-anak pulang sekolah pukul empat."
+      },
+      "audio": "kata/653e-5b66"
+    }
+  ]
+}

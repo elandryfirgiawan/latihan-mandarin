@@ -1,0 +1,194 @@
+{
+  "id": "perbandingan",
+  "judul": "Sama, berbeda, dan jumlah",
+  "ringkasan": "Jenis, bagian, batas, dan cara bertanya bagaimana.",
+  "tataBahasa": [
+    {
+      "judul": "Dua kegiatan bersamaan",
+      "pola": "一边 + kata kerja 1 + 一边 + kata kerja 2",
+      "isi": "一边…一边… menyatakan satu orang melakukan dua kegiatan pada waktu yang sama.",
+      "contoh": [
+        {
+          "hanzi": "她一边听音乐一边做作业。",
+          "pinyin": "Tā yìbiān tīng yīnyuè yìbiān zuò zuòyè.",
+          "arti": "Dia mengerjakan PR sambil mendengarkan musik."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "别的",
+      "pinyin": "biéde",
+      "arti": "yang lain",
+      "contoh": {
+        "hanzi": "还有别的颜色吗？",
+        "pinyin": "Hái yǒu biéde yánsè ma?",
+        "arti": "Ada warna lain?"
+      },
+      "audio": "kata/522b-7684"
+    },
+    {
+      "hanzi": "其他",
+      "pinyin": "qítā",
+      "arti": "lainnya",
+      "contoh": {
+        "hanzi": "其他人在哪儿？",
+        "pinyin": "Qítā rén zài nǎr?",
+        "arti": "Di mana orang-orang lainnya?"
+      },
+      "audio": "kata/5176-4ed6"
+    },
+    {
+      "hanzi": "不同",
+      "pinyin": "bù tóng",
+      "arti": "berbeda",
+      "contoh": {
+        "hanzi": "我们的爱好不同。",
+        "pinyin": "Wǒmen de àihào bùtóng.",
+        "arti": "Hobi kami berbeda."
+      },
+      "audio": "kata/4e0d-540c"
+    },
+    {
+      "hanzi": "一样",
+      "pinyin": "yíyàng",
+      "arti": "sama",
+      "contoh": {
+        "hanzi": "我们的手机一样。",
+        "pinyin": "Wǒmen de shǒujī yíyàng.",
+        "arti": "Ponsel kami sama."
+      },
+      "audio": "kata/4e00-6837"
+    },
+    {
+      "hanzi": "一般",
+      "pinyin": "yìbān",
+      "arti": "pada umumnya; biasa saja",
+      "contoh": {
+        "hanzi": "我一般七点起床。",
+        "pinyin": "Wǒ yìbān qī diǎn qǐchuáng.",
+        "arti": "Pada umumnya saya bangun pukul tujuh."
+      },
+      "audio": "kata/4e00-822c"
+    },
+    {
+      "hanzi": "一边",
+      "pinyin": "yìbiān",
+      "arti": "sambil",
+      "contoh": {
+        "hanzi": "他一边吃饭一边看电视。",
+        "pinyin": "Tā yìbiān chī fàn yìbiān kàn diànshì.",
+        "arti": "Dia makan sambil menonton televisi."
+      },
+      "audio": "kata/4e00-8fb9"
+    },
+    {
+      "hanzi": "一块儿",
+      "pinyin": "yíkuàir",
+      "arti": "bersama-sama (percakapan)",
+      "contoh": {
+        "hanzi": "我们一块儿走吧。",
+        "pinyin": "Wǒmen yíkuàir zǒu ba.",
+        "arti": "Ayo kita pergi bersama."
+      },
+      "audio": "kata/4e00-5757-513f"
+    },
+    {
+      "hanzi": "怎样",
+      "pinyin": "zěnyàng",
+      "arti": "bagaimana (tulisan)",
+      "contoh": {
+        "hanzi": "怎样才能学好汉语？",
+        "pinyin": "Zěnyàng cái néng xué hǎo Hànyǔ?",
+        "arti": "Bagaimana agar bisa menguasai bahasa Mandarin?"
+      },
+      "audio": "kata/600e-6837"
+    },
+    {
+      "hanzi": "怎么办",
+      "pinyin": "zěnme bàn",
+      "arti": "harus bagaimana",
+      "contoh": {
+        "hanzi": "护照丢了，怎么办？",
+        "pinyin": "Hùzhào diū le, zěnme bàn?",
+        "arti": "Paspornya hilang, harus bagaimana?"
+      }
+    },
+    {
+      "hanzi": "好多",
+      "pinyin": "hǎoduō",
+      "arti": "banyak sekali",
+      "contoh": {
+        "hanzi": "公园里有好多人。",
+        "pinyin": "Gōngyuán li yǒu hǎoduō rén.",
+        "arti": "Di taman banyak sekali orang."
+      },
+      "audio": "kata/597d-591a"
+    },
+    {
+      "hanzi": "种",
+      "pinyin": "zhǒng",
+      "arti": "jenis; macam",
+      "contoh": {
+        "hanzi": "这种水果很好吃。",
+        "pinyin": "Zhè zhǒng shuǐguǒ hěn hǎochī.",
+        "arti": "Buah jenis ini enak."
+      },
+      "audio": "suku/zhong3"
+    },
+    {
+      "hanzi": "子",
+      "pinyin": "zi",
+      "arti": "akhiran kata benda",
+      "contoh": {
+        "hanzi": "桌子和椅子都很新。",
+        "pinyin": "Zhuōzi hé yǐzi dōu hěn xīn.",
+        "arti": "Meja dan kursinya baru."
+      }
+    },
+    {
+      "hanzi": "以上",
+      "pinyin": "yǐshàng",
+      "arti": "di atas (batas); lebih dari",
+      "contoh": {
+        "hanzi": "这里有一百人以上。",
+        "pinyin": "Zhèlǐ yǒu yì bǎi rén yǐshàng.",
+        "arti": "Di sini ada lebih dari seratus orang."
+      },
+      "audio": "kata/4ee5-4e0a"
+    },
+    {
+      "hanzi": "以下",
+      "pinyin": "yǐxià",
+      "arti": "di bawah (batas); kurang dari",
+      "contoh": {
+        "hanzi": "六岁以下的孩子不用买票。",
+        "pinyin": "Liù suì yǐxià de háizi búyòng mǎi piào.",
+        "arti": "Anak di bawah enam tahun tidak perlu membeli tiket."
+      },
+      "audio": "kata/4ee5-4e0b"
+    },
+    {
+      "hanzi": "面前",
+      "pinyin": "miànqián",
+      "arti": "di hadapan",
+      "contoh": {
+        "hanzi": "他站在我面前。",
+        "pinyin": "Tā zhàn zài wǒ miànqián.",
+        "arti": "Dia berdiri di hadapan saya."
+      },
+      "audio": "kata/9762-524d"
+    },
+    {
+      "hanzi": "分开",
+      "pinyin": "fēnkāi",
+      "arti": "berpisah; memisahkan",
+      "contoh": {
+        "hanzi": "我们在车站分开了。",
+        "pinyin": "Wǒmen zài chēzhàn fēnkāi le.",
+        "arti": "Kami berpisah di stasiun."
+      }
+    }
+  ]
+}

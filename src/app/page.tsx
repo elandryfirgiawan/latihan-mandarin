@@ -10,7 +10,7 @@ export default function Beranda() {
       <section className="pembuka">
         <div>
           <h1>Belajar Mandarin dari guratan pertama</h1>
-          <p className="utama-teks">Mulai dari nol dalam bahasa Indonesia. Kenali bunyinya, tulis hurufnya, lalu kuasai kosakata HSK 1 dan 2. Gratis, tanpa akun.</p>
+          <p className="utama-teks">Mulai dari nol dalam bahasa Indonesia. Kenali bunyinya, tulis hurufnya, lalu kuasai kosakata HSK 1 sampai 3. Gratis, tanpa akun.</p>
           <div className="aksi">
             <Link className="tombol utama" href="/dasar/pinyin">Mulai dari pinyin</Link>
             <Link className="tombol" href="/hsk1">Langsung ke HSK 1</Link>
@@ -26,7 +26,7 @@ export default function Beranda() {
       </section>
 
       {semuaTingkat.map((t, n) => (
-        <section key={t.id}>
+        <section key={t.id} id={n === 0 ? 'hsk' : undefined}>
           <h2>{t.nama}</h2>
           <p>{n === 0 ? `HSK adalah ujian standar bahasa Mandarin. Level pertamanya berisi 300 kata, dibagi di sini menjadi ${t.pelajaran.length} pelajaran.` : t.pengantar}</p>
           <DaftarLangkah langkah={langkahTingkat(t).slice(0, 4)} />
@@ -35,8 +35,8 @@ export default function Beranda() {
       ))}
 
       <section>
-        <h2>Setelah HSK 2</h2>
-        <p>Materi HSK 3 sampai 6, lalu 7–9 untuk tingkat mahir, belum tersedia dan akan ditambahkan bertahap. Anda bisa <Link href="/tentang#kontribusi">ikut menulis materinya</Link>.</p>
+        <h2>Setelah HSK 3</h2>
+        <p>Materi HSK 4 sampai 6, lalu 7–9 untuk tingkat mahir, belum tersedia dan akan ditambahkan bertahap. Anda bisa <Link href="/tentang#kontribusi">ikut menulis materinya</Link>.</p>
       </section>
     </>
   );
