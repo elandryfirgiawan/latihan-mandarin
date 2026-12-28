@@ -1,0 +1,356 @@
+{
+  "id": "musibah",
+  "judul": "Musibah dan penyelamatan",
+  "ringkasan": "Tabrakan, kebakaran, korban, dan pertolongan.",
+  "tataBahasa": [
+    {
+      "judul": "Untung saja dengan 幸亏",
+      "pola": "幸亏 + keadaan yang menolong",
+      "isi": "幸亏 menyebut hal yang membuat akibat buruk terhindar. Bagian berikutnya sering memakai 不然.",
+      "contoh": [
+        {
+          "hanzi": "幸亏没有人受伤。",
+          "pinyin": "Xìngkuī méi yǒu rén shòushāng.",
+          "arti": "Untung saja tidak ada yang terluka."
+        },
+        {
+          "hanzi": "幸亏你来了，不然我就迷路了。",
+          "pinyin": "Xìngkuī nǐ lái le, bùrán wǒ jiù mílù le.",
+          "arti": "Untung kamu datang, kalau tidak saya tersesat."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "坠",
+      "pinyin": "zhuì",
+      "arti": "jatuh; menggantung berat",
+      "contoh": {
+        "hanzi": "飞机坠进了海里。",
+        "pinyin": "Fēijī zhuì jìn le hǎi li.",
+        "arti": "Pesawat jatuh ke laut."
+      },
+      "audio": "suku/zhui4"
+    },
+    {
+      "hanzi": "坠落",
+      "pinyin": "zhuìluò",
+      "arti": "jatuh dari ketinggian",
+      "contoh": {
+        "hanzi": "石头从山上坠落下来。",
+        "pinyin": "Shítou cóng shān shang zhuìluò xiàlái.",
+        "arti": "Batu jatuh dari gunung."
+      }
+    },
+    {
+      "hanzi": "失事",
+      "pinyin": "shīshì",
+      "arti": "mengalami kecelakaan (kapal, pesawat)",
+      "contoh": {
+        "hanzi": "那架飞机失事了。",
+        "pinyin": "Nà jià fēijī shīshì le.",
+        "arti": "Pesawat itu mengalami kecelakaan."
+      },
+      "audio": "kata/5931-4e8b"
+    },
+    {
+      "hanzi": "塌",
+      "pinyin": "tā",
+      "arti": "ambruk",
+      "contoh": {
+        "hanzi": "雨太大，墙塌了。",
+        "pinyin": "Yǔ tài dà, qiáng tā le.",
+        "arti": "Hujan terlalu deras, temboknya ambruk."
+      },
+      "audio": "suku/ta1"
+    },
+    {
+      "hanzi": "撞击",
+      "pinyin": "zhuàngjī",
+      "arti": "menghantam keras",
+      "contoh": {
+        "hanzi": "陨石撞击了地球。",
+        "pinyin": "Yǔnshí zhuàngjī le dìqiú.",
+        "arti": "Meteor menghantam bumi."
+      }
+    },
+    {
+      "hanzi": "浩劫",
+      "pinyin": "hàojié",
+      "arti": "malapetaka besar",
+      "contoh": {
+        "hanzi": "战争是人类的浩劫。",
+        "pinyin": "Zhànzhēng shì rénlèi de hàojié.",
+        "arti": "Perang adalah malapetaka bagi umat manusia."
+      }
+    },
+    {
+      "hanzi": "噩耗",
+      "pinyin": "èhào",
+      "arti": "kabar duka",
+      "contoh": {
+        "hanzi": "听到噩耗，他哭了。",
+        "pinyin": "Tīng dào èhào, tā kū le.",
+        "arti": "Mendengar kabar duka, dia menangis."
+      }
+    },
+    {
+      "hanzi": "遇难",
+      "pinyin": "yùnàn",
+      "arti": "tewas dalam kecelakaan",
+      "contoh": {
+        "hanzi": "事故中有三人遇难。",
+        "pinyin": "Shìgù zhōng yǒu sān rén yùnàn.",
+        "arti": "Dalam kecelakaan itu tiga orang tewas."
+      }
+    },
+    {
+      "hanzi": "遇险",
+      "pinyin": "yùxiǎn",
+      "arti": "menghadapi bahaya",
+      "contoh": {
+        "hanzi": "船在海上遇险了。",
+        "pinyin": "Chuán zài hǎi shang yùxiǎn le.",
+        "arti": "Kapal menghadapi bahaya di laut."
+      }
+    },
+    {
+      "hanzi": "丧生",
+      "pinyin": "sàngshēng",
+      "arti": "kehilangan nyawa",
+      "contoh": {
+        "hanzi": "很多人在地震中丧生。",
+        "pinyin": "Hěn duō rén zài dìzhèn zhōng sàngshēng.",
+        "arti": "Banyak orang kehilangan nyawa dalam gempa."
+      }
+    },
+    {
+      "hanzi": "幸存",
+      "pinyin": "xìngcún",
+      "arti": "selamat; bertahan hidup",
+      "contoh": {
+        "hanzi": "只有他一个人幸存。",
+        "pinyin": "Zhǐ yǒu tā yí gè rén xìngcún.",
+        "arti": "Hanya dia seorang yang selamat."
+      }
+    },
+    {
+      "hanzi": "幸免",
+      "pinyin": "xìngmiǎn",
+      "arti": "luput dari bahaya",
+      "contoh": {
+        "hanzi": "没有人能幸免。",
+        "pinyin": "Méi yǒu rén néng xìngmiǎn.",
+        "arti": "Tidak seorang pun luput."
+      }
+    },
+    {
+      "hanzi": "伤残",
+      "pinyin": "shāngcán",
+      "arti": "cacat karena cedera",
+      "contoh": {
+        "hanzi": "他在事故中伤残了。",
+        "pinyin": "Tā zài shìgù zhōng shāngcán le.",
+        "arti": "Dia menjadi cacat karena kecelakaan."
+      }
+    },
+    {
+      "hanzi": "伤势",
+      "pinyin": "shāngshì",
+      "arti": "kondisi luka",
+      "contoh": {
+        "hanzi": "他的伤势不重。",
+        "pinyin": "Tā de shāngshì bú zhòng.",
+        "arti": "Lukanya tidak parah."
+      }
+    },
+    {
+      "hanzi": "重创",
+      "pinyin": "zhòngchuāng",
+      "arti": "melukai parah; pukulan berat",
+      "contoh": {
+        "hanzi": "台风重创了这个城市。",
+        "pinyin": "Táifēng zhòngchuāng le zhège chéngshì.",
+        "arti": "Topan memukul berat kota ini."
+      }
+    },
+    {
+      "hanzi": "焚烧",
+      "pinyin": "fénshāo",
+      "arti": "membakar",
+      "contoh": {
+        "hanzi": "不要在这里焚烧垃圾。",
+        "pinyin": "Búyào zài zhèlǐ fénshāo lājī.",
+        "arti": "Jangan membakar sampah di sini."
+      }
+    },
+    {
+      "hanzi": "火焰",
+      "pinyin": "huǒyàn",
+      "arti": "nyala api",
+      "contoh": {
+        "hanzi": "火焰越来越高。",
+        "pinyin": "Huǒyàn yuèláiyuè gāo.",
+        "arti": "Nyala apinya makin tinggi."
+      },
+      "audio": "kata/706b-7130"
+    },
+    {
+      "hanzi": "火花",
+      "pinyin": "huǒhuā",
+      "arti": "percikan api",
+      "contoh": {
+        "hanzi": "电线上有火花。",
+        "pinyin": "Diànxiàn shang yǒu huǒhuā.",
+        "arti": "Ada percikan api di kabel."
+      }
+    },
+    {
+      "hanzi": "烧毁",
+      "pinyin": "shāohuǐ",
+      "arti": "hangus terbakar",
+      "contoh": {
+        "hanzi": "大火烧毁了三家商店。",
+        "pinyin": "Dàhuǒ shāohuǐ le sān jiā shāngdiàn.",
+        "arti": "Kebakaran menghanguskan tiga toko."
+      },
+      "audio": "kata/70e7-6bc1"
+    },
+    {
+      "hanzi": "熄灭",
+      "pinyin": "xīmiè",
+      "arti": "padam",
+      "contoh": {
+        "hanzi": "他等火完全熄灭才离开。",
+        "pinyin": "Tā děng huǒ wánquán xīmiè cái líkāi.",
+        "arti": "Dia baru pergi setelah api benar-benar padam."
+      },
+      "audio": "kata/7184-706d"
+    },
+    {
+      "hanzi": "熄火",
+      "pinyin": "xīhuǒ",
+      "arti": "mesin mati",
+      "contoh": {
+        "hanzi": "汽车在路上熄火了。",
+        "pinyin": "Qìchē zài lù shang xīhuǒ le.",
+        "arti": "Mesin mobil mati di jalan."
+      }
+    },
+    {
+      "hanzi": "防护",
+      "pinyin": "fánghù",
+      "arti": "perlindungan",
+      "contoh": {
+        "hanzi": "工人要穿防护服。",
+        "pinyin": "Gōngrén yào chuān fánghù fú.",
+        "arti": "Pekerja harus memakai pakaian pelindung."
+      },
+      "audio": "kata/9632-62a4"
+    },
+    {
+      "hanzi": "呼救",
+      "pinyin": "hūjiù",
+      "arti": "berteriak minta tolong",
+      "contoh": {
+        "hanzi": "有人在河里呼救。",
+        "pinyin": "Yǒu rén zài hé li hūjiù.",
+        "arti": "Ada orang berteriak minta tolong di sungai."
+      }
+    },
+    {
+      "hanzi": "逃生",
+      "pinyin": "táoshēng",
+      "arti": "menyelamatkan diri",
+      "contoh": {
+        "hanzi": "着火时应该从楼梯逃生。",
+        "pinyin": "Zháohuǒ shí yīnggāi cóng lóutī táoshēng.",
+        "arti": "Saat kebakaran selamatkan diri lewat tangga."
+      }
+    },
+    {
+      "hanzi": "避难",
+      "pinyin": "bìnàn",
+      "arti": "mengungsi",
+      "contoh": {
+        "hanzi": "地震后大家去学校避难。",
+        "pinyin": "Dìzhèn hòu dàjiā qù xuéxiào bìnàn.",
+        "arti": "Setelah gempa semua orang mengungsi ke sekolah."
+      }
+    },
+    {
+      "hanzi": "搜救",
+      "pinyin": "sōujiù",
+      "arti": "pencarian dan penyelamatan",
+      "contoh": {
+        "hanzi": "警察正在搜救失踪的人。",
+        "pinyin": "Jǐngchá zhèngzài sōujiù shīzōng de rén.",
+        "arti": "Polisi sedang mencari dan menyelamatkan orang hilang."
+      }
+    },
+    {
+      "hanzi": "搜寻",
+      "pinyin": "sōuxún",
+      "arti": "mencari-cari",
+      "contoh": {
+        "hanzi": "他们在山里搜寻了三天。",
+        "pinyin": "Tāmen zài shān li sōuxún le sān tiān.",
+        "arti": "Mereka mencari di gunung selama tiga hari."
+      }
+    },
+    {
+      "hanzi": "失踪",
+      "pinyin": "shīzōng",
+      "arti": "hilang tanpa jejak",
+      "contoh": {
+        "hanzi": "小女孩儿失踪两天了。",
+        "pinyin": "Xiǎo nǚháir shīzōng liǎng tiān le.",
+        "arti": "Gadis kecil itu sudah dua hari hilang."
+      },
+      "audio": "kata/5931-8e2a"
+    },
+    {
+      "hanzi": "解救",
+      "pinyin": "jiějiù",
+      "arti": "membebaskan; menolong",
+      "contoh": {
+        "hanzi": "警察解救了孩子们。",
+        "pinyin": "Jǐngchá jiějiù le háizimen.",
+        "arti": "Polisi membebaskan anak-anak itu."
+      }
+    },
+    {
+      "hanzi": "惊险",
+      "pinyin": "jīngxiǎn",
+      "arti": "menegangkan dan berbahaya",
+      "contoh": {
+        "hanzi": "电影里有很多惊险的场面。",
+        "pinyin": "Diànyǐng li yǒu hěn duō jīngxiǎn de chǎngmiàn.",
+        "arti": "Film itu punya banyak adegan menegangkan."
+      }
+    },
+    {
+      "hanzi": "救济",
+      "pinyin": "jiùjì",
+      "arti": "bantuan kemanusiaan",
+      "contoh": {
+        "hanzi": "他们给灾区送去救济物品。",
+        "pinyin": "Tāmen gěi zāiqū sòng qù jiùjì wùpǐn.",
+        "arti": "Mereka mengirim barang bantuan ke daerah bencana."
+      },
+      "audio": "kata/6551-6d4e"
+    },
+    {
+      "hanzi": "雷达",
+      "pinyin": "léidá",
+      "arti": "radar",
+      "contoh": {
+        "hanzi": "飞机从雷达上消失了。",
+        "pinyin": "Fēijī cóng léidá shang xiāoshī le.",
+        "arti": "Pesawat menghilang dari radar."
+      },
+      "audio": "kata/96f7-8fbe"
+    }
+  ]
+}

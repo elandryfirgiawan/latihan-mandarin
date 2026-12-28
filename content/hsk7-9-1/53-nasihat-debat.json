@@ -1,0 +1,388 @@
+{
+  "id": "nasihat-debat",
+  "judul": "Menasihati dan membantah",
+  "ringkasan": "Berpesan, menegur, mengeluh, bertanya, dan mengejek.",
+  "tataBahasa": [
+    {
+      "judul": "Untuk apa dengan 何必",
+      "pola": "何必 + kata kerja + 呢",
+      "isi": "何必 adalah pertanyaan retoris yang berarti “tidak perlu begitu”.",
+      "contoh": [
+        {
+          "hanzi": "何必跟他生气呢？",
+          "pinyin": "Hébì gēn tā shēngqì ne?",
+          "arti": "Untuk apa marah kepadanya?"
+        },
+        {
+          "hanzi": "时间还早，何必着急？",
+          "pinyin": "Shíjiān hái zǎo, hébì zháojí?",
+          "arti": "Masih pagi, untuk apa terburu-buru?"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "吩咐",
+      "pinyin": "fēnfù",
+      "arti": "menyuruh; memberi perintah",
+      "contoh": {
+        "hanzi": "经理吩咐他去接客人。",
+        "pinyin": "Jīnglǐ fēnfù tā qù jiē kèrén.",
+        "arti": "Manajer menyuruhnya menjemput tamu."
+      },
+      "audio": "kata/5429-5490"
+    },
+    {
+      "hanzi": "嘱咐",
+      "pinyin": "zhǔfù",
+      "arti": "berpesan",
+      "contoh": {
+        "hanzi": "妈妈嘱咐我早点儿回家。",
+        "pinyin": "Māma zhǔfù wǒ zǎo diǎnr huí jiā.",
+        "arti": "Ibu berpesan agar saya pulang lebih awal."
+      },
+      "audio": "kata/5631-5490"
+    },
+    {
+      "hanzi": "叮嘱",
+      "pinyin": "dīngzhǔ",
+      "arti": "berpesan berulang-ulang",
+      "contoh": {
+        "hanzi": "医生叮嘱他按时吃药。",
+        "pinyin": "Yīshēng dīngzhǔ tā ànshí chī yào.",
+        "arti": "Dokter berpesan berulang kali agar dia minum obat tepat waktu."
+      },
+      "audio": "kata/53ee-5631"
+    },
+    {
+      "hanzi": "嘱托",
+      "pinyin": "zhǔtuō",
+      "arti": "mengamanatkan",
+      "contoh": {
+        "hanzi": "他没有忘记父亲的嘱托。",
+        "pinyin": "Tā méi yǒu wàngjì fùqīn de zhǔtuō.",
+        "arti": "Dia tidak melupakan amanat ayahnya."
+      },
+      "audio": "kata/5631-6258"
+    },
+    {
+      "hanzi": "告诫",
+      "pinyin": "gàojiè",
+      "arti": "memperingatkan",
+      "contoh": {
+        "hanzi": "老师告诫我们不要骗人。",
+        "pinyin": "Lǎoshī gàojiè wǒmen búyào piàn rén.",
+        "arti": "Guru memperingatkan kami agar tidak menipu."
+      },
+      "audio": "kata/544a-8beb"
+    },
+    {
+      "hanzi": "劝告",
+      "pinyin": "quàngào",
+      "arti": "nasihat; menasihati",
+      "contoh": {
+        "hanzi": "他不听朋友的劝告。",
+        "pinyin": "Tā bù tīng péngyou de quàngào.",
+        "arti": "Dia tidak mendengarkan nasihat teman."
+      },
+      "audio": "kata/529d-544a"
+    },
+    {
+      "hanzi": "劝说",
+      "pinyin": "quànshuō",
+      "arti": "membujuk dengan alasan",
+      "contoh": {
+        "hanzi": "大家都劝说他留下来。",
+        "pinyin": "Dàjiā dōu quànshuō tā liú xiàlái.",
+        "arti": "Semua orang membujuknya untuk tinggal."
+      },
+      "audio": "kata/529d-8bf4"
+    },
+    {
+      "hanzi": "劝阻",
+      "pinyin": "quànzǔ",
+      "arti": "mencegah dengan nasihat",
+      "contoh": {
+        "hanzi": "我劝阻过他，可是没用。",
+        "pinyin": "Wǒ quànzǔ guo tā, kěshì méi yòng.",
+        "arti": "Saya pernah mencegahnya, tetapi percuma."
+      },
+      "audio": "kata/529d-963b"
+    },
+    {
+      "hanzi": "责备",
+      "pinyin": "zébèi",
+      "arti": "menegur; mencela",
+      "contoh": {
+        "hanzi": "别责备孩子，他不是故意的。",
+        "pinyin": "Bié zébèi háizi, tā bú shì gùyì de.",
+        "arti": "Jangan menegur anak itu, dia tidak sengaja."
+      },
+      "audio": "kata/8d23-5907"
+    },
+    {
+      "hanzi": "责怪",
+      "pinyin": "zéguài",
+      "arti": "menyalahkan",
+      "contoh": {
+        "hanzi": "没有人责怪你。",
+        "pinyin": "Méi yǒu rén zéguài nǐ.",
+        "arti": "Tidak ada yang menyalahkanmu."
+      },
+      "audio": "kata/8d23-602a"
+    },
+    {
+      "hanzi": "训",
+      "pinyin": "xùn",
+      "arti": "memarahi (atasan, orang tua)",
+      "contoh": {
+        "hanzi": "他被老板训了一顿。",
+        "pinyin": "Tā bèi lǎobǎn xùn le yí dùn.",
+        "arti": "Dia dimarahi bos."
+      },
+      "audio": "suku/xun4"
+    },
+    {
+      "hanzi": "埋怨",
+      "pinyin": "mányuàn",
+      "arti": "menggerutu menyalahkan",
+      "contoh": {
+        "hanzi": "她埋怨丈夫忘了她的生日。",
+        "pinyin": "Tā mányuàn zhàngfu wàng le tā de shēngrì.",
+        "arti": "Dia menggerutu suaminya lupa ulang tahunnya."
+      },
+      "audio": "kata/57cb-6028"
+    },
+    {
+      "hanzi": "诉说",
+      "pinyin": "sùshuō",
+      "arti": "menuturkan",
+      "contoh": {
+        "hanzi": "他向朋友诉说自己的烦恼。",
+        "pinyin": "Tā xiàng péngyou sùshuō zìjǐ de fánnǎo.",
+        "arti": "Dia menuturkan masalahnya kepada teman."
+      }
+    },
+    {
+      "hanzi": "诉苦",
+      "pinyin": "sùkǔ",
+      "arti": "berkeluh kesah",
+      "contoh": {
+        "hanzi": "她常常给我打电话诉苦。",
+        "pinyin": "Tā chángcháng gěi wǒ dǎ diànhuà sùkǔ.",
+        "arti": "Dia sering menelepon saya untuk berkeluh kesah."
+      }
+    },
+    {
+      "hanzi": "倾诉",
+      "pinyin": "qīngsù",
+      "arti": "mencurahkan isi hati",
+      "contoh": {
+        "hanzi": "他需要找人倾诉。",
+        "pinyin": "Tā xūyào zhǎo rén qīngsù.",
+        "arti": "Dia perlu mencari orang untuk mencurahkan isi hati."
+      }
+    },
+    {
+      "hanzi": "聆听",
+      "pinyin": "língtīng",
+      "arti": "mendengarkan dengan khidmat",
+      "contoh": {
+        "hanzi": "谢谢您的聆听。",
+        "pinyin": "Xièxie nín de língtīng.",
+        "arti": "Terima kasih sudah mendengarkan."
+      }
+    },
+    {
+      "hanzi": "听从",
+      "pinyin": "tīngcóng",
+      "arti": "menuruti",
+      "contoh": {
+        "hanzi": "他听从了医生的建议。",
+        "pinyin": "Tā tīngcóng le yīshēng de jiànyì.",
+        "arti": "Dia menuruti saran dokter."
+      }
+    },
+    {
+      "hanzi": "追问",
+      "pinyin": "zhuīwèn",
+      "arti": "mendesak bertanya",
+      "contoh": {
+        "hanzi": "记者不停地追问。",
+        "pinyin": "Jìzhě bù tíng de zhuīwèn.",
+        "arti": "Wartawan terus mendesak bertanya."
+      },
+      "audio": "kata/8ffd-95ee"
+    },
+    {
+      "hanzi": "质问",
+      "pinyin": "zhìwèn",
+      "arti": "mempertanyakan dengan keras",
+      "contoh": {
+        "hanzi": "她质问他为什么迟到。",
+        "pinyin": "Tā zhìwèn tā wèishénme chídào.",
+        "arti": "Dia mempertanyakan kenapa dia terlambat."
+      }
+    },
+    {
+      "hanzi": "反问",
+      "pinyin": "fǎnwèn",
+      "arti": "balik bertanya",
+      "contoh": {
+        "hanzi": "他反问我：“你说呢？”",
+        "pinyin": "Tā fǎnwèn wǒ: “Nǐ shuō ne?”",
+        "arti": "Dia balik bertanya: “Menurutmu?”"
+      },
+      "audio": "kata/53cd-95ee"
+    },
+    {
+      "hanzi": "反驳",
+      "pinyin": "fǎnbó",
+      "arti": "membantah",
+      "contoh": {
+        "hanzi": "他不知道怎么反驳。",
+        "pinyin": "Tā bù zhīdào zěnme fǎnbó.",
+        "arti": "Dia tidak tahu cara membantah."
+      },
+      "audio": "kata/53cd-9a73"
+    },
+    {
+      "hanzi": "争辩",
+      "pinyin": "zhēngbiàn",
+      "arti": "berdebat sengit",
+      "contoh": {
+        "hanzi": "别跟他争辩，没用。",
+        "pinyin": "Bié gēn tā zhēngbiàn, méi yòng.",
+        "arti": "Jangan berdebat dengannya, percuma."
+      }
+    },
+    {
+      "hanzi": "争执",
+      "pinyin": "zhēngzhí",
+      "arti": "bersengketa pendapat",
+      "contoh": {
+        "hanzi": "他们为一点儿小事争执起来。",
+        "pinyin": "Tāmen wèi yìdiǎnr xiǎoshì zhēngzhí qǐlái.",
+        "arti": "Mereka berselisih karena hal kecil."
+      }
+    },
+    {
+      "hanzi": "辩",
+      "pinyin": "biàn",
+      "arti": "mendebat",
+      "contoh": {
+        "hanzi": "真理越辩越明。",
+        "pinyin": "Zhēnlǐ yuè biàn yuè míng.",
+        "arti": "Kebenaran makin diperdebatkan makin jelas."
+      },
+      "audio": "suku/bian4"
+    },
+    {
+      "hanzi": "辩解",
+      "pinyin": "biànjiě",
+      "arti": "membela diri; berdalih",
+      "contoh": {
+        "hanzi": "错了就错了，不要辩解。",
+        "pinyin": "Cuò le jiù cuò le, búyào biànjiě.",
+        "arti": "Kalau salah ya salah, jangan berdalih."
+      },
+      "audio": "kata/8fa9-89e3"
+    },
+    {
+      "hanzi": "坦白",
+      "pinyin": "tǎnbái",
+      "arti": "mengaku; blak-blakan",
+      "contoh": {
+        "hanzi": "他向警察坦白了一切。",
+        "pinyin": "Tā xiàng jǐngchá tǎnbái le yíqiè.",
+        "arti": "Dia mengakui semuanya kepada polisi."
+      },
+      "audio": "kata/5766-767d"
+    },
+    {
+      "hanzi": "恳求",
+      "pinyin": "kěnqiú",
+      "arti": "memohon dengan sangat",
+      "contoh": {
+        "hanzi": "她恳求医生救她的孩子。",
+        "pinyin": "Tā kěnqiú yīshēng jiù tā de háizi.",
+        "arti": "Dia memohon dokter menyelamatkan anaknya."
+      },
+      "audio": "kata/6073-6c42"
+    },
+    {
+      "hanzi": "哀求",
+      "pinyin": "āiqiú",
+      "arti": "mengiba",
+      "contoh": {
+        "hanzi": "他哀求妈妈别走。",
+        "pinyin": "Tā āiqiú māma bié zǒu.",
+        "arti": "Dia mengiba agar ibunya tidak pergi."
+      },
+      "audio": "kata/54c0-6c42"
+    },
+    {
+      "hanzi": "讥笑",
+      "pinyin": "jīxiào",
+      "arti": "mencemooh",
+      "contoh": {
+        "hanzi": "不要讥笑别人的错误。",
+        "pinyin": "Búyào jīxiào biérén de cuòwù.",
+        "arti": "Jangan mencemooh kesalahan orang lain."
+      },
+      "audio": "kata/8ba5-7b11"
+    },
+    {
+      "hanzi": "嘲弄",
+      "pinyin": "cháonòng",
+      "arti": "memperolok",
+      "contoh": {
+        "hanzi": "他们嘲弄他的口音。",
+        "pinyin": "Tāmen cháonòng tā de kǒuyīn.",
+        "arti": "Mereka memperolok logatnya."
+      }
+    },
+    {
+      "hanzi": "挖苦",
+      "pinyin": "wāku",
+      "arti": "menyindir tajam",
+      "contoh": {
+        "hanzi": "她说话爱挖苦人。",
+        "pinyin": "Tā shuōhuà ài wāku rén.",
+        "arti": "Dia suka menyindir orang."
+      }
+    },
+    {
+      "hanzi": "讽刺",
+      "pinyin": "fěngcì",
+      "arti": "satire; menyindir",
+      "contoh": {
+        "hanzi": "这幅画讽刺了有钱人。",
+        "pinyin": "Zhè fú huà fěngcì le yǒuqián rén.",
+        "arti": "Lukisan ini menyindir orang kaya."
+      },
+      "audio": "kata/8bbd-523a"
+    },
+    {
+      "hanzi": "奚落",
+      "pinyin": "xīluò",
+      "arti": "mengejek",
+      "contoh": {
+        "hanzi": "他输了，还被人奚落。",
+        "pinyin": "Tā shū le, hái bèi rén xīluò.",
+        "arti": "Dia kalah, bahkan diejek orang."
+      }
+    },
+    {
+      "hanzi": "耻笑",
+      "pinyin": "chǐxiào",
+      "arti": "menertawakan (menghina)",
+      "contoh": {
+        "hanzi": "做错了不怕别人耻笑。",
+        "pinyin": "Zuò cuò le bú pà biérén chǐxiào.",
+        "arti": "Berbuat salah tidak perlu takut ditertawakan."
+      }
+    }
+  ]
+}

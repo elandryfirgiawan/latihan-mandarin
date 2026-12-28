@@ -1,0 +1,358 @@
+{
+  "id": "mulut-mata",
+  "judul": "Mulut, mata, dan napas",
+  "ringkasan": "Mengunyah, menatap, mengembuskan napas, dan bersin.",
+  "tataBahasa": [
+    {
+      "judul": "Menghitung gerakan dengan 口, 眼, dan 脚",
+      "pola": "kata kerja + 一 + 口 / 眼 / 脚",
+      "isi": "Bagian tubuh dapat menjadi satuan gerakan: satu tegukan, satu lirikan, satu tendangan.",
+      "contoh": [
+        {
+          "hanzi": "他喝了一口水。",
+          "pinyin": "Tā hē le yì kǒu shuǐ.",
+          "arti": "Dia minum seteguk air."
+        },
+        {
+          "hanzi": "他踢了门一脚。",
+          "pinyin": "Tā tī le mén yì jiǎo.",
+          "arti": "Dia menendang pintu satu kali."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "嚼",
+      "pinyin": "jiáo",
+      "arti": "mengunyah",
+      "contoh": {
+        "hanzi": "吃饭的时候要慢慢嚼。",
+        "pinyin": "Chī fàn de shíhou yào mànmàn jiáo.",
+        "arti": "Saat makan, kunyahlah pelan-pelan."
+      },
+      "audio": "suku/jiao2"
+    },
+    {
+      "hanzi": "咀嚼",
+      "pinyin": "jǔjué",
+      "arti": "mengunyah halus; meresapi",
+      "contoh": {
+        "hanzi": "老人咀嚼食物比较慢。",
+        "pinyin": "Lǎorén jǔjué shíwù bǐjiào màn.",
+        "arti": "Orang tua mengunyah makanan lebih lambat."
+      }
+    },
+    {
+      "hanzi": "啃",
+      "pinyin": "kěn",
+      "arti": "menggerogoti",
+      "contoh": {
+        "hanzi": "小狗在啃骨头。",
+        "pinyin": "Xiǎogǒu zài kěn gǔtou.",
+        "arti": "Anak anjing itu menggerogoti tulang."
+      },
+      "audio": "suku/ken3"
+    },
+    {
+      "hanzi": "舔",
+      "pinyin": "tiǎn",
+      "arti": "menjilat",
+      "contoh": {
+        "hanzi": "小猫舔了一下我的手。",
+        "pinyin": "Xiǎomāo tiǎn le yíxià wǒ de shǒu.",
+        "arti": "Anak kucing itu menjilat tangan saya."
+      },
+      "audio": "suku/tian3"
+    },
+    {
+      "hanzi": "叼",
+      "pinyin": "diāo",
+      "arti": "menggigit sambil membawa",
+      "contoh": {
+        "hanzi": "狗叼着一只鞋跑了。",
+        "pinyin": "Gǒu diāo zhe yì zhī xié pǎo le.",
+        "arti": "Anjing itu lari sambil menggigit sebelah sepatu."
+      },
+      "audio": "suku/diao1"
+    },
+    {
+      "hanzi": "咽",
+      "pinyin": "yàn",
+      "arti": "menelan",
+      "contoh": {
+        "hanzi": "他把药咽下去了。",
+        "pinyin": "Tā bǎ yào yàn xiàqù le.",
+        "arti": "Dia menelan obat itu."
+      },
+      "audio": "suku/yan4"
+    },
+    {
+      "hanzi": "喘",
+      "pinyin": "chuǎn",
+      "arti": "terengah-engah",
+      "contoh": {
+        "hanzi": "他跑得直喘。",
+        "pinyin": "Tā pǎo de zhí chuǎn.",
+        "arti": "Dia berlari sampai terengah-engah."
+      },
+      "audio": "suku/chuan3"
+    },
+    {
+      "hanzi": "喘息",
+      "pinyin": "chuǎnxī",
+      "arti": "mengatur napas; istirahat sejenak",
+      "contoh": {
+        "hanzi": "工作太忙，没有喘息的时间。",
+        "pinyin": "Gōngzuò tài máng, méiyǒu chuǎnxī de shíjiān.",
+        "arti": "Pekerjaan terlalu sibuk, tidak ada waktu mengatur napas."
+      }
+    },
+    {
+      "hanzi": "呼",
+      "pinyin": "hū",
+      "arti": "mengembuskan napas; berseru",
+      "contoh": {
+        "hanzi": "他慢慢呼出一口气。",
+        "pinyin": "Tā mànmàn hū chū yì kǒu qì.",
+        "arti": "Dia mengembuskan napas pelan-pelan."
+      },
+      "audio": "suku/hu1"
+    },
+    {
+      "hanzi": "哼",
+      "pinyin": "hēng",
+      "arti": "bersenandung; mendengus",
+      "contoh": {
+        "hanzi": "她一边做饭一边哼歌。",
+        "pinyin": "Tā yìbiān zuò fàn yìbiān hēng gē.",
+        "arti": "Dia memasak sambil bersenandung."
+      },
+      "audio": "suku/heng1"
+    },
+    {
+      "hanzi": "吼",
+      "pinyin": "hǒu",
+      "arti": "membentak; mengaum",
+      "contoh": {
+        "hanzi": "别对孩子吼。",
+        "pinyin": "Bié duì háizi hǒu.",
+        "arti": "Jangan membentak anak."
+      },
+      "audio": "suku/hou3"
+    },
+    {
+      "hanzi": "嚷",
+      "pinyin": "rǎng",
+      "arti": "berteriak-teriak",
+      "contoh": {
+        "hanzi": "别嚷了，大家都在休息。",
+        "pinyin": "Bié rǎng le, dàjiā dōu zài xiūxi.",
+        "arti": "Jangan berteriak-teriak, semua orang sedang istirahat."
+      },
+      "audio": "suku/rang3"
+    },
+    {
+      "hanzi": "吻",
+      "pinyin": "wěn",
+      "arti": "mencium; ciuman",
+      "contoh": {
+        "hanzi": "妈妈吻了孩子一下。",
+        "pinyin": "Māma wěn le háizi yíxià.",
+        "arti": "Ibu mencium anaknya."
+      },
+      "audio": "suku/wen3"
+    },
+    {
+      "hanzi": "瞪",
+      "pinyin": "dèng",
+      "arti": "membelalak; melotot",
+      "contoh": {
+        "hanzi": "他生气地瞪着我。",
+        "pinyin": "Tā shēngqì de dèng zhe wǒ.",
+        "arti": "Dia melotot marah kepada saya."
+      },
+      "audio": "suku/deng4"
+    },
+    {
+      "hanzi": "盯",
+      "pinyin": "dīng",
+      "arti": "menatap lekat-lekat",
+      "contoh": {
+        "hanzi": "他一直盯着手机。",
+        "pinyin": "Tā yìzhí dīng zhe shǒujī.",
+        "arti": "Dia terus menatap ponselnya."
+      },
+      "audio": "suku/ding1"
+    },
+    {
+      "hanzi": "瞅",
+      "pinyin": "chǒu",
+      "arti": "melirik; melihat (lisan)",
+      "contoh": {
+        "hanzi": "他瞅了我一眼。",
+        "pinyin": "Tā chǒu le wǒ yì yǎn.",
+        "arti": "Dia melirik saya sekilas."
+      },
+      "audio": "suku/chou3"
+    },
+    {
+      "hanzi": "眯",
+      "pinyin": "mī",
+      "arti": "memicingkan mata",
+      "contoh": {
+        "hanzi": "阳光太强，他眯着眼睛。",
+        "pinyin": "Yángguāng tài qiáng, tā mī zhe yǎnjing.",
+        "arti": "Matahari terlalu terik, dia memicingkan mata."
+      },
+      "audio": "suku/mi1"
+    },
+    {
+      "hanzi": "眨眼",
+      "pinyin": "zhǎyǎn",
+      "arti": "berkedip",
+      "contoh": {
+        "hanzi": "他对我眨眼。",
+        "pinyin": "Tā duì wǒ zhǎyǎn.",
+        "arti": "Dia mengedipkan mata kepada saya."
+      }
+    },
+    {
+      "hanzi": "凝视",
+      "pinyin": "níngshì",
+      "arti": "memandang lama-lama",
+      "contoh": {
+        "hanzi": "她凝视着远处的大海。",
+        "pinyin": "Tā níngshì zhe yuǎnchù de dàhǎi.",
+        "arti": "Dia memandang laut di kejauhan lama-lama."
+      },
+      "audio": "kata/51dd-89c6"
+    },
+    {
+      "hanzi": "眺望",
+      "pinyin": "tiàowàng",
+      "arti": "memandang jauh",
+      "contoh": {
+        "hanzi": "我们站在山上眺望城市。",
+        "pinyin": "Wǒmen zhàn zài shān shang tiàowàng chéngshì.",
+        "arti": "Kami berdiri di gunung memandang kota di kejauhan."
+      }
+    },
+    {
+      "hanzi": "目睹",
+      "pinyin": "mùdǔ",
+      "arti": "menyaksikan dengan mata sendiri",
+      "contoh": {
+        "hanzi": "他目睹了事故的经过。",
+        "pinyin": "Tā mùdǔ le shìgù de jīngguò.",
+        "arti": "Dia menyaksikan sendiri kejadian kecelakaan itu."
+      },
+      "audio": "kata/76ee-7779"
+    },
+    {
+      "hanzi": "俯视",
+      "pinyin": "fǔshì",
+      "arti": "memandang dari atas",
+      "contoh": {
+        "hanzi": "从飞机上可以俯视整个城市。",
+        "pinyin": "Cóng fēijī shang kěyǐ fǔshì zhěnggè chéngshì.",
+        "arti": "Dari pesawat kita bisa memandang seluruh kota dari atas."
+      }
+    },
+    {
+      "hanzi": "注视",
+      "pinyin": "zhùshì",
+      "arti": "memperhatikan dengan saksama",
+      "contoh": {
+        "hanzi": "大家都注视着他。",
+        "pinyin": "Dàjiā dōu zhùshì zhe tā.",
+        "arti": "Semua orang memperhatikan dia."
+      },
+      "audio": "kata/6ce8-89c6"
+    },
+    {
+      "hanzi": "仰望",
+      "pinyin": "yǎngwàng",
+      "arti": "menengadah memandang",
+      "contoh": {
+        "hanzi": "孩子们仰望着天空。",
+        "pinyin": "Háizimen yǎngwàng zhe tiānkōng.",
+        "arti": "Anak-anak menengadah memandang langit."
+      }
+    },
+    {
+      "hanzi": "咧嘴",
+      "pinyin": "liězuǐ",
+      "arti": "menyeringai",
+      "contoh": {
+        "hanzi": "他咧嘴笑了。",
+        "pinyin": "Tā liězuǐ xiào le.",
+        "arti": "Dia tersenyum lebar."
+      }
+    },
+    {
+      "hanzi": "叹气",
+      "pinyin": "tànqì",
+      "arti": "menghela napas",
+      "contoh": {
+        "hanzi": "别叹气，总会有办法的。",
+        "pinyin": "Bié tànqì, zǒng huì yǒu bànfǎ de.",
+        "arti": "Jangan menghela napas, pasti ada jalan."
+      },
+      "audio": "kata/53f9-6c14"
+    },
+    {
+      "hanzi": "打喷嚏",
+      "pinyin": "dǎ pēntì",
+      "arti": "bersin",
+      "contoh": {
+        "hanzi": "他感冒了，一直打喷嚏。",
+        "pinyin": "Tā gǎnmào le, yìzhí dǎ pēntì.",
+        "arti": "Dia pilek dan terus bersin."
+      }
+    },
+    {
+      "hanzi": "打盹儿",
+      "pinyin": "dǎdǔnr",
+      "arti": "tidur sebentar; terkantuk",
+      "contoh": {
+        "hanzi": "爷爷坐在椅子上打盹儿。",
+        "pinyin": "Yéye zuò zài yǐzi shang dǎdǔnr.",
+        "arti": "Kakek terkantuk di kursi."
+      }
+    },
+    {
+      "hanzi": "嗅",
+      "pinyin": "xiù",
+      "arti": "mengendus",
+      "contoh": {
+        "hanzi": "小狗嗅了一下我的鞋。",
+        "pinyin": "Xiǎogǒu xiù le yíxià wǒ de xié.",
+        "arti": "Anak anjing itu mengendus sepatu saya."
+      },
+      "audio": "suku/xiu4"
+    },
+    {
+      "hanzi": "呕吐",
+      "pinyin": "ǒutù",
+      "arti": "muntah",
+      "contoh": {
+        "hanzi": "他吃坏了肚子，一直呕吐。",
+        "pinyin": "Tā chī huài le dùzi, yìzhí ǒutù.",
+        "arti": "Perutnya sakit karena makanan, dia terus muntah."
+      },
+      "audio": "kata/5455-5410"
+    },
+    {
+      "hanzi": "呛",
+      "pinyin": "qiāng",
+      "arti": "tersedak",
+      "contoh": {
+        "hanzi": "他喝得太快，呛了一下。",
+        "pinyin": "Tā hē de tài kuài, qiāng le yíxià.",
+        "arti": "Dia minum terlalu cepat dan tersedak."
+      },
+      "audio": "suku/qiang1"
+    }
+  ]
+}

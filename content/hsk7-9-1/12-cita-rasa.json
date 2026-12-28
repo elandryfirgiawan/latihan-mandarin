@@ -1,0 +1,312 @@
+{
+  "id": "cita-rasa",
+  "judul": "Cita rasa dan jamuan",
+  "ringkasan": "Pedas, amis, lezat, serta makan di luar dan pesta.",
+  "tataBahasa": [
+    {
+      "judul": "Tercium bau dengan 一股…味",
+      "pola": "一 + 股 + bau + 味",
+      "isi": "股 menjadi kata penggolong untuk bau, tenaga, dan aliran. Bau disebut sebelum 味.",
+      "contoh": [
+        {
+          "hanzi": "厨房里有一股香味。",
+          "pinyin": "Chúfáng li yǒu yì gǔ xiāngwèi.",
+          "arti": "Di dapur tercium bau harum."
+        },
+        {
+          "hanzi": "他身上有一股酒味。",
+          "pinyin": "Tā shēnshang yǒu yì gǔ jiǔwèi.",
+          "arti": "Badannya berbau arak."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "麻辣",
+      "pinyin": "málà",
+      "arti": "pedas kebas",
+      "contoh": {
+        "hanzi": "我喜欢吃麻辣的菜。",
+        "pinyin": "Wǒ xǐhuan chī málà de cài.",
+        "arti": "Saya suka masakan pedas kebas."
+      }
+    },
+    {
+      "hanzi": "腥",
+      "pinyin": "xīng",
+      "arti": "amis",
+      "contoh": {
+        "hanzi": "这条鱼有点儿腥。",
+        "pinyin": "Zhè tiáo yú yǒudiǎnr xīng.",
+        "arti": "Ikan ini agak amis."
+      },
+      "audio": "suku/xing1"
+    },
+    {
+      "hanzi": "鲜美",
+      "pinyin": "xiānměi",
+      "arti": "segar dan gurih",
+      "contoh": {
+        "hanzi": "这个汤的味道很鲜美。",
+        "pinyin": "Zhège tāng de wèidào hěn xiānměi.",
+        "arti": "Rasa sup ini segar dan gurih."
+      }
+    },
+    {
+      "hanzi": "甜美",
+      "pinyin": "tiánměi",
+      "arti": "manis; merdu dan lembut",
+      "contoh": {
+        "hanzi": "她的声音很甜美。",
+        "pinyin": "Tā de shēngyīn hěn tiánměi.",
+        "arti": "Suaranya merdu dan lembut."
+      }
+    },
+    {
+      "hanzi": "醇厚",
+      "pinyin": "chúnhòu",
+      "arti": "kaya rasa; pekat dan lembut",
+      "contoh": {
+        "hanzi": "这种咖啡味道醇厚。",
+        "pinyin": "Zhè zhǒng kāfēi wèidào chúnhòu.",
+        "arti": "Kopi ini kaya rasa."
+      }
+    },
+    {
+      "hanzi": "酥",
+      "pinyin": "sū",
+      "arti": "renyah rapuh",
+      "contoh": {
+        "hanzi": "这种饼干又香又酥。",
+        "pinyin": "Zhè zhǒng bǐnggān yòu xiāng yòu sū.",
+        "arti": "Biskuit ini harum dan renyah."
+      },
+      "audio": "suku/su1"
+    },
+    {
+      "hanzi": "油腻",
+      "pinyin": "yóunì",
+      "arti": "berminyak",
+      "contoh": {
+        "hanzi": "我最近不想吃油腻的东西。",
+        "pinyin": "Wǒ zuìjìn bù xiǎng chī yóunì de dōngxi.",
+        "arti": "Belakangan saya tidak ingin makan yang berminyak."
+      }
+    },
+    {
+      "hanzi": "浓郁",
+      "pinyin": "nóngyù",
+      "arti": "pekat (aroma)",
+      "contoh": {
+        "hanzi": "房间里有浓郁的咖啡香。",
+        "pinyin": "Fángjiān li yǒu nóngyù de kāfēi xiāng.",
+        "arti": "Di kamar ada aroma kopi yang pekat."
+      }
+    },
+    {
+      "hanzi": "佳肴",
+      "pinyin": "jiāyáo",
+      "arti": "hidangan lezat",
+      "contoh": {
+        "hanzi": "桌子上摆满了佳肴。",
+        "pinyin": "Zhuōzi shang bǎi mǎn le jiāyáo.",
+        "arti": "Meja penuh dengan hidangan lezat."
+      }
+    },
+    {
+      "hanzi": "菜肴",
+      "pinyin": "càiyáo",
+      "arti": "masakan; sajian",
+      "contoh": {
+        "hanzi": "这家饭店的菜肴很有名。",
+        "pinyin": "Zhè jiā fàndiàn de càiyáo hěn yǒumíng.",
+        "arti": "Masakan restoran ini terkenal."
+      }
+    },
+    {
+      "hanzi": "膳食",
+      "pinyin": "shànshí",
+      "arti": "makanan sehari-hari; menu gizi",
+      "contoh": {
+        "hanzi": "合理的膳食对健康很重要。",
+        "pinyin": "Hélǐ de shànshí duì jiànkāng hěn zhòngyào.",
+        "arti": "Menu makan yang seimbang penting untuk kesehatan."
+      }
+    },
+    {
+      "hanzi": "丰盛",
+      "pinyin": "fēngshèng",
+      "arti": "berlimpah (hidangan)",
+      "contoh": {
+        "hanzi": "妈妈准备了丰盛的晚饭。",
+        "pinyin": "Māma zhǔnbèi le fēngshèng de wǎnfàn.",
+        "arti": "Ibu menyiapkan makan malam yang berlimpah."
+      }
+    },
+    {
+      "hanzi": "口水",
+      "pinyin": "kǒushuǐ",
+      "arti": "air liur",
+      "contoh": {
+        "hanzi": "看见蛋糕，他流口水了。",
+        "pinyin": "Kànjiàn dàngāo, tā liú kǒushuǐ le.",
+        "arti": "Melihat kue, air liurnya menetes."
+      }
+    },
+    {
+      "hanzi": "馋",
+      "pinyin": "chán",
+      "arti": "sangat ingin makan; rakus",
+      "contoh": {
+        "hanzi": "闻到香味，我就馋了。",
+        "pinyin": "Wén dào xiāngwèi, wǒ jiù chán le.",
+        "arti": "Begitu mencium wanginya, saya jadi ingin makan."
+      },
+      "audio": "suku/chan2"
+    },
+    {
+      "hanzi": "贪吃",
+      "pinyin": "tānchī",
+      "arti": "doyan makan",
+      "contoh": {
+        "hanzi": "这只小猫很贪吃。",
+        "pinyin": "Zhè zhī xiǎomāo hěn tānchī.",
+        "arti": "Anak kucing ini doyan makan."
+      }
+    },
+    {
+      "hanzi": "狼吞虎咽",
+      "pinyin": "lángtūn-hǔyàn",
+      "arti": "makan dengan lahap",
+      "contoh": {
+        "hanzi": "他饿了，狼吞虎咽地吃起来。",
+        "pinyin": "Tā è le, lángtūn-hǔyàn de chī qǐlái.",
+        "arti": "Dia lapar dan makan dengan lahap."
+      }
+    },
+    {
+      "hanzi": "津津有味",
+      "pinyin": "jīnjīn-yǒuwèi",
+      "arti": "dengan penuh minat; nikmat",
+      "contoh": {
+        "hanzi": "孩子们听得津津有味。",
+        "pinyin": "Háizimen tīng de jīnjīn-yǒuwèi.",
+        "arti": "Anak-anak mendengarkan dengan penuh minat."
+      },
+      "audio": "kata/6d25-6d25-6709-5473"
+    },
+    {
+      "hanzi": "夜宵",
+      "pinyin": "yèxiāo",
+      "arti": "makan larut malam",
+      "contoh": {
+        "hanzi": "十一点了，我们去吃夜宵吧。",
+        "pinyin": "Shíyī diǎn le, wǒmen qù chī yèxiāo ba.",
+        "arti": "Sudah jam sebelas, ayo kita makan larut malam."
+      }
+    },
+    {
+      "hanzi": "野餐",
+      "pinyin": "yěcān",
+      "arti": "piknik",
+      "contoh": {
+        "hanzi": "周末我们去公园野餐。",
+        "pinyin": "Zhōumò wǒmen qù gōngyuán yěcān.",
+        "arti": "Akhir pekan kami piknik di taman."
+      }
+    },
+    {
+      "hanzi": "便饭",
+      "pinyin": "biànfàn",
+      "arti": "makan seadanya",
+      "contoh": {
+        "hanzi": "来我家吃一顿便饭吧。",
+        "pinyin": "Lái wǒ jiā chī yí dùn biànfàn ba.",
+        "arti": "Datanglah ke rumah saya untuk makan seadanya."
+      }
+    },
+    {
+      "hanzi": "喜酒",
+      "pinyin": "xǐjiǔ",
+      "arti": "pesta pernikahan",
+      "contoh": {
+        "hanzi": "什么时候喝你们的喜酒？",
+        "pinyin": "Shénme shíhou hē nǐmen de xǐjiǔ?",
+        "arti": "Kapan pesta pernikahan kalian?"
+      }
+    },
+    {
+      "hanzi": "喜糖",
+      "pinyin": "xǐtáng",
+      "arti": "permen pernikahan",
+      "contoh": {
+        "hanzi": "新娘给大家发喜糖。",
+        "pinyin": "Xīnniáng gěi dàjiā fā xǐtáng.",
+        "arti": "Pengantin perempuan membagikan permen pernikahan."
+      }
+    },
+    {
+      "hanzi": "酒楼",
+      "pinyin": "jiǔlóu",
+      "arti": "rumah makan besar",
+      "contoh": {
+        "hanzi": "晚上我们在酒楼请客。",
+        "pinyin": "Wǎnshang wǒmen zài jiǔlóu qǐngkè.",
+        "arti": "Malam ini kami menjamu tamu di rumah makan besar."
+      }
+    },
+    {
+      "hanzi": "盛宴",
+      "pinyin": "shèngyàn",
+      "arti": "pesta besar; perjamuan meriah",
+      "contoh": {
+        "hanzi": "这是一场音乐的盛宴。",
+        "pinyin": "Zhè shì yì chǎng yīnyuè de shèngyàn.",
+        "arti": "Ini pesta musik yang besar."
+      }
+    },
+    {
+      "hanzi": "就餐",
+      "pinyin": "jiùcān",
+      "arti": "makan (di tempat makan)",
+      "contoh": {
+        "hanzi": "请在二楼就餐。",
+        "pinyin": "Qǐng zài èr lóu jiùcān.",
+        "arti": "Silakan makan di lantai dua."
+      },
+      "audio": "kata/5c31-9910"
+    },
+    {
+      "hanzi": "解渴",
+      "pinyin": "jiěkě",
+      "arti": "menghilangkan haus",
+      "contoh": {
+        "hanzi": "夏天吃西瓜最解渴。",
+        "pinyin": "Xiàtiān chī xīguā zuì jiěkě.",
+        "arti": "Musim panas makan semangka paling menghilangkan haus."
+      }
+    },
+    {
+      "hanzi": "风味",
+      "pinyin": "fēngwèi",
+      "arti": "cita rasa khas",
+      "contoh": {
+        "hanzi": "这些是有地方风味的小吃。",
+        "pinyin": "Zhèxiē shì yǒu dìfang fēngwèi de xiǎochī.",
+        "arti": "Ini jajanan dengan cita rasa khas daerah."
+      },
+      "audio": "kata/98ce-5473"
+    },
+    {
+      "hanzi": "食宿",
+      "pinyin": "shísù",
+      "arti": "makan dan penginapan",
+      "contoh": {
+        "hanzi": "公司负责我们的食宿。",
+        "pinyin": "Gōngsī fùzé wǒmen de shísù.",
+        "arti": "Perusahaan menanggung makan dan penginapan kami."
+      }
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "id": "marah-takut",
+  "judul": "Marah dan takut",
+  "ringkasan": "Naik darah, benci, panik, dan pengecut.",
+  "tataBahasa": [
+    {
+      "judul": "Marah kepada dengan 生…的气",
+      "pola": "生 + orang + 的 + 气",
+      "isi": "生气 tidak bisa langsung diikuti orang. Orangnya diletakkan di antara 生 dan 气.",
+      "contoh": [
+        {
+          "hanzi": "别生我的气。",
+          "pinyin": "Bié shēng wǒ de qì.",
+          "arti": "Jangan marah kepada saya."
+        },
+        {
+          "hanzi": "他还在生弟弟的气。",
+          "pinyin": "Tā hái zài shēng dìdi de qì.",
+          "arti": "Dia masih marah kepada adiknya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "恼火",
+      "pinyin": "nǎohuǒ",
+      "arti": "jengkel",
+      "contoh": {
+        "hanzi": "电脑又坏了，真让人恼火。",
+        "pinyin": "Diànnǎo yòu huài le, zhēn ràng rén nǎohuǒ.",
+        "arti": "Komputernya rusak lagi, bikin jengkel."
+      },
+      "audio": "kata/607c-706b"
+    },
+    {
+      "hanzi": "发火",
+      "pinyin": "fāhuǒ",
+      "arti": "naik darah",
+      "contoh": {
+        "hanzi": "爸爸很少发火。",
+        "pinyin": "Bàba hěn shǎo fāhuǒ.",
+        "arti": "Ayah jarang naik darah."
+      },
+      "audio": "kata/53d1-706b"
+    },
+    {
+      "hanzi": "发怒",
+      "pinyin": "fānù",
+      "arti": "marah besar",
+      "contoh": {
+        "hanzi": "老板突然发怒了。",
+        "pinyin": "Lǎobǎn tūrán fānù le.",
+        "arti": "Bos tiba-tiba marah besar."
+      }
+    },
+    {
+      "hanzi": "气愤",
+      "pinyin": "qìfèn",
+      "arti": "geram",
+      "contoh": {
+        "hanzi": "听了他的话，大家都很气愤。",
+        "pinyin": "Tīng le tā de huà, dàjiā dōu hěn qìfèn.",
+        "arti": "Mendengar kata-katanya, semua orang geram."
+      },
+      "audio": "kata/6c14-6124"
+    },
+    {
+      "hanzi": "恼羞成怒",
+      "pinyin": "nǎoxiū-chéngnù",
+      "arti": "marah karena malu",
+      "contoh": {
+        "hanzi": "他说不过别人，恼羞成怒。",
+        "pinyin": "Tā shuō bú guò biérén, nǎoxiū-chéngnù.",
+        "arti": "Dia kalah bicara lalu marah karena malu."
+      }
+    },
+    {
+      "hanzi": "怨气",
+      "pinyin": "yuànqì",
+      "arti": "rasa dongkol",
+      "contoh": {
+        "hanzi": "他心里有很多怨气。",
+        "pinyin": "Tā xīnli yǒu hěn duō yuànqì.",
+        "arti": "Hatinya penuh rasa dongkol."
+      }
+    },
+    {
+      "hanzi": "怨",
+      "pinyin": "yuàn",
+      "arti": "menyalahkan; menyesali",
+      "contoh": {
+        "hanzi": "这件事不能怨他。",
+        "pinyin": "Zhè jiàn shì bù néng yuàn tā.",
+        "arti": "Urusan ini tidak bisa menyalahkan dia."
+      },
+      "audio": "suku/yuan4"
+    },
+    {
+      "hanzi": "怨恨",
+      "pinyin": "yuànhèn",
+      "arti": "dendam; membenci",
+      "contoh": {
+        "hanzi": "她不再怨恨他了。",
+        "pinyin": "Tā bú zài yuànhèn tā le.",
+        "arti": "Dia tidak lagi membencinya."
+      }
+    },
+    {
+      "hanzi": "怨言",
+      "pinyin": "yuànyán",
+      "arti": "keluhan",
+      "contoh": {
+        "hanzi": "他工作很累，但没有怨言。",
+        "pinyin": "Tā gōngzuò hěn lèi, dàn méi yǒu yuànyán.",
+        "arti": "Pekerjaannya melelahkan, tetapi dia tidak mengeluh."
+      }
+    },
+    {
+      "hanzi": "仇恨",
+      "pinyin": "chóuhèn",
+      "arti": "kebencian; dendam kesumat",
+      "contoh": {
+        "hanzi": "仇恨不能解决问题。",
+        "pinyin": "Chóuhèn bù néng jiějué wèntí.",
+        "arti": "Kebencian tidak bisa menyelesaikan masalah."
+      },
+      "audio": "kata/4ec7-6068"
+    },
+    {
+      "hanzi": "仇",
+      "pinyin": "chóu",
+      "arti": "permusuhan",
+      "contoh": {
+        "hanzi": "他们两家有仇。",
+        "pinyin": "Tāmen liǎng jiā yǒu chóu.",
+        "arti": "Dua keluarga itu bermusuhan."
+      },
+      "audio": "suku/chou2"
+    },
+    {
+      "hanzi": "仇人",
+      "pinyin": "chóurén",
+      "arti": "musuh besar",
+      "contoh": {
+        "hanzi": "他把我当成仇人。",
+        "pinyin": "Tā bǎ wǒ dàng chéng chóurén.",
+        "arti": "Dia menganggap saya musuh."
+      }
+    },
+    {
+      "hanzi": "暴躁",
+      "pinyin": "bàozào",
+      "arti": "pemarah; meledak-ledak",
+      "contoh": {
+        "hanzi": "他的脾气很暴躁。",
+        "pinyin": "Tā de píqi hěn bàozào.",
+        "arti": "Dia pemarah."
+      }
+    },
+    {
+      "hanzi": "急躁",
+      "pinyin": "jízào",
+      "arti": "tidak sabaran",
+      "contoh": {
+        "hanzi": "做事不要太急躁。",
+        "pinyin": "Zuò shì búyào tài jízào.",
+        "arti": "Jangan terlalu tidak sabaran dalam bekerja."
+      },
+      "audio": "kata/6025-8e81"
+    },
+    {
+      "hanzi": "烦躁",
+      "pinyin": "fánzào",
+      "arti": "resah dan mudah kesal",
+      "contoh": {
+        "hanzi": "天气太热，让人烦躁。",
+        "pinyin": "Tiānqì tài rè, ràng rén fánzào.",
+        "arti": "Cuaca terlalu panas, membuat orang mudah kesal."
+      },
+      "audio": "kata/70e6-8e81"
+    },
+    {
+      "hanzi": "焦躁",
+      "pinyin": "jiāozào",
+      "arti": "gelisah tak sabar",
+      "contoh": {
+        "hanzi": "等了两个小时，他开始焦躁。",
+        "pinyin": "Děng le liǎng gè xiǎoshí, tā kāishǐ jiāozào.",
+        "arti": "Setelah menunggu dua jam, dia mulai gelisah."
+      }
+    },
+    {
+      "hanzi": "焦急",
+      "pinyin": "jiāojí",
+      "arti": "cemas",
+      "contoh": {
+        "hanzi": "妈妈焦急地等着孩子。",
+        "pinyin": "Māma jiāojí de děng zhe háizi.",
+        "arti": "Ibu menunggu anaknya dengan cemas."
+      },
+      "audio": "kata/7126-6025"
+    },
+    {
+      "hanzi": "心急如焚",
+      "pinyin": "xīnjí-rúfén",
+      "arti": "cemas setengah mati",
+      "contoh": {
+        "hanzi": "孩子不见了，她心急如焚。",
+        "pinyin": "Háizi bú jiàn le, tā xīnjí-rúfén.",
+        "arti": "Anaknya hilang, dia cemas setengah mati."
+      }
+    },
+    {
+      "hanzi": "恐慌",
+      "pinyin": "kǒnghuāng",
+      "arti": "kepanikan",
+      "contoh": {
+        "hanzi": "地震引起了恐慌。",
+        "pinyin": "Dìzhèn yǐnqǐ le kǒnghuāng.",
+        "arti": "Gempa menimbulkan kepanikan."
+      }
+    },
+    {
+      "hanzi": "恐怖",
+      "pinyin": "kǒngbù",
+      "arti": "mengerikan; teror",
+      "contoh": {
+        "hanzi": "这部电影太恐怖了。",
+        "pinyin": "Zhè bù diànyǐng tài kǒngbù le.",
+        "arti": "Film ini terlalu mengerikan."
+      },
+      "audio": "kata/6050-6016"
+    },
+    {
+      "hanzi": "惊慌",
+      "pinyin": "jīnghuāng",
+      "arti": "panik",
+      "contoh": {
+        "hanzi": "别惊慌，我来帮你。",
+        "pinyin": "Bié jīnghuāng, wǒ lái bāng nǐ.",
+        "arti": "Jangan panik, saya bantu kamu."
+      },
+      "audio": "kata/60ca-614c"
+    },
+    {
+      "hanzi": "惊慌失措",
+      "pinyin": "jīnghuāng-shīcuò",
+      "arti": "panik kehilangan akal",
+      "contoh": {
+        "hanzi": "着火时不要惊慌失措。",
+        "pinyin": "Zháohuǒ shí búyào jīnghuāng-shīcuò.",
+        "arti": "Jangan kehilangan akal saat kebakaran."
+      }
+    },
+    {
+      "hanzi": "惊吓",
+      "pinyin": "jīngxià",
+      "arti": "kaget ketakutan",
+      "contoh": {
+        "hanzi": "孩子受了惊吓，一直哭。",
+        "pinyin": "Háizi shòu le jīngxià, yìzhí kū.",
+        "arti": "Anak itu kaget ketakutan dan terus menangis."
+      }
+    },
+    {
+      "hanzi": "吓唬",
+      "pinyin": "xiàhu",
+      "arti": "menakut-nakuti",
+      "contoh": {
+        "hanzi": "别吓唬孩子。",
+        "pinyin": "Bié xiàhu háizi.",
+        "arti": "Jangan menakut-nakuti anak."
+      }
+    },
+    {
+      "hanzi": "吓人",
+      "pinyin": "xiàrén",
+      "arti": "menakutkan",
+      "contoh": {
+        "hanzi": "晚上这条路有点儿吓人。",
+        "pinyin": "Wǎnshang zhè tiáo lù yǒudiǎnr xiàrén.",
+        "arti": "Malam hari jalan ini agak menakutkan."
+      }
+    },
+    {
+      "hanzi": "胆怯",
+      "pinyin": "dǎnqiè",
+      "arti": "penakut; gentar",
+      "contoh": {
+        "hanzi": "她在陌生人面前很胆怯。",
+        "pinyin": "Tā zài mòshēngrén miànqián hěn dǎnqiè.",
+        "arti": "Dia penakut di depan orang asing."
+      },
+      "audio": "kata/80c6-602f"
+    },
+    {
+      "hanzi": "胆小鬼",
+      "pinyin": "dǎnxiǎoguǐ",
+      "arti": "pengecut",
+      "contoh": {
+        "hanzi": "我不是胆小鬼！",
+        "pinyin": "Wǒ bú shì dǎnxiǎoguǐ!",
+        "arti": "Saya bukan pengecut!"
+      }
+    },
+    {
+      "hanzi": "慌",
+      "pinyin": "huāng",
+      "arti": "gugup",
+      "contoh": {
+        "hanzi": "别慌，慢慢说。",
+        "pinyin": "Bié huāng, mànmàn shuō.",
+        "arti": "Jangan gugup, bicaralah pelan-pelan."
+      },
+      "audio": "suku/huang1"
+    },
+    {
+      "hanzi": "慌乱",
+      "pinyin": "huāngluàn",
+      "arti": "kacau karena gugup",
+      "contoh": {
+        "hanzi": "他慌乱地收拾东西。",
+        "pinyin": "Tā huāngluàn de shōushi dōngxi.",
+        "arti": "Dia membereskan barang dengan gugup."
+      },
+      "audio": "kata/614c-4e71"
+    },
+    {
+      "hanzi": "慌忙",
+      "pinyin": "huāngmáng",
+      "arti": "tergesa-gesa",
+      "contoh": {
+        "hanzi": "听到铃声，他慌忙跑出去。",
+        "pinyin": "Tīng dào língshēng, tā huāngmáng pǎo chūqù.",
+        "arti": "Mendengar bel, dia tergesa-gesa lari ke luar."
+      },
+      "audio": "kata/614c-5fd9"
+    },
+    {
+      "hanzi": "慌张",
+      "pinyin": "huāngzhāng",
+      "arti": "grogi; bingung",
+      "contoh": {
+        "hanzi": "你怎么这么慌张？",
+        "pinyin": "Nǐ zěnme zhème huāngzhāng?",
+        "arti": "Kenapa kamu begitu bingung?"
+      },
+      "audio": "kata/614c-5f20"
+    },
+    {
+      "hanzi": "心慌",
+      "pinyin": "xīnhuāng",
+      "arti": "berdebar cemas",
+      "contoh": {
+        "hanzi": "考试前我有点儿心慌。",
+        "pinyin": "Kǎoshì qián wǒ yǒudiǎnr xīnhuāng.",
+        "arti": "Sebelum ujian saya agak berdebar."
+      }
+    },
+    {
+      "hanzi": "提心吊胆",
+      "pinyin": "tíxīn-diàodǎn",
+      "arti": "was-was",
+      "contoh": {
+        "hanzi": "他每天过得提心吊胆。",
+        "pinyin": "Tā měitiān guo de tíxīn-diàodǎn.",
+        "arti": "Dia melewati hari-harinya dengan was-was."
+      },
+      "audio": "kata/63d0-5fc3-540a-80c6"
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "id": "rumah-harian",
+  "judul": "Urusan rumah sehari-hari",
+  "ringkasan": "Membereskan, menyimpan, menghemat, dan kehilangan barang.",
+  "tataBahasa": [
+    {
+      "judul": "Sekalian dengan 顺便",
+      "pola": "kegiatan utama，顺便 + kegiatan tambahan",
+      "isi": "顺便 menyebut hal yang dikerjakan sekaligus karena kebetulan ada kesempatan.",
+      "contoh": [
+        {
+          "hanzi": "我去超市，顺便买点儿水果。",
+          "pinyin": "Wǒ qù chāoshì, shùnbiàn mǎi diǎnr shuǐguǒ.",
+          "arti": "Saya ke supermarket, sekalian membeli buah."
+        },
+        {
+          "hanzi": "你出去的时候，顺便把垃圾扔了。",
+          "pinyin": "Nǐ chūqù de shíhou, shùnbiàn bǎ lājī rēng le.",
+          "arti": "Kalau kamu keluar, sekalian buang sampahnya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "家政",
+      "pinyin": "jiāzhèng",
+      "arti": "urusan rumah tangga; jasa rumah tangga",
+      "contoh": {
+        "hanzi": "她在家政公司工作。",
+        "pinyin": "Tā zài jiāzhèng gōngsī gōngzuò.",
+        "arti": "Dia bekerja di perusahaan jasa rumah tangga."
+      }
+    },
+    {
+      "hanzi": "家用",
+      "pinyin": "jiāyòng",
+      "arti": "keperluan rumah",
+      "contoh": {
+        "hanzi": "这是家用的电器。",
+        "pinyin": "Zhè shì jiāyòng de diànqì.",
+        "arti": "Ini alat listrik rumah tangga."
+      }
+    },
+    {
+      "hanzi": "开销",
+      "pinyin": "kāixiāo",
+      "arti": "pengeluaran",
+      "contoh": {
+        "hanzi": "孩子上学的开销很大。",
+        "pinyin": "Háizi shàngxué de kāixiāo hěn dà.",
+        "arti": "Pengeluaran sekolah anak besar."
+      }
+    },
+    {
+      "hanzi": "节衣缩食",
+      "pinyin": "jiéyī-suōshí",
+      "arti": "berhemat makan dan pakaian",
+      "contoh": {
+        "hanzi": "父母节衣缩食供他上大学。",
+        "pinyin": "Fùmǔ jiéyī-suōshí gōng tā shàng dàxué.",
+        "arti": "Orang tuanya berhemat demi membiayai kuliahnya."
+      }
+    },
+    {
+      "hanzi": "省事",
+      "pinyin": "shěngshì",
+      "arti": "praktis; tidak repot",
+      "contoh": {
+        "hanzi": "在外面吃比较省事。",
+        "pinyin": "Zài wàimiàn chī bǐjiào shěngshì.",
+        "arti": "Makan di luar lebih praktis."
+      }
+    },
+    {
+      "hanzi": "料理",
+      "pinyin": "liàolǐ",
+      "arti": "mengurus; masakan",
+      "contoh": {
+        "hanzi": "她每天料理家务。",
+        "pinyin": "Tā měitiān liàolǐ jiāwù.",
+        "arti": "Dia mengurus pekerjaan rumah setiap hari."
+      }
+    },
+    {
+      "hanzi": "打发",
+      "pinyin": "dǎfa",
+      "arti": "menghabiskan (waktu); menyuruh pergi",
+      "contoh": {
+        "hanzi": "他用看书打发时间。",
+        "pinyin": "Tā yòng kàn shū dǎfa shíjiān.",
+        "arti": "Dia menghabiskan waktu dengan membaca."
+      },
+      "audio": "kata/6253-53d1"
+    },
+    {
+      "hanzi": "摆设",
+      "pinyin": "bǎishe",
+      "arti": "pajangan; menata",
+      "contoh": {
+        "hanzi": "客厅的摆设很简单。",
+        "pinyin": "Kètīng de bǎishe hěn jiǎndān.",
+        "arti": "Pajangan ruang tamu sederhana."
+      }
+    },
+    {
+      "hanzi": "摆动",
+      "pinyin": "bǎidòng",
+      "arti": "berayun",
+      "contoh": {
+        "hanzi": "树叶在风中摆动。",
+        "pinyin": "Shùyè zài fēng zhōng bǎidòng.",
+        "arti": "Daun berayun ditiup angin."
+      },
+      "audio": "kata/6446-52a8"
+    },
+    {
+      "hanzi": "搁",
+      "pinyin": "gē",
+      "arti": "menaruh",
+      "contoh": {
+        "hanzi": "把包搁在椅子上吧。",
+        "pinyin": "Bǎ bāo gē zài yǐzi shang ba.",
+        "arti": "Taruh saja tasnya di kursi."
+      },
+      "audio": "suku/ge1"
+    },
+    {
+      "hanzi": "搁置",
+      "pinyin": "gēzhì",
+      "arti": "menunda; mengesampingkan",
+      "contoh": {
+        "hanzi": "这个计划被搁置了。",
+        "pinyin": "Zhège jìhuà bèi gēzhì le.",
+        "arti": "Rencana ini ditunda."
+      }
+    },
+    {
+      "hanzi": "放置",
+      "pinyin": "fàngzhì",
+      "arti": "meletakkan",
+      "contoh": {
+        "hanzi": "请把行李放置在这里。",
+        "pinyin": "Qǐng bǎ xíngli fàngzhì zài zhèlǐ.",
+        "arti": "Silakan letakkan koper di sini."
+      }
+    },
+    {
+      "hanzi": "堆积",
+      "pinyin": "duījī",
+      "arti": "bertumpuk",
+      "contoh": {
+        "hanzi": "桌子上堆积着很多文件。",
+        "pinyin": "Zhuōzi shang duījī zhe hěn duō wénjiàn.",
+        "arti": "Di atas meja bertumpuk banyak dokumen."
+      },
+      "audio": "kata/5806-79ef"
+    },
+    {
+      "hanzi": "贮藏",
+      "pinyin": "zhùcáng",
+      "arti": "menyimpan persediaan",
+      "contoh": {
+        "hanzi": "冬天以前他们贮藏了很多菜。",
+        "pinyin": "Dōngtiān yǐqián tāmen zhùcáng le hěn duō cài.",
+        "arti": "Sebelum musim dingin mereka menyimpan banyak sayur."
+      }
+    },
+    {
+      "hanzi": "藏身",
+      "pinyin": "cángshēn",
+      "arti": "bersembunyi",
+      "contoh": {
+        "hanzi": "小猫在床下藏身。",
+        "pinyin": "Xiǎomāo zài chuáng xià cángshēn.",
+        "arti": "Anak kucing bersembunyi di bawah tempat tidur."
+      }
+    },
+    {
+      "hanzi": "保鲜",
+      "pinyin": "bǎoxiān",
+      "arti": "menjaga kesegaran",
+      "contoh": {
+        "hanzi": "这个盒子可以保鲜水果。",
+        "pinyin": "Zhège hézi kěyǐ bǎoxiān shuǐguǒ.",
+        "arti": "Kotak ini bisa menjaga kesegaran buah."
+      }
+    },
+    {
+      "hanzi": "随身",
+      "pinyin": "suíshēn",
+      "arti": "dibawa serta",
+      "contoh": {
+        "hanzi": "他随身带着一本小书。",
+        "pinyin": "Tā suíshēn dài zhe yì běn xiǎo shū.",
+        "arti": "Dia selalu membawa buku kecil."
+      }
+    },
+    {
+      "hanzi": "丢弃",
+      "pinyin": "diūqì",
+      "arti": "membuang",
+      "contoh": {
+        "hanzi": "不要随便丢弃垃圾。",
+        "pinyin": "Búyào suíbiàn diūqì lājī.",
+        "arti": "Jangan membuang sampah sembarangan."
+      }
+    },
+    {
+      "hanzi": "丢三落四",
+      "pinyin": "diūsān-làsì",
+      "arti": "pelupa; sering ketinggalan barang",
+      "contoh": {
+        "hanzi": "她总是丢三落四的。",
+        "pinyin": "Tā zǒngshì diūsān-làsì de.",
+        "arti": "Dia selalu pelupa."
+      }
+    },
+    {
+      "hanzi": "挂失",
+      "pinyin": "guàshī",
+      "arti": "melaporkan kehilangan",
+      "contoh": {
+        "hanzi": "银行卡丢了要马上挂失。",
+        "pinyin": "Yínháng kǎ diū le yào mǎshàng guàshī.",
+        "arti": "Kartu bank yang hilang harus segera dilaporkan."
+      }
+    },
+    {
+      "hanzi": "搬迁",
+      "pinyin": "bānqiān",
+      "arti": "pindah (lokasi)",
+      "contoh": {
+        "hanzi": "公司下个月要搬迁。",
+        "pinyin": "Gōngsī xià gè yuè yào bānqiān.",
+        "arti": "Perusahaan akan pindah bulan depan."
+      }
+    },
+    {
+      "hanzi": "安置",
+      "pinyin": "ānzhì",
+      "arti": "menempatkan; menampung",
+      "contoh": {
+        "hanzi": "政府安置了受灾的人。",
+        "pinyin": "Zhèngfǔ ānzhì le shòuzāi de rén.",
+        "arti": "Pemerintah menampung korban bencana."
+      },
+      "audio": "kata/5b89-7f6e"
+    },
+    {
+      "hanzi": "安稳",
+      "pinyin": "ānwěn",
+      "arti": "tenang dan stabil",
+      "contoh": {
+        "hanzi": "孩子睡得很安稳。",
+        "pinyin": "Háizi shuì de hěn ānwěn.",
+        "arti": "Anak itu tidur dengan tenang."
+      },
+      "audio": "kata/5b89-7a33"
+    },
+    {
+      "hanzi": "安宁",
+      "pinyin": "ānníng",
+      "arti": "damai; tenteram",
+      "contoh": {
+        "hanzi": "他想过安宁的日子。",
+        "pinyin": "Tā xiǎng guo ānníng de rìzi.",
+        "arti": "Dia ingin hidup damai."
+      },
+      "audio": "kata/5b89-5b81"
+    },
+    {
+      "hanzi": "看管",
+      "pinyin": "kānguǎn",
+      "arti": "menjaga; mengawasi",
+      "contoh": {
+        "hanzi": "请帮我看管一下行李。",
+        "pinyin": "Qǐng bāng wǒ kānguǎn yíxià xíngli.",
+        "arti": "Tolong jaga koper saya."
+      }
+    },
+    {
+      "hanzi": "过道",
+      "pinyin": "guòdào",
+      "arti": "lorong",
+      "contoh": {
+        "hanzi": "过道里不要放东西。",
+        "pinyin": "Guòdào li búyào fàng dōngxi.",
+        "arti": "Jangan menaruh barang di lorong."
+      }
+    },
+    {
+      "hanzi": "取暖",
+      "pinyin": "qǔnuǎn",
+      "arti": "menghangatkan badan",
+      "contoh": {
+        "hanzi": "大家坐在火边取暖。",
+        "pinyin": "Dàjiā zuò zài huǒ biān qǔnuǎn.",
+        "arti": "Semua duduk di dekat api menghangatkan badan."
+      }
+    },
+    {
+      "hanzi": "供暖",
+      "pinyin": "gōngnuǎn",
+      "arti": "pemanas ruangan",
+      "contoh": {
+        "hanzi": "北方冬天有供暖。",
+        "pinyin": "Běifāng dōngtiān yǒu gōngnuǎn.",
+        "arti": "Di utara ada pemanas ruangan saat musim dingin."
+      }
+    },
+    {
+      "hanzi": "断断续续",
+      "pinyin": "duànduànxùxù",
+      "arti": "terputus-putus",
+      "contoh": {
+        "hanzi": "他断断续续地睡了三个小时。",
+        "pinyin": "Tā duànduànxùxù de shuì le sān gè xiǎoshí.",
+        "arti": "Dia tidur terputus-putus selama tiga jam."
+      },
+      "audio": "kata/65ad-65ad-7eed-7eed"
+    },
+    {
+      "hanzi": "琐碎",
+      "pinyin": "suǒsuì",
+      "arti": "remeh dan banyak",
+      "contoh": {
+        "hanzi": "家务事很琐碎。",
+        "pinyin": "Jiāwù shì hěn suǒsuì.",
+        "arti": "Urusan rumah remeh dan banyak."
+      }
+    }
+  ]
+}

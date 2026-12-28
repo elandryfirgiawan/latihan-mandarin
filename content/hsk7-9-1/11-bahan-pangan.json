@@ -1,0 +1,320 @@
+{
+  "id": "bahan-pangan",
+  "judul": "Bahan pangan dan camilan",
+  "ringkasan": "Sayur, kacang, hasil laut, dan jajanan.",
+  "tataBahasa": [
+    {
+      "judul": "Mengembang dengan 涨 zhàng",
+      "pola": "kata kerja + 涨 zhàng",
+      "isi": "涨 dibaca zhàng saat berarti “mengembang karena menyerap air”. Dibaca zhǎng, artinya “naik”, misalnya untuk harga dan air.",
+      "contoh": [
+        {
+          "hanzi": "豆子在水里泡涨了。",
+          "pinyin": "Dòuzi zài shuǐ li pào zhàng le.",
+          "arti": "Kacangnya mengembang direndam air."
+        },
+        {
+          "hanzi": "鸡蛋又涨价了。",
+          "pinyin": "Jīdàn yòu zhǎngjià le.",
+          "arti": "Harga telur naik lagi."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "姜",
+      "pinyin": "jiāng",
+      "arti": "jahe",
+      "contoh": {
+        "hanzi": "感冒时可以喝姜汤。",
+        "pinyin": "Gǎnmào shí kěyǐ hē jiāng tāng.",
+        "arti": "Saat flu boleh minum air jahe."
+      },
+      "audio": "suku/jiang1"
+    },
+    {
+      "hanzi": "葱",
+      "pinyin": "cōng",
+      "arti": "daun bawang",
+      "contoh": {
+        "hanzi": "我不喜欢吃葱。",
+        "pinyin": "Wǒ bù xǐhuan chī cōng.",
+        "arti": "Saya tidak suka daun bawang."
+      },
+      "audio": "suku/cong1"
+    },
+    {
+      "hanzi": "蒜",
+      "pinyin": "suàn",
+      "arti": "bawang putih",
+      "contoh": {
+        "hanzi": "炒菜时放一点儿蒜。",
+        "pinyin": "Chǎo cài shí fàng yìdiǎnr suàn.",
+        "arti": "Saat menumis beri sedikit bawang putih."
+      },
+      "audio": "suku/suan4"
+    },
+    {
+      "hanzi": "虾",
+      "pinyin": "xiā",
+      "arti": "udang",
+      "contoh": {
+        "hanzi": "海边的虾又大又新鲜。",
+        "pinyin": "Hǎibiān de xiā yòu dà yòu xīnxiān.",
+        "arti": "Udang di tepi laut besar dan segar."
+      },
+      "audio": "suku/xia1"
+    },
+    {
+      "hanzi": "螃蟹",
+      "pinyin": "pángxiè",
+      "arti": "kepiting",
+      "contoh": {
+        "hanzi": "秋天是吃螃蟹的季节。",
+        "pinyin": "Qiūtiān shì chī pángxiè de jìjié.",
+        "arti": "Musim gugur adalah musim makan kepiting."
+      }
+    },
+    {
+      "hanzi": "萝卜",
+      "pinyin": "luóbo",
+      "arti": "lobak",
+      "contoh": {
+        "hanzi": "兔子爱吃萝卜。",
+        "pinyin": "Tùzi ài chī luóbo.",
+        "arti": "Kelinci suka makan lobak."
+      },
+      "audio": "kata/841d-535c"
+    },
+    {
+      "hanzi": "南瓜",
+      "pinyin": "nánguā",
+      "arti": "labu kuning",
+      "contoh": {
+        "hanzi": "妈妈做了南瓜粥。",
+        "pinyin": "Māma zuò le nánguā zhōu.",
+        "arti": "Ibu membuat bubur labu kuning."
+      }
+    },
+    {
+      "hanzi": "红薯",
+      "pinyin": "hóngshǔ",
+      "arti": "ubi jalar",
+      "contoh": {
+        "hanzi": "烤红薯又香又甜。",
+        "pinyin": "Kǎo hóngshǔ yòu xiāng yòu tián.",
+        "arti": "Ubi bakar harum dan manis."
+      }
+    },
+    {
+      "hanzi": "蘑菇",
+      "pinyin": "mógu",
+      "arti": "jamur",
+      "contoh": {
+        "hanzi": "这种蘑菇有毒，不能吃。",
+        "pinyin": "Zhè zhǒng mógu yǒu dú, bù néng chī.",
+        "arti": "Jamur ini beracun, tidak boleh dimakan."
+      },
+      "audio": "kata/8611-83c7"
+    },
+    {
+      "hanzi": "豆子",
+      "pinyin": "dòuzi",
+      "arti": "kacang-kacangan",
+      "contoh": {
+        "hanzi": "她用豆子做了汤。",
+        "pinyin": "Tā yòng dòuzi zuò le tāng.",
+        "arti": "Dia membuat sup dari kacang-kacangan."
+      },
+      "audio": "kata/8c46-5b50"
+    },
+    {
+      "hanzi": "瓜子",
+      "pinyin": "guāzǐ",
+      "arti": "kuaci",
+      "contoh": {
+        "hanzi": "他们一边吃瓜子一边聊天儿。",
+        "pinyin": "Tāmen yìbiān chī guāzǐ yìbiān liáotiānr.",
+        "arti": "Mereka mengobrol sambil makan kuaci."
+      },
+      "audio": "kata/74dc-5b50"
+    },
+    {
+      "hanzi": "核桃",
+      "pinyin": "hétao",
+      "arti": "kenari (walnut)",
+      "contoh": {
+        "hanzi": "多吃核桃对大脑好。",
+        "pinyin": "Duō chī hétao duì dànǎo hǎo.",
+        "arti": "Banyak makan kenari baik untuk otak."
+      },
+      "audio": "kata/6838-6843"
+    },
+    {
+      "hanzi": "坚果",
+      "pinyin": "jiānguǒ",
+      "arti": "kacang berkulit keras",
+      "contoh": {
+        "hanzi": "他对坚果过敏。",
+        "pinyin": "Tā duì jiānguǒ guòmǐn.",
+        "arti": "Dia alergi kacang berkulit keras."
+      }
+    },
+    {
+      "hanzi": "莲子",
+      "pinyin": "liánzǐ",
+      "arti": "biji teratai",
+      "contoh": {
+        "hanzi": "奶奶在粥里放了莲子。",
+        "pinyin": "Nǎinai zài zhōu li fàng le liánzǐ.",
+        "arti": "Nenek memasukkan biji teratai ke dalam bubur."
+      },
+      "audio": "kata/83b2-5b50"
+    },
+    {
+      "hanzi": "枣",
+      "pinyin": "zǎo",
+      "arti": "kurma cina; jujube",
+      "contoh": {
+        "hanzi": "院子里有一棵枣树。",
+        "pinyin": "Yuànzi li yǒu yì kē zǎo shù.",
+        "arti": "Di halaman ada sebatang pohon jujube."
+      },
+      "audio": "suku/zao3"
+    },
+    {
+      "hanzi": "椰子",
+      "pinyin": "yēzi",
+      "arti": "kelapa",
+      "contoh": {
+        "hanzi": "天气热，我想喝椰子水。",
+        "pinyin": "Tiānqì rè, wǒ xiǎng hē yēzi shuǐ.",
+        "arti": "Cuaca panas, saya ingin minum air kelapa."
+      }
+    },
+    {
+      "hanzi": "柿子",
+      "pinyin": "shìzi",
+      "arti": "kesemek",
+      "contoh": {
+        "hanzi": "秋天的柿子很甜。",
+        "pinyin": "Qiūtiān de shìzi hěn tián.",
+        "arti": "Kesemek di musim gugur manis."
+      }
+    },
+    {
+      "hanzi": "蜂蜜",
+      "pinyin": "fēngmì",
+      "arti": "madu",
+      "contoh": {
+        "hanzi": "她在茶里加了一点儿蜂蜜。",
+        "pinyin": "Tā zài chá li jiā le yìdiǎnr fēngmì.",
+        "arti": "Dia menambahkan sedikit madu ke dalam teh."
+      },
+      "audio": "kata/8702-871c"
+    },
+    {
+      "hanzi": "奶酪",
+      "pinyin": "nǎilào",
+      "arti": "keju",
+      "contoh": {
+        "hanzi": "孩子喜欢吃奶酪。",
+        "pinyin": "Háizi xǐhuan chī nǎilào.",
+        "arti": "Anak-anak suka makan keju."
+      }
+    },
+    {
+      "hanzi": "火腿",
+      "pinyin": "huǒtuǐ",
+      "arti": "ham; daging asap",
+      "contoh": {
+        "hanzi": "早餐有面包和火腿。",
+        "pinyin": "Zǎocān yǒu miànbāo hé huǒtuǐ.",
+        "arti": "Sarapannya roti dan ham."
+      }
+    },
+    {
+      "hanzi": "丸子",
+      "pinyin": "wánzi",
+      "arti": "bakso",
+      "contoh": {
+        "hanzi": "汤里有很多丸子。",
+        "pinyin": "Tāng li yǒu hěn duō wánzi.",
+        "arti": "Di dalam sup ada banyak bakso."
+      }
+    },
+    {
+      "hanzi": "馅",
+      "pinyin": "xiàn",
+      "arti": "isian (bakpao, pangsit)",
+      "contoh": {
+        "hanzi": "这些饺子是什么馅的？",
+        "pinyin": "Zhèxiē jiǎozi shì shénme xiàn de?",
+        "arti": "Pangsit ini isiannya apa?"
+      },
+      "audio": "suku/xian4"
+    },
+    {
+      "hanzi": "香油",
+      "pinyin": "xiāngyóu",
+      "arti": "minyak wijen",
+      "contoh": {
+        "hanzi": "最后放一点儿香油。",
+        "pinyin": "Zuìhòu fàng yìdiǎnr xiāngyóu.",
+        "arti": "Terakhir beri sedikit minyak wijen."
+      }
+    },
+    {
+      "hanzi": "卤味",
+      "pinyin": "lǔwèi",
+      "arti": "masakan rebusan berbumbu",
+      "contoh": {
+        "hanzi": "他晚上常常买卤味。",
+        "pinyin": "Tā wǎnshang chángcháng mǎi lǔwèi.",
+        "arti": "Malam hari dia sering membeli masakan rebusan berbumbu."
+      }
+    },
+    {
+      "hanzi": "口香糖",
+      "pinyin": "kǒuxiāngtáng",
+      "arti": "permen karet",
+      "contoh": {
+        "hanzi": "上课时不要吃口香糖。",
+        "pinyin": "Shàngkè shí búyào chī kǒuxiāngtáng.",
+        "arti": "Jangan makan permen karet saat pelajaran."
+      }
+    },
+    {
+      "hanzi": "冰棍儿",
+      "pinyin": "bīnggùnr",
+      "arti": "es lilin; es loli",
+      "contoh": {
+        "hanzi": "夏天孩子们爱吃冰棍儿。",
+        "pinyin": "Xiàtiān háizimen ài chī bīnggùnr.",
+        "arti": "Musim panas anak-anak suka makan es loli."
+      },
+      "audio": "kata/51b0-68cd-513f"
+    },
+    {
+      "hanzi": "乳制品",
+      "pinyin": "rǔzhìpǐn",
+      "arti": "produk susu",
+      "contoh": {
+        "hanzi": "他不能吃乳制品。",
+        "pinyin": "Tā bù néng chī rǔzhìpǐn.",
+        "arti": "Dia tidak bisa makan produk susu."
+      }
+    },
+    {
+      "hanzi": "谷物",
+      "pinyin": "gǔwù",
+      "arti": "biji-bijian; serealia",
+      "contoh": {
+        "hanzi": "早餐吃谷物很健康。",
+        "pinyin": "Zǎocān chī gǔwù hěn jiànkāng.",
+        "arti": "Sarapan serealia itu sehat."
+      }
+    }
+  ]
+}

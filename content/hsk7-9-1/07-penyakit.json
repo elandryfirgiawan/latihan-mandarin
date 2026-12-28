@@ -1,0 +1,343 @@
+{
+  "id": "penyakit",
+  "judul": "Penyakit dan gejala",
+  "ringkasan": "Kanker, diabetes, pingsan, dan keluhan lain.",
+  "tataBahasa": [
+    {
+      "judul": "Terkena penyakit dengan 得 dé",
+      "pola": "得 dé + nama penyakit",
+      "isi": "得 dibaca dé saat berarti “mendapat, terkena”. Kata ini dipakai di depan nama penyakit.",
+      "contoh": [
+        {
+          "hanzi": "他去年得了一场大病。",
+          "pinyin": "Tā qùnián dé le yì chǎng dà bìng.",
+          "arti": "Tahun lalu dia terkena penyakit berat."
+        },
+        {
+          "hanzi": "她得了糖尿病。",
+          "pinyin": "Tā dé le tángniàobìng.",
+          "arti": "Dia terkena diabetes."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "癌",
+      "pinyin": "ái",
+      "arti": "kanker (singkat)",
+      "contoh": {
+        "hanzi": "他得了肺癌。",
+        "pinyin": "Tā dé le fèi'ái.",
+        "arti": "Dia terkena kanker paru-paru."
+      },
+      "audio": "suku/ai2"
+    },
+    {
+      "hanzi": "癌症",
+      "pinyin": "áizhèng",
+      "arti": "penyakit kanker",
+      "contoh": {
+        "hanzi": "癌症发现得越早越好。",
+        "pinyin": "Áizhèng fāxiàn de yuè zǎo yuè hǎo.",
+        "arti": "Kanker makin cepat ditemukan makin baik."
+      }
+    },
+    {
+      "hanzi": "艾滋病",
+      "pinyin": "àizībìng",
+      "arti": "AIDS",
+      "contoh": {
+        "hanzi": "艾滋病不会通过握手传染。",
+        "pinyin": "Àizībìng bú huì tōngguò wòshǒu chuánrǎn.",
+        "arti": "AIDS tidak menular lewat jabat tangan."
+      },
+      "audio": "kata/827e-6ecb-75c5"
+    },
+    {
+      "hanzi": "糖尿病",
+      "pinyin": "tángniàobìng",
+      "arti": "diabetes",
+      "contoh": {
+        "hanzi": "他有糖尿病，不能吃糖。",
+        "pinyin": "Tā yǒu tángniàobìng, bù néng chī táng.",
+        "arti": "Dia menderita diabetes, tidak boleh makan gula."
+      }
+    },
+    {
+      "hanzi": "高血压",
+      "pinyin": "gāoxuèyā",
+      "arti": "tekanan darah tinggi",
+      "contoh": {
+        "hanzi": "高血压的人要少吃盐。",
+        "pinyin": "Gāoxuèyā de rén yào shǎo chī yán.",
+        "arti": "Penderita darah tinggi harus mengurangi garam."
+      },
+      "audio": "kata/9ad8-8840-538b"
+    },
+    {
+      "hanzi": "肿瘤",
+      "pinyin": "zhǒngliú",
+      "arti": "tumor",
+      "contoh": {
+        "hanzi": "医生发现了一个肿瘤。",
+        "pinyin": "Yīshēng fāxiàn le yí gè zhǒngliú.",
+        "arti": "Dokter menemukan sebuah tumor."
+      },
+      "audio": "kata/80bf-7624"
+    },
+    {
+      "hanzi": "抑郁症",
+      "pinyin": "yìyùzhèng",
+      "arti": "depresi (penyakit)",
+      "contoh": {
+        "hanzi": "抑郁症是一种病，需要治疗。",
+        "pinyin": "Yìyùzhèng shì yì zhǒng bìng, xūyào zhìliáo.",
+        "arti": "Depresi adalah penyakit yang perlu diobati."
+      }
+    },
+    {
+      "hanzi": "后遗症",
+      "pinyin": "hòuyízhèng",
+      "arti": "gejala sisa",
+      "contoh": {
+        "hanzi": "这种病没有后遗症。",
+        "pinyin": "Zhè zhǒng bìng méiyǒu hòuyízhèng.",
+        "arti": "Penyakit ini tidak meninggalkan gejala sisa."
+      }
+    },
+    {
+      "hanzi": "并发症",
+      "pinyin": "bìngfāzhèng",
+      "arti": "komplikasi",
+      "contoh": {
+        "hanzi": "手术后没有出现并发症。",
+        "pinyin": "Shǒushù hòu méiyǒu chūxiàn bìngfāzhèng.",
+        "arti": "Tidak muncul komplikasi setelah operasi."
+      }
+    },
+    {
+      "hanzi": "病症",
+      "pinyin": "bìngzhèng",
+      "arti": "gejala penyakit",
+      "contoh": {
+        "hanzi": "医生仔细地询问他的病症。",
+        "pinyin": "Yīshēng zǐxì de xúnwèn tā de bìngzhèng.",
+        "arti": "Dokter menanyakan gejala penyakitnya dengan teliti."
+      }
+    },
+    {
+      "hanzi": "骨折",
+      "pinyin": "gǔzhé",
+      "arti": "patah tulang",
+      "contoh": {
+        "hanzi": "他滑雪时骨折了。",
+        "pinyin": "Tā huáxuě shí gǔzhé le.",
+        "arti": "Dia patah tulang saat bermain ski."
+      }
+    },
+    {
+      "hanzi": "腹泻",
+      "pinyin": "fùxiè",
+      "arti": "diare",
+      "contoh": {
+        "hanzi": "孩子腹泻了，要多喝水。",
+        "pinyin": "Háizi fùxiè le, yào duō hē shuǐ.",
+        "arti": "Anak itu diare dan harus banyak minum."
+      }
+    },
+    {
+      "hanzi": "昏迷",
+      "pinyin": "hūnmí",
+      "arti": "koma; tidak sadar",
+      "contoh": {
+        "hanzi": "他昏迷了三天。",
+        "pinyin": "Tā hūnmí le sān tiān.",
+        "arti": "Dia tidak sadar selama tiga hari."
+      },
+      "audio": "kata/660f-8ff7"
+    },
+    {
+      "hanzi": "昏",
+      "pinyin": "hūn",
+      "arti": "pingsan",
+      "contoh": {
+        "hanzi": "她看见血就昏了过去。",
+        "pinyin": "Tā kànjiàn xiě jiù hūn le guòqù.",
+        "arti": "Dia pingsan begitu melihat darah."
+      },
+      "audio": "suku/hun1"
+    },
+    {
+      "hanzi": "瘫痪",
+      "pinyin": "tānhuàn",
+      "arti": "lumpuh; macet total",
+      "contoh": {
+        "hanzi": "他的左腿瘫痪了。",
+        "pinyin": "Tā de zuǒ tuǐ tānhuàn le.",
+        "arti": "Kaki kirinya lumpuh."
+      },
+      "audio": "kata/762b-75ea"
+    },
+    {
+      "hanzi": "瘫",
+      "pinyin": "tān",
+      "arti": "terkulai; lemas tak berdaya",
+      "contoh": {
+        "hanzi": "他累得瘫在床上。",
+        "pinyin": "Tā lèi de tān zài chuáng shang.",
+        "arti": "Dia terkulai di tempat tidur karena lelah."
+      },
+      "audio": "suku/tan1"
+    },
+    {
+      "hanzi": "麻痹",
+      "pinyin": "mábì",
+      "arti": "mati rasa; lengah",
+      "contoh": {
+        "hanzi": "他的右手突然麻痹了。",
+        "pinyin": "Tā de yòu shǒu tūrán mábì le.",
+        "arti": "Tangan kanannya tiba-tiba mati rasa."
+      },
+      "audio": "kata/9ebb-75f9"
+    },
+    {
+      "hanzi": "休克",
+      "pinyin": "xiūkè",
+      "arti": "syok (medis)",
+      "contoh": {
+        "hanzi": "病人突然休克了。",
+        "pinyin": "Bìngrén tūrán xiūkè le.",
+        "arti": "Pasien itu tiba-tiba mengalami syok."
+      }
+    },
+    {
+      "hanzi": "发热",
+      "pinyin": "fārè",
+      "arti": "demam; panas",
+      "contoh": {
+        "hanzi": "他从昨天开始发热。",
+        "pinyin": "Tā cóng zuótiān kāishǐ fārè.",
+        "arti": "Dia demam sejak kemarin."
+      },
+      "audio": "kata/53d1-70ed"
+    },
+    {
+      "hanzi": "发作",
+      "pinyin": "fāzuò",
+      "arti": "kambuh",
+      "contoh": {
+        "hanzi": "他的老毛病又发作了。",
+        "pinyin": "Tā de lǎo máobìng yòu fāzuò le.",
+        "arti": "Penyakit lamanya kambuh lagi."
+      }
+    },
+    {
+      "hanzi": "痰",
+      "pinyin": "tán",
+      "arti": "dahak",
+      "contoh": {
+        "hanzi": "他咳嗽，有很多痰。",
+        "pinyin": "Tā késou, yǒu hěn duō tán.",
+        "arti": "Dia batuk dan banyak dahak."
+      },
+      "audio": "suku/tan2"
+    },
+    {
+      "hanzi": "鼻涕",
+      "pinyin": "bítì",
+      "arti": "ingus",
+      "contoh": {
+        "hanzi": "孩子感冒了，一直流鼻涕。",
+        "pinyin": "Háizi gǎnmào le, yìzhí liú bítì.",
+        "arti": "Anak itu pilek dan terus beringus."
+      },
+      "audio": "kata/9f3b-6d95"
+    },
+    {
+      "hanzi": "蛀牙",
+      "pinyin": "zhùyá",
+      "arti": "gigi berlubang",
+      "contoh": {
+        "hanzi": "糖吃多了会有蛀牙。",
+        "pinyin": "Táng chī duō le huì yǒu zhùyá.",
+        "arti": "Terlalu banyak makan permen menyebabkan gigi berlubang."
+      }
+    },
+    {
+      "hanzi": "溺水",
+      "pinyin": "nìshuǐ",
+      "arti": "tenggelam",
+      "contoh": {
+        "hanzi": "小男孩儿溺水了，快救他！",
+        "pinyin": "Xiǎo nánháir nìshuǐ le, kuài jiù tā!",
+        "arti": "Anak laki-laki itu tenggelam, cepat tolong!"
+      }
+    },
+    {
+      "hanzi": "瘸",
+      "pinyin": "qué",
+      "arti": "pincang",
+      "contoh": {
+        "hanzi": "他的腿瘸了，走得很慢。",
+        "pinyin": "Tā de tuǐ qué le, zǒu de hěn màn.",
+        "arti": "Kakinya pincang, jalannya lambat."
+      },
+      "audio": "suku/que2"
+    },
+    {
+      "hanzi": "聋",
+      "pinyin": "lóng",
+      "arti": "tuli",
+      "contoh": {
+        "hanzi": "爷爷耳朵聋，你大声点儿。",
+        "pinyin": "Yéye ěrduo lóng, nǐ dàshēng diǎnr.",
+        "arti": "Telinga kakek tuli, keraskan suaramu."
+      },
+      "audio": "suku/long2"
+    },
+    {
+      "hanzi": "哑",
+      "pinyin": "yǎ",
+      "arti": "bisu; serak",
+      "contoh": {
+        "hanzi": "他说话太多，声音都哑了。",
+        "pinyin": "Tā shuōhuà tài duō, shēngyīn dōu yǎ le.",
+        "arti": "Dia terlalu banyak bicara sampai suaranya serak."
+      },
+      "audio": "suku/ya3"
+    },
+    {
+      "hanzi": "瞎",
+      "pinyin": "xiā",
+      "arti": "buta; asal-asalan",
+      "contoh": {
+        "hanzi": "那只猫的一只眼睛瞎了。",
+        "pinyin": "Nà zhī māo de yì zhī yǎnjing xiā le.",
+        "arti": "Sebelah mata kucing itu buta."
+      },
+      "audio": "suku/xia1"
+    },
+    {
+      "hanzi": "痴呆",
+      "pinyin": "chīdāi",
+      "arti": "pikun; demensia",
+      "contoh": {
+        "hanzi": "奶奶老了，有点儿痴呆。",
+        "pinyin": "Nǎinai lǎo le, yǒudiǎnr chīdāi.",
+        "arti": "Nenek sudah tua dan agak pikun."
+      }
+    },
+    {
+      "hanzi": "胀",
+      "pinyin": "zhàng",
+      "arti": "kembung; memuai",
+      "contoh": {
+        "hanzi": "我吃得太多，肚子很胀。",
+        "pinyin": "Wǒ chī de tài duō, dùzi hěn zhàng.",
+        "arti": "Saya makan terlalu banyak, perut terasa kembung."
+      },
+      "audio": "suku/zhang4"
+    }
+  ]
+}

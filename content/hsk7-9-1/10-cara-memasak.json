@@ -1,0 +1,326 @@
+{
+  "id": "cara-memasak",
+  "judul": "Cara memasak",
+  "ringkasan": "Merebus, mengukus, memanggang, dan bumbu dapur.",
+  "tataBahasa": [
+    {
+      "judul": "Cara menyantap dengan …着吃",
+      "pola": "cara mengolah + 着 + 吃",
+      "isi": "着 menghubungkan cara mengolah dengan 吃, sehingga artinya “dimakan dengan cara …”.",
+      "contoh": [
+        {
+          "hanzi": "土豆可以煮着吃。",
+          "pinyin": "Tǔdòu kěyǐ zhǔ zhe chī.",
+          "arti": "Kentang bisa dimakan dengan direbus."
+        },
+        {
+          "hanzi": "这种鱼烤着吃最香。",
+          "pinyin": "Zhè zhǒng yú kǎo zhe chī zuì xiāng.",
+          "arti": "Ikan ini paling harum kalau dibakar."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "煲",
+      "pinyin": "bāo",
+      "arti": "merebus lama (sup)",
+      "contoh": {
+        "hanzi": "妈妈煲的汤很香。",
+        "pinyin": "Māma bāo de tāng hěn xiāng.",
+        "arti": "Sup rebusan ibu harum."
+      },
+      "audio": "suku/bao1"
+    },
+    {
+      "hanzi": "熬",
+      "pinyin": "áo",
+      "arti": "merebus sampai kental; menahan (derita)",
+      "contoh": {
+        "hanzi": "奶奶早上四点就起来熬粥。",
+        "pinyin": "Nǎinai zǎoshang sì diǎn jiù qǐlái áo zhōu.",
+        "arti": "Nenek bangun jam empat pagi untuk merebus bubur."
+      },
+      "audio": "suku/ao2"
+    },
+    {
+      "hanzi": "煎",
+      "pinyin": "jiān",
+      "arti": "menggoreng dengan sedikit minyak",
+      "contoh": {
+        "hanzi": "我早上喜欢煎鸡蛋。",
+        "pinyin": "Wǒ zǎoshang xǐhuan jiān jīdàn.",
+        "arti": "Pagi hari saya suka menggoreng telur."
+      },
+      "audio": "suku/jian1"
+    },
+    {
+      "hanzi": "蒸",
+      "pinyin": "zhēng",
+      "arti": "mengukus",
+      "contoh": {
+        "hanzi": "这条鱼蒸着吃最好吃。",
+        "pinyin": "Zhè tiáo yú zhēng zhe chī zuì hǎochī.",
+        "arti": "Ikan ini paling enak dikukus."
+      },
+      "audio": "suku/zheng1"
+    },
+    {
+      "hanzi": "炖",
+      "pinyin": "dùn",
+      "arti": "memasak dengan api kecil",
+      "contoh": {
+        "hanzi": "牛肉炖了两个小时。",
+        "pinyin": "Niúròu dùn le liǎng gè xiǎoshí.",
+        "arti": "Daging sapinya dimasak dua jam dengan api kecil."
+      },
+      "audio": "suku/dun4"
+    },
+    {
+      "hanzi": "烘",
+      "pinyin": "hōng",
+      "arti": "mengeringkan dengan panas; memanaskan",
+      "contoh": {
+        "hanzi": "他把湿衣服烘干了。",
+        "pinyin": "Tā bǎ shī yīfu hōng gān le.",
+        "arti": "Dia mengeringkan baju basah dengan panas."
+      },
+      "audio": "suku/hong1"
+    },
+    {
+      "hanzi": "烘焙",
+      "pinyin": "hōngbèi",
+      "arti": "memanggang (roti)",
+      "contoh": {
+        "hanzi": "她周末学习烘焙蛋糕。",
+        "pinyin": "Tā zhōumò xuéxí hōngbèi dàngāo.",
+        "arti": "Akhir pekan dia belajar memanggang kue."
+      }
+    },
+    {
+      "hanzi": "涮",
+      "pinyin": "shuàn",
+      "arti": "mencelupkan ke kuah; membilas",
+      "contoh": {
+        "hanzi": "冬天大家喜欢涮羊肉。",
+        "pinyin": "Dōngtiān dàjiā xǐhuan shuàn yángròu.",
+        "arti": "Musim dingin orang suka makan celupan daging kambing."
+      },
+      "audio": "suku/shuan4"
+    },
+    {
+      "hanzi": "沏",
+      "pinyin": "qī",
+      "arti": "menyeduh",
+      "contoh": {
+        "hanzi": "他给客人沏了一杯茶。",
+        "pinyin": "Tā gěi kèrén qī le yì bēi chá.",
+        "arti": "Dia menyeduh secangkir teh untuk tamu."
+      },
+      "audio": "suku/qi1"
+    },
+    {
+      "hanzi": "烹饪",
+      "pinyin": "pēngrèn",
+      "arti": "seni memasak",
+      "contoh": {
+        "hanzi": "她对烹饪很感兴趣。",
+        "pinyin": "Tā duì pēngrèn hěn gǎn xìngqù.",
+        "arti": "Dia tertarik pada seni memasak."
+      },
+      "audio": "kata/70f9-996a"
+    },
+    {
+      "hanzi": "烹调",
+      "pinyin": "pēngtiáo",
+      "arti": "mengolah masakan",
+      "contoh": {
+        "hanzi": "这种鱼的烹调方法很简单。",
+        "pinyin": "Zhè zhǒng yú de pēngtiáo fāngfǎ hěn jiǎndān.",
+        "arti": "Cara mengolah ikan ini sederhana."
+      },
+      "audio": "kata/70f9-8c03"
+    },
+    {
+      "hanzi": "炉子",
+      "pinyin": "lúzi",
+      "arti": "tungku; kompor",
+      "contoh": {
+        "hanzi": "炉子上有一壶水。",
+        "pinyin": "Lúzi shang yǒu yì hú shuǐ.",
+        "arti": "Di atas tungku ada seteko air."
+      },
+      "audio": "kata/7089-5b50"
+    },
+    {
+      "hanzi": "灶",
+      "pinyin": "zào",
+      "arti": "dapur api; kompor tanam",
+      "contoh": {
+        "hanzi": "农村的灶很大。",
+        "pinyin": "Nóngcūn de zào hěn dà.",
+        "arti": "Tungku masak di desa besar."
+      },
+      "audio": "suku/zao4"
+    },
+    {
+      "hanzi": "炊烟",
+      "pinyin": "chuīyān",
+      "arti": "asap dapur",
+      "contoh": {
+        "hanzi": "村子里飘起了炊烟。",
+        "pinyin": "Cūnzi li piāo qǐ le chuīyān.",
+        "arti": "Asap dapur mengepul di desa."
+      }
+    },
+    {
+      "hanzi": "碟",
+      "pinyin": "dié",
+      "arti": "piring kecil; cakram",
+      "contoh": {
+        "hanzi": "桌子上有几碟小菜。",
+        "pinyin": "Zhuōzi shang yǒu jǐ dié xiǎo cài.",
+        "arti": "Di atas meja ada beberapa piring kecil lauk."
+      },
+      "audio": "suku/die2"
+    },
+    {
+      "hanzi": "坛",
+      "pinyin": "tán",
+      "arti": "guci; altar",
+      "contoh": {
+        "hanzi": "他家有一坛好酒。",
+        "pinyin": "Tā jiā yǒu yì tán hǎo jiǔ.",
+        "arti": "Di rumahnya ada seguci arak yang enak."
+      },
+      "audio": "suku/tan2"
+    },
+    {
+      "hanzi": "缸",
+      "pinyin": "gāng",
+      "arti": "tempayan",
+      "contoh": {
+        "hanzi": "院子里有一个大水缸。",
+        "pinyin": "Yuànzi li yǒu yí gè dà shuǐgāng.",
+        "arti": "Di halaman ada tempayan air besar."
+      },
+      "audio": "suku/gang1"
+    },
+    {
+      "hanzi": "罐头",
+      "pinyin": "guàntou",
+      "arti": "makanan kaleng",
+      "contoh": {
+        "hanzi": "冰箱里只有罐头。",
+        "pinyin": "Bīngxiāng li zhǐ yǒu guàntou.",
+        "arti": "Di kulkas hanya ada makanan kaleng."
+      },
+      "audio": "kata/7f50-5934"
+    },
+    {
+      "hanzi": "筛",
+      "pinyin": "shāi",
+      "arti": "mengayak",
+      "contoh": {
+        "hanzi": "先把面粉筛一下。",
+        "pinyin": "Xiān bǎ miànfěn shāi yíxià.",
+        "arti": "Ayak dulu tepungnya."
+      },
+      "audio": "suku/shai1"
+    },
+    {
+      "hanzi": "发酵",
+      "pinyin": "fājiào",
+      "arti": "berfermentasi; mengembang (adonan)",
+      "contoh": {
+        "hanzi": "面包要先发酵再烤。",
+        "pinyin": "Miànbāo yào xiān fājiào zài kǎo.",
+        "arti": "Roti harus difermentasi dulu baru dipanggang."
+      }
+    },
+    {
+      "hanzi": "酿造",
+      "pinyin": "niàngzào",
+      "arti": "membuat (arak, kecap) dengan fermentasi",
+      "contoh": {
+        "hanzi": "这种酒是用米酿造的。",
+        "pinyin": "Zhè zhǒng jiǔ shì yòng mǐ niàngzào de.",
+        "arti": "Arak ini dibuat dari beras."
+      }
+    },
+    {
+      "hanzi": "火候",
+      "pinyin": "huǒhou",
+      "arti": "besar kecilnya api; waktu yang pas",
+      "contoh": {
+        "hanzi": "炒菜要注意火候。",
+        "pinyin": "Chǎo cài yào zhùyì huǒhou.",
+        "arti": "Saat menumis perhatikan besar kecilnya api."
+      }
+    },
+    {
+      "hanzi": "调料",
+      "pinyin": "tiáoliào",
+      "arti": "bumbu",
+      "contoh": {
+        "hanzi": "做这道菜需要很多调料。",
+        "pinyin": "Zuò zhè dào cài xūyào hěn duō tiáoliào.",
+        "arti": "Masakan ini memerlukan banyak bumbu."
+      }
+    },
+    {
+      "hanzi": "香料",
+      "pinyin": "xiāngliào",
+      "arti": "rempah",
+      "contoh": {
+        "hanzi": "印度菜里有很多香料。",
+        "pinyin": "Yìndù cài li yǒu hěn duō xiāngliào.",
+        "arti": "Masakan India banyak rempahnya."
+      }
+    },
+    {
+      "hanzi": "配方",
+      "pinyin": "pèifāng",
+      "arti": "resep; formula",
+      "contoh": {
+        "hanzi": "这是奶奶的秘密配方。",
+        "pinyin": "Zhè shì nǎinai de mìmì pèifāng.",
+        "arti": "Ini resep rahasia nenek."
+      },
+      "audio": "kata/914d-65b9"
+    },
+    {
+      "hanzi": "淀粉",
+      "pinyin": "diànfěn",
+      "arti": "pati; tepung kanji",
+      "contoh": {
+        "hanzi": "土豆里有很多淀粉。",
+        "pinyin": "Tǔdòu li yǒu hěn duō diànfěn.",
+        "arti": "Kentang mengandung banyak pati."
+      },
+      "audio": "kata/6dc0-7c89"
+    },
+    {
+      "hanzi": "味精",
+      "pinyin": "wèijīng",
+      "arti": "penyedap rasa; vetsin",
+      "contoh": {
+        "hanzi": "妈妈做菜不放味精。",
+        "pinyin": "Māma zuò cài bú fàng wèijīng.",
+        "arti": "Ibu memasak tanpa penyedap rasa."
+      }
+    },
+    {
+      "hanzi": "拌",
+      "pinyin": "bàn",
+      "arti": "mengaduk rata; mencampur bumbu",
+      "contoh": {
+        "hanzi": "她给我们拌了一个黄瓜。",
+        "pinyin": "Tā gěi wǒmen bàn le yí gè huángguā.",
+        "arti": "Dia membuatkan kami acar mentimun."
+      },
+      "audio": "suku/ban4"
+    }
+  ]
+}

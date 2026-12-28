@@ -1,0 +1,359 @@
+{
+  "id": "kaki-badan",
+  "judul": "Gerakan kaki dan badan",
+  "ringkasan": "Meloncat, melangkah, gemetar, dan berjalan-jalan.",
+  "tataBahasa": [
+    {
+      "judul": "Kian kemari dengan …来…去",
+      "pola": "kata kerja + 来 + kata kerja + 去",
+      "isi": "Kata kerja yang sama diulang dengan 来 dan 去 untuk menunjukkan gerakan berulang tanpa arah tetap.",
+      "contoh": [
+        {
+          "hanzi": "他在房间里走来走去。",
+          "pinyin": "Tā zài fángjiān li zǒu lái zǒu qù.",
+          "arti": "Dia mondar-mandir di kamar."
+        },
+        {
+          "hanzi": "孩子们在院子里跑来跑去。",
+          "pinyin": "Háizimen zài yuànzi li pǎo lái pǎo qù.",
+          "arti": "Anak-anak berlari kian kemari di halaman."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "蹦",
+      "pinyin": "bèng",
+      "arti": "meloncat",
+      "contoh": {
+        "hanzi": "孩子高兴得蹦了起来。",
+        "pinyin": "Háizi gāoxìng de bèng le qǐlái.",
+        "arti": "Anak itu meloncat kegirangan."
+      },
+      "audio": "suku/beng4"
+    },
+    {
+      "hanzi": "蹬",
+      "pinyin": "dēng",
+      "arti": "mengayuh; menjejak",
+      "contoh": {
+        "hanzi": "他用力蹬自行车。",
+        "pinyin": "Tā yònglì dēng zìxíngchē.",
+        "arti": "Dia mengayuh sepeda sekuat tenaga."
+      },
+      "audio": "suku/deng1"
+    },
+    {
+      "hanzi": "踹",
+      "pinyin": "chuài",
+      "arti": "menendang dengan telapak kaki",
+      "contoh": {
+        "hanzi": "他一脚踹开了门。",
+        "pinyin": "Tā yì jiǎo chuài kāi le mén.",
+        "arti": "Dia menendang pintu sampai terbuka."
+      },
+      "audio": "suku/chuai4"
+    },
+    {
+      "hanzi": "趴",
+      "pinyin": "pā",
+      "arti": "tengkurap; menelungkup",
+      "contoh": {
+        "hanzi": "他趴在桌子上睡觉。",
+        "pinyin": "Tā pā zài zhuōzi shang shuìjiào.",
+        "arti": "Dia tidur menelungkup di meja."
+      },
+      "audio": "suku/pa1"
+    },
+    {
+      "hanzi": "踏",
+      "pinyin": "tà",
+      "arti": "menginjak; melangkah",
+      "contoh": {
+        "hanzi": "他第一次踏上这块土地。",
+        "pinyin": "Tā dìyī cì tà shàng zhè kuài tǔdì.",
+        "arti": "Dia pertama kali menginjakkan kaki di tanah ini."
+      },
+      "audio": "suku/ta4"
+    },
+    {
+      "hanzi": "跨",
+      "pinyin": "kuà",
+      "arti": "melangkahi; melintasi",
+      "contoh": {
+        "hanzi": "他一步跨过了小河。",
+        "pinyin": "Tā yí bù kuà guò le xiǎo hé.",
+        "arti": "Dia melangkahi sungai kecil itu dengan satu langkah."
+      },
+      "audio": "suku/kua4"
+    },
+    {
+      "hanzi": "溜",
+      "pinyin": "liū",
+      "arti": "menyelinap; meluncur",
+      "contoh": {
+        "hanzi": "他悄悄地溜出了教室。",
+        "pinyin": "Tā qiāoqiāo de liū chū le jiàoshì.",
+        "arti": "Diam-diam dia menyelinap keluar kelas."
+      },
+      "audio": "suku/liu1"
+    },
+    {
+      "hanzi": "溜达",
+      "pinyin": "liūda",
+      "arti": "jalan-jalan santai",
+      "contoh": {
+        "hanzi": "晚饭后我们去公园溜达。",
+        "pinyin": "Wǎnfàn hòu wǒmen qù gōngyuán liūda.",
+        "arti": "Setelah makan malam kami jalan-jalan ke taman."
+      }
+    },
+    {
+      "hanzi": "遛",
+      "pinyin": "liù",
+      "arti": "membawa jalan-jalan (hewan)",
+      "contoh": {
+        "hanzi": "她每天早上遛狗。",
+        "pinyin": "Tā měitiān zǎoshang liù gǒu.",
+        "arti": "Setiap pagi dia mengajak anjingnya jalan-jalan."
+      },
+      "audio": "suku/liu4"
+    },
+    {
+      "hanzi": "窜",
+      "pinyin": "cuàn",
+      "arti": "kabur; berlari kian kemari",
+      "contoh": {
+        "hanzi": "小猫在房间里窜来窜去。",
+        "pinyin": "Xiǎomāo zài fángjiān li cuàn lái cuàn qù.",
+        "arti": "Anak kucing berlari kian kemari di kamar."
+      },
+      "audio": "suku/cuan4"
+    },
+    {
+      "hanzi": "蹭",
+      "pinyin": "cèng",
+      "arti": "bergesekan; menumpang gratis",
+      "contoh": {
+        "hanzi": "小猫喜欢蹭我的腿。",
+        "pinyin": "Xiǎomāo xǐhuan cèng wǒ de tuǐ.",
+        "arti": "Anak kucing itu suka menggesekkan badan ke kaki saya."
+      },
+      "audio": "suku/ceng4"
+    },
+    {
+      "hanzi": "绊",
+      "pinyin": "bàn",
+      "arti": "menjegal; tersandung",
+      "contoh": {
+        "hanzi": "他被石头绊了一下。",
+        "pinyin": "Tā bèi shítou bàn le yíxià.",
+        "arti": "Dia tersandung batu."
+      },
+      "audio": "suku/ban4"
+    },
+    {
+      "hanzi": "摔跤",
+      "pinyin": "shuāijiāo",
+      "arti": "jatuh; bergulat",
+      "contoh": {
+        "hanzi": "路太滑，小心摔跤。",
+        "pinyin": "Lù tài huá, xiǎoxīn shuāijiāo.",
+        "arti": "Jalannya licin, hati-hati jatuh."
+      }
+    },
+    {
+      "hanzi": "站立",
+      "pinyin": "zhànlì",
+      "arti": "berdiri",
+      "contoh": {
+        "hanzi": "他的腿受伤了，不能站立。",
+        "pinyin": "Tā de tuǐ shòushāng le, bù néng zhànlì.",
+        "arti": "Kakinya terluka sehingga tidak bisa berdiri."
+      }
+    },
+    {
+      "hanzi": "徒步",
+      "pinyin": "túbù",
+      "arti": "berjalan kaki",
+      "contoh": {
+        "hanzi": "他们徒步走了三十公里。",
+        "pinyin": "Tāmen túbù zǒu le sānshí gōnglǐ.",
+        "arti": "Mereka berjalan kaki sejauh tiga puluh kilometer."
+      }
+    },
+    {
+      "hanzi": "徘徊",
+      "pinyin": "páihuái",
+      "arti": "mondar-mandir; ragu-ragu",
+      "contoh": {
+        "hanzi": "他一个人在河边徘徊。",
+        "pinyin": "Tā yí gè rén zài hé biān páihuái.",
+        "arti": "Dia mondar-mandir sendirian di tepi sungai."
+      },
+      "audio": "kata/5f98-5f8a"
+    },
+    {
+      "hanzi": "跳跃",
+      "pinyin": "tiàoyuè",
+      "arti": "melompat",
+      "contoh": {
+        "hanzi": "猴子在树上跳跃。",
+        "pinyin": "Hóuzi zài shù shang tiàoyuè.",
+        "arti": "Monyet melompat-lompat di pohon."
+      },
+      "audio": "kata/8df3-8dc3"
+    },
+    {
+      "hanzi": "跳动",
+      "pinyin": "tiàodòng",
+      "arti": "berdenyut; berdetak",
+      "contoh": {
+        "hanzi": "我听见自己的心脏在跳动。",
+        "pinyin": "Wǒ tīngjiàn zìjǐ de xīnzàng zài tiàodòng.",
+        "arti": "Saya mendengar jantung saya berdetak."
+      },
+      "audio": "kata/8df3-52a8"
+    },
+    {
+      "hanzi": "攀",
+      "pinyin": "pān",
+      "arti": "memanjat",
+      "contoh": {
+        "hanzi": "他攀上了那棵树。",
+        "pinyin": "Tā pān shàng le nà kē shù.",
+        "arti": "Dia memanjat pohon itu."
+      },
+      "audio": "suku/pan1"
+    },
+    {
+      "hanzi": "攀登",
+      "pinyin": "pāndēng",
+      "arti": "mendaki",
+      "contoh": {
+        "hanzi": "他们准备攀登那座高山。",
+        "pinyin": "Tāmen zhǔnbèi pāndēng nà zuò gāo shān.",
+        "arti": "Mereka bersiap mendaki gunung tinggi itu."
+      },
+      "audio": "kata/6500-767b"
+    },
+    {
+      "hanzi": "扭头",
+      "pinyin": "niǔtóu",
+      "arti": "menoleh; memalingkan muka",
+      "contoh": {
+        "hanzi": "她扭头看了我一眼。",
+        "pinyin": "Tā niǔtóu kàn le wǒ yì yǎn.",
+        "arti": "Dia menoleh dan melihat saya sekilas."
+      }
+    },
+    {
+      "hanzi": "转悠",
+      "pinyin": "zhuànyou",
+      "arti": "berputar-putar; keliling",
+      "contoh": {
+        "hanzi": "周末我喜欢在城里转悠。",
+        "pinyin": "Zhōumò wǒ xǐhuan zài chéng li zhuànyou.",
+        "arti": "Akhir pekan saya suka berkeliling di kota."
+      }
+    },
+    {
+      "hanzi": "翻身",
+      "pinyin": "fānshēn",
+      "arti": "membalikkan badan; bangkit dari kesulitan",
+      "contoh": {
+        "hanzi": "他翻身又睡着了。",
+        "pinyin": "Tā fānshēn yòu shuì zháo le.",
+        "arti": "Dia membalikkan badan lalu tertidur lagi."
+      },
+      "audio": "kata/7ffb-8eab"
+    },
+    {
+      "hanzi": "动弹",
+      "pinyin": "dòngtan",
+      "arti": "bergerak (badan)",
+      "contoh": {
+        "hanzi": "他累得不能动弹。",
+        "pinyin": "Tā lèi de bù néng dòngtan.",
+        "arti": "Dia begitu lelah sampai tidak bisa bergerak."
+      }
+    },
+    {
+      "hanzi": "颤抖",
+      "pinyin": "chàndǒu",
+      "arti": "gemetar",
+      "contoh": {
+        "hanzi": "他的声音有点儿颤抖。",
+        "pinyin": "Tā de shēngyīn yǒudiǎnr chàndǒu.",
+        "arti": "Suaranya agak gemetar."
+      },
+      "audio": "kata/98a4-6296"
+    },
+    {
+      "hanzi": "哆嗦",
+      "pinyin": "duōsuo",
+      "arti": "menggigil",
+      "contoh": {
+        "hanzi": "她冷得直哆嗦。",
+        "pinyin": "Tā lěng de zhí duōsuo.",
+        "arti": "Dia menggigil kedinginan."
+      },
+      "audio": "kata/54c6-55e6"
+    },
+    {
+      "hanzi": "发抖",
+      "pinyin": "fādǒu",
+      "arti": "gemetaran",
+      "contoh": {
+        "hanzi": "孩子害怕得发抖。",
+        "pinyin": "Háizi hàipà de fādǒu.",
+        "arti": "Anak itu gemetaran ketakutan."
+      },
+      "audio": "kata/53d1-6296"
+    },
+    {
+      "hanzi": "伸手",
+      "pinyin": "shēnshǒu",
+      "arti": "mengulurkan tangan",
+      "contoh": {
+        "hanzi": "他伸手拿了一个杯子。",
+        "pinyin": "Tā shēnshǒu ná le yí gè bēizi.",
+        "arti": "Dia mengulurkan tangan mengambil gelas."
+      },
+      "audio": "kata/4f38-624b"
+    },
+    {
+      "hanzi": "伸缩",
+      "pinyin": "shēnsuō",
+      "arti": "memanjang dan memendek; elastis",
+      "contoh": {
+        "hanzi": "这个桌子可以伸缩。",
+        "pinyin": "Zhège zhuōzi kěyǐ shēnsuō.",
+        "arti": "Meja ini bisa dipanjangkan dan dipendekkan."
+      }
+    },
+    {
+      "hanzi": "倚",
+      "pinyin": "yǐ",
+      "arti": "bersandar",
+      "contoh": {
+        "hanzi": "她倚着窗户听音乐。",
+        "pinyin": "Tā yǐ zhe chuānghu tīng yīnyuè.",
+        "arti": "Dia mendengarkan musik sambil bersandar di jendela."
+      },
+      "audio": "suku/yi3"
+    },
+    {
+      "hanzi": "耸",
+      "pinyin": "sǒng",
+      "arti": "mengangkat (bahu); menjulang",
+      "contoh": {
+        "hanzi": "他耸了一下肩膀。",
+        "pinyin": "Tā sǒng le yíxià jiānbǎng.",
+        "arti": "Dia mengangkat bahu."
+      },
+      "audio": "suku/song3"
+    }
+  ]
+}

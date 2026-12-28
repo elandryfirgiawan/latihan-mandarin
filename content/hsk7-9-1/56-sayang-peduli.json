@@ -1,0 +1,339 @@
+{
+  "id": "sayang-peduli",
+  "judul": "Sayang dan peduli",
+  "ringkasan": "Mengagumi, merindukan, merawat, dan menghibur.",
+  "tataBahasa": [
+    {
+      "judul": "Demi kebaikan dengan 为…好",
+      "pola": "为 wèi + orang + 好",
+      "isi": "Pola ini menyatakan maksud baik di balik tindakan atau kata-kata.",
+      "contoh": [
+        {
+          "hanzi": "妈妈这样说是为你好。",
+          "pinyin": "Māma zhèyàng shuō shì wèi nǐ hǎo.",
+          "arti": "Ibu berkata begitu demi kebaikanmu."
+        },
+        {
+          "hanzi": "大家都是为他好。",
+          "pinyin": "Dàjiā dōu shì wèi tā hǎo.",
+          "arti": "Semua orang bermaksud baik kepadanya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "爱慕",
+      "pinyin": "àimù",
+      "arti": "mengagumi (cinta)",
+      "contoh": {
+        "hanzi": "他心里一直爱慕她。",
+        "pinyin": "Tā xīnli yìzhí àimù tā.",
+        "arti": "Dalam hati dia terus mengaguminya."
+      }
+    },
+    {
+      "hanzi": "爱惜",
+      "pinyin": "àixī",
+      "arti": "merawat dengan sayang",
+      "contoh": {
+        "hanzi": "我们要爱惜粮食。",
+        "pinyin": "Wǒmen yào àixī liángshi.",
+        "arti": "Kita harus menghargai makanan."
+      },
+      "audio": "kata/7231-60dc"
+    },
+    {
+      "hanzi": "爱戴",
+      "pinyin": "àidài",
+      "arti": "cinta dan hormat (kepada pemimpin)",
+      "contoh": {
+        "hanzi": "这位老师受到学生的爱戴。",
+        "pinyin": "Zhè wèi lǎoshī shòudào xuésheng de àidài.",
+        "arti": "Guru ini dicintai dan dihormati siswa."
+      },
+      "audio": "kata/7231-6234"
+    },
+    {
+      "hanzi": "爱不释手",
+      "pinyin": "àibúshìshǒu",
+      "arti": "tak mau melepaskan karena suka",
+      "contoh": {
+        "hanzi": "她对新手机爱不释手。",
+        "pinyin": "Tā duì xīn shǒujī àibúshìshǒu.",
+        "arti": "Dia tak mau melepaskan ponsel barunya."
+      }
+    },
+    {
+      "hanzi": "暧昧",
+      "pinyin": "àimèi",
+      "arti": "hubungan samar; tidak jelas",
+      "contoh": {
+        "hanzi": "他们的关系有点儿暧昧。",
+        "pinyin": "Tāmen de guānxì yǒudiǎnr àimèi.",
+        "arti": "Hubungan mereka agak tidak jelas."
+      }
+    },
+    {
+      "hanzi": "恋恋不舍",
+      "pinyin": "liànliàn-bùshě",
+      "arti": "berat berpisah",
+      "contoh": {
+        "hanzi": "他恋恋不舍地离开了学校。",
+        "pinyin": "Tā liànliàn-bùshě de líkāi le xuéxiào.",
+        "arti": "Dia meninggalkan sekolah dengan berat hati."
+      }
+    },
+    {
+      "hanzi": "依依不舍",
+      "pinyin": "yīyī-bùshě",
+      "arti": "enggan berpisah",
+      "contoh": {
+        "hanzi": "毕业时同学们依依不舍。",
+        "pinyin": "Bìyè shí tóngxuémen yīyī-bùshě.",
+        "arti": "Saat lulus teman-teman enggan berpisah."
+      }
+    },
+    {
+      "hanzi": "留恋",
+      "pinyin": "liúliàn",
+      "arti": "enggan meninggalkan",
+      "contoh": {
+        "hanzi": "他很留恋农村的生活。",
+        "pinyin": "Tā hěn liúliàn nóngcūn de shēnghuó.",
+        "arti": "Dia enggan meninggalkan kehidupan desa."
+      },
+      "audio": "kata/7559-604b"
+    },
+    {
+      "hanzi": "情侣",
+      "pinyin": "qínglǚ",
+      "arti": "sepasang kekasih",
+      "contoh": {
+        "hanzi": "公园里有很多情侣。",
+        "pinyin": "Gōngyuán li yǒu hěn duō qínglǚ.",
+        "arti": "Di taman banyak sepasang kekasih."
+      }
+    },
+    {
+      "hanzi": "情人",
+      "pinyin": "qíngrén",
+      "arti": "kekasih",
+      "contoh": {
+        "hanzi": "今天是情人节。",
+        "pinyin": "Jīntiān shì Qíngrén Jié.",
+        "arti": "Hari ini Hari Kasih Sayang."
+      }
+    },
+    {
+      "hanzi": "情调",
+      "pinyin": "qíngdiào",
+      "arti": "suasana romantis",
+      "contoh": {
+        "hanzi": "这家咖啡馆很有情调。",
+        "pinyin": "Zhè jiā kāfēiguǎn hěn yǒu qíngdiào.",
+        "arti": "Kedai kopi ini suasananya romantis."
+      }
+    },
+    {
+      "hanzi": "情怀",
+      "pinyin": "qínghuái",
+      "arti": "rasa di hati; idealisme",
+      "contoh": {
+        "hanzi": "这首诗充满了爱国情怀。",
+        "pinyin": "Zhè shǒu shī chōngmǎn le ài guó qínghuái.",
+        "arti": "Puisi ini penuh rasa cinta tanah air."
+      }
+    },
+    {
+      "hanzi": "柔和",
+      "pinyin": "róuhé",
+      "arti": "lembut (cahaya, suara)",
+      "contoh": {
+        "hanzi": "灯光很柔和。",
+        "pinyin": "Dēngguāng hěn róuhé.",
+        "arti": "Cahaya lampunya lembut."
+      },
+      "audio": "kata/67d4-548c"
+    },
+    {
+      "hanzi": "体贴",
+      "pinyin": "tǐtiē",
+      "arti": "penuh perhatian",
+      "contoh": {
+        "hanzi": "她的丈夫很体贴。",
+        "pinyin": "Tā de zhàngfu hěn tǐtiē.",
+        "arti": "Suaminya penuh perhatian."
+      },
+      "audio": "kata/4f53-8d34"
+    },
+    {
+      "hanzi": "体谅",
+      "pinyin": "tǐliàng",
+      "arti": "maklum; memahami kesulitan",
+      "contoh": {
+        "hanzi": "请体谅一下他的难处。",
+        "pinyin": "Qǐng tǐliàng yíxià tā de nánchù.",
+        "arti": "Tolong maklumi kesulitannya."
+      },
+      "audio": "kata/4f53-8c05"
+    },
+    {
+      "hanzi": "关切",
+      "pinyin": "guānqiè",
+      "arti": "sangat peduli",
+      "contoh": {
+        "hanzi": "朋友关切地问我怎么了。",
+        "pinyin": "Péngyou guānqiè de wèn wǒ zěnme le.",
+        "arti": "Teman bertanya dengan peduli apa yang terjadi pada saya."
+      },
+      "audio": "kata/5173-5207"
+    },
+    {
+      "hanzi": "呵护",
+      "pinyin": "hēhù",
+      "arti": "menjaga penuh kasih",
+      "contoh": {
+        "hanzi": "父母的呵护让孩子感到安全。",
+        "pinyin": "Fùmǔ de hēhù ràng háizi gǎndào ānquán.",
+        "arti": "Kasih orang tua membuat anak merasa aman."
+      }
+    },
+    {
+      "hanzi": "看护",
+      "pinyin": "kānhù",
+      "arti": "menunggui orang sakit",
+      "contoh": {
+        "hanzi": "她在医院看护爷爷。",
+        "pinyin": "Tā zài yīyuàn kānhù yéye.",
+        "arti": "Dia menunggui kakek di rumah sakit."
+      }
+    },
+    {
+      "hanzi": "伺候",
+      "pinyin": "cìhou",
+      "arti": "melayani",
+      "contoh": {
+        "hanzi": "我不需要别人伺候。",
+        "pinyin": "Wǒ bù xūyào biérén cìhou.",
+        "arti": "Saya tidak perlu dilayani orang."
+      },
+      "audio": "kata/4f3a-5019"
+    },
+    {
+      "hanzi": "侍候",
+      "pinyin": "shìhòu",
+      "arti": "meladeni (orang tua, sakit)",
+      "contoh": {
+        "hanzi": "他每天侍候生病的母亲。",
+        "pinyin": "Tā měitiān shìhòu shēngbìng de mǔqīn.",
+        "arti": "Setiap hari dia meladeni ibunya yang sakit."
+      },
+      "audio": "kata/4f8d-5019"
+    },
+    {
+      "hanzi": "安抚",
+      "pinyin": "ānfǔ",
+      "arti": "menenangkan",
+      "contoh": {
+        "hanzi": "老师正在安抚哭的孩子。",
+        "pinyin": "Lǎoshī zhèngzài ānfǔ kū de háizi.",
+        "arti": "Guru sedang menenangkan anak yang menangis."
+      }
+    },
+    {
+      "hanzi": "慰劳",
+      "pinyin": "wèiláo",
+      "arti": "menjamu atas jerih payah",
+      "contoh": {
+        "hanzi": "妈妈做了一桌菜慰劳我们。",
+        "pinyin": "Māma zuò le yì zhuō cài wèiláo wǒmen.",
+        "arti": "Ibu memasak banyak hidangan untuk menghargai jerih payah kami."
+      }
+    },
+    {
+      "hanzi": "怜惜",
+      "pinyin": "liánxī",
+      "arti": "iba dan menyayangi",
+      "contoh": {
+        "hanzi": "她怜惜地抱起小狗。",
+        "pinyin": "Tā liánxī de bào qǐ xiǎogǒu.",
+        "arti": "Dia menggendong anjing kecil itu dengan iba."
+      }
+    },
+    {
+      "hanzi": "珍重",
+      "pinyin": "zhēnzhòng",
+      "arti": "menjaga diri; menghargai",
+      "contoh": {
+        "hanzi": "请多珍重，再见！",
+        "pinyin": "Qǐng duō zhēnzhòng, zàijiàn!",
+        "arti": "Jaga diri baik-baik, sampai jumpa!"
+      }
+    },
+    {
+      "hanzi": "保重",
+      "pinyin": "bǎozhòng",
+      "arti": "jaga kesehatan",
+      "contoh": {
+        "hanzi": "天气冷了，您多保重。",
+        "pinyin": "Tiānqì lěng le, nín duō bǎozhòng.",
+        "arti": "Cuaca dingin, jaga kesehatan Anda."
+      },
+      "audio": "kata/4fdd-91cd"
+    },
+    {
+      "hanzi": "恩怨",
+      "pinyin": "ēnyuàn",
+      "arti": "budi dan dendam",
+      "contoh": {
+        "hanzi": "他们忘记了过去的恩怨。",
+        "pinyin": "Tāmen wàngjì le guòqù de ēnyuàn.",
+        "arti": "Mereka melupakan budi dan dendam masa lalu."
+      }
+    },
+    {
+      "hanzi": "敬爱",
+      "pinyin": "jìng'ài",
+      "arti": "terhormat dan tercinta",
+      "contoh": {
+        "hanzi": "敬爱的老师，您好！",
+        "pinyin": "Jìng'ài de lǎoshī, nín hǎo!",
+        "arti": "Guru yang terhormat, apa kabar!"
+      },
+      "audio": "kata/656c-7231"
+    },
+    {
+      "hanzi": "敬佩",
+      "pinyin": "jìngpèi",
+      "arti": "mengagumi (kagum hormat)",
+      "contoh": {
+        "hanzi": "我很敬佩他的勇气。",
+        "pinyin": "Wǒ hěn jìngpèi tā de yǒngqì.",
+        "arti": "Saya mengagumi keberaniannya."
+      }
+    },
+    {
+      "hanzi": "钦佩",
+      "pinyin": "qīnpèi",
+      "arti": "salut",
+      "contoh": {
+        "hanzi": "大家都钦佩她的能力。",
+        "pinyin": "Dàjiā dōu qīnpèi tā de nénglì.",
+        "arti": "Semua orang salut pada kemampuannya."
+      },
+      "audio": "kata/94a6-4f69"
+    },
+    {
+      "hanzi": "赞美",
+      "pinyin": "zànměi",
+      "arti": "memuji",
+      "contoh": {
+        "hanzi": "客人赞美妈妈做的菜。",
+        "pinyin": "Kèrén zànměi māma zuò de cài.",
+        "arti": "Tamu memuji masakan ibu."
+      },
+      "audio": "kata/8d5e-7f8e"
+    }
+  ]
+}

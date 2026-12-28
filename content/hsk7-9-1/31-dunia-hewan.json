@@ -1,0 +1,364 @@
+{
+  "id": "dunia-hewan",
+  "judul": "Dunia hewan",
+  "ringkasan": "Macan tutul, elang, serangga, ternak, dan perburuan.",
+  "tataBahasa": [
+    {
+      "judul": "Kandang dan mengurung dengan 圈",
+      "pola": "圈 juàn (kandang), 圈 juān (mengurung)",
+      "isi": "圈 yang biasanya dibaca quān “lingkaran” punya dua bunyi lain: juàn untuk kandang ternak dan juān untuk mengurung hewan.",
+      "contoh": [
+        {
+          "hanzi": "羊都在圈里。",
+          "pinyin": "Yáng dōu zài juàn li.",
+          "arti": "Domba semuanya di dalam kandang."
+        },
+        {
+          "hanzi": "晚上要把鸡圈起来。",
+          "pinyin": "Wǎnshang yào bǎ jī juān qǐlái.",
+          "arti": "Malam hari ayamnya harus dikurung."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "豹",
+      "pinyin": "bào",
+      "arti": "macan tutul",
+      "contoh": {
+        "hanzi": "豹是跑得很快的动物。",
+        "pinyin": "Bào shì pǎo de hěn kuài de dòngwù.",
+        "arti": "Macan tutul hewan yang larinya sangat cepat."
+      },
+      "audio": "suku/bao4"
+    },
+    {
+      "hanzi": "狐狸",
+      "pinyin": "húli",
+      "arti": "rubah",
+      "contoh": {
+        "hanzi": "树林里有一只狐狸。",
+        "pinyin": "Shùlín li yǒu yì zhī húli.",
+        "arti": "Di hutan ada seekor rubah."
+      },
+      "audio": "kata/72d0-72f8"
+    },
+    {
+      "hanzi": "猩猩",
+      "pinyin": "xīngxing",
+      "arti": "orang utan; kera besar",
+      "contoh": {
+        "hanzi": "猩猩会使用简单的工具。",
+        "pinyin": "Xīngxing huì shǐyòng jiǎndān de gōngjù.",
+        "arti": "Orang utan bisa memakai alat sederhana."
+      }
+    },
+    {
+      "hanzi": "鹿",
+      "pinyin": "lù",
+      "arti": "rusa",
+      "contoh": {
+        "hanzi": "公园里的鹿不怕人。",
+        "pinyin": "Gōngyuán li de lù bú pà rén.",
+        "arti": "Rusa di taman tidak takut manusia."
+      },
+      "audio": "suku/lu4"
+    },
+    {
+      "hanzi": "龟",
+      "pinyin": "guī",
+      "arti": "kura-kura",
+      "contoh": {
+        "hanzi": "龟可以活很多年。",
+        "pinyin": "Guī kěyǐ huó hěn duō nián.",
+        "arti": "Kura-kura bisa hidup sangat lama."
+      },
+      "audio": "suku/gui1"
+    },
+    {
+      "hanzi": "鲸",
+      "pinyin": "jīng",
+      "arti": "paus",
+      "contoh": {
+        "hanzi": "鲸是海里最大的动物。",
+        "pinyin": "Jīng shì hǎi li zuì dà de dòngwù.",
+        "arti": "Paus adalah hewan terbesar di laut."
+      },
+      "audio": "suku/jing1"
+    },
+    {
+      "hanzi": "鳄鱼",
+      "pinyin": "èyú",
+      "arti": "buaya",
+      "contoh": {
+        "hanzi": "河里有鳄鱼，别下去！",
+        "pinyin": "Hé li yǒu èyú, bié xiàqù!",
+        "arti": "Di sungai ada buaya, jangan turun!"
+      }
+    },
+    {
+      "hanzi": "海豚",
+      "pinyin": "hǎitún",
+      "arti": "lumba-lumba",
+      "contoh": {
+        "hanzi": "海豚是很聪明的动物。",
+        "pinyin": "Hǎitún shì hěn cōngmíng de dòngwù.",
+        "arti": "Lumba-lumba hewan yang cerdas."
+      }
+    },
+    {
+      "hanzi": "天鹅",
+      "pinyin": "tiān'é",
+      "arti": "angsa liar",
+      "contoh": {
+        "hanzi": "湖上有几只白天鹅。",
+        "pinyin": "Hú shang yǒu jǐ zhī bái tiān'é.",
+        "arti": "Di danau ada beberapa angsa putih."
+      }
+    },
+    {
+      "hanzi": "鹅",
+      "pinyin": "é",
+      "arti": "angsa",
+      "contoh": {
+        "hanzi": "农村有很多人养鹅。",
+        "pinyin": "Nóngcūn yǒu hěn duō rén yǎng é.",
+        "arti": "Di desa banyak orang memelihara angsa."
+      },
+      "audio": "suku/e2"
+    },
+    {
+      "hanzi": "鸽子",
+      "pinyin": "gēzi",
+      "arti": "merpati",
+      "contoh": {
+        "hanzi": "广场上有很多鸽子。",
+        "pinyin": "Guǎngchǎng shang yǒu hěn duō gēzi.",
+        "arti": "Di alun-alun banyak merpati."
+      },
+      "audio": "kata/9e3d-5b50"
+    },
+    {
+      "hanzi": "仙鹤",
+      "pinyin": "xiānhè",
+      "arti": "bangau",
+      "contoh": {
+        "hanzi": "画上有两只仙鹤。",
+        "pinyin": "Huà shang yǒu liǎng zhī xiānhè.",
+        "arti": "Di lukisan itu ada dua ekor bangau."
+      }
+    },
+    {
+      "hanzi": "鹰",
+      "pinyin": "yīng",
+      "arti": "elang",
+      "contoh": {
+        "hanzi": "鹰在天上飞。",
+        "pinyin": "Yīng zài tiān shang fēi.",
+        "arti": "Elang terbang di langit."
+      },
+      "audio": "suku/ying1"
+    },
+    {
+      "hanzi": "燕子",
+      "pinyin": "yànzi",
+      "arti": "burung layang-layang",
+      "contoh": {
+        "hanzi": "春天燕子从南方飞回来。",
+        "pinyin": "Chūntiān yànzi cóng nánfāng fēi huílái.",
+        "arti": "Musim semi burung layang-layang kembali dari selatan."
+      },
+      "audio": "kata/71d5-5b50"
+    },
+    {
+      "hanzi": "苍蝇",
+      "pinyin": "cāngying",
+      "arti": "lalat",
+      "contoh": {
+        "hanzi": "厨房里有一只苍蝇。",
+        "pinyin": "Chúfáng li yǒu yì zhī cāngying.",
+        "arti": "Di dapur ada seekor lalat."
+      },
+      "audio": "kata/82cd-8747"
+    },
+    {
+      "hanzi": "蚊子",
+      "pinyin": "wénzi",
+      "arti": "nyamuk",
+      "contoh": {
+        "hanzi": "昨天晚上蚊子太多了。",
+        "pinyin": "Zuótiān wǎnshang wénzi tài duō le.",
+        "arti": "Tadi malam nyamuknya banyak sekali."
+      },
+      "audio": "kata/868a-5b50"
+    },
+    {
+      "hanzi": "害虫",
+      "pinyin": "hàichóng",
+      "arti": "hama",
+      "contoh": {
+        "hanzi": "这种鸟会吃害虫。",
+        "pinyin": "Zhè zhǒng niǎo huì chī hàichóng.",
+        "arti": "Burung ini memakan hama."
+      },
+      "audio": "kata/5bb3-866b"
+    },
+    {
+      "hanzi": "鲤鱼",
+      "pinyin": "lǐyú",
+      "arti": "ikan mas",
+      "contoh": {
+        "hanzi": "他在河边钓到一条鲤鱼。",
+        "pinyin": "Tā zài hé biān diào dào yì tiáo lǐyú.",
+        "arti": "Dia memancing seekor ikan mas di tepi sungai."
+      }
+    },
+    {
+      "hanzi": "猎人",
+      "pinyin": "lièrén",
+      "arti": "pemburu",
+      "contoh": {
+        "hanzi": "猎人带着狗走进了树林。",
+        "pinyin": "Lièrén dài zhe gǒu zǒu jìn le shùlín.",
+        "arti": "Pemburu masuk hutan membawa anjing."
+      },
+      "audio": "kata/730e-4eba"
+    },
+    {
+      "hanzi": "猎物",
+      "pinyin": "lièwù",
+      "arti": "mangsa buruan",
+      "contoh": {
+        "hanzi": "老虎在等它的猎物。",
+        "pinyin": "Lǎohǔ zài děng tā de lièwù.",
+        "arti": "Harimau menunggu mangsanya."
+      }
+    },
+    {
+      "hanzi": "打猎",
+      "pinyin": "dǎliè",
+      "arti": "berburu",
+      "contoh": {
+        "hanzi": "现在这里不可以打猎。",
+        "pinyin": "Xiànzài zhèlǐ bù kěyǐ dǎliè.",
+        "arti": "Sekarang di sini tidak boleh berburu."
+      },
+      "audio": "kata/6253-730e"
+    },
+    {
+      "hanzi": "捕食",
+      "pinyin": "bǔshí",
+      "arti": "memangsa",
+      "contoh": {
+        "hanzi": "大鱼捕食小鱼。",
+        "pinyin": "Dà yú bǔshí xiǎo yú.",
+        "arti": "Ikan besar memangsa ikan kecil."
+      }
+    },
+    {
+      "hanzi": "野兽",
+      "pinyin": "yěshòu",
+      "arti": "binatang buas",
+      "contoh": {
+        "hanzi": "山里有野兽，要小心。",
+        "pinyin": "Shān li yǒu yěshòu, yào xiǎoxīn.",
+        "arti": "Di gunung ada binatang buas, hati-hati."
+      },
+      "audio": "kata/91ce-517d"
+    },
+    {
+      "hanzi": "饲养",
+      "pinyin": "sìyǎng",
+      "arti": "memelihara ternak",
+      "contoh": {
+        "hanzi": "他家饲养了很多鸡。",
+        "pinyin": "Tā jiā sìyǎng le hěn duō jī.",
+        "arti": "Keluarganya memelihara banyak ayam."
+      },
+      "audio": "kata/9972-517b"
+    },
+    {
+      "hanzi": "饲料",
+      "pinyin": "sìliào",
+      "arti": "pakan",
+      "contoh": {
+        "hanzi": "这些饲料是给牛吃的。",
+        "pinyin": "Zhèxiē sìliào shì gěi niú chī de.",
+        "arti": "Pakan ini untuk sapi."
+      },
+      "audio": "kata/9972-6599"
+    },
+    {
+      "hanzi": "牲畜",
+      "pinyin": "shēngchù",
+      "arti": "hewan ternak",
+      "contoh": {
+        "hanzi": "草地上有很多牲畜。",
+        "pinyin": "Cǎodì shang yǒu hěn duō shēngchù.",
+        "arti": "Di padang rumput banyak ternak."
+      },
+      "audio": "kata/7272-755c"
+    },
+    {
+      "hanzi": "家禽",
+      "pinyin": "jiāqín",
+      "arti": "unggas",
+      "contoh": {
+        "hanzi": "鸡和鸭都是家禽。",
+        "pinyin": "Jī hé yā dōu shì jiāqín.",
+        "arti": "Ayam dan bebek termasuk unggas."
+      }
+    },
+    {
+      "hanzi": "巢穴",
+      "pinyin": "cháoxué",
+      "arti": "sarang; liang",
+      "contoh": {
+        "hanzi": "小动物回到了巢穴。",
+        "pinyin": "Xiǎo dòngwù huí dào le cháoxué.",
+        "arti": "Hewan kecil itu kembali ke sarangnya."
+      }
+    },
+    {
+      "hanzi": "鸟巢",
+      "pinyin": "niǎocháo",
+      "arti": "sarang burung",
+      "contoh": {
+        "hanzi": "树上有一个鸟巢。",
+        "pinyin": "Shù shang yǒu yí gè niǎocháo.",
+        "arti": "Di pohon ada sarang burung."
+      }
+    },
+    {
+      "hanzi": "雌性",
+      "pinyin": "cíxìng",
+      "arti": "betina",
+      "contoh": {
+        "hanzi": "雌性的鸟颜色比较普通。",
+        "pinyin": "Cíxìng de niǎo yánsè bǐjiào pǔtōng.",
+        "arti": "Burung betina warnanya lebih biasa."
+      }
+    },
+    {
+      "hanzi": "雄性",
+      "pinyin": "xióngxìng",
+      "arti": "jantan",
+      "contoh": {
+        "hanzi": "雄性的狮子有很长的毛。",
+        "pinyin": "Xióngxìng de shīzi yǒu hěn cháng de máo.",
+        "arti": "Singa jantan punya bulu yang panjang."
+      }
+    },
+    {
+      "hanzi": "繁衍",
+      "pinyin": "fányǎn",
+      "arti": "berkembang biak",
+      "contoh": {
+        "hanzi": "动物在这里自由地繁衍。",
+        "pinyin": "Dòngwù zài zhèlǐ zìyóu de fányǎn.",
+        "arti": "Hewan berkembang biak dengan bebas di sini."
+      }
+    }
+  ]
+}

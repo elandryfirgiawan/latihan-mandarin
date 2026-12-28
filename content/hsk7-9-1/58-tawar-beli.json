@@ -1,0 +1,355 @@
+{
+  "id": "tawar-beli",
+  "judul": "Tawar-menawar dan membeli",
+  "ringkasan": "Untung-rugi, murah, uang kertas, dan barang palsu.",
+  "tataBahasa": [
+    {
+      "judul": "Harga per satuan: 五块一斤",
+      "pola": "harga + 一 + satuan, atau 一 + satuan + harga",
+      "isi": "Harga per satuan bisa disebut dengan dua urutan tanpa kata “per”.",
+      "contoh": [
+        {
+          "hanzi": "苹果五块一斤。",
+          "pinyin": "Píngguǒ wǔ kuài yì jīn.",
+          "arti": "Apel lima yuan per setengah kilo."
+        },
+        {
+          "hanzi": "一斤牛肉四十块。",
+          "pinyin": "Yì jīn niúròu sìshí kuài.",
+          "arti": "Daging sapi empat puluh yuan per setengah kilo."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "划算",
+      "pinyin": "huásuàn",
+      "arti": "menguntungkan; sepadan",
+      "contoh": {
+        "hanzi": "买两件更划算。",
+        "pinyin": "Mǎi liǎng jiàn gèng huásuàn.",
+        "arti": "Membeli dua lebih menguntungkan."
+      }
+    },
+    {
+      "hanzi": "划得来",
+      "pinyin": "huádelái",
+      "arti": "sepadan dengan harganya",
+      "contoh": {
+        "hanzi": "这个价格划得来。",
+        "pinyin": "Zhège jiàgé huádelái.",
+        "arti": "Harga ini sepadan."
+      }
+    },
+    {
+      "hanzi": "划不来",
+      "pinyin": "huábulái",
+      "arti": "tidak sepadan",
+      "contoh": {
+        "hanzi": "为这点儿钱生气划不来。",
+        "pinyin": "Wèi zhè diǎnr qián shēngqì huábulái.",
+        "arti": "Tidak sepadan marah demi uang sekecil ini."
+      }
+    },
+    {
+      "hanzi": "讨价还价",
+      "pinyin": "tǎojià-huánjià",
+      "arti": "tawar-menawar",
+      "contoh": {
+        "hanzi": "奶奶喜欢在市场讨价还价。",
+        "pinyin": "Nǎinai xǐhuan zài shìchǎng tǎojià-huánjià.",
+        "arti": "Nenek suka tawar-menawar di pasar."
+      },
+      "audio": "kata/8ba8-4ef7-8fd8-4ef7"
+    },
+    {
+      "hanzi": "廉价",
+      "pinyin": "liánjià",
+      "arti": "murah",
+      "contoh": {
+        "hanzi": "他买了一张廉价的机票。",
+        "pinyin": "Tā mǎi le yì zhāng liánjià de jīpiào.",
+        "arti": "Dia membeli tiket pesawat murah."
+      },
+      "audio": "kata/5ec9-4ef7"
+    },
+    {
+      "hanzi": "平价",
+      "pinyin": "píngjià",
+      "arti": "harga terjangkau",
+      "contoh": {
+        "hanzi": "这家超市卖平价的蔬菜。",
+        "pinyin": "Zhè jiā chāoshì mài píngjià de shūcài.",
+        "arti": "Supermarket ini menjual sayur dengan harga terjangkau."
+      }
+    },
+    {
+      "hanzi": "物美价廉",
+      "pinyin": "wùměi-jiàlián",
+      "arti": "bagus dan murah",
+      "contoh": {
+        "hanzi": "这里的衣服物美价廉。",
+        "pinyin": "Zhèlǐ de yīfu wùměi-jiàlián.",
+        "arti": "Baju di sini bagus dan murah."
+      }
+    },
+    {
+      "hanzi": "名贵",
+      "pinyin": "míngguì",
+      "arti": "mahal dan langka",
+      "contoh": {
+        "hanzi": "这是很名贵的药材。",
+        "pinyin": "Zhè shì hěn míngguì de yàocái.",
+        "arti": "Ini bahan obat yang mahal dan langka."
+      },
+      "audio": "kata/540d-8d35"
+    },
+    {
+      "hanzi": "单价",
+      "pinyin": "dānjià",
+      "arti": "harga satuan",
+      "contoh": {
+        "hanzi": "苹果的单价是五块一斤。",
+        "pinyin": "Píngguǒ de dānjià shì wǔ kuài yì jīn.",
+        "arti": "Harga satuan apel lima yuan per setengah kilo."
+      }
+    },
+    {
+      "hanzi": "高额",
+      "pinyin": "gāo'é",
+      "arti": "bernilai tinggi",
+      "contoh": {
+        "hanzi": "他付了高额的费用。",
+        "pinyin": "Tā fù le gāo'é de fèiyong.",
+        "arti": "Dia membayar biaya yang tinggi."
+      }
+    },
+    {
+      "hanzi": "钞票",
+      "pinyin": "chāopiào",
+      "arti": "uang kertas (lisan)",
+      "contoh": {
+        "hanzi": "他从钱包里拿出几张钞票。",
+        "pinyin": "Tā cóng qiánbāo li ná chū jǐ zhāng chāopiào.",
+        "arti": "Dia mengeluarkan beberapa lembar uang dari dompet."
+      },
+      "audio": "kata/949e-7968"
+    },
+    {
+      "hanzi": "纸币",
+      "pinyin": "zhǐbì",
+      "arti": "uang kertas",
+      "contoh": {
+        "hanzi": "现在很少人用纸币了。",
+        "pinyin": "Xiànzài hěn shǎo rén yòng zhǐbì le.",
+        "arti": "Sekarang jarang orang memakai uang kertas."
+      }
+    },
+    {
+      "hanzi": "硬币",
+      "pinyin": "yìngbì",
+      "arti": "uang logam",
+      "contoh": {
+        "hanzi": "桌子上有三个硬币。",
+        "pinyin": "Zhuōzi shang yǒu sān gè yìngbì.",
+        "arti": "Di atas meja ada tiga uang logam."
+      }
+    },
+    {
+      "hanzi": "存折",
+      "pinyin": "cúnzhé",
+      "arti": "buku tabungan",
+      "contoh": {
+        "hanzi": "奶奶还在用存折。",
+        "pinyin": "Nǎinai hái zài yòng cúnzhé.",
+        "arti": "Nenek masih memakai buku tabungan."
+      }
+    },
+    {
+      "hanzi": "款项",
+      "pinyin": "kuǎnxiàng",
+      "arti": "dana; sejumlah uang",
+      "contoh": {
+        "hanzi": "这笔款项明天到。",
+        "pinyin": "Zhè bǐ kuǎnxiàng míngtiān dào.",
+        "arti": "Dana ini masuk besok."
+      }
+    },
+    {
+      "hanzi": "零售",
+      "pinyin": "língshòu",
+      "arti": "eceran",
+      "contoh": {
+        "hanzi": "这家店只做零售。",
+        "pinyin": "Zhè jiā diàn zhǐ zuò língshòu.",
+        "arti": "Toko ini hanya menjual eceran."
+      },
+      "audio": "kata/96f6-552e"
+    },
+    {
+      "hanzi": "批发",
+      "pinyin": "pīfā",
+      "arti": "grosir",
+      "contoh": {
+        "hanzi": "批发的价格比较低。",
+        "pinyin": "Pīfā de jiàgé bǐjiào dī.",
+        "arti": "Harga grosir lebih murah."
+      },
+      "audio": "kata/6279-53d1"
+    },
+    {
+      "hanzi": "预售",
+      "pinyin": "yùshòu",
+      "arti": "prapenjualan",
+      "contoh": {
+        "hanzi": "演唱会的票今天开始预售。",
+        "pinyin": "Yǎnchànghuì de piào jīntiān kāishǐ yùshòu.",
+        "arti": "Tiket konser mulai dijual hari ini."
+      }
+    },
+    {
+      "hanzi": "订购",
+      "pinyin": "dìnggòu",
+      "arti": "memesan (barang)",
+      "contoh": {
+        "hanzi": "我在网上订购了一台电脑。",
+        "pinyin": "Wǒ zài wǎngshàng dìnggòu le yì tái diànnǎo.",
+        "arti": "Saya memesan komputer secara daring."
+      },
+      "audio": "kata/8ba2-8d2d"
+    },
+    {
+      "hanzi": "定金",
+      "pinyin": "dìngjīn",
+      "arti": "uang muka",
+      "contoh": {
+        "hanzi": "请先付两百块定金。",
+        "pinyin": "Qǐng xiān fù liǎngbǎi kuài dìngjīn.",
+        "arti": "Silakan bayar uang muka dua ratus yuan dulu."
+      }
+    },
+    {
+      "hanzi": "收据",
+      "pinyin": "shōujù",
+      "arti": "kuitansi",
+      "contoh": {
+        "hanzi": "请给我一张收据。",
+        "pinyin": "Qǐng gěi wǒ yì zhāng shōujù.",
+        "arti": "Tolong beri saya kuitansi."
+      }
+    },
+    {
+      "hanzi": "小费",
+      "pinyin": "xiǎofèi",
+      "arti": "uang tip",
+      "contoh": {
+        "hanzi": "在中国不用给小费。",
+        "pinyin": "Zài Zhōngguó bú yòng gěi xiǎofèi.",
+        "arti": "Di Tiongkok tidak perlu memberi tip."
+      }
+    },
+    {
+      "hanzi": "掏腰包",
+      "pinyin": "tāo yāobāo",
+      "arti": "merogoh kocek sendiri",
+      "contoh": {
+        "hanzi": "今天我掏腰包，请大家吃饭。",
+        "pinyin": "Jīntiān wǒ tāo yāobāo, qǐng dàjiā chī fàn.",
+        "arti": "Hari ini saya yang bayar, saya traktir semua makan."
+      }
+    },
+    {
+      "hanzi": "钱财",
+      "pinyin": "qiáncái",
+      "arti": "harta uang",
+      "contoh": {
+        "hanzi": "钱财不是最重要的。",
+        "pinyin": "Qiáncái bú shì zuì zhòngyào de.",
+        "arti": "Harta bukan yang terpenting."
+      }
+    },
+    {
+      "hanzi": "吃亏",
+      "pinyin": "chīkuī",
+      "arti": "dirugikan",
+      "contoh": {
+        "hanzi": "做生意不能总吃亏。",
+        "pinyin": "Zuò shēngyi bù néng zǒng chīkuī.",
+        "arti": "Berdagang tidak bisa selalu dirugikan."
+      },
+      "audio": "kata/5403-4e8f"
+    },
+    {
+      "hanzi": "亏本",
+      "pinyin": "kuīběn",
+      "arti": "rugi (modal)",
+      "contoh": {
+        "hanzi": "这个价格我会亏本的。",
+        "pinyin": "Zhège jiàgé wǒ huì kuīběn de.",
+        "arti": "Dengan harga ini saya rugi."
+      }
+    },
+    {
+      "hanzi": "热销",
+      "pinyin": "rèxiāo",
+      "arti": "laris manis",
+      "contoh": {
+        "hanzi": "这本书正在热销。",
+        "pinyin": "Zhè běn shū zhèngzài rèxiāo.",
+        "arti": "Buku ini sedang laris."
+      }
+    },
+    {
+      "hanzi": "假冒",
+      "pinyin": "jiǎmào",
+      "arti": "palsu; tiruan",
+      "contoh": {
+        "hanzi": "这双鞋是假冒的。",
+        "pinyin": "Zhè shuāng xié shì jiǎmào de.",
+        "arti": "Sepatu ini palsu."
+      },
+      "audio": "kata/5047-5192"
+    },
+    {
+      "hanzi": "冒充",
+      "pinyin": "màochōng",
+      "arti": "menyamar sebagai",
+      "contoh": {
+        "hanzi": "他冒充警察骗钱。",
+        "pinyin": "Tā màochōng jǐngchá piàn qián.",
+        "arti": "Dia menyamar sebagai polisi untuk menipu."
+      }
+    },
+    {
+      "hanzi": "商贩",
+      "pinyin": "shāngfàn",
+      "arti": "pedagang kecil",
+      "contoh": {
+        "hanzi": "路边有很多小商贩。",
+        "pinyin": "Lù biān yǒu hěn duō xiǎo shāngfàn.",
+        "arti": "Di pinggir jalan banyak pedagang kecil."
+      }
+    },
+    {
+      "hanzi": "招牌",
+      "pinyin": "zhāopai",
+      "arti": "papan nama toko",
+      "contoh": {
+        "hanzi": "饭店的招牌很大。",
+        "pinyin": "Fàndiàn de zhāopai hěn dà.",
+        "arti": "Papan nama restoran itu besar."
+      }
+    },
+    {
+      "hanzi": "挑剔",
+      "pinyin": "tiāoti",
+      "arti": "pemilih; suka mencari cela",
+      "contoh": {
+        "hanzi": "她买衣服很挑剔。",
+        "pinyin": "Tā mǎi yīfu hěn tiāoti.",
+        "arti": "Dia pemilih dalam membeli baju."
+      }
+    }
+  ]
+}

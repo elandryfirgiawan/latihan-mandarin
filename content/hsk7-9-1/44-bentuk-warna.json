@@ -1,0 +1,365 @@
+{
+  "id": "bentuk-warna",
+  "judul": "Bentuk dan warna",
+  "ringkasan": "Pipih, cekung, luas, sempit, dan aneka warna.",
+  "tataBahasa": [
+    {
+      "judul": "Mengulang kata sifat: AABB dan ABAB",
+      "pola": "干干净净 dan 雪白雪白",
+      "isi": "Kata sifat biasa diulang per suku (AABB). Kata yang suku pertamanya pembanding, seperti 雪白, diulang utuh (ABAB).",
+      "contoh": [
+        {
+          "hanzi": "房间收拾得干干净净。",
+          "pinyin": "Fángjiān shōushi de gāngānjìngjìng.",
+          "arti": "Kamarnya dibereskan sampai bersih sekali."
+        },
+        {
+          "hanzi": "她的牙雪白雪白的。",
+          "pinyin": "Tā de yá xuěbái xuěbái de.",
+          "arti": "Giginya putih seperti salju."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "扁",
+      "pinyin": "biǎn",
+      "arti": "pipih; gepeng",
+      "contoh": {
+        "hanzi": "盒子被压扁了。",
+        "pinyin": "Hézi bèi yā biǎn le.",
+        "arti": "Kotaknya gepeng tertindih."
+      },
+      "audio": "suku/bian3"
+    },
+    {
+      "hanzi": "凹",
+      "pinyin": "āo",
+      "arti": "cekung",
+      "contoh": {
+        "hanzi": "他的脸有点儿凹。",
+        "pinyin": "Tā de liǎn yǒudiǎnr āo.",
+        "arti": "Pipinya agak cekung."
+      },
+      "audio": "suku/ao1"
+    },
+    {
+      "hanzi": "凸",
+      "pinyin": "tū",
+      "arti": "cembung; menonjol",
+      "contoh": {
+        "hanzi": "这块石头的中间是凸的。",
+        "pinyin": "Zhè kuài shítou de zhōngjiān shì tū de.",
+        "arti": "Bagian tengah batu ini menonjol."
+      },
+      "audio": "suku/tu1"
+    },
+    {
+      "hanzi": "椭圆",
+      "pinyin": "tuǒyuán",
+      "arti": "lonjong; elips",
+      "contoh": {
+        "hanzi": "这张桌子是椭圆的。",
+        "pinyin": "Zhè zhāng zhuōzi shì tuǒyuán de.",
+        "arti": "Meja ini berbentuk lonjong."
+      },
+      "audio": "kata/692d-5706"
+    },
+    {
+      "hanzi": "三角",
+      "pinyin": "sānjiǎo",
+      "arti": "segitiga",
+      "contoh": {
+        "hanzi": "她把三明治切成三角形。",
+        "pinyin": "Tā bǎ sānmíngzhì qiē chéng sānjiǎo xíng.",
+        "arti": "Dia memotong roti lapis berbentuk segitiga."
+      },
+      "audio": "kata/4e09-89d2"
+    },
+    {
+      "hanzi": "陡",
+      "pinyin": "dǒu",
+      "arti": "terjal",
+      "contoh": {
+        "hanzi": "这座山太陡，不好爬。",
+        "pinyin": "Zhè zuò shān tài dǒu, bù hǎo pá.",
+        "arti": "Gunung ini terlalu terjal, sulit didaki."
+      },
+      "audio": "suku/dou3"
+    },
+    {
+      "hanzi": "陡峭",
+      "pinyin": "dǒuqiào",
+      "arti": "curam",
+      "contoh": {
+        "hanzi": "前面的山路很陡峭。",
+        "pinyin": "Qiánmiàn de shānlù hěn dǒuqiào.",
+        "arti": "Jalan gunung di depan curam."
+      }
+    },
+    {
+      "hanzi": "狭小",
+      "pinyin": "xiáxiǎo",
+      "arti": "sempit dan kecil",
+      "contoh": {
+        "hanzi": "他住在狭小的房间里。",
+        "pinyin": "Tā zhù zài xiáxiǎo de fángjiān li.",
+        "arti": "Dia tinggal di kamar yang sempit."
+      }
+    },
+    {
+      "hanzi": "狭窄",
+      "pinyin": "xiázhǎi",
+      "arti": "sempit (jalan, ruang)",
+      "contoh": {
+        "hanzi": "这条路很狭窄，车开不进去。",
+        "pinyin": "Zhè tiáo lù hěn xiázhǎi, chē kāi bú jìnqù.",
+        "arti": "Jalan ini sempit, mobil tidak bisa masuk."
+      },
+      "audio": "kata/72ed-7a84"
+    },
+    {
+      "hanzi": "宽敞",
+      "pinyin": "kuānchang",
+      "arti": "lapang",
+      "contoh": {
+        "hanzi": "新办公室又宽敞又明亮。",
+        "pinyin": "Xīn bàngōngshì yòu kuānchang yòu míngliàng.",
+        "arti": "Kantor baru lapang dan terang."
+      },
+      "audio": "kata/5bbd-655e"
+    },
+    {
+      "hanzi": "宽阔",
+      "pinyin": "kuānkuò",
+      "arti": "lebar dan luas",
+      "contoh": {
+        "hanzi": "前面是一条宽阔的大路。",
+        "pinyin": "Qiánmiàn shì yì tiáo kuānkuò de dàlù.",
+        "arti": "Di depan ada jalan besar yang lebar."
+      },
+      "audio": "kata/5bbd-9614"
+    },
+    {
+      "hanzi": "宽广",
+      "pinyin": "kuānguǎng",
+      "arti": "luas terbentang",
+      "contoh": {
+        "hanzi": "草原非常宽广。",
+        "pinyin": "Cǎoyuán fēicháng kuānguǎng.",
+        "arti": "Padang rumput terbentang luas."
+      },
+      "audio": "kata/5bbd-5e7f"
+    },
+    {
+      "hanzi": "辽阔",
+      "pinyin": "liáokuò",
+      "arti": "luas tak bertepi",
+      "contoh": {
+        "hanzi": "我们的祖国十分辽阔。",
+        "pinyin": "Wǒmen de zǔguó shífēn liáokuò.",
+        "arti": "Tanah air kita sangat luas."
+      },
+      "audio": "kata/8fbd-9614"
+    },
+    {
+      "hanzi": "开阔",
+      "pinyin": "kāikuò",
+      "arti": "lega dan terbuka; meluaskan",
+      "contoh": {
+        "hanzi": "这里的视野很开阔。",
+        "pinyin": "Zhèlǐ de shìyě hěn kāikuò.",
+        "arti": "Pemandangan di sini luas terbuka."
+      },
+      "audio": "kata/5f00-9614"
+    },
+    {
+      "hanzi": "视野",
+      "pinyin": "shìyě",
+      "arti": "jangkauan pandang; wawasan",
+      "contoh": {
+        "hanzi": "旅行可以开阔视野。",
+        "pinyin": "Lǚxíng kěyǐ kāikuò shìyě.",
+        "arti": "Berwisata bisa meluaskan wawasan."
+      },
+      "audio": "kata/89c6-91ce"
+    },
+    {
+      "hanzi": "巨人",
+      "pinyin": "jùrén",
+      "arti": "raksasa",
+      "contoh": {
+        "hanzi": "他有两米高，像一个巨人。",
+        "pinyin": "Tā yǒu liǎng mǐ gāo, xiàng yí gè jùrén.",
+        "arti": "Tingginya dua meter, seperti raksasa."
+      }
+    },
+    {
+      "hanzi": "修长",
+      "pinyin": "xiūcháng",
+      "arti": "jangkung; ramping panjang",
+      "contoh": {
+        "hanzi": "她的腿很修长。",
+        "pinyin": "Tā de tuǐ hěn xiūcháng.",
+        "arti": "Kakinya ramping panjang."
+      }
+    },
+    {
+      "hanzi": "倾斜",
+      "pinyin": "qīngxié",
+      "arti": "miring",
+      "contoh": {
+        "hanzi": "这座塔有点儿倾斜。",
+        "pinyin": "Zhè zuò tǎ yǒudiǎnr qīngxié.",
+        "arti": "Menara ini agak miring."
+      },
+      "audio": "kata/503e-659c"
+    },
+    {
+      "hanzi": "单薄",
+      "pinyin": "dānbó",
+      "arti": "tipis; kurus lemah",
+      "contoh": {
+        "hanzi": "天气冷，你穿得太单薄了。",
+        "pinyin": "Tiānqì lěng, nǐ chuān de tài dānbó le.",
+        "arti": "Cuaca dingin, bajumu terlalu tipis."
+      }
+    },
+    {
+      "hanzi": "翠绿",
+      "pinyin": "cuìlǜ",
+      "arti": "hijau zamrud",
+      "contoh": {
+        "hanzi": "翠绿的竹子真好看。",
+        "pinyin": "Cuìlǜ de zhúzi zhēn hǎokàn.",
+        "arti": "Bambu hijau itu indah sekali."
+      },
+      "audio": "kata/7fe0-7eff"
+    },
+    {
+      "hanzi": "碧绿",
+      "pinyin": "bìlǜ",
+      "arti": "hijau giok",
+      "contoh": {
+        "hanzi": "湖水碧绿碧绿的。",
+        "pinyin": "Húshuǐ bìlǜ bìlǜ de.",
+        "arti": "Air danau hijau seperti giok."
+      },
+      "audio": "kata/78a7-7eff"
+    },
+    {
+      "hanzi": "蔚蓝",
+      "pinyin": "wèilán",
+      "arti": "biru langit",
+      "contoh": {
+        "hanzi": "海鸟飞过蔚蓝的大海。",
+        "pinyin": "Hǎiniǎo fēi guò wèilán de dàhǎi.",
+        "arti": "Burung laut terbang melintasi laut biru."
+      }
+    },
+    {
+      "hanzi": "通红",
+      "pinyin": "tōnghóng",
+      "arti": "merah padam",
+      "contoh": {
+        "hanzi": "他的脸冻得通红。",
+        "pinyin": "Tā de liǎn dòng de tōnghóng.",
+        "arti": "Wajahnya merah karena kedinginan."
+      },
+      "audio": "kata/901a-7ea2"
+    },
+    {
+      "hanzi": "朱红",
+      "pinyin": "zhūhóng",
+      "arti": "merah tua kejinggaan",
+      "contoh": {
+        "hanzi": "宫殿的大门是朱红的。",
+        "pinyin": "Gōngdiàn de dàmén shì zhūhóng de.",
+        "arti": "Gerbang istana berwarna merah tua."
+      }
+    },
+    {
+      "hanzi": "惨白",
+      "pinyin": "cǎnbái",
+      "arti": "putih pucat pasi",
+      "contoh": {
+        "hanzi": "听到消息，他的脸变得惨白。",
+        "pinyin": "Tīng dào xiāoxi, tā de liǎn biàn de cǎnbái.",
+        "arti": "Mendengar kabar itu wajahnya pucat pasi."
+      }
+    },
+    {
+      "hanzi": "漆黑",
+      "pinyin": "qīhēi",
+      "arti": "hitam pekat",
+      "contoh": {
+        "hanzi": "外面一片漆黑，什么也看不见。",
+        "pinyin": "Wàimiàn yí piàn qīhēi, shénme yě kàn bú jiàn.",
+        "arti": "Di luar hitam pekat, tidak terlihat apa-apa."
+      },
+      "audio": "kata/6f06-9ed1"
+    },
+    {
+      "hanzi": "艳丽",
+      "pinyin": "yànlì",
+      "arti": "berwarna mencolok indah",
+      "contoh": {
+        "hanzi": "这些花的颜色很艳丽。",
+        "pinyin": "Zhèxiē huā de yánsè hěn yànlì.",
+        "arti": "Warna bunga-bunga ini mencolok indah."
+      }
+    },
+    {
+      "hanzi": "亮丽",
+      "pinyin": "liànglì",
+      "arti": "cerah menawan",
+      "contoh": {
+        "hanzi": "她穿着一条亮丽的裙子。",
+        "pinyin": "Tā chuān zhe yì tiáo liànglì de qúnzi.",
+        "arti": "Dia memakai rok yang cerah menawan."
+      }
+    },
+    {
+      "hanzi": "斑点",
+      "pinyin": "bāndiǎn",
+      "arti": "bintik",
+      "contoh": {
+        "hanzi": "这只狗身上有黑色斑点。",
+        "pinyin": "Zhè zhī gǒu shēnshang yǒu hēisè bāndiǎn.",
+        "arti": "Anjing ini punya bintik hitam di badannya."
+      }
+    },
+    {
+      "hanzi": "花纹",
+      "pinyin": "huāwén",
+      "arti": "motif; corak",
+      "contoh": {
+        "hanzi": "这个盘子的花纹很漂亮。",
+        "pinyin": "Zhège pánzi de huāwén hěn piàoliang.",
+        "arti": "Corak piring ini indah."
+      },
+      "audio": "kata/82b1-7eb9"
+    },
+    {
+      "hanzi": "格子",
+      "pinyin": "gézi",
+      "arti": "kotak-kotak",
+      "contoh": {
+        "hanzi": "他穿着一件格子衬衫。",
+        "pinyin": "Tā chuān zhe yí jiàn gézi chènshān.",
+        "arti": "Dia memakai kemeja kotak-kotak."
+      }
+    },
+    {
+      "hanzi": "线条",
+      "pinyin": "xiàntiáo",
+      "arti": "garis; kontur",
+      "contoh": {
+        "hanzi": "画上的线条很简单。",
+        "pinyin": "Huà shang de xiàntiáo hěn jiǎndān.",
+        "arti": "Garis pada lukisan itu sederhana."
+      }
+    }
+  ]
+}

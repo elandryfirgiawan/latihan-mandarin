@@ -10,7 +10,7 @@ export default function Beranda() {
       <section className="pembuka">
         <div>
           <h1>Belajar Mandarin dari guratan pertama</h1>
-          <p className="utama-teks">Mulai dari nol dalam bahasa Indonesia. Kenali bunyinya, tulis hurufnya, lalu kuasai kosakata HSK 1 sampai 6. Gratis, tanpa akun.</p>
+          <p className="utama-teks">Mulai dari nol dalam bahasa Indonesia. Kenali bunyinya, tulis hurufnya, lalu kuasai kosakata HSK 1 sampai tingkat mahir. Gratis, tanpa akun.</p>
           <div className="aksi">
             <Link className="tombol utama" href="/dasar/pinyin">Mulai dari pinyin</Link>
             <Link className="tombol" href="/hsk1">Langsung ke HSK 1</Link>
@@ -35,8 +35,8 @@ export default function Beranda() {
       ))}
 
       <section>
-        <h2>Setelah HSK 6</h2>
-        <p>Materi HSK 7–9 untuk tingkat mahir belum tersedia dan akan ditambahkan bertahap. Anda bisa <Link href="/tentang#kontribusi">ikut menulis materinya</Link>.</p>
+        <h2>Bagian berikutnya</h2>
+        <p>HSK 7–9 dibagi menjadi tiga bagian. Bagian 2 tentang masyarakat, ekonomi, dan ilmu pengetahuan, serta bagian 3 tentang kata abstrak dan idiom, belum tersedia dan akan ditambahkan bertahap. Anda bisa <Link href="/tentang#kontribusi">ikut menulis materinya</Link>.</p>
       </section>
     </>
   );

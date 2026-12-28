@@ -1,0 +1,362 @@
+{
+  "id": "bangunan-tua",
+  "judul": "Istana, kuil, dan bangunan",
+  "ringkasan": "Gapura kota, makam, pilar, dan bangunan runtuh.",
+  "tataBahasa": [
+    {
+      "judul": "Lorong bawah tanah dengan 地道 dìdào",
+      "pola": "地道 dìdào (benda), 地道 dìdao (sifat)",
+      "isi": "Dengan nada penuh pada 道, artinya “lorong bawah tanah”. Dengan 道 ringan, artinya “asli, autentik”.",
+      "contoh": [
+        {
+          "hanzi": "这条地道是古代挖的。",
+          "pinyin": "Zhè tiáo dìdào shì gǔdài wā de.",
+          "arti": "Lorong bawah tanah ini digali pada zaman kuno."
+        },
+        {
+          "hanzi": "他做的四川菜很地道。",
+          "pinyin": "Tā zuò de Sìchuān cài hěn dìdao.",
+          "arti": "Masakan Sichuan buatannya autentik."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "宫殿",
+      "pinyin": "gōngdiàn",
+      "arti": "istana",
+      "contoh": {
+        "hanzi": "这座宫殿有六百年历史。",
+        "pinyin": "Zhè zuò gōngdiàn yǒu liùbǎi nián lìshǐ.",
+        "arti": "Istana ini berusia enam ratus tahun."
+      },
+      "audio": "kata/5bab-6bbf"
+    },
+    {
+      "hanzi": "皇宫",
+      "pinyin": "huánggōng",
+      "arti": "istana kaisar",
+      "contoh": {
+        "hanzi": "古代的皇宫非常大。",
+        "pinyin": "Gǔdài de huánggōng fēicháng dà.",
+        "arti": "Istana kaisar zaman kuno sangat besar."
+      }
+    },
+    {
+      "hanzi": "城墙",
+      "pinyin": "chéngqiáng",
+      "arti": "tembok kota",
+      "contoh": {
+        "hanzi": "我们在城墙上骑自行车。",
+        "pinyin": "Wǒmen zài chéngqiáng shang qí zìxíngchē.",
+        "arti": "Kami bersepeda di atas tembok kota."
+      }
+    },
+    {
+      "hanzi": "寺",
+      "pinyin": "sì",
+      "arti": "wihara; masjid",
+      "contoh": {
+        "hanzi": "山上有一座古寺。",
+        "pinyin": "Shān shang yǒu yí zuò gǔ sì.",
+        "arti": "Di gunung ada wihara kuno."
+      },
+      "audio": "suku/si4"
+    },
+    {
+      "hanzi": "寺庙",
+      "pinyin": "sìmiào",
+      "arti": "kuil",
+      "contoh": {
+        "hanzi": "很多游客参观这座寺庙。",
+        "pinyin": "Hěn duō yóukè cānguān zhè zuò sìmiào.",
+        "arti": "Banyak wisatawan mengunjungi kuil ini."
+      }
+    },
+    {
+      "hanzi": "庙",
+      "pinyin": "miào",
+      "arti": "kelenteng",
+      "contoh": {
+        "hanzi": "村子里有一座小庙。",
+        "pinyin": "Cūnzi li yǒu yí zuò xiǎo miào.",
+        "arti": "Di desa ada kelenteng kecil."
+      },
+      "audio": "suku/miao4"
+    },
+    {
+      "hanzi": "庙会",
+      "pinyin": "miàohuì",
+      "arti": "pasar malam kelenteng",
+      "contoh": {
+        "hanzi": "春节时我们去逛庙会。",
+        "pinyin": "Chūnjié shí wǒmen qù guàng miàohuì.",
+        "arti": "Saat Imlek kami pergi ke pasar malam kelenteng."
+      }
+    },
+    {
+      "hanzi": "殿堂",
+      "pinyin": "diàntáng",
+      "arti": "aula besar; istana (seni)",
+      "contoh": {
+        "hanzi": "这是音乐的殿堂。",
+        "pinyin": "Zhè shì yīnyuè de diàntáng.",
+        "arti": "Ini istananya musik."
+      }
+    },
+    {
+      "hanzi": "礼堂",
+      "pinyin": "lǐtáng",
+      "arti": "aula",
+      "contoh": {
+        "hanzi": "毕业典礼在礼堂举行。",
+        "pinyin": "Bìyè diǎnlǐ zài lǐtáng jǔxíng.",
+        "arti": "Upacara kelulusan diadakan di aula."
+      },
+      "audio": "kata/793c-5802"
+    },
+    {
+      "hanzi": "园区",
+      "pinyin": "yuánqū",
+      "arti": "kawasan (industri, wisata)",
+      "contoh": {
+        "hanzi": "这个园区有很多公司。",
+        "pinyin": "Zhège yuánqū yǒu hěn duō gōngsī.",
+        "arti": "Kawasan ini punya banyak perusahaan."
+      }
+    },
+    {
+      "hanzi": "乐园",
+      "pinyin": "lèyuán",
+      "arti": "taman hiburan",
+      "contoh": {
+        "hanzi": "周末我们带孩子去乐园。",
+        "pinyin": "Zhōumò wǒmen dài háizi qù lèyuán.",
+        "arti": "Akhir pekan kami membawa anak ke taman hiburan."
+      }
+    },
+    {
+      "hanzi": "墓",
+      "pinyin": "mù",
+      "arti": "makam",
+      "contoh": {
+        "hanzi": "他每年去看父母的墓。",
+        "pinyin": "Tā měi nián qù kàn fùmǔ de mù.",
+        "arti": "Setiap tahun dia mengunjungi makam orang tuanya."
+      },
+      "audio": "suku/mu4"
+    },
+    {
+      "hanzi": "墓碑",
+      "pinyin": "mùbēi",
+      "arti": "batu nisan",
+      "contoh": {
+        "hanzi": "墓碑上写着他的名字。",
+        "pinyin": "Mùbēi shang xiě zhe tā de míngzi.",
+        "arti": "Di batu nisan tertulis namanya."
+      }
+    },
+    {
+      "hanzi": "墓地",
+      "pinyin": "mùdì",
+      "arti": "area pemakaman",
+      "contoh": {
+        "hanzi": "墓地里非常安静。",
+        "pinyin": "Mùdì li fēicháng ānjìng.",
+        "arti": "Area pemakaman sangat sunyi."
+      }
+    },
+    {
+      "hanzi": "公墓",
+      "pinyin": "gōngmù",
+      "arti": "pemakaman umum",
+      "contoh": {
+        "hanzi": "爷爷葬在公墓里。",
+        "pinyin": "Yéye zàng zài gōngmù li.",
+        "arti": "Kakek dimakamkan di pemakaman umum."
+      }
+    },
+    {
+      "hanzi": "碑",
+      "pinyin": "bēi",
+      "arti": "prasasti; tugu batu",
+      "contoh": {
+        "hanzi": "这块碑有一千年历史。",
+        "pinyin": "Zhè kuài bēi yǒu yìqiān nián lìshǐ.",
+        "arti": "Prasasti ini berusia seribu tahun."
+      },
+      "audio": "suku/bei1"
+    },
+    {
+      "hanzi": "纪念碑",
+      "pinyin": "jìniànbēi",
+      "arti": "monumen",
+      "contoh": {
+        "hanzi": "广场中间有一座纪念碑。",
+        "pinyin": "Guǎngchǎng zhōngjiān yǒu yí zuò jìniànbēi.",
+        "arti": "Di tengah alun-alun ada monumen."
+      }
+    },
+    {
+      "hanzi": "柱子",
+      "pinyin": "zhùzi",
+      "arti": "tiang; pilar",
+      "contoh": {
+        "hanzi": "大厅里有八根柱子。",
+        "pinyin": "Dàtīng li yǒu bā gēn zhùzi.",
+        "arti": "Di aula ada delapan pilar."
+      },
+      "audio": "kata/67f1-5b50"
+    },
+    {
+      "hanzi": "瓦",
+      "pinyin": "wǎ",
+      "arti": "genting",
+      "contoh": {
+        "hanzi": "老房子的瓦都旧了。",
+        "pinyin": "Lǎo fángzi de wǎ dōu jiù le.",
+        "arti": "Genting rumah tua itu sudah usang."
+      },
+      "audio": "suku/wa3"
+    },
+    {
+      "hanzi": "拱",
+      "pinyin": "gǒng",
+      "arti": "melengkung; menyodok",
+      "contoh": {
+        "hanzi": "小猪用鼻子拱地。",
+        "pinyin": "Xiǎozhū yòng bízi gǒng dì.",
+        "arti": "Anak babi menyodok tanah dengan hidungnya."
+      },
+      "audio": "suku/gong3"
+    },
+    {
+      "hanzi": "窑",
+      "pinyin": "yáo",
+      "arti": "tungku keramik; rumah gua",
+      "contoh": {
+        "hanzi": "这个碗是古代的窑烧的。",
+        "pinyin": "Zhège wǎn shì gǔdài de yáo shāo de.",
+        "arti": "Mangkuk ini dibakar di tungku kuno."
+      },
+      "audio": "suku/yao2"
+    },
+    {
+      "hanzi": "施工",
+      "pinyin": "shīgōng",
+      "arti": "mengerjakan konstruksi",
+      "contoh": {
+        "hanzi": "前面正在施工，请小心。",
+        "pinyin": "Qiánmiàn zhèngzài shīgōng, qǐng xiǎoxīn.",
+        "arti": "Di depan sedang ada konstruksi, harap hati-hati."
+      },
+      "audio": "kata/65bd-5de5"
+    },
+    {
+      "hanzi": "竣工",
+      "pinyin": "jùngōng",
+      "arti": "rampung dibangun",
+      "contoh": {
+        "hanzi": "新体育馆下个月竣工。",
+        "pinyin": "Xīn tǐyùguǎn xià gè yuè jùngōng.",
+        "arti": "Gedung olahraga baru rampung bulan depan."
+      }
+    },
+    {
+      "hanzi": "倒塌",
+      "pinyin": "dǎotā",
+      "arti": "roboh",
+      "contoh": {
+        "hanzi": "地震后很多房子倒塌了。",
+        "pinyin": "Dìzhèn hòu hěn duō fángzi dǎotā le.",
+        "arti": "Setelah gempa banyak rumah roboh."
+      }
+    },
+    {
+      "hanzi": "废墟",
+      "pinyin": "fèixū",
+      "arti": "puing-puing",
+      "contoh": {
+        "hanzi": "城市变成了废墟。",
+        "pinyin": "Chéngshì biàn chéng le fèixū.",
+        "arti": "Kota itu menjadi puing-puing."
+      },
+      "audio": "kata/5e9f-589f"
+    },
+    {
+      "hanzi": "壮观",
+      "pinyin": "zhuàngguān",
+      "arti": "megah; spektakuler",
+      "contoh": {
+        "hanzi": "从山上看，长城非常壮观。",
+        "pinyin": "Cóng shān shang kàn, Chángchéng fēicháng zhuàngguān.",
+        "arti": "Dilihat dari gunung, Tembok Besar sangat megah."
+      },
+      "audio": "kata/58ee-89c2"
+    },
+    {
+      "hanzi": "宏伟",
+      "pinyin": "hóngwěi",
+      "arti": "agung",
+      "contoh": {
+        "hanzi": "这座建筑十分宏伟。",
+        "pinyin": "Zhè zuò jiànzhù shífēn hóngwěi.",
+        "arti": "Bangunan ini sangat agung."
+      },
+      "audio": "kata/5b8f-4f1f"
+    },
+    {
+      "hanzi": "雄伟",
+      "pinyin": "xióngwěi",
+      "arti": "gagah menjulang",
+      "contoh": {
+        "hanzi": "雄伟的高山就在眼前。",
+        "pinyin": "Xióngwěi de gāoshān jiù zài yǎnqián.",
+        "arti": "Gunung yang gagah ada di depan mata."
+      },
+      "audio": "kata/96c4-4f1f"
+    },
+    {
+      "hanzi": "壮丽",
+      "pinyin": "zhuànglì",
+      "arti": "indah dan megah",
+      "contoh": {
+        "hanzi": "日出的景色十分壮丽。",
+        "pinyin": "Rìchū de jǐngsè shífēn zhuànglì.",
+        "arti": "Pemandangan matahari terbit sangat megah."
+      },
+      "audio": "kata/58ee-4e3d"
+    },
+    {
+      "hanzi": "矗立",
+      "pinyin": "chùlì",
+      "arti": "berdiri tegak menjulang",
+      "contoh": {
+        "hanzi": "一座高楼矗立在市中心。",
+        "pinyin": "Yí zuò gāolóu chùlì zài shì zhōngxīn.",
+        "arti": "Sebuah gedung tinggi menjulang di pusat kota."
+      }
+    },
+    {
+      "hanzi": "耸立",
+      "pinyin": "sǒnglì",
+      "arti": "menjulang",
+      "contoh": {
+        "hanzi": "高山耸立在云中。",
+        "pinyin": "Gāoshān sǒnglì zài yún zhōng.",
+        "arti": "Gunung tinggi menjulang di tengah awan."
+      }
+    },
+    {
+      "hanzi": "坐落",
+      "pinyin": "zuòluò",
+      "arti": "terletak",
+      "contoh": {
+        "hanzi": "学校坐落在湖边。",
+        "pinyin": "Xuéxiào zuòluò zài hú biān.",
+        "arti": "Sekolah itu terletak di tepi danau."
+      }
+    }
+  ]
+}

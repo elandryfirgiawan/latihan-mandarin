@@ -1,0 +1,361 @@
+{
+  "id": "seni-hibur",
+  "judul": "Musik dan pertunjukan",
+  "ringkasan": "Balet, sulap, tiket film, dan alat musik.",
+  "tataBahasa": [
+    {
+      "judul": "Kisah hidup dengan 传 zhuàn",
+      "pola": "传 zhuàn (benda)",
+      "isi": "传 dibaca zhuàn saat berarti “biografi, kisah tokoh”. Dibaca chuán, artinya “meneruskan”.",
+      "contoh": [
+        {
+          "hanzi": "他在写自己的自传。",
+          "pinyin": "Tā zài xiě zìjǐ de zìzhuàn.",
+          "arti": "Dia sedang menulis autobiografi."
+        },
+        {
+          "hanzi": "我读过这位画家的传。",
+          "pinyin": "Wǒ dú guo zhè wèi huàjiā de zhuàn.",
+          "arti": "Saya pernah membaca biografi pelukis ini."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "芭蕾",
+      "pinyin": "bālěi",
+      "arti": "balet",
+      "contoh": {
+        "hanzi": "她从五岁开始学芭蕾。",
+        "pinyin": "Tā cóng wǔ suì kāishǐ xué bālěi.",
+        "arti": "Dia belajar balet sejak umur lima tahun."
+      }
+    },
+    {
+      "hanzi": "歌剧",
+      "pinyin": "gējù",
+      "arti": "opera",
+      "contoh": {
+        "hanzi": "我第一次看歌剧。",
+        "pinyin": "Wǒ dìyī cì kàn gējù.",
+        "arti": "Saya pertama kali menonton opera."
+      },
+      "audio": "kata/6b4c-5267"
+    },
+    {
+      "hanzi": "歌舞",
+      "pinyin": "gēwǔ",
+      "arti": "nyanyi dan tari",
+      "contoh": {
+        "hanzi": "晚会上有歌舞表演。",
+        "pinyin": "Wǎnhuì shang yǒu gēwǔ biǎoyǎn.",
+        "arti": "Di acara malam ada pertunjukan nyanyi dan tari."
+      }
+    },
+    {
+      "hanzi": "舞",
+      "pinyin": "wǔ",
+      "arti": "tari; menari",
+      "contoh": {
+        "hanzi": "她跳的是民族舞。",
+        "pinyin": "Tā tiào de shì mínzú wǔ.",
+        "arti": "Yang dia tarikan adalah tari etnis."
+      },
+      "audio": "suku/wu3"
+    },
+    {
+      "hanzi": "交响乐",
+      "pinyin": "jiāoxiǎngyuè",
+      "arti": "musik simfoni",
+      "contoh": {
+        "hanzi": "爸爸喜欢听交响乐。",
+        "pinyin": "Bàba xǐhuan tīng jiāoxiǎngyuè.",
+        "arti": "Ayah suka mendengarkan musik simfoni."
+      }
+    },
+    {
+      "hanzi": "曲艺",
+      "pinyin": "qǔyì",
+      "arti": "seni tutur rakyat",
+      "contoh": {
+        "hanzi": "相声是一种曲艺。",
+        "pinyin": "Xiàngsheng shì yì zhǒng qǔyì.",
+        "arti": "Lawak dialog adalah sejenis seni tutur rakyat."
+      }
+    },
+    {
+      "hanzi": "杂技",
+      "pinyin": "zájì",
+      "arti": "akrobat",
+      "contoh": {
+        "hanzi": "孩子们爱看杂技。",
+        "pinyin": "Háizimen ài kàn zájì.",
+        "arti": "Anak-anak suka menonton akrobat."
+      },
+      "audio": "kata/6742-6280"
+    },
+    {
+      "hanzi": "魔术",
+      "pinyin": "móshù",
+      "arti": "sulap",
+      "contoh": {
+        "hanzi": "他会变魔术。",
+        "pinyin": "Tā huì biàn móshù.",
+        "arti": "Dia bisa bermain sulap."
+      },
+      "audio": "kata/9b54-672f"
+    },
+    {
+      "hanzi": "小品",
+      "pinyin": "xiǎopǐn",
+      "arti": "sketsa komedi",
+      "contoh": {
+        "hanzi": "春节晚会上有很多小品。",
+        "pinyin": "Chūnjié wǎnhuì shang yǒu hěn duō xiǎopǐn.",
+        "arti": "Di acara malam Imlek ada banyak sketsa komedi."
+      }
+    },
+    {
+      "hanzi": "木偶",
+      "pinyin": "mù'ǒu",
+      "arti": "boneka kayu; wayang",
+      "contoh": {
+        "hanzi": "奶奶带我去看木偶戏。",
+        "pinyin": "Nǎinai dài wǒ qù kàn mù'ǒu xì.",
+        "arti": "Nenek mengajak saya menonton pertunjukan boneka."
+      }
+    },
+    {
+      "hanzi": "小丑",
+      "pinyin": "xiǎochǒu",
+      "arti": "badut",
+      "contoh": {
+        "hanzi": "小丑让大家都笑了。",
+        "pinyin": "Xiǎochǒu ràng dàjiā dōu xiào le.",
+        "arti": "Badut itu membuat semua orang tertawa."
+      }
+    },
+    {
+      "hanzi": "放映",
+      "pinyin": "fàngyìng",
+      "arti": "memutar film",
+      "contoh": {
+        "hanzi": "电影院正在放映新电影。",
+        "pinyin": "Diànyǐngyuàn zhèngzài fàngyìng xīn diànyǐng.",
+        "arti": "Bioskop sedang memutar film baru."
+      },
+      "audio": "kata/653e-6620"
+    },
+    {
+      "hanzi": "上映",
+      "pinyin": "shàngyìng",
+      "arti": "mulai tayang",
+      "contoh": {
+        "hanzi": "这部电影下周上映。",
+        "pinyin": "Zhè bù diànyǐng xià zhōu shàngyìng.",
+        "arti": "Film ini mulai tayang minggu depan."
+      }
+    },
+    {
+      "hanzi": "上演",
+      "pinyin": "shàngyǎn",
+      "arti": "dipentaskan",
+      "contoh": {
+        "hanzi": "这个剧上演了一百场。",
+        "pinyin": "Zhège jù shàngyǎn le yìbǎi chǎng.",
+        "arti": "Drama ini dipentaskan seratus kali."
+      }
+    },
+    {
+      "hanzi": "票房",
+      "pinyin": "piàofáng",
+      "arti": "pendapatan tiket",
+      "contoh": {
+        "hanzi": "这部电影的票房很高。",
+        "pinyin": "Zhè bù diànyǐng de piàofáng hěn gāo.",
+        "arti": "Pendapatan tiket film ini tinggi."
+      }
+    },
+    {
+      "hanzi": "剧目",
+      "pinyin": "jùmù",
+      "arti": "judul pentas",
+      "contoh": {
+        "hanzi": "剧院今年有三个新剧目。",
+        "pinyin": "Jùyuàn jīnnián yǒu sān gè xīn jùmù.",
+        "arti": "Teater punya tiga judul pentas baru tahun ini."
+      }
+    },
+    {
+      "hanzi": "剧情",
+      "pinyin": "jùqíng",
+      "arti": "jalan cerita",
+      "contoh": {
+        "hanzi": "这部电视剧的剧情很有意思。",
+        "pinyin": "Zhè bù diànshìjù de jùqíng hěn yǒu yìsi.",
+        "arti": "Jalan cerita sinetron ini menarik."
+      }
+    },
+    {
+      "hanzi": "伴奏",
+      "pinyin": "bànzòu",
+      "arti": "mengiringi (musik)",
+      "contoh": {
+        "hanzi": "他用钢琴为她伴奏。",
+        "pinyin": "Tā yòng gāngqín wèi tā bànzòu.",
+        "arti": "Dia mengiringinya dengan piano."
+      },
+      "audio": "kata/4f34-594f"
+    },
+    {
+      "hanzi": "乐谱",
+      "pinyin": "yuèpǔ",
+      "arti": "partitur",
+      "contoh": {
+        "hanzi": "她看着乐谱弹琴。",
+        "pinyin": "Tā kàn zhe yuèpǔ tán qín.",
+        "arti": "Dia bermain piano sambil melihat partitur."
+      }
+    },
+    {
+      "hanzi": "乐队",
+      "pinyin": "yuèduì",
+      "arti": "grup musik; orkestra",
+      "contoh": {
+        "hanzi": "他是乐队的歌手。",
+        "pinyin": "Tā shì yuèduì de gēshǒu.",
+        "arti": "Dia penyanyi grup musik itu."
+      },
+      "audio": "kata/4e50-961f"
+    },
+    {
+      "hanzi": "旋律",
+      "pinyin": "xuánlǜ",
+      "arti": "melodi",
+      "contoh": {
+        "hanzi": "这首歌的旋律很美。",
+        "pinyin": "Zhè shǒu gē de xuánlǜ hěn měi.",
+        "arti": "Melodi lagu ini indah."
+      },
+      "audio": "kata/65cb-5f8b"
+    },
+    {
+      "hanzi": "笛子",
+      "pinyin": "dízi",
+      "arti": "suling",
+      "contoh": {
+        "hanzi": "爷爷会吹笛子。",
+        "pinyin": "Yéye huì chuī dízi.",
+        "arti": "Kakek bisa meniup suling."
+      },
+      "audio": "kata/7b1b-5b50"
+    },
+    {
+      "hanzi": "吉他",
+      "pinyin": "jítā",
+      "arti": "gitar",
+      "contoh": {
+        "hanzi": "他一边弹吉他一边唱歌。",
+        "pinyin": "Tā yìbiān tán jítā yìbiān chànggē.",
+        "arti": "Dia bernyanyi sambil bermain gitar."
+      }
+    },
+    {
+      "hanzi": "小提琴",
+      "pinyin": "xiǎotíqín",
+      "arti": "biola",
+      "contoh": {
+        "hanzi": "妹妹每天练习小提琴。",
+        "pinyin": "Mèimei měitiān liànxí xiǎotíqín.",
+        "arti": "Adik perempuan saya berlatih biola setiap hari."
+      },
+      "audio": "kata/5c0f-63d0-7434"
+    },
+    {
+      "hanzi": "喇叭",
+      "pinyin": "lǎba",
+      "arti": "terompet; klakson; pengeras suara",
+      "contoh": {
+        "hanzi": "开车时不要随便按喇叭。",
+        "pinyin": "Kāichē shí búyào suíbiàn àn lǎba.",
+        "arti": "Jangan sembarangan membunyikan klakson."
+      },
+      "audio": "kata/5587-53ed"
+    },
+    {
+      "hanzi": "弦",
+      "pinyin": "xián",
+      "arti": "senar",
+      "contoh": {
+        "hanzi": "吉他的一根弦断了。",
+        "pinyin": "Jítā de yì gēn xián duàn le.",
+        "arti": "Salah satu senar gitarnya putus."
+      },
+      "audio": "suku/xian2"
+    },
+    {
+      "hanzi": "合唱",
+      "pinyin": "héchàng",
+      "arti": "paduan suara",
+      "contoh": {
+        "hanzi": "我们班要表演合唱。",
+        "pinyin": "Wǒmen bān yào biǎoyǎn héchàng.",
+        "arti": "Kelas kami akan menampilkan paduan suara."
+      },
+      "audio": "kata/5408-5531"
+    },
+    {
+      "hanzi": "唱片",
+      "pinyin": "chàngpiàn",
+      "arti": "piringan hitam; album",
+      "contoh": {
+        "hanzi": "他有很多老唱片。",
+        "pinyin": "Tā yǒu hěn duō lǎo chàngpiàn.",
+        "arti": "Dia punya banyak piringan hitam lama."
+      }
+    },
+    {
+      "hanzi": "主题曲",
+      "pinyin": "zhǔtíqǔ",
+      "arti": "lagu tema",
+      "contoh": {
+        "hanzi": "这是那部电影的主题曲。",
+        "pinyin": "Zhè shì nà bù diànyǐng de zhǔtíqǔ.",
+        "arti": "Ini lagu tema film itu."
+      }
+    },
+    {
+      "hanzi": "捧场",
+      "pinyin": "pěngchǎng",
+      "arti": "datang mendukung (penampilan)",
+      "contoh": {
+        "hanzi": "谢谢大家来捧场。",
+        "pinyin": "Xièxie dàjiā lái pěngchǎng.",
+        "arti": "Terima kasih sudah datang mendukung."
+      }
+    },
+    {
+      "hanzi": "雕塑",
+      "pinyin": "diāosù",
+      "arti": "patung; seni pahat",
+      "contoh": {
+        "hanzi": "公园里有很多雕塑。",
+        "pinyin": "Gōngyuán li yǒu hěn duō diāosù.",
+        "arti": "Di taman ada banyak patung."
+      },
+      "audio": "kata/96d5-5851"
+    },
+    {
+      "hanzi": "雕刻",
+      "pinyin": "diāokè",
+      "arti": "mengukir; ukiran",
+      "contoh": {
+        "hanzi": "他在木头上雕刻了一条龙。",
+        "pinyin": "Tā zài mùtou shang diāokè le yì tiáo lóng.",
+        "arti": "Dia mengukir naga pada kayu."
+      },
+      "audio": "kata/96d5-523b"
+    }
+  ]
+}

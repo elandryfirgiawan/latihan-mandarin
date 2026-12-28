@@ -1,0 +1,361 @@
+{
+  "id": "dunia-tumbuhan",
+  "judul": "Dunia tumbuhan",
+  "ringkasan": "Bunga, pohon, tunas, dan rumput.",
+  "tataBahasa": [
+    {
+      "judul": "Embun dengan 露 lù",
+      "pola": "露 lù + 水",
+      "isi": "露 dibaca lù pada kata yang berkaitan dengan embun dan ruang terbuka. Dalam percakapan dibaca lòu, artinya “tersingkap”.",
+      "contoh": [
+        {
+          "hanzi": "早上草上有露水。",
+          "pinyin": "Zǎoshang cǎo shang yǒu lùshuǐ.",
+          "arti": "Pagi hari ada embun di rumput."
+        },
+        {
+          "hanzi": "露很快就干了。",
+          "pinyin": "Lù hěn kuài jiù gān le.",
+          "arti": "Embunnya cepat kering."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "花瓣",
+      "pinyin": "huābàn",
+      "arti": "kelopak bunga",
+      "contoh": {
+        "hanzi": "地上有很多花瓣。",
+        "pinyin": "Dì shang yǒu hěn duō huābàn.",
+        "arti": "Di tanah banyak kelopak bunga."
+      }
+    },
+    {
+      "hanzi": "花蕾",
+      "pinyin": "huālěi",
+      "arti": "kuncup bunga",
+      "contoh": {
+        "hanzi": "树上长出了花蕾。",
+        "pinyin": "Shù shang zhǎng chū le huālěi.",
+        "arti": "Di pohon muncul kuncup bunga."
+      }
+    },
+    {
+      "hanzi": "花卉",
+      "pinyin": "huāhuì",
+      "arti": "bunga-bungaan",
+      "contoh": {
+        "hanzi": "公园里有各种花卉。",
+        "pinyin": "Gōngyuán li yǒu gè zhǒng huāhuì.",
+        "arti": "Di taman ada berbagai bunga."
+      }
+    },
+    {
+      "hanzi": "牡丹",
+      "pinyin": "mǔdan",
+      "arti": "bunga peoni",
+      "contoh": {
+        "hanzi": "牡丹是很多人喜欢的花。",
+        "pinyin": "Mǔdan shì hěn duō rén xǐhuan de huā.",
+        "arti": "Peoni bunga yang disukai banyak orang."
+      }
+    },
+    {
+      "hanzi": "荷花",
+      "pinyin": "héhuā",
+      "arti": "bunga teratai",
+      "contoh": {
+        "hanzi": "夏天湖里的荷花开了。",
+        "pinyin": "Xiàtiān hú li de héhuā kāi le.",
+        "arti": "Musim panas teratai di danau mekar."
+      },
+      "audio": "kata/8377-82b1"
+    },
+    {
+      "hanzi": "桂花",
+      "pinyin": "guìhuā",
+      "arti": "bunga osmanthus",
+      "contoh": {
+        "hanzi": "桂花的香味很特别。",
+        "pinyin": "Guìhuā de xiāngwèi hěn tèbié.",
+        "arti": "Wangi bunga osmanthus sangat khas."
+      }
+    },
+    {
+      "hanzi": "茉莉",
+      "pinyin": "mòlì",
+      "arti": "melati",
+      "contoh": {
+        "hanzi": "我喜欢喝茉莉花茶。",
+        "pinyin": "Wǒ xǐhuan hē mòlì huāchá.",
+        "arti": "Saya suka minum teh melati."
+      }
+    },
+    {
+      "hanzi": "百合",
+      "pinyin": "bǎihé",
+      "arti": "bunga lili",
+      "contoh": {
+        "hanzi": "他送给她一束百合。",
+        "pinyin": "Tā sòng gěi tā yí shù bǎihé.",
+        "arti": "Dia memberinya seikat bunga lili."
+      }
+    },
+    {
+      "hanzi": "松树",
+      "pinyin": "sōngshù",
+      "arti": "pohon pinus",
+      "contoh": {
+        "hanzi": "松树冬天也是绿的。",
+        "pinyin": "Sōngshù dōngtiān yě shì lǜ de.",
+        "arti": "Pohon pinus tetap hijau di musim dingin."
+      },
+      "audio": "kata/677e-6811"
+    },
+    {
+      "hanzi": "柏树",
+      "pinyin": "bǎishù",
+      "arti": "pohon sipres",
+      "contoh": {
+        "hanzi": "寺庙里有几棵老柏树。",
+        "pinyin": "Sìmiào li yǒu jǐ kē lǎo bǎishù.",
+        "arti": "Di kuil ada beberapa pohon sipres tua."
+      },
+      "audio": "kata/67cf-6811"
+    },
+    {
+      "hanzi": "杨树",
+      "pinyin": "yángshù",
+      "arti": "pohon poplar",
+      "contoh": {
+        "hanzi": "路两边都是杨树。",
+        "pinyin": "Lù liǎng biān dōu shì yángshù.",
+        "arti": "Kedua sisi jalan ditumbuhi pohon poplar."
+      },
+      "audio": "kata/6768-6811"
+    },
+    {
+      "hanzi": "柳树",
+      "pinyin": "liǔshù",
+      "arti": "pohon dedalu",
+      "contoh": {
+        "hanzi": "河边种着柳树。",
+        "pinyin": "Hé biān zhòng zhe liǔshù.",
+        "arti": "Di tepi sungai ditanam pohon dedalu."
+      },
+      "audio": "kata/67f3-6811"
+    },
+    {
+      "hanzi": "槐树",
+      "pinyin": "huáishù",
+      "arti": "pohon huai (sophora)",
+      "contoh": {
+        "hanzi": "奶奶家门口有一棵槐树。",
+        "pinyin": "Nǎinai jiā ménkǒu yǒu yì kē huáishù.",
+        "arti": "Di depan rumah nenek ada pohon huai."
+      },
+      "audio": "kata/69d0-6811"
+    },
+    {
+      "hanzi": "藤蔓",
+      "pinyin": "téngwàn",
+      "arti": "sulur",
+      "contoh": {
+        "hanzi": "墙上长满了藤蔓。",
+        "pinyin": "Qiáng shang zhǎng mǎn le téngwàn.",
+        "arti": "Dinding dipenuhi sulur."
+      }
+    },
+    {
+      "hanzi": "芽",
+      "pinyin": "yá",
+      "arti": "tunas",
+      "contoh": {
+        "hanzi": "土豆长出了芽。",
+        "pinyin": "Tǔdòu zhǎng chū le yá.",
+        "arti": "Kentang itu mengeluarkan tunas."
+      },
+      "audio": "suku/ya2"
+    },
+    {
+      "hanzi": "发芽",
+      "pinyin": "fāyá",
+      "arti": "bertunas; berkecambah",
+      "contoh": {
+        "hanzi": "春天来了，树都发芽了。",
+        "pinyin": "Chūntiān lái le, shù dōu fāyá le.",
+        "arti": "Musim semi tiba, pohon-pohon bertunas."
+      }
+    },
+    {
+      "hanzi": "萌芽",
+      "pinyin": "méngyá",
+      "arti": "mulai tumbuh; cikal bakal",
+      "contoh": {
+        "hanzi": "他们的爱情刚刚萌芽。",
+        "pinyin": "Tāmen de àiqíng gānggāng méngyá.",
+        "arti": "Cinta mereka baru mulai tumbuh."
+      },
+      "audio": "kata/840c-82bd"
+    },
+    {
+      "hanzi": "茎",
+      "pinyin": "jīng",
+      "arti": "batang (tanaman)",
+      "contoh": {
+        "hanzi": "这种花的茎很长。",
+        "pinyin": "Zhè zhǒng huā de jīng hěn cháng.",
+        "arti": "Batang bunga ini panjang."
+      },
+      "audio": "suku/jing1"
+    },
+    {
+      "hanzi": "籽",
+      "pinyin": "zǐ",
+      "arti": "biji",
+      "contoh": {
+        "hanzi": "西瓜的籽太多了。",
+        "pinyin": "Xīguā de zǐ tài duō le.",
+        "arti": "Biji semangkanya banyak sekali."
+      },
+      "audio": "suku/zi3"
+    },
+    {
+      "hanzi": "苗",
+      "pinyin": "miáo",
+      "arti": "bibit; semai",
+      "contoh": {
+        "hanzi": "地里的苗长得很好。",
+        "pinyin": "Dì li de miáo zhǎng de hěn hǎo.",
+        "arti": "Bibit di ladang tumbuh dengan baik."
+      },
+      "audio": "suku/miao2"
+    },
+    {
+      "hanzi": "树干",
+      "pinyin": "shùgàn",
+      "arti": "batang pohon",
+      "contoh": {
+        "hanzi": "这棵树的树干很粗。",
+        "pinyin": "Zhè kē shù de shùgàn hěn cū.",
+        "arti": "Batang pohon ini tebal."
+      },
+      "audio": "kata/6811-5e72"
+    },
+    {
+      "hanzi": "树梢",
+      "pinyin": "shùshāo",
+      "arti": "pucuk pohon",
+      "contoh": {
+        "hanzi": "月亮挂在树梢上。",
+        "pinyin": "Yuèliang guà zài shùshāo shang.",
+        "arti": "Bulan tergantung di pucuk pohon."
+      }
+    },
+    {
+      "hanzi": "树荫",
+      "pinyin": "shùyīn",
+      "arti": "naungan pohon",
+      "contoh": {
+        "hanzi": "我们在树荫下休息吧。",
+        "pinyin": "Wǒmen zài shùyīn xià xiūxi ba.",
+        "arti": "Ayo beristirahat di bawah naungan pohon."
+      }
+    },
+    {
+      "hanzi": "草丛",
+      "pinyin": "cǎocóng",
+      "arti": "semak rumput",
+      "contoh": {
+        "hanzi": "小猫躲在草丛里。",
+        "pinyin": "Xiǎomāo duǒ zài cǎocóng li.",
+        "arti": "Anak kucing bersembunyi di semak rumput."
+      }
+    },
+    {
+      "hanzi": "草坪",
+      "pinyin": "cǎopíng",
+      "arti": "halaman rumput",
+      "contoh": {
+        "hanzi": "请不要踩草坪。",
+        "pinyin": "Qǐng búyào cǎi cǎopíng.",
+        "arti": "Jangan menginjak rumput."
+      }
+    },
+    {
+      "hanzi": "丛",
+      "pinyin": "cóng",
+      "arti": "rumpun (kata penggolong)",
+      "contoh": {
+        "hanzi": "院子里有一丛竹子。",
+        "pinyin": "Yuànzi li yǒu yì cóng zhúzi.",
+        "arti": "Di halaman ada serumpun bambu."
+      },
+      "audio": "suku/cong2"
+    },
+    {
+      "hanzi": "丛林",
+      "pinyin": "cónglín",
+      "arti": "rimba",
+      "contoh": {
+        "hanzi": "丛林里有很多动物。",
+        "pinyin": "Cónglín li yǒu hěn duō dòngwù.",
+        "arti": "Di rimba banyak hewan."
+      }
+    },
+    {
+      "hanzi": "枯萎",
+      "pinyin": "kūwěi",
+      "arti": "layu kering",
+      "contoh": {
+        "hanzi": "没有水，花都枯萎了。",
+        "pinyin": "Méi yǒu shuǐ, huā dōu kūwěi le.",
+        "arti": "Tanpa air, bunganya layu semua."
+      }
+    },
+    {
+      "hanzi": "凋谢",
+      "pinyin": "diāoxiè",
+      "arti": "gugur; layu (bunga)",
+      "contoh": {
+        "hanzi": "秋天来了，花都凋谢了。",
+        "pinyin": "Qiūtiān lái le, huā dōu diāoxiè le.",
+        "arti": "Musim gugur tiba, bunga-bunga berguguran."
+      }
+    },
+    {
+      "hanzi": "盛开",
+      "pinyin": "shèngkāi",
+      "arti": "mekar penuh",
+      "contoh": {
+        "hanzi": "三月桃花盛开。",
+        "pinyin": "Sān yuè táohuā shèngkāi.",
+        "arti": "Bulan Maret bunga persik mekar penuh."
+      },
+      "audio": "kata/76db-5f00"
+    },
+    {
+      "hanzi": "绽放",
+      "pinyin": "zhànfàng",
+      "arti": "mekar; merekah",
+      "contoh": {
+        "hanzi": "花在阳光下绽放。",
+        "pinyin": "Huā zài yángguāng xià zhànfàng.",
+        "arti": "Bunga merekah di bawah sinar matahari."
+      }
+    },
+    {
+      "hanzi": "芬芳",
+      "pinyin": "fēnfāng",
+      "arti": "semerbak",
+      "contoh": {
+        "hanzi": "花园里充满了花的芬芳。",
+        "pinyin": "Huāyuán li chōngmǎn le huā de fēnfāng.",
+        "arti": "Taman dipenuhi semerbak bunga."
+      },
+      "audio": "kata/82ac-82b3"
+    }
+  ]
+}

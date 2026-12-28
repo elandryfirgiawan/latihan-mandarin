@@ -1,0 +1,327 @@
+{
+  "id": "paras",
+  "judul": "Wajah dan perawakan",
+  "ringkasan": "Raut muka, bentuk badan, dan kesan penampilan.",
+  "tataBahasa": [
+    {
+      "judul": "Tampaknya dengan 看上去",
+      "pola": "benda + 看上去 + kesan",
+      "isi": "看上去 menyatakan kesan dari penampilan, sama dengan 看起来. Kenyataannya bisa berbeda.",
+      "contoh": [
+        {
+          "hanzi": "她看上去很年轻。",
+          "pinyin": "Tā kànshàngqù hěn niánqīng.",
+          "arti": "Dia tampak muda."
+        },
+        {
+          "hanzi": "他看上去不太高兴。",
+          "pinyin": "Tā kànshàngqù bú tài gāoxìng.",
+          "arti": "Dia tampaknya kurang senang."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "苗条",
+      "pinyin": "miáotiao",
+      "arti": "langsing",
+      "contoh": {
+        "hanzi": "她每天运动，身材很苗条。",
+        "pinyin": "Tā měitiān yùndòng, shēncái hěn miáotiao.",
+        "arti": "Dia berolahraga setiap hari, badannya langsing."
+      }
+    },
+    {
+      "hanzi": "丰满",
+      "pinyin": "fēngmǎn",
+      "arti": "montok; berisi",
+      "contoh": {
+        "hanzi": "她比以前丰满了一点儿。",
+        "pinyin": "Tā bǐ yǐqián fēngmǎn le yìdiǎnr.",
+        "arti": "Dia sedikit lebih berisi daripada dulu."
+      },
+      "audio": "kata/4e30-6ee1"
+    },
+    {
+      "hanzi": "胖乎乎",
+      "pinyin": "pànghūhū",
+      "arti": "gembul; tembam",
+      "contoh": {
+        "hanzi": "胖乎乎的孩子真可爱。",
+        "pinyin": "Pànghūhū de háizi zhēn kě'ài.",
+        "arti": "Anak yang gembul itu lucu sekali."
+      }
+    },
+    {
+      "hanzi": "俊",
+      "pinyin": "jùn",
+      "arti": "tampan; elok",
+      "contoh": {
+        "hanzi": "这个小伙子长得真俊。",
+        "pinyin": "Zhège xiǎohuǒzi zhǎng de zhēn jùn.",
+        "arti": "Pemuda ini tampan sekali."
+      },
+      "audio": "suku/jun4"
+    },
+    {
+      "hanzi": "俊俏",
+      "pinyin": "jùnqiào",
+      "arti": "cantik; tampan dan manis",
+      "contoh": {
+        "hanzi": "她有一张俊俏的脸。",
+        "pinyin": "Tā yǒu yì zhāng jùnqiào de liǎn.",
+        "arti": "Dia punya wajah yang manis."
+      }
+    },
+    {
+      "hanzi": "秀丽",
+      "pinyin": "xiùlì",
+      "arti": "indah dan anggun",
+      "contoh": {
+        "hanzi": "这里的风景十分秀丽。",
+        "pinyin": "Zhèlǐ de fēngjǐng shífēn xiùlì.",
+        "arti": "Pemandangan di sini sangat indah."
+      },
+      "audio": "kata/79c0-4e3d"
+    },
+    {
+      "hanzi": "秀美",
+      "pinyin": "xiùměi",
+      "arti": "elok; molek",
+      "contoh": {
+        "hanzi": "她的字写得很秀美。",
+        "pinyin": "Tā de zì xiě de hěn xiùměi.",
+        "arti": "Tulisannya sangat elok."
+      }
+    },
+    {
+      "hanzi": "容貌",
+      "pinyin": "róngmào",
+      "arti": "rupa; paras",
+      "contoh": {
+        "hanzi": "她的容貌没有改变。",
+        "pinyin": "Tā de róngmào méiyǒu gǎibiàn.",
+        "arti": "Parasnya tidak berubah."
+      }
+    },
+    {
+      "hanzi": "容颜",
+      "pinyin": "róngyán",
+      "arti": "air muka; wajah (sastra)",
+      "contoh": {
+        "hanzi": "照片留下了她年轻的容颜。",
+        "pinyin": "Zhàopiàn liúxia le tā niánqīng de róngyán.",
+        "arti": "Foto itu mengabadikan wajah mudanya."
+      }
+    },
+    {
+      "hanzi": "面孔",
+      "pinyin": "miànkǒng",
+      "arti": "muka; wajah",
+      "contoh": {
+        "hanzi": "教室里有很多新面孔。",
+        "pinyin": "Jiàoshì li yǒu hěn duō xīn miànkǒng.",
+        "arti": "Di kelas ada banyak wajah baru."
+      },
+      "audio": "kata/9762-5b54"
+    },
+    {
+      "hanzi": "外貌",
+      "pinyin": "wàimào",
+      "arti": "penampilan luar",
+      "contoh": {
+        "hanzi": "不要只看一个人的外貌。",
+        "pinyin": "Búyào zhǐ kàn yí gè rén de wàimào.",
+        "arti": "Jangan hanya melihat penampilan luar seseorang."
+      }
+    },
+    {
+      "hanzi": "相貌",
+      "pinyin": "xiàngmào",
+      "arti": "raut wajah",
+      "contoh": {
+        "hanzi": "他的相貌很普通。",
+        "pinyin": "Tā de xiàngmào hěn pǔtōng.",
+        "arti": "Raut wajahnya biasa saja."
+      }
+    },
+    {
+      "hanzi": "长相",
+      "pinyin": "zhǎngxiàng",
+      "arti": "tampang",
+      "contoh": {
+        "hanzi": "他们兄弟的长相差不多。",
+        "pinyin": "Tāmen xiōngdì de zhǎngxiàng chàbuduō.",
+        "arti": "Tampang kakak beradik itu hampir sama."
+      }
+    },
+    {
+      "hanzi": "身影",
+      "pinyin": "shēnyǐng",
+      "arti": "sosok; bayangan orang",
+      "contoh": {
+        "hanzi": "我看见了妈妈的身影。",
+        "pinyin": "Wǒ kànjiàn le māma de shēnyǐng.",
+        "arti": "Saya melihat sosok ibu."
+      }
+    },
+    {
+      "hanzi": "背影",
+      "pinyin": "bèiyǐng",
+      "arti": "sosok dari belakang; punggung",
+      "contoh": {
+        "hanzi": "他的背影很像我爸爸。",
+        "pinyin": "Tā de bèiyǐng hěn xiàng wǒ bàba.",
+        "arti": "Dari belakang dia mirip ayah saya."
+      }
+    },
+    {
+      "hanzi": "肖像",
+      "pinyin": "xiàoxiàng",
+      "arti": "potret; lukisan wajah",
+      "contoh": {
+        "hanzi": "墙上有一张肖像画。",
+        "pinyin": "Qiáng shang yǒu yì zhāng xiàoxiàng huà.",
+        "arti": "Di dinding ada sebuah lukisan potret."
+      },
+      "audio": "kata/8096-50cf"
+    },
+    {
+      "hanzi": "辫子",
+      "pinyin": "biànzi",
+      "arti": "kepang",
+      "contoh": {
+        "hanzi": "小姑娘有两条长辫子。",
+        "pinyin": "Xiǎogūniáng yǒu liǎng tiáo cháng biànzi.",
+        "arti": "Gadis kecil itu punya dua kepang panjang."
+      },
+      "audio": "kata/8fab-5b50"
+    },
+    {
+      "hanzi": "秃",
+      "pinyin": "tū",
+      "arti": "botak; gundul",
+      "contoh": {
+        "hanzi": "他还没到四十岁，头就秃了。",
+        "pinyin": "Tā hái méi dào sìshí suì, tóu jiù tū le.",
+        "arti": "Belum sampai empat puluh tahun, kepalanya sudah botak."
+      },
+      "audio": "suku/tu1"
+    },
+    {
+      "hanzi": "苍白",
+      "pinyin": "cāngbái",
+      "arti": "pucat",
+      "contoh": {
+        "hanzi": "她的脸色有点儿苍白。",
+        "pinyin": "Tā de liǎnsè yǒudiǎnr cāngbái.",
+        "arti": "Wajahnya agak pucat."
+      },
+      "audio": "kata/82cd-767d"
+    },
+    {
+      "hanzi": "红润",
+      "pinyin": "hóngrùn",
+      "arti": "merah segar; merona",
+      "contoh": {
+        "hanzi": "孩子的脸很红润。",
+        "pinyin": "Háizi de liǎn hěn hóngrùn.",
+        "arti": "Wajah anak itu merah segar."
+      }
+    },
+    {
+      "hanzi": "红扑扑",
+      "pinyin": "hóngpūpū",
+      "arti": "kemerahan (pipi)",
+      "contoh": {
+        "hanzi": "跑步以后，她的脸红扑扑的。",
+        "pinyin": "Pǎobù yǐhòu, tā de liǎn hóngpūpū de.",
+        "arti": "Setelah berlari, pipinya kemerahan."
+      }
+    },
+    {
+      "hanzi": "憔悴",
+      "pinyin": "qiáocuì",
+      "arti": "kuyu; tampak letih",
+      "contoh": {
+        "hanzi": "他病了一周，看起来很憔悴。",
+        "pinyin": "Tā bìng le yì zhōu, kàn qǐlái hěn qiáocuì.",
+        "arti": "Dia sakit seminggu dan tampak kuyu."
+      }
+    },
+    {
+      "hanzi": "皱纹",
+      "pinyin": "zhòuwén",
+      "arti": "kerutan; keriput",
+      "contoh": {
+        "hanzi": "奶奶的脸上有很多皱纹。",
+        "pinyin": "Nǎinai de liǎn shang yǒu hěn duō zhòuwén.",
+        "arti": "Di wajah nenek ada banyak kerutan."
+      },
+      "audio": "kata/76b1-7eb9"
+    },
+    {
+      "hanzi": "个头儿",
+      "pinyin": "gètóur",
+      "arti": "tinggi badan; ukuran",
+      "contoh": {
+        "hanzi": "他的个头儿比我高。",
+        "pinyin": "Tā de gètóur bǐ wǒ gāo.",
+        "arti": "Tinggi badannya melebihi saya."
+      }
+    },
+    {
+      "hanzi": "发型",
+      "pinyin": "fàxíng",
+      "arti": "gaya rambut",
+      "contoh": {
+        "hanzi": "你的新发型很适合你。",
+        "pinyin": "Nǐ de xīn fàxíng hěn shìhé nǐ.",
+        "arti": "Gaya rambut barumu cocok untukmu."
+      }
+    },
+    {
+      "hanzi": "性感",
+      "pinyin": "xìnggǎn",
+      "arti": "seksi",
+      "contoh": {
+        "hanzi": "大家都说这个演员很性感。",
+        "pinyin": "Dàjiā dōu shuō zhège yǎnyuán hěn xìnggǎn.",
+        "arti": "Semua orang bilang aktor ini seksi."
+      }
+    },
+    {
+      "hanzi": "疤",
+      "pinyin": "bā",
+      "arti": "bekas luka",
+      "contoh": {
+        "hanzi": "他的手上有一道疤。",
+        "pinyin": "Tā de shǒu shang yǒu yí dào bā.",
+        "arti": "Di tangannya ada bekas luka."
+      },
+      "audio": "suku/ba1"
+    },
+    {
+      "hanzi": "伤痕",
+      "pinyin": "shānghén",
+      "arti": "luka; jejak luka",
+      "contoh": {
+        "hanzi": "他身上有很多伤痕。",
+        "pinyin": "Tā shēnshang yǒu hěn duō shānghén.",
+        "arti": "Di badannya ada banyak luka."
+      },
+      "audio": "kata/4f24-75d5"
+    },
+    {
+      "hanzi": "体态",
+      "pinyin": "tǐtài",
+      "arti": "bentuk dan sikap tubuh",
+      "contoh": {
+        "hanzi": "跳舞的人体态都很美。",
+        "pinyin": "Tiàowǔ de rén tǐtài dōu hěn měi.",
+        "arti": "Orang yang menari sikap tubuhnya indah."
+      }
+    }
+  ]
+}

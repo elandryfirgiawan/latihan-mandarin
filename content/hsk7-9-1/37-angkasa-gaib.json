@@ -1,0 +1,353 @@
+{
+  "id": "angkasa-gaib",
+  "judul": "Angkasa dan makhluk gaib",
+  "ringkasan": "Bintang, roket, astronaut, hantu, dan peri.",
+  "tataBahasa": [
+    {
+      "judul": "Satu-satunya dengan 唯一",
+      "pola": "唯一 + 的 + benda",
+      "isi": "唯一 berarti hanya ada satu dan tidak ada yang lain.",
+      "contoh": [
+        {
+          "hanzi": "地球是我们唯一的家。",
+          "pinyin": "Dìqiú shì wǒmen wéiyī de jiā.",
+          "arti": "Bumi satu-satunya rumah kita."
+        },
+        {
+          "hanzi": "他是唯一知道答案的人。",
+          "pinyin": "Tā shì wéiyī zhīdào dá'àn de rén.",
+          "arti": "Dia satu-satunya orang yang tahu jawabannya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "宇宙",
+      "pinyin": "yǔzhòu",
+      "arti": "alam semesta",
+      "contoh": {
+        "hanzi": "宇宙到底有多大？",
+        "pinyin": "Yǔzhòu dàodǐ yǒu duō dà?",
+        "arti": "Seberapa besar alam semesta?"
+      },
+      "audio": "kata/5b87-5b99"
+    },
+    {
+      "hanzi": "星球",
+      "pinyin": "xīngqiú",
+      "arti": "planet; benda langit",
+      "contoh": {
+        "hanzi": "我们生活在同一个星球上。",
+        "pinyin": "Wǒmen shēnghuó zài tóng yí gè xīngqiú shang.",
+        "arti": "Kita hidup di planet yang sama."
+      }
+    },
+    {
+      "hanzi": "行星",
+      "pinyin": "xíngxīng",
+      "arti": "planet (istilah)",
+      "contoh": {
+        "hanzi": "地球是一颗行星。",
+        "pinyin": "Dìqiú shì yì kē xíngxīng.",
+        "arti": "Bumi adalah sebuah planet."
+      },
+      "audio": "kata/884c-661f"
+    },
+    {
+      "hanzi": "恒星",
+      "pinyin": "héngxīng",
+      "arti": "bintang (bercahaya sendiri)",
+      "contoh": {
+        "hanzi": "太阳是离我们最近的恒星。",
+        "pinyin": "Tàiyáng shì lí wǒmen zuì jìn de héngxīng.",
+        "arti": "Matahari adalah bintang terdekat dari kita."
+      },
+      "audio": "kata/6052-661f"
+    },
+    {
+      "hanzi": "星系",
+      "pinyin": "xīngxì",
+      "arti": "galaksi",
+      "contoh": {
+        "hanzi": "宇宙里有很多星系。",
+        "pinyin": "Yǔzhòu li yǒu hěn duō xīngxì.",
+        "arti": "Di alam semesta ada banyak galaksi."
+      }
+    },
+    {
+      "hanzi": "星座",
+      "pinyin": "xīngzuò",
+      "arti": "rasi bintang; zodiak",
+      "contoh": {
+        "hanzi": "你是什么星座的？",
+        "pinyin": "Nǐ shì shénme xīngzuò de?",
+        "arti": "Zodiakmu apa?"
+      }
+    },
+    {
+      "hanzi": "陨石",
+      "pinyin": "yǔnshí",
+      "arti": "batu meteor",
+      "contoh": {
+        "hanzi": "科学家发现了一块陨石。",
+        "pinyin": "Kēxuéjiā fāxiàn le yí kuài yǔnshí.",
+        "arti": "Ilmuwan menemukan batu meteor."
+      }
+    },
+    {
+      "hanzi": "卫星",
+      "pinyin": "wèixīng",
+      "arti": "satelit",
+      "contoh": {
+        "hanzi": "月球是地球的卫星。",
+        "pinyin": "Yuèqiú shì dìqiú de wèixīng.",
+        "arti": "Bulan adalah satelit bumi."
+      },
+      "audio": "kata/536b-661f"
+    },
+    {
+      "hanzi": "飞船",
+      "pinyin": "fēichuán",
+      "arti": "pesawat luar angkasa",
+      "contoh": {
+        "hanzi": "飞船明天早上发射。",
+        "pinyin": "Fēichuán míngtiān zǎoshang fāshè.",
+        "arti": "Pesawat luar angkasa diluncurkan besok pagi."
+      },
+      "audio": "kata/98de-8239"
+    },
+    {
+      "hanzi": "飞碟",
+      "pinyin": "fēidié",
+      "arti": "piring terbang",
+      "contoh": {
+        "hanzi": "他说自己看见过飞碟。",
+        "pinyin": "Tā shuō zìjǐ kànjiàn guo fēidié.",
+        "arti": "Dia bilang pernah melihat piring terbang."
+      }
+    },
+    {
+      "hanzi": "火箭",
+      "pinyin": "huǒjiàn",
+      "arti": "roket",
+      "contoh": {
+        "hanzi": "火箭飞上了天空。",
+        "pinyin": "Huǒjiàn fēi shàng le tiānkōng.",
+        "arti": "Roket terbang ke angkasa."
+      },
+      "audio": "kata/706b-7bad"
+    },
+    {
+      "hanzi": "发射",
+      "pinyin": "fāshè",
+      "arti": "meluncurkan; menembakkan",
+      "contoh": {
+        "hanzi": "中国发射了一颗新卫星。",
+        "pinyin": "Zhōngguó fāshè le yì kē xīn wèixīng.",
+        "arti": "Tiongkok meluncurkan satelit baru."
+      },
+      "audio": "kata/53d1-5c04"
+    },
+    {
+      "hanzi": "航天",
+      "pinyin": "hángtiān",
+      "arti": "penerbangan antariksa",
+      "contoh": {
+        "hanzi": "他在航天公司工作。",
+        "pinyin": "Tā zài hángtiān gōngsī gōngzuò.",
+        "arti": "Dia bekerja di perusahaan antariksa."
+      },
+      "audio": "kata/822a-5929"
+    },
+    {
+      "hanzi": "航天员",
+      "pinyin": "hángtiānyuán",
+      "arti": "astronaut",
+      "contoh": {
+        "hanzi": "孩子想当航天员。",
+        "pinyin": "Háizi xiǎng dāng hángtiānyuán.",
+        "arti": "Anak itu ingin menjadi astronaut."
+      }
+    },
+    {
+      "hanzi": "空间站",
+      "pinyin": "kōngjiānzhàn",
+      "arti": "stasiun luar angkasa",
+      "contoh": {
+        "hanzi": "航天员在空间站住了半年。",
+        "pinyin": "Hángtiānyuán zài kōngjiānzhàn zhù le bàn nián.",
+        "arti": "Astronaut tinggal di stasiun luar angkasa selama setengah tahun."
+      }
+    },
+    {
+      "hanzi": "外星人",
+      "pinyin": "wàixīngrén",
+      "arti": "makhluk luar angkasa",
+      "contoh": {
+        "hanzi": "你相信有外星人吗？",
+        "pinyin": "Nǐ xiāngxìn yǒu wàixīngrén ma?",
+        "arti": "Apakah kamu percaya ada makhluk luar angkasa?"
+      }
+    },
+    {
+      "hanzi": "轨迹",
+      "pinyin": "guǐjì",
+      "arti": "jejak lintasan",
+      "contoh": {
+        "hanzi": "这张图是星星的轨迹。",
+        "pinyin": "Zhè zhāng tú shì xīngxing de guǐjì.",
+        "arti": "Gambar ini lintasan bintang."
+      }
+    },
+    {
+      "hanzi": "飞翔",
+      "pinyin": "fēixiáng",
+      "arti": "melayang terbang",
+      "contoh": {
+        "hanzi": "鸟在天空中自由飞翔。",
+        "pinyin": "Niǎo zài tiānkōng zhōng zìyóu fēixiáng.",
+        "arti": "Burung terbang bebas di langit."
+      },
+      "audio": "kata/98de-7fd4"
+    },
+    {
+      "hanzi": "天使",
+      "pinyin": "tiānshǐ",
+      "arti": "malaikat",
+      "contoh": {
+        "hanzi": "她像天使一样善良。",
+        "pinyin": "Tā xiàng tiānshǐ yíyàng shànliáng.",
+        "arti": "Dia baik seperti malaikat."
+      }
+    },
+    {
+      "hanzi": "天堂",
+      "pinyin": "tiāntáng",
+      "arti": "surga",
+      "contoh": {
+        "hanzi": "这里是孩子们的天堂。",
+        "pinyin": "Zhèlǐ shì háizimen de tiāntáng.",
+        "arti": "Tempat ini surga bagi anak-anak."
+      },
+      "audio": "kata/5929-5802"
+    },
+    {
+      "hanzi": "地狱",
+      "pinyin": "dìyù",
+      "arti": "neraka",
+      "contoh": {
+        "hanzi": "他说那段日子像地狱一样。",
+        "pinyin": "Tā shuō nà duàn rìzi xiàng dìyù yíyàng.",
+        "arti": "Katanya masa itu seperti neraka."
+      }
+    },
+    {
+      "hanzi": "仙女",
+      "pinyin": "xiānnǚ",
+      "arti": "bidadari",
+      "contoh": {
+        "hanzi": "她穿上白裙子，像仙女一样。",
+        "pinyin": "Tā chuān shàng bái qúnzi, xiàng xiānnǚ yíyàng.",
+        "arti": "Memakai rok putih, dia seperti bidadari."
+      },
+      "audio": "kata/4ed9-5973"
+    },
+    {
+      "hanzi": "神仙",
+      "pinyin": "shénxiān",
+      "arti": "dewa; makhluk abadi",
+      "contoh": {
+        "hanzi": "传说山上住着神仙。",
+        "pinyin": "Chuánshuō shān shang zhù zhe shénxiān.",
+        "arti": "Konon di gunung tinggal dewa."
+      },
+      "audio": "kata/795e-4ed9"
+    },
+    {
+      "hanzi": "妖怪",
+      "pinyin": "yāoguài",
+      "arti": "siluman",
+      "contoh": {
+        "hanzi": "孩子怕故事里的妖怪。",
+        "pinyin": "Háizi pà gùshi li de yāoguài.",
+        "arti": "Anak itu takut pada siluman dalam cerita."
+      },
+      "audio": "kata/5996-602a"
+    },
+    {
+      "hanzi": "鬼",
+      "pinyin": "guǐ",
+      "arti": "hantu",
+      "contoh": {
+        "hanzi": "世界上没有鬼。",
+        "pinyin": "Shìjiè shang méi yǒu guǐ.",
+        "arti": "Di dunia ini tidak ada hantu."
+      },
+      "audio": "suku/gui3"
+    },
+    {
+      "hanzi": "魔鬼",
+      "pinyin": "móguǐ",
+      "arti": "iblis",
+      "contoh": {
+        "hanzi": "他训练我们像魔鬼一样。",
+        "pinyin": "Tā xùnliàn wǒmen xiàng móguǐ yíyàng.",
+        "arti": "Dia melatih kami seperti iblis."
+      },
+      "audio": "kata/9b54-9b3c"
+    },
+    {
+      "hanzi": "阎王",
+      "pinyin": "Yánwang",
+      "arti": "raja neraka",
+      "contoh": {
+        "hanzi": "传说人死后会见到阎王。",
+        "pinyin": "Chuánshuō rén sǐ hòu huì jiàn dào Yánwang.",
+        "arti": "Konon setelah mati orang bertemu raja neraka."
+      }
+    },
+    {
+      "hanzi": "魔法",
+      "pinyin": "mófǎ",
+      "arti": "sihir",
+      "contoh": {
+        "hanzi": "书里的女孩儿会魔法。",
+        "pinyin": "Shū li de nǚháir huì mófǎ.",
+        "arti": "Gadis dalam buku itu bisa sihir."
+      }
+    },
+    {
+      "hanzi": "魔力",
+      "pinyin": "mólì",
+      "arti": "daya magis",
+      "contoh": {
+        "hanzi": "这首歌有一种魔力。",
+        "pinyin": "Zhè shǒu gē yǒu yì zhǒng mólì.",
+        "arti": "Lagu ini punya daya magis."
+      }
+    },
+    {
+      "hanzi": "神圣",
+      "pinyin": "shénshèng",
+      "arti": "suci; sakral",
+      "contoh": {
+        "hanzi": "这是一个神圣的地方。",
+        "pinyin": "Zhè shì yí gè shénshèng de dìfang.",
+        "arti": "Ini tempat yang suci."
+      },
+      "audio": "kata/795e-5723"
+    },
+    {
+      "hanzi": "凤凰",
+      "pinyin": "fènghuáng",
+      "arti": "burung feniks",
+      "contoh": {
+        "hanzi": "裙子上绣着一只凤凰。",
+        "pinyin": "Qúnzi shang xiù zhe yì zhī fènghuáng.",
+        "arti": "Di roknya tersulam burung feniks."
+      },
+      "audio": "kata/51e4-51f0"
+    }
+  ]
+}

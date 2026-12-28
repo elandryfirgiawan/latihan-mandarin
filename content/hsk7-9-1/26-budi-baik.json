@@ -1,0 +1,352 @@
+{
+  "id": "budi-baik",
+  "judul": "Sifat baik",
+  "ringkasan": "Jujur, tulus, murah hati, dan sederhana.",
+  "tataBahasa": [
+    {
+      "judul": "Berperangai dengan 为人",
+      "pola": "orang + 为人 wéirén + sifat",
+      "isi": "为 dibaca wéi pada 为人. Artinya cara seseorang bersikap terhadap orang lain.",
+      "contoh": [
+        {
+          "hanzi": "他为人诚实。",
+          "pinyin": "Tā wéirén chéngshí.",
+          "arti": "Dia berperangai jujur."
+        },
+        {
+          "hanzi": "大家都知道她的为人。",
+          "pinyin": "Dàjiā dōu zhīdào tā de wéirén.",
+          "arti": "Semua orang tahu perangainya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "诚恳",
+      "pinyin": "chéngkěn",
+      "arti": "tulus dan jujur",
+      "contoh": {
+        "hanzi": "他诚恳地向我道歉。",
+        "pinyin": "Tā chéngkěn de xiàng wǒ dàoqiàn.",
+        "arti": "Dia meminta maaf kepada saya dengan tulus."
+      },
+      "audio": "kata/8bda-6073"
+    },
+    {
+      "hanzi": "诚挚",
+      "pinyin": "chéngzhì",
+      "arti": "tulus hangat",
+      "contoh": {
+        "hanzi": "请接受我诚挚的祝福。",
+        "pinyin": "Qǐng jiēshòu wǒ chéngzhì de zhùfú.",
+        "arti": "Terimalah ucapan selamat saya yang tulus."
+      },
+      "audio": "kata/8bda-631a"
+    },
+    {
+      "hanzi": "真挚",
+      "pinyin": "zhēnzhì",
+      "arti": "tulus murni",
+      "contoh": {
+        "hanzi": "他们的友谊很真挚。",
+        "pinyin": "Tāmen de yǒuyì hěn zhēnzhì.",
+        "arti": "Persahabatan mereka tulus."
+      }
+    },
+    {
+      "hanzi": "坦诚",
+      "pinyin": "tǎnchéng",
+      "arti": "terbuka dan jujur",
+      "contoh": {
+        "hanzi": "朋友之间应该坦诚。",
+        "pinyin": "Péngyou zhījiān yīnggāi tǎnchéng.",
+        "arti": "Antarteman seharusnya jujur terbuka."
+      }
+    },
+    {
+      "hanzi": "坦率",
+      "pinyin": "tǎnshuài",
+      "arti": "terus terang",
+      "contoh": {
+        "hanzi": "她坦率地说出了自己的看法。",
+        "pinyin": "Tā tǎnshuài de shuō chū le zìjǐ de kànfǎ.",
+        "arti": "Dia mengutarakan pendapatnya terus terang."
+      }
+    },
+    {
+      "hanzi": "正直",
+      "pinyin": "zhèngzhí",
+      "arti": "lurus hati",
+      "contoh": {
+        "hanzi": "他是一个正直的人。",
+        "pinyin": "Tā shì yí gè zhèngzhí de rén.",
+        "arti": "Dia orang yang lurus hati."
+      }
+    },
+    {
+      "hanzi": "忠诚",
+      "pinyin": "zhōngchéng",
+      "arti": "setia",
+      "contoh": {
+        "hanzi": "狗是忠诚的动物。",
+        "pinyin": "Gǒu shì zhōngchéng de dòngwù.",
+        "arti": "Anjing adalah hewan yang setia."
+      },
+      "audio": "kata/5fe0-8bda"
+    },
+    {
+      "hanzi": "忠实",
+      "pinyin": "zhōngshí",
+      "arti": "setia dan dapat dipercaya",
+      "contoh": {
+        "hanzi": "我是他的忠实观众。",
+        "pinyin": "Wǒ shì tā de zhōngshí guānzhòng.",
+        "arti": "Saya penonton setianya."
+      },
+      "audio": "kata/5fe0-5b9e"
+    },
+    {
+      "hanzi": "宽厚",
+      "pinyin": "kuānhòu",
+      "arti": "pemaaf dan baik hati",
+      "contoh": {
+        "hanzi": "老师待人很宽厚。",
+        "pinyin": "Lǎoshī dài rén hěn kuānhòu.",
+        "arti": "Guru memperlakukan orang dengan baik hati."
+      }
+    },
+    {
+      "hanzi": "宽容",
+      "pinyin": "kuānróng",
+      "arti": "toleran; memaafkan",
+      "contoh": {
+        "hanzi": "我们要宽容别人的错误。",
+        "pinyin": "Wǒmen yào kuānróng biérén de cuòwù.",
+        "arti": "Kita harus memaafkan kesalahan orang lain."
+      }
+    },
+    {
+      "hanzi": "慷慨",
+      "pinyin": "kāngkǎi",
+      "arti": "murah hati; dermawan",
+      "contoh": {
+        "hanzi": "他对朋友很慷慨。",
+        "pinyin": "Tā duì péngyou hěn kāngkǎi.",
+        "arti": "Dia murah hati kepada teman."
+      },
+      "audio": "kata/6177-6168"
+    },
+    {
+      "hanzi": "大气",
+      "pinyin": "dàqì",
+      "arti": "berjiwa besar; atmosfer",
+      "contoh": {
+        "hanzi": "她的设计简单大气。",
+        "pinyin": "Tā de shèjì jiǎndān dàqì.",
+        "arti": "Desainnya sederhana dan berkelas."
+      }
+    },
+    {
+      "hanzi": "豁达",
+      "pinyin": "huòdá",
+      "arti": "berlapang dada",
+      "contoh": {
+        "hanzi": "爷爷性格豁达。",
+        "pinyin": "Yéye xìnggé huòdá.",
+        "arti": "Kakek berlapang dada."
+      }
+    },
+    {
+      "hanzi": "开朗",
+      "pinyin": "kāilǎng",
+      "arti": "periang",
+      "contoh": {
+        "hanzi": "她性格开朗，朋友很多。",
+        "pinyin": "Tā xìnggé kāilǎng, péngyou hěn duō.",
+        "arti": "Dia periang dan banyak temannya."
+      },
+      "audio": "kata/5f00-6717"
+    },
+    {
+      "hanzi": "开明",
+      "pinyin": "kāimíng",
+      "arti": "berpikiran terbuka",
+      "contoh": {
+        "hanzi": "他的父母很开明。",
+        "pinyin": "Tā de fùmǔ hěn kāimíng.",
+        "arti": "Orang tuanya berpikiran terbuka."
+      },
+      "audio": "kata/5f00-660e"
+    },
+    {
+      "hanzi": "朴实",
+      "pinyin": "pǔshí",
+      "arti": "bersahaja",
+      "contoh": {
+        "hanzi": "农民的生活很朴实。",
+        "pinyin": "Nóngmín de shēnghuó hěn pǔshí.",
+        "arti": "Kehidupan petani bersahaja."
+      },
+      "audio": "kata/6734-5b9e"
+    },
+    {
+      "hanzi": "质朴",
+      "pinyin": "zhìpǔ",
+      "arti": "sederhana alami",
+      "contoh": {
+        "hanzi": "他的语言质朴感人。",
+        "pinyin": "Tā de yǔyán zhìpǔ gǎnrén.",
+        "arti": "Bahasanya sederhana dan mengharukan."
+      },
+      "audio": "kata/8d28-6734"
+    },
+    {
+      "hanzi": "淳朴",
+      "pinyin": "chúnpǔ",
+      "arti": "polos dan jujur (adat, orang desa)",
+      "contoh": {
+        "hanzi": "山里的人很淳朴。",
+        "pinyin": "Shān li de rén hěn chúnpǔ.",
+        "arti": "Orang gunung polos dan jujur."
+      }
+    },
+    {
+      "hanzi": "纯朴",
+      "pinyin": "chúnpǔ",
+      "arti": "lugu",
+      "contoh": {
+        "hanzi": "那里的生活自然而纯朴。",
+        "pinyin": "Nàlǐ de shēnghuó zìrán ér chúnpǔ.",
+        "arti": "Kehidupan di sana alami dan lugu."
+      }
+    },
+    {
+      "hanzi": "憨厚",
+      "pinyin": "hānhòu",
+      "arti": "polos dan baik",
+      "contoh": {
+        "hanzi": "他憨厚地笑了。",
+        "pinyin": "Tā hānhòu de xiào le.",
+        "arti": "Dia tersenyum polos."
+      }
+    },
+    {
+      "hanzi": "敦厚",
+      "pinyin": "dūnhòu",
+      "arti": "jujur dan lembut hati",
+      "contoh": {
+        "hanzi": "他为人敦厚，大家都喜欢他。",
+        "pinyin": "Tā wéi rén dūnhòu, dàjiā dōu xǐhuan tā.",
+        "arti": "Dia jujur dan lembut hati, semua menyukainya."
+      }
+    },
+    {
+      "hanzi": "厚道",
+      "pinyin": "hòudao",
+      "arti": "baik dan tidak perhitungan",
+      "contoh": {
+        "hanzi": "老板很厚道，从不骗人。",
+        "pinyin": "Lǎobǎn hěn hòudao, cóng bú piàn rén.",
+        "arti": "Pemilik toko itu baik dan tidak pernah menipu."
+      }
+    },
+    {
+      "hanzi": "善意",
+      "pinyin": "shànyì",
+      "arti": "niat baik",
+      "contoh": {
+        "hanzi": "他的话是善意的。",
+        "pinyin": "Tā de huà shì shànyì de.",
+        "arti": "Kata-katanya berniat baik."
+      }
+    },
+    {
+      "hanzi": "善",
+      "pinyin": "shàn",
+      "arti": "baik; kebajikan",
+      "contoh": {
+        "hanzi": "多做善事，帮助别人。",
+        "pinyin": "Duō zuò shàn shì, bāngzhù biérén.",
+        "arti": "Perbanyak berbuat baik dan membantu orang."
+      },
+      "audio": "suku/shan4"
+    },
+    {
+      "hanzi": "仁慈",
+      "pinyin": "réncí",
+      "arti": "berbelas kasih",
+      "contoh": {
+        "hanzi": "她有一颗仁慈的心。",
+        "pinyin": "Tā yǒu yì kē réncí de xīn.",
+        "arti": "Dia punya hati yang berbelas kasih."
+      },
+      "audio": "kata/4ec1-6148"
+    },
+    {
+      "hanzi": "慈祥",
+      "pinyin": "cíxiáng",
+      "arti": "penuh kasih (orang tua)",
+      "contoh": {
+        "hanzi": "奶奶慈祥地看着我。",
+        "pinyin": "Nǎinai cíxiáng de kàn zhe wǒ.",
+        "arti": "Nenek memandang saya dengan penuh kasih."
+      },
+      "audio": "kata/6148-7965"
+    },
+    {
+      "hanzi": "和蔼",
+      "pinyin": "hé'ǎi",
+      "arti": "ramah lembut",
+      "contoh": {
+        "hanzi": "校长对学生很和蔼。",
+        "pinyin": "Xiàozhǎng duì xuésheng hěn hé'ǎi.",
+        "arti": "Kepala sekolah ramah kepada siswa."
+      },
+      "audio": "kata/548c-853c"
+    },
+    {
+      "hanzi": "和气",
+      "pinyin": "héqi",
+      "arti": "santun; tidak galak",
+      "contoh": {
+        "hanzi": "他说话总是很和气。",
+        "pinyin": "Tā shuōhuà zǒngshì hěn héqi.",
+        "arti": "Dia selalu berbicara dengan santun."
+      },
+      "audio": "kata/548c-6c14"
+    },
+    {
+      "hanzi": "谦逊",
+      "pinyin": "qiānxùn",
+      "arti": "rendah hati",
+      "contoh": {
+        "hanzi": "他很有名，但十分谦逊。",
+        "pinyin": "Tā hěn yǒumíng, dàn shífēn qiānxùn.",
+        "arti": "Dia terkenal, tetapi sangat rendah hati."
+      },
+      "audio": "kata/8c26-900a"
+    },
+    {
+      "hanzi": "勤俭",
+      "pinyin": "qínjiǎn",
+      "arti": "rajin dan hemat",
+      "contoh": {
+        "hanzi": "奶奶一辈子勤俭。",
+        "pinyin": "Nǎinai yíbèizi qínjiǎn.",
+        "arti": "Nenek rajin dan hemat seumur hidup."
+      },
+      "audio": "kata/52e4-4fed"
+    },
+    {
+      "hanzi": "节俭",
+      "pinyin": "jiéjiǎn",
+      "arti": "hemat",
+      "contoh": {
+        "hanzi": "她生活很节俭。",
+        "pinyin": "Tā shēnghuó hěn jiéjiǎn.",
+        "arti": "Dia hidup hemat."
+      }
+    }
+  ]
+}

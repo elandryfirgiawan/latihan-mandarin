@@ -1,0 +1,323 @@
+{
+  "id": "organ-tubuh",
+  "judul": "Organ dan bagian tubuh",
+  "ringkasan": "Bagian luar badan, tulang, dan organ dalam.",
+  "tataBahasa": [
+    {
+      "judul": "Penuh di wajah atau tangan dengan 一脸, 一手",
+      "pola": "一 + bagian tubuh + benda",
+      "isi": "一 di depan bagian tubuh berarti “sepenuh bagian itu”. Yang memenuhi disebut sesudahnya.",
+      "contoh": [
+        {
+          "hanzi": "他跑得一脸都是汗。",
+          "pinyin": "Tā pǎo de yì liǎn dōu shì hàn.",
+          "arti": "Dia berlari sampai seluruh wajahnya berkeringat."
+        },
+        {
+          "hanzi": "孩子玩儿了一手泥。",
+          "pinyin": "Háizi wánr le yì shǒu ní.",
+          "arti": "Tangan anak itu penuh lumpur karena bermain."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "巴掌",
+      "pinyin": "bāzhang",
+      "arti": "telapak tangan",
+      "contoh": {
+        "hanzi": "他的巴掌很大。",
+        "pinyin": "Tā de bāzhang hěn dà.",
+        "arti": "Telapak tangannya besar."
+      }
+    },
+    {
+      "hanzi": "拇指",
+      "pinyin": "mǔzhǐ",
+      "arti": "ibu jari",
+      "contoh": {
+        "hanzi": "我的拇指受伤了。",
+        "pinyin": "Wǒ de mǔzhǐ shòushāng le.",
+        "arti": "Ibu jari saya terluka."
+      }
+    },
+    {
+      "hanzi": "拳头",
+      "pinyin": "quántóu",
+      "arti": "kepalan tangan; tinju",
+      "contoh": {
+        "hanzi": "孩子的拳头很小。",
+        "pinyin": "Háizi de quántóu hěn xiǎo.",
+        "arti": "Kepalan tangan anak itu kecil."
+      },
+      "audio": "kata/62f3-5934"
+    },
+    {
+      "hanzi": "四肢",
+      "pinyin": "sìzhī",
+      "arti": "keempat anggota gerak",
+      "contoh": {
+        "hanzi": "运动以前先活动四肢。",
+        "pinyin": "Yùndòng yǐqián xiān huódòng sìzhī.",
+        "arti": "Sebelum berolahraga, gerakkan dulu tangan dan kaki."
+      },
+      "audio": "kata/56db-80a2"
+    },
+    {
+      "hanzi": "肢体",
+      "pinyin": "zhītǐ",
+      "arti": "anggota badan; gerak tubuh",
+      "contoh": {
+        "hanzi": "他用肢体语言表示感谢。",
+        "pinyin": "Tā yòng zhītǐ yǔyán biǎoshì gǎnxiè.",
+        "arti": "Dia menyatakan terima kasih dengan bahasa tubuh."
+      }
+    },
+    {
+      "hanzi": "指甲",
+      "pinyin": "zhǐjia",
+      "arti": "kuku",
+      "contoh": {
+        "hanzi": "她的指甲太长了。",
+        "pinyin": "Tā de zhǐjia tài cháng le.",
+        "arti": "Kukunya terlalu panjang."
+      },
+      "audio": "kata/6307-7532"
+    },
+    {
+      "hanzi": "膝盖",
+      "pinyin": "xīgài",
+      "arti": "lutut",
+      "contoh": {
+        "hanzi": "爷爷的膝盖经常疼。",
+        "pinyin": "Yéye de xīgài jīngcháng téng.",
+        "arti": "Lutut kakek sering sakit."
+      },
+      "audio": "kata/819d-76d6"
+    },
+    {
+      "hanzi": "屁股",
+      "pinyin": "pìgu",
+      "arti": "pantat",
+      "contoh": {
+        "hanzi": "孩子摔了一下，屁股很疼。",
+        "pinyin": "Háizi shuāi le yíxià, pìgu hěn téng.",
+        "arti": "Anak itu terjatuh dan pantatnya sakit."
+      },
+      "audio": "kata/5c41-80a1"
+    },
+    {
+      "hanzi": "臀",
+      "pinyin": "tún",
+      "arti": "pinggul; bokong",
+      "contoh": {
+        "hanzi": "这个动作可以锻炼臀部。",
+        "pinyin": "Zhège dòngzuò kěyǐ duànliàn túnbù.",
+        "arti": "Gerakan ini bisa melatih bokong."
+      },
+      "audio": "suku/tun2"
+    },
+    {
+      "hanzi": "腹",
+      "pinyin": "fù",
+      "arti": "perut (tulisan)",
+      "contoh": {
+        "hanzi": "他的腹部有点儿疼。",
+        "pinyin": "Tā de fùbù yǒudiǎnr téng.",
+        "arti": "Bagian perutnya agak sakit."
+      },
+      "audio": "suku/fu4"
+    },
+    {
+      "hanzi": "胸膛",
+      "pinyin": "xiōngtáng",
+      "arti": "dada",
+      "contoh": {
+        "hanzi": "他的胸膛又宽又厚。",
+        "pinyin": "Tā de xiōngtáng yòu kuān yòu hòu.",
+        "arti": "Dadanya lebar dan tebal."
+      },
+      "audio": "kata/80f8-819b"
+    },
+    {
+      "hanzi": "喉咙",
+      "pinyin": "hóulóng",
+      "arti": "tenggorokan",
+      "contoh": {
+        "hanzi": "我喉咙疼，不想说话。",
+        "pinyin": "Wǒ hóulóng téng, bù xiǎng shuōhuà.",
+        "arti": "Tenggorokan saya sakit, saya tidak ingin bicara."
+      },
+      "audio": "kata/5589-5499"
+    },
+    {
+      "hanzi": "咽喉",
+      "pinyin": "yānhóu",
+      "arti": "faring; kerongkongan",
+      "contoh": {
+        "hanzi": "医生检查了他的咽喉。",
+        "pinyin": "Yīshēng jiǎnchá le tā de yānhóu.",
+        "arti": "Dokter memeriksa kerongkongannya."
+      }
+    },
+    {
+      "hanzi": "脸颊",
+      "pinyin": "liǎnjiá",
+      "arti": "pipi",
+      "contoh": {
+        "hanzi": "她亲了一下孩子的脸颊。",
+        "pinyin": "Tā qīn le yíxià háizi de liǎnjiá.",
+        "arti": "Dia mencium pipi anaknya."
+      }
+    },
+    {
+      "hanzi": "嘴唇",
+      "pinyin": "zuǐchún",
+      "arti": "bibir",
+      "contoh": {
+        "hanzi": "天气太干，嘴唇很疼。",
+        "pinyin": "Tiānqì tài gān, zuǐchún hěn téng.",
+        "arti": "Cuaca terlalu kering, bibir terasa sakit."
+      },
+      "audio": "kata/5634-5507"
+    },
+    {
+      "hanzi": "骨骼",
+      "pinyin": "gǔgé",
+      "arti": "kerangka; tulang-tulang",
+      "contoh": {
+        "hanzi": "喝牛奶对骨骼有好处。",
+        "pinyin": "Hē niúnǎi duì gǔgé yǒu hǎochù.",
+        "arti": "Minum susu baik untuk tulang."
+      }
+    },
+    {
+      "hanzi": "骨架",
+      "pinyin": "gǔjià",
+      "arti": "rangka",
+      "contoh": {
+        "hanzi": "大楼的骨架已经完成了。",
+        "pinyin": "Dàlóu de gǔjià yǐjīng wánchéng le.",
+        "arti": "Rangka gedung itu sudah selesai."
+      }
+    },
+    {
+      "hanzi": "肌肤",
+      "pinyin": "jīfū",
+      "arti": "kulit (halus, tulisan)",
+      "contoh": {
+        "hanzi": "这种肥皂会保护肌肤。",
+        "pinyin": "Zhè zhǒng féizào huì bǎohù jīfū.",
+        "arti": "Sabun ini melindungi kulit."
+      }
+    },
+    {
+      "hanzi": "筋",
+      "pinyin": "jīn",
+      "arti": "urat; otot",
+      "contoh": {
+        "hanzi": "他跑步时伤了筋。",
+        "pinyin": "Tā pǎobù shí shāng le jīn.",
+        "arti": "Uratnya cedera saat berlari."
+      },
+      "audio": "suku/jin1"
+    },
+    {
+      "hanzi": "肾",
+      "pinyin": "shèn",
+      "arti": "ginjal",
+      "contoh": {
+        "hanzi": "多喝水对肾好。",
+        "pinyin": "Duō hē shuǐ duì shèn hǎo.",
+        "arti": "Banyak minum air baik untuk ginjal."
+      },
+      "audio": "suku/shen4"
+    },
+    {
+      "hanzi": "脾",
+      "pinyin": "pí",
+      "arti": "limpa",
+      "contoh": {
+        "hanzi": "医生说他的脾没有问题。",
+        "pinyin": "Yīshēng shuō tā de pí méiyǒu wèntí.",
+        "arti": "Dokter mengatakan limpanya tidak bermasalah."
+      },
+      "audio": "suku/pi2"
+    },
+    {
+      "hanzi": "动脉",
+      "pinyin": "dòngmài",
+      "arti": "arteri; pembuluh nadi",
+      "contoh": {
+        "hanzi": "血液从动脉流出来。",
+        "pinyin": "Xuèyè cóng dòngmài liú chūlái.",
+        "arti": "Darah mengalir keluar dari arteri."
+      },
+      "audio": "kata/52a8-8109"
+    },
+    {
+      "hanzi": "内脏",
+      "pinyin": "nèizàng",
+      "arti": "organ dalam; jeroan",
+      "contoh": {
+        "hanzi": "我不吃动物的内脏。",
+        "pinyin": "Wǒ bù chī dòngwù de nèizàng.",
+        "arti": "Saya tidak makan jeroan hewan."
+      },
+      "audio": "kata/5185-810f"
+    },
+    {
+      "hanzi": "器官",
+      "pinyin": "qìguān",
+      "arti": "organ tubuh",
+      "contoh": {
+        "hanzi": "心脏是重要的器官。",
+        "pinyin": "Xīnzàng shì zhòngyào de qìguān.",
+        "arti": "Jantung adalah organ yang penting."
+      },
+      "audio": "kata/5668-5b98"
+    },
+    {
+      "hanzi": "气管",
+      "pinyin": "qìguǎn",
+      "arti": "batang tenggorok; trakea",
+      "contoh": {
+        "hanzi": "烟对气管不好。",
+        "pinyin": "Yān duì qìguǎn bù hǎo.",
+        "arti": "Asap tidak baik untuk batang tenggorok."
+      }
+    },
+    {
+      "hanzi": "五官",
+      "pinyin": "wǔguān",
+      "arti": "lima bagian wajah; raut muka",
+      "contoh": {
+        "hanzi": "这个孩子的五官很好看。",
+        "pinyin": "Zhège háizi de wǔguān hěn hǎokàn.",
+        "arti": "Raut muka anak ini bagus."
+      }
+    },
+    {
+      "hanzi": "爪子",
+      "pinyin": "zhuǎzi",
+      "arti": "cakar",
+      "contoh": {
+        "hanzi": "小猫的爪子很可爱。",
+        "pinyin": "Xiǎomāo de zhuǎzi hěn kě'ài.",
+        "arti": "Cakar anak kucing itu lucu."
+      }
+    },
+    {
+      "hanzi": "腔",
+      "pinyin": "qiāng",
+      "arti": "rongga",
+      "contoh": {
+        "hanzi": "医生检查了他的口腔。",
+        "pinyin": "Yīshēng jiǎnchá le tā de kǒuqiāng.",
+        "arti": "Dokter memeriksa rongga mulutnya."
+      },
+      "audio": "suku/qiang1"
+    }
+  ]
+}
