@@ -1,0 +1,328 @@
+{
+  "id": "idiom-usaha",
+  "judul": "Idiom usaha dan kerja sama",
+  "ringkasan": "Tekun, bersatu, dan mencari jalan.",
+  "tataBahasa": [
+    {
+      "judul": "Tidak boleh menyerah dengan 不能半途而废",
+      "pola": "不 能 / 不 要 + idiom",
+      "isi": "Idiom bermakna buruk sering dipakai dengan 不能 atau 不要 sebagai nasihat.",
+      "contoh": [
+        {
+          "hanzi": "学习不能半途而废。",
+          "pinyin": "Xuéxí bù néng bàntú'érfèi.",
+          "arti": "Belajar tidak boleh berhenti di tengah jalan."
+        },
+        {
+          "hanzi": "做事不能随心所欲。",
+          "pinyin": "Zuò shì bù néng suíxīnsuǒyù.",
+          "arti": "Bekerja tidak boleh semau hati."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "半途而废",
+      "pinyin": "bàntú'érfèi",
+      "arti": "berhenti di tengah jalan",
+      "contoh": {
+        "hanzi": "学外语不能半途而废。",
+        "pinyin": "Xué wàiyǔ bù néng bàntú'érfèi.",
+        "arti": "Belajar bahasa asing tidak boleh berhenti di tengah jalan."
+      },
+      "audio": "kata/534a-9014-800c-5e9f"
+    },
+    {
+      "hanzi": "东奔西走",
+      "pinyin": "dōngbēn-xīzǒu",
+      "arti": "lari ke sana kemari",
+      "contoh": {
+        "hanzi": "他为生意东奔西走。",
+        "pinyin": "Tā wèi shēngyi dōngbēn-xīzǒu.",
+        "arti": "Dia ke sana kemari demi usahanya."
+      },
+      "audio": "kata/4e1c-5954-897f-8d70"
+    },
+    {
+      "hanzi": "集思广益",
+      "pinyin": "jísī-guǎngyì",
+      "arti": "mengumpulkan gagasan banyak orang",
+      "contoh": {
+        "hanzi": "我们开会集思广益。",
+        "pinyin": "Wǒmen kāihuì jísī-guǎngyì.",
+        "arti": "Kami rapat untuk mengumpulkan gagasan."
+      }
+    },
+    {
+      "hanzi": "急中生智",
+      "pinyin": "jízhōng-shēngzhì",
+      "arti": "dapat akal saat terdesak",
+      "contoh": {
+        "hanzi": "他急中生智，救了大家。",
+        "pinyin": "Tā jízhōng-shēngzhì, jiù le dàjiā.",
+        "arti": "Dalam keadaan terdesak dia mendapat akal dan menyelamatkan semua orang."
+      }
+    },
+    {
+      "hanzi": "精打细算",
+      "pinyin": "jīngdǎ-xìsuàn",
+      "arti": "berhitung cermat",
+      "contoh": {
+        "hanzi": "妈妈花钱精打细算。",
+        "pinyin": "Māma huā qián jīngdǎ-xìsuàn.",
+        "arti": "Ibu berhitung cermat dalam membelanjakan uang."
+      },
+      "audio": "kata/7cbe-6253-7ec6-7b97"
+    },
+    {
+      "hanzi": "居安思危",
+      "pinyin": "jū'ān-sīwēi",
+      "arti": "waspada di masa tenang",
+      "contoh": {
+        "hanzi": "我们要居安思危。",
+        "pinyin": "Wǒmen yào jū'ān-sīwēi.",
+        "arti": "Kita harus waspada di masa tenang."
+      }
+    },
+    {
+      "hanzi": "来之不易",
+      "pinyin": "láizhī-búyì",
+      "arti": "tidak mudah didapat",
+      "contoh": {
+        "hanzi": "今天的幸福来之不易。",
+        "pinyin": "Jīntiān de xìngfú láizhī-búyì.",
+        "arti": "Kebahagiaan hari ini tidak mudah didapat."
+      }
+    },
+    {
+      "hanzi": "乐此不疲",
+      "pinyin": "lècǐ-bùpí",
+      "arti": "menikmatinya tanpa lelah",
+      "contoh": {
+        "hanzi": "他天天画画，乐此不疲。",
+        "pinyin": "Tā tiāntiān huàhuà, lècǐ-bùpí.",
+        "arti": "Dia menggambar setiap hari dan menikmatinya tanpa lelah."
+      }
+    },
+    {
+      "hanzi": "力所能及",
+      "pinyin": "lìsuǒnéngjí",
+      "arti": "sebatas kemampuan",
+      "contoh": {
+        "hanzi": "孩子应该做力所能及的家务。",
+        "pinyin": "Háizi yīnggāi zuò lìsuǒnéngjí de jiāwù.",
+        "arti": "Anak harus mengerjakan pekerjaan rumah sebatas kemampuannya."
+      },
+      "audio": "kata/529b-6240-80fd-53ca"
+    },
+    {
+      "hanzi": "灵机一动",
+      "pinyin": "língjī-yídòng",
+      "arti": "tiba-tiba mendapat ide",
+      "contoh": {
+        "hanzi": "他灵机一动，想出了办法。",
+        "pinyin": "Tā língjī-yídòng, xiǎng chū le bànfǎ.",
+        "arti": "Dia tiba-tiba mendapat ide dan menemukan cara."
+      }
+    },
+    {
+      "hanzi": "面面俱到",
+      "pinyin": "miànmiàn-jùdào",
+      "arti": "memperhatikan semua segi",
+      "contoh": {
+        "hanzi": "计划不可能面面俱到。",
+        "pinyin": "Jìhuà bù kěnéng miànmiàn-jùdào.",
+        "arti": "Rencana tidak mungkin mencakup semua segi."
+      },
+      "audio": "kata/9762-9762-4ff1-5230"
+    },
+    {
+      "hanzi": "齐心协力",
+      "pinyin": "qíxīn-xiélì",
+      "arti": "bersatu hati",
+      "contoh": {
+        "hanzi": "大家齐心协力完成了任务。",
+        "pinyin": "Dàjiā qíxīn-xiélì wánchéng le rènwu.",
+        "arti": "Semua bersatu hati menyelesaikan tugas."
+      }
+    },
+    {
+      "hanzi": "千方百计",
+      "pinyin": "qiānfāng-bǎijì",
+      "arti": "dengan seribu satu cara",
+      "contoh": {
+        "hanzi": "他千方百计地帮助我。",
+        "pinyin": "Tā qiānfāng-bǎijì de bāngzhù wǒ.",
+        "arti": "Dia membantu saya dengan seribu satu cara."
+      },
+      "audio": "kata/5343-65b9-767e-8ba1"
+    },
+    {
+      "hanzi": "前赴后继",
+      "pinyin": "qiánfù-hòujì",
+      "arti": "maju silih berganti (berjuang)",
+      "contoh": {
+        "hanzi": "科学家们前赴后继地研究这个问题。",
+        "pinyin": "Kēxuéjiāmen qiánfù-hòujì de yánjiū zhè gè wèntí.",
+        "arti": "Para ilmuwan silih berganti meneliti masalah ini."
+      },
+      "audio": "kata/524d-8d74-540e-7ee7"
+    },
+    {
+      "hanzi": "轻而易举",
+      "pinyin": "qīng'éryìjǔ",
+      "arti": "sangat gampang",
+      "contoh": {
+        "hanzi": "他轻而易举地赢了。",
+        "pinyin": "Tā qīng'éryìjǔ de yíng le.",
+        "arti": "Dia menang dengan sangat gampang."
+      }
+    },
+    {
+      "hanzi": "任重道远",
+      "pinyin": "rènzhòng-dàoyuǎn",
+      "arti": "tugas berat dan jalan masih panjang",
+      "contoh": {
+        "hanzi": "保护环境任重道远。",
+        "pinyin": "Bǎohù huánjìng rènzhòng-dàoyuǎn.",
+        "arti": "Melindungi lingkungan adalah tugas berat yang masih panjang."
+      }
+    },
+    {
+      "hanzi": "身不由己",
+      "pinyin": "shēnbùyóujǐ",
+      "arti": "terpaksa di luar kehendak",
+      "contoh": {
+        "hanzi": "他加班也是身不由己。",
+        "pinyin": "Tā jiābān yě shì shēnbùyóujǐ.",
+        "arti": "Dia lembur juga karena terpaksa."
+      }
+    },
+    {
+      "hanzi": "实事求是",
+      "pinyin": "shíshì-qiúshì",
+      "arti": "berdasarkan kenyataan",
+      "contoh": {
+        "hanzi": "写报告要实事求是。",
+        "pinyin": "Xiě bàogào yào shíshì-qiúshì.",
+        "arti": "Menulis laporan harus berdasarkan kenyataan."
+      },
+      "audio": "kata/5b9e-4e8b-6c42-662f"
+    },
+    {
+      "hanzi": "随心所欲",
+      "pinyin": "suíxīnsuǒyù",
+      "arti": "semau hati",
+      "contoh": {
+        "hanzi": "在学校不能随心所欲。",
+        "pinyin": "Zài xuéxiào bù néng suíxīnsuǒyù.",
+        "arti": "Di sekolah tidak boleh semau hati."
+      }
+    },
+    {
+      "hanzi": "同舟共济",
+      "pinyin": "tóngzhōu-gòngjì",
+      "arti": "senasib sepenanggungan",
+      "contoh": {
+        "hanzi": "困难时我们要同舟共济。",
+        "pinyin": "Kùnnan shí wǒmen yào tóngzhōu-gòngjì.",
+        "arti": "Di masa sulit kita harus senasib sepenanggungan."
+      }
+    },
+    {
+      "hanzi": "想方设法",
+      "pinyin": "xiǎngfāng-shèfǎ",
+      "arti": "mencari berbagai jalan",
+      "contoh": {
+        "hanzi": "妈妈想方设法让孩子吃菜。",
+        "pinyin": "Māma xiǎngfāng-shèfǎ ràng háizi chī cài.",
+        "arti": "Ibu mencari berbagai jalan supaya anaknya makan sayur."
+      },
+      "audio": "kata/60f3-65b9-8bbe-6cd5"
+    },
+    {
+      "hanzi": "小菜一碟",
+      "pinyin": "xiǎocài-yìdié",
+      "arti": "perkara enteng",
+      "contoh": {
+        "hanzi": "做蛋炒饭对他是小菜一碟。",
+        "pinyin": "Zuò dànchǎofàn duì tā shì xiǎocài-yìdié.",
+        "arti": "Membuat nasi goreng telur baginya perkara enteng."
+      }
+    },
+    {
+      "hanzi": "循序渐进",
+      "pinyin": "xúnxù-jiànjìn",
+      "arti": "bertahap sesuai urutan",
+      "contoh": {
+        "hanzi": "学汉字要循序渐进。",
+        "pinyin": "Xué Hànzì yào xúnxù-jiànjìn.",
+        "arti": "Belajar aksara Han harus bertahap."
+      },
+      "audio": "kata/5faa-5e8f-6e10-8fdb"
+    },
+    {
+      "hanzi": "再接再厉",
+      "pinyin": "zàijiē-zàilì",
+      "arti": "terus berupaya lebih giat",
+      "contoh": {
+        "hanzi": "你做得很好，要再接再厉。",
+        "pinyin": "Nǐ zuò de hěn hǎo, yào zàijiē-zàilì.",
+        "arti": "Kerjamu bagus, teruslah berupaya lebih giat."
+      }
+    },
+    {
+      "hanzi": "争分夺秒",
+      "pinyin": "zhēngfēn-duómiǎo",
+      "arti": "berpacu dengan waktu",
+      "contoh": {
+        "hanzi": "医生争分夺秒地救人。",
+        "pinyin": "Yīshēng zhēngfēn-duómiǎo de jiù rén.",
+        "arti": "Dokter berpacu dengan waktu menyelamatkan orang."
+      }
+    },
+    {
+      "hanzi": "争先恐后",
+      "pinyin": "zhēngxiān-kǒnghòu",
+      "arti": "berebut menjadi yang pertama",
+      "contoh": {
+        "hanzi": "孩子们争先恐后地回答问题。",
+        "pinyin": "Háizimen zhēngxiān-kǒnghòu de huídá wèntí.",
+        "arti": "Anak-anak berebut menjawab pertanyaan."
+      },
+      "audio": "kata/4e89-5148-6050-540e"
+    },
+    {
+      "hanzi": "众志成城",
+      "pinyin": "zhòngzhì-chéngchéng",
+      "arti": "persatuan membentuk kekuatan",
+      "contoh": {
+        "hanzi": "只要众志成城，就没有过不去的难关。",
+        "pinyin": "Zhǐyào zhòngzhì-chéngchéng, jiù méi yǒu guò bú qù de nánguān.",
+        "arti": "Asal bersatu, tidak ada masa sulit yang tidak bisa dilewati."
+      }
+    },
+    {
+      "hanzi": "自力更生",
+      "pinyin": "zìlì-gēngshēng",
+      "arti": "berdiri di atas kaki sendiri",
+      "contoh": {
+        "hanzi": "他从小就自力更生。",
+        "pinyin": "Tā cóngxiǎo jiù zìlì-gēngshēng.",
+        "arti": "Sejak kecil dia berdiri di atas kaki sendiri."
+      },
+      "audio": "kata/81ea-529b-66f4-751f"
+    },
+    {
+      "hanzi": "足不出户",
+      "pinyin": "zúbùchūhù",
+      "arti": "tidak keluar rumah",
+      "contoh": {
+        "hanzi": "现在足不出户也能买东西。",
+        "pinyin": "Xiànzài zúbùchūhù yě néng mǎi dōngxi.",
+        "arti": "Sekarang tanpa keluar rumah pun bisa berbelanja."
+      }
+    }
+  ]
+}

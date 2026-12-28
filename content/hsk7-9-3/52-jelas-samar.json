@@ -1,0 +1,234 @@
+{
+  "id": "jelas-samar",
+  "judul": "Jelas dan samar",
+  "ringkasan": "Mudah dipahami, lancar, atau kabur.",
+  "tataBahasa": [
+    {
+      "judul": "Hasil yang jelas dengan 透彻",
+      "pola": "kata kerja + 得 + 透彻 / 流畅 / 含糊",
+      "isi": "Sifat ini menilai mutu ucapan atau pemahaman. Letakkan setelah 得.",
+      "contoh": [
+        {
+          "hanzi": "他分析得很透彻。",
+          "pinyin": "Tā fēnxī de hěn tòuchè.",
+          "arti": "Analisisnya tuntas."
+        },
+        {
+          "hanzi": "你说得太含糊了。",
+          "pinyin": "Nǐ shuō de tài hánhu le.",
+          "arti": "Ucapanmu terlalu kabur."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "纯粹",
+      "pinyin": "chúncuì",
+      "arti": "murni; semata-mata",
+      "contoh": {
+        "hanzi": "这纯粹是一个误会。",
+        "pinyin": "Zhè chúncuì shì yí gè wùhuì.",
+        "arti": "Ini semata-mata salah paham."
+      },
+      "audio": "kata/7eaf-7cb9"
+    },
+    {
+      "hanzi": "粗略",
+      "pinyin": "cūlüè",
+      "arti": "kasar (perkiraan)",
+      "contoh": {
+        "hanzi": "我粗略地算了一下，要五千块。",
+        "pinyin": "Wǒ cūlüè de suàn le yíxià, yào wǔqiān kuài.",
+        "arti": "Saya hitung kasar, perlu lima ribu yuan."
+      }
+    },
+    {
+      "hanzi": "当众",
+      "pinyin": "dāngzhòng",
+      "arti": "di depan umum",
+      "contoh": {
+        "hanzi": "老师当众表扬了他。",
+        "pinyin": "Lǎoshī dāngzhòng biǎoyáng le tā.",
+        "arti": "Guru memujinya di depan umum."
+      }
+    },
+    {
+      "hanzi": "分明",
+      "pinyin": "fēnmíng",
+      "arti": "jelas terpisah; nyata-nyata",
+      "contoh": {
+        "hanzi": "这里四季分明。",
+        "pinyin": "Zhèlǐ sìjì fēnmíng.",
+        "arti": "Di sini empat musim jelas terpisah."
+      },
+      "audio": "kata/5206-660e"
+    },
+    {
+      "hanzi": "含糊",
+      "pinyin": "hánhu",
+      "arti": "tidak tegas; kabur",
+      "contoh": {
+        "hanzi": "他的回答很含糊。",
+        "pinyin": "Tā de huídá hěn hánhu.",
+        "arti": "Jawabannya tidak tegas."
+      },
+      "audio": "kata/542b-7cca"
+    },
+    {
+      "hanzi": "简易",
+      "pinyin": "jiǎnyì",
+      "arti": "sederhana dan mudah",
+      "contoh": {
+        "hanzi": "这是一种简易的方法。",
+        "pinyin": "Zhè shì yì zhǒng jiǎnyì de fāngfǎ.",
+        "arti": "Ini cara yang sederhana dan mudah."
+      },
+      "audio": "kata/7b80-6613"
+    },
+    {
+      "hanzi": "紧凑",
+      "pinyin": "jǐncòu",
+      "arti": "padat (jadwal)",
+      "contoh": {
+        "hanzi": "今天的安排很紧凑。",
+        "pinyin": "Jīntiān de ānpái hěn jǐncòu.",
+        "arti": "Jadwal hari ini padat."
+      }
+    },
+    {
+      "hanzi": "宽泛",
+      "pinyin": "kuānfàn",
+      "arti": "terlalu luas (cakupan)",
+      "contoh": {
+        "hanzi": "这个题目太宽泛了。",
+        "pinyin": "Zhè gè tímù tài kuānfàn le.",
+        "arti": "Judul ini terlalu luas."
+      }
+    },
+    {
+      "hanzi": "流畅",
+      "pinyin": "liúchàng",
+      "arti": "mengalir lancar",
+      "contoh": {
+        "hanzi": "他的中文说得很流畅。",
+        "pinyin": "Tā de Zhōngwén shuō de hěn liúchàng.",
+        "arti": "Bahasa Mandarinnya mengalir lancar."
+      }
+    },
+    {
+      "hanzi": "笼统",
+      "pinyin": "lǒngtǒng",
+      "arti": "umum tanpa rincian",
+      "contoh": {
+        "hanzi": "你说得太笼统了。",
+        "pinyin": "Nǐ shuō de tài lǒngtǒng le.",
+        "arti": "Penjelasanmu terlalu umum."
+      }
+    },
+    {
+      "hanzi": "明朗",
+      "pinyin": "mínglǎng",
+      "arti": "terang; mulai jelas",
+      "contoh": {
+        "hanzi": "情况慢慢明朗了。",
+        "pinyin": "Qíngkuàng mànmàn mínglǎng le.",
+        "arti": "Keadaannya perlahan mulai jelas."
+      }
+    },
+    {
+      "hanzi": "浅显",
+      "pinyin": "qiǎnxiǎn",
+      "arti": "gampang dimengerti",
+      "contoh": {
+        "hanzi": "这本书的内容很浅显。",
+        "pinyin": "Zhè běn shū de nèiróng hěn qiǎnxiǎn.",
+        "arti": "Isi buku ini gampang dimengerti."
+      }
+    },
+    {
+      "hanzi": "深奥",
+      "pinyin": "shēn'ào",
+      "arti": "rumit dan mendalam",
+      "contoh": {
+        "hanzi": "这个道理太深奥了。",
+        "pinyin": "Zhè gè dàolǐ tài shēn'ào le.",
+        "arti": "Teori ini terlalu rumit."
+      },
+      "audio": "kata/6df1-5965"
+    },
+    {
+      "hanzi": "生硬",
+      "pinyin": "shēngyìng",
+      "arti": "kaku (gaya)",
+      "contoh": {
+        "hanzi": "他的翻译有点儿生硬。",
+        "pinyin": "Tā de fānyì yǒudiǎnr shēngyìng.",
+        "arti": "Terjemahannya agak kaku."
+      }
+    },
+    {
+      "hanzi": "顺畅",
+      "pinyin": "shùnchàng",
+      "arti": "lancar tanpa hambatan",
+      "contoh": {
+        "hanzi": "今天路上很顺畅。",
+        "pinyin": "Jīntiān lù shang hěn shùnchàng.",
+        "arti": "Hari ini jalanan lancar."
+      }
+    },
+    {
+      "hanzi": "通畅",
+      "pinyin": "tōngchàng",
+      "arti": "tidak tersumbat",
+      "contoh": {
+        "hanzi": "多喝水，血液才通畅。",
+        "pinyin": "Duō hē shuǐ, xuèyè cái tōngchàng.",
+        "arti": "Banyak minum air supaya darah mengalir lancar."
+      }
+    },
+    {
+      "hanzi": "透彻",
+      "pinyin": "tòuchè",
+      "arti": "tuntas (pemahaman)",
+      "contoh": {
+        "hanzi": "老师讲得很透彻。",
+        "pinyin": "Lǎoshī jiǎng de hěn tòuchè.",
+        "arti": "Guru menjelaskan dengan tuntas."
+      },
+      "audio": "kata/900f-5f7b"
+    },
+    {
+      "hanzi": "玄",
+      "pinyin": "xuán",
+      "arti": "sulit dicerna; mistis",
+      "contoh": {
+        "hanzi": "你说得太玄了，我听不懂。",
+        "pinyin": "Nǐ shuō de tài xuán le, wǒ tīng bù dǒng.",
+        "arti": "Ucapanmu terlalu mistis, saya tidak mengerti."
+      },
+      "audio": "suku/xuan2"
+    },
+    {
+      "hanzi": "直观",
+      "pinyin": "zhíguān",
+      "arti": "langsung terlihat; visual",
+      "contoh": {
+        "hanzi": "图片比文字更直观。",
+        "pinyin": "Túpiàn bǐ wénzì gèng zhíguān.",
+        "arti": "Gambar lebih mudah ditangkap daripada tulisan."
+      }
+    },
+    {
+      "hanzi": "周密",
+      "pinyin": "zhōumì",
+      "arti": "teliti menyeluruh (rencana)",
+      "contoh": {
+        "hanzi": "他们的计划很周密。",
+        "pinyin": "Tāmen de jìhuà hěn zhōumì.",
+        "arti": "Rencana mereka teliti dan menyeluruh."
+      },
+      "audio": "kata/5468-5bc6"
+    }
+  ]
+}

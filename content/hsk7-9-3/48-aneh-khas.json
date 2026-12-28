@@ -1,0 +1,230 @@
+{
+  "id": "aneh-khas",
+  "judul": "Aneh dan khas",
+  "ringkasan": "Unik, langka, dan tidak biasa.",
+  "tataBahasa": [
+    {
+      "judul": "Agak dengan 有点儿",
+      "pola": "有点儿 + sifat yang kurang disukai",
+      "isi": "有点儿 biasanya untuk penilaian negatif. Untuk perbandingan, pakai sifat + 一点儿.",
+      "contoh": [
+        {
+          "hanzi": "这个问题有点儿古怪。",
+          "pinyin": "Zhè gè wèntí yǒudiǎnr gǔguài.",
+          "arti": "Pertanyaan ini agak ganjil."
+        },
+        {
+          "hanzi": "今天的天气有点儿反常。",
+          "pinyin": "Jīntiān de tiānqì yǒudiǎnr fǎncháng.",
+          "arti": "Cuaca hari ini agak tidak biasa."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "本色",
+      "pinyin": "běnsè",
+      "arti": "warna asli; jati diri",
+      "contoh": {
+        "hanzi": "他成名后没有失去本色。",
+        "pinyin": "Tā chéngmíng hòu méi yǒu shīqù běnsè.",
+        "arti": "Setelah terkenal, dia tidak kehilangan jati dirinya."
+      }
+    },
+    {
+      "hanzi": "独家",
+      "pinyin": "dújiā",
+      "arti": "eksklusif",
+      "contoh": {
+        "hanzi": "这是我们报纸的独家新闻。",
+        "pinyin": "Zhè shì wǒmen bàozhǐ de dújiā xīnwén.",
+        "arti": "Ini berita eksklusif koran kami."
+      }
+    },
+    {
+      "hanzi": "独一无二",
+      "pinyin": "dúyī-wú'èr",
+      "arti": "satu-satunya di dunia",
+      "contoh": {
+        "hanzi": "每个人都是独一无二的。",
+        "pinyin": "Měi gè rén dōu shì dúyī-wú'èr de.",
+        "arti": "Setiap orang itu satu-satunya di dunia."
+      }
+    },
+    {
+      "hanzi": "反常",
+      "pinyin": "fǎncháng",
+      "arti": "tidak seperti biasanya",
+      "contoh": {
+        "hanzi": "最近天气很反常。",
+        "pinyin": "Zuìjìn tiānqì hěn fǎncháng.",
+        "arti": "Cuaca belakangan ini tidak seperti biasanya."
+      },
+      "audio": "kata/53cd-5e38"
+    },
+    {
+      "hanzi": "古怪",
+      "pinyin": "gǔguài",
+      "arti": "ganjil",
+      "contoh": {
+        "hanzi": "他的脾气有点儿古怪。",
+        "pinyin": "Tā de píqi yǒudiǎnr gǔguài.",
+        "arti": "Tabiatnya agak ganjil."
+      },
+      "audio": "kata/53e4-602a"
+    },
+    {
+      "hanzi": "滑稽",
+      "pinyin": "huájī",
+      "arti": "kocak",
+      "contoh": {
+        "hanzi": "他的样子很滑稽。",
+        "pinyin": "Tā de yàngzi hěn huájī.",
+        "arti": "Penampilannya kocak."
+      }
+    },
+    {
+      "hanzi": "荒诞",
+      "pinyin": "huāngdàn",
+      "arti": "mustahil dan aneh",
+      "contoh": {
+        "hanzi": "这是一个荒诞的故事。",
+        "pinyin": "Zhè shì yí gè huāngdàn de gùshi.",
+        "arti": "Ini cerita yang mustahil dan aneh."
+      }
+    },
+    {
+      "hanzi": "离奇",
+      "pinyin": "líqí",
+      "arti": "penuh misteri",
+      "contoh": {
+        "hanzi": "案子的经过很离奇。",
+        "pinyin": "Ànzi de jīngguò hěn líqí.",
+        "arti": "Jalannya kasus itu penuh misteri."
+      }
+    },
+    {
+      "hanzi": "难得一见",
+      "pinyin": "nándé yí jiàn",
+      "arti": "jarang terlihat",
+      "contoh": {
+        "hanzi": "这是难得一见的美景。",
+        "pinyin": "Zhè shì nándé yí jiàn de měijǐng.",
+        "arti": "Ini pemandangan yang jarang terlihat."
+      }
+    },
+    {
+      "hanzi": "蹊跷",
+      "pinyin": "qīqiao",
+      "arti": "janggal",
+      "contoh": {
+        "hanzi": "这件事有点儿蹊跷。",
+        "pinyin": "Zhè jiàn shì yǒudiǎnr qīqiao.",
+        "arti": "Hal ini agak janggal."
+      }
+    },
+    {
+      "hanzi": "奇观",
+      "pinyin": "qíguān",
+      "arti": "pemandangan menakjubkan",
+      "contoh": {
+        "hanzi": "这是世界八大奇观之一。",
+        "pinyin": "Zhè shì shìjiè bā dà qíguān zhī yī.",
+        "arti": "Ini salah satu dari delapan keajaiban dunia."
+      }
+    },
+    {
+      "hanzi": "奇妙",
+      "pinyin": "qímiào",
+      "arti": "ajaib",
+      "contoh": {
+        "hanzi": "大自然真奇妙。",
+        "pinyin": "Dàzìrán zhēn qímiào.",
+        "arti": "Alam sungguh ajaib."
+      },
+      "audio": "kata/5947-5999"
+    },
+    {
+      "hanzi": "奇特",
+      "pinyin": "qítè",
+      "arti": "aneh dan istimewa",
+      "contoh": {
+        "hanzi": "这种花的样子很奇特。",
+        "pinyin": "Zhè zhǒng huā de yàngzi hěn qítè.",
+        "arti": "Bentuk bunga ini aneh dan istimewa."
+      },
+      "audio": "kata/5947-7279"
+    },
+    {
+      "hanzi": "特例",
+      "pinyin": "tèlì",
+      "arti": "kasus khusus",
+      "contoh": {
+        "hanzi": "这是一个特例，不能算。",
+        "pinyin": "Zhè shì yí gè tèlì, bù néng suàn.",
+        "arti": "Ini kasus khusus, tidak bisa dihitung."
+      }
+    },
+    {
+      "hanzi": "特制",
+      "pinyin": "tèzhì",
+      "arti": "dibuat khusus",
+      "contoh": {
+        "hanzi": "这是特制的蛋糕。",
+        "pinyin": "Zhè shì tèzhì de dàngāo.",
+        "arti": "Ini kue yang dibuat khusus."
+      }
+    },
+    {
+      "hanzi": "特质",
+      "pinyin": "tèzhì",
+      "arti": "sifat khas",
+      "contoh": {
+        "hanzi": "耐心是好老师的特质。",
+        "pinyin": "Nàixīn shì hǎo lǎoshī de tèzhì.",
+        "arti": "Kesabaran adalah sifat khas guru yang baik."
+      }
+    },
+    {
+      "hanzi": "突兀",
+      "pinyin": "tūwù",
+      "arti": "mendadak mencuat; tidak menyatu",
+      "contoh": {
+        "hanzi": "这句话放在这里很突兀。",
+        "pinyin": "Zhè jù huà fàng zài zhèlǐ hěn tūwù.",
+        "arti": "Kalimat ini terasa tidak menyatu di sini."
+      }
+    },
+    {
+      "hanzi": "稀罕",
+      "pinyin": "xīhan",
+      "arti": "langka dan berharga",
+      "contoh": {
+        "hanzi": "在这里，下雪很稀罕。",
+        "pinyin": "Zài zhèlǐ, xiàxuě hěn xīhan.",
+        "arti": "Di sini salju itu langka."
+      }
+    },
+    {
+      "hanzi": "稀奇",
+      "pinyin": "xīqí",
+      "arti": "tidak lazim",
+      "contoh": {
+        "hanzi": "这种事一点儿也不稀奇。",
+        "pinyin": "Zhè zhǒng shì yìdiǎnr yě bù xīqí.",
+        "arti": "Hal seperti ini sama sekali tidak aneh."
+      }
+    },
+    {
+      "hanzi": "新奇",
+      "pinyin": "xīnqí",
+      "arti": "baru dan menarik",
+      "contoh": {
+        "hanzi": "孩子觉得什么都很新奇。",
+        "pinyin": "Háizi juéde shénme dōu hěn xīnqí.",
+        "arti": "Bagi anak-anak, segalanya terasa baru dan menarik."
+      }
+    }
+  ]
+}

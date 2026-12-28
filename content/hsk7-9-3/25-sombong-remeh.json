@@ -1,0 +1,367 @@
+{
+  "id": "sombong-remeh",
+  "judul": "Sombong dan meremehkan",
+  "ringkasan": "Pamer, asal-asalan, dan memandang rendah.",
+  "tataBahasa": [
+    {
+      "judul": "Selalu dengan 总是",
+      "pola": "总是 + kebiasaan",
+      "isi": "总是 menyebut kebiasaan yang terus berulang, sering dengan nada mengeluh.",
+      "contoh": [
+        {
+          "hanzi": "他总是炫耀自己的手机。",
+          "pinyin": "Tā zǒngshì xuànyào zìjǐ de shǒujī.",
+          "arti": "Dia selalu pamer ponselnya."
+        },
+        {
+          "hanzi": "你总是小看我。",
+          "pinyin": "Nǐ zǒngshì xiǎokàn wǒ.",
+          "arti": "Kamu selalu memandang saya sebelah mata."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "大大咧咧",
+      "pinyin": "dàdaliēliē",
+      "arti": "cuek dan ceroboh",
+      "contoh": {
+        "hanzi": "他大大咧咧，常常丢东西。",
+        "pinyin": "Tā dàdaliēliē, chángcháng diū dōngxi.",
+        "arti": "Dia cuek dan ceroboh, sering kehilangan barang."
+      }
+    },
+    {
+      "hanzi": "敷衍",
+      "pinyin": "fūyǎn",
+      "arti": "asal-asalan",
+      "contoh": {
+        "hanzi": "他只是敷衍我几句。",
+        "pinyin": "Tā zhǐ shì fūyǎn wǒ jǐ jù.",
+        "arti": "Dia hanya menjawab saya asal-asalan."
+      },
+      "audio": "kata/6577-884d"
+    },
+    {
+      "hanzi": "浮躁",
+      "pinyin": "fúzào",
+      "arti": "gelisah dan tidak sabaran",
+      "contoh": {
+        "hanzi": "学习时心里不要浮躁。",
+        "pinyin": "Xuéxí shí xīnli bú yào fúzào.",
+        "arti": "Waktu belajar jangan gelisah dan tidak sabaran."
+      }
+    },
+    {
+      "hanzi": "高调",
+      "pinyin": "gāodiào",
+      "arti": "suka tampil mencolok",
+      "contoh": {
+        "hanzi": "他做事很高调。",
+        "pinyin": "Tā zuò shì hěn gāodiào.",
+        "arti": "Dia suka tampil mencolok."
+      }
+    },
+    {
+      "hanzi": "急功近利",
+      "pinyin": "jígōng-jìnlì",
+      "arti": "mengejar hasil instan",
+      "contoh": {
+        "hanzi": "教育不能急功近利。",
+        "pinyin": "Jiàoyù bù néng jígōng-jìnlì.",
+        "arti": "Pendidikan tidak boleh mengejar hasil instan."
+      }
+    },
+    {
+      "hanzi": "夸耀",
+      "pinyin": "kuāyào",
+      "arti": "membanggakan diri",
+      "contoh": {
+        "hanzi": "他常夸耀自己的成绩。",
+        "pinyin": "Tā cháng kuāyào zìjǐ de chéngjì.",
+        "arti": "Dia sering membanggakan nilainya."
+      }
+    },
+    {
+      "hanzi": "盲目",
+      "pinyin": "mángmù",
+      "arti": "membabi buta",
+      "contoh": {
+        "hanzi": "不要盲目相信广告。",
+        "pinyin": "Bú yào mángmù xiāngxìn guǎnggào.",
+        "arti": "Jangan percaya iklan secara membabi buta."
+      },
+      "audio": "kata/76f2-76ee"
+    },
+    {
+      "hanzi": "目中无人",
+      "pinyin": "mùzhōng-wúrén",
+      "arti": "tidak memandang orang lain",
+      "contoh": {
+        "hanzi": "他骄傲得目中无人。",
+        "pinyin": "Tā jiāo'ào de mùzhōng-wúrén.",
+        "arti": "Dia sombong sampai tidak memandang orang lain."
+      },
+      "audio": "kata/76ee-4e2d-65e0-4eba"
+    },
+    {
+      "hanzi": "神气",
+      "pinyin": "shénqì",
+      "arti": "berlagak; gagah",
+      "contoh": {
+        "hanzi": "他穿上新衣服，很神气。",
+        "pinyin": "Tā chuān shàng xīn yīfu, hěn shénqì.",
+        "arti": "Dia memakai baju baru dan tampak gagah."
+      },
+      "audio": "kata/795e-6c14"
+    },
+    {
+      "hanzi": "盛气凌人",
+      "pinyin": "shèngqì-língrén",
+      "arti": "arogan",
+      "contoh": {
+        "hanzi": "他说话盛气凌人，没人喜欢。",
+        "pinyin": "Tā shuōhuà shèngqì-língrén, méi rén xǐhuan.",
+        "arti": "Bicaranya arogan, tidak ada yang suka."
+      }
+    },
+    {
+      "hanzi": "世故",
+      "pinyin": "shìgù",
+      "arti": "pandai menyesuaikan diri (licin)",
+      "contoh": {
+        "hanzi": "他年轻，却很世故。",
+        "pinyin": "Tā niánqīng, què hěn shìgù.",
+        "arti": "Dia muda, tetapi licin dalam pergaulan."
+      }
+    },
+    {
+      "hanzi": "松懈",
+      "pinyin": "sōngxiè",
+      "arti": "lengah",
+      "contoh": {
+        "hanzi": "考试前不能松懈。",
+        "pinyin": "Kǎoshì qián bù néng sōngxiè.",
+        "arti": "Sebelum ujian tidak boleh lengah."
+      }
+    },
+    {
+      "hanzi": "偷懒",
+      "pinyin": "tōulǎn",
+      "arti": "bermalas-malasan",
+      "contoh": {
+        "hanzi": "老板不在，他就偷懒。",
+        "pinyin": "Lǎobǎn bú zài, tā jiù tōulǎn.",
+        "arti": "Kalau bos tidak ada, dia bermalas-malasan."
+      }
+    },
+    {
+      "hanzi": "顽固",
+      "pinyin": "wángù",
+      "arti": "keras kepala",
+      "contoh": {
+        "hanzi": "他很顽固，不听别人的话。",
+        "pinyin": "Tā hěn wángù, bù tīng biérén de huà.",
+        "arti": "Dia keras kepala, tidak mau mendengar orang lain."
+      },
+      "audio": "kata/987d-56fa"
+    },
+    {
+      "hanzi": "狭隘",
+      "pinyin": "xiá'ài",
+      "arti": "picik",
+      "contoh": {
+        "hanzi": "他的思想有点儿狭隘。",
+        "pinyin": "Tā de sīxiǎng yǒudiǎnr xiá'ài.",
+        "arti": "Pikirannya agak picik."
+      },
+      "audio": "kata/72ed-9698"
+    },
+    {
+      "hanzi": "酗酒",
+      "pinyin": "xùjiǔ",
+      "arti": "mabuk-mabukan",
+      "contoh": {
+        "hanzi": "酗酒对身体和家庭都不好。",
+        "pinyin": "Xùjiǔ duì shēntǐ hé jiātíng dōu bù hǎo.",
+        "arti": "Mabuk-mabukan tidak baik bagi tubuh dan keluarga."
+      },
+      "audio": "kata/9157-9152"
+    },
+    {
+      "hanzi": "炫耀",
+      "pinyin": "xuànyào",
+      "arti": "pamer",
+      "contoh": {
+        "hanzi": "他喜欢炫耀自己的新车。",
+        "pinyin": "Tā xǐhuan xuànyào zìjǐ de xīn chē.",
+        "arti": "Dia suka pamer mobil barunya."
+      }
+    },
+    {
+      "hanzi": "要强",
+      "pinyin": "yàoqiáng",
+      "arti": "tidak mau kalah",
+      "contoh": {
+        "hanzi": "她从小就很要强。",
+        "pinyin": "Tā cóngxiǎo jiù hěn yàoqiáng.",
+        "arti": "Sejak kecil dia tidak mau kalah."
+      }
+    },
+    {
+      "hanzi": "张扬",
+      "pinyin": "zhāngyáng",
+      "arti": "menggembar-gemborkan",
+      "contoh": {
+        "hanzi": "这件事不要张扬。",
+        "pinyin": "Zhè jiàn shì bú yào zhāngyáng.",
+        "arti": "Hal ini jangan digembar-gemborkan."
+      }
+    },
+    {
+      "hanzi": "自以为是",
+      "pinyin": "zìyǐwéishì",
+      "arti": "merasa paling benar",
+      "contoh": {
+        "hanzi": "他总是自以为是。",
+        "pinyin": "Tā zǒngshì zìyǐwéishì.",
+        "arti": "Dia selalu merasa paling benar."
+      }
+    },
+    {
+      "hanzi": "不屑",
+      "pinyin": "búxiè",
+      "arti": "menganggap rendah",
+      "contoh": {
+        "hanzi": "他不屑回答这种问题。",
+        "pinyin": "Tā búxiè huídá zhè zhǒng wèntí.",
+        "arti": "Dia menganggap rendah pertanyaan seperti ini."
+      }
+    },
+    {
+      "hanzi": "怠慢",
+      "pinyin": "dàimàn",
+      "arti": "menyambut dengan dingin",
+      "contoh": {
+        "hanzi": "对不起，怠慢您了。",
+        "pinyin": "Duìbuqǐ, dàimàn nín le.",
+        "arti": "Maaf, sambutan kami kurang ramah."
+      },
+      "audio": "kata/6020-6162"
+    },
+    {
+      "hanzi": "黑名单",
+      "pinyin": "hēimíngdān",
+      "arti": "daftar hitam",
+      "contoh": {
+        "hanzi": "他上了公司的黑名单。",
+        "pinyin": "Tā shàng le gōngsī de hēimíngdān.",
+        "arti": "Dia masuk daftar hitam perusahaan."
+      }
+    },
+    {
+      "hanzi": "践踏",
+      "pinyin": "jiàntà",
+      "arti": "menginjak-injak",
+      "contoh": {
+        "hanzi": "请不要践踏草地。",
+        "pinyin": "Qǐng bú yào jiàntà cǎodì.",
+        "arti": "Jangan menginjak-injak rumput."
+      },
+      "audio": "kata/8df5-8e0f"
+    },
+    {
+      "hanzi": "抹杀",
+      "pinyin": "mǒshā",
+      "arti": "menghapus (jasa)",
+      "contoh": {
+        "hanzi": "谁也不能抹杀他的成绩。",
+        "pinyin": "Shéi yě bù néng mǒshā tā de chéngjì.",
+        "arti": "Tidak ada yang bisa menghapus prestasinya."
+      },
+      "audio": "kata/62b9-6740"
+    },
+    {
+      "hanzi": "偏见",
+      "pinyin": "piānjiàn",
+      "arti": "prasangka",
+      "contoh": {
+        "hanzi": "我们不应该对别人有偏见。",
+        "pinyin": "Wǒmen bù yīnggāi duì biérén yǒu piānjiàn.",
+        "arti": "Kita tidak boleh punya prasangka terhadap orang lain."
+      },
+      "audio": "kata/504f-89c1"
+    },
+    {
+      "hanzi": "泼冷水",
+      "pinyin": "pō lěngshuǐ",
+      "arti": "mematahkan semangat",
+      "contoh": {
+        "hanzi": "别给他泼冷水。",
+        "pinyin": "Bié gěi tā pō lěngshuǐ.",
+        "arti": "Jangan mematahkan semangatnya."
+      }
+    },
+    {
+      "hanzi": "轻蔑",
+      "pinyin": "qīngmiè",
+      "arti": "menghina",
+      "contoh": {
+        "hanzi": "他轻蔑地看了我一眼。",
+        "pinyin": "Tā qīngmiè de kàn le wǒ yì yǎn.",
+        "arti": "Dia melirik saya dengan pandangan menghina."
+      }
+    },
+    {
+      "hanzi": "取笑",
+      "pinyin": "qǔxiào",
+      "arti": "mengolok-olok",
+      "contoh": {
+        "hanzi": "不要取笑别人的错误。",
+        "pinyin": "Bú yào qǔxiào biérén de cuòwù.",
+        "arti": "Jangan mengolok-olok kesalahan orang lain."
+      }
+    },
+    {
+      "hanzi": "失礼",
+      "pinyin": "shīlǐ",
+      "arti": "tidak sopan",
+      "contoh": {
+        "hanzi": "我来晚了，真是失礼。",
+        "pinyin": "Wǒ lái wǎn le, zhēn shì shīlǐ.",
+        "arti": "Saya datang terlambat, sungguh tidak sopan."
+      }
+    },
+    {
+      "hanzi": "唾弃",
+      "pinyin": "tuòqì",
+      "arti": "mencampakkan dengan jijik",
+      "contoh": {
+        "hanzi": "说假话的人会被大家唾弃。",
+        "pinyin": "Shuō jiǎhuà de rén huì bèi dàjiā tuòqì.",
+        "arti": "Orang yang suka berbohong akan dicampakkan semua orang."
+      }
+    },
+    {
+      "hanzi": "嫌弃",
+      "pinyin": "xiánqì",
+      "arti": "enggan karena tidak suka",
+      "contoh": {
+        "hanzi": "他从不嫌弃旧东西。",
+        "pinyin": "Tā cóng bù xiánqì jiù dōngxi.",
+        "arti": "Dia tidak pernah enggan memakai barang lama."
+      }
+    },
+    {
+      "hanzi": "小看",
+      "pinyin": "xiǎokàn",
+      "arti": "memandang sebelah mata",
+      "contoh": {
+        "hanzi": "别小看这个孩子。",
+        "pinyin": "Bié xiǎokàn zhè gè háizi.",
+        "arti": "Jangan memandang sebelah mata anak ini."
+      }
+    }
+  ]
+}

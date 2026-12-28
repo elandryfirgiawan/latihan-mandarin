@@ -1,0 +1,354 @@
+{
+  "id": "bukti-pengetahuan",
+  "judul": "Bukti dan pengetahuan",
+  "ringkasan": "Kebenaran, kepastian, dan wawasan.",
+  "tataBahasa": [
+    {
+      "judul": "Menganggap serius dengan 当真",
+      "pola": "把 + hal + 当真",
+      "isi": "当真 dibaca dàngzhēn dan berarti menganggap sungguhan. Sering dipakai dengan 别.",
+      "contoh": [
+        {
+          "hanzi": "别把他的话当真。",
+          "pinyin": "Bié bǎ tā de huà dàngzhēn.",
+          "arti": "Jangan menganggap serius ucapannya."
+        },
+        {
+          "hanzi": "孩子把故事当真了。",
+          "pinyin": "Háizi bǎ gùshi dàngzhēn le.",
+          "arti": "Anak itu menganggap cerita itu sungguhan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "出具",
+      "pinyin": "chūjù",
+      "arti": "mengeluarkan (surat)",
+      "contoh": {
+        "hanzi": "请医院出具证明。",
+        "pinyin": "Qǐng yīyuàn chūjù zhèngmíng.",
+        "arti": "Mintalah rumah sakit mengeluarkan surat keterangan."
+      }
+    },
+    {
+      "hanzi": "当真",
+      "pinyin": "dàngzhēn",
+      "arti": "menganggap serius",
+      "contoh": {
+        "hanzi": "我开玩笑的，你别当真。",
+        "pinyin": "Wǒ kāi wánxiào de, nǐ bié dàngzhēn.",
+        "arti": "Saya bercanda, jangan dianggap serius."
+      }
+    },
+    {
+      "hanzi": "第一手",
+      "pinyin": "dìyīshǒu",
+      "arti": "tangan pertama (sumber)",
+      "contoh": {
+        "hanzi": "这是第一手资料。",
+        "pinyin": "Zhè shì dìyīshǒu zīliào.",
+        "arti": "Ini data dari tangan pertama."
+      }
+    },
+    {
+      "hanzi": "断定",
+      "pinyin": "duàndìng",
+      "arti": "menyimpulkan dengan yakin",
+      "contoh": {
+        "hanzi": "医生断定他是感冒。",
+        "pinyin": "Yīshēng duàndìng tā shì gǎnmào.",
+        "arti": "Dokter yakin dia terkena flu."
+      },
+      "audio": "kata/65ad-5b9a"
+    },
+    {
+      "hanzi": "个案",
+      "pinyin": "gè'àn",
+      "arti": "kasus tersendiri",
+      "contoh": {
+        "hanzi": "这只是一个个案。",
+        "pinyin": "Zhè zhǐ shì yí gè gè'àn.",
+        "arti": "Ini hanya satu kasus tersendiri."
+      }
+    },
+    {
+      "hanzi": "见证",
+      "pinyin": "jiànzhèng",
+      "arti": "menjadi saksi",
+      "contoh": {
+        "hanzi": "这棵树见证了村子的变化。",
+        "pinyin": "Zhè kē shù jiànzhèng le cūnzi de biànhuà.",
+        "arti": "Pohon ini menjadi saksi perubahan desa."
+      }
+    },
+    {
+      "hanzi": "举报",
+      "pinyin": "jǔbào",
+      "arti": "melaporkan (pelanggaran)",
+      "contoh": {
+        "hanzi": "有人举报了这家工厂。",
+        "pinyin": "Yǒurén jǔbào le zhè jiā gōngchǎng.",
+        "arti": "Ada yang melaporkan pabrik ini."
+      }
+    },
+    {
+      "hanzi": "判",
+      "pinyin": "pàn",
+      "arti": "memvonis; menilai",
+      "contoh": {
+        "hanzi": "法官判他无罪。",
+        "pinyin": "Fǎguān pàn tā wú zuì.",
+        "arti": "Hakim memvonis dia tidak bersalah."
+      },
+      "audio": "suku/pan4"
+    },
+    {
+      "hanzi": "确切",
+      "pinyin": "quèqiè",
+      "arti": "tepat; pasti",
+      "contoh": {
+        "hanzi": "我不知道确切的时间。",
+        "pinyin": "Wǒ bù zhīdào quèqiè de shíjiān.",
+        "arti": "Saya tidak tahu waktu tepatnya."
+      },
+      "audio": "kata/786e-5207"
+    },
+    {
+      "hanzi": "确信",
+      "pinyin": "quèxìn",
+      "arti": "yakin benar",
+      "contoh": {
+        "hanzi": "我确信他没有说假话。",
+        "pinyin": "Wǒ quèxìn tā méi yǒu shuō jiǎhuà.",
+        "arti": "Saya yakin benar dia tidak berbohong."
+      },
+      "audio": "kata/786e-4fe1"
+    },
+    {
+      "hanzi": "如实",
+      "pinyin": "rúshí",
+      "arti": "sesuai kenyataan",
+      "contoh": {
+        "hanzi": "请如实回答警察的问题。",
+        "pinyin": "Qǐng rúshí huídá jǐngchá de wèntí.",
+        "arti": "Jawablah pertanyaan polisi sesuai kenyataan."
+      }
+    },
+    {
+      "hanzi": "审",
+      "pinyin": "shěn",
+      "arti": "memeriksa (naskah, perkara)",
+      "contoh": {
+        "hanzi": "经理正在审这份合同。",
+        "pinyin": "Jīnglǐ zhèngzài shěn zhè fèn hétóng.",
+        "arti": "Manajer sedang memeriksa kontrak ini."
+      },
+      "audio": "suku/shen3"
+    },
+    {
+      "hanzi": "实物",
+      "pinyin": "shíwù",
+      "arti": "barang aslinya",
+      "contoh": {
+        "hanzi": "实物比照片漂亮。",
+        "pinyin": "Shíwù bǐ zhàopiàn piàoliang.",
+        "arti": "Barang aslinya lebih bagus daripada fotonya."
+      },
+      "audio": "kata/5b9e-7269"
+    },
+    {
+      "hanzi": "算数",
+      "pinyin": "suànshù",
+      "arti": "berlaku; bisa dipegang (ucapan)",
+      "contoh": {
+        "hanzi": "你说话要算数。",
+        "pinyin": "Nǐ shuōhuà yào suànshù.",
+        "arti": "Ucapanmu harus bisa dipegang."
+      },
+      "audio": "kata/7b97-6570"
+    },
+    {
+      "hanzi": "先例",
+      "pinyin": "xiānlì",
+      "arti": "preseden",
+      "contoh": {
+        "hanzi": "这种事没有先例。",
+        "pinyin": "Zhè zhǒng shì méi yǒu xiānlì.",
+        "arti": "Hal seperti ini tidak ada presedennya."
+      }
+    },
+    {
+      "hanzi": "疑点",
+      "pinyin": "yídiǎn",
+      "arti": "titik yang meragukan",
+      "contoh": {
+        "hanzi": "这个案子还有很多疑点。",
+        "pinyin": "Zhè gè ànzi hái yǒu hěn duō yídiǎn.",
+        "arti": "Kasus ini masih punya banyak titik yang meragukan."
+      }
+    },
+    {
+      "hanzi": "印证",
+      "pinyin": "yìnzhèng",
+      "arti": "menguatkan bukti",
+      "contoh": {
+        "hanzi": "事实印证了他的话。",
+        "pinyin": "Shìshí yìnzhèng le tā de huà.",
+        "arti": "Kenyataan menguatkan ucapannya."
+      }
+    },
+    {
+      "hanzi": "博大精深",
+      "pinyin": "bódà-jīngshēn",
+      "arti": "luas dan mendalam",
+      "contoh": {
+        "hanzi": "中国文化博大精深。",
+        "pinyin": "Zhōngguó wénhuà bódà-jīngshēn.",
+        "arti": "Budaya Tiongkok luas dan mendalam."
+      }
+    },
+    {
+      "hanzi": "底蕴",
+      "pinyin": "dǐyùn",
+      "arti": "kekayaan batin; kedalaman budaya",
+      "contoh": {
+        "hanzi": "这座古城很有文化底蕴。",
+        "pinyin": "Zhè zuò gǔchéng hěn yǒu wénhuà dǐyùn.",
+        "arti": "Kota tua ini punya kedalaman budaya."
+      }
+    },
+    {
+      "hanzi": "底子",
+      "pinyin": "dǐzi",
+      "arti": "dasar (kemampuan)",
+      "contoh": {
+        "hanzi": "他的中文底子很好。",
+        "pinyin": "Tā de Zhōngwén dǐzi hěn hǎo.",
+        "arti": "Dasar bahasa Mandarinnya bagus."
+      }
+    },
+    {
+      "hanzi": "肤浅",
+      "pinyin": "fūqiǎn",
+      "arti": "dangkal",
+      "contoh": {
+        "hanzi": "我的理解还很肤浅。",
+        "pinyin": "Wǒ de lǐjiě hái hěn fūqiǎn.",
+        "arti": "Pemahaman saya masih dangkal."
+      }
+    },
+    {
+      "hanzi": "孤陋寡闻",
+      "pinyin": "gūlòu-guǎwén",
+      "arti": "kurang pergaulan dan wawasan",
+      "contoh": {
+        "hanzi": "我孤陋寡闻，没听说过。",
+        "pinyin": "Wǒ gūlòu-guǎwén, méi tīng shuō guo.",
+        "arti": "Wawasan saya sempit, belum pernah dengar."
+      }
+    },
+    {
+      "hanzi": "见多识广",
+      "pinyin": "jiànduō-shíguǎng",
+      "arti": "luas pengalaman",
+      "contoh": {
+        "hanzi": "他去过很多国家，见多识广。",
+        "pinyin": "Tā qù guo hěn duō guójiā, jiànduō-shíguǎng.",
+        "arti": "Dia pernah ke banyak negara, luas pengalamannya."
+      }
+    },
+    {
+      "hanzi": "举一反三",
+      "pinyin": "jǔyī-fǎnsān",
+      "arti": "paham satu bisa menerapkan ke yang lain",
+      "contoh": {
+        "hanzi": "好学生能举一反三。",
+        "pinyin": "Hǎo xuésheng néng jǔyī-fǎnsān.",
+        "arti": "Siswa yang baik bisa menerapkan satu contoh ke hal lain."
+      }
+    },
+    {
+      "hanzi": "切磋",
+      "pinyin": "qiēcuō",
+      "arti": "saling mengasah kemampuan",
+      "contoh": {
+        "hanzi": "两位棋手互相切磋。",
+        "pinyin": "Liǎng wèi qíshǒu hùxiāng qiēcuō.",
+        "arti": "Kedua pemain catur saling mengasah kemampuan."
+      }
+    },
+    {
+      "hanzi": "取经",
+      "pinyin": "qǔjīng",
+      "arti": "menimba pengalaman",
+      "contoh": {
+        "hanzi": "他们去国外取经。",
+        "pinyin": "Tāmen qù guówài qǔjīng.",
+        "arti": "Mereka pergi ke luar negeri menimba pengalaman."
+      }
+    },
+    {
+      "hanzi": "涉猎",
+      "pinyin": "shèliè",
+      "arti": "membaca sekilas berbagai bidang",
+      "contoh": {
+        "hanzi": "他的阅读涉猎很广。",
+        "pinyin": "Tā de yuèdú shèliè hěn guǎng.",
+        "arti": "Bacaannya mencakup banyak bidang."
+      }
+    },
+    {
+      "hanzi": "眼界",
+      "pinyin": "yǎnjiè",
+      "arti": "cakrawala",
+      "contoh": {
+        "hanzi": "旅行可以开阔眼界。",
+        "pinyin": "Lǚxíng kěyǐ kāikuò yǎnjiè.",
+        "arti": "Perjalanan memperluas cakrawala."
+      }
+    },
+    {
+      "hanzi": "要领",
+      "pinyin": "yàolǐng",
+      "arti": "pokok teknik",
+      "contoh": {
+        "hanzi": "教练讲了游泳的要领。",
+        "pinyin": "Jiàoliàn jiǎng le yóuyǒng de yàolǐng.",
+        "arti": "Pelatih menerangkan pokok teknik berenang."
+      },
+      "audio": "kata/8981-9886"
+    },
+    {
+      "hanzi": "远见",
+      "pinyin": "yuǎnjiàn",
+      "arti": "pandangan jauh ke depan",
+      "contoh": {
+        "hanzi": "他是个有远见的人。",
+        "pinyin": "Tā shì gè yǒu yuǎnjiàn de rén.",
+        "arti": "Dia orang yang berpandangan jauh ke depan."
+      }
+    },
+    {
+      "hanzi": "阅览",
+      "pinyin": "yuèlǎn",
+      "arti": "membaca di tempat",
+      "contoh": {
+        "hanzi": "学生们在图书馆阅览报纸。",
+        "pinyin": "Xuéshengmen zài túshūguǎn yuèlǎn bàozhǐ.",
+        "arti": "Para siswa membaca koran di perpustakaan."
+      }
+    },
+    {
+      "hanzi": "阅历",
+      "pinyin": "yuèlì",
+      "arti": "pengalaman hidup",
+      "contoh": {
+        "hanzi": "他的阅历很丰富。",
+        "pinyin": "Tā de yuèlì hěn fēngfù.",
+        "arti": "Pengalaman hidupnya kaya."
+      }
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "id": "tampak-tersembunyi",
+  "judul": "Tampak dan tersembunyi",
+  "ringkasan": "Menemukan, melacak, dan terungkap.",
+  "tataBahasa": [
+    {
+      "judul": "Keluar dan tampak dengan 出",
+      "pola": "kata kerja + 出 + benda",
+      "isi": "出 setelah kata kerja berarti sesuatu yang tersembunyi menjadi tampak: 流露出, 显露出, 迸发出.",
+      "contoh": [
+        {
+          "hanzi": "他流露出失望。",
+          "pinyin": "Tā liúlù chū shīwàng.",
+          "arti": "Dia memperlihatkan kekecewaan."
+        },
+        {
+          "hanzi": "她说出了真相。",
+          "pinyin": "Tā shuō chū le zhēnxiàng.",
+          "arti": "Dia mengungkapkan kebenaran."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "奥秘",
+      "pinyin": "àomì",
+      "arti": "misteri (alam)",
+      "contoh": {
+        "hanzi": "科学家在研究大海的奥秘。",
+        "pinyin": "Kēxuéjiā zài yánjiū dàhǎi de àomì.",
+        "arti": "Ilmuwan meneliti misteri laut."
+      },
+      "audio": "kata/5965-79d8"
+    },
+    {
+      "hanzi": "迸发",
+      "pinyin": "bèngfā",
+      "arti": "meledak keluar",
+      "contoh": {
+        "hanzi": "他心中迸发出新的力量。",
+        "pinyin": "Tā xīn zhōng bèngfā chū xīn de lìliàng.",
+        "arti": "Dari hatinya meledak kekuatan baru."
+      }
+    },
+    {
+      "hanzi": "呈",
+      "pinyin": "chéng",
+      "arti": "tampak berbentuk; menyerahkan ke atasan",
+      "contoh": {
+        "hanzi": "这种水果呈圆形。",
+        "pinyin": "Zhè zhǒng shuǐguǒ chéng yuán xíng.",
+        "arti": "Buah ini berbentuk bulat."
+      },
+      "audio": "suku/cheng2"
+    },
+    {
+      "hanzi": "重现",
+      "pinyin": "chóngxiàn",
+      "arti": "muncul kembali",
+      "contoh": {
+        "hanzi": "电影重现了当时的情况。",
+        "pinyin": "Diànyǐng chóngxiàn le dāngshí de qíngkuàng.",
+        "arti": "Film ini menampilkan kembali keadaan waktu itu."
+      }
+    },
+    {
+      "hanzi": "出土",
+      "pinyin": "chūtǔ",
+      "arti": "tergali dari tanah",
+      "contoh": {
+        "hanzi": "这里出土了很多古代的东西。",
+        "pinyin": "Zhèlǐ chūtǔ le hěn duō gǔdài de dōngxi.",
+        "arti": "Di sini tergali banyak benda kuno."
+      }
+    },
+    {
+      "hanzi": "发掘",
+      "pinyin": "fājué",
+      "arti": "menggali (bakat, situs)",
+      "contoh": {
+        "hanzi": "老师善于发掘学生的才能。",
+        "pinyin": "Lǎoshī shànyú fājué xuésheng de cáinéng.",
+        "arti": "Guru pandai menggali bakat siswa."
+      }
+    },
+    {
+      "hanzi": "浮现",
+      "pinyin": "fúxiàn",
+      "arti": "terbayang; muncul di benak",
+      "contoh": {
+        "hanzi": "他的样子又浮现在我眼前。",
+        "pinyin": "Tā de yàngzi yòu fúxiàn zài wǒ yǎnqián.",
+        "arti": "Wajahnya kembali terbayang di depan mata saya."
+      }
+    },
+    {
+      "hanzi": "赫然",
+      "pinyin": "hèrán",
+      "arti": "tampak jelas mengejutkan",
+      "contoh": {
+        "hanzi": "门上赫然写着他的名字。",
+        "pinyin": "Mén shang hèrán xiě zhe tā de míngzi.",
+        "arti": "Di pintu jelas-jelas tertulis namanya."
+      }
+    },
+    {
+      "hanzi": "流露",
+      "pinyin": "liúlù",
+      "arti": "tersirat keluar (perasaan)",
+      "contoh": {
+        "hanzi": "她的眼睛流露出担心。",
+        "pinyin": "Tā de yǎnjing liúlù chū dānxīn.",
+        "arti": "Matanya memancarkan rasa khawatir."
+      },
+      "audio": "kata/6d41-9732"
+    },
+    {
+      "hanzi": "裸",
+      "pinyin": "luǒ",
+      "arti": "telanjang; polos",
+      "contoh": {
+        "hanzi": "他裸着上身在海边走。",
+        "pinyin": "Tā luǒ zhe shàngshēn zài hǎibiān zǒu.",
+        "arti": "Dia berjalan di pantai bertelanjang dada."
+      },
+      "audio": "suku/luo3"
+    },
+    {
+      "hanzi": "裸露",
+      "pinyin": "luǒlù",
+      "arti": "terbuka tanpa penutup",
+      "contoh": {
+        "hanzi": "裸露的皮肤容易晒伤。",
+        "pinyin": "Luǒlù de pífū róngyì shài shāng.",
+        "arti": "Kulit yang terbuka mudah terbakar matahari."
+      }
+    },
+    {
+      "hanzi": "裸体",
+      "pinyin": "luǒtǐ",
+      "arti": "tubuh telanjang",
+      "contoh": {
+        "hanzi": "画家画了一幅裸体画。",
+        "pinyin": "Huàjiā huà le yì fú luǒtǐ huà.",
+        "arti": "Pelukis melukis gambar tubuh telanjang."
+      }
+    },
+    {
+      "hanzi": "谜团",
+      "pinyin": "mítuán",
+      "arti": "teka-teki",
+      "contoh": {
+        "hanzi": "科学家解开了这个谜团。",
+        "pinyin": "Kēxuéjiā jiě kāi le zhè gè mítuán.",
+        "arti": "Ilmuwan memecahkan teka-teki ini."
+      }
+    },
+    {
+      "hanzi": "内幕",
+      "pinyin": "nèimù",
+      "arti": "cerita di balik layar",
+      "contoh": {
+        "hanzi": "记者知道这件事的内幕。",
+        "pinyin": "Jìzhě zhīdào zhè jiàn shì de nèimù.",
+        "arti": "Wartawan tahu cerita di balik layar hal ini."
+      },
+      "audio": "kata/5185-5e55"
+    },
+    {
+      "hanzi": "破解",
+      "pinyin": "pòjiě",
+      "arti": "memecahkan (kode)",
+      "contoh": {
+        "hanzi": "他破解了密码。",
+        "pinyin": "Tā pòjiě le mìmǎ.",
+        "arti": "Dia memecahkan kata sandi."
+      }
+    },
+    {
+      "hanzi": "情报",
+      "pinyin": "qíngbào",
+      "arti": "informasi intelijen",
+      "contoh": {
+        "hanzi": "他们得到了重要的情报。",
+        "pinyin": "Tāmen dédào le zhòngyào de qíngbào.",
+        "arti": "Mereka mendapat informasi intelijen penting."
+      },
+      "audio": "kata/60c5-62a5"
+    },
+    {
+      "hanzi": "突破口",
+      "pinyin": "tūpòkǒu",
+      "arti": "celah terobosan",
+      "contoh": {
+        "hanzi": "我们找到了解决问题的突破口。",
+        "pinyin": "Wǒmen zhǎodào le jiějué wèntí de tūpòkǒu.",
+        "arti": "Kami menemukan celah untuk memecahkan masalah."
+      }
+    },
+    {
+      "hanzi": "凸显",
+      "pinyin": "tūxiǎn",
+      "arti": "menonjol jelas",
+      "contoh": {
+        "hanzi": "这件事凸显了教育的重要。",
+        "pinyin": "Zhè jiàn shì tūxiǎn le jiàoyù de zhòngyào.",
+        "arti": "Hal ini menunjukkan jelas pentingnya pendidikan."
+      }
+    },
+    {
+      "hanzi": "挖掘",
+      "pinyin": "wājué",
+      "arti": "menggali tanah; mengeduk",
+      "contoh": {
+        "hanzi": "工人们在挖掘地下通道。",
+        "pinyin": "Gōngrénmen zài wājué dìxià tōngdào.",
+        "arti": "Para pekerja menggali terowongan bawah tanah."
+      },
+      "audio": "kata/6316-6398"
+    },
+    {
+      "hanzi": "显露",
+      "pinyin": "xiǎnlù",
+      "arti": "memperlihatkan (bakat)",
+      "contoh": {
+        "hanzi": "他从小就显露出音乐才能。",
+        "pinyin": "Tā cóngxiǎo jiù xiǎnlù chū yīnyuè cáinéng.",
+        "arti": "Sejak kecil dia memperlihatkan bakat musik."
+      }
+    },
+    {
+      "hanzi": "显现",
+      "pinyin": "xiǎnxiàn",
+      "arti": "menampakkan diri",
+      "contoh": {
+        "hanzi": "药的作用慢慢显现出来了。",
+        "pinyin": "Yào de zuòyòng mànmàn xiǎnxiàn chūlái le.",
+        "arti": "Khasiat obat perlahan tampak."
+      }
+    },
+    {
+      "hanzi": "显性",
+      "pinyin": "xiǎnxìng",
+      "arti": "tampak nyata (sifat)",
+      "contoh": {
+        "hanzi": "这是一种显性的变化。",
+        "pinyin": "Zhè shì yì zhǒng xiǎnxìng de biànhuà.",
+        "arti": "Ini perubahan yang tampak nyata."
+      }
+    },
+    {
+      "hanzi": "泄",
+      "pinyin": "xiè",
+      "arti": "bocor (rahasia, gas)",
+      "contoh": {
+        "hanzi": "车的气泄了。",
+        "pinyin": "Chē de qì xiè le.",
+        "arti": "Angin ban mobilnya bocor."
+      },
+      "audio": "suku/xie4"
+    },
+    {
+      "hanzi": "玄机",
+      "pinyin": "xuánjī",
+      "arti": "rahasia tersembunyi",
+      "contoh": {
+        "hanzi": "他的话里有玄机。",
+        "pinyin": "Tā de huà li yǒu xuánjī.",
+        "arti": "Dalam ucapannya ada rahasia tersembunyi."
+      }
+    },
+    {
+      "hanzi": "寻",
+      "pinyin": "xún",
+      "arti": "mencari (tulis)",
+      "contoh": {
+        "hanzi": "他在报纸上发了寻人启事。",
+        "pinyin": "Tā zài bàozhǐ shang fā le xún rén qǐshì.",
+        "arti": "Dia memasang iklan pencarian orang di koran."
+      },
+      "audio": "suku/xun2"
+    },
+    {
+      "hanzi": "寻觅",
+      "pinyin": "xúnmì",
+      "arti": "mencari-cari",
+      "contoh": {
+        "hanzi": "他一直在寻觅真爱。",
+        "pinyin": "Tā yìzhí zài xúnmì zhēn ài.",
+        "arti": "Dia terus mencari-cari cinta sejati."
+      }
+    },
+    {
+      "hanzi": "再现",
+      "pinyin": "zàixiàn",
+      "arti": "menampilkan ulang",
+      "contoh": {
+        "hanzi": "博物馆再现了古代的生活。",
+        "pinyin": "Bówùguǎn zàixiàn le gǔdài de shēnghuó.",
+        "arti": "Museum menampilkan ulang kehidupan zaman kuno."
+      }
+    },
+    {
+      "hanzi": "追踪",
+      "pinyin": "zhuīzōng",
+      "arti": "melacak",
+      "contoh": {
+        "hanzi": "警察在追踪小偷。",
+        "pinyin": "Jǐngchá zài zhuīzōng xiǎotōu.",
+        "arti": "Polisi sedang melacak pencuri."
+      }
+    },
+    {
+      "hanzi": "踪迹",
+      "pinyin": "zōngjì",
+      "arti": "jejak keberadaan",
+      "contoh": {
+        "hanzi": "雪地上有动物的踪迹。",
+        "pinyin": "Xuědì shang yǒu dòngwù de zōngjì.",
+        "arti": "Di atas salju ada jejak hewan."
+      },
+      "audio": "kata/8e2a-8ff9"
+    }
+  ]
+}

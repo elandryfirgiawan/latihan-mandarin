@@ -35,8 +35,8 @@ export default function Beranda() {
       ))}
 
       <section>
-        <h2>Bagian berikutnya</h2>
-        <p>HSK 7–9 dibagi menjadi tiga bagian. Bagian 3 tentang kata abstrak, kata hubung, dan idiom belum tersedia dan akan ditambahkan nanti. Anda bisa <Link href="/tentang#kontribusi">ikut menulis materinya</Link>.</p>
+        <h2>Bantu menyempurnakan</h2>
+        <p>Semua kata dalam silabus HSK sudah tersedia, tetapi arti dan contoh kalimatnya belum diperiksa penutur asli. Jika menemukan kesalahan, Anda bisa <Link href="/tentang#kontribusi">ikut memperbaikinya</Link>.</p>
       </section>
     </>
   );

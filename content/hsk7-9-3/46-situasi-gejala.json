@@ -1,0 +1,256 @@
+{
+  "id": "situasi-gejala",
+  "judul": "Situasi dan gejala",
+  "ringkasan": "Keadaan, tanda-tanda, dan arah perkembangan.",
+  "tataBahasa": [
+    {
+      "judul": "Sampai taraf dengan 到了…的地步",
+      "pola": "到 了 + keadaan + 的 地步",
+      "isi": "Pola ini menyebut betapa parahnya keadaan. Keadaannya diletakkan sebelum 的地步.",
+      "contoh": [
+        {
+          "hanzi": "他累到了走不动的地步。",
+          "pinyin": "Tā lèi dào le zǒu bú dòng de dìbù.",
+          "arti": "Dia lelah sampai tidak kuat berjalan."
+        },
+        {
+          "hanzi": "问题到了必须解决的地步。",
+          "pinyin": "Wèntí dào le bìxū jiějué de dìbù.",
+          "arti": "Masalahnya sudah sampai taraf harus diselesaikan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "常态",
+      "pinyin": "chángtài",
+      "arti": "keadaan normal",
+      "contoh": {
+        "hanzi": "加班不应该成为常态。",
+        "pinyin": "Jiābān bù yīnggāi chéngwéi chángtài.",
+        "arti": "Lembur tidak seharusnya menjadi keadaan normal."
+      }
+    },
+    {
+      "hanzi": "处境",
+      "pinyin": "chǔjìng",
+      "arti": "posisi yang dihadapi",
+      "contoh": {
+        "hanzi": "他现在的处境很困难。",
+        "pinyin": "Tā xiànzài de chǔjìng hěn kùnnan.",
+        "arti": "Posisi yang dihadapinya sekarang sulit."
+      },
+      "audio": "kata/5904-5883"
+    },
+    {
+      "hanzi": "大局",
+      "pinyin": "dàjú",
+      "arti": "gambaran besar",
+      "contoh": {
+        "hanzi": "我们要从大局考虑。",
+        "pinyin": "Wǒmen yào cóng dàjú kǎolǜ.",
+        "arti": "Kita harus berpikir dari gambaran besar."
+      },
+      "audio": "kata/5927-5c40"
+    },
+    {
+      "hanzi": "地步",
+      "pinyin": "dìbù",
+      "arti": "taraf (buruk)",
+      "contoh": {
+        "hanzi": "你怎么到了这个地步？",
+        "pinyin": "Nǐ zěnme dào le zhè gè dìbù?",
+        "arti": "Bagaimana kamu bisa sampai pada taraf ini?"
+      },
+      "audio": "kata/5730-6b65"
+    },
+    {
+      "hanzi": "动静",
+      "pinyin": "dòngjing",
+      "arti": "suara gerakan",
+      "contoh": {
+        "hanzi": "房间里一点儿动静都没有。",
+        "pinyin": "Fángjiān li yìdiǎnr dòngjing dōu méi yǒu.",
+        "arti": "Tidak ada suara gerakan sedikit pun di kamar."
+      },
+      "audio": "kata/52a8-9759"
+    },
+    {
+      "hanzi": "动向",
+      "pinyin": "dòngxiàng",
+      "arti": "arah gerak",
+      "contoh": {
+        "hanzi": "我们要注意市场的动向。",
+        "pinyin": "Wǒmen yào zhùyì shìchǎng de dòngxiàng.",
+        "arti": "Kita harus memperhatikan arah gerak pasar."
+      }
+    },
+    {
+      "hanzi": "反响",
+      "pinyin": "fǎnxiǎng",
+      "arti": "sambutan; gema",
+      "contoh": {
+        "hanzi": "这部电影反响很好。",
+        "pinyin": "Zhè bù diànyǐng fǎnxiǎng hěn hǎo.",
+        "arti": "Sambutan terhadap film ini baik."
+      }
+    },
+    {
+      "hanzi": "风云",
+      "pinyin": "fēngyún",
+      "arti": "perubahan besar (politik)",
+      "contoh": {
+        "hanzi": "他是商界的风云人物。",
+        "pinyin": "Tā shì shāng jiè de fēngyún rénwù.",
+        "arti": "Dia tokoh berpengaruh di dunia bisnis."
+      }
+    },
+    {
+      "hanzi": "迹象",
+      "pinyin": "jìxiàng",
+      "arti": "tanda-tanda",
+      "contoh": {
+        "hanzi": "没有下雨的迹象。",
+        "pinyin": "Méi yǒu xià yǔ de jìxiàng.",
+        "arti": "Tidak ada tanda-tanda hujan."
+      },
+      "audio": "kata/8ff9-8c61"
+    },
+    {
+      "hanzi": "境地",
+      "pinyin": "jìngdì",
+      "arti": "kondisi (sulit)",
+      "contoh": {
+        "hanzi": "公司到了困难的境地。",
+        "pinyin": "Gōngsī dào le kùnnan de jìngdì.",
+        "arti": "Perusahaan sampai pada kondisi sulit."
+      },
+      "audio": "kata/5883-5730"
+    },
+    {
+      "hanzi": "境遇",
+      "pinyin": "jìngyù",
+      "arti": "nasib dan keadaan hidup",
+      "contoh": {
+        "hanzi": "他的境遇让人同情。",
+        "pinyin": "Tā de jìngyù ràng rén tóngqíng.",
+        "arti": "Keadaan hidupnya mengundang simpati."
+      }
+    },
+    {
+      "hanzi": "苗头",
+      "pinyin": "miáotou",
+      "arti": "gejala awal",
+      "contoh": {
+        "hanzi": "问题刚有苗头就要解决。",
+        "pinyin": "Wèntí gāng yǒu miáotou jiù yào jiějué.",
+        "arti": "Masalah harus diselesaikan begitu muncul gejala awal."
+      }
+    },
+    {
+      "hanzi": "情境",
+      "pinyin": "qíngjìng",
+      "arti": "konteks situasi",
+      "contoh": {
+        "hanzi": "学词语要放在情境里。",
+        "pinyin": "Xué cíyǔ yào fàng zài qíngjìng li.",
+        "arti": "Kosakata harus dipelajari dalam konteks."
+      }
+    },
+    {
+      "hanzi": "去向",
+      "pinyin": "qùxiàng",
+      "arti": "ke mana perginya",
+      "contoh": {
+        "hanzi": "没有人知道他的去向。",
+        "pinyin": "Méi yǒu rén zhīdào tā de qùxiàng.",
+        "arti": "Tidak ada yang tahu ke mana dia pergi."
+      }
+    },
+    {
+      "hanzi": "全局",
+      "pinyin": "quánjú",
+      "arti": "keseluruhan situasi",
+      "contoh": {
+        "hanzi": "经理要了解全局。",
+        "pinyin": "Jīnglǐ yào liǎojiě quánjú.",
+        "arti": "Manajer harus memahami keseluruhan situasi."
+      },
+      "audio": "kata/5168-5c40"
+    },
+    {
+      "hanzi": "时事",
+      "pinyin": "shíshì",
+      "arti": "peristiwa terkini",
+      "contoh": {
+        "hanzi": "爸爸很关心时事。",
+        "pinyin": "Bàba hěn guānxīn shíshì.",
+        "arti": "Ayah sangat memperhatikan peristiwa terkini."
+      },
+      "audio": "kata/65f6-4e8b"
+    },
+    {
+      "hanzi": "势头",
+      "pinyin": "shìtou",
+      "arti": "momentum",
+      "contoh": {
+        "hanzi": "经济发展的势头很好。",
+        "pinyin": "Jīngjì fāzhǎn de shìtou hěn hǎo.",
+        "arti": "Momentum perkembangan ekonomi bagus."
+      }
+    },
+    {
+      "hanzi": "态势",
+      "pinyin": "tàishì",
+      "arti": "konstelasi; postur keadaan",
+      "contoh": {
+        "hanzi": "市场保持着增长的态势。",
+        "pinyin": "Shìchǎng bǎochí zhe zēngzhǎng de tàishì.",
+        "arti": "Pasar mempertahankan keadaan bertumbuh."
+      }
+    },
+    {
+      "hanzi": "下落",
+      "pinyin": "xiàluò",
+      "arti": "keberadaan (yang hilang)",
+      "contoh": {
+        "hanzi": "警察在找孩子的下落。",
+        "pinyin": "Jǐngchá zài zhǎo háizi de xiàluò.",
+        "arti": "Polisi mencari keberadaan anak itu."
+      },
+      "audio": "kata/4e0b-843d"
+    },
+    {
+      "hanzi": "着落",
+      "pinyin": "zhuóluò",
+      "arti": "kepastian; sumber (dana)",
+      "contoh": {
+        "hanzi": "他的工作还没有着落。",
+        "pinyin": "Tā de gōngzuò hái méi yǒu zhuóluò.",
+        "arti": "Pekerjaannya belum ada kepastian."
+      }
+    },
+    {
+      "hanzi": "走势",
+      "pinyin": "zǒushì",
+      "arti": "tren (harga)",
+      "contoh": {
+        "hanzi": "专家在分析房价的走势。",
+        "pinyin": "Zhuānjiā zài fēnxī fángjià de zǒushì.",
+        "arti": "Ahli menganalisis tren harga rumah."
+      }
+    },
+    {
+      "hanzi": "走向",
+      "pinyin": "zǒuxiàng",
+      "arti": "menuju; arah bentangan",
+      "contoh": {
+        "hanzi": "公司走向了成功。",
+        "pinyin": "Gōngsī zǒuxiàng le chénggōng.",
+        "arti": "Perusahaan menuju keberhasilan."
+      },
+      "audio": "kata/8d70-5411"
+    }
+  ]
+}

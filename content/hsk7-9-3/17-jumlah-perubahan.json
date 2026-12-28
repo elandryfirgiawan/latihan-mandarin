@@ -1,0 +1,352 @@
+{
+  "id": "jumlah-perubahan",
+  "judul": "Jumlah dan perubahan",
+  "ringkasan": "Banyak, sedikit, naik, dan turun.",
+  "tataBahasa": [
+    {
+      "judul": "Cenderung menjadi dengan 趋于",
+      "pola": "趋于 + keadaan",
+      "isi": "趋于 diikuti sifat dua suku kata seperti 稳定, 平稳, atau 成熟. Dipakai dalam berita dan laporan.",
+      "contoh": [
+        {
+          "hanzi": "价格趋于稳定。",
+          "pinyin": "Jiàgé qūyú wěndìng.",
+          "arti": "Harga cenderung stabil."
+        },
+        {
+          "hanzi": "他的想法趋于成熟。",
+          "pinyin": "Tā de xiǎngfǎ qūyú chéngshú.",
+          "arti": "Pemikirannya mulai matang."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "爆满",
+      "pinyin": "bàomǎn",
+      "arti": "penuh sesak",
+      "contoh": {
+        "hanzi": "周末电影院爆满。",
+        "pinyin": "Zhōumò diànyǐngyuàn bàomǎn.",
+        "arti": "Akhir pekan bioskop penuh sesak."
+      }
+    },
+    {
+      "hanzi": "充斥",
+      "pinyin": "chōngchì",
+      "arti": "dibanjiri (hal buruk)",
+      "contoh": {
+        "hanzi": "网上充斥着假消息。",
+        "pinyin": "Wǎng shang chōngchì zhe jiǎ xiāoxi.",
+        "arti": "Internet dibanjiri berita palsu."
+      }
+    },
+    {
+      "hanzi": "重重",
+      "pinyin": "chóngchóng",
+      "arti": "berlapis-lapis",
+      "contoh": {
+        "hanzi": "他克服了重重困难。",
+        "pinyin": "Tā kèfú le chóngchóng kùnnan.",
+        "arti": "Dia mengatasi kesulitan yang berlapis-lapis."
+      }
+    },
+    {
+      "hanzi": "繁多",
+      "pinyin": "fánduō",
+      "arti": "sangat beragam",
+      "contoh": {
+        "hanzi": "商店里的商品种类繁多。",
+        "pinyin": "Shāngdiàn li de shāngpǐn zhǒnglèi fánduō.",
+        "arti": "Jenis barang di toko sangat beragam."
+      },
+      "audio": "kata/7e41-591a"
+    },
+    {
+      "hanzi": "繁杂",
+      "pinyin": "fánzá",
+      "arti": "banyak dan ruwet",
+      "contoh": {
+        "hanzi": "他每天处理繁杂的工作。",
+        "pinyin": "Tā měitiān chǔlǐ fánzá de gōngzuò.",
+        "arti": "Setiap hari dia menangani pekerjaan yang banyak dan ruwet."
+      }
+    },
+    {
+      "hanzi": "繁重",
+      "pinyin": "fánzhòng",
+      "arti": "berat (beban kerja)",
+      "contoh": {
+        "hanzi": "老师的工作很繁重。",
+        "pinyin": "Lǎoshī de gōngzuò hěn fánzhòng.",
+        "arti": "Pekerjaan guru sangat berat."
+      },
+      "audio": "kata/7e41-91cd"
+    },
+    {
+      "hanzi": "海量",
+      "pinyin": "hǎiliàng",
+      "arti": "jumlah raksasa",
+      "contoh": {
+        "hanzi": "电脑能处理海量的信息。",
+        "pinyin": "Diànnǎo néng chǔlǐ hǎiliàng de xìnxī.",
+        "arti": "Komputer bisa mengolah informasi dalam jumlah raksasa."
+      }
+    },
+    {
+      "hanzi": "浩瀚",
+      "pinyin": "hàohàn",
+      "arti": "maha luas",
+      "contoh": {
+        "hanzi": "浩瀚的天空中有无数星星。",
+        "pinyin": "Hàohàn de tiānkōng zhōng yǒu wúshù xīngxing.",
+        "arti": "Di langit yang maha luas ada bintang tak terhitung."
+      }
+    },
+    {
+      "hanzi": "或多或少",
+      "pinyin": "huòduō-huòshǎo",
+      "arti": "sedikit banyak",
+      "contoh": {
+        "hanzi": "每个人或多或少都有压力。",
+        "pinyin": "Měi gè rén huòduō-huòshǎo dōu yǒu yālì.",
+        "arti": "Setiap orang sedikit banyak punya tekanan."
+      },
+      "audio": "kata/6216-591a-6216-5c11"
+    },
+    {
+      "hanzi": "可观",
+      "pinyin": "kěguān",
+      "arti": "lumayan besar (jumlah)",
+      "contoh": {
+        "hanzi": "他的收入相当可观。",
+        "pinyin": "Tā de shōurù xiāngdāng kěguān.",
+        "arti": "Penghasilannya lumayan besar."
+      },
+      "audio": "kata/53ef-89c2"
+    },
+    {
+      "hanzi": "零星",
+      "pinyin": "língxīng",
+      "arti": "sporadis",
+      "contoh": {
+        "hanzi": "路上只有零星的几个人。",
+        "pinyin": "Lù shang zhǐ yǒu língxīng de jǐ gè rén.",
+        "arti": "Di jalan hanya ada beberapa orang di sana-sini."
+      },
+      "audio": "kata/96f6-661f"
+    },
+    {
+      "hanzi": "茫茫",
+      "pinyin": "mángmáng",
+      "arti": "luas samar",
+      "contoh": {
+        "hanzi": "小船在茫茫大海上前进。",
+        "pinyin": "Xiǎo chuán zài mángmáng dàhǎi shang qiánjìn.",
+        "arti": "Perahu kecil melaju di laut luas yang samar."
+      },
+      "audio": "kata/832b-832b"
+    },
+    {
+      "hanzi": "区区",
+      "pinyin": "qūqū",
+      "arti": "cuma segelintir",
+      "contoh": {
+        "hanzi": "区区十块钱，不用还了。",
+        "pinyin": "Qūqū shí kuài qián, bú yòng hái le.",
+        "arti": "Cuma sepuluh yuan, tidak usah dikembalikan."
+      }
+    },
+    {
+      "hanzi": "若干",
+      "pinyin": "ruògān",
+      "arti": "beberapa (tulis)",
+      "contoh": {
+        "hanzi": "会议讨论了若干问题。",
+        "pinyin": "Huìyì tǎolùn le ruògān wèntí.",
+        "arti": "Rapat membahas beberapa masalah."
+      },
+      "audio": "kata/82e5-5e72"
+    },
+    {
+      "hanzi": "万万",
+      "pinyin": "wànwàn",
+      "arti": "sekali-kali; seratus juta",
+      "contoh": {
+        "hanzi": "你万万不能告诉他。",
+        "pinyin": "Nǐ wànwàn bù néng gàosu tā.",
+        "arti": "Kamu sekali-kali tidak boleh memberitahunya."
+      },
+      "audio": "kata/4e07-4e07"
+    },
+    {
+      "hanzi": "变换",
+      "pinyin": "biànhuàn",
+      "arti": "mengganti bentuk",
+      "contoh": {
+        "hanzi": "灯光不断变换颜色。",
+        "pinyin": "Dēngguāng búduàn biànhuàn yánsè.",
+        "arti": "Cahaya lampu terus berganti warna."
+      },
+      "audio": "kata/53d8-6362"
+    },
+    {
+      "hanzi": "变通",
+      "pinyin": "biàntōng",
+      "arti": "menyesuaikan diri dengan luwes",
+      "contoh": {
+        "hanzi": "做事要学会变通。",
+        "pinyin": "Zuò shì yào xuéhuì biàntōng.",
+        "arti": "Dalam bekerja kita harus belajar luwes."
+      }
+    },
+    {
+      "hanzi": "波动",
+      "pinyin": "bōdòng",
+      "arti": "berfluktuasi",
+      "contoh": {
+        "hanzi": "最近油价波动很大。",
+        "pinyin": "Zuìjìn yóujià bōdòng hěn dà.",
+        "arti": "Harga minyak belakangan ini sangat berfluktuasi."
+      },
+      "audio": "kata/6ce2-52a8"
+    },
+    {
+      "hanzi": "动摇",
+      "pinyin": "dòngyáo",
+      "arti": "goyah",
+      "contoh": {
+        "hanzi": "他的信心没有动摇。",
+        "pinyin": "Tā de xìnxīn méi yǒu dòngyáo.",
+        "arti": "Keyakinannya tidak goyah."
+      },
+      "audio": "kata/52a8-6447"
+    },
+    {
+      "hanzi": "反弹",
+      "pinyin": "fǎntán",
+      "arti": "memantul; naik lagi",
+      "contoh": {
+        "hanzi": "他减肥以后体重又反弹了。",
+        "pinyin": "Tā jiǎnféi yǐhòu tǐzhòng yòu fǎntán le.",
+        "arti": "Setelah diet, berat badannya naik lagi."
+      }
+    },
+    {
+      "hanzi": "浮动",
+      "pinyin": "fúdòng",
+      "arti": "naik turun",
+      "contoh": {
+        "hanzi": "价格会随市场浮动。",
+        "pinyin": "Jiàgé huì suí shìchǎng fúdòng.",
+        "arti": "Harga naik turun mengikuti pasar."
+      },
+      "audio": "kata/6d6e-52a8"
+    },
+    {
+      "hanzi": "改观",
+      "pinyin": "gǎiguān",
+      "arti": "berubah wajah",
+      "contoh": {
+        "hanzi": "家乡的面貌有了很大改观。",
+        "pinyin": "Jiāxiāng de miànmào yǒu le hěn dà gǎiguān.",
+        "arti": "Wajah kampung halaman sudah banyak berubah."
+      }
+    },
+    {
+      "hanzi": "固化",
+      "pinyin": "gùhuà",
+      "arti": "membeku; menjadi kaku",
+      "contoh": {
+        "hanzi": "我们不要让思想固化。",
+        "pinyin": "Wǒmen bú yào ràng sīxiǎng gùhuà.",
+        "arti": "Jangan biarkan pikiran kita menjadi kaku."
+      }
+    },
+    {
+      "hanzi": "激起",
+      "pinyin": "jīqǐ",
+      "arti": "membangkitkan; memicu",
+      "contoh": {
+        "hanzi": "他的话激起了大家的兴趣。",
+        "pinyin": "Tā de huà jīqǐ le dàjiā de xìngqù.",
+        "arti": "Kata-katanya membangkitkan minat semua orang."
+      }
+    },
+    {
+      "hanzi": "僵化",
+      "pinyin": "jiānghuà",
+      "arti": "kaku; tidak berkembang",
+      "contoh": {
+        "hanzi": "这种教学方法太僵化了。",
+        "pinyin": "Zhè zhǒng jiàoxué fāngfǎ tài jiānghuà le.",
+        "arti": "Cara mengajar ini terlalu kaku."
+      }
+    },
+    {
+      "hanzi": "剧变",
+      "pinyin": "jùbiàn",
+      "arti": "perubahan drastis",
+      "contoh": {
+        "hanzi": "社会正在发生剧变。",
+        "pinyin": "Shèhuì zhèngzài fāshēng jùbiàn.",
+        "arti": "Masyarakat sedang mengalami perubahan drastis."
+      }
+    },
+    {
+      "hanzi": "老化",
+      "pinyin": "lǎohuà",
+      "arti": "menua; usang",
+      "contoh": {
+        "hanzi": "这座楼的电线已经老化了。",
+        "pinyin": "Zhè zuò lóu de diànxiàn yǐjīng lǎohuà le.",
+        "arti": "Kabel listrik gedung ini sudah usang."
+      },
+      "audio": "kata/8001-5316"
+    },
+    {
+      "hanzi": "扭转",
+      "pinyin": "niǔzhuǎn",
+      "arti": "membalikkan keadaan",
+      "contoh": {
+        "hanzi": "他的进球扭转了比赛。",
+        "pinyin": "Tā de jìnqiú niǔzhuǎn le bǐsài.",
+        "arti": "Golnya membalikkan keadaan pertandingan."
+      },
+      "audio": "kata/626d-8f6c"
+    },
+    {
+      "hanzi": "起伏",
+      "pinyin": "qǐfú",
+      "arti": "bergelombang; pasang surut",
+      "contoh": {
+        "hanzi": "他的情绪起伏很大。",
+        "pinyin": "Tā de qíngxù qǐfú hěn dà.",
+        "arti": "Suasana hatinya sangat pasang surut."
+      },
+      "audio": "kata/8d77-4f0f"
+    },
+    {
+      "hanzi": "趋于",
+      "pinyin": "qūyú",
+      "arti": "cenderung menjadi",
+      "contoh": {
+        "hanzi": "病人的情况趋于稳定。",
+        "pinyin": "Bìngrén de qíngkuàng qūyú wěndìng.",
+        "arti": "Kondisi pasien cenderung menjadi stabil."
+      }
+    },
+    {
+      "hanzi": "演变",
+      "pinyin": "yǎnbiàn",
+      "arti": "berevolusi",
+      "contoh": {
+        "hanzi": "汉字经过了几千年的演变。",
+        "pinyin": "Hànzì jīngguò le jǐqiān nián de yǎnbiàn.",
+        "arti": "Aksara Han telah berevolusi selama ribuan tahun."
+      },
+      "audio": "kata/6f14-53d8"
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "id": "pasti-mungkin",
+  "judul": "Pasti dan mungkin",
+  "ringkasan": "Kepastian, dugaan, dan keharusan.",
+  "tataBahasa": [
+    {
+      "judul": "Belum tentu dengan 不见得",
+      "pola": "不见得 + pernyataan",
+      "isi": "不见得 membantah secara halus sesuatu yang dianggap pasti. Bisa juga dipakai sendiri sebagai jawaban.",
+      "contoh": [
+        {
+          "hanzi": "有钱的人不见得快乐。",
+          "pinyin": "Yǒu qián de rén bújiàndé kuàilè.",
+          "arti": "Orang kaya belum tentu bahagia."
+        },
+        {
+          "hanzi": "“他会来吗？”“不见得。”",
+          "pinyin": "“Tā huì lái ma?” “Bújiàndé.”",
+          "arti": "“Dia akan datang?” “Belum tentu.”"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "按理",
+      "pinyin": "ànlǐ",
+      "arti": "menurut logika",
+      "contoh": {
+        "hanzi": "按理他现在应该到家了。",
+        "pinyin": "Ànlǐ tā xiànzài yīnggāi dào jiā le.",
+        "arti": "Menurut logika, sekarang dia seharusnya sudah sampai rumah."
+      }
+    },
+    {
+      "hanzi": "按说",
+      "pinyin": "ànshuō",
+      "arti": "semestinya",
+      "contoh": {
+        "hanzi": "按说春天不会这么冷。",
+        "pinyin": "Ànshuō chūntiān bú huì zhème lěng.",
+        "arti": "Semestinya musim semi tidak sedingin ini."
+      }
+    },
+    {
+      "hanzi": "八成",
+      "pinyin": "bāchéng",
+      "arti": "kemungkinan besar",
+      "contoh": {
+        "hanzi": "他八成不来了。",
+        "pinyin": "Tā bāchéng bù lái le.",
+        "arti": "Kemungkinan besar dia tidak datang."
+      }
+    },
+    {
+      "hanzi": "必不可少",
+      "pinyin": "bìbùkěshǎo",
+      "arti": "mutlak perlu",
+      "contoh": {
+        "hanzi": "水是生活中必不可少的。",
+        "pinyin": "Shuǐ shì shēnghuó zhōng bìbùkěshǎo de.",
+        "arti": "Air mutlak perlu dalam kehidupan."
+      }
+    },
+    {
+      "hanzi": "必定",
+      "pinyin": "bìdìng",
+      "arti": "pasti",
+      "contoh": {
+        "hanzi": "努力的人必定会成功。",
+        "pinyin": "Nǔlì de rén bìdìng huì chénggōng.",
+        "arti": "Orang yang berusaha pasti berhasil."
+      },
+      "audio": "kata/5fc5-5b9a"
+    },
+    {
+      "hanzi": "必将",
+      "pinyin": "bìjiāng",
+      "arti": "niscaya akan",
+      "contoh": {
+        "hanzi": "这种技术必将改变世界。",
+        "pinyin": "Zhè zhǒng jìshù bìjiāng gǎibiàn shìjiè.",
+        "arti": "Teknologi ini niscaya akan mengubah dunia."
+      },
+      "audio": "kata/5fc5-5c06"
+    },
+    {
+      "hanzi": "不定",
+      "pinyin": "búdìng",
+      "arti": "belum tentu; entah",
+      "contoh": {
+        "hanzi": "他一天不定来几次电话。",
+        "pinyin": "Tā yì tiān búdìng lái jǐ cì diànhuà.",
+        "arti": "Sehari entah berapa kali dia menelepon."
+      },
+      "audio": "kata/4e0d-5b9a"
+    },
+    {
+      "hanzi": "不见得",
+      "pinyin": "bújiàndé",
+      "arti": "tidak selalu; belum pasti",
+      "contoh": {
+        "hanzi": "贵的东西不见得好。",
+        "pinyin": "Guì de dōngxi bújiàndé hǎo.",
+        "arti": "Barang mahal tidak selalu bagus."
+      },
+      "audio": "kata/4e0d-89c1-5f97"
+    },
+    {
+      "hanzi": "迟早",
+      "pinyin": "chízǎo",
+      "arti": "cepat atau lambat",
+      "contoh": {
+        "hanzi": "你迟早会明白的。",
+        "pinyin": "Nǐ chízǎo huì míngbai de.",
+        "arti": "Cepat atau lambat kamu akan mengerti."
+      }
+    },
+    {
+      "hanzi": "顶多",
+      "pinyin": "dǐngduō",
+      "arti": "paling banyak",
+      "contoh": {
+        "hanzi": "这件衣服顶多一百块钱。",
+        "pinyin": "Zhè jiàn yīfu dǐngduō yìbǎi kuài qián.",
+        "arti": "Baju ini paling banyak seratus yuan."
+      }
+    },
+    {
+      "hanzi": "非得",
+      "pinyin": "fēiděi",
+      "arti": "harus; mesti",
+      "contoh": {
+        "hanzi": "你非得今天去吗？",
+        "pinyin": "Nǐ fēiděi jīntiān qù ma?",
+        "arti": "Apakah kamu harus pergi hari ini?"
+      }
+    },
+    {
+      "hanzi": "果真",
+      "pinyin": "guǒzhēn",
+      "arti": "sungguh terjadi; benar",
+      "contoh": {
+        "hanzi": "果真像他说的那样，下雨了。",
+        "pinyin": "Guǒzhēn xiàng tā shuō de nàyàng, xià yǔ le.",
+        "arti": "Benar seperti katanya, hujan turun."
+      }
+    },
+    {
+      "hanzi": "即可",
+      "pinyin": "jíkě",
+      "arti": "sudah bisa; cukup",
+      "contoh": {
+        "hanzi": "打这个电话即可。",
+        "pinyin": "Dǎ zhè gè diànhuà jíkě.",
+        "arti": "Cukup menelepon nomor ini."
+      }
+    },
+    {
+      "hanzi": "可想而知",
+      "pinyin": "kěxiǎng'érzhī",
+      "arti": "bisa dibayangkan",
+      "contoh": {
+        "hanzi": "他没复习，结果可想而知。",
+        "pinyin": "Tā méi fùxí, jiéguǒ kěxiǎng'érzhī.",
+        "arti": "Dia tidak belajar, hasilnya bisa dibayangkan."
+      },
+      "audio": "kata/53ef-60f3-800c-77e5"
+    },
+    {
+      "hanzi": "理所当然",
+      "pinyin": "lǐsuǒdāngrán",
+      "arti": "sudah sewajarnya",
+      "contoh": {
+        "hanzi": "孩子帮父母做事是理所当然的。",
+        "pinyin": "Háizi bāng fùmǔ zuò shì shì lǐsuǒdāngrán de.",
+        "arti": "Sudah sewajarnya anak membantu orang tua."
+      },
+      "audio": "kata/7406-6240-5f53-7136"
+    },
+    {
+      "hanzi": "没准儿",
+      "pinyin": "méizhǔnr",
+      "arti": "bisa jadi",
+      "contoh": {
+        "hanzi": "没准儿他已经走了。",
+        "pinyin": "Méizhǔnr tā yǐjīng zǒu le.",
+        "arti": "Bisa jadi dia sudah pergi."
+      }
+    },
+    {
+      "hanzi": "免不了",
+      "pinyin": "miǎnbuliǎo",
+      "arti": "tidak terhindarkan",
+      "contoh": {
+        "hanzi": "学外语免不了会说错。",
+        "pinyin": "Xué wàiyǔ miǎnbuliǎo huì shuō cuò.",
+        "arti": "Belajar bahasa asing, salah bicara tidak terhindarkan."
+      }
+    },
+    {
+      "hanzi": "起码",
+      "pinyin": "qǐmǎ",
+      "arti": "setidaknya",
+      "contoh": {
+        "hanzi": "你起码要睡六个小时。",
+        "pinyin": "Nǐ qǐmǎ yào shuì liù gè xiǎoshí.",
+        "arti": "Kamu setidaknya harus tidur enam jam."
+      },
+      "audio": "kata/8d77-7801"
+    },
+    {
+      "hanzi": "少不了",
+      "pinyin": "shǎobuliǎo",
+      "arti": "tidak bisa tanpa",
+      "contoh": {
+        "hanzi": "过年少不了吃饺子。",
+        "pinyin": "Guònián shǎobuliǎo chī jiǎozi.",
+        "arti": "Tahun baru tidak lengkap tanpa makan pangsit."
+      }
+    },
+    {
+      "hanzi": "势必",
+      "pinyin": "shìbì",
+      "arti": "tak pelak lagi",
+      "contoh": {
+        "hanzi": "天天熬夜势必影响健康。",
+        "pinyin": "Tiāntiān áoyè shìbì yǐngxiǎng jiànkāng.",
+        "arti": "Begadang tiap hari tak pelak lagi memengaruhi kesehatan."
+      },
+      "audio": "kata/52bf-5fc5"
+    },
+    {
+      "hanzi": "未免",
+      "pinyin": "wèimiǎn",
+      "arti": "agak terlalu",
+      "contoh": {
+        "hanzi": "你这样说未免太早了。",
+        "pinyin": "Nǐ zhèyàng shuō wèimiǎn tài zǎo le.",
+        "arti": "Kamu berkata begitu agak terlalu cepat."
+      },
+      "audio": "kata/672a-514d"
+    },
+    {
+      "hanzi": "勿",
+      "pinyin": "wù",
+      "arti": "jangan (tulis)",
+      "contoh": {
+        "hanzi": "请勿拍照。",
+        "pinyin": "Qǐng wù pāizhào.",
+        "arti": "Mohon jangan memotret."
+      },
+      "audio": "suku/wu4"
+    },
+    {
+      "hanzi": "务必",
+      "pinyin": "wùbì",
+      "arti": "wajib; pastikan",
+      "contoh": {
+        "hanzi": "明天请务必准时到。",
+        "pinyin": "Míngtiān qǐng wùbì zhǔnshí dào.",
+        "arti": "Besok pastikan datang tepat waktu."
+      },
+      "audio": "kata/52a1-5fc5"
+    },
+    {
+      "hanzi": "须",
+      "pinyin": "xū",
+      "arti": "perlu (tulis)",
+      "contoh": {
+        "hanzi": "进门须带身份证。",
+        "pinyin": "Jìn mén xū dài shēnfènzhèng.",
+        "arti": "Untuk masuk perlu membawa kartu identitas."
+      },
+      "audio": "suku/xu1"
+    },
+    {
+      "hanzi": "许",
+      "pinyin": "xǔ",
+      "arti": "mengizinkan",
+      "contoh": {
+        "hanzi": "妈妈不许我晚上出门。",
+        "pinyin": "Māma bù xǔ wǒ wǎnshang chūmén.",
+        "arti": "Ibu tidak mengizinkan saya keluar malam."
+      },
+      "audio": "suku/xu3"
+    },
+    {
+      "hanzi": "有待",
+      "pinyin": "yǒudài",
+      "arti": "masih perlu",
+      "contoh": {
+        "hanzi": "这个问题有待研究。",
+        "pinyin": "Zhè gè wèntí yǒudài yánjiū.",
+        "arti": "Masalah ini masih perlu diteliti."
+      },
+      "audio": "kata/6709-5f85"
+    },
+    {
+      "hanzi": "有望",
+      "pinyin": "yǒuwàng",
+      "arti": "berpeluang",
+      "contoh": {
+        "hanzi": "这条路有望今年修好。",
+        "pinyin": "Zhè tiáo lù yǒuwàng jīnnián xiū hǎo.",
+        "arti": "Jalan ini berpeluang selesai diperbaiki tahun ini."
+      }
+    },
+    {
+      "hanzi": "在所难免",
+      "pinyin": "zàisuǒnánmiǎn",
+      "arti": "wajar terjadi; sulit dihindari",
+      "contoh": {
+        "hanzi": "第一次做，出错在所难免。",
+        "pinyin": "Dìyī cì zuò, chū cuò zàisuǒnánmiǎn.",
+        "arti": "Pertama kali mengerjakan, salah itu wajar terjadi."
+      }
+    }
+  ]
+}

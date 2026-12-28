@@ -1,0 +1,206 @@
+{
+  "id": "kata-yi",
+  "judul": "Kata dengan 一",
+  "ringkasan": "Sekaligus, serentak, dan selalu begitu.",
+  "tataBahasa": [
+    {
+      "judul": "Serangkaian dengan 一连 dan 一连串",
+      "pola": "一连 + angka + satuan, 一连串 的 + benda",
+      "isi": "一连 menerangkan kerja yang berlangsung berturut-turut. 一连串的 menerangkan benda yang datang beruntun.",
+      "contoh": [
+        {
+          "hanzi": "他一连喝了三杯水。",
+          "pinyin": "Tā yìlián hē le sān bēi shuǐ.",
+          "arti": "Dia minum tiga gelas air berturut-turut."
+        },
+        {
+          "hanzi": "他遇到了一连串的麻烦。",
+          "pinyin": "Tā yùdào le yìliánchuàn de máfan.",
+          "arti": "Dia mengalami serangkaian masalah."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "一并",
+      "pinyin": "yíbìng",
+      "arti": "sekaligus",
+      "contoh": {
+        "hanzi": "请把这些问题一并解决。",
+        "pinyin": "Qǐng bǎ zhèxiē wèntí yíbìng jiějué.",
+        "arti": "Tolong selesaikan semua masalah ini sekaligus."
+      }
+    },
+    {
+      "hanzi": "一度",
+      "pinyin": "yídù",
+      "arti": "pernah suatu masa",
+      "contoh": {
+        "hanzi": "他一度想放弃学习。",
+        "pinyin": "Tā yídù xiǎng fàngqì xuéxí.",
+        "arti": "Dia pernah suatu masa ingin berhenti belajar."
+      },
+      "audio": "kata/4e00-5ea6"
+    },
+    {
+      "hanzi": "一概",
+      "pinyin": "yígài",
+      "arti": "semuanya tanpa kecuali",
+      "contoh": {
+        "hanzi": "这些事我一概不知道。",
+        "pinyin": "Zhèxiē shì wǒ yígài bù zhīdào.",
+        "arti": "Semua hal ini saya tidak tahu tanpa kecuali."
+      },
+      "audio": "kata/4e00-6982"
+    },
+    {
+      "hanzi": "一面",
+      "pinyin": "yímiàn",
+      "arti": "satu sisi; sambil",
+      "contoh": {
+        "hanzi": "她一面做饭，一面听音乐。",
+        "pinyin": "Tā yímiàn zuò fàn, yímiàn tīng yīnyuè.",
+        "arti": "Dia memasak sambil mendengarkan musik."
+      }
+    },
+    {
+      "hanzi": "一味",
+      "pinyin": "yíwèi",
+      "arti": "terus-menerus tanpa pikir",
+      "contoh": {
+        "hanzi": "不能一味批评孩子。",
+        "pinyin": "Bù néng yíwèi pīpíng háizi.",
+        "arti": "Tidak boleh terus-menerus mengkritik anak."
+      }
+    },
+    {
+      "hanzi": "一经",
+      "pinyin": "yìjīng",
+      "arti": "begitu (terjadi)",
+      "contoh": {
+        "hanzi": "一经发现问题，马上报告。",
+        "pinyin": "Yìjīng fāxiàn wèntí, mǎshàng bàogào.",
+        "arti": "Begitu ditemukan masalah, segera laporkan."
+      }
+    },
+    {
+      "hanzi": "一举",
+      "pinyin": "yìjǔ",
+      "arti": "dengan satu gebrakan",
+      "contoh": {
+        "hanzi": "他一举拿下三个冠军。",
+        "pinyin": "Tā yìjǔ ná xià sān gè guànjūn.",
+        "arti": "Dia merebut tiga gelar juara dengan satu gebrakan."
+      },
+      "audio": "kata/4e00-4e3e"
+    },
+    {
+      "hanzi": "一揽子",
+      "pinyin": "yìlǎnzi",
+      "arti": "menyeluruh; sepaket",
+      "contoh": {
+        "hanzi": "双方谈成了一揽子计划。",
+        "pinyin": "Shuāngfāng tánchéng le yìlǎnzi jìhuà.",
+        "arti": "Kedua pihak menyepakati rencana sepaket."
+      }
+    },
+    {
+      "hanzi": "一连",
+      "pinyin": "yìlián",
+      "arti": "berturut-turut",
+      "contoh": {
+        "hanzi": "一连下了五天雨。",
+        "pinyin": "Yìlián xià le wǔ tiān yǔ.",
+        "arti": "Hujan turun lima hari berturut-turut."
+      },
+      "audio": "kata/4e00-8fde"
+    },
+    {
+      "hanzi": "一连串",
+      "pinyin": "yìliánchuàn",
+      "arti": "serangkaian",
+      "contoh": {
+        "hanzi": "他问了一连串的问题。",
+        "pinyin": "Tā wèn le yìliánchuàn de wèntí.",
+        "arti": "Dia mengajukan serangkaian pertanyaan."
+      }
+    },
+    {
+      "hanzi": "一旁",
+      "pinyin": "yìpáng",
+      "arti": "di samping; di pinggir",
+      "contoh": {
+        "hanzi": "他站在一旁不说话。",
+        "pinyin": "Tā zhàn zài yìpáng bù shuōhuà.",
+        "arti": "Dia berdiri di pinggir tanpa bicara."
+      },
+      "audio": "kata/4e00-65c1"
+    },
+    {
+      "hanzi": "一齐",
+      "pinyin": "yìqí",
+      "arti": "serentak",
+      "contoh": {
+        "hanzi": "大家一齐喊：“加油！”",
+        "pinyin": "Dàjiā yìqí hǎn: “Jiāyóu!”",
+        "arti": "Semua orang serentak berteriak, “Ayo, semangat!”"
+      },
+      "audio": "kata/4e00-9f50"
+    },
+    {
+      "hanzi": "一手",
+      "pinyin": "yìshǒu",
+      "arti": "seorang diri; satu keahlian",
+      "contoh": {
+        "hanzi": "他是奶奶一手带大的。",
+        "pinyin": "Tā shì nǎinai yìshǒu dài dà de.",
+        "arti": "Dia dibesarkan neneknya seorang diri."
+      },
+      "audio": "kata/4e00-624b"
+    },
+    {
+      "hanzi": "一体",
+      "pinyin": "yìtǐ",
+      "arti": "satu kesatuan",
+      "contoh": {
+        "hanzi": "这台机器打印、复印一体。",
+        "pinyin": "Zhè tái jīqì dǎyìn, fùyìn yìtǐ.",
+        "arti": "Mesin ini menyatukan fungsi cetak dan fotokopi."
+      }
+    },
+    {
+      "hanzi": "一头",
+      "pinyin": "yìtóu",
+      "arti": "langsung menerjang; satu ujung",
+      "contoh": {
+        "hanzi": "他一头冲进了雨里。",
+        "pinyin": "Tā yìtóu chōng jìn le yǔ li.",
+        "arti": "Dia langsung menerjang masuk ke hujan."
+      },
+      "audio": "kata/4e00-5934"
+    },
+    {
+      "hanzi": "一心",
+      "pinyin": "yìxīn",
+      "arti": "sepenuh hati",
+      "contoh": {
+        "hanzi": "她一心想当医生。",
+        "pinyin": "Tā yìxīn xiǎng dāng yīshēng.",
+        "arti": "Dia sepenuh hati ingin menjadi dokter."
+      },
+      "audio": "kata/4e00-5fc3"
+    },
+    {
+      "hanzi": "一行",
+      "pinyin": "yìxíng",
+      "arti": "rombongan",
+      "contoh": {
+        "hanzi": "代表团一行十人到了上海。",
+        "pinyin": "Dàibiǎotuán yìxíng shí rén dào le Shànghǎi.",
+        "arti": "Rombongan delegasi sepuluh orang tiba di Shanghai."
+      },
+      "audio": "kata/4e00-884c"
+    }
+  ]
+}

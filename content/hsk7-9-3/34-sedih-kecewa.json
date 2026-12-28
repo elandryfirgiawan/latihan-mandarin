@@ -1,0 +1,244 @@
+{
+  "id": "sedih-kecewa",
+  "judul": "Sedih dan kecewa",
+  "ringkasan": "Patah semangat, menyesal, dan pilu.",
+  "tataBahasa": [
+    {
+      "judul": "Membuat orang … dengan 让人",
+      "pola": "hal + 让 人 + perasaan",
+      "isi": "让人 menyebut perasaan yang ditimbulkan suatu hal pada orang pada umumnya. 令人 lebih resmi.",
+      "contoh": [
+        {
+          "hanzi": "这个消息让人难过。",
+          "pinyin": "Zhè gè xiāoxi ràng rén nánguò.",
+          "arti": "Berita ini membuat orang sedih."
+        },
+        {
+          "hanzi": "天天下雨真让人扫兴。",
+          "pinyin": "Tiāntiān xià yǔ zhēn ràng rén sǎoxìng.",
+          "arti": "Hujan tiap hari benar-benar merusak suasana."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "惨",
+      "pinyin": "cǎn",
+      "arti": "malang; mengenaskan",
+      "contoh": {
+        "hanzi": "他今天真惨，手机和钱包都丢了。",
+        "pinyin": "Tā jīntiān zhēn cǎn, shǒujī hé qiánbāo dōu diū le.",
+        "arti": "Dia malang sekali hari ini, ponsel dan dompetnya hilang."
+      },
+      "audio": "suku/can3"
+    },
+    {
+      "hanzi": "惨痛",
+      "pinyin": "cǎntòng",
+      "arti": "pahit dan menyakitkan",
+      "contoh": {
+        "hanzi": "这是一次惨痛的失败。",
+        "pinyin": "Zhè shì yí cì cǎntòng de shībài.",
+        "arti": "Ini kegagalan yang pahit dan menyakitkan."
+      }
+    },
+    {
+      "hanzi": "惨重",
+      "pinyin": "cǎnzhòng",
+      "arti": "parah (kerugian)",
+      "contoh": {
+        "hanzi": "这次火灾损失惨重。",
+        "pinyin": "Zhè cì huǒzāi sǔnshī cǎnzhòng.",
+        "arti": "Kerugian kebakaran ini parah."
+      }
+    },
+    {
+      "hanzi": "操心",
+      "pinyin": "cāoxīn",
+      "arti": "mencemaskan; repot memikirkan",
+      "contoh": {
+        "hanzi": "父母总是为孩子操心。",
+        "pinyin": "Fùmǔ zǒngshì wèi háizi cāoxīn.",
+        "arti": "Orang tua selalu mencemaskan anaknya."
+      },
+      "audio": "kata/64cd-5fc3"
+    },
+    {
+      "hanzi": "低落",
+      "pinyin": "dīluò",
+      "arti": "merosot (semangat)",
+      "contoh": {
+        "hanzi": "他最近情绪很低落。",
+        "pinyin": "Tā zuìjìn qíngxù hěn dīluò.",
+        "arti": "Belakangan ini semangatnya merosot."
+      }
+    },
+    {
+      "hanzi": "犯愁",
+      "pinyin": "fànchóu",
+      "arti": "risau",
+      "contoh": {
+        "hanzi": "她为找工作犯愁。",
+        "pinyin": "Tā wèi zhǎo gōngzuò fànchóu.",
+        "arti": "Dia risau soal mencari pekerjaan."
+      }
+    },
+    {
+      "hanzi": "疙瘩",
+      "pinyin": "gēda",
+      "arti": "benjolan; ganjalan hati",
+      "contoh": {
+        "hanzi": "他心里有个疙瘩。",
+        "pinyin": "Tā xīnli yǒu gè gēda.",
+        "arti": "Ada ganjalan di hatinya."
+      },
+      "audio": "kata/7599-7629"
+    },
+    {
+      "hanzi": "辜负",
+      "pinyin": "gūfù",
+      "arti": "menyia-nyiakan (harapan)",
+      "contoh": {
+        "hanzi": "我不会辜负您的希望。",
+        "pinyin": "Wǒ bú huì gūfù nín de xīwàng.",
+        "arti": "Saya tidak akan menyia-nyiakan harapan Anda."
+      },
+      "audio": "kata/8f9c-8d1f"
+    },
+    {
+      "hanzi": "煎熬",
+      "pinyin": "jiān'áo",
+      "arti": "penderitaan panjang",
+      "contoh": {
+        "hanzi": "等消息的日子是一种煎熬。",
+        "pinyin": "Děng xiāoxi de rìzi shì yì zhǒng jiān'áo.",
+        "arti": "Hari-hari menunggu kabar adalah siksaan."
+      }
+    },
+    {
+      "hanzi": "可悲",
+      "pinyin": "kěbēi",
+      "arti": "menyedihkan; patut dikasihani",
+      "contoh": {
+        "hanzi": "没有朋友的人很可悲。",
+        "pinyin": "Méi yǒu péngyou de rén hěn kěbēi.",
+        "arti": "Orang tanpa teman itu patut dikasihani."
+      }
+    },
+    {
+      "hanzi": "苦涩",
+      "pinyin": "kǔsè",
+      "arti": "getir",
+      "contoh": {
+        "hanzi": "他的笑容有点儿苦涩。",
+        "pinyin": "Tā de xiàoróng yǒudiǎnr kǔsè.",
+        "arti": "Senyumnya agak getir."
+      }
+    },
+    {
+      "hanzi": "苦笑",
+      "pinyin": "kǔxiào",
+      "arti": "senyum pahit",
+      "contoh": {
+        "hanzi": "他苦笑了一下，什么也没说。",
+        "pinyin": "Tā kǔxiào le yíxià, shénme yě méi shuō.",
+        "arti": "Dia tersenyum pahit dan tidak berkata apa-apa."
+      }
+    },
+    {
+      "hanzi": "气馁",
+      "pinyin": "qìněi",
+      "arti": "patah semangat",
+      "contoh": {
+        "hanzi": "失败了也不要气馁。",
+        "pinyin": "Shībài le yě bú yào qìněi.",
+        "arti": "Meski gagal, jangan patah semangat."
+      }
+    },
+    {
+      "hanzi": "扫兴",
+      "pinyin": "sǎoxìng",
+      "arti": "merusak suasana",
+      "contoh": {
+        "hanzi": "下雨了，真扫兴。",
+        "pinyin": "Xià yǔ le, zhēn sǎoxìng.",
+        "arti": "Hujan turun, merusak suasana saja."
+      }
+    },
+    {
+      "hanzi": "伤脑筋",
+      "pinyin": "shāng nǎojīn",
+      "arti": "memusingkan",
+      "contoh": {
+        "hanzi": "这个问题真让人伤脑筋。",
+        "pinyin": "Zhè gè wèntí zhēn ràng rén shāng nǎojīn.",
+        "arti": "Masalah ini benar-benar memusingkan."
+      },
+      "audio": "kata/4f24-8111-7b4b"
+    },
+    {
+      "hanzi": "死心",
+      "pinyin": "sǐxīn",
+      "arti": "putus asa; menyerah total",
+      "contoh": {
+        "hanzi": "他还没死心，想再试一次。",
+        "pinyin": "Tā hái méi sǐxīn, xiǎng zài shì yí cì.",
+        "arti": "Dia belum menyerah, ingin mencoba sekali lagi."
+      }
+    },
+    {
+      "hanzi": "消沉",
+      "pinyin": "xiāochén",
+      "arti": "murung berkepanjangan",
+      "contoh": {
+        "hanzi": "失败以后，他一直很消沉。",
+        "pinyin": "Shībài yǐhòu, tā yìzhí hěn xiāochén.",
+        "arti": "Setelah gagal, dia terus murung."
+      }
+    },
+    {
+      "hanzi": "泄气",
+      "pinyin": "xièqì",
+      "arti": "kempis semangatnya",
+      "contoh": {
+        "hanzi": "别泄气，我们还有机会。",
+        "pinyin": "Bié xièqì, wǒmen hái yǒu jīhuì.",
+        "arti": "Jangan kempis semangat, kita masih punya kesempatan."
+      },
+      "audio": "kata/6cc4-6c14"
+    },
+    {
+      "hanzi": "心事",
+      "pinyin": "xīnshì",
+      "arti": "beban di hati",
+      "contoh": {
+        "hanzi": "她好像有心事。",
+        "pinyin": "Tā hǎoxiàng yǒu xīnshì.",
+        "arti": "Dia sepertinya punya beban di hati."
+      },
+      "audio": "kata/5fc3-4e8b"
+    },
+    {
+      "hanzi": "折磨",
+      "pinyin": "zhémó",
+      "arti": "menyiksa",
+      "contoh": {
+        "hanzi": "牙疼折磨了他一个晚上。",
+        "pinyin": "Yáténg zhémó le tā yí gè wǎnshang.",
+        "arti": "Sakit gigi menyiksanya semalaman."
+      },
+      "audio": "kata/6298-78e8"
+    },
+    {
+      "hanzi": "自责",
+      "pinyin": "zìzé",
+      "arti": "menyalahkan diri sendiri",
+      "contoh": {
+        "hanzi": "这不是你的错，不要自责。",
+        "pinyin": "Zhè bú shì nǐ de cuò, bú yào zìzé.",
+        "arti": "Ini bukan salahmu, jangan menyalahkan diri sendiri."
+      }
+    }
+  ]
+}

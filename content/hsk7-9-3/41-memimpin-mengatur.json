@@ -1,0 +1,274 @@
+{
+  "id": "memimpin-mengatur",
+  "judul": "Memimpin dan mengatur",
+  "ringkasan": "Memerintah, campur tangan, dan memutuskan.",
+  "tataBahasa": [
+    {
+      "judul": "Memberi perintah dengan 让 dan 下令",
+      "pola": "下令 + kata kerja; 让 + orang + kata kerja",
+      "isi": "下令 dipakai untuk perintah resmi dari orang berkuasa. Dalam keseharian cukup memakai 让.",
+      "contoh": [
+        {
+          "hanzi": "警察下令停车。",
+          "pinyin": "Jǐngchá xiàlìng tíngchē.",
+          "arti": "Polisi memerintahkan mobil berhenti."
+        },
+        {
+          "hanzi": "经理让我跟进这件事。",
+          "pinyin": "Jīnglǐ ràng wǒ gēnjìn zhè jiàn shì.",
+          "arti": "Manajer menyuruh saya menindaklanjuti hal ini."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "摆平",
+      "pinyin": "bǎipíng",
+      "arti": "membereskan (konflik)",
+      "contoh": {
+        "hanzi": "这件事他很快就摆平了。",
+        "pinyin": "Zhè jiàn shì tā hěn kuài jiù bǎipíng le.",
+        "arti": "Dia cepat membereskan hal ini."
+      }
+    },
+    {
+      "hanzi": "插手",
+      "pinyin": "chāshǒu",
+      "arti": "campur tangan",
+      "contoh": {
+        "hanzi": "别人的家事，你别插手。",
+        "pinyin": "Biérén de jiā shì, nǐ bié chāshǒu.",
+        "arti": "Jangan campur tangan urusan keluarga orang."
+      }
+    },
+    {
+      "hanzi": "带路",
+      "pinyin": "dàilù",
+      "arti": "menunjukkan jalan",
+      "contoh": {
+        "hanzi": "请你给我们带路。",
+        "pinyin": "Qǐng nǐ gěi wǒmen dàilù.",
+        "arti": "Tolong tunjukkan jalan kepada kami."
+      }
+    },
+    {
+      "hanzi": "动用",
+      "pinyin": "dòngyòng",
+      "arti": "menggunakan (dana, kekuatan)",
+      "contoh": {
+        "hanzi": "警察动用了三架飞机。",
+        "pinyin": "Jǐngchá dòngyòng le sān jià fēijī.",
+        "arti": "Polisi mengerahkan tiga pesawat."
+      },
+      "audio": "kata/52a8-7528"
+    },
+    {
+      "hanzi": "跟进",
+      "pinyin": "gēnjìn",
+      "arti": "menindaklanjuti",
+      "contoh": {
+        "hanzi": "这个问题我会跟进。",
+        "pinyin": "Zhè gè wèntí wǒ huì gēnjìn.",
+        "arti": "Saya akan menindaklanjuti masalah ini."
+      }
+    },
+    {
+      "hanzi": "过问",
+      "pinyin": "guòwèn",
+      "arti": "menanyakan urusan; ikut mengurus",
+      "contoh": {
+        "hanzi": "父亲从来不过问我的学习。",
+        "pinyin": "Fùqīn cónglái bú guòwèn wǒ de xuéxí.",
+        "arti": "Ayah tidak pernah menanyakan soal belajar saya."
+      },
+      "audio": "kata/8fc7-95ee"
+    },
+    {
+      "hanzi": "驾驭",
+      "pinyin": "jiàyù",
+      "arti": "mengendalikan",
+      "contoh": {
+        "hanzi": "他能驾驭各种角色。",
+        "pinyin": "Tā néng jiàyù gè zhǒng juésè.",
+        "arti": "Dia bisa menguasai berbagai peran."
+      }
+    },
+    {
+      "hanzi": "介入",
+      "pinyin": "jièrù",
+      "arti": "ikut terlibat",
+      "contoh": {
+        "hanzi": "政府介入了这次谈判。",
+        "pinyin": "Zhèngfǔ jièrù le zhè cì tánpàn.",
+        "arti": "Pemerintah ikut terlibat dalam perundingan ini."
+      }
+    },
+    {
+      "hanzi": "拉拢",
+      "pinyin": "lālǒng",
+      "arti": "merangkul demi kepentingan",
+      "contoh": {
+        "hanzi": "他想拉拢几个同事。",
+        "pinyin": "Tā xiǎng lālǒng jǐ gè tóngshì.",
+        "arti": "Dia ingin merangkul beberapa rekan demi kepentingannya."
+      }
+    },
+    {
+      "hanzi": "滥用",
+      "pinyin": "lànyòng",
+      "arti": "menyalahgunakan",
+      "contoh": {
+        "hanzi": "不要滥用药物。",
+        "pinyin": "Bú yào lànyòng yàowù.",
+        "arti": "Jangan menyalahgunakan obat."
+      }
+    },
+    {
+      "hanzi": "拍板",
+      "pinyin": "pāibǎn",
+      "arti": "mengetuk palu; memutuskan",
+      "contoh": {
+        "hanzi": "这件事要经理拍板。",
+        "pinyin": "Zhè jiàn shì yào jīnglǐ pāibǎn.",
+        "arti": "Hal ini harus diputuskan manajer."
+      }
+    },
+    {
+      "hanzi": "请示",
+      "pinyin": "qǐngshì",
+      "arti": "meminta arahan atasan",
+      "contoh": {
+        "hanzi": "我要先请示一下领导。",
+        "pinyin": "Wǒ yào xiān qǐngshì yíxià lǐngdǎo.",
+        "arti": "Saya harus meminta arahan atasan dulu."
+      },
+      "audio": "kata/8bf7-793a"
+    },
+    {
+      "hanzi": "上报",
+      "pinyin": "shàngbào",
+      "arti": "melapor ke atasan; masuk koran",
+      "contoh": {
+        "hanzi": "情况已经上报了。",
+        "pinyin": "Qíngkuàng yǐjīng shàngbào le.",
+        "arti": "Situasinya sudah dilaporkan ke atasan."
+      },
+      "audio": "kata/4e0a-62a5"
+    },
+    {
+      "hanzi": "失控",
+      "pinyin": "shīkòng",
+      "arti": "lepas kendali",
+      "contoh": {
+        "hanzi": "汽车突然失控了。",
+        "pinyin": "Qìchē tūrán shīkòng le.",
+        "arti": "Mobil tiba-tiba lepas kendali."
+      }
+    },
+    {
+      "hanzi": "使唤",
+      "pinyin": "shǐhuan",
+      "arti": "menyuruh-nyuruh",
+      "contoh": {
+        "hanzi": "他喜欢使唤别人。",
+        "pinyin": "Tā xǐhuan shǐhuan biérén.",
+        "arti": "Dia suka menyuruh-nyuruh orang."
+      }
+    },
+    {
+      "hanzi": "手腕",
+      "pinyin": "shǒuwàn",
+      "arti": "pergelangan tangan; kelihaian",
+      "contoh": {
+        "hanzi": "这位经理很有手腕。",
+        "pinyin": "Zhè wèi jīnglǐ hěn yǒu shǒuwàn.",
+        "arti": "Manajer ini sangat lihai."
+      }
+    },
+    {
+      "hanzi": "疏导",
+      "pinyin": "shūdǎo",
+      "arti": "mengatur kelancaran (arus)",
+      "contoh": {
+        "hanzi": "警察在路口疏导交通。",
+        "pinyin": "Jǐngchá zài lùkǒu shūdǎo jiāotōng.",
+        "arti": "Polisi mengatur lalu lintas di persimpangan."
+      }
+    },
+    {
+      "hanzi": "疏通",
+      "pinyin": "shūtōng",
+      "arti": "melancarkan yang tersumbat",
+      "contoh": {
+        "hanzi": "工人在疏通水管。",
+        "pinyin": "Gōngrén zài shūtōng shuǐguǎn.",
+        "arti": "Pekerja sedang melancarkan pipa air."
+      }
+    },
+    {
+      "hanzi": "下达",
+      "pinyin": "xiàdá",
+      "arti": "menurunkan (perintah)",
+      "contoh": {
+        "hanzi": "公司下达了新任务。",
+        "pinyin": "Gōngsī xiàdá le xīn rènwu.",
+        "arti": "Perusahaan menurunkan tugas baru."
+      },
+      "audio": "kata/4e0b-8fbe"
+    },
+    {
+      "hanzi": "下令",
+      "pinyin": "xiàlìng",
+      "arti": "memberi perintah",
+      "contoh": {
+        "hanzi": "皇帝下令修路。",
+        "pinyin": "Huángdì xiàlìng xiū lù.",
+        "arti": "Kaisar memberi perintah membangun jalan."
+      },
+      "audio": "kata/4e0b-4ee4"
+    },
+    {
+      "hanzi": "下台",
+      "pinyin": "xiàtái",
+      "arti": "turun jabatan; turun panggung",
+      "contoh": {
+        "hanzi": "总统下台了。",
+        "pinyin": "Zǒngtǒng xiàtái le.",
+        "arti": "Presiden turun dari jabatannya."
+      },
+      "audio": "kata/4e0b-53f0"
+    },
+    {
+      "hanzi": "行使",
+      "pinyin": "xíngshǐ",
+      "arti": "menjalankan (hak)",
+      "contoh": {
+        "hanzi": "公民可以行使自己的权利。",
+        "pinyin": "Gōngmín kěyǐ xíngshǐ zìjǐ de quánlì.",
+        "arti": "Warga negara bisa menjalankan haknya."
+      },
+      "audio": "kata/884c-4f7f"
+    },
+    {
+      "hanzi": "引领",
+      "pinyin": "yǐnlǐng",
+      "arti": "memandu; memimpin arah",
+      "contoh": {
+        "hanzi": "这家公司引领着行业的发展。",
+        "pinyin": "Zhè jiā gōngsī yǐnlǐng zhe hángyè de fāzhǎn.",
+        "arti": "Perusahaan ini memimpin arah perkembangan industri."
+      }
+    },
+    {
+      "hanzi": "做主",
+      "pinyin": "zuòzhǔ",
+      "arti": "mengambil keputusan sendiri",
+      "contoh": {
+        "hanzi": "这件事我不能做主。",
+        "pinyin": "Zhè jiàn shì wǒ bù néng zuòzhǔ.",
+        "arti": "Hal ini tidak bisa saya putuskan sendiri."
+      }
+    }
+  ]
+}

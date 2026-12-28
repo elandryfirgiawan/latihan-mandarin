@@ -1,0 +1,250 @@
+{
+  "id": "idiom-yi",
+  "judul": "Idiom dengan 一",
+  "ringkasan": "Ungkapan empat huruf yang diawali 一.",
+  "tataBahasa": [
+    {
+      "judul": "Tidak sama sekali dengan 一…不 / 一…无",
+      "pola": "一 + benda + 不 / 无 + kata kerja",
+      "isi": "Banyak idiom memakai 一 lalu 不 atau 无 untuk menekankan “sama sekali tidak”.",
+      "contoh": [
+        {
+          "hanzi": "他一声不吭地走了。",
+          "pinyin": "Tā yìshēng-bùkēng de zǒu le.",
+          "arti": "Dia pergi tanpa suara sedikit pun."
+        },
+        {
+          "hanzi": "我对音乐一无所知。",
+          "pinyin": "Wǒ duì yīnyuè yìwúsuǒzhī.",
+          "arti": "Saya tidak tahu apa pun soal musik."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "一动不动",
+      "pinyin": "yídòng-búdòng",
+      "arti": "tidak bergerak sama sekali",
+      "contoh": {
+        "hanzi": "猫一动不动地坐着。",
+        "pinyin": "Māo yídòng-búdòng de zuò zhe.",
+        "arti": "Kucing itu duduk tidak bergerak sama sekali."
+      }
+    },
+    {
+      "hanzi": "一概而论",
+      "pinyin": "yígài'érlùn",
+      "arti": "menyamaratakan",
+      "contoh": {
+        "hanzi": "每个人都不一样，不能一概而论。",
+        "pinyin": "Měi gè rén dōu bù yíyàng, bù néng yígài'érlùn.",
+        "arti": "Setiap orang berbeda, tidak bisa disamaratakan."
+      },
+      "audio": "kata/4e00-6982-800c-8bba"
+    },
+    {
+      "hanzi": "一技之长",
+      "pinyin": "yíjìzhīcháng",
+      "arti": "satu keterampilan khusus",
+      "contoh": {
+        "hanzi": "年轻人要有一技之长。",
+        "pinyin": "Niánqīngrén yào yǒu yíjìzhīcháng.",
+        "arti": "Anak muda harus punya satu keterampilan khusus."
+      },
+      "audio": "kata/4e00-6280-4e4b-957f"
+    },
+    {
+      "hanzi": "一目了然",
+      "pinyin": "yímù-liǎorán",
+      "arti": "jelas dalam sekali lihat",
+      "contoh": {
+        "hanzi": "这张图表一目了然。",
+        "pinyin": "Zhè zhāng túbiǎo yímù-liǎorán.",
+        "arti": "Grafik ini jelas dalam sekali lihat."
+      }
+    },
+    {
+      "hanzi": "一事无成",
+      "pinyin": "yíshì-wúchéng",
+      "arti": "tidak mencapai apa pun",
+      "contoh": {
+        "hanzi": "他不想一事无成。",
+        "pinyin": "Tā bù xiǎng yíshì-wúchéng.",
+        "arti": "Dia tidak mau sampai tidak mencapai apa pun."
+      }
+    },
+    {
+      "hanzi": "一成不变",
+      "pinyin": "yìchéng-búbiàn",
+      "arti": "tidak pernah berubah",
+      "contoh": {
+        "hanzi": "世界上没有一成不变的东西。",
+        "pinyin": "Shìjiè shang méi yǒu yìchéng-búbiàn de dōngxi.",
+        "arti": "Di dunia tidak ada yang tidak pernah berubah."
+      }
+    },
+    {
+      "hanzi": "一筹莫展",
+      "pinyin": "yìchóu-mòzhǎn",
+      "arti": "buntu; kehabisan akal",
+      "contoh": {
+        "hanzi": "面对这个问题，他一筹莫展。",
+        "pinyin": "Miànduì zhè gè wèntí, tā yìchóu-mòzhǎn.",
+        "arti": "Menghadapi masalah ini, dia kehabisan akal."
+      }
+    },
+    {
+      "hanzi": "一干二净",
+      "pinyin": "yìgān-èrjìng",
+      "arti": "bersih tandas",
+      "contoh": {
+        "hanzi": "他把饭吃得一干二净。",
+        "pinyin": "Tā bǎ fàn chī de yìgān-èrjìng.",
+        "arti": "Dia menghabiskan nasinya sampai bersih tandas."
+      },
+      "audio": "kata/4e00-5e72-4e8c-51c0"
+    },
+    {
+      "hanzi": "一鼓作气",
+      "pinyin": "yìgǔ-zuòqì",
+      "arti": "sekali jalan selagi semangat",
+      "contoh": {
+        "hanzi": "我们一鼓作气爬到了山顶。",
+        "pinyin": "Wǒmen yìgǔ-zuòqì pá dào le shāndǐng.",
+        "arti": "Kami mendaki sekali jalan sampai puncak."
+      }
+    },
+    {
+      "hanzi": "一举两得",
+      "pinyin": "yìjǔ-liǎngdé",
+      "arti": "sekali dayung dua pulau terlampaui",
+      "contoh": {
+        "hanzi": "骑车上班又省钱又健康，一举两得。",
+        "pinyin": "Qí chē shàngbān yòu shěng qián yòu jiànkāng, yìjǔ-liǎngdé.",
+        "arti": "Bersepeda ke kantor itu hemat dan sehat, sekali dayung dua pulau terlampaui."
+      }
+    },
+    {
+      "hanzi": "一举一动",
+      "pinyin": "yìjǔ-yídòng",
+      "arti": "setiap gerak-gerik",
+      "contoh": {
+        "hanzi": "孩子会学父母的一举一动。",
+        "pinyin": "Háizi huì xué fùmǔ de yìjǔ-yídòng.",
+        "arti": "Anak meniru setiap gerak-gerik orang tuanya."
+      }
+    },
+    {
+      "hanzi": "一毛不拔",
+      "pinyin": "yìmáo-bùbá",
+      "arti": "pelit sekali",
+      "contoh": {
+        "hanzi": "他很有钱，可是一毛不拔。",
+        "pinyin": "Tā hěn yǒu qián, kěshì yìmáo-bùbá.",
+        "arti": "Dia kaya, tetapi pelit sekali."
+      },
+      "audio": "kata/4e00-6bdb-4e0d-62d4"
+    },
+    {
+      "hanzi": "一如既往",
+      "pinyin": "yìrú-jìwǎng",
+      "arti": "sama seperti dulu",
+      "contoh": {
+        "hanzi": "他一如既往地支持我。",
+        "pinyin": "Tā yìrú-jìwǎng de zhīchí wǒ.",
+        "arti": "Dia mendukung saya sama seperti dulu."
+      }
+    },
+    {
+      "hanzi": "一声不吭",
+      "pinyin": "yìshēng-bùkēng",
+      "arti": "tidak bersuara sedikit pun",
+      "contoh": {
+        "hanzi": "他坐在那里，一声不吭。",
+        "pinyin": "Tā zuò zài nàlǐ, yìshēng-bùkēng.",
+        "arti": "Dia duduk di sana tidak bersuara sedikit pun."
+      }
+    },
+    {
+      "hanzi": "一丝不苟",
+      "pinyin": "yìsī-bùgǒu",
+      "arti": "cermat tanpa kendur",
+      "contoh": {
+        "hanzi": "他工作一丝不苟。",
+        "pinyin": "Tā gōngzuò yìsī-bùgǒu.",
+        "arti": "Dia bekerja cermat tanpa kendur."
+      }
+    },
+    {
+      "hanzi": "一塌糊涂",
+      "pinyin": "yìtāhútú",
+      "arti": "berantakan parah",
+      "contoh": {
+        "hanzi": "他的房间乱得一塌糊涂。",
+        "pinyin": "Tā de fángjiān luàn de yìtāhútú.",
+        "arti": "Kamarnya berantakan parah."
+      }
+    },
+    {
+      "hanzi": "一无所有",
+      "pinyin": "yìwúsuǒyǒu",
+      "arti": "tidak punya apa-apa",
+      "contoh": {
+        "hanzi": "他刚来时一无所有。",
+        "pinyin": "Tā gāng lái shí yìwúsuǒyǒu.",
+        "arti": "Waktu baru datang, dia tidak punya apa-apa."
+      }
+    },
+    {
+      "hanzi": "一无所知",
+      "pinyin": "yìwúsuǒzhī",
+      "arti": "tidak tahu sama sekali",
+      "contoh": {
+        "hanzi": "我对这件事一无所知。",
+        "pinyin": "Wǒ duì zhè jiàn shì yìwúsuǒzhī.",
+        "arti": "Saya tidak tahu sama sekali tentang hal ini."
+      }
+    },
+    {
+      "hanzi": "一言不发",
+      "pinyin": "yìyán-bùfā",
+      "arti": "bungkam",
+      "contoh": {
+        "hanzi": "他听完后一言不发。",
+        "pinyin": "Tā tīng wán hòu yìyán-bùfā.",
+        "arti": "Setelah mendengar semuanya, dia bungkam."
+      }
+    },
+    {
+      "hanzi": "一言一行",
+      "pinyin": "yìyán-yìxíng",
+      "arti": "setiap ucapan dan tindakan",
+      "contoh": {
+        "hanzi": "老师的一言一行都影响学生。",
+        "pinyin": "Lǎoshī de yìyán-yìxíng dōu yǐngxiǎng xuésheng.",
+        "arti": "Setiap ucapan dan tindakan guru memengaruhi siswa."
+      }
+    },
+    {
+      "hanzi": "一应俱全",
+      "pinyin": "yìyīng-jùquán",
+      "arti": "serba lengkap",
+      "contoh": {
+        "hanzi": "房间里的家具一应俱全。",
+        "pinyin": "Fángjiān li de jiājù yìyīng-jùquán.",
+        "arti": "Perabot di kamar ini serba lengkap."
+      }
+    },
+    {
+      "hanzi": "一针见血",
+      "pinyin": "yìzhēn-jiànxiě",
+      "arti": "tepat ke inti masalah",
+      "contoh": {
+        "hanzi": "他的批评一针见血。",
+        "pinyin": "Tā de pīpíng yìzhēn-jiànxiě.",
+        "arti": "Kritiknya tepat ke inti masalah."
+      }
+    }
+  ]
+}

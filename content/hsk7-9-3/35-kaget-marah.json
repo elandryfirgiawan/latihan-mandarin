@@ -1,0 +1,400 @@
+{
+  "id": "kaget-marah",
+  "judul": "Kaget, takut, dan marah",
+  "ringkasan": "Terkejut, malu, dan jengkel.",
+  "tataBahasa": [
+    {
+      "judul": "Takut kalau-kalau dengan 生怕",
+      "pola": "kalimat，生怕 + hal yang ditakuti",
+      "isi": "生怕 menjelaskan mengapa seseorang sangat berhati-hati. Tidak dipakai dengan 很.",
+      "contoh": [
+        {
+          "hanzi": "他跑得很快，生怕迟到。",
+          "pinyin": "Tā pǎo de hěn kuài, shēngpà chídào.",
+          "arti": "Dia lari cepat, takut kalau-kalau terlambat."
+        },
+        {
+          "hanzi": "她写得很慢，生怕写错。",
+          "pinyin": "Tā xiě de hěn màn, shēngpà xiě cuò.",
+          "arti": "Dia menulis pelan, takut kalau-kalau salah."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "出人意料",
+      "pinyin": "chūrényìliào",
+      "arti": "di luar dugaan",
+      "contoh": {
+        "hanzi": "比赛的结果出人意料。",
+        "pinyin": "Bǐsài de jiéguǒ chūrényìliào.",
+        "arti": "Hasil pertandingan di luar dugaan."
+      }
+    },
+    {
+      "hanzi": "触目惊心",
+      "pinyin": "chùmù-jīngxīn",
+      "arti": "mengejutkan saat dilihat",
+      "contoh": {
+        "hanzi": "事故的照片触目惊心。",
+        "pinyin": "Shìgù de zhàopiàn chùmù-jīngxīn.",
+        "arti": "Foto kecelakaan itu mengejutkan."
+      }
+    },
+    {
+      "hanzi": "大惊小怪",
+      "pinyin": "dàjīng-xiǎoguài",
+      "arti": "heboh karena hal sepele",
+      "contoh": {
+        "hanzi": "这是小事，别大惊小怪。",
+        "pinyin": "Zhè shì xiǎo shì, bié dàjīng-xiǎoguài.",
+        "arti": "Ini hal kecil, jangan heboh."
+      }
+    },
+    {
+      "hanzi": "骇人听闻",
+      "pinyin": "hàiréntīngwén",
+      "arti": "mengerikan didengar",
+      "contoh": {
+        "hanzi": "这是一件骇人听闻的案子。",
+        "pinyin": "Zhè shì yí jiàn hàiréntīngwén de ànzi.",
+        "arti": "Ini kasus yang mengerikan didengar."
+      }
+    },
+    {
+      "hanzi": "哗然",
+      "pinyin": "huárán",
+      "arti": "gempar",
+      "contoh": {
+        "hanzi": "消息传开，全场哗然。",
+        "pinyin": "Xiāoxi chuán kāi, quánchǎng huárán.",
+        "arti": "Kabar tersebar, seluruh ruangan gempar."
+      }
+    },
+    {
+      "hanzi": "惊动",
+      "pinyin": "jīngdòng",
+      "arti": "mengusik; mengagetkan",
+      "contoh": {
+        "hanzi": "别惊动他，他在睡觉。",
+        "pinyin": "Bié jīngdòng tā, tā zài shuìjiào.",
+        "arti": "Jangan mengusiknya, dia sedang tidur."
+      },
+      "audio": "kata/60ca-52a8"
+    },
+    {
+      "hanzi": "惊心动魄",
+      "pinyin": "jīngxīn-dòngpò",
+      "arti": "menegangkan sekali",
+      "contoh": {
+        "hanzi": "那场比赛惊心动魄。",
+        "pinyin": "Nà chǎng bǐsài jīngxīn-dòngpò.",
+        "arti": "Pertandingan itu menegangkan sekali."
+      }
+    },
+    {
+      "hanzi": "难以置信",
+      "pinyin": "nányǐ-zhìxìn",
+      "arti": "sulit dipercayai",
+      "contoh": {
+        "hanzi": "这个消息让人难以置信。",
+        "pinyin": "Zhè gè xiāoxi ràng rén nányǐ-zhìxìn.",
+        "arti": "Berita ini sulit dipercayai."
+      }
+    },
+    {
+      "hanzi": "生怕",
+      "pinyin": "shēngpà",
+      "arti": "takut kalau-kalau",
+      "contoh": {
+        "hanzi": "他说话很小声，生怕吵醒孩子。",
+        "pinyin": "Tā shuōhuà hěn xiǎo shēng, shēngpà chǎo xǐng háizi.",
+        "arti": "Dia bicara pelan, takut kalau-kalau anaknya terbangun."
+      },
+      "audio": "kata/751f-6015"
+    },
+    {
+      "hanzi": "受宠若惊",
+      "pinyin": "shòuchǒng-ruòjīng",
+      "arti": "tersanjung sampai kikuk",
+      "contoh": {
+        "hanzi": "得到老师的表扬，他受宠若惊。",
+        "pinyin": "Dédào lǎoshī de biǎoyáng, tā shòuchǒng-ruòjīng.",
+        "arti": "Dipuji guru, dia tersanjung sampai kikuk."
+      }
+    },
+    {
+      "hanzi": "退缩",
+      "pinyin": "tuìsuō",
+      "arti": "mundur karena takut",
+      "contoh": {
+        "hanzi": "遇到困难不要退缩。",
+        "pinyin": "Yùdào kùnnan bú yào tuìsuō.",
+        "arti": "Jangan mundur saat menemui kesulitan."
+      }
+    },
+    {
+      "hanzi": "畏惧",
+      "pinyin": "wèijù",
+      "arti": "gentar",
+      "contoh": {
+        "hanzi": "他从来不畏惧困难。",
+        "pinyin": "Tā cónglái bú wèijù kùnnan.",
+        "arti": "Dia tidak pernah gentar menghadapi kesulitan."
+      },
+      "audio": "kata/754f-60e7"
+    },
+    {
+      "hanzi": "畏缩",
+      "pinyin": "wèisuō",
+      "arti": "ciut nyali",
+      "contoh": {
+        "hanzi": "面对敌人，他没有畏缩。",
+        "pinyin": "Miànduì dírén, tā méi yǒu wèisuō.",
+        "arti": "Menghadapi musuh, nyalinya tidak ciut."
+      }
+    },
+    {
+      "hanzi": "意想不到",
+      "pinyin": "yìxiǎng-búdào",
+      "arti": "tak terbayangkan",
+      "contoh": {
+        "hanzi": "我们遇到了意想不到的问题。",
+        "pinyin": "Wǒmen yùdào le yìxiǎng-búdào de wèntí.",
+        "arti": "Kami menemui masalah yang tak terbayangkan."
+      }
+    },
+    {
+      "hanzi": "震",
+      "pinyin": "zhèn",
+      "arti": "bergetar",
+      "contoh": {
+        "hanzi": "爆炸声震得窗户直响。",
+        "pinyin": "Bàozhà shēng zhèn de chuānghu zhí xiǎng.",
+        "arti": "Suara ledakan menggetarkan jendela."
+      },
+      "audio": "suku/zhen4"
+    },
+    {
+      "hanzi": "震撼",
+      "pinyin": "zhènhàn",
+      "arti": "mengguncang perasaan",
+      "contoh": {
+        "hanzi": "这部电影太震撼了。",
+        "pinyin": "Zhè bù diànyǐng tài zhènhàn le.",
+        "arti": "Film ini sungguh mengguncang perasaan."
+      }
+    },
+    {
+      "hanzi": "别扭",
+      "pinyin": "bièniu",
+      "arti": "canggung; tidak enak hati",
+      "contoh": {
+        "hanzi": "跟他在一起，我觉得很别扭。",
+        "pinyin": "Gēn tā zài yìqǐ, wǒ juéde hěn bièniu.",
+        "arti": "Bersama dia, saya merasa canggung."
+      },
+      "audio": "kata/522b-626d"
+    },
+    {
+      "hanzi": "不像话",
+      "pinyin": "búxiànghuà",
+      "arti": "keterlaluan",
+      "contoh": {
+        "hanzi": "你天天迟到，太不像话了！",
+        "pinyin": "Nǐ tiāntiān chídào, tài búxiànghuà le!",
+        "arti": "Kamu terlambat setiap hari, keterlaluan!"
+      },
+      "audio": "kata/4e0d-50cf-8bdd"
+    },
+    {
+      "hanzi": "耻辱",
+      "pinyin": "chǐrǔ",
+      "arti": "aib",
+      "contoh": {
+        "hanzi": "失败不是耻辱。",
+        "pinyin": "Shībài bú shì chǐrǔ.",
+        "arti": "Kegagalan bukan aib."
+      }
+    },
+    {
+      "hanzi": "出丑",
+      "pinyin": "chūchǒu",
+      "arti": "mempermalukan diri",
+      "contoh": {
+        "hanzi": "他在晚会上出丑了。",
+        "pinyin": "Tā zài wǎnhuì shang chūchǒu le.",
+        "arti": "Dia mempermalukan diri di pesta malam."
+      }
+    },
+    {
+      "hanzi": "发泄",
+      "pinyin": "fāxiè",
+      "arti": "melampiaskan",
+      "contoh": {
+        "hanzi": "他用运动来发泄压力。",
+        "pinyin": "Tā yòng yùndòng lái fāxiè yālì.",
+        "arti": "Dia melampiaskan tekanan dengan olahraga."
+      }
+    },
+    {
+      "hanzi": "疯",
+      "pinyin": "fēng",
+      "arti": "gila",
+      "contoh": {
+        "hanzi": "你疯了吗？这么冷还游泳！",
+        "pinyin": "Nǐ fēng le ma? Zhème lěng hái yóuyǒng!",
+        "arti": "Kamu gila? Sedingin ini masih berenang!"
+      },
+      "audio": "suku/feng1"
+    },
+    {
+      "hanzi": "活该",
+      "pinyin": "huógāi",
+      "arti": "rasakan sendiri",
+      "contoh": {
+        "hanzi": "他骗人，没朋友是活该。",
+        "pinyin": "Tā piàn rén, méi péngyou shì huógāi.",
+        "arti": "Dia suka menipu, tidak punya teman ya rasakan sendiri."
+      },
+      "audio": "kata/6d3b-8be5"
+    },
+    {
+      "hanzi": "介意",
+      "pinyin": "jièyì",
+      "arti": "berkeberatan; merasa terganggu",
+      "contoh": {
+        "hanzi": "你介意我坐在这儿吗？",
+        "pinyin": "Nǐ jièyì wǒ zuò zài zhèr ma?",
+        "arti": "Apakah kamu keberatan saya duduk di sini?"
+      }
+    },
+    {
+      "hanzi": "可耻",
+      "pinyin": "kěchǐ",
+      "arti": "memalukan",
+      "contoh": {
+        "hanzi": "偷东西是可耻的。",
+        "pinyin": "Tōu dōngxi shì kěchǐ de.",
+        "arti": "Mencuri itu memalukan."
+      }
+    },
+    {
+      "hanzi": "可恶",
+      "pinyin": "kěwù",
+      "arti": "menyebalkan",
+      "contoh": {
+        "hanzi": "这只蚊子真可恶。",
+        "pinyin": "Zhè zhī wénzi zhēn kěwù.",
+        "arti": "Nyamuk ini sungguh menyebalkan."
+      },
+      "audio": "kata/53ef-6076"
+    },
+    {
+      "hanzi": "可笑",
+      "pinyin": "kěxiào",
+      "arti": "menggelikan",
+      "contoh": {
+        "hanzi": "这个理由太可笑了。",
+        "pinyin": "Zhè gè lǐyóu tài kěxiào le.",
+        "arti": "Alasan ini sungguh menggelikan."
+      },
+      "audio": "kata/53ef-7b11"
+    },
+    {
+      "hanzi": "狂",
+      "pinyin": "kuáng",
+      "arti": "congkak; liar",
+      "contoh": {
+        "hanzi": "他太狂了，谁都看不起。",
+        "pinyin": "Tā tài kuáng le, shéi dōu kàn bù qǐ.",
+        "arti": "Dia terlalu congkak, memandang rendah semua orang."
+      },
+      "audio": "suku/kuang2"
+    },
+    {
+      "hanzi": "牢骚",
+      "pinyin": "láosāo",
+      "arti": "keluhan",
+      "contoh": {
+        "hanzi": "他一回家就发牢骚。",
+        "pinyin": "Tā yì huí jiā jiù fā láosāo.",
+        "arti": "Begitu pulang dia langsung mengeluh."
+      },
+      "audio": "kata/7262-9a9a"
+    },
+    {
+      "hanzi": "岂有此理",
+      "pinyin": "qǐyǒucǐlǐ",
+      "arti": "mana ada aturan begitu",
+      "contoh": {
+        "hanzi": "不付钱就走，真是岂有此理！",
+        "pinyin": "Bú fù qián jiù zǒu, zhēn shì qǐyǒucǐlǐ!",
+        "arti": "Pergi tanpa membayar, mana ada aturan begitu!"
+      },
+      "audio": "kata/5c82-6709-6b64-7406"
+    },
+    {
+      "hanzi": "惹",
+      "pinyin": "rě",
+      "arti": "memancing (marah, masalah)",
+      "contoh": {
+        "hanzi": "别惹爸爸生气。",
+        "pinyin": "Bié rě bàba shēngqì.",
+        "arti": "Jangan memancing kemarahan Ayah."
+      },
+      "audio": "suku/re3"
+    },
+    {
+      "hanzi": "忍心",
+      "pinyin": "rěnxīn",
+      "arti": "tega",
+      "contoh": {
+        "hanzi": "我不忍心告诉她。",
+        "pinyin": "Wǒ bù rěnxīn gàosu tā.",
+        "arti": "Saya tidak tega memberitahunya."
+      }
+    },
+    {
+      "hanzi": "失态",
+      "pinyin": "shītài",
+      "arti": "hilang kendali sikap",
+      "contoh": {
+        "hanzi": "他喝多了，有点儿失态。",
+        "pinyin": "Tā hē duō le, yǒudiǎnr shītài.",
+        "arti": "Dia terlalu banyak minum dan agak hilang kendali."
+      }
+    },
+    {
+      "hanzi": "所作所为",
+      "pinyin": "suǒzuò-suǒwéi",
+      "arti": "segala perbuatan",
+      "contoh": {
+        "hanzi": "他要为自己的所作所为负责。",
+        "pinyin": "Tā yào wèi zìjǐ de suǒzuò-suǒwéi fùzé.",
+        "arti": "Dia harus bertanggung jawab atas segala perbuatannya."
+      }
+    },
+    {
+      "hanzi": "宣泄",
+      "pinyin": "xuānxiè",
+      "arti": "menumpahkan emosi",
+      "contoh": {
+        "hanzi": "哭是宣泄感情的方法。",
+        "pinyin": "Kū shì xuānxiè gǎnqíng de fāngfǎ.",
+        "arti": "Menangis adalah cara menumpahkan emosi."
+      }
+    },
+    {
+      "hanzi": "眼红",
+      "pinyin": "yǎnhóng",
+      "arti": "iri",
+      "contoh": {
+        "hanzi": "别人有钱，他很眼红。",
+        "pinyin": "Biérén yǒu qián, tā hěn yǎnhóng.",
+        "arti": "Dia iri pada orang yang punya uang."
+      }
+    }
+  ]
+}

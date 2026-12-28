@@ -1,0 +1,253 @@
+{
+  "id": "senang-puas",
+  "judul": "Senang dan puas",
+  "ringkasan": "Nyaman, bersantai, dan bersyukur.",
+  "tataBahasa": [
+    {
+      "judul": "Sepuas hati dengan 尽情",
+      "pola": "尽情 (+ 地) + kata kerja",
+      "isi": "尽情 berarti melakukan sesuatu tanpa menahan diri. Biasanya untuk kegiatan yang menyenangkan.",
+      "contoh": [
+        {
+          "hanzi": "今晚我们尽情地唱歌吧。",
+          "pinyin": "Jīnwǎn wǒmen jìnqíng de chànggē ba.",
+          "arti": "Malam ini mari kita bernyanyi sepuas hati."
+        },
+        {
+          "hanzi": "孩子们尽情地跑。",
+          "pinyin": "Háizimen jìnqíng de pǎo.",
+          "arti": "Anak-anak berlari sepuas hati."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "安详",
+      "pinyin": "ānxiáng",
+      "arti": "tenteram",
+      "contoh": {
+        "hanzi": "老人安详地睡着了。",
+        "pinyin": "Lǎorén ānxiáng de shuì zháo le.",
+        "arti": "Orang tua itu tertidur dengan tenteram."
+      },
+      "audio": "kata/5b89-8be6"
+    },
+    {
+      "hanzi": "定心丸",
+      "pinyin": "dìngxīnwán",
+      "arti": "penenang hati",
+      "contoh": {
+        "hanzi": "你的话给他吃了定心丸。",
+        "pinyin": "Nǐ de huà gěi tā chī le dìngxīnwán.",
+        "arti": "Ucapanmu membuat hatinya tenang."
+      }
+    },
+    {
+      "hanzi": "酣畅",
+      "pinyin": "hānchàng",
+      "arti": "puas lepas",
+      "contoh": {
+        "hanzi": "我们酣畅地打了一场球。",
+        "pinyin": "Wǒmen hānchàng de dǎ le yì chǎng qiú.",
+        "arti": "Kami bermain bola sampai puas."
+      }
+    },
+    {
+      "hanzi": "好受",
+      "pinyin": "hǎoshòu",
+      "arti": "merasa enak",
+      "contoh": {
+        "hanzi": "吃了药，我好受多了。",
+        "pinyin": "Chī le yào, wǒ hǎoshòu duō le.",
+        "arti": "Setelah minum obat, saya merasa jauh lebih enak."
+      }
+    },
+    {
+      "hanzi": "哄堂大笑",
+      "pinyin": "hōngtáng-dàxiào",
+      "arti": "tawa seisi ruangan",
+      "contoh": {
+        "hanzi": "他的话引起哄堂大笑。",
+        "pinyin": "Tā de huà yǐnqǐ hōngtáng-dàxiào.",
+        "arti": "Ucapannya mengundang tawa seisi ruangan."
+      }
+    },
+    {
+      "hanzi": "皆大欢喜",
+      "pinyin": "jiēdàhuānxǐ",
+      "arti": "semua pihak senang",
+      "contoh": {
+        "hanzi": "这样的结果皆大欢喜。",
+        "pinyin": "Zhèyàng de jiéguǒ jiēdàhuānxǐ.",
+        "arti": "Dengan hasil begini semua pihak senang."
+      }
+    },
+    {
+      "hanzi": "尽情",
+      "pinyin": "jìnqíng",
+      "arti": "sepuas hati",
+      "contoh": {
+        "hanzi": "孩子们在海边尽情地玩儿。",
+        "pinyin": "Háizimen zài hǎibiān jìnqíng de wánr.",
+        "arti": "Anak-anak bermain sepuas hati di pantai."
+      }
+    },
+    {
+      "hanzi": "狂热",
+      "pinyin": "kuángrè",
+      "arti": "keranjingan; fanatik",
+      "contoh": {
+        "hanzi": "他是一个狂热的球迷。",
+        "pinyin": "Tā shì yí gè kuángrè de qiúmí.",
+        "arti": "Dia penggemar bola yang fanatik."
+      }
+    },
+    {
+      "hanzi": "满怀",
+      "pinyin": "mǎnhuái",
+      "arti": "penuh (perasaan di dada)",
+      "contoh": {
+        "hanzi": "他满怀希望地来到大城市。",
+        "pinyin": "Tā mǎnhuái xīwàng de láidào dà chéngshì.",
+        "arti": "Dia datang ke kota besar dengan penuh harapan."
+      },
+      "audio": "kata/6ee1-6000"
+    },
+    {
+      "hanzi": "美满",
+      "pinyin": "měimǎn",
+      "arti": "bahagia sempurna (keluarga)",
+      "contoh": {
+        "hanzi": "他们的婚姻很美满。",
+        "pinyin": "Tāmen de hūnyīn hěn měimǎn.",
+        "arti": "Pernikahan mereka bahagia."
+      },
+      "audio": "kata/7f8e-6ee1"
+    },
+    {
+      "hanzi": "起劲",
+      "pinyin": "qǐjìn",
+      "arti": "penuh gairah",
+      "contoh": {
+        "hanzi": "大家聊得很起劲。",
+        "pinyin": "Dàjiā liáo de hěn qǐjìn.",
+        "arti": "Semua mengobrol penuh gairah."
+      },
+      "audio": "kata/8d77-52b2"
+    },
+    {
+      "hanzi": "如意",
+      "pinyin": "rúyì",
+      "arti": "sesuai keinginan",
+      "contoh": {
+        "hanzi": "祝您万事如意！",
+        "pinyin": "Zhù nín wànshì rúyì!",
+        "arti": "Semoga segala sesuatu berjalan sesuai keinginan Anda!"
+      },
+      "audio": "kata/5982-610f"
+    },
+    {
+      "hanzi": "舒展",
+      "pinyin": "shūzhǎn",
+      "arti": "meregang; tidak berkerut",
+      "contoh": {
+        "hanzi": "他站起来舒展了一下身体。",
+        "pinyin": "Tā zhàn qǐlái shūzhǎn le yíxià shēntǐ.",
+        "arti": "Dia berdiri dan meregangkan tubuh."
+      },
+      "audio": "kata/8212-5c55"
+    },
+    {
+      "hanzi": "顺心",
+      "pinyin": "shùnxīn",
+      "arti": "lancar dan menyenangkan",
+      "contoh": {
+        "hanzi": "最近工作不太顺心。",
+        "pinyin": "Zuìjìn gōngzuò bú tài shùnxīn.",
+        "arti": "Belakangan ini pekerjaan kurang lancar."
+      }
+    },
+    {
+      "hanzi": "调剂",
+      "pinyin": "tiáojì",
+      "arti": "penyeimbang; selingan",
+      "contoh": {
+        "hanzi": "运动是工作的调剂。",
+        "pinyin": "Yùndòng shì gōngzuò de tiáojì.",
+        "arti": "Olahraga adalah selingan pekerjaan."
+      },
+      "audio": "kata/8c03-5242"
+    },
+    {
+      "hanzi": "嬉笑",
+      "pinyin": "xīxiào",
+      "arti": "bercanda tawa",
+      "contoh": {
+        "hanzi": "孩子们在院子里嬉笑。",
+        "pinyin": "Háizimen zài yuànzi li xīxiào.",
+        "arti": "Anak-anak bercanda tawa di halaman."
+      }
+    },
+    {
+      "hanzi": "心安理得",
+      "pinyin": "xīn'ān-lǐdé",
+      "arti": "tenang karena merasa benar",
+      "contoh": {
+        "hanzi": "他心安理得地收下了钱。",
+        "pinyin": "Tā xīn'ān-lǐdé de shōu xià le qián.",
+        "arti": "Dia menerima uang itu dengan hati tenang."
+      }
+    },
+    {
+      "hanzi": "怡然自得",
+      "pinyin": "yírán-zìdé",
+      "arti": "santai dan bahagia",
+      "contoh": {
+        "hanzi": "爷爷怡然自得地喝着茶。",
+        "pinyin": "Yéye yírán-zìdé de hē zhe chá.",
+        "arti": "Kakek minum teh dengan santai dan bahagia."
+      }
+    },
+    {
+      "hanzi": "悠闲",
+      "pinyin": "yōuxián",
+      "arti": "santai",
+      "contoh": {
+        "hanzi": "周末我过得很悠闲。",
+        "pinyin": "Zhōumò wǒ guò de hěn yōuxián.",
+        "arti": "Akhir pekan saya lalui dengan santai."
+      }
+    },
+    {
+      "hanzi": "知足",
+      "pinyin": "zhīzú",
+      "arti": "merasa cukup",
+      "contoh": {
+        "hanzi": "他对现在的生活很知足。",
+        "pinyin": "Tā duì xiànzài de shēnghuó hěn zhīzú.",
+        "arti": "Dia merasa cukup dengan hidupnya sekarang."
+      }
+    },
+    {
+      "hanzi": "知足常乐",
+      "pinyin": "zhīzú-chánglè",
+      "arti": "siapa merasa cukup selalu bahagia",
+      "contoh": {
+        "hanzi": "奶奶常说：“知足常乐。”",
+        "pinyin": "Nǎinai cháng shuō: “Zhīzú-chánglè.”",
+        "arti": "Nenek sering berkata, “Siapa merasa cukup selalu bahagia.”"
+      }
+    },
+    {
+      "hanzi": "自在",
+      "pinyin": "zìzai",
+      "arti": "bebas dan nyaman",
+      "contoh": {
+        "hanzi": "在自己家里最自在。",
+        "pinyin": "Zài zìjǐ jiā li zuì zìzai.",
+        "arti": "Di rumah sendiri paling nyaman."
+      }
+    }
+  ]
+}

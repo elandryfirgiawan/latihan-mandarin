@@ -1,0 +1,299 @@
+{
+  "id": "lemah-kacau",
+  "judul": "Cacat, kacau, dan lemah",
+  "ringkasan": "Kekurangan, berantakan, dan mutu rendah.",
+  "tataBahasa": [
+    {
+      "judul": "Buruk sampai dengan 得",
+      "pola": "kata kerja + 得 + 乱七八糟 / 很 潦草",
+      "isi": "Setelah 得 diletakkan penilaian atas hasil. Ungkapan seperti 乱七八糟 tidak memakai 很.",
+      "contoh": [
+        {
+          "hanzi": "他把房间弄得乱七八糟。",
+          "pinyin": "Tā bǎ fángjiān nòng de luànqībāzāo.",
+          "arti": "Dia membuat kamar berantakan."
+        },
+        {
+          "hanzi": "字写得太潦草了。",
+          "pinyin": "Zì xiě de tài liáocǎo le.",
+          "arti": "Tulisannya terlalu seperti cakar ayam."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "弊病",
+      "pinyin": "bìbìng",
+      "arti": "penyakit (sistem)",
+      "contoh": {
+        "hanzi": "这个制度有不少弊病。",
+        "pinyin": "Zhè gè zhìdù yǒu bùshǎo bìbìng.",
+        "arti": "Sistem ini punya banyak penyakit."
+      },
+      "audio": "kata/5f0a-75c5"
+    },
+    {
+      "hanzi": "弊端",
+      "pinyin": "bìduān",
+      "arti": "sisi buruk",
+      "contoh": {
+        "hanzi": "熬夜的弊端很多。",
+        "pinyin": "Áoyè de bìduān hěn duō.",
+        "arti": "Sisi buruk begadang banyak."
+      },
+      "audio": "kata/5f0a-7aef"
+    },
+    {
+      "hanzi": "残",
+      "pinyin": "cán",
+      "arti": "cacat; tidak utuh",
+      "contoh": {
+        "hanzi": "身残心不残。",
+        "pinyin": "Shēn cán xīn bù cán.",
+        "arti": "Tubuh cacat, hati tidak."
+      },
+      "audio": "suku/can2"
+    },
+    {
+      "hanzi": "简陋",
+      "pinyin": "jiǎnlòu",
+      "arti": "sederhana dan seadanya",
+      "contoh": {
+        "hanzi": "他住的房子很简陋。",
+        "pinyin": "Tā zhù de fángzi hěn jiǎnlòu.",
+        "arti": "Rumah tempat tinggalnya sangat seadanya."
+      },
+      "audio": "kata/7b80-964b"
+    },
+    {
+      "hanzi": "欠缺",
+      "pinyin": "qiànquē",
+      "arti": "masih kurang",
+      "contoh": {
+        "hanzi": "他欠缺工作经验。",
+        "pinyin": "Tā qiànquē gōngzuò jīngyàn.",
+        "arti": "Pengalaman kerjanya masih kurang."
+      }
+    },
+    {
+      "hanzi": "缺口",
+      "pinyin": "quēkǒu",
+      "arti": "celah kekurangan; sumbing",
+      "contoh": {
+        "hanzi": "杯子上有一个缺口。",
+        "pinyin": "Bēizi shang yǒu yí gè quēkǒu.",
+        "arti": "Cangkir ini sumbing."
+      },
+      "audio": "kata/7f3a-53e3"
+    },
+    {
+      "hanzi": "缺失",
+      "pinyin": "quēshī",
+      "arti": "hilangnya; ketiadaan",
+      "contoh": {
+        "hanzi": "孩子不能缺失父母的爱。",
+        "pinyin": "Háizi bù néng quēshī fùmǔ de ài.",
+        "arti": "Anak tidak boleh kehilangan kasih orang tua."
+      }
+    },
+    {
+      "hanzi": "脱节",
+      "pinyin": "tuōjié",
+      "arti": "tidak nyambung; terputus",
+      "contoh": {
+        "hanzi": "学习不能跟生活脱节。",
+        "pinyin": "Xuéxí bù néng gēn shēnghuó tuōjié.",
+        "arti": "Belajar tidak boleh terputus dari kehidupan."
+      }
+    },
+    {
+      "hanzi": "瑕疵",
+      "pinyin": "xiácī",
+      "arti": "cela kecil",
+      "contoh": {
+        "hanzi": "这件衣服有一点儿瑕疵。",
+        "pinyin": "Zhè jiàn yīfu yǒu yìdiǎnr xiácī.",
+        "arti": "Baju ini punya cela kecil."
+      }
+    },
+    {
+      "hanzi": "糟粕",
+      "pinyin": "zāopò",
+      "arti": "ampas; hal tak berguna",
+      "contoh": {
+        "hanzi": "我们要去掉文化中的糟粕。",
+        "pinyin": "Wǒmen yào qù diào wénhuà zhōng de zāopò.",
+        "arti": "Kita harus membuang hal tak berguna dalam budaya."
+      }
+    },
+    {
+      "hanzi": "胡乱",
+      "pinyin": "húluàn",
+      "arti": "sembarangan",
+      "contoh": {
+        "hanzi": "他胡乱吃了几口就走了。",
+        "pinyin": "Tā húluàn chī le jǐ kǒu jiù zǒu le.",
+        "arti": "Dia makan beberapa suap sembarangan lalu pergi."
+      },
+      "audio": "kata/80e1-4e71"
+    },
+    {
+      "hanzi": "潦草",
+      "pinyin": "liáocǎo",
+      "arti": "tulisan cakar ayam",
+      "contoh": {
+        "hanzi": "他的字写得很潦草。",
+        "pinyin": "Tā de zì xiě de hěn liáocǎo.",
+        "arti": "Tulisannya seperti cakar ayam."
+      },
+      "audio": "kata/6f66-8349"
+    },
+    {
+      "hanzi": "零碎",
+      "pinyin": "língsuì",
+      "arti": "sepele dan tercerai-berai",
+      "contoh": {
+        "hanzi": "他用零碎的时间学中文。",
+        "pinyin": "Tā yòng língsuì de shíjiān xué Zhōngwén.",
+        "arti": "Dia belajar bahasa Mandarin di sela waktu yang tercerai-berai."
+      },
+      "audio": "kata/96f6-788e"
+    },
+    {
+      "hanzi": "乱七八糟",
+      "pinyin": "luànqībāzāo",
+      "arti": "berantakan",
+      "contoh": {
+        "hanzi": "桌子上乱七八糟的。",
+        "pinyin": "Zhuōzi shang luànqībāzāo de.",
+        "arti": "Meja berantakan."
+      },
+      "audio": "kata/4e71-4e03-516b-7cdf"
+    },
+    {
+      "hanzi": "忙乱",
+      "pinyin": "mángluàn",
+      "arti": "sibuk kalang kabut",
+      "contoh": {
+        "hanzi": "早上家里总是很忙乱。",
+        "pinyin": "Zǎoshang jiā li zǒngshì hěn mángluàn.",
+        "arti": "Pagi hari di rumah selalu sibuk kalang kabut."
+      }
+    },
+    {
+      "hanzi": "紊乱",
+      "pinyin": "wěnluàn",
+      "arti": "kacau (fungsi tubuh)",
+      "contoh": {
+        "hanzi": "熬夜会让睡眠紊乱。",
+        "pinyin": "Áoyè huì ràng shuìmián wěnluàn.",
+        "arti": "Begadang membuat pola tidur kacau."
+      }
+    },
+    {
+      "hanzi": "杂乱无章",
+      "pinyin": "záluàn-wúzhāng",
+      "arti": "semrawut tanpa aturan",
+      "contoh": {
+        "hanzi": "他的笔记杂乱无章。",
+        "pinyin": "Tā de bǐjì záluàn-wúzhāng.",
+        "arti": "Catatannya semrawut tanpa aturan."
+      }
+    },
+    {
+      "hanzi": "卑微",
+      "pinyin": "bēiwēi",
+      "arti": "hina; rendah kedudukannya",
+      "contoh": {
+        "hanzi": "他出身卑微，但是很努力。",
+        "pinyin": "Tā chūshēn bēiwēi, dànshì hěn nǔlì.",
+        "arti": "Asal-usulnya rendah, tetapi dia sangat giat."
+      }
+    },
+    {
+      "hanzi": "低下",
+      "pinyin": "dīxià",
+      "arti": "rendah (kemampuan)",
+      "contoh": {
+        "hanzi": "这台机器的效率低下。",
+        "pinyin": "Zhè tái jīqì de xiàolǜ dīxià.",
+        "arti": "Efisiensi mesin ini rendah."
+      },
+      "audio": "kata/4f4e-4e0b"
+    },
+    {
+      "hanzi": "平庸",
+      "pinyin": "píngyōng",
+      "arti": "biasa-biasa saja",
+      "contoh": {
+        "hanzi": "他不想过平庸的一生。",
+        "pinyin": "Tā bù xiǎng guò píngyōng de yìshēng.",
+        "arti": "Dia tidak mau menjalani hidup yang biasa-biasa saja."
+      }
+    },
+    {
+      "hanzi": "软弱",
+      "pinyin": "ruǎnruò",
+      "arti": "lembek; tidak tegas",
+      "contoh": {
+        "hanzi": "他性格软弱，不敢说“不”。",
+        "pinyin": "Tā xìnggé ruǎnruò, bù gǎn shuō “Bù”.",
+        "arti": "Wataknya lembek, tidak berani berkata “tidak”."
+      },
+      "audio": "kata/8f6f-5f31"
+    },
+    {
+      "hanzi": "颓废",
+      "pinyin": "tuífèi",
+      "arti": "loyo dan putus arah",
+      "contoh": {
+        "hanzi": "失业后，他变得很颓废。",
+        "pinyin": "Shīyè hòu, tā biàn de hěn tuífèi.",
+        "arti": "Setelah menganggur, dia menjadi loyo dan putus arah."
+      }
+    },
+    {
+      "hanzi": "微弱",
+      "pinyin": "wēiruò",
+      "arti": "sangat lemah (cahaya, napas)",
+      "contoh": {
+        "hanzi": "房间里只有微弱的灯光。",
+        "pinyin": "Fángjiān li zhǐ yǒu wēiruò de dēngguāng.",
+        "arti": "Di kamar hanya ada cahaya lampu yang sangat lemah."
+      }
+    },
+    {
+      "hanzi": "庸俗",
+      "pinyin": "yōngsú",
+      "arti": "murahan (selera)",
+      "contoh": {
+        "hanzi": "这个节目太庸俗了。",
+        "pinyin": "Zhè gè jiémù tài yōngsú le.",
+        "arti": "Acara ini terlalu murahan."
+      },
+      "audio": "kata/5eb8-4fd7"
+    },
+    {
+      "hanzi": "拙劣",
+      "pinyin": "zhuōliè",
+      "arti": "kikuk dan buruk mutunya",
+      "contoh": {
+        "hanzi": "他的演技很拙劣。",
+        "pinyin": "Tā de yǎnjì hěn zhuōliè.",
+        "arti": "Aktingnya buruk."
+      }
+    },
+    {
+      "hanzi": "自卑",
+      "pinyin": "zìbēi",
+      "arti": "minder",
+      "contoh": {
+        "hanzi": "他因为长得矮而自卑。",
+        "pinyin": "Tā yīnwèi zhǎng de ǎi ér zìbēi.",
+        "arti": "Dia minder karena pendek."
+      },
+      "audio": "kata/81ea-5351"
+    }
+  ]
+}

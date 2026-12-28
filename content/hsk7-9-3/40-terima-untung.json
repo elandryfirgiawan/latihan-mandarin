@@ -1,0 +1,377 @@
+{
+  "id": "terima-untung",
+  "judul": "Menerima dan untung rugi",
+  "ringkasan": "Mendapat, menanggung, dan memetik hasil.",
+  "tataBahasa": [
+    {
+      "judul": "Berkat dengan 得益于",
+      "pola": "hasil + 得益 于 + sebab baik",
+      "isi": "得益于 menyebut hal yang mendatangkan manfaat. Untuk sebab buruk, pakai 由于.",
+      "contoh": [
+        {
+          "hanzi": "他的健康得益于运动。",
+          "pinyin": "Tā de jiànkāng déyì yú yùndòng.",
+          "arti": "Kesehatannya berkat olahraga."
+        },
+        {
+          "hanzi": "成功得益于大家的努力。",
+          "pinyin": "Chénggōng déyì yú dàjiā de nǔlì.",
+          "arti": "Keberhasilan ini berkat usaha semua orang."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "充",
+      "pinyin": "chōng",
+      "arti": "mengisi",
+      "contoh": {
+        "hanzi": "我要给手机充电。",
+        "pinyin": "Wǒ yào gěi shǒujī chōng diàn.",
+        "arti": "Saya mau mengisi baterai ponsel."
+      },
+      "audio": "suku/chong1"
+    },
+    {
+      "hanzi": "赐",
+      "pinyin": "cì",
+      "arti": "menganugerahi",
+      "contoh": {
+        "hanzi": "这是皇帝赐的名字。",
+        "pinyin": "Zhè shì huángdì cì de míngzi.",
+        "arti": "Ini nama yang dianugerahkan kaisar."
+      },
+      "audio": "suku/ci4"
+    },
+    {
+      "hanzi": "回馈",
+      "pinyin": "huíkuì",
+      "arti": "membalas budi",
+      "contoh": {
+        "hanzi": "他想回馈社会。",
+        "pinyin": "Tā xiǎng huíkuì shèhuì.",
+        "arti": "Dia ingin membalas budi kepada masyarakat."
+      }
+    },
+    {
+      "hanzi": "接纳",
+      "pinyin": "jiēnà",
+      "arti": "menerima sebagai anggota",
+      "contoh": {
+        "hanzi": "大家很快接纳了他。",
+        "pinyin": "Dàjiā hěn kuài jiēnà le tā.",
+        "arti": "Semua orang cepat menerimanya."
+      }
+    },
+    {
+      "hanzi": "经受",
+      "pinyin": "jīngshòu",
+      "arti": "mengalami dan bertahan",
+      "contoh": {
+        "hanzi": "他经受住了考验。",
+        "pinyin": "Tā jīngshòu zhù le kǎoyàn.",
+        "arti": "Dia berhasil bertahan dalam ujian."
+      },
+      "audio": "kata/7ecf-53d7"
+    },
+    {
+      "hanzi": "受挫",
+      "pinyin": "shòucuò",
+      "arti": "menemui kegagalan",
+      "contoh": {
+        "hanzi": "他受挫后没有放弃。",
+        "pinyin": "Tā shòucuò hòu méi yǒu fàngqì.",
+        "arti": "Setelah gagal, dia tidak menyerah."
+      }
+    },
+    {
+      "hanzi": "受害",
+      "pinyin": "shòuhài",
+      "arti": "menjadi korban",
+      "contoh": {
+        "hanzi": "很多老人因为骗子受害。",
+        "pinyin": "Hěn duō lǎorén yīnwèi piànzi shòuhài.",
+        "arti": "Banyak orang tua menjadi korban penipu."
+      }
+    },
+    {
+      "hanzi": "受害人",
+      "pinyin": "shòuhàirén",
+      "arti": "korban kejahatan",
+      "contoh": {
+        "hanzi": "警察找到了受害人。",
+        "pinyin": "Jǐngchá zhǎodào le shòuhàirén.",
+        "arti": "Polisi menemukan korban kejahatan itu."
+      }
+    },
+    {
+      "hanzi": "受惊",
+      "pinyin": "shòujīng",
+      "arti": "terkejut ketakutan",
+      "contoh": {
+        "hanzi": "马受惊了，到处乱跑。",
+        "pinyin": "Mǎ shòujīng le, dàochù luàn pǎo.",
+        "arti": "Kuda itu terkejut dan lari ke mana-mana."
+      }
+    },
+    {
+      "hanzi": "受苦",
+      "pinyin": "shòukǔ",
+      "arti": "menderita",
+      "contoh": {
+        "hanzi": "我不想让你受苦。",
+        "pinyin": "Wǒ bù xiǎng ràng nǐ shòukǔ.",
+        "arti": "Saya tidak mau membuatmu menderita."
+      }
+    },
+    {
+      "hanzi": "受罪",
+      "pinyin": "shòuzuì",
+      "arti": "tersiksa",
+      "contoh": {
+        "hanzi": "穿这双鞋真是受罪。",
+        "pinyin": "Chuān zhè shuāng xié zhēn shì shòuzuì.",
+        "arti": "Memakai sepatu ini sungguh tersiksa."
+      }
+    },
+    {
+      "hanzi": "顺从",
+      "pinyin": "shùncóng",
+      "arti": "menurut; patuh",
+      "contoh": {
+        "hanzi": "他顺从了父母的安排。",
+        "pinyin": "Tā shùncóng le fùmǔ de ānpái.",
+        "arti": "Dia menurut pada pengaturan orang tuanya."
+      }
+    },
+    {
+      "hanzi": "诉诸",
+      "pinyin": "sùzhū",
+      "arti": "menempuh (jalur)",
+      "contoh": {
+        "hanzi": "他们决定诉诸法律。",
+        "pinyin": "Tāmen juédìng sùzhū fǎlǜ.",
+        "arti": "Mereka memutuskan menempuh jalur hukum."
+      }
+    },
+    {
+      "hanzi": "托付",
+      "pinyin": "tuōfù",
+      "arti": "menitipkan (tanggung jawab)",
+      "contoh": {
+        "hanzi": "他把孩子托付给了奶奶。",
+        "pinyin": "Tā bǎ háizi tuōfù gěi le nǎinai.",
+        "arti": "Dia menitipkan anaknya kepada nenek."
+      }
+    },
+    {
+      "hanzi": "享",
+      "pinyin": "xiǎng",
+      "arti": "mengecap (nikmat)",
+      "contoh": {
+        "hanzi": "他老了应该享点儿福。",
+        "pinyin": "Tā lǎo le yīnggāi xiǎng diǎnr fú.",
+        "arti": "Dia sudah tua, seharusnya mengecap kebahagiaan."
+      },
+      "audio": "suku/xiang3"
+    },
+    {
+      "hanzi": "享用",
+      "pinyin": "xiǎngyòng",
+      "arti": "menikmati (hidangan)",
+      "contoh": {
+        "hanzi": "请大家享用晚餐。",
+        "pinyin": "Qǐng dàjiā xiǎngyòng wǎncān.",
+        "arti": "Silakan menikmati makan malam."
+      }
+    },
+    {
+      "hanzi": "享有",
+      "pinyin": "xiǎngyǒu",
+      "arti": "memiliki (hak, nama)",
+      "contoh": {
+        "hanzi": "每个人都享有受教育的权利。",
+        "pinyin": "Měi gè rén dōu xiǎngyǒu shòu jiàoyù de quánlì.",
+        "arti": "Setiap orang memiliki hak atas pendidikan."
+      },
+      "audio": "kata/4eab-6709"
+    },
+    {
+      "hanzi": "移交",
+      "pinyin": "yíjiāo",
+      "arti": "menyerahkan (tugas, berkas)",
+      "contoh": {
+        "hanzi": "他把工作移交给了新同事。",
+        "pinyin": "Tā bǎ gōngzuò yíjiāo gěi le xīn tóngshì.",
+        "arti": "Dia menyerahkan pekerjaannya kepada rekan baru."
+      }
+    },
+    {
+      "hanzi": "予以",
+      "pinyin": "yǔyǐ",
+      "arti": "memberikan (tulis)",
+      "contoh": {
+        "hanzi": "老师对他的努力予以肯定。",
+        "pinyin": "Lǎoshī duì tā de nǔlì yǔyǐ kěndìng.",
+        "arti": "Guru memberikan pengakuan atas usahanya."
+      },
+      "audio": "kata/4e88-4ee5"
+    },
+    {
+      "hanzi": "照办",
+      "pinyin": "zhàobàn",
+      "arti": "melaksanakan sesuai perintah",
+      "contoh": {
+        "hanzi": "经理怎么说，我们就照办。",
+        "pinyin": "Jīnglǐ zěnme shuō, wǒmen jiù zhàobàn.",
+        "arti": "Apa kata manajer, kami laksanakan."
+      }
+    },
+    {
+      "hanzi": "致",
+      "pinyin": "zhì",
+      "arti": "mengirimkan (salam, hormat)",
+      "contoh": {
+        "hanzi": "请向他致谢。",
+        "pinyin": "Qǐng xiàng tā zhì xiè.",
+        "arti": "Sampaikan terima kasih kepadanya."
+      },
+      "audio": "suku/zhi4"
+    },
+    {
+      "hanzi": "暴利",
+      "pinyin": "bàolì",
+      "arti": "keuntungan berlipat",
+      "contoh": {
+        "hanzi": "卖假药的人赚了暴利。",
+        "pinyin": "Mài jiǎ yào de rén zhuàn le bàolì.",
+        "arti": "Penjual obat palsu meraup keuntungan berlipat."
+      }
+    },
+    {
+      "hanzi": "筹码",
+      "pinyin": "chóumǎ",
+      "arti": "alat tawar; keping taruhan",
+      "contoh": {
+        "hanzi": "这是我们谈判的筹码。",
+        "pinyin": "Zhè shì wǒmen tánpàn de chóumǎ.",
+        "arti": "Ini alat tawar kami dalam perundingan."
+      }
+    },
+    {
+      "hanzi": "得不偿失",
+      "pinyin": "débùchángshī",
+      "arti": "rugi lebih besar daripada untung",
+      "contoh": {
+        "hanzi": "为了赚钱失去健康，得不偿失。",
+        "pinyin": "Wèile zhuàn qián shīqù jiànkāng, débùchángshī.",
+        "arti": "Kehilangan kesehatan demi uang, ruginya lebih besar."
+      },
+      "audio": "kata/5f97-4e0d-507f-5931"
+    },
+    {
+      "hanzi": "得失",
+      "pinyin": "déshī",
+      "arti": "untung dan rugi",
+      "contoh": {
+        "hanzi": "他不在乎个人得失。",
+        "pinyin": "Tā bú zàihu gèrén déshī.",
+        "arti": "Dia tidak peduli untung rugi pribadi."
+      }
+    },
+    {
+      "hanzi": "得手",
+      "pinyin": "déshǒu",
+      "arti": "berhasil (niat buruk)",
+      "contoh": {
+        "hanzi": "小偷没有得手。",
+        "pinyin": "Xiǎotōu méi yǒu déshǒu.",
+        "arti": "Pencuri itu tidak berhasil."
+      }
+    },
+    {
+      "hanzi": "得益",
+      "pinyin": "déyì",
+      "arti": "memetik manfaat",
+      "contoh": {
+        "hanzi": "他的成功得益于好习惯。",
+        "pinyin": "Tā de chénggōng déyì yú hǎo xíguàn.",
+        "arti": "Keberhasilannya berkat kebiasaan baik."
+      }
+    },
+    {
+      "hanzi": "功",
+      "pinyin": "gōng",
+      "arti": "jasa",
+      "contoh": {
+        "hanzi": "他立了大功。",
+        "pinyin": "Tā lì le dà gōng.",
+        "arti": "Dia berjasa besar."
+      },
+      "audio": "suku/gong1"
+    },
+    {
+      "hanzi": "功利",
+      "pinyin": "gōnglì",
+      "arti": "mementingkan keuntungan",
+      "contoh": {
+        "hanzi": "他的想法太功利了。",
+        "pinyin": "Tā de xiǎngfǎ tài gōnglì le.",
+        "arti": "Pikirannya terlalu mementingkan keuntungan."
+      }
+    },
+    {
+      "hanzi": "利弊",
+      "pinyin": "lìbì",
+      "arti": "segi baik dan buruk",
+      "contoh": {
+        "hanzi": "我们分析了这个计划的利弊。",
+        "pinyin": "Wǒmen fēnxī le zhè gè jìhuà de lìbì.",
+        "arti": "Kami menganalisis segi baik dan buruk rencana ini."
+      },
+      "audio": "kata/5229-5f0a"
+    },
+    {
+      "hanzi": "利害",
+      "pinyin": "lìhài",
+      "arti": "kepentingan; manfaat dan bahaya",
+      "contoh": {
+        "hanzi": "他们之间有利害关系。",
+        "pinyin": "Tāmen zhījiān yǒu lìhài guānxì.",
+        "arti": "Di antara mereka ada hubungan kepentingan."
+      }
+    },
+    {
+      "hanzi": "受益",
+      "pinyin": "shòuyì",
+      "arti": "mendapat manfaat",
+      "contoh": {
+        "hanzi": "很多人从这个政策受益。",
+        "pinyin": "Hěn duō rén cóng zhè gè zhèngcè shòuyì.",
+        "arti": "Banyak orang mendapat manfaat dari kebijakan ini."
+      }
+    },
+    {
+      "hanzi": "受益匪浅",
+      "pinyin": "shòuyì-fěiqiǎn",
+      "arti": "memetik banyak pelajaran",
+      "contoh": {
+        "hanzi": "听了您的课，我受益匪浅。",
+        "pinyin": "Tīng le nín de kè, wǒ shòuyì-fěiqiǎn.",
+        "arti": "Setelah mendengar kuliah Anda, saya memetik banyak pelajaran."
+      }
+    },
+    {
+      "hanzi": "沾光",
+      "pinyin": "zhānguāng",
+      "arti": "ikut beruntung",
+      "contoh": {
+        "hanzi": "他出名了，家人也沾光。",
+        "pinyin": "Tā chūmíng le, jiārén yě zhānguāng.",
+        "arti": "Dia terkenal, keluarganya ikut beruntung."
+      },
+      "audio": "kata/6cbe-5149"
+    }
+  ]
+}

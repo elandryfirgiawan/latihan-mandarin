@@ -1,0 +1,294 @@
+{
+  "id": "rentang-waktu",
+  "judul": "Rentang waktu",
+  "ringkasan": "Sejak dulu, sampai kini, dan kelak.",
+  "tataBahasa": [
+    {
+      "judul": "Berselang waktu dengan 时隔",
+      "pola": "时隔 + lama waktu，kejadian",
+      "isi": "时隔 menyebut jarak waktu antara dua kejadian. Kejadian kedua biasanya memakai 又 atau 再次.",
+      "contoh": [
+        {
+          "hanzi": "时隔三年，他又回来了。",
+          "pinyin": "Shí gé sān nián, tā yòu huílái le.",
+          "arti": "Berselang tiga tahun, dia kembali lagi."
+        },
+        {
+          "hanzi": "时隔一个月，我们再次见面。",
+          "pinyin": "Shí gé yí gè yuè, wǒmen zàicì jiànmiàn.",
+          "arti": "Berselang sebulan, kami bertemu lagi."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "长期以来",
+      "pinyin": "chángqī yǐlái",
+      "arti": "sejak lama",
+      "contoh": {
+        "hanzi": "长期以来，他一直住在这里。",
+        "pinyin": "Chángqī yǐlái, tā yìzhí zhù zài zhèlǐ.",
+        "arti": "Sejak lama dia tinggal di sini."
+      }
+    },
+    {
+      "hanzi": "长效",
+      "pinyin": "chángxiào",
+      "arti": "berefek lama",
+      "contoh": {
+        "hanzi": "这是一种长效药。",
+        "pinyin": "Zhè shì yì zhǒng chángxiào yào.",
+        "arti": "Ini obat yang berefek lama."
+      }
+    },
+    {
+      "hanzi": "短暂",
+      "pinyin": "duǎnzàn",
+      "arti": "singkat",
+      "contoh": {
+        "hanzi": "他们见了短暂的一面。",
+        "pinyin": "Tāmen jiàn le duǎnzàn de yí miàn.",
+        "arti": "Mereka bertemu singkat."
+      },
+      "audio": "kata/77ed-6682"
+    },
+    {
+      "hanzi": "多年来",
+      "pinyin": "duō nián lái",
+      "arti": "selama bertahun-tahun",
+      "contoh": {
+        "hanzi": "多年来，她每天坚持跑步。",
+        "pinyin": "Duō nián lái, tā měitiān jiānchí pǎobù.",
+        "arti": "Selama bertahun-tahun dia rutin lari setiap hari."
+      }
+    },
+    {
+      "hanzi": "逢",
+      "pinyin": "féng",
+      "arti": "setiap kali (tiba)",
+      "contoh": {
+        "hanzi": "这家店逢周一休息。",
+        "pinyin": "Zhè jiā diàn féng zhōuyī xiūxi.",
+        "arti": "Toko ini libur setiap Senin."
+      },
+      "audio": "suku/feng2"
+    },
+    {
+      "hanzi": "过往",
+      "pinyin": "guòwǎng",
+      "arti": "masa lalu",
+      "contoh": {
+        "hanzi": "他很少谈起过往的事。",
+        "pinyin": "Tā hěn shǎo tánqǐ guòwǎng de shì.",
+        "arti": "Dia jarang membicarakan hal-hal masa lalu."
+      }
+    },
+    {
+      "hanzi": "历来",
+      "pinyin": "lìlái",
+      "arti": "sejak dahulu",
+      "contoh": {
+        "hanzi": "中国人历来重视教育。",
+        "pinyin": "Zhōngguórén lìlái zhòngshì jiàoyù.",
+        "arti": "Orang Tiongkok sejak dahulu mementingkan pendidikan."
+      },
+      "audio": "kata/5386-6765"
+    },
+    {
+      "hanzi": "历时",
+      "pinyin": "lìshí",
+      "arti": "berlangsung selama",
+      "contoh": {
+        "hanzi": "这次旅行历时十天。",
+        "pinyin": "Zhè cì lǚxíng lìshí shí tiān.",
+        "arti": "Perjalanan ini berlangsung selama sepuluh hari."
+      }
+    },
+    {
+      "hanzi": "流逝",
+      "pinyin": "liúshì",
+      "arti": "berlalu (waktu)",
+      "contoh": {
+        "hanzi": "时间在不知不觉中流逝。",
+        "pinyin": "Shíjiān zài bùzhī-bùjué zhōng liúshì.",
+        "arti": "Waktu berlalu tanpa terasa."
+      }
+    },
+    {
+      "hanzi": "末日",
+      "pinyin": "mòrì",
+      "arti": "hari kiamat; akhir",
+      "contoh": {
+        "hanzi": "考试失败不是世界末日。",
+        "pinyin": "Kǎoshì shībài bú shì shìjiè mòrì.",
+        "arti": "Gagal ujian bukan akhir dunia."
+      }
+    },
+    {
+      "hanzi": "年限",
+      "pinyin": "niánxiàn",
+      "arti": "batas tahun; masa berlaku",
+      "contoh": {
+        "hanzi": "这台电视的使用年限是十年。",
+        "pinyin": "Zhè tái diànshì de shǐyòng niánxiàn shì shí nián.",
+        "arti": "Masa pakai televisi ini sepuluh tahun."
+      }
+    },
+    {
+      "hanzi": "迄今",
+      "pinyin": "qìjīn",
+      "arti": "sampai kini",
+      "contoh": {
+        "hanzi": "这是迄今最大的发现。",
+        "pinyin": "Zhè shì qìjīn zuì dà de fāxiàn.",
+        "arti": "Ini penemuan terbesar sampai kini."
+      }
+    },
+    {
+      "hanzi": "尚未",
+      "pinyin": "shàngwèi",
+      "arti": "belum (tulis)",
+      "contoh": {
+        "hanzi": "比赛尚未结束。",
+        "pinyin": "Bǐsài shàngwèi jiéshù.",
+        "arti": "Pertandingan belum selesai."
+      }
+    },
+    {
+      "hanzi": "时隔",
+      "pinyin": "shí gé",
+      "arti": "berselang",
+      "contoh": {
+        "hanzi": "时隔十年，他们又见面了。",
+        "pinyin": "Shí gé shí nián, tāmen yòu jiànmiàn le.",
+        "arti": "Berselang sepuluh tahun, mereka bertemu lagi."
+      }
+    },
+    {
+      "hanzi": "时空",
+      "pinyin": "shíkōng",
+      "arti": "ruang dan waktu",
+      "contoh": {
+        "hanzi": "电影里的人可以穿越时空。",
+        "pinyin": "Diànyǐng li de rén kěyǐ chuānyuè shíkōng.",
+        "arti": "Orang dalam film itu bisa menembus ruang dan waktu."
+      }
+    },
+    {
+      "hanzi": "同期",
+      "pinyin": "tóngqī",
+      "arti": "periode yang sama",
+      "contoh": {
+        "hanzi": "今年的游客比去年同期多。",
+        "pinyin": "Jīnnián de yóukè bǐ qùnián tóngqī duō.",
+        "arti": "Wisatawan tahun ini lebih banyak daripada periode yang sama tahun lalu."
+      },
+      "audio": "kata/540c-671f"
+    },
+    {
+      "hanzi": "推移",
+      "pinyin": "tuīyí",
+      "arti": "bergulir (waktu)",
+      "contoh": {
+        "hanzi": "随着时间的推移，他慢慢忘了她。",
+        "pinyin": "Suízhe shíjiān de tuīyí, tā mànmàn wàng le tā.",
+        "arti": "Seiring waktu bergulir, dia perlahan melupakannya."
+      }
+    },
+    {
+      "hanzi": "向来",
+      "pinyin": "xiànglái",
+      "arti": "selama ini selalu",
+      "contoh": {
+        "hanzi": "他向来不喝酒。",
+        "pinyin": "Tā xiànglái bù hējiǔ.",
+        "arti": "Dia selama ini selalu tidak minum alkohol."
+      },
+      "audio": "kata/5411-6765"
+    },
+    {
+      "hanzi": "眼下",
+      "pinyin": "yǎnxià",
+      "arti": "saat ini",
+      "contoh": {
+        "hanzi": "眼下最重要的是准备考试。",
+        "pinyin": "Yǎnxià zuì zhòngyào de shì zhǔnbèi kǎoshì.",
+        "arti": "Saat ini yang terpenting adalah persiapan ujian."
+      },
+      "audio": "kata/773c-4e0b"
+    },
+    {
+      "hanzi": "永久",
+      "pinyin": "yǒngjiǔ",
+      "arti": "permanen",
+      "contoh": {
+        "hanzi": "他在国外有永久住处。",
+        "pinyin": "Tā zài guówài yǒu yǒngjiǔ zhùchù.",
+        "arti": "Dia punya tempat tinggal permanen di luar negeri."
+      },
+      "audio": "kata/6c38-4e45"
+    },
+    {
+      "hanzi": "有朝一日",
+      "pinyin": "yǒuzhāo-yírì",
+      "arti": "suatu hari nanti",
+      "contoh": {
+        "hanzi": "有朝一日，我要去看长城。",
+        "pinyin": "Yǒuzhāo-yírì, wǒ yào qù kàn Chángchéng.",
+        "arti": "Suatu hari nanti, saya akan melihat Tembok Besar."
+      }
+    },
+    {
+      "hanzi": "暂",
+      "pinyin": "zàn",
+      "arti": "sementara",
+      "contoh": {
+        "hanzi": "会议暂定在周五。",
+        "pinyin": "Huìyì zàn dìng zài zhōuwǔ.",
+        "arti": "Rapat sementara ditetapkan hari Jumat."
+      },
+      "audio": "suku/zan4"
+    },
+    {
+      "hanzi": "中叶",
+      "pinyin": "zhōngyè",
+      "arti": "pertengahan abad",
+      "contoh": {
+        "hanzi": "这座楼建于十九世纪中叶。",
+        "pinyin": "Zhè zuò lóu jiàn yú shíjiǔ shìjì zhōngyè.",
+        "arti": "Gedung ini dibangun pada pertengahan abad ke-19."
+      }
+    },
+    {
+      "hanzi": "追溯",
+      "pinyin": "zhuīsù",
+      "arti": "menelusuri ke masa lalu",
+      "contoh": {
+        "hanzi": "这个传统可以追溯到古代。",
+        "pinyin": "Zhè gè chuántǒng kěyǐ zhuīsù dào gǔdài.",
+        "arti": "Tradisi ini bisa ditelusuri sampai zaman kuno."
+      }
+    },
+    {
+      "hanzi": "之际",
+      "pinyin": "zhījì",
+      "arti": "pada saat; menjelang",
+      "contoh": {
+        "hanzi": "新年之际，祝您身体健康！",
+        "pinyin": "Xīnnián zhījì, zhù nín shēntǐ jiànkāng!",
+        "arti": "Pada saat tahun baru ini, semoga Anda sehat selalu!"
+      }
+    },
+    {
+      "hanzi": "至此",
+      "pinyin": "zhìcǐ",
+      "arti": "hingga titik ini",
+      "contoh": {
+        "hanzi": "故事至此结束。",
+        "pinyin": "Gùshi zhìcǐ jiéshù.",
+        "arti": "Cerita berakhir hingga titik ini."
+      }
+    }
+  ]
+}

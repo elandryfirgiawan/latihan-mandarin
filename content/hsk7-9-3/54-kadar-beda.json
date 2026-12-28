@@ -1,0 +1,294 @@
+{
+  "id": "kadar-beda",
+  "judul": "Kadar dan perbedaan",
+  "ringkasan": "Puncak, biasa, mirip, dan bertolak belakang.",
+  "tataBahasa": [
+    {
+      "judul": "Tidak bisa disamakan dengan 相提并论",
+      "pola": "A 跟 B 不 能 相提并论",
+      "isi": "Pola ini menolak perbandingan karena A dan B terlalu berbeda. Dua pihak disebut dulu, idiomnya di akhir.",
+      "contoh": [
+        {
+          "hanzi": "小店跟大商场不能相提并论。",
+          "pinyin": "Xiǎo diàn gēn dà shāngchǎng bù néng xiāngtí-bìnglùn.",
+          "arti": "Toko kecil tidak bisa disejajarkan dengan mal."
+        },
+        {
+          "hanzi": "我的画跟他的不能相提并论。",
+          "pinyin": "Wǒ de huà gēn tā de bù néng xiāngtí-bìnglùn.",
+          "arti": "Lukisan saya tidak bisa disejajarkan dengan miliknya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "饱和",
+      "pinyin": "bǎohé",
+      "arti": "jenuh (pasar, larutan)",
+      "contoh": {
+        "hanzi": "手机市场已经饱和了。",
+        "pinyin": "Shǒujī shìchǎng yǐjīng bǎohé le.",
+        "arti": "Pasar ponsel sudah jenuh."
+      },
+      "audio": "kata/9971-548c"
+    },
+    {
+      "hanzi": "高昂",
+      "pinyin": "gāo'áng",
+      "arti": "mahal; bersemangat tinggi",
+      "contoh": {
+        "hanzi": "这种药的价格很高昂。",
+        "pinyin": "Zhè zhǒng yào de jiàgé hěn gāo'áng.",
+        "arti": "Harga obat ini mahal."
+      }
+    },
+    {
+      "hanzi": "高潮",
+      "pinyin": "gāocháo",
+      "arti": "puncak (cerita)",
+      "contoh": {
+        "hanzi": "故事到了高潮。",
+        "pinyin": "Gùshi dào le gāocháo.",
+        "arti": "Cerita sampai pada puncaknya."
+      },
+      "audio": "kata/9ad8-6f6e"
+    },
+    {
+      "hanzi": "高涨",
+      "pinyin": "gāozhǎng",
+      "arti": "melambung (semangat)",
+      "contoh": {
+        "hanzi": "大家的热情很高涨。",
+        "pinyin": "Dàjiā de rèqíng hěn gāozhǎng.",
+        "arti": "Semangat semua orang melambung."
+      },
+      "audio": "kata/9ad8-6da8"
+    },
+    {
+      "hanzi": "浓重",
+      "pinyin": "nóngzhòng",
+      "arti": "pekat",
+      "contoh": {
+        "hanzi": "他说话有浓重的南方口音。",
+        "pinyin": "Tā shuōhuà yǒu nóngzhòng de nánfāng kǒuyīn.",
+        "arti": "Bicaranya berlogat selatan yang pekat."
+      }
+    },
+    {
+      "hanzi": "平淡",
+      "pinyin": "píngdàn",
+      "arti": "datar; tanpa kejutan",
+      "contoh": {
+        "hanzi": "他喜欢平淡的生活。",
+        "pinyin": "Tā xǐhuan píngdàn de shēnghuó.",
+        "arti": "Dia menyukai hidup yang datar."
+      }
+    },
+    {
+      "hanzi": "深邃",
+      "pinyin": "shēnsuì",
+      "arti": "dalam dan misterius",
+      "contoh": {
+        "hanzi": "夜晚的天空很深邃。",
+        "pinyin": "Yèwǎn de tiānkōng hěn shēnsuì.",
+        "arti": "Langit malam tampak dalam dan misterius."
+      }
+    },
+    {
+      "hanzi": "声势",
+      "pinyin": "shēngshì",
+      "arti": "kebesaran pengaruh; gebrakan",
+      "contoh": {
+        "hanzi": "这次活动声势很大。",
+        "pinyin": "Zhè cì huódòng shēngshì hěn dà.",
+        "arti": "Kegiatan ini gebrakannya besar."
+      },
+      "audio": "kata/58f0-52bf"
+    },
+    {
+      "hanzi": "微妙",
+      "pinyin": "wēimiào",
+      "arti": "halus dan rumit (hubungan)",
+      "contoh": {
+        "hanzi": "他们的关系很微妙。",
+        "pinyin": "Tāmen de guānxì hěn wēimiào.",
+        "arti": "Hubungan mereka halus dan rumit."
+      }
+    },
+    {
+      "hanzi": "袖珍",
+      "pinyin": "xiùzhēn",
+      "arti": "ukuran saku",
+      "contoh": {
+        "hanzi": "他买了一本袖珍词典。",
+        "pinyin": "Tā mǎi le yì běn xiùzhēn cídiǎn.",
+        "arti": "Dia membeli kamus ukuran saku."
+      }
+    },
+    {
+      "hanzi": "寻常",
+      "pinyin": "xúncháng",
+      "arti": "lazim",
+      "contoh": {
+        "hanzi": "这不是一件寻常的事。",
+        "pinyin": "Zhè bú shì yí jiàn xúncháng de shì.",
+        "arti": "Ini bukan hal yang lazim."
+      }
+    },
+    {
+      "hanzi": "灼热",
+      "pinyin": "zhuórè",
+      "arti": "panas membakar",
+      "contoh": {
+        "hanzi": "夏天的沙子很灼热。",
+        "pinyin": "Xiàtiān de shāzi hěn zhuórè.",
+        "arti": "Pasir di musim panas terasa membakar."
+      }
+    },
+    {
+      "hanzi": "纵深",
+      "pinyin": "zòngshēn",
+      "arti": "kedalaman ke dalam",
+      "contoh": {
+        "hanzi": "改革向纵深发展。",
+        "pinyin": "Gǎigé xiàng zòngshēn fāzhǎn.",
+        "arti": "Reformasi berkembang makin ke dalam."
+      }
+    },
+    {
+      "hanzi": "大同小异",
+      "pinyin": "dàtóng-xiǎoyì",
+      "arti": "serupa dengan beda kecil",
+      "contoh": {
+        "hanzi": "这两本书的内容大同小异。",
+        "pinyin": "Zhè liǎng běn shū de nèiróng dàtóng-xiǎoyì.",
+        "arti": "Isi kedua buku ini serupa dengan beda kecil."
+      },
+      "audio": "kata/5927-540c-5c0f-5f02"
+    },
+    {
+      "hanzi": "对照",
+      "pinyin": "duìzhào",
+      "arti": "membandingkan berdampingan",
+      "contoh": {
+        "hanzi": "请对照答案检查一下。",
+        "pinyin": "Qǐng duìzhào dá'àn jiǎnchá yíxià.",
+        "arti": "Periksalah dengan membandingkannya dengan kunci jawaban."
+      },
+      "audio": "kata/5bf9-7167"
+    },
+    {
+      "hanzi": "反差",
+      "pinyin": "fǎnchā",
+      "arti": "kontras",
+      "contoh": {
+        "hanzi": "两张照片的反差很大。",
+        "pinyin": "Liǎng zhāng zhàopiàn de fǎnchā hěn dà.",
+        "arti": "Kontras kedua foto itu besar."
+      }
+    },
+    {
+      "hanzi": "格格不入",
+      "pinyin": "gégé-búrù",
+      "arti": "tidak cocok sama sekali",
+      "contoh": {
+        "hanzi": "他跟这里的人格格不入。",
+        "pinyin": "Tā gēn zhèlǐ de rén gégé-búrù.",
+        "arti": "Dia tidak cocok sama sekali dengan orang di sini."
+      },
+      "audio": "kata/683c-683c-4e0d-5165"
+    },
+    {
+      "hanzi": "截然不同",
+      "pinyin": "jiérán-bùtóng",
+      "arti": "sama sekali berbeda",
+      "contoh": {
+        "hanzi": "他们的性格截然不同。",
+        "pinyin": "Tāmen de xìnggé jiérán-bùtóng.",
+        "arti": "Sifat mereka sama sekali berbeda."
+      }
+    },
+    {
+      "hanzi": "酷似",
+      "pinyin": "kùsì",
+      "arti": "sangat mirip",
+      "contoh": {
+        "hanzi": "他长得酷似父亲。",
+        "pinyin": "Tā zhǎng de kùsì fùqīn.",
+        "arti": "Dia sangat mirip ayahnya."
+      }
+    },
+    {
+      "hanzi": "雷同",
+      "pinyin": "léitóng",
+      "arti": "persis sama (karya)",
+      "contoh": {
+        "hanzi": "两篇文章内容雷同。",
+        "pinyin": "Liǎng piān wénzhāng nèiróng léitóng.",
+        "arti": "Isi kedua tulisan itu persis sama."
+      }
+    },
+    {
+      "hanzi": "落差",
+      "pinyin": "luòchā",
+      "arti": "selisih tinggi; kesenjangan harapan",
+      "contoh": {
+        "hanzi": "理想和现实之间有落差。",
+        "pinyin": "Lǐxiǎng hé xiànshí zhījiān yǒu luòchā.",
+        "arti": "Ada kesenjangan antara cita-cita dan kenyataan."
+      }
+    },
+    {
+      "hanzi": "相近",
+      "pinyin": "xiāngjìn",
+      "arti": "hampir sama",
+      "contoh": {
+        "hanzi": "我们的年龄相近。",
+        "pinyin": "Wǒmen de niánlíng xiāngjìn.",
+        "arti": "Umur kami hampir sama."
+      }
+    },
+    {
+      "hanzi": "相提并论",
+      "pinyin": "xiāngtí-bìnglùn",
+      "arti": "disejajarkan",
+      "contoh": {
+        "hanzi": "这两件事不能相提并论。",
+        "pinyin": "Zhè liǎng jiàn shì bù néng xiāngtí-bìnglùn.",
+        "arti": "Kedua hal ini tidak bisa disejajarkan."
+      }
+    },
+    {
+      "hanzi": "相通",
+      "pinyin": "xiāngtōng",
+      "arti": "saling terhubung",
+      "contoh": {
+        "hanzi": "人的感情是相通的。",
+        "pinyin": "Rén de gǎnqíng shì xiāngtōng de.",
+        "arti": "Perasaan manusia itu saling terhubung."
+      },
+      "audio": "kata/76f8-901a"
+    },
+    {
+      "hanzi": "悬殊",
+      "pinyin": "xuánshū",
+      "arti": "sangat timpang",
+      "contoh": {
+        "hanzi": "两个队的实力悬殊。",
+        "pinyin": "Liǎng gè duì de shílì xuánshū.",
+        "arti": "Kekuatan kedua tim sangat timpang."
+      }
+    },
+    {
+      "hanzi": "中性",
+      "pinyin": "zhōngxìng",
+      "arti": "netral",
+      "contoh": {
+        "hanzi": "这是一个中性词。",
+        "pinyin": "Zhè shì yí gè zhōngxìng cí.",
+        "arti": "Ini kata yang netral."
+      }
+    }
+  ]
+}

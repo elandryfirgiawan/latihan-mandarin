@@ -1,0 +1,312 @@
+{
+  "id": "tempat-letak",
+  "judul": "Tempat dan letak",
+  "ringkasan": "Sisi, celah, ujung, dan penjuru.",
+  "tataBahasa": [
+    {
+      "judul": "Letak dengan 在…的",
+      "pola": "在 + benda + 的 + 背面 / 侧面 / 尽头",
+      "isi": "Kata letak dua suku kata memakai 的 setelah bendanya. Bandingkan dengan 上 atau 里 yang langsung menempel.",
+      "contoh": [
+        {
+          "hanzi": "名字写在照片的背面。",
+          "pinyin": "Míngzi xiě zài zhàopiàn de bèimiàn.",
+          "arti": "Namanya ditulis di belakang foto."
+        },
+        {
+          "hanzi": "洗手间在走廊的尽头。",
+          "pinyin": "Xǐshǒujiān zài zǒuláng de jìntóu.",
+          "arti": "Toilet ada di ujung koridor."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "背面",
+      "pinyin": "bèimiàn",
+      "arti": "sisi belakang",
+      "contoh": {
+        "hanzi": "答案在纸的背面。",
+        "pinyin": "Dá'àn zài zhǐ de bèimiàn.",
+        "arti": "Jawabannya di sisi belakang kertas."
+      },
+      "audio": "kata/80cc-9762"
+    },
+    {
+      "hanzi": "侧面",
+      "pinyin": "cèmiàn",
+      "arti": "sisi samping",
+      "contoh": {
+        "hanzi": "从侧面看，这座山像一个人。",
+        "pinyin": "Cóng cèmiàn kàn, zhè zuò shān xiàng yí gè rén.",
+        "arti": "Dilihat dari samping, gunung ini mirip orang."
+      },
+      "audio": "kata/4fa7-9762"
+    },
+    {
+      "hanzi": "岔",
+      "pinyin": "chà",
+      "arti": "bercabang (jalan)",
+      "contoh": {
+        "hanzi": "前面有一个岔路口。",
+        "pinyin": "Qiánmiàn yǒu yí gè chà lùkǒu.",
+        "arti": "Di depan ada persimpangan bercabang."
+      },
+      "audio": "suku/cha4"
+    },
+    {
+      "hanzi": "都会",
+      "pinyin": "dūhuì",
+      "arti": "kota metropolitan",
+      "contoh": {
+        "hanzi": "上海是一个国际大都会。",
+        "pinyin": "Shànghǎi shì yí gè guójì dà dūhuì.",
+        "arti": "Shanghai adalah kota metropolitan internasional."
+      }
+    },
+    {
+      "hanzi": "反面",
+      "pinyin": "fǎnmiàn",
+      "arti": "sisi sebaliknya",
+      "contoh": {
+        "hanzi": "衣服穿到反面了。",
+        "pinyin": "Yīfu chuān dào fǎnmiàn le.",
+        "arti": "Bajunya terpakai terbalik."
+      },
+      "audio": "kata/53cd-9762"
+    },
+    {
+      "hanzi": "港",
+      "pinyin": "gǎng",
+      "arti": "pelabuhan; dermaga",
+      "contoh": {
+        "hanzi": "船已经到港了。",
+        "pinyin": "Chuán yǐjīng dào gǎng le.",
+        "arti": "Kapal sudah tiba di pelabuhan."
+      },
+      "audio": "suku/gang3"
+    },
+    {
+      "hanzi": "环球",
+      "pinyin": "huánqiú",
+      "arti": "keliling dunia",
+      "contoh": {
+        "hanzi": "他想去环球旅行。",
+        "pinyin": "Tā xiǎng qù huánqiú lǚxíng.",
+        "arti": "Dia ingin keliling dunia."
+      }
+    },
+    {
+      "hanzi": "集市",
+      "pinyin": "jíshì",
+      "arti": "pasar rakyat",
+      "contoh": {
+        "hanzi": "农村的集市很热闹。",
+        "pinyin": "Nóngcūn de jíshì hěn rènao.",
+        "arti": "Pasar rakyat di desa sangat ramai."
+      },
+      "audio": "kata/96c6-5e02"
+    },
+    {
+      "hanzi": "江山",
+      "pinyin": "jiāngshān",
+      "arti": "sungai dan gunung; negeri",
+      "contoh": {
+        "hanzi": "江山如画。",
+        "pinyin": "Jiāngshān rú huà.",
+        "arti": "Negeri ini seindah lukisan."
+      }
+    },
+    {
+      "hanzi": "尽头",
+      "pinyin": "jìntóu",
+      "arti": "ujung penghabisan",
+      "contoh": {
+        "hanzi": "他家在这条路的尽头。",
+        "pinyin": "Tā jiā zài zhè tiáo lù de jìntóu.",
+        "arti": "Rumahnya di ujung jalan ini."
+      }
+    },
+    {
+      "hanzi": "空隙",
+      "pinyin": "kòngxì",
+      "arti": "celah",
+      "contoh": {
+        "hanzi": "阳光从树叶的空隙照下来。",
+        "pinyin": "Yángguāng cóng shùyè de kòngxì zhào xiàlái.",
+        "arti": "Sinar matahari masuk dari celah daun."
+      },
+      "audio": "kata/7a7a-9699"
+    },
+    {
+      "hanzi": "棱角",
+      "pinyin": "léngjiǎo",
+      "arti": "sudut tajam",
+      "contoh": {
+        "hanzi": "这块石头没有棱角。",
+        "pinyin": "Zhè kuài shítou méi yǒu léngjiǎo.",
+        "arti": "Batu ini tidak punya sudut tajam."
+      }
+    },
+    {
+      "hanzi": "两翼",
+      "pinyin": "liǎngyì",
+      "arti": "kedua sayap",
+      "contoh": {
+        "hanzi": "飞机的两翼很长。",
+        "pinyin": "Fēijī de liǎngyì hěn cháng.",
+        "arti": "Kedua sayap pesawat itu panjang."
+      }
+    },
+    {
+      "hanzi": "临",
+      "pinyin": "lín",
+      "arti": "menghadap; menjelang",
+      "contoh": {
+        "hanzi": "我的房间临海。",
+        "pinyin": "Wǒ de fángjiān lín hǎi.",
+        "arti": "Kamar saya menghadap laut."
+      },
+      "audio": "suku/lin2"
+    },
+    {
+      "hanzi": "临街",
+      "pinyin": "línjiē",
+      "arti": "menghadap jalan",
+      "contoh": {
+        "hanzi": "这家店临街，客人很多。",
+        "pinyin": "Zhè jiā diàn línjiē, kèrén hěn duō.",
+        "arti": "Toko ini menghadap jalan, pelanggannya banyak."
+      }
+    },
+    {
+      "hanzi": "内地",
+      "pinyin": "nèidì",
+      "arti": "daratan; pedalaman",
+      "contoh": {
+        "hanzi": "他在内地工作。",
+        "pinyin": "Tā zài nèidì gōngzuò.",
+        "arti": "Dia bekerja di daratan Tiongkok."
+      },
+      "audio": "kata/5185-5730"
+    },
+    {
+      "hanzi": "偏",
+      "pinyin": "piān",
+      "arti": "miring; condong",
+      "contoh": {
+        "hanzi": "画挂偏了。",
+        "pinyin": "Huà guà piān le.",
+        "arti": "Lukisannya tergantung miring."
+      },
+      "audio": "suku/pian1"
+    },
+    {
+      "hanzi": "人间",
+      "pinyin": "rénjiān",
+      "arti": "dunia manusia",
+      "contoh": {
+        "hanzi": "这里美得像人间天堂。",
+        "pinyin": "Zhèlǐ měi de xiàng rénjiān tiāntáng.",
+        "arti": "Di sini indah bagai surga dunia."
+      },
+      "audio": "kata/4eba-95f4"
+    },
+    {
+      "hanzi": "上空",
+      "pinyin": "shàngkōng",
+      "arti": "udara di atas",
+      "contoh": {
+        "hanzi": "飞机飞过城市上空。",
+        "pinyin": "Fēijī fēi guò chéngshì shàngkōng.",
+        "arti": "Pesawat terbang di atas kota."
+      },
+      "audio": "kata/4e0a-7a7a"
+    },
+    {
+      "hanzi": "世间",
+      "pinyin": "shìjiān",
+      "arti": "di muka bumi",
+      "contoh": {
+        "hanzi": "世间没有完美的人。",
+        "pinyin": "Shìjiān méi yǒu wánměi de rén.",
+        "arti": "Di muka bumi tidak ada orang yang sempurna."
+      }
+    },
+    {
+      "hanzi": "四方",
+      "pinyin": "sìfāng",
+      "arti": "empat penjuru",
+      "contoh": {
+        "hanzi": "四方的客人都来了。",
+        "pinyin": "Sìfāng de kèrén dōu lái le.",
+        "arti": "Tamu dari empat penjuru datang."
+      },
+      "audio": "kata/56db-65b9"
+    },
+    {
+      "hanzi": "所在",
+      "pinyin": "suǒzài",
+      "arti": "letak; tempat beradanya",
+      "contoh": {
+        "hanzi": "他找到了问题所在。",
+        "pinyin": "Tā zhǎodào le wèntí suǒzài.",
+        "arti": "Dia menemukan letak masalahnya."
+      },
+      "audio": "kata/6240-5728"
+    },
+    {
+      "hanzi": "天地",
+      "pinyin": "tiāndì",
+      "arti": "langit dan bumi; dunia tersendiri",
+      "contoh": {
+        "hanzi": "书里有一片新天地。",
+        "pinyin": "Shū li yǒu yí piàn xīn tiāndì.",
+        "arti": "Di dalam buku ada dunia baru."
+      },
+      "audio": "kata/5929-5730"
+    },
+    {
+      "hanzi": "位子",
+      "pinyin": "wèizi",
+      "arti": "kursi; tempat duduk",
+      "contoh": {
+        "hanzi": "请给老人让个位子。",
+        "pinyin": "Qǐng gěi lǎorén ràng gè wèizi.",
+        "arti": "Berikan tempat duduk kepada orang tua."
+      }
+    },
+    {
+      "hanzi": "温室",
+      "pinyin": "wēnshì",
+      "arti": "rumah kaca",
+      "contoh": {
+        "hanzi": "温室里种着很多花。",
+        "pinyin": "Wēnshì li zhòng zhe hěn duō huā.",
+        "arti": "Di rumah kaca ditanam banyak bunga."
+      }
+    },
+    {
+      "hanzi": "窝",
+      "pinyin": "wō",
+      "arti": "sarang",
+      "contoh": {
+        "hanzi": "树上有一个鸟窝。",
+        "pinyin": "Shù shang yǒu yí gè niǎo wō.",
+        "arti": "Di pohon ada sarang burung."
+      },
+      "audio": "suku/wo1"
+    },
+    {
+      "hanzi": "一线",
+      "pinyin": "yīxiàn",
+      "arti": "garis depan",
+      "contoh": {
+        "hanzi": "医生在一线工作。",
+        "pinyin": "Yīshēng zài yīxiàn gōngzuò.",
+        "arti": "Dokter bekerja di garis depan."
+      }
+    }
+  ]
+}

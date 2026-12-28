@@ -1,0 +1,330 @@
+{
+  "id": "idiom-kisah",
+  "judul": "Idiom dari kisah lama",
+  "ringkasan": "Ungkapan yang berasal dari cerita dan perumpamaan.",
+  "tataBahasa": [
+    {
+      "judul": "Mengutip kisah dengan 是",
+      "pola": "tindakan + (就) 是 + idiom",
+      "isi": "Idiom kisah sering menjadi penilaian setelah 是. Tindakannya disebut dulu.",
+      "contoh": [
+        {
+          "hanzi": "光说不做就是纸上谈兵。",
+          "pinyin": "Guāng shuō bú zuò jiù shì zhǐshàng-tánbīng.",
+          "arti": "Hanya bicara tanpa bertindak itu cuma berteori."
+        },
+        {
+          "hanzi": "等别人帮忙就是守株待兔。",
+          "pinyin": "Děng biérén bāngmáng jiù shì shǒuzhū-dàitù.",
+          "arti": "Menunggu bantuan orang itu sama saja menunggu rezeki tanpa berusaha."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "对牛弹琴",
+      "pinyin": "duìniú-tánqín",
+      "arti": "bicara pada orang yang tak akan paham",
+      "contoh": {
+        "hanzi": "跟他讲艺术是对牛弹琴。",
+        "pinyin": "Gēn tā jiǎng yìshù shì duìniú-tánqín.",
+        "arti": "Bicara seni dengannya percuma, dia tidak akan paham."
+      }
+    },
+    {
+      "hanzi": "凤毛麟角",
+      "pinyin": "fèngmáo-línjiǎo",
+      "arti": "sangat langka",
+      "contoh": {
+        "hanzi": "这样的人才凤毛麟角。",
+        "pinyin": "Zhèyàng de réncái fèngmáo-línjiǎo.",
+        "arti": "Orang berbakat seperti ini sangat langka."
+      }
+    },
+    {
+      "hanzi": "鹤立鸡群",
+      "pinyin": "hèlìjīqún",
+      "arti": "menonjol di antara yang lain",
+      "contoh": {
+        "hanzi": "他很高，在人群中鹤立鸡群。",
+        "pinyin": "Tā hěn gāo, zài rén qún zhōng hèlìjīqún.",
+        "arti": "Dia tinggi dan menonjol di antara orang banyak."
+      }
+    },
+    {
+      "hanzi": "画龙点睛",
+      "pinyin": "huàlóng-diǎnjīng",
+      "arti": "sentuhan akhir yang menghidupkan",
+      "contoh": {
+        "hanzi": "最后一句话画龙点睛。",
+        "pinyin": "Zuìhòu yí jù huà huàlóng-diǎnjīng.",
+        "arti": "Kalimat terakhir adalah sentuhan yang menghidupkan tulisan."
+      }
+    },
+    {
+      "hanzi": "画蛇添足",
+      "pinyin": "huàshé-tiānzú",
+      "arti": "menambah hal yang tidak perlu",
+      "contoh": {
+        "hanzi": "文章已经很好，再写就是画蛇添足。",
+        "pinyin": "Wénzhāng yǐjīng hěn hǎo, zài xiě jiù shì huàshé-tiānzú.",
+        "arti": "Tulisannya sudah bagus, menambah lagi malah tidak perlu."
+      },
+      "audio": "kata/753b-86c7-6dfb-8db3"
+    },
+    {
+      "hanzi": "锦上添花",
+      "pinyin": "jǐnshàng-tiānhuā",
+      "arti": "menambah indah yang sudah indah",
+      "contoh": {
+        "hanzi": "有了你的歌，晚会锦上添花。",
+        "pinyin": "Yǒu le nǐ de gē, wǎnhuì jǐnshàng-tiānhuā.",
+        "arti": "Dengan lagumu, pesta yang bagus jadi makin indah."
+      }
+    },
+    {
+      "hanzi": "井底之蛙",
+      "pinyin": "jǐngdǐzhīwā",
+      "arti": "katak dalam tempurung",
+      "contoh": {
+        "hanzi": "不看世界，就会变成井底之蛙。",
+        "pinyin": "Bú kàn shìjiè, jiù huì biànchéng jǐngdǐzhīwā.",
+        "arti": "Kalau tidak melihat dunia, kita menjadi katak dalam tempurung."
+      }
+    },
+    {
+      "hanzi": "举棋不定",
+      "pinyin": "jǔqí-búdìng",
+      "arti": "bimbang tidak bisa memutuskan",
+      "contoh": {
+        "hanzi": "买哪一个？他举棋不定。",
+        "pinyin": "Mǎi nǎ yí gè? Tā jǔqí-búdìng.",
+        "arti": "Beli yang mana? Dia bimbang tidak bisa memutuskan."
+      }
+    },
+    {
+      "hanzi": "刻舟求剑",
+      "pinyin": "kèzhōu-qiújiàn",
+      "arti": "berpegang pada cara lama tanpa melihat perubahan",
+      "contoh": {
+        "hanzi": "情况变了，不能刻舟求剑。",
+        "pinyin": "Qíngkuàng biàn le, bù néng kèzhōu-qiújiàn.",
+        "arti": "Keadaan sudah berubah, jangan berpegang pada cara lama."
+      }
+    },
+    {
+      "hanzi": "南辕北辙",
+      "pinyin": "nányuán-běizhé",
+      "arti": "tindakan berlawanan dengan tujuan",
+      "contoh": {
+        "hanzi": "你的做法跟目标南辕北辙。",
+        "pinyin": "Nǐ de zuòfǎ gēn mùbiāo nányuán-běizhé.",
+        "arti": "Caramu berlawanan dengan tujuan."
+      }
+    },
+    {
+      "hanzi": "千钧一发",
+      "pinyin": "qiānjūn-yífà",
+      "arti": "sangat genting",
+      "contoh": {
+        "hanzi": "在千钧一发的时候，他救了孩子。",
+        "pinyin": "Zài qiānjūn-yífà de shíhou, tā jiù le háizi.",
+        "arti": "Pada saat yang sangat genting, dia menyelamatkan anak itu."
+      }
+    },
+    {
+      "hanzi": "守株待兔",
+      "pinyin": "shǒuzhū-dàitù",
+      "arti": "menunggu rezeki tanpa berusaha",
+      "contoh": {
+        "hanzi": "找工作不能守株待兔。",
+        "pinyin": "Zhǎo gōngzuò bù néng shǒuzhū-dàitù.",
+        "arti": "Mencari kerja tidak bisa hanya menunggu tanpa berusaha."
+      }
+    },
+    {
+      "hanzi": "束手无策",
+      "pinyin": "shùshǒu-wúcè",
+      "arti": "tidak punya cara sama sekali",
+      "contoh": {
+        "hanzi": "医生对这种病束手无策。",
+        "pinyin": "Yīshēng duì zhè zhǒng bìng shùshǒu-wúcè.",
+        "arti": "Dokter tidak punya cara sama sekali untuk penyakit ini."
+      }
+    },
+    {
+      "hanzi": "水滴石穿",
+      "pinyin": "shuǐdī-shíchuān",
+      "arti": "ketekunan mengalahkan segalanya",
+      "contoh": {
+        "hanzi": "水滴石穿，坚持就会成功。",
+        "pinyin": "Shuǐdī-shíchuān, jiānchí jiù huì chénggōng.",
+        "arti": "Tetes air melubangi batu, bertekunlah maka akan berhasil."
+      }
+    },
+    {
+      "hanzi": "水落石出",
+      "pinyin": "shuǐluò-shíchū",
+      "arti": "kebenaran terungkap",
+      "contoh": {
+        "hanzi": "事情终于水落石出了。",
+        "pinyin": "Shìqing zhōngyú shuǐluò-shíchū le.",
+        "arti": "Kebenaran akhirnya terungkap."
+      }
+    },
+    {
+      "hanzi": "脱颖而出",
+      "pinyin": "tuōyǐng'érchū",
+      "arti": "tampil menonjol karena bakat",
+      "contoh": {
+        "hanzi": "她在比赛中脱颖而出。",
+        "pinyin": "Tā zài bǐsài zhōng tuōyǐng'érchū.",
+        "arti": "Dia tampil menonjol dalam lomba."
+      }
+    },
+    {
+      "hanzi": "亡羊补牢",
+      "pinyin": "wángyáng-bǔláo",
+      "arti": "memperbaiki setelah rugi",
+      "contoh": {
+        "hanzi": "亡羊补牢，现在改还不晚。",
+        "pinyin": "Wángyáng-bǔláo, xiànzài gǎi hái bù wǎn.",
+        "arti": "Memperbaiki setelah rugi, sekarang pun belum terlambat."
+      }
+    },
+    {
+      "hanzi": "胸有成竹",
+      "pinyin": "xiōngyǒuchéngzhú",
+      "arti": "sudah punya rencana matang",
+      "contoh": {
+        "hanzi": "对这次考试，他胸有成竹。",
+        "pinyin": "Duì zhè cì kǎoshì, tā xiōngyǒuchéngzhú.",
+        "arti": "Untuk ujian ini, dia sudah siap dan yakin."
+      }
+    },
+    {
+      "hanzi": "袖手旁观",
+      "pinyin": "xiùshǒu-pángguān",
+      "arti": "berpangku tangan",
+      "contoh": {
+        "hanzi": "朋友有难处，我不能袖手旁观。",
+        "pinyin": "Péngyou yǒu nánchù, wǒ bù néng xiùshǒu-pángguān.",
+        "arti": "Teman kesusahan, saya tidak bisa berpangku tangan."
+      }
+    },
+    {
+      "hanzi": "雪上加霜",
+      "pinyin": "xuěshàng-jiāshuāng",
+      "arti": "sudah jatuh tertimpa tangga",
+      "contoh": {
+        "hanzi": "他刚失业又生病，真是雪上加霜。",
+        "pinyin": "Tā gāng shīyè yòu shēngbìng, zhēn shì xuěshàng-jiāshuāng.",
+        "arti": "Dia baru menganggur lalu sakit, sudah jatuh tertimpa tangga."
+      }
+    },
+    {
+      "hanzi": "揠苗助长",
+      "pinyin": "yàmiáo-zhùzhǎng",
+      "arti": "merusak karena ingin cepat",
+      "contoh": {
+        "hanzi": "教孩子不要揠苗助长。",
+        "pinyin": "Jiāo háizi bú yào yàmiáo-zhùzhǎng.",
+        "arti": "Mendidik anak jangan dipaksa cepat sampai merusak."
+      }
+    },
+    {
+      "hanzi": "掩耳盗铃",
+      "pinyin": "yǎn'ěr-dàolíng",
+      "arti": "menipu diri sendiri",
+      "contoh": {
+        "hanzi": "你这样做是掩耳盗铃。",
+        "pinyin": "Nǐ zhèyàng zuò shì yǎn'ěr-dàolíng.",
+        "arti": "Berbuat begini sama saja menipu dirimu sendiri."
+      }
+    },
+    {
+      "hanzi": "有的放矢",
+      "pinyin": "yǒudì-fàngshǐ",
+      "arti": "terarah pada sasaran",
+      "contoh": {
+        "hanzi": "复习要有的放矢。",
+        "pinyin": "Fùxí yào yǒudì-fàngshǐ.",
+        "arti": "Belajar ulang harus terarah pada sasaran."
+      }
+    },
+    {
+      "hanzi": "愚公移山",
+      "pinyin": "yúgōng-yíshān",
+      "arti": "kegigihan memindahkan gunung",
+      "contoh": {
+        "hanzi": "我们要有愚公移山的精神。",
+        "pinyin": "Wǒmen yào yǒu yúgōng-yíshān de jīngshen.",
+        "arti": "Kita harus punya kegigihan seperti Yu Gong memindahkan gunung."
+      }
+    },
+    {
+      "hanzi": "运筹帷幄",
+      "pinyin": "yùnchóu-wéiwò",
+      "arti": "menyusun strategi dari belakang layar",
+      "contoh": {
+        "hanzi": "教练在场外运筹帷幄。",
+        "pinyin": "Jiàoliàn zài chǎng wài yùnchóu-wéiwò.",
+        "arti": "Pelatih menyusun strategi dari luar lapangan."
+      }
+    },
+    {
+      "hanzi": "斩钉截铁",
+      "pinyin": "zhǎndīng-jiétiě",
+      "arti": "tegas tanpa ragu",
+      "contoh": {
+        "hanzi": "他斩钉截铁地说：“不行！”",
+        "pinyin": "Tā zhǎndīng-jiétiě de shuō: “Bù xíng!”",
+        "arti": "Dia berkata tegas tanpa ragu, “Tidak boleh!”"
+      },
+      "audio": "kata/65a9-9489-622a-94c1"
+    },
+    {
+      "hanzi": "朝三暮四",
+      "pinyin": "zhāosān-mùsì",
+      "arti": "plin-plan",
+      "contoh": {
+        "hanzi": "他做事朝三暮四，很难成功。",
+        "pinyin": "Tā zuò shì zhāosān-mùsì, hěn nán chénggōng.",
+        "arti": "Dia plin-plan, sulit berhasil."
+      },
+      "audio": "kata/671d-4e09-66ae-56db"
+    },
+    {
+      "hanzi": "纸上谈兵",
+      "pinyin": "zhǐshàng-tánbīng",
+      "arti": "hanya pandai berteori",
+      "contoh": {
+        "hanzi": "光看书不练习，是纸上谈兵。",
+        "pinyin": "Guāng kàn shū bú liànxí, shì zhǐshàng-tánbīng.",
+        "arti": "Hanya membaca tanpa berlatih itu cuma berteori."
+      }
+    },
+    {
+      "hanzi": "自相矛盾",
+      "pinyin": "zìxiāng-máodùn",
+      "arti": "bertentangan dengan diri sendiri",
+      "contoh": {
+        "hanzi": "他说的话自相矛盾。",
+        "pinyin": "Tā shuō de huà zìxiāng-máodùn.",
+        "arti": "Ucapannya saling bertentangan."
+      },
+      "audio": "kata/81ea-76f8-77db-76fe"
+    },
+    {
+      "hanzi": "足智多谋",
+      "pinyin": "zúzhì-duōmóu",
+      "arti": "banyak akal",
+      "contoh": {
+        "hanzi": "他是一个足智多谋的人。",
+        "pinyin": "Tā shì yí gè zúzhì-duōmóu de rén.",
+        "arti": "Dia orang yang banyak akal."
+      }
+    }
+  ]
+}

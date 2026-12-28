@@ -1,0 +1,351 @@
+{
+  "id": "berulang-terus",
+  "judul": "Berulang dan terus-menerus",
+  "ringkasan": "Berkali-kali, sesekali, dan tanpa henti.",
+  "tataBahasa": [
+    {
+      "judul": "Kadang begini kadang begitu dengan 时而",
+      "pola": "时而 + keadaan 1，时而 + keadaan 2",
+      "isi": "Dua 时而 berurutan menggambarkan keadaan yang silih berganti.",
+      "contoh": [
+        {
+          "hanzi": "她时而哭，时而笑。",
+          "pinyin": "Tā shí'ér kū, shí'ér xiào.",
+          "arti": "Dia kadang menangis, kadang tertawa."
+        },
+        {
+          "hanzi": "声音时而大，时而小。",
+          "pinyin": "Shēngyīn shí'ér dà, shí'ér xiǎo.",
+          "arti": "Suaranya kadang keras, kadang pelan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "百般",
+      "pinyin": "bǎibān",
+      "arti": "dengan segala cara",
+      "contoh": {
+        "hanzi": "他百般解释，她还是不信。",
+        "pinyin": "Tā bǎibān jiěshì, tā hái shì bú xìn.",
+        "arti": "Dia menjelaskan dengan segala cara, tetapi tetap tidak dipercaya."
+      }
+    },
+    {
+      "hanzi": "迭起",
+      "pinyin": "diéqǐ",
+      "arti": "muncul silih berganti",
+      "contoh": {
+        "hanzi": "比赛中高潮迭起。",
+        "pinyin": "Bǐsài zhōng gāocháo diéqǐ.",
+        "arti": "Dalam pertandingan itu puncak ketegangan muncul silih berganti."
+      }
+    },
+    {
+      "hanzi": "动不动",
+      "pinyin": "dòngbudòng",
+      "arti": "sedikit-sedikit",
+      "contoh": {
+        "hanzi": "他动不动就生气。",
+        "pinyin": "Tā dòngbudòng jiù shēngqì.",
+        "arti": "Dia sedikit-sedikit marah."
+      }
+    },
+    {
+      "hanzi": "翻来覆去",
+      "pinyin": "fānlái-fùqù",
+      "arti": "bolak-balik",
+      "contoh": {
+        "hanzi": "我翻来覆去睡不着。",
+        "pinyin": "Wǒ fānlái-fùqù shuì bù zháo.",
+        "arti": "Saya bolak-balik tidak bisa tidur."
+      }
+    },
+    {
+      "hanzi": "间断",
+      "pinyin": "jiànduàn",
+      "arti": "terputus",
+      "contoh": {
+        "hanzi": "他学中文从来没间断过。",
+        "pinyin": "Tā xué Zhōngwén cónglái méi jiànduàn guo.",
+        "arti": "Belajar bahasa Mandarinnya tidak pernah terputus."
+      }
+    },
+    {
+      "hanzi": "间隙",
+      "pinyin": "jiànxì",
+      "arti": "sela-sela waktu",
+      "contoh": {
+        "hanzi": "他在工作的间隙看书。",
+        "pinyin": "Tā zài gōngzuò de jiànxì kàn shū.",
+        "arti": "Dia membaca di sela-sela pekerjaan."
+      }
+    },
+    {
+      "hanzi": "间歇",
+      "pinyin": "jiànxiē",
+      "arti": "jeda",
+      "contoh": {
+        "hanzi": "比赛的间歇有十分钟。",
+        "pinyin": "Bǐsài de jiànxiē yǒu shí fēnzhōng.",
+        "arti": "Jeda pertandingan sepuluh menit."
+      }
+    },
+    {
+      "hanzi": "接二连三",
+      "pinyin": "jiē'èr-liánsān",
+      "arti": "beruntun",
+      "contoh": {
+        "hanzi": "他接二连三地遇到麻烦。",
+        "pinyin": "Tā jiē'èr-liánsān de yùdào máfan.",
+        "arti": "Dia mengalami masalah secara beruntun."
+      },
+      "audio": "kata/63a5-4e8c-8fde-4e09"
+    },
+    {
+      "hanzi": "进程",
+      "pinyin": "jìnchéng",
+      "arti": "jalannya proses",
+      "contoh": {
+        "hanzi": "历史的进程不会停止。",
+        "pinyin": "Lìshǐ de jìnchéng bú huì tíngzhǐ.",
+        "arti": "Jalannya sejarah tidak akan berhenti."
+      },
+      "audio": "kata/8fdb-7a0b"
+    },
+    {
+      "hanzi": "经",
+      "pinyin": "jīng",
+      "arti": "melalui; setelah",
+      "contoh": {
+        "hanzi": "经医生检查，他没有大问题。",
+        "pinyin": "Jīng yīshēng jiǎnchá, tā méi yǒu dà wèntí.",
+        "arti": "Setelah diperiksa dokter, dia tidak bermasalah besar."
+      },
+      "audio": "suku/jing1"
+    },
+    {
+      "hanzi": "经久不息",
+      "pinyin": "jīngjiǔ-bùxī",
+      "arti": "lama tidak berhenti",
+      "contoh": {
+        "hanzi": "会场里掌声经久不息。",
+        "pinyin": "Huìchǎng li zhǎngshēng jīngjiǔ-bùxī.",
+        "arti": "Tepuk tangan di ruang acara lama tidak berhenti."
+      }
+    },
+    {
+      "hanzi": "连连",
+      "pinyin": "liánlián",
+      "arti": "berturut-turut; berulang kali",
+      "contoh": {
+        "hanzi": "他听了连连点头。",
+        "pinyin": "Tā tīng le liánlián diǎntóu.",
+        "arti": "Mendengar itu, dia berulang kali mengangguk."
+      },
+      "audio": "kata/8fde-8fde"
+    },
+    {
+      "hanzi": "连绵",
+      "pinyin": "liánmián",
+      "arti": "sambung-menyambung",
+      "contoh": {
+        "hanzi": "远处是连绵的高山。",
+        "pinyin": "Yuǎnchù shì liánmián de gāoshān.",
+        "arti": "Di kejauhan ada gunung yang sambung-menyambung."
+      },
+      "audio": "kata/8fde-7ef5"
+    },
+    {
+      "hanzi": "屡",
+      "pinyin": "lǚ",
+      "arti": "kerap (tulis)",
+      "contoh": {
+        "hanzi": "他屡次失败，但不放弃。",
+        "pinyin": "Tā lǚ cì shībài, dàn bú fàngqì.",
+        "arti": "Dia kerap gagal, tetapi tidak menyerah."
+      },
+      "audio": "suku/lv3"
+    },
+    {
+      "hanzi": "屡次",
+      "pinyin": "lǚcì",
+      "arti": "berkali-kali",
+      "contoh": {
+        "hanzi": "他屡次迟到，老师很生气。",
+        "pinyin": "Tā lǚcì chídào, lǎoshī hěn shēngqì.",
+        "arti": "Dia berkali-kali terlambat, guru sangat marah."
+      },
+      "audio": "kata/5c61-6b21"
+    },
+    {
+      "hanzi": "屡屡",
+      "pinyin": "lǚlǚ",
+      "arti": "berulang-ulang",
+      "contoh": {
+        "hanzi": "这种事故屡屡发生。",
+        "pinyin": "Zhè zhǒng shìgù lǚlǚ fāshēng.",
+        "arti": "Kecelakaan seperti ini terjadi berulang-ulang."
+      }
+    },
+    {
+      "hanzi": "没完没了",
+      "pinyin": "méiwán-méiliǎo",
+      "arti": "tidak ada habisnya",
+      "contoh": {
+        "hanzi": "他没完没了地说话。",
+        "pinyin": "Tā méiwán-méiliǎo de shuō huà.",
+        "arti": "Dia bicara tidak ada habisnya."
+      }
+    },
+    {
+      "hanzi": "频频",
+      "pinyin": "pínpín",
+      "arti": "sering sekali",
+      "contoh": {
+        "hanzi": "大家频频举杯。",
+        "pinyin": "Dàjiā pínpín jǔ bēi.",
+        "arti": "Semua orang sering sekali mengangkat gelas."
+      }
+    },
+    {
+      "hanzi": "日复一日",
+      "pinyin": "rìfùyírì",
+      "arti": "hari demi hari",
+      "contoh": {
+        "hanzi": "他日复一日地练习写字。",
+        "pinyin": "Tā rìfùyírì de liànxí xiě zì.",
+        "arti": "Hari demi hari dia berlatih menulis."
+      }
+    },
+    {
+      "hanzi": "三番五次",
+      "pinyin": "sānfān-wǔcì",
+      "arti": "berulang kali diingatkan",
+      "contoh": {
+        "hanzi": "我三番五次地告诉他要小心。",
+        "pinyin": "Wǒ sānfān-wǔcì de gàosu tā yào xiǎoxīn.",
+        "arti": "Saya sudah berulang kali memberitahunya agar hati-hati."
+      },
+      "audio": "kata/4e09-756a-4e94-6b21"
+    },
+    {
+      "hanzi": "时而",
+      "pinyin": "shí'ér",
+      "arti": "kadang-kadang",
+      "contoh": {
+        "hanzi": "天气时而晴，时而下雨。",
+        "pinyin": "Tiānqì shí'ér qíng, shí'ér xià yǔ.",
+        "arti": "Cuaca kadang-kadang cerah, kadang-kadang hujan."
+      },
+      "audio": "kata/65f6-800c"
+    },
+    {
+      "hanzi": "时好时坏",
+      "pinyin": "shíhǎo-shíhuài",
+      "arti": "kadang baik kadang buruk",
+      "contoh": {
+        "hanzi": "他的身体时好时坏。",
+        "pinyin": "Tā de shēntǐ shíhǎo-shíhuài.",
+        "arti": "Kesehatannya kadang baik kadang buruk."
+      }
+    },
+    {
+      "hanzi": "时时",
+      "pinyin": "shíshí",
+      "arti": "setiap saat",
+      "contoh": {
+        "hanzi": "妈妈时时想着我。",
+        "pinyin": "Māma shíshí xiǎngzhe wǒ.",
+        "arti": "Ibu setiap saat memikirkan saya."
+      },
+      "audio": "kata/65f6-65f6"
+    },
+    {
+      "hanzi": "相继",
+      "pinyin": "xiāngjì",
+      "arti": "satu per satu; susul-menyusul",
+      "contoh": {
+        "hanzi": "客人们相继离开了。",
+        "pinyin": "Kèrénmen xiāngjì líkāi le.",
+        "arti": "Para tamu pergi satu per satu."
+      },
+      "audio": "kata/76f8-7ee7"
+    },
+    {
+      "hanzi": "续航",
+      "pinyin": "xùháng",
+      "arti": "daya tahan baterai; jarak tempuh",
+      "contoh": {
+        "hanzi": "这个手机的续航时间很长。",
+        "pinyin": "Zhè gè shǒujī de xùháng shíjiān hěn cháng.",
+        "arti": "Daya tahan baterai ponsel ini lama."
+      }
+    },
+    {
+      "hanzi": "源源不断",
+      "pinyin": "yuányuán-búduàn",
+      "arti": "mengalir tanpa putus",
+      "contoh": {
+        "hanzi": "游客源源不断地来到这里。",
+        "pinyin": "Yóukè yuányuán-búduàn de láidào zhèlǐ.",
+        "arti": "Wisatawan datang ke sini tanpa putus."
+      }
+    },
+    {
+      "hanzi": "再度",
+      "pinyin": "zàidù",
+      "arti": "sekali lagi",
+      "contoh": {
+        "hanzi": "他再度成为世界第一。",
+        "pinyin": "Tā zàidù chéngwéi shìjiè dìyī.",
+        "arti": "Dia sekali lagi menjadi nomor satu dunia."
+      }
+    },
+    {
+      "hanzi": "照常",
+      "pinyin": "zhàocháng",
+      "arti": "seperti biasa",
+      "contoh": {
+        "hanzi": "商店明天照常开门。",
+        "pinyin": "Shāngdiàn míngtiān zhàocháng kāimén.",
+        "arti": "Toko besok buka seperti biasa."
+      },
+      "audio": "kata/7167-5e38"
+    },
+    {
+      "hanzi": "照例",
+      "pinyin": "zhàolì",
+      "arti": "sesuai kebiasaan",
+      "contoh": {
+        "hanzi": "周日他照例去爬山。",
+        "pinyin": "Zhōurì tā zhàolì qù pá shān.",
+        "arti": "Hari Minggu dia mendaki gunung sesuai kebiasaan."
+      },
+      "audio": "kata/7167-4f8b"
+    },
+    {
+      "hanzi": "照样",
+      "pinyin": "zhàoyàng",
+      "arti": "tetap saja",
+      "contoh": {
+        "hanzi": "下雪天，他照样去跑步。",
+        "pinyin": "Xiàxuě tiān, tā zhàoyàng qù pǎobù.",
+        "arti": "Hari bersalju pun dia tetap saja lari."
+      },
+      "audio": "kata/7167-6837"
+    },
+    {
+      "hanzi": "逐年",
+      "pinyin": "zhúnián",
+      "arti": "dari tahun ke tahun",
+      "contoh": {
+        "hanzi": "学中文的人逐年增加。",
+        "pinyin": "Xué Zhōngwén de rén zhúnián zēngjiā.",
+        "arti": "Orang yang belajar bahasa Mandarin bertambah dari tahun ke tahun."
+      },
+      "audio": "kata/9010-5e74"
+    }
+  ]
+}

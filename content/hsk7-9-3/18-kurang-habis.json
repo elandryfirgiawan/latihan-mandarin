@@ -1,0 +1,309 @@
+{
+  "id": "kurang-habis",
+  "judul": "Berkurang dan habis",
+  "ringkasan": "Menyusut, dipangkas, dan terpakai.",
+  "tataBahasa": [
+    {
+      "judul": "Berkurang dengan awalan 减, 缩, dan 削",
+      "pola": "减 / 缩 / 削 + kata kerja",
+      "isi": "减 berarti mengurangi, 缩 mengecilkan ukuran atau jumlah, 削 memotong. Karena itu 减负 meringankan beban, 缩水 menyusut, 削弱 melemahkan.",
+      "contoh": [
+        {
+          "hanzi": "公司削减了开支。",
+          "pinyin": "Gōngsī xuējiǎn le kāizhī.",
+          "arti": "Perusahaan memotong pengeluaran."
+        },
+        {
+          "hanzi": "毛衣缩水了。",
+          "pinyin": "Máoyī suōshuǐ le.",
+          "arti": "Sweternya susut."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "残留",
+      "pinyin": "cánliú",
+      "arti": "tersisa; residu",
+      "contoh": {
+        "hanzi": "杯子上残留着咖啡。",
+        "pinyin": "Bēizi shang cánliú zhe kāfēi.",
+        "arti": "Di gelas masih tersisa kopi."
+      }
+    },
+    {
+      "hanzi": "淡化",
+      "pinyin": "dànhuà",
+      "arti": "memudar; mengurangi kesan",
+      "contoh": {
+        "hanzi": "时间淡化了他的痛苦。",
+        "pinyin": "Shíjiān dànhuà le tā de tòngkǔ.",
+        "arti": "Waktu memudarkan rasa sakitnya."
+      }
+    },
+    {
+      "hanzi": "耗",
+      "pinyin": "hào",
+      "arti": "memakan (waktu, tenaga)",
+      "contoh": {
+        "hanzi": "这件事很耗时间。",
+        "pinyin": "Zhè jiàn shì hěn hào shíjiān.",
+        "arti": "Hal ini memakan banyak waktu."
+      },
+      "audio": "suku/hao4"
+    },
+    {
+      "hanzi": "减负",
+      "pinyin": "jiǎnfù",
+      "arti": "meringankan beban",
+      "contoh": {
+        "hanzi": "学校要给学生减负。",
+        "pinyin": "Xuéxiào yào gěi xuésheng jiǎnfù.",
+        "arti": "Sekolah harus meringankan beban siswa."
+      }
+    },
+    {
+      "hanzi": "减免",
+      "pinyin": "jiǎnmiǎn",
+      "arti": "memberi keringanan biaya",
+      "contoh": {
+        "hanzi": "学校减免了他的学费。",
+        "pinyin": "Xuéxiào jiǎnmiǎn le tā de xuéfèi.",
+        "arti": "Sekolah memberi keringanan uang kuliahnya."
+      }
+    },
+    {
+      "hanzi": "减退",
+      "pinyin": "jiǎntuì",
+      "arti": "surut; menurun",
+      "contoh": {
+        "hanzi": "老人的记忆力慢慢减退。",
+        "pinyin": "Lǎorén de jìyìlì mànmàn jiǎntuì.",
+        "arti": "Daya ingat orang tua itu perlahan menurun."
+      }
+    },
+    {
+      "hanzi": "紧缩",
+      "pinyin": "jǐnsuō",
+      "arti": "mengetatkan",
+      "contoh": {
+        "hanzi": "公司决定紧缩开支。",
+        "pinyin": "Gōngsī juédìng jǐnsuō kāizhī.",
+        "arti": "Perusahaan memutuskan mengetatkan pengeluaran."
+      },
+      "audio": "kata/7d27-7f29"
+    },
+    {
+      "hanzi": "精简",
+      "pinyin": "jīngjiǎn",
+      "arti": "merampingkan",
+      "contoh": {
+        "hanzi": "公司精简了很多部门。",
+        "pinyin": "Gōngsī jīngjiǎn le hěn duō bùmén.",
+        "arti": "Perusahaan merampingkan banyak bagian."
+      },
+      "audio": "kata/7cbe-7b80"
+    },
+    {
+      "hanzi": "空白",
+      "pinyin": "kòngbái",
+      "arti": "kosong; kekosongan",
+      "contoh": {
+        "hanzi": "请在空白的地方写名字。",
+        "pinyin": "Qǐng zài kòngbái de dìfang xiě míngzi.",
+        "arti": "Tulislah nama di tempat yang kosong."
+      },
+      "audio": "kata/7a7a-767d"
+    },
+    {
+      "hanzi": "枯竭",
+      "pinyin": "kūjié",
+      "arti": "mengering; habis terkuras",
+      "contoh": {
+        "hanzi": "那条河的水已经枯竭了。",
+        "pinyin": "Nà tiáo hé de shuǐ yǐjīng kūjié le.",
+        "arti": "Air sungai itu sudah mengering."
+      }
+    },
+    {
+      "hanzi": "流失",
+      "pinyin": "liúshī",
+      "arti": "hilang terbawa; keluar",
+      "contoh": {
+        "hanzi": "很多人才从小城市流失。",
+        "pinyin": "Hěn duō réncái cóng xiǎo chéngshì liúshī.",
+        "arti": "Banyak tenaga ahli meninggalkan kota kecil."
+      }
+    },
+    {
+      "hanzi": "免除",
+      "pinyin": "miǎnchú",
+      "arti": "membebaskan dari",
+      "contoh": {
+        "hanzi": "他被免除了职务。",
+        "pinyin": "Tā bèi miǎnchú le zhíwù.",
+        "arti": "Dia dibebaskan dari jabatannya."
+      },
+      "audio": "kata/514d-9664"
+    },
+    {
+      "hanzi": "浓缩",
+      "pinyin": "nóngsuō",
+      "arti": "dipekatkan; memadatkan",
+      "contoh": {
+        "hanzi": "这是浓缩果汁。",
+        "pinyin": "Zhè shì nóngsuō guǒzhī.",
+        "arti": "Ini jus buah yang dipekatkan."
+      }
+    },
+    {
+      "hanzi": "省略",
+      "pinyin": "shěnglüè",
+      "arti": "menghilangkan; menyingkat",
+      "contoh": {
+        "hanzi": "这句话的主语可以省略。",
+        "pinyin": "Zhè jù huà de zhǔyǔ kěyǐ shěnglüè.",
+        "arti": "Subjek kalimat ini bisa dihilangkan."
+      },
+      "audio": "kata/7701-7565"
+    },
+    {
+      "hanzi": "失传",
+      "pinyin": "shīchuán",
+      "arti": "punah (keterampilan)",
+      "contoh": {
+        "hanzi": "这种手艺快要失传了。",
+        "pinyin": "Zhè zhǒng shǒuyì kuài yào shīchuán le.",
+        "arti": "Kerajinan ini hampir punah."
+      }
+    },
+    {
+      "hanzi": "收敛",
+      "pinyin": "shōuliǎn",
+      "arti": "menahan diri; mereda",
+      "contoh": {
+        "hanzi": "受到批评后，他收敛了很多。",
+        "pinyin": "Shòudào pīpíng hòu, tā shōuliǎn le hěn duō.",
+        "arti": "Setelah dikritik, dia jauh lebih menahan diri."
+      }
+    },
+    {
+      "hanzi": "收缩",
+      "pinyin": "shōusuō",
+      "arti": "mengerut",
+      "contoh": {
+        "hanzi": "天冷时，金属会收缩。",
+        "pinyin": "Tiān lěng shí, jīnshǔ huì shōusuō.",
+        "arti": "Saat dingin, logam mengerut."
+      },
+      "audio": "kata/6536-7f29"
+    },
+    {
+      "hanzi": "缩",
+      "pinyin": "suō",
+      "arti": "menciut; menarik masuk",
+      "contoh": {
+        "hanzi": "他冷得缩成一团。",
+        "pinyin": "Tā lěng de suō chéng yì tuán.",
+        "arti": "Dia kedinginan sampai meringkuk."
+      },
+      "audio": "suku/suo1"
+    },
+    {
+      "hanzi": "缩减",
+      "pinyin": "suōjiǎn",
+      "arti": "memangkas",
+      "contoh": {
+        "hanzi": "政府缩减了这方面的开支。",
+        "pinyin": "Zhèngfǔ suōjiǎn le zhè fāngmiàn de kāizhī.",
+        "arti": "Pemerintah memangkas pengeluaran bidang ini."
+      }
+    },
+    {
+      "hanzi": "缩水",
+      "pinyin": "suōshuǐ",
+      "arti": "susut (kain, nilai)",
+      "contoh": {
+        "hanzi": "这件衣服洗后缩水了。",
+        "pinyin": "Zhè jiàn yīfu xǐ hòu suōshuǐ le.",
+        "arti": "Baju ini susut setelah dicuci."
+      }
+    },
+    {
+      "hanzi": "退步",
+      "pinyin": "tuìbù",
+      "arti": "mengalami kemunduran",
+      "contoh": {
+        "hanzi": "他的成绩退步了。",
+        "pinyin": "Tā de chéngjì tuìbù le.",
+        "arti": "Nilainya mengalami kemunduran."
+      },
+      "audio": "kata/9000-6b65"
+    },
+    {
+      "hanzi": "闲置",
+      "pinyin": "xiánzhì",
+      "arti": "menganggur; tidak dipakai",
+      "contoh": {
+        "hanzi": "这台机器闲置了两年。",
+        "pinyin": "Zhè tái jīqì xiánzhì le liǎng nián.",
+        "arti": "Mesin ini tidak dipakai selama dua tahun."
+      }
+    },
+    {
+      "hanzi": "消",
+      "pinyin": "xiāo",
+      "arti": "lenyap; perlu",
+      "contoh": {
+        "hanzi": "他的气还没消。",
+        "pinyin": "Tā de qì hái méi xiāo.",
+        "arti": "Marahnya belum lenyap."
+      },
+      "audio": "suku/xiao1"
+    },
+    {
+      "hanzi": "消磨",
+      "pinyin": "xiāomó",
+      "arti": "menghabiskan waktu; mengikis",
+      "contoh": {
+        "hanzi": "他常在咖啡馆消磨时间。",
+        "pinyin": "Tā cháng zài kāfēiguǎn xiāomó shíjiān.",
+        "arti": "Dia sering menghabiskan waktu di kafe."
+      }
+    },
+    {
+      "hanzi": "削减",
+      "pinyin": "xuējiǎn",
+      "arti": "memotong anggaran",
+      "contoh": {
+        "hanzi": "公司要削减成本。",
+        "pinyin": "Gōngsī yào xuējiǎn chéngběn.",
+        "arti": "Perusahaan akan memotong biaya."
+      },
+      "audio": "kata/524a-51cf"
+    },
+    {
+      "hanzi": "削弱",
+      "pinyin": "xuēruò",
+      "arti": "melemahkan",
+      "contoh": {
+        "hanzi": "疾病削弱了他的体力。",
+        "pinyin": "Jíbìng xuēruò le tā de tǐlì.",
+        "arti": "Penyakit melemahkan tenaganya."
+      },
+      "audio": "kata/524a-5f31"
+    },
+    {
+      "hanzi": "遗留",
+      "pinyin": "yíliú",
+      "arti": "peninggalan yang belum selesai",
+      "contoh": {
+        "hanzi": "这是历史遗留的问题。",
+        "pinyin": "Zhè shì lìshǐ yíliú de wèntí.",
+        "arti": "Ini masalah peninggalan sejarah."
+      },
+      "audio": "kata/9057-7559"
+    }
+  ]
+}
