@@ -1,11 +1,10 @@
 'use client';
 import { useState } from 'react';
+import { polos } from '@/lib/cari';
 import type { Kata } from '@/lib/tipe';
 import { useSemuaKata } from '@/lib/kata';
 import { DaftarKata } from './DaftarKata';
 import { GagalMuat } from './GagalMuat';
-
-const polos = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\s']/g, '');
 
 // Hanya sebagian kata yang digambar sekaligus supaya halaman tetap ringan.
 const LANGKAH = 50;
