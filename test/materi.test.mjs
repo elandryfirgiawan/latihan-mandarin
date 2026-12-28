@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { test } from 'node:test';
+import { polos } from '../src/lib/cari.ts';
 import { potong, urutanBenar } from '../src/lib/potong.ts';
 
 const JUMLAH = { hsk1: 300, hsk2: 197, hsk3: 491, hsk4: 990, hsk5: 1579, hsk6: 1777, 'hsk7-9-1': 1843 };
@@ -78,4 +79,10 @@ test('setiap kalimat bisa dipecah menjadi kata untuk latihan menyusun', () => {
 test('keterangan waktu boleh sebelum atau sesudah subjek', () => {
   assert.deepEqual(urutanBenar(['我', '明天', '去']), [['我', '明天', '去'], ['明天', '我', '去']]);
   assert.deepEqual(urutanBenar(['今天', '比', '昨天', '冷']), [['今天', '比', '昨天', '冷']]);
+});
+
+test('pinyin bisa dicari tanpa nada, spasi, dan tanda hubung', () => {
+  assert.equal(polos('wǔyán-liùsè'), 'wuyanliuse');
+  assert.equal(polos("nǚ'ér"), 'nuer');
+  for (const k of semuaPelajaran.flatMap((p) => p.kata)) assert.match(polos(k.pinyin), /^[a-z]+(\/[a-z]+)*$/, k.hanzi);
 });
