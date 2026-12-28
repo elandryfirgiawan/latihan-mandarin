@@ -1,0 +1,354 @@
+{
+  "id": "cerdas-bodoh",
+  "judul": "Cerdas dan bodoh",
+  "ringkasan": "Cerdik, berbakat, ahli, dan ceroboh.",
+  "tataBahasa": [
+    {
+      "judul": "Pandai dalam dengan 善于",
+      "pola": "善于 + kata kerja",
+      "isi": "善于 menyebut kecakapan khusus. Bentuk ingkarnya 不善于.",
+      "contoh": [
+        {
+          "hanzi": "她善于跟孩子交流。",
+          "pinyin": "Tā shànyú gēn háizi jiāoliú.",
+          "arti": "Dia pandai berkomunikasi dengan anak."
+        },
+        {
+          "hanzi": "我不善于说话。",
+          "pinyin": "Wǒ bú shànyú shuōhuà.",
+          "arti": "Saya tidak pandai berbicara."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "机智",
+      "pinyin": "jīzhì",
+      "arti": "cerdik; tangkas berpikir",
+      "contoh": {
+        "hanzi": "她机智地回答了问题。",
+        "pinyin": "Tā jīzhì de huídá le wèntí.",
+        "arti": "Dia menjawab pertanyaan dengan cerdik."
+      },
+      "audio": "kata/673a-667a"
+    },
+    {
+      "hanzi": "机灵",
+      "pinyin": "jīling",
+      "arti": "cerdas dan sigap",
+      "contoh": {
+        "hanzi": "小猴子真机灵。",
+        "pinyin": "Xiǎohóuzi zhēn jīling.",
+        "arti": "Monyet kecil itu cerdas dan sigap."
+      },
+      "audio": "kata/673a-7075"
+    },
+    {
+      "hanzi": "灵巧",
+      "pinyin": "língqiǎo",
+      "arti": "terampil; lincah",
+      "contoh": {
+        "hanzi": "她有一双灵巧的手。",
+        "pinyin": "Tā yǒu yì shuāng língqiǎo de shǒu.",
+        "arti": "Dia punya tangan yang terampil."
+      },
+      "audio": "kata/7075-5de7"
+    },
+    {
+      "hanzi": "灵敏",
+      "pinyin": "língmǐn",
+      "arti": "peka",
+      "contoh": {
+        "hanzi": "狗的鼻子很灵敏。",
+        "pinyin": "Gǒu de bízi hěn língmǐn.",
+        "arti": "Hidung anjing sangat peka."
+      },
+      "audio": "kata/7075-654f"
+    },
+    {
+      "hanzi": "敏捷",
+      "pinyin": "mǐnjié",
+      "arti": "gesit",
+      "contoh": {
+        "hanzi": "运动员的动作很敏捷。",
+        "pinyin": "Yùndòngyuán de dòngzuò hěn mǐnjié.",
+        "arti": "Gerakan atlet itu gesit."
+      },
+      "audio": "kata/654f-6377"
+    },
+    {
+      "hanzi": "敏锐",
+      "pinyin": "mǐnruì",
+      "arti": "tajam (pengamatan)",
+      "contoh": {
+        "hanzi": "记者的观察很敏锐。",
+        "pinyin": "Jìzhě de guānchá hěn mǐnruì.",
+        "arti": "Pengamatan wartawan itu tajam."
+      },
+      "audio": "kata/654f-9510"
+    },
+    {
+      "hanzi": "精明",
+      "pinyin": "jīngmíng",
+      "arti": "pandai berhitung; lihai",
+      "contoh": {
+        "hanzi": "他是一个精明的商人。",
+        "pinyin": "Tā shì yí gè jīngmíng de shāngrén.",
+        "arti": "Dia pedagang yang lihai."
+      }
+    },
+    {
+      "hanzi": "明智",
+      "pinyin": "míngzhì",
+      "arti": "bijaksana",
+      "contoh": {
+        "hanzi": "这是一个明智的选择。",
+        "pinyin": "Zhè shì yí gè míngzhì de xuǎnzé.",
+        "arti": "Ini pilihan yang bijaksana."
+      }
+    },
+    {
+      "hanzi": "英明",
+      "pinyin": "yīngmíng",
+      "arti": "arif (pemimpin)",
+      "contoh": {
+        "hanzi": "大家都说他的决定很英明。",
+        "pinyin": "Dàjiā dōu shuō tā de juédìng hěn yīngmíng.",
+        "arti": "Semua orang bilang keputusannya arif."
+      },
+      "audio": "kata/82f1-660e"
+    },
+    {
+      "hanzi": "心灵手巧",
+      "pinyin": "xīnlíng-shǒuqiǎo",
+      "arti": "cekatan dan berotak encer",
+      "contoh": {
+        "hanzi": "她心灵手巧，会做衣服。",
+        "pinyin": "Tā xīnlíng-shǒuqiǎo, huì zuò yīfu.",
+        "arti": "Dia cekatan dan bisa membuat baju."
+      }
+    },
+    {
+      "hanzi": "博学",
+      "pinyin": "bóxué",
+      "arti": "berpengetahuan luas",
+      "contoh": {
+        "hanzi": "教授是一个博学的人。",
+        "pinyin": "Jiàoshòu shì yí gè bóxué de rén.",
+        "arti": "Profesor itu orang yang berpengetahuan luas."
+      }
+    },
+    {
+      "hanzi": "才干",
+      "pinyin": "cáigàn",
+      "arti": "kecakapan",
+      "contoh": {
+        "hanzi": "他很有才干，大家都相信他。",
+        "pinyin": "Tā hěn yǒu cáigàn, dàjiā dōu xiāngxìn tā.",
+        "arti": "Dia cakap dan semua orang memercayainya."
+      },
+      "audio": "kata/624d-5e72"
+    },
+    {
+      "hanzi": "本事",
+      "pinyin": "běnshi",
+      "arti": "kebolehan; kesanggupan",
+      "contoh": {
+        "hanzi": "有本事你就自己来！",
+        "pinyin": "Yǒu běnshi nǐ jiù zìjǐ lái!",
+        "arti": "Kalau sanggup, coba sendiri!"
+      },
+      "audio": "kata/672c-4e8b"
+    },
+    {
+      "hanzi": "能耐",
+      "pinyin": "néngnai",
+      "arti": "kemampuan (lisan)",
+      "contoh": {
+        "hanzi": "他的能耐真不小。",
+        "pinyin": "Tā de néngnai zhēn bù xiǎo.",
+        "arti": "Kemampuannya tidak main-main."
+      }
+    },
+    {
+      "hanzi": "能人",
+      "pinyin": "néngrén",
+      "arti": "orang hebat",
+      "contoh": {
+        "hanzi": "这个村子有很多能人。",
+        "pinyin": "Zhège cūnzi yǒu hěn duō néngrén.",
+        "arti": "Desa ini punya banyak orang hebat."
+      }
+    },
+    {
+      "hanzi": "天分",
+      "pinyin": "tiānfèn",
+      "arti": "bakat bawaan",
+      "contoh": {
+        "hanzi": "她在音乐方面很有天分。",
+        "pinyin": "Tā zài yīnyuè fāngmiàn hěn yǒu tiānfèn.",
+        "arti": "Dia berbakat di bidang musik."
+      }
+    },
+    {
+      "hanzi": "天赋",
+      "pinyin": "tiānfù",
+      "arti": "talenta alami",
+      "contoh": {
+        "hanzi": "他有画画儿的天赋。",
+        "pinyin": "Tā yǒu huà huàr de tiānfù.",
+        "arti": "Dia punya talenta melukis."
+      }
+    },
+    {
+      "hanzi": "拿手",
+      "pinyin": "náshǒu",
+      "arti": "jago; andalan",
+      "contoh": {
+        "hanzi": "这是妈妈的拿手菜。",
+        "pinyin": "Zhè shì māma de náshǒu cài.",
+        "arti": "Ini masakan andalan ibu."
+      }
+    },
+    {
+      "hanzi": "内行",
+      "pinyin": "nèiháng",
+      "arti": "orang dalam bidangnya; ahli",
+      "contoh": {
+        "hanzi": "买电脑要问内行。",
+        "pinyin": "Mǎi diànnǎo yào wèn nèiháng.",
+        "arti": "Membeli komputer sebaiknya bertanya kepada ahlinya."
+      },
+      "audio": "kata/5185-884c"
+    },
+    {
+      "hanzi": "外行",
+      "pinyin": "wàiháng",
+      "arti": "orang awam",
+      "contoh": {
+        "hanzi": "我对汽车完全是外行。",
+        "pinyin": "Wǒ duì qìchē wánquán shì wàiháng.",
+        "arti": "Soal mobil saya benar-benar awam."
+      },
+      "audio": "kata/5916-884c"
+    },
+    {
+      "hanzi": "行家",
+      "pinyin": "hángjia",
+      "arti": "pakar",
+      "contoh": {
+        "hanzi": "他是喝茶的行家。",
+        "pinyin": "Tā shì hē chá de hángjia.",
+        "arti": "Dia pakar minum teh."
+      }
+    },
+    {
+      "hanzi": "口才",
+      "pinyin": "kǒucái",
+      "arti": "kepandaian berbicara",
+      "contoh": {
+        "hanzi": "他的口才很好。",
+        "pinyin": "Tā de kǒucái hěn hǎo.",
+        "arti": "Dia pandai berbicara."
+      }
+    },
+    {
+      "hanzi": "笨拙",
+      "pinyin": "bènzhuō",
+      "arti": "kikuk",
+      "contoh": {
+        "hanzi": "他笨拙地用筷子。",
+        "pinyin": "Tā bènzhuō de yòng kuàizi.",
+        "arti": "Dia memakai sumpit dengan kikuk."
+      },
+      "audio": "kata/7b28-62d9"
+    },
+    {
+      "hanzi": "笨蛋",
+      "pinyin": "bèndàn",
+      "arti": "si dungu",
+      "contoh": {
+        "hanzi": "我真是个笨蛋！",
+        "pinyin": "Wǒ zhēn shì gè bèndàn!",
+        "arti": "Saya memang bodoh!"
+      },
+      "audio": "kata/7b28-86cb"
+    },
+    {
+      "hanzi": "愚蠢",
+      "pinyin": "yúchǔn",
+      "arti": "tolol",
+      "contoh": {
+        "hanzi": "这是一个愚蠢的错误。",
+        "pinyin": "Zhè shì yí gè yúchǔn de cuòwù.",
+        "arti": "Ini kesalahan yang tolol."
+      },
+      "audio": "kata/611a-8822"
+    },
+    {
+      "hanzi": "愚昧",
+      "pinyin": "yúmèi",
+      "arti": "terbelakang; tidak berpengetahuan",
+      "contoh": {
+        "hanzi": "教育可以消除愚昧。",
+        "pinyin": "Jiàoyù kěyǐ xiāochú yúmèi.",
+        "arti": "Pendidikan bisa menghapus kebodohan."
+      },
+      "audio": "kata/611a-6627"
+    },
+    {
+      "hanzi": "蠢",
+      "pinyin": "chǔn",
+      "arti": "bodoh; bebal",
+      "contoh": {
+        "hanzi": "别做这么蠢的事。",
+        "pinyin": "Bié zuò zhème chǔn de shì.",
+        "arti": "Jangan melakukan hal sebodoh ini."
+      },
+      "audio": "suku/chun3"
+    },
+    {
+      "hanzi": "傻瓜",
+      "pinyin": "shǎguā",
+      "arti": "orang bodoh (akrab)",
+      "contoh": {
+        "hanzi": "别把我当成傻瓜。",
+        "pinyin": "Bié bǎ wǒ dàng chéng shǎguā.",
+        "arti": "Jangan menganggap saya orang bodoh."
+      }
+    },
+    {
+      "hanzi": "迟钝",
+      "pinyin": "chídùn",
+      "arti": "lamban; tumpul",
+      "contoh": {
+        "hanzi": "他今天反应很迟钝。",
+        "pinyin": "Tā jīntiān fǎnyìng hěn chídùn.",
+        "arti": "Hari ini reaksinya lamban."
+      }
+    },
+    {
+      "hanzi": "糊涂",
+      "pinyin": "hútu",
+      "arti": "linglung; ceroboh",
+      "contoh": {
+        "hanzi": "我真糊涂，把钥匙忘了。",
+        "pinyin": "Wǒ zhēn hútu, bǎ yàoshi wàng le.",
+        "arti": "Saya ceroboh, kunci sampai terlupa."
+      },
+      "audio": "kata/7cca-6d82"
+    },
+    {
+      "hanzi": "粗心大意",
+      "pinyin": "cūxīn-dàyì",
+      "arti": "sembrono",
+      "contoh": {
+        "hanzi": "考试时不要粗心大意。",
+        "pinyin": "Kǎoshì shí búyào cūxīn-dàyì.",
+        "arti": "Jangan sembrono saat ujian."
+      },
+      "audio": "kata/7c97-5fc3-5927-610f"
+    }
+  ]
+}

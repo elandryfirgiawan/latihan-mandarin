@@ -1,0 +1,370 @@
+{
+  "id": "arena-lomba",
+  "judul": "Olahraga dan lomba",
+  "ringkasan": "Tinju, balap, terjun payung, piala, dan kualifikasi.",
+  "tataBahasa": [
+    {
+      "judul": "Seri dan menyamai dengan 平",
+      "pola": "平 + 了 (hasil atau rekor)",
+      "isi": "平 berarti “seri” dalam pertandingan. Sebagai kata kerja, artinya “menyamai” rekor.",
+      "contoh": [
+        {
+          "hanzi": "两队打平了。",
+          "pinyin": "Liǎng duì dǎ píng le.",
+          "arti": "Kedua tim bermain seri."
+        },
+        {
+          "hanzi": "他平了世界纪录。",
+          "pinyin": "Tā píng le shìjiè jìlù.",
+          "arti": "Dia menyamai rekor dunia."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "拳",
+      "pinyin": "quán",
+      "arti": "pukulan; ilmu pukul",
+      "contoh": {
+        "hanzi": "他一拳打在桌子上。",
+        "pinyin": "Tā yì quán dǎ zài zhuōzi shang.",
+        "arti": "Dia memukul meja dengan satu pukulan."
+      },
+      "audio": "suku/quan2"
+    },
+    {
+      "hanzi": "拳击",
+      "pinyin": "quánjī",
+      "arti": "tinju (olahraga)",
+      "contoh": {
+        "hanzi": "她每周练习两次拳击。",
+        "pinyin": "Tā měi zhōu liànxí liǎng cì quánjī.",
+        "arti": "Dia berlatih tinju dua kali seminggu."
+      }
+    },
+    {
+      "hanzi": "太极",
+      "pinyin": "tàijí",
+      "arti": "taichi",
+      "contoh": {
+        "hanzi": "老人早上在公园打太极。",
+        "pinyin": "Lǎorén zǎoshang zài gōngyuán dǎ tàijí.",
+        "arti": "Orang tua berlatih taichi di taman pada pagi hari."
+      }
+    },
+    {
+      "hanzi": "秧歌",
+      "pinyin": "yāngge",
+      "arti": "tari yangko",
+      "contoh": {
+        "hanzi": "奶奶晚上去扭秧歌。",
+        "pinyin": "Nǎinai wǎnshang qù niǔ yāngge.",
+        "arti": "Malam hari nenek pergi menari yangko."
+      }
+    },
+    {
+      "hanzi": "武侠",
+      "pinyin": "wǔxiá",
+      "arti": "cerita silat",
+      "contoh": {
+        "hanzi": "他爱看武侠小说。",
+        "pinyin": "Tā ài kàn wǔxiá xiǎoshuō.",
+        "arti": "Dia suka membaca novel silat."
+      }
+    },
+    {
+      "hanzi": "赛",
+      "pinyin": "sài",
+      "arti": "berlomba",
+      "contoh": {
+        "hanzi": "我们来赛一次，看谁跑得快。",
+        "pinyin": "Wǒmen lái sài yí cì, kàn shéi pǎo de kuài.",
+        "arti": "Ayo berlomba, lihat siapa larinya paling cepat."
+      },
+      "audio": "suku/sai4"
+    },
+    {
+      "hanzi": "赛车",
+      "pinyin": "sàichē",
+      "arti": "balap mobil",
+      "contoh": {
+        "hanzi": "他的爱好是赛车。",
+        "pinyin": "Tā de àihào shì sàichē.",
+        "arti": "Hobinya balap mobil."
+      }
+    },
+    {
+      "hanzi": "赛季",
+      "pinyin": "sàijì",
+      "arti": "musim kompetisi",
+      "contoh": {
+        "hanzi": "新赛季下个月开始。",
+        "pinyin": "Xīn sàijì xià gè yuè kāishǐ.",
+        "arti": "Musim kompetisi baru dimulai bulan depan."
+      }
+    },
+    {
+      "hanzi": "赛跑",
+      "pinyin": "sàipǎo",
+      "arti": "lomba lari",
+      "contoh": {
+        "hanzi": "兔子和乌龟赛跑。",
+        "pinyin": "Tùzi hé wūguī sàipǎo.",
+        "arti": "Kelinci dan kura-kura berlomba lari."
+      }
+    },
+    {
+      "hanzi": "预赛",
+      "pinyin": "yùsài",
+      "arti": "babak penyisihan",
+      "contoh": {
+        "hanzi": "他在预赛中得了第一。",
+        "pinyin": "Tā zài yùsài zhōng dé le dìyī.",
+        "arti": "Dia menjadi yang pertama di babak penyisihan."
+      },
+      "audio": "kata/9884-8d5b"
+    },
+    {
+      "hanzi": "上半场",
+      "pinyin": "shàngbànchǎng",
+      "arti": "babak pertama",
+      "contoh": {
+        "hanzi": "上半场我们队进了两个球。",
+        "pinyin": "Shàngbànchǎng wǒmen duì jìn le liǎng gè qiú.",
+        "arti": "Di babak pertama tim kami mencetak dua gol."
+      }
+    },
+    {
+      "hanzi": "下半场",
+      "pinyin": "xiàbànchǎng",
+      "arti": "babak kedua",
+      "contoh": {
+        "hanzi": "下半场马上就要开始了。",
+        "pinyin": "Xiàbànchǎng mǎshàng jiùyào kāishǐ le.",
+        "arti": "Babak kedua segera dimulai."
+      }
+    },
+    {
+      "hanzi": "跳伞",
+      "pinyin": "tiàosǎn",
+      "arti": "terjun payung",
+      "contoh": {
+        "hanzi": "他第一次跳伞时很紧张。",
+        "pinyin": "Tā dìyī cì tiàosǎn shí hěn jǐnzhāng.",
+        "arti": "Dia gugup saat pertama kali terjun payung."
+      }
+    },
+    {
+      "hanzi": "冲浪",
+      "pinyin": "chōnglàng",
+      "arti": "berselancar",
+      "contoh": {
+        "hanzi": "海上有人在冲浪。",
+        "pinyin": "Hǎi shang yǒu rén zài chōnglàng.",
+        "arti": "Di laut ada orang berselancar."
+      }
+    },
+    {
+      "hanzi": "潜水",
+      "pinyin": "qiánshuǐ",
+      "arti": "menyelam",
+      "contoh": {
+        "hanzi": "我们去海里潜水看鱼。",
+        "pinyin": "Wǒmen qù hǎi li qiánshuǐ kàn yú.",
+        "arti": "Kami menyelam di laut melihat ikan."
+      }
+    },
+    {
+      "hanzi": "举重",
+      "pinyin": "jǔzhòng",
+      "arti": "angkat besi",
+      "contoh": {
+        "hanzi": "她是举重运动员。",
+        "pinyin": "Tā shì jǔzhòng yùndòngyuán.",
+        "arti": "Dia atlet angkat besi."
+      }
+    },
+    {
+      "hanzi": "啦啦队",
+      "pinyin": "lālāduì",
+      "arti": "pemandu sorak",
+      "contoh": {
+        "hanzi": "啦啦队在场边大喊。",
+        "pinyin": "Lālāduì zài chǎng biān dàhǎn.",
+        "arti": "Pemandu sorak berteriak di tepi lapangan."
+      }
+    },
+    {
+      "hanzi": "队形",
+      "pinyin": "duìxíng",
+      "arti": "formasi barisan",
+      "contoh": {
+        "hanzi": "他们走路的队形很整齐。",
+        "pinyin": "Tāmen zǒulù de duìxíng hěn zhěngqí.",
+        "arti": "Formasi barisan mereka rapi."
+      }
+    },
+    {
+      "hanzi": "领队",
+      "pinyin": "lǐngduì",
+      "arti": "ketua rombongan",
+      "contoh": {
+        "hanzi": "有问题请找领队。",
+        "pinyin": "Yǒu wèntí qǐng zhǎo lǐngduì.",
+        "arti": "Jika ada masalah, hubungi ketua rombongan."
+      }
+    },
+    {
+      "hanzi": "起跑线",
+      "pinyin": "qǐpǎoxiàn",
+      "arti": "garis start",
+      "contoh": {
+        "hanzi": "运动员都站在起跑线上。",
+        "pinyin": "Yùndòngyuán dōu zhàn zài qǐpǎoxiàn shang.",
+        "arti": "Para atlet berdiri di garis start."
+      }
+    },
+    {
+      "hanzi": "夺冠",
+      "pinyin": "duóguàn",
+      "arti": "merebut gelar juara",
+      "contoh": {
+        "hanzi": "我们队今年又夺冠了。",
+        "pinyin": "Wǒmen duì jīnnián yòu duóguàn le.",
+        "arti": "Tahun ini tim kami merebut gelar juara lagi."
+      }
+    },
+    {
+      "hanzi": "夺魁",
+      "pinyin": "duókuí",
+      "arti": "menjadi juara pertama",
+      "contoh": {
+        "hanzi": "她在比赛中夺魁。",
+        "pinyin": "Tā zài bǐsài zhōng duókuí.",
+        "arti": "Dia menjadi juara pertama dalam lomba."
+      }
+    },
+    {
+      "hanzi": "奖杯",
+      "pinyin": "jiǎngbēi",
+      "arti": "piala",
+      "contoh": {
+        "hanzi": "奖杯放在教室里。",
+        "pinyin": "Jiǎngbēi fàng zài jiàoshì li.",
+        "arti": "Piala itu disimpan di kelas."
+      }
+    },
+    {
+      "hanzi": "奖项",
+      "pinyin": "jiǎngxiàng",
+      "arti": "penghargaan; kategori hadiah",
+      "contoh": {
+        "hanzi": "这部电影得了很多奖项。",
+        "pinyin": "Zhè bù diànyǐng dé le hěn duō jiǎngxiàng.",
+        "arti": "Film ini meraih banyak penghargaan."
+      }
+    },
+    {
+      "hanzi": "颁奖",
+      "pinyin": "bānjiǎng",
+      "arti": "menyerahkan hadiah",
+      "contoh": {
+        "hanzi": "校长给学生颁奖。",
+        "pinyin": "Xiàozhǎng gěi xuésheng bānjiǎng.",
+        "arti": "Kepala sekolah menyerahkan hadiah kepada siswa."
+      }
+    },
+    {
+      "hanzi": "颁发",
+      "pinyin": "bānfā",
+      "arti": "menganugerahkan",
+      "contoh": {
+        "hanzi": "学校给他颁发了证书。",
+        "pinyin": "Xuéxiào gěi tā bānfā le zhèngshū.",
+        "arti": "Sekolah menganugerahkan sertifikat kepadanya."
+      },
+      "audio": "kata/9881-53d1"
+    },
+    {
+      "hanzi": "晋级",
+      "pinyin": "jìnjí",
+      "arti": "lolos ke tahap berikutnya",
+      "contoh": {
+        "hanzi": "只有八个队能晋级。",
+        "pinyin": "Zhǐ yǒu bā gè duì néng jìnjí.",
+        "arti": "Hanya delapan tim yang lolos."
+      }
+    },
+    {
+      "hanzi": "胜负",
+      "pinyin": "shèngfù",
+      "arti": "menang atau kalah",
+      "contoh": {
+        "hanzi": "胜负不重要，努力最重要。",
+        "pinyin": "Shèngfù bú zhòngyào, nǔlì zuì zhòngyào.",
+        "arti": "Menang atau kalah tidak penting, yang terpenting usaha."
+      }
+    },
+    {
+      "hanzi": "强项",
+      "pinyin": "qiángxiàng",
+      "arti": "keunggulan; nomor andalan",
+      "contoh": {
+        "hanzi": "游泳是他的强项。",
+        "pinyin": "Yóuyǒng shì tā de qiángxiàng.",
+        "arti": "Berenang adalah keunggulannya."
+      }
+    },
+    {
+      "hanzi": "弱项",
+      "pinyin": "ruòxiàng",
+      "arti": "titik lemah",
+      "contoh": {
+        "hanzi": "数学是我的弱项。",
+        "pinyin": "Shùxué shì wǒ de ruòxiàng.",
+        "arti": "Matematika titik lemah saya."
+      }
+    },
+    {
+      "hanzi": "弃权",
+      "pinyin": "qìquán",
+      "arti": "mengundurkan diri; abstain",
+      "contoh": {
+        "hanzi": "他因为受伤弃权了。",
+        "pinyin": "Tā yīnwèi shòushāng qìquán le.",
+        "arti": "Dia mengundurkan diri karena cedera."
+      }
+    },
+    {
+      "hanzi": "犯规",
+      "pinyin": "fànguī",
+      "arti": "melakukan pelanggaran",
+      "contoh": {
+        "hanzi": "他犯规了，裁判让他下场。",
+        "pinyin": "Tā fànguī le, cáipàn ràng tā xiàchǎng.",
+        "arti": "Dia melakukan pelanggaran dan wasit mengeluarkannya."
+      }
+    },
+    {
+      "hanzi": "下场",
+      "pinyin": "xiàchǎng",
+      "arti": "keluar lapangan; akhir nasib",
+      "contoh": {
+        "hanzi": "他踢了十分钟就下场了。",
+        "pinyin": "Tā tī le shí fēnzhōng jiù xiàchǎng le.",
+        "arti": "Dia keluar lapangan setelah bermain sepuluh menit."
+      }
+    },
+    {
+      "hanzi": "登顶",
+      "pinyin": "dēngdǐng",
+      "arti": "mencapai puncak",
+      "contoh": {
+        "hanzi": "他们成功登顶了。",
+        "pinyin": "Tāmen chénggōng dēngdǐng le.",
+        "arti": "Mereka berhasil mencapai puncak."
+      }
+    }
+  ]
+}

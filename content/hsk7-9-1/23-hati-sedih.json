@@ -1,0 +1,350 @@
+{
+  "id": "hati-sedih",
+  "judul": "Hati sedih",
+  "ringkasan": "Berduka, menangis, murung, dan kesepian.",
+  "tataBahasa": [
+    {
+      "judul": "Tak tahan dengan 忍不住",
+      "pola": "忍不住 + kata kerja",
+      "isi": "忍不住 berarti tidak bisa menahan diri sehingga tindakan itu terjadi.",
+      "contoh": [
+        {
+          "hanzi": "她忍不住哭了。",
+          "pinyin": "Tā rěnbúzhù kū le.",
+          "arti": "Dia tak tahan lalu menangis."
+        },
+        {
+          "hanzi": "听了他的话，我忍不住笑了。",
+          "pinyin": "Tīng le tā de huà, wǒ rěnbúzhù xiào le.",
+          "arti": "Mendengar kata-katanya, saya tak tahan dan tertawa."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "悲哀",
+      "pinyin": "bēi'āi",
+      "arti": "duka",
+      "contoh": {
+        "hanzi": "他的眼睛里充满了悲哀。",
+        "pinyin": "Tā de yǎnjing li chōngmǎn le bēi'āi.",
+        "arti": "Matanya penuh duka."
+      },
+      "audio": "kata/60b2-54c0"
+    },
+    {
+      "hanzi": "悲惨",
+      "pinyin": "bēicǎn",
+      "arti": "menyedihkan; tragis",
+      "contoh": {
+        "hanzi": "他小时候的生活很悲惨。",
+        "pinyin": "Tā xiǎoshíhou de shēnghuó hěn bēicǎn.",
+        "arti": "Kehidupan masa kecilnya tragis."
+      },
+      "audio": "kata/60b2-60e8"
+    },
+    {
+      "hanzi": "悲痛",
+      "pinyin": "bēitòng",
+      "arti": "sedih mendalam",
+      "contoh": {
+        "hanzi": "听到奶奶去世，全家都很悲痛。",
+        "pinyin": "Tīng dào nǎinai qùshì, quánjiā dōu hěn bēitòng.",
+        "arti": "Mendengar nenek meninggal, seluruh keluarga sangat sedih."
+      },
+      "audio": "kata/60b2-75db"
+    },
+    {
+      "hanzi": "伤感",
+      "pinyin": "shānggǎn",
+      "arti": "sendu; melankolis",
+      "contoh": {
+        "hanzi": "这首歌很伤感。",
+        "pinyin": "Zhè shǒu gē hěn shānggǎn.",
+        "arti": "Lagu ini sendu."
+      }
+    },
+    {
+      "hanzi": "心酸",
+      "pinyin": "xīnsuān",
+      "arti": "pilu",
+      "contoh": {
+        "hanzi": "听了她的故事，我很心酸。",
+        "pinyin": "Tīng le tā de gùshi, wǒ hěn xīnsuān.",
+        "arti": "Saya pilu mendengar kisahnya."
+      }
+    },
+    {
+      "hanzi": "辛酸",
+      "pinyin": "xīnsuān",
+      "arti": "getir (pengalaman)",
+      "contoh": {
+        "hanzi": "他不想说过去的辛酸。",
+        "pinyin": "Tā bù xiǎng shuō guòqù de xīnsuān.",
+        "arti": "Dia tidak ingin menceritakan kegetiran masa lalu."
+      }
+    },
+    {
+      "hanzi": "哭泣",
+      "pinyin": "kūqì",
+      "arti": "menangis (tulisan)",
+      "contoh": {
+        "hanzi": "她一个人在房间里哭泣。",
+        "pinyin": "Tā yí gè rén zài fángjiān li kūqì.",
+        "arti": "Dia menangis sendirian di kamar."
+      }
+    },
+    {
+      "hanzi": "呜咽",
+      "pinyin": "wūyè",
+      "arti": "terisak",
+      "contoh": {
+        "hanzi": "黑暗中有人在呜咽。",
+        "pinyin": "Hēi'àn zhōng yǒu rén zài wūyè.",
+        "arti": "Dalam gelap ada orang yang terisak."
+      },
+      "audio": "kata/545c-54bd"
+    },
+    {
+      "hanzi": "哽咽",
+      "pinyin": "gěngyè",
+      "arti": "tersedu; tercekat",
+      "contoh": {
+        "hanzi": "他哽咽着说不出话。",
+        "pinyin": "Tā gěngyè zhe shuō bù chū huà.",
+        "arti": "Dia tercekat sampai tidak bisa bicara."
+      }
+    },
+    {
+      "hanzi": "热泪盈眶",
+      "pinyin": "rèlèi-yíngkuàng",
+      "arti": "mata berkaca-kaca haru",
+      "contoh": {
+        "hanzi": "听到这首歌，他热泪盈眶。",
+        "pinyin": "Tīng dào zhè shǒu gē, tā rèlèi-yíngkuàng.",
+        "arti": "Matanya berkaca-kaca mendengar lagu ini."
+      },
+      "audio": "kata/70ed-6cea-76c8-7736"
+    },
+    {
+      "hanzi": "沮丧",
+      "pinyin": "jǔsàng",
+      "arti": "patah semangat",
+      "contoh": {
+        "hanzi": "输了比赛，他很沮丧。",
+        "pinyin": "Shū le bǐsài, tā hěn jǔsàng.",
+        "arti": "Dia patah semangat karena kalah bertanding."
+      }
+    },
+    {
+      "hanzi": "苦恼",
+      "pinyin": "kǔnǎo",
+      "arti": "gelisah; galau",
+      "contoh": {
+        "hanzi": "他正在为工作的事苦恼。",
+        "pinyin": "Tā zhèngzài wèi gōngzuò de shì kǔnǎo.",
+        "arti": "Dia sedang galau soal pekerjaan."
+      },
+      "audio": "kata/82e6-607c"
+    },
+    {
+      "hanzi": "烦闷",
+      "pinyin": "fánmèn",
+      "arti": "jemu dan gundah",
+      "contoh": {
+        "hanzi": "心情烦闷时，我就去跑步。",
+        "pinyin": "Xīnqíng fánmèn shí, wǒ jiù qù pǎobù.",
+        "arti": "Saat hati gundah, saya pergi berlari."
+      },
+      "audio": "kata/70e6-95f7"
+    },
+    {
+      "hanzi": "郁闷",
+      "pinyin": "yùmèn",
+      "arti": "kesal terpendam; murung",
+      "contoh": {
+        "hanzi": "今天又下雨，真郁闷。",
+        "pinyin": "Jīntiān yòu xià yǔ, zhēn yùmèn.",
+        "arti": "Hari ini hujan lagi, bikin murung."
+      }
+    },
+    {
+      "hanzi": "忧郁",
+      "pinyin": "yōuyù",
+      "arti": "muram; sendu",
+      "contoh": {
+        "hanzi": "他有一双忧郁的眼睛。",
+        "pinyin": "Tā yǒu yì shuāng yōuyù de yǎnjing.",
+        "arti": "Dia punya sepasang mata yang muram."
+      },
+      "audio": "kata/5fe7-90c1"
+    },
+    {
+      "hanzi": "忧愁",
+      "pinyin": "yōuchóu",
+      "arti": "kesedihan karena cemas",
+      "contoh": {
+        "hanzi": "孩子不知道父母的忧愁。",
+        "pinyin": "Háizi bù zhīdào fùmǔ de yōuchóu.",
+        "arti": "Anak-anak tidak tahu kecemasan orang tuanya."
+      }
+    },
+    {
+      "hanzi": "忧虑",
+      "pinyin": "yōulǜ",
+      "arti": "khawatir",
+      "contoh": {
+        "hanzi": "很多人对未来感到忧虑。",
+        "pinyin": "Hěn duō rén duì wèilái gǎndào yōulǜ.",
+        "arti": "Banyak orang khawatir akan masa depan."
+      },
+      "audio": "kata/5fe7-8651"
+    },
+    {
+      "hanzi": "抑郁",
+      "pinyin": "yìyù",
+      "arti": "tertekan; depresif",
+      "contoh": {
+        "hanzi": "他最近心情很抑郁。",
+        "pinyin": "Tā zuìjìn xīnqíng hěn yìyù.",
+        "arti": "Belakangan ini dia merasa tertekan."
+      }
+    },
+    {
+      "hanzi": "压抑",
+      "pinyin": "yāyì",
+      "arti": "menekan perasaan; menyesakkan",
+      "contoh": {
+        "hanzi": "房间太小，让人感到压抑。",
+        "pinyin": "Fángjiān tài xiǎo, ràng rén gǎndào yāyì.",
+        "arti": "Kamarnya terlalu kecil, terasa menyesakkan."
+      },
+      "audio": "kata/538b-6291"
+    },
+    {
+      "hanzi": "惋惜",
+      "pinyin": "wǎnxī",
+      "arti": "menyayangkan",
+      "contoh": {
+        "hanzi": "大家都为他的失败惋惜。",
+        "pinyin": "Dàjiā dōu wèi tā de shībài wǎnxī.",
+        "arti": "Semua orang menyayangkan kegagalannya."
+      },
+      "audio": "kata/60cb-60dc"
+    },
+    {
+      "hanzi": "失落",
+      "pinyin": "shīluò",
+      "arti": "kecewa dan hampa; hilang",
+      "contoh": {
+        "hanzi": "他离开以后，我心里很失落。",
+        "pinyin": "Tā líkāi yǐhòu, wǒ xīnli hěn shīluò.",
+        "arti": "Setelah dia pergi, hati saya terasa hampa."
+      }
+    },
+    {
+      "hanzi": "空虚",
+      "pinyin": "kōngxū",
+      "arti": "hampa; kosong",
+      "contoh": {
+        "hanzi": "退休后他觉得生活空虚。",
+        "pinyin": "Tuìxiū hòu tā juéde shēnghuó kōngxū.",
+        "arti": "Setelah pensiun dia merasa hidupnya hampa."
+      },
+      "audio": "kata/7a7a-865a"
+    },
+    {
+      "hanzi": "孤单",
+      "pinyin": "gūdān",
+      "arti": "kesepian",
+      "contoh": {
+        "hanzi": "一个人过节有点儿孤单。",
+        "pinyin": "Yí gè rén guò jié yǒudiǎnr gūdān.",
+        "arti": "Merayakan hari raya sendirian agak sepi."
+      },
+      "audio": "kata/5b64-5355"
+    },
+    {
+      "hanzi": "孤零零",
+      "pinyin": "gūlínglíng",
+      "arti": "sebatang kara",
+      "contoh": {
+        "hanzi": "孩子孤零零地站在门口。",
+        "pinyin": "Háizi gūlínglíng de zhàn zài ménkǒu.",
+        "arti": "Anak itu berdiri sendirian di depan pintu."
+      }
+    },
+    {
+      "hanzi": "凄凉",
+      "pinyin": "qīliáng",
+      "arti": "sunyi dan memilukan",
+      "contoh": {
+        "hanzi": "冬天的公园看起来很凄凉。",
+        "pinyin": "Dōngtiān de gōngyuán kàn qǐlái hěn qīliáng.",
+        "arti": "Taman di musim dingin tampak sunyi dan memilukan."
+      },
+      "audio": "kata/51c4-51c9"
+    },
+    {
+      "hanzi": "无精打采",
+      "pinyin": "wújīng-dǎcǎi",
+      "arti": "lesu; tidak bersemangat",
+      "contoh": {
+        "hanzi": "他今天怎么无精打采的？",
+        "pinyin": "Tā jīntiān zěnme wújīng-dǎcǎi de?",
+        "arti": "Kenapa dia lesu hari ini?"
+      }
+    },
+    {
+      "hanzi": "垂头丧气",
+      "pinyin": "chuítóu-sàngqì",
+      "arti": "tertunduk lesu",
+      "contoh": {
+        "hanzi": "考试没通过，他垂头丧气地回家了。",
+        "pinyin": "Kǎoshì méi tōngguò, tā chuítóu-sàngqì de huí jiā le.",
+        "arti": "Dia tidak lulus ujian dan pulang tertunduk lesu."
+      }
+    },
+    {
+      "hanzi": "愁眉苦脸",
+      "pinyin": "chóuméi-kǔliǎn",
+      "arti": "bermuka masam",
+      "contoh": {
+        "hanzi": "别愁眉苦脸的，笑一下！",
+        "pinyin": "Bié chóuméi-kǔliǎn de, xiào yíxià!",
+        "arti": "Jangan bermuka masam, senyumlah!"
+      }
+    },
+    {
+      "hanzi": "哭笑不得",
+      "pinyin": "kūxiào-bùdé",
+      "arti": "serba salah antara tertawa dan menangis",
+      "contoh": {
+        "hanzi": "他的回答让我哭笑不得。",
+        "pinyin": "Tā de huídá ràng wǒ kūxiào-bùdé.",
+        "arti": "Jawabannya membuat saya serba salah."
+      }
+    },
+    {
+      "hanzi": "心病",
+      "pinyin": "xīnbìng",
+      "arti": "ganjalan hati",
+      "contoh": {
+        "hanzi": "这件事成了他的心病。",
+        "pinyin": "Zhè jiàn shì chéng le tā de xīnbìng.",
+        "arti": "Urusan ini menjadi ganjalan hatinya."
+      }
+    },
+    {
+      "hanzi": "痛心",
+      "pinyin": "tòngxīn",
+      "arti": "sangat sedih; pedih hati",
+      "contoh": {
+        "hanzi": "看到森林被破坏，我很痛心。",
+        "pinyin": "Kàn dào sēnlín bèi pòhuài, wǒ hěn tòngxīn.",
+        "arti": "Hati saya pedih melihat hutan dirusak."
+      }
+    }
+  ]
+}

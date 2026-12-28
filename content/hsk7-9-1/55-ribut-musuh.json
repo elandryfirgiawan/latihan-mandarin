@@ -1,0 +1,359 @@
+{
+  "id": "ribut-musuh",
+  "judul": "Bertengkar dan memusuhi",
+  "ringkasan": "Mengganggu, membalas, memukul, meremehkan, dan mengkhianati.",
+  "tataBahasa": [
+    {
+      "judul": "Mempersulit dengan 跟…过不去",
+      "pola": "跟 + orang + 过不去",
+      "isi": "Pola ini berarti sengaja menyusahkan seseorang. 过 dibaca guò.",
+      "contoh": [
+        {
+          "hanzi": "你为什么总跟我过不去？",
+          "pinyin": "Nǐ wèishénme zǒng gēn wǒ guòbúqù?",
+          "arti": "Kenapa kamu selalu mempersulit saya?"
+        },
+        {
+          "hanzi": "别跟自己过不去。",
+          "pinyin": "Bié gēn zìjǐ guòbúqù.",
+          "arti": "Jangan mempersulit diri sendiri."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "欺负",
+      "pinyin": "qīfu",
+      "arti": "menindas; merundung",
+      "contoh": {
+        "hanzi": "大孩子不要欺负小孩子。",
+        "pinyin": "Dà háizi búyào qīfu xiǎo háizi.",
+        "arti": "Anak besar jangan menindas anak kecil."
+      },
+      "audio": "kata/6b3a-8d1f"
+    },
+    {
+      "hanzi": "捣乱",
+      "pinyin": "dǎoluàn",
+      "arti": "membuat onar",
+      "contoh": {
+        "hanzi": "别捣乱，我在工作。",
+        "pinyin": "Bié dǎoluàn, wǒ zài gōngzuò.",
+        "arti": "Jangan membuat onar, saya sedang bekerja."
+      },
+      "audio": "kata/6363-4e71"
+    },
+    {
+      "hanzi": "胡闹",
+      "pinyin": "húnào",
+      "arti": "bertingkah semaunya",
+      "contoh": {
+        "hanzi": "上课时不要胡闹。",
+        "pinyin": "Shàngkè shí búyào húnào.",
+        "arti": "Jangan bertingkah semaunya saat pelajaran."
+      }
+    },
+    {
+      "hanzi": "闹事",
+      "pinyin": "nàoshì",
+      "arti": "membikin rusuh",
+      "contoh": {
+        "hanzi": "有人喝醉了闹事。",
+        "pinyin": "Yǒu rén hē zuì le nàoshì.",
+        "arti": "Ada orang mabuk dan membikin rusuh."
+      },
+      "audio": "kata/95f9-4e8b"
+    },
+    {
+      "hanzi": "恶作剧",
+      "pinyin": "èzuòjù",
+      "arti": "kejahilan; prank",
+      "contoh": {
+        "hanzi": "这只是一个恶作剧。",
+        "pinyin": "Zhè zhǐ shì yí gè èzuòjù.",
+        "arti": "Ini hanya kejahilan."
+      }
+    },
+    {
+      "hanzi": "骚扰",
+      "pinyin": "sāorǎo",
+      "arti": "melecehkan; mengusik",
+      "contoh": {
+        "hanzi": "我收到很多骚扰电话。",
+        "pinyin": "Wǒ shōu dào hěn duō sāorǎo diànhuà.",
+        "arti": "Saya menerima banyak telepon gangguan."
+      }
+    },
+    {
+      "hanzi": "扰乱",
+      "pinyin": "rǎoluàn",
+      "arti": "mengacaukan",
+      "contoh": {
+        "hanzi": "请不要扰乱课堂。",
+        "pinyin": "Qǐng búyào rǎoluàn kètáng.",
+        "arti": "Jangan mengacaukan kelas."
+      },
+      "audio": "kata/6270-4e71"
+    },
+    {
+      "hanzi": "得罪",
+      "pinyin": "dézuì",
+      "arti": "menyinggung (orang)",
+      "contoh": {
+        "hanzi": "我不想得罪任何人。",
+        "pinyin": "Wǒ bù xiǎng dézuì rènhé rén.",
+        "arti": "Saya tidak ingin menyinggung siapa pun."
+      },
+      "audio": "kata/5f97-7f6a"
+    },
+    {
+      "hanzi": "冒犯",
+      "pinyin": "màofàn",
+      "arti": "berlaku lancang",
+      "contoh": {
+        "hanzi": "如果我的话冒犯了您，请原谅。",
+        "pinyin": "Rúguǒ wǒ de huà màofàn le nín, qǐng yuánliàng.",
+        "arti": "Kalau kata-kata saya lancang, mohon maaf."
+      }
+    },
+    {
+      "hanzi": "报复",
+      "pinyin": "bàofù",
+      "arti": "membalas dendam",
+      "contoh": {
+        "hanzi": "他想报复那个人。",
+        "pinyin": "Tā xiǎng bàofù nàge rén.",
+        "arti": "Dia ingin membalas dendam kepada orang itu."
+      },
+      "audio": "kata/62a5-590d"
+    },
+    {
+      "hanzi": "报仇",
+      "pinyin": "bàochóu",
+      "arti": "menuntut balas",
+      "contoh": {
+        "hanzi": "他要为哥哥报仇。",
+        "pinyin": "Tā yào wèi gēge bàochóu.",
+        "arti": "Dia mau menuntut balas untuk kakaknya."
+      },
+      "audio": "kata/62a5-4ec7"
+    },
+    {
+      "hanzi": "反击",
+      "pinyin": "fǎnjī",
+      "arti": "menyerang balik",
+      "contoh": {
+        "hanzi": "对手太强，我们没有机会反击。",
+        "pinyin": "Duìshǒu tài qiáng, wǒmen méi yǒu jīhuì fǎnjī.",
+        "arti": "Lawan terlalu kuat, kami tidak sempat menyerang balik."
+      },
+      "audio": "kata/53cd-51fb"
+    },
+    {
+      "hanzi": "揍",
+      "pinyin": "zòu",
+      "arti": "menghajar",
+      "contoh": {
+        "hanzi": "小时候我被爸爸揍过。",
+        "pinyin": "Xiǎoshíhou wǒ bèi bàba zòu guo.",
+        "arti": "Waktu kecil saya pernah dihajar ayah."
+      },
+      "audio": "suku/zou4"
+    },
+    {
+      "hanzi": "殴打",
+      "pinyin": "ōudǎ",
+      "arti": "menganiaya; memukuli",
+      "contoh": {
+        "hanzi": "他因为殴打别人被抓了。",
+        "pinyin": "Tā yīnwèi ōudǎ biérén bèi zhuā le.",
+        "arti": "Dia ditangkap karena memukuli orang."
+      },
+      "audio": "kata/6bb4-6253"
+    },
+    {
+      "hanzi": "搏斗",
+      "pinyin": "bódòu",
+      "arti": "bergumul; bertarung",
+      "contoh": {
+        "hanzi": "他和小偷搏斗了很久。",
+        "pinyin": "Tā hé xiǎotōu bódòu le hěn jiǔ.",
+        "arti": "Dia bergumul lama dengan pencuri."
+      },
+      "audio": "kata/640f-6597"
+    },
+    {
+      "hanzi": "打倒",
+      "pinyin": "dǎdǎo",
+      "arti": "menumbangkan",
+      "contoh": {
+        "hanzi": "他一拳打倒了对手。",
+        "pinyin": "Tā yì quán dǎdǎo le duìshǒu.",
+        "arti": "Dia menumbangkan lawan dengan satu pukulan."
+      },
+      "audio": "kata/6253-5012"
+    },
+    {
+      "hanzi": "敌视",
+      "pinyin": "díshì",
+      "arti": "memusuhi",
+      "contoh": {
+        "hanzi": "两个村子不再互相敌视。",
+        "pinyin": "Liǎng gè cūnzi bú zài hùxiāng díshì.",
+        "arti": "Kedua desa tidak lagi saling memusuhi."
+      },
+      "audio": "kata/654c-89c6"
+    },
+    {
+      "hanzi": "鄙视",
+      "pinyin": "bǐshì",
+      "arti": "memandang rendah",
+      "contoh": {
+        "hanzi": "大家都鄙视说谎的人。",
+        "pinyin": "Dàjiā dōu bǐshì shuōhuǎng de rén.",
+        "arti": "Semua orang memandang rendah pembohong."
+      }
+    },
+    {
+      "hanzi": "轻视",
+      "pinyin": "qīngshì",
+      "arti": "meremehkan",
+      "contoh": {
+        "hanzi": "不要轻视你的对手。",
+        "pinyin": "Búyào qīngshì nǐ de duìshǒu.",
+        "arti": "Jangan meremehkan lawanmu."
+      },
+      "audio": "kata/8f7b-89c6"
+    },
+    {
+      "hanzi": "蔑视",
+      "pinyin": "mièshì",
+      "arti": "menghina; memandang hina",
+      "contoh": {
+        "hanzi": "他蔑视地看了我一眼。",
+        "pinyin": "Tā mièshì de kàn le wǒ yì yǎn.",
+        "arti": "Dia melirik saya dengan pandangan menghina."
+      },
+      "audio": "kata/8511-89c6"
+    },
+    {
+      "hanzi": "藐视",
+      "pinyin": "miǎoshì",
+      "arti": "menyepelekan (tulisan)",
+      "contoh": {
+        "hanzi": "没有人可以藐视法律。",
+        "pinyin": "Méi yǒu rén kěyǐ miǎoshì fǎlǜ.",
+        "arti": "Tidak ada yang boleh menyepelekan hukum."
+      }
+    },
+    {
+      "hanzi": "歧视",
+      "pinyin": "qíshì",
+      "arti": "mendiskriminasi",
+      "contoh": {
+        "hanzi": "我们不应该歧视任何人。",
+        "pinyin": "Wǒmen bù yīnggāi qíshì rènhé rén.",
+        "arti": "Kita tidak seharusnya mendiskriminasi siapa pun."
+      },
+      "audio": "kata/6b67-89c6"
+    },
+    {
+      "hanzi": "孤立",
+      "pinyin": "gūlì",
+      "arti": "mengucilkan; terkucil",
+      "contoh": {
+        "hanzi": "同学们不应该孤立他。",
+        "pinyin": "Tóngxuémen bù yīnggāi gūlì tā.",
+        "arti": "Teman sekelas seharusnya tidak mengucilkannya."
+      },
+      "audio": "kata/5b64-7acb"
+    },
+    {
+      "hanzi": "冷落",
+      "pinyin": "lěngluò",
+      "arti": "mengabaikan; menelantarkan",
+      "contoh": {
+        "hanzi": "客人太多，别冷落了他们。",
+        "pinyin": "Kèrén tài duō, bié lěngluò le tāmen.",
+        "arti": "Tamunya banyak, jangan sampai terabaikan."
+      }
+    },
+    {
+      "hanzi": "排斥",
+      "pinyin": "páichì",
+      "arti": "menolak kehadiran",
+      "contoh": {
+        "hanzi": "他不排斥新的想法。",
+        "pinyin": "Tā bù páichì xīn de xiǎngfǎ.",
+        "arti": "Dia tidak menolak gagasan baru."
+      },
+      "audio": "kata/6392-65a5"
+    },
+    {
+      "hanzi": "背叛",
+      "pinyin": "bèipàn",
+      "arti": "mengkhianati",
+      "contoh": {
+        "hanzi": "我永远不会背叛朋友。",
+        "pinyin": "Wǒ yǒngyuǎn bú huì bèipàn péngyou.",
+        "arti": "Saya tidak akan pernah mengkhianati teman."
+      },
+      "audio": "kata/80cc-53db"
+    },
+    {
+      "hanzi": "出卖",
+      "pinyin": "chūmài",
+      "arti": "menjual (teman); berkhianat",
+      "contoh": {
+        "hanzi": "他为了钱出卖了朋友。",
+        "pinyin": "Tā wèile qián chūmài le péngyou.",
+        "arti": "Dia mengkhianati teman demi uang."
+      },
+      "audio": "kata/51fa-5356"
+    },
+    {
+      "hanzi": "隔阂",
+      "pinyin": "géhé",
+      "arti": "jarak batin; ganjalan",
+      "contoh": {
+        "hanzi": "他们之间有了隔阂。",
+        "pinyin": "Tāmen zhījiān yǒu le géhé.",
+        "arti": "Ada jarak di antara mereka."
+      },
+      "audio": "kata/9694-9602"
+    },
+    {
+      "hanzi": "纠缠",
+      "pinyin": "jiūchán",
+      "arti": "mengganggu terus; terbelit",
+      "contoh": {
+        "hanzi": "别再纠缠她了。",
+        "pinyin": "Bié zài jiūchán tā le.",
+        "arti": "Jangan mengganggunya lagi."
+      }
+    },
+    {
+      "hanzi": "侮辱",
+      "pinyin": "wǔrǔ",
+      "arti": "menista",
+      "contoh": {
+        "hanzi": "你不能侮辱我的家人。",
+        "pinyin": "Nǐ bù néng wǔrǔ wǒ de jiārén.",
+        "arti": "Kamu tidak boleh menista keluarga saya."
+      },
+      "audio": "kata/4fae-8fb1"
+    },
+    {
+      "hanzi": "诬陷",
+      "pinyin": "wūxiàn",
+      "arti": "memfitnah",
+      "contoh": {
+        "hanzi": "他被人诬陷了。",
+        "pinyin": "Tā bèi rén wūxiàn le.",
+        "arti": "Dia difitnah orang."
+      },
+      "audio": "kata/8bec-9677"
+    }
+  ]
+}

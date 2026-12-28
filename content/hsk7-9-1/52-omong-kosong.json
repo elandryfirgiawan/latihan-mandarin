@@ -1,0 +1,339 @@
+{
+  "id": "omong-kosong",
+  "judul": "Berbual dan mengobrol",
+  "ringkasan": "Bohong, cerewet, bergurau, dan peribahasa.",
+  "tataBahasa": [
+    {
+      "judul": "Dua bunyi untuk 撒",
+      "pola": "撒 sā (melepas), 撒 sǎ (menabur)",
+      "isi": "撒 dibaca sā pada 撒谎 “berbohong” dan 撒手 “melepaskan genggaman”. Dibaca sǎ, artinya “menaburkan”.",
+      "contoh": [
+        {
+          "hanzi": "别撒手，我会掉下去的！",
+          "pinyin": "Bié sāshǒu, wǒ huì diào xiàqù de!",
+          "arti": "Jangan lepaskan tanganku, aku bisa jatuh!"
+        },
+        {
+          "hanzi": "他往汤里撒了一点儿盐。",
+          "pinyin": "Tā wǎng tāng li sǎ le yìdiǎnr yán.",
+          "arti": "Dia menaburkan sedikit garam ke sup."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "说谎",
+      "pinyin": "shuōhuǎng",
+      "arti": "berbohong",
+      "contoh": {
+        "hanzi": "她从不说谎。",
+        "pinyin": "Tā cóng bù shuōhuǎng.",
+        "arti": "Dia tidak pernah berbohong."
+      },
+      "audio": "kata/8bf4-8c0e"
+    },
+    {
+      "hanzi": "撒谎",
+      "pinyin": "sāhuǎng",
+      "arti": "berdusta",
+      "contoh": {
+        "hanzi": "孩子撒谎的时候脸会红。",
+        "pinyin": "Háizi sāhuǎng de shíhou liǎn huì hóng.",
+        "arti": "Wajah anak itu memerah saat berdusta."
+      },
+      "audio": "kata/6492-8c0e"
+    },
+    {
+      "hanzi": "谎话",
+      "pinyin": "huǎnghuà",
+      "arti": "omongan bohong",
+      "contoh": {
+        "hanzi": "没有人相信他的谎话。",
+        "pinyin": "Méi yǒu rén xiāngxìn tā de huǎnghuà.",
+        "arti": "Tidak ada yang percaya omongan bohongnya."
+      }
+    },
+    {
+      "hanzi": "谎言",
+      "pinyin": "huǎngyán",
+      "arti": "kebohongan",
+      "contoh": {
+        "hanzi": "谎言总会被发现的。",
+        "pinyin": "Huǎngyán zǒng huì bèi fāxiàn de.",
+        "arti": "Kebohongan pasti akan terbongkar."
+      }
+    },
+    {
+      "hanzi": "胡说",
+      "pinyin": "húshuō",
+      "arti": "ngawur; omong kosong",
+      "contoh": {
+        "hanzi": "别胡说，我没有哭。",
+        "pinyin": "Bié húshuō, wǒ méi yǒu kū.",
+        "arti": "Jangan ngawur, saya tidak menangis."
+      },
+      "audio": "kata/80e1-8bf4"
+    },
+    {
+      "hanzi": "废话",
+      "pinyin": "fèihuà",
+      "arti": "kata-kata tak berguna",
+      "contoh": {
+        "hanzi": "少说废话，快做事。",
+        "pinyin": "Shǎo shuō fèihuà, kuài zuò shì.",
+        "arti": "Kurangi bicara tak berguna, cepat bekerja."
+      },
+      "audio": "kata/5e9f-8bdd"
+    },
+    {
+      "hanzi": "唠叨",
+      "pinyin": "láodao",
+      "arti": "cerewet; mengomel",
+      "contoh": {
+        "hanzi": "妈妈又开始唠叨了。",
+        "pinyin": "Māma yòu kāishǐ láodao le.",
+        "arti": "Ibu mulai mengomel lagi."
+      }
+    },
+    {
+      "hanzi": "啰唆",
+      "pinyin": "luōsuo",
+      "arti": "bertele-tele",
+      "contoh": {
+        "hanzi": "他说话太啰唆。",
+        "pinyin": "Tā shuōhuà tài luōsuo.",
+        "arti": "Bicaranya terlalu bertele-tele."
+      }
+    },
+    {
+      "hanzi": "絮叨",
+      "pinyin": "xùdao",
+      "arti": "mengulang-ulang cerita",
+      "contoh": {
+        "hanzi": "奶奶絮叨着过去的事。",
+        "pinyin": "Nǎinai xùdao zhe guòqù de shì.",
+        "arti": "Nenek mengulang-ulang cerita masa lalu."
+      },
+      "audio": "kata/7d6e-53e8"
+    },
+    {
+      "hanzi": "嘀咕",
+      "pinyin": "dígu",
+      "arti": "berbisik-bisik; menggerutu",
+      "contoh": {
+        "hanzi": "你们在嘀咕什么？",
+        "pinyin": "Nǐmen zài dígu shénme?",
+        "arti": "Kalian berbisik-bisik apa?"
+      }
+    },
+    {
+      "hanzi": "插嘴",
+      "pinyin": "chāzuǐ",
+      "arti": "menyela pembicaraan",
+      "contoh": {
+        "hanzi": "大人说话，孩子别插嘴。",
+        "pinyin": "Dàren shuōhuà, háizi bié chāzuǐ.",
+        "arti": "Orang dewasa sedang bicara, anak-anak jangan menyela."
+      },
+      "audio": "kata/63d2-5634"
+    },
+    {
+      "hanzi": "打岔",
+      "pinyin": "dǎchà",
+      "arti": "memotong dan mengalihkan pembicaraan",
+      "contoh": {
+        "hanzi": "别打岔，让他说完。",
+        "pinyin": "Bié dǎchà, ràng tā shuō wán.",
+        "arti": "Jangan memotong, biarkan dia selesai bicara."
+      }
+    },
+    {
+      "hanzi": "交头接耳",
+      "pinyin": "jiāotóu-jiē'ěr",
+      "arti": "saling berbisik",
+      "contoh": {
+        "hanzi": "上课时不要交头接耳。",
+        "pinyin": "Shàngkè shí búyào jiāotóu-jiē'ěr.",
+        "arti": "Jangan saling berbisik saat pelajaran."
+      }
+    },
+    {
+      "hanzi": "闲话",
+      "pinyin": "xiánhuà",
+      "arti": "gosip; obrolan ringan",
+      "contoh": {
+        "hanzi": "她不喜欢听别人的闲话。",
+        "pinyin": "Tā bù xǐhuan tīng biérén de xiánhuà.",
+        "arti": "Dia tidak suka mendengar gosip orang."
+      },
+      "audio": "kata/95f2-8bdd"
+    },
+    {
+      "hanzi": "八卦",
+      "pinyin": "bāguà",
+      "arti": "gosip artis; heksagram",
+      "contoh": {
+        "hanzi": "她天天看明星的八卦。",
+        "pinyin": "Tā tiāntiān kàn míngxīng de bāguà.",
+        "arti": "Setiap hari dia membaca gosip artis."
+      }
+    },
+    {
+      "hanzi": "吹牛",
+      "pinyin": "chuīniú",
+      "arti": "membual",
+      "contoh": {
+        "hanzi": "他又在吹牛了。",
+        "pinyin": "Tā yòu zài chuīniú le.",
+        "arti": "Dia membual lagi."
+      },
+      "audio": "kata/5439-725b"
+    },
+    {
+      "hanzi": "吹捧",
+      "pinyin": "chuīpěng",
+      "arti": "menyanjung berlebihan",
+      "contoh": {
+        "hanzi": "不要随便吹捧别人。",
+        "pinyin": "Búyào suíbiàn chuīpěng biérén.",
+        "arti": "Jangan sembarangan menyanjung orang."
+      },
+      "audio": "kata/5439-6367"
+    },
+    {
+      "hanzi": "恭维",
+      "pinyin": "gōngwéi",
+      "arti": "menjilat dengan pujian",
+      "contoh": {
+        "hanzi": "他很会恭维老板。",
+        "pinyin": "Tā hěn huì gōngwéi lǎobǎn.",
+        "arti": "Dia pandai memuji-muji bos."
+      }
+    },
+    {
+      "hanzi": "调侃",
+      "pinyin": "tiáokǎn",
+      "arti": "berseloroh",
+      "contoh": {
+        "hanzi": "朋友们常常调侃他的发型。",
+        "pinyin": "Péngyoumen chángcháng tiáokǎn tā de fàxíng.",
+        "arti": "Teman-teman sering berseloroh soal gaya rambutnya."
+      }
+    },
+    {
+      "hanzi": "搞笑",
+      "pinyin": "gǎoxiào",
+      "arti": "kocak",
+      "contoh": {
+        "hanzi": "这个视频真搞笑。",
+        "pinyin": "Zhège shìpín zhēn gǎoxiào.",
+        "arti": "Video ini kocak sekali."
+      }
+    },
+    {
+      "hanzi": "侃侃而谈",
+      "pinyin": "kǎnkǎn'értán",
+      "arti": "berbicara lancar dan percaya diri",
+      "contoh": {
+        "hanzi": "他在大家面前侃侃而谈。",
+        "pinyin": "Tā zài dàjiā miànqián kǎnkǎn'értán.",
+        "arti": "Dia berbicara lancar di depan semua orang."
+      }
+    },
+    {
+      "hanzi": "滔滔不绝",
+      "pinyin": "tāotāo-bùjué",
+      "arti": "tak putus-putusnya berbicara",
+      "contoh": {
+        "hanzi": "说起足球，他滔滔不绝。",
+        "pinyin": "Shuō qǐ zúqiú, tā tāotāo-bùjué.",
+        "arti": "Kalau soal sepak bola, dia bicara tak putus-putus."
+      },
+      "audio": "kata/6ed4-6ed4-4e0d-7edd"
+    },
+    {
+      "hanzi": "七嘴八舌",
+      "pinyin": "qīzuǐ-bāshé",
+      "arti": "ramai saling menimpali",
+      "contoh": {
+        "hanzi": "大家七嘴八舌地讨论起来。",
+        "pinyin": "Dàjiā qīzuǐ-bāshé de tǎolùn qǐlái.",
+        "arti": "Semua orang ramai berdiskusi saling menimpali."
+      },
+      "audio": "kata/4e03-5634-516b-820c"
+    },
+    {
+      "hanzi": "吞吞吐吐",
+      "pinyin": "tūntūntǔtǔ",
+      "arti": "berbicara tersendat-sendat",
+      "contoh": {
+        "hanzi": "他吞吞吐吐，不肯说清楚。",
+        "pinyin": "Tā tūntūntǔtǔ, bù kěn shuō qīngchu.",
+        "arti": "Bicaranya tersendat, tidak mau menjelaskan."
+      }
+    },
+    {
+      "hanzi": "口吃",
+      "pinyin": "kǒuchī",
+      "arti": "gagap",
+      "contoh": {
+        "hanzi": "他一紧张就口吃。",
+        "pinyin": "Tā yì jǐnzhāng jiù kǒuchī.",
+        "arti": "Dia gagap begitu gugup."
+      }
+    },
+    {
+      "hanzi": "口头禅",
+      "pinyin": "kǒutóuchán",
+      "arti": "kata yang sering diucapkan",
+      "contoh": {
+        "hanzi": "“没关系”是他的口头禅。",
+        "pinyin": "“Méi guānxi” shì tā de kǒutóuchán.",
+        "arti": "“Tidak apa-apa” adalah kata yang sering dia ucapkan."
+      }
+    },
+    {
+      "hanzi": "口气",
+      "pinyin": "kǒuqì",
+      "arti": "nada bicara",
+      "contoh": {
+        "hanzi": "他说话的口气很大。",
+        "pinyin": "Tā shuōhuà de kǒuqì hěn dà.",
+        "arti": "Nada bicaranya sombong."
+      },
+      "audio": "kata/53e3-6c14"
+    },
+    {
+      "hanzi": "俗话",
+      "pinyin": "súhuà",
+      "arti": "pepatah",
+      "contoh": {
+        "hanzi": "俗话说：“笑一笑，十年少。”",
+        "pinyin": "Súhuà shuō: “Xiào yi xiào, shí nián shào.”",
+        "arti": "Pepatah mengatakan: “Tertawa membuat awet muda.”"
+      },
+      "audio": "kata/4fd7-8bdd"
+    },
+    {
+      "hanzi": "俗语",
+      "pinyin": "súyǔ",
+      "arti": "ungkapan rakyat",
+      "contoh": {
+        "hanzi": "这句俗语很有意思。",
+        "pinyin": "Zhè jù súyǔ hěn yǒu yìsi.",
+        "arti": "Ungkapan rakyat ini menarik."
+      }
+    },
+    {
+      "hanzi": "私下",
+      "pinyin": "sīxià",
+      "arti": "di belakang layar; diam-diam",
+      "contoh": {
+        "hanzi": "他们私下是好朋友。",
+        "pinyin": "Tāmen sīxià shì hǎo péngyou.",
+        "arti": "Di luar pekerjaan mereka teman baik."
+      }
+    }
+  ]
+}

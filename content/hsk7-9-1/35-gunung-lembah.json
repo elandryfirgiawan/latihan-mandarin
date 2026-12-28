@@ -1,0 +1,354 @@
+{
+  "id": "gunung-lembah",
+  "judul": "Gunung, lembah, dan pantai",
+  "ringkasan": "Pegunungan, jurang, gua, pulau, dan rawa.",
+  "tataBahasa": [
+    {
+      "judul": "Hamparan dengan 一片",
+      "pola": "一 + 片 + benda atau suasana",
+      "isi": "片 menghitung hamparan luas seperti hutan dan laut. Bisa juga untuk suasana yang meliputi seluruh tempat.",
+      "contoh": [
+        {
+          "hanzi": "前面是一片森林。",
+          "pinyin": "Qiánmiàn shì yí piàn sēnlín.",
+          "arti": "Di depan ada hamparan hutan."
+        },
+        {
+          "hanzi": "教室里一片安静。",
+          "pinyin": "Jiàoshì li yí piàn ānjìng.",
+          "arti": "Seluruh kelas hening."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "山川",
+      "pinyin": "shānchuān",
+      "arti": "gunung dan sungai",
+      "contoh": {
+        "hanzi": "祖国的山川非常美丽。",
+        "pinyin": "Zǔguó de shānchuān fēicháng měilì.",
+        "arti": "Gunung dan sungai tanah air sangat indah."
+      }
+    },
+    {
+      "hanzi": "山谷",
+      "pinyin": "shāngǔ",
+      "arti": "lembah",
+      "contoh": {
+        "hanzi": "山谷里有一个小村子。",
+        "pinyin": "Shāngǔ li yǒu yí gè xiǎo cūnzi.",
+        "arti": "Di lembah ada desa kecil."
+      },
+      "audio": "kata/5c71-8c37"
+    },
+    {
+      "hanzi": "山岭",
+      "pinyin": "shānlǐng",
+      "arti": "punggung gunung",
+      "contoh": {
+        "hanzi": "远处是高高的山岭。",
+        "pinyin": "Yuǎnchù shì gāogāo de shānlǐng.",
+        "arti": "Di kejauhan ada punggung gunung yang tinggi."
+      },
+      "audio": "kata/5c71-5cad"
+    },
+    {
+      "hanzi": "山脉",
+      "pinyin": "shānmài",
+      "arti": "pegunungan",
+      "contoh": {
+        "hanzi": "这条山脉有几百公里。",
+        "pinyin": "Zhè tiáo shānmài yǒu jǐbǎi gōnglǐ.",
+        "arti": "Pegunungan ini panjangnya ratusan kilometer."
+      },
+      "audio": "kata/5c71-8109"
+    },
+    {
+      "hanzi": "丘陵",
+      "pinyin": "qiūlíng",
+      "arti": "perbukitan",
+      "contoh": {
+        "hanzi": "这里有很多丘陵，适合种茶。",
+        "pinyin": "Zhèlǐ yǒu hěn duō qiūlíng, shìhé zhòng chá.",
+        "arti": "Di sini banyak perbukitan, cocok untuk menanam teh."
+      },
+      "audio": "kata/4e18-9675"
+    },
+    {
+      "hanzi": "平原",
+      "pinyin": "píngyuán",
+      "arti": "dataran rendah",
+      "contoh": {
+        "hanzi": "火车经过一片大平原。",
+        "pinyin": "Huǒchē jīngguò yí piàn dà píngyuán.",
+        "arti": "Kereta melewati dataran luas."
+      },
+      "audio": "kata/5e73-539f"
+    },
+    {
+      "hanzi": "盆地",
+      "pinyin": "péndì",
+      "arti": "cekungan (geografi)",
+      "contoh": {
+        "hanzi": "这个城市在盆地里。",
+        "pinyin": "Zhège chéngshì zài péndì li.",
+        "arti": "Kota ini berada di cekungan."
+      },
+      "audio": "kata/76c6-5730"
+    },
+    {
+      "hanzi": "峡谷",
+      "pinyin": "xiágǔ",
+      "arti": "ngarai",
+      "contoh": {
+        "hanzi": "峡谷又深又窄。",
+        "pinyin": "Xiágǔ yòu shēn yòu zhǎi.",
+        "arti": "Ngarainya dalam dan sempit."
+      },
+      "audio": "kata/5ce1-8c37"
+    },
+    {
+      "hanzi": "戈壁",
+      "pinyin": "gēbì",
+      "arti": "gurun kerikil",
+      "contoh": {
+        "hanzi": "戈壁上几乎没有树。",
+        "pinyin": "Gēbì shang jīhū méi yǒu shù.",
+        "arti": "Di gurun kerikil hampir tidak ada pohon."
+      }
+    },
+    {
+      "hanzi": "悬崖",
+      "pinyin": "xuányá",
+      "arti": "jurang; tebing curam",
+      "contoh": {
+        "hanzi": "小心，前面是悬崖。",
+        "pinyin": "Xiǎoxīn, qiánmiàn shì xuányá.",
+        "arti": "Hati-hati, di depan ada jurang."
+      },
+      "audio": "kata/60ac-5d16"
+    },
+    {
+      "hanzi": "岩石",
+      "pinyin": "yánshí",
+      "arti": "batuan",
+      "contoh": {
+        "hanzi": "海边有很多大岩石。",
+        "pinyin": "Hǎibiān yǒu hěn duō dà yánshí.",
+        "arti": "Di tepi laut banyak batuan besar."
+      },
+      "audio": "kata/5ca9-77f3"
+    },
+    {
+      "hanzi": "礁石",
+      "pinyin": "jiāoshí",
+      "arti": "karang",
+      "contoh": {
+        "hanzi": "船碰到了礁石。",
+        "pinyin": "Chuán pèng dào le jiāoshí.",
+        "arti": "Kapal itu menabrak karang."
+      }
+    },
+    {
+      "hanzi": "洞穴",
+      "pinyin": "dòngxué",
+      "arti": "gua",
+      "contoh": {
+        "hanzi": "很久以前，人住在洞穴里。",
+        "pinyin": "Hěn jiǔ yǐqián, rén zhù zài dòngxué li.",
+        "arti": "Dahulu kala manusia tinggal di gua."
+      }
+    },
+    {
+      "hanzi": "溪",
+      "pinyin": "xī",
+      "arti": "anak sungai",
+      "contoh": {
+        "hanzi": "山里有一条小溪。",
+        "pinyin": "Shān li yǒu yì tiáo xiǎo xī.",
+        "arti": "Di gunung ada anak sungai kecil."
+      },
+      "audio": "suku/xi1"
+    },
+    {
+      "hanzi": "瀑布",
+      "pinyin": "pùbù",
+      "arti": "air terjun",
+      "contoh": {
+        "hanzi": "我们听见了瀑布的声音。",
+        "pinyin": "Wǒmen tīngjiàn le pùbù de shēngyīn.",
+        "arti": "Kami mendengar suara air terjun."
+      },
+      "audio": "kata/7011-5e03"
+    },
+    {
+      "hanzi": "温泉",
+      "pinyin": "wēnquán",
+      "arti": "sumber air panas",
+      "contoh": {
+        "hanzi": "冬天泡温泉很舒服。",
+        "pinyin": "Dōngtiān pào wēnquán hěn shūfu.",
+        "arti": "Musim dingin berendam di sumber air panas sangat nyaman."
+      }
+    },
+    {
+      "hanzi": "湖泊",
+      "pinyin": "húpō",
+      "arti": "danau (istilah)",
+      "contoh": {
+        "hanzi": "这个地区有很多湖泊。",
+        "pinyin": "Zhège dìqū yǒu hěn duō húpō.",
+        "arti": "Daerah ini punya banyak danau."
+      }
+    },
+    {
+      "hanzi": "海滨",
+      "pinyin": "hǎibīn",
+      "arti": "pesisir",
+      "contoh": {
+        "hanzi": "他住在一座海滨城市。",
+        "pinyin": "Tā zhù zài yí zuò hǎibīn chéngshì.",
+        "arti": "Dia tinggal di kota pesisir."
+      },
+      "audio": "kata/6d77-6ee8"
+    },
+    {
+      "hanzi": "海滩",
+      "pinyin": "hǎitān",
+      "arti": "pantai",
+      "contoh": {
+        "hanzi": "孩子们在海滩上玩儿沙子。",
+        "pinyin": "Háizimen zài hǎitān shang wánr shāzi.",
+        "arti": "Anak-anak bermain pasir di pantai."
+      }
+    },
+    {
+      "hanzi": "沙滩",
+      "pinyin": "shātān",
+      "arti": "pantai pasir",
+      "contoh": {
+        "hanzi": "我们躺在沙滩上晒太阳。",
+        "pinyin": "Wǒmen tǎng zài shātān shang shài tàiyáng.",
+        "arti": "Kami berjemur di pantai pasir."
+      },
+      "audio": "kata/6c99-6ee9"
+    },
+    {
+      "hanzi": "海湾",
+      "pinyin": "hǎiwān",
+      "arti": "teluk",
+      "contoh": {
+        "hanzi": "这个海湾很安静。",
+        "pinyin": "Zhège hǎiwān hěn ānjìng.",
+        "arti": "Teluk ini tenang."
+      }
+    },
+    {
+      "hanzi": "海峡",
+      "pinyin": "hǎixiá",
+      "arti": "selat",
+      "contoh": {
+        "hanzi": "船正在通过海峡。",
+        "pinyin": "Chuán zhèngzài tōngguò hǎixiá.",
+        "arti": "Kapal sedang melewati selat."
+      },
+      "audio": "kata/6d77-5ce1"
+    },
+    {
+      "hanzi": "河畔",
+      "pinyin": "hépàn",
+      "arti": "tepian sungai",
+      "contoh": {
+        "hanzi": "河畔有很多咖啡馆。",
+        "pinyin": "Hépàn yǒu hěn duō kāfēiguǎn.",
+        "arti": "Di tepian sungai banyak kedai kopi."
+      }
+    },
+    {
+      "hanzi": "港湾",
+      "pinyin": "gǎngwān",
+      "arti": "pelabuhan alami; tempat berlindung",
+      "contoh": {
+        "hanzi": "家是我们温暖的港湾。",
+        "pinyin": "Jiā shì wǒmen wēnnuǎn de gǎngwān.",
+        "arti": "Rumah adalah tempat berlindung kita yang hangat."
+      }
+    },
+    {
+      "hanzi": "岛屿",
+      "pinyin": "dǎoyǔ",
+      "arti": "pulau-pulau",
+      "contoh": {
+        "hanzi": "这个国家有很多岛屿。",
+        "pinyin": "Zhège guójiā yǒu hěn duō dǎoyǔ.",
+        "arti": "Negara ini punya banyak pulau."
+      },
+      "audio": "kata/5c9b-5c7f"
+    },
+    {
+      "hanzi": "半岛",
+      "pinyin": "bàndǎo",
+      "arti": "semenanjung",
+      "contoh": {
+        "hanzi": "这个半岛三面是海。",
+        "pinyin": "Zhège bàndǎo sān miàn shì hǎi.",
+        "arti": "Semenanjung ini tiga sisinya laut."
+      },
+      "audio": "kata/534a-5c9b"
+    },
+    {
+      "hanzi": "绿洲",
+      "pinyin": "lǜzhōu",
+      "arti": "oasis",
+      "contoh": {
+        "hanzi": "他们在沙漠里找到了绿洲。",
+        "pinyin": "Tāmen zài shāmò li zhǎo dào le lǜzhōu.",
+        "arti": "Mereka menemukan oasis di gurun."
+      }
+    },
+    {
+      "hanzi": "湿地",
+      "pinyin": "shīdì",
+      "arti": "lahan basah",
+      "contoh": {
+        "hanzi": "很多鸟生活在湿地。",
+        "pinyin": "Hěn duō niǎo shēnghuó zài shīdì.",
+        "arti": "Banyak burung hidup di lahan basah."
+      }
+    },
+    {
+      "hanzi": "沼泽",
+      "pinyin": "zhǎozé",
+      "arti": "rawa",
+      "contoh": {
+        "hanzi": "别走进那片沼泽。",
+        "pinyin": "Bié zǒu jìn nà piàn zhǎozé.",
+        "arti": "Jangan masuk ke rawa itu."
+      },
+      "audio": "kata/6cbc-6cfd"
+    },
+    {
+      "hanzi": "雪山",
+      "pinyin": "xuěshān",
+      "arti": "gunung bersalju",
+      "contoh": {
+        "hanzi": "远处可以看见雪山。",
+        "pinyin": "Yuǎnchù kěyǐ kànjiàn xuěshān.",
+        "arti": "Dari sini terlihat gunung bersalju di kejauhan."
+      }
+    },
+    {
+      "hanzi": "火山",
+      "pinyin": "huǒshān",
+      "arti": "gunung berapi",
+      "contoh": {
+        "hanzi": "这个岛上有一座火山。",
+        "pinyin": "Zhège dǎo shang yǒu yí zuò huǒshān.",
+        "arti": "Di pulau ini ada gunung berapi."
+      },
+      "audio": "kata/706b-5c71"
+    }
+  ]
+}

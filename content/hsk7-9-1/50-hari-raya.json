@@ -1,0 +1,334 @@
+{
+  "id": "hari-raya",
+  "judul": "Hari raya dan kepercayaan",
+  "ringkasan": "Kalender bulan, ziarah, lentera, dan pertanda baik.",
+  "tataBahasa": [
+    {
+      "judul": "Merayakan dengan 过",
+      "pola": "过 guò + hari raya",
+      "isi": "Untuk merayakan hari raya dan ulang tahun dipakai 过. Kata 庆祝 lebih resmi.",
+      "contoh": [
+        {
+          "hanzi": "你们怎么过春节？",
+          "pinyin": "Nǐmen zěnme guò Chūnjié?",
+          "arti": "Bagaimana kalian merayakan Imlek?"
+        },
+        {
+          "hanzi": "今天我过生日。",
+          "pinyin": "Jīntiān wǒ guò shēngrì.",
+          "arti": "Hari ini saya berulang tahun."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "正月",
+      "pinyin": "zhēngyuè",
+      "arti": "bulan pertama kalender bulan",
+      "contoh": {
+        "hanzi": "正月十五是元宵节。",
+        "pinyin": "Zhēngyuè shíwǔ shì Yuánxiāo Jié.",
+        "arti": "Tanggal lima belas bulan pertama adalah Festival Lampion."
+      },
+      "audio": "kata/6b63-6708"
+    },
+    {
+      "hanzi": "腊月",
+      "pinyin": "làyuè",
+      "arti": "bulan kedua belas kalender bulan",
+      "contoh": {
+        "hanzi": "腊月里大家都在准备过年。",
+        "pinyin": "Làyuè li dàjiā dōu zài zhǔnbèi guònián.",
+        "arti": "Pada bulan kedua belas semua orang bersiap menyambut tahun baru."
+      },
+      "audio": "kata/814a-6708"
+    },
+    {
+      "hanzi": "农历",
+      "pinyin": "nónglì",
+      "arti": "kalender tradisional",
+      "contoh": {
+        "hanzi": "我奶奶过农历生日。",
+        "pinyin": "Wǒ nǎinai guò nónglì shēngrì.",
+        "arti": "Nenek saya merayakan ulang tahun menurut kalender tradisional."
+      }
+    },
+    {
+      "hanzi": "阳历",
+      "pinyin": "yánglì",
+      "arti": "kalender Masehi",
+      "contoh": {
+        "hanzi": "今天是阳历五月一号。",
+        "pinyin": "Jīntiān shì yánglì wǔ yuè yī hào.",
+        "arti": "Hari ini tanggal 1 Mei kalender Masehi."
+      }
+    },
+    {
+      "hanzi": "阴历",
+      "pinyin": "yīnlì",
+      "arti": "kalender lunar",
+      "contoh": {
+        "hanzi": "春节是阴历新年。",
+        "pinyin": "Chūnjié shì yīnlì xīnnián.",
+        "arti": "Imlek adalah tahun baru lunar."
+      }
+    },
+    {
+      "hanzi": "节气",
+      "pinyin": "jiéqì",
+      "arti": "dua puluh empat musim kecil",
+      "contoh": {
+        "hanzi": "中国有二十四个节气。",
+        "pinyin": "Zhōngguó yǒu èrshísì gè jiéqì.",
+        "arti": "Tiongkok punya dua puluh empat musim kecil."
+      }
+    },
+    {
+      "hanzi": "对联",
+      "pinyin": "duìlián",
+      "arti": "pasangan bait di pintu",
+      "contoh": {
+        "hanzi": "门上贴着红色的对联。",
+        "pinyin": "Mén shang tiē zhe hóngsè de duìlián.",
+        "arti": "Di pintu tertempel pasangan bait berwarna merah."
+      },
+      "audio": "kata/5bf9-8054"
+    },
+    {
+      "hanzi": "年画",
+      "pinyin": "niánhuà",
+      "arti": "gambar tahun baru",
+      "contoh": {
+        "hanzi": "墙上贴着一张年画。",
+        "pinyin": "Qiáng shang tiē zhe yì zhāng niánhuà.",
+        "arti": "Di dinding tertempel gambar tahun baru."
+      }
+    },
+    {
+      "hanzi": "张灯结彩",
+      "pinyin": "zhāngdēng-jiécǎi",
+      "arti": "berhias lampion",
+      "contoh": {
+        "hanzi": "过年时到处张灯结彩。",
+        "pinyin": "Guònián shí dàochù zhāngdēng-jiécǎi.",
+        "arti": "Saat tahun baru di mana-mana berhias lampion."
+      }
+    },
+    {
+      "hanzi": "祭",
+      "pinyin": "jì",
+      "arti": "bersembahyang untuk arwah",
+      "contoh": {
+        "hanzi": "清明节我们去祭祖。",
+        "pinyin": "Qīngmíng Jié wǒmen qù jì zǔ.",
+        "arti": "Saat Qingming kami bersembahyang untuk leluhur."
+      },
+      "audio": "suku/ji4"
+    },
+    {
+      "hanzi": "祭祀",
+      "pinyin": "jìsì",
+      "arti": "upacara sesaji",
+      "contoh": {
+        "hanzi": "这里是古代祭祀的地方。",
+        "pinyin": "Zhèlǐ shì gǔdài jìsì de dìfang.",
+        "arti": "Ini tempat upacara sesaji zaman kuno."
+      }
+    },
+    {
+      "hanzi": "祭奠",
+      "pinyin": "jìdiàn",
+      "arti": "mengenang arwah dengan sesaji",
+      "contoh": {
+        "hanzi": "他们送花祭奠死去的朋友。",
+        "pinyin": "Tāmen sòng huā jìdiàn sǐ qù de péngyou.",
+        "arti": "Mereka membawa bunga mengenang teman yang meninggal."
+      }
+    },
+    {
+      "hanzi": "扫墓",
+      "pinyin": "sǎomù",
+      "arti": "berziarah membersihkan makam",
+      "contoh": {
+        "hanzi": "清明节全家去扫墓。",
+        "pinyin": "Qīngmíng Jié quánjiā qù sǎomù.",
+        "arti": "Saat Qingming seluruh keluarga berziarah."
+      }
+    },
+    {
+      "hanzi": "属相",
+      "pinyin": "shǔxiàng",
+      "arti": "shio",
+      "contoh": {
+        "hanzi": "你的属相是什么？",
+        "pinyin": "Nǐ de shǔxiàng shì shénme?",
+        "arti": "Apa shio kamu?"
+      }
+    },
+    {
+      "hanzi": "庆典",
+      "pinyin": "qìngdiǎn",
+      "arti": "perayaan resmi",
+      "contoh": {
+        "hanzi": "学校举行了百年庆典。",
+        "pinyin": "Xuéxiào jǔxíng le bǎi nián qìngdiǎn.",
+        "arti": "Sekolah mengadakan perayaan seratus tahun."
+      }
+    },
+    {
+      "hanzi": "庆贺",
+      "pinyin": "qìnghè",
+      "arti": "merayakan dan memberi selamat",
+      "contoh": {
+        "hanzi": "朋友们来庆贺他的生日。",
+        "pinyin": "Péngyoumen lái qìnghè tā de shēngrì.",
+        "arti": "Teman-teman datang merayakan ulang tahunnya."
+      },
+      "audio": "kata/5e86-8d3a"
+    },
+    {
+      "hanzi": "喜庆",
+      "pinyin": "xǐqìng",
+      "arti": "meriah dan membahagiakan",
+      "contoh": {
+        "hanzi": "红色看起来很喜庆。",
+        "pinyin": "Hóngsè kàn qǐlái hěn xǐqìng.",
+        "arti": "Warna merah tampak meriah."
+      }
+    },
+    {
+      "hanzi": "嘉年华",
+      "pinyin": "jiāniánhuá",
+      "arti": "karnaval",
+      "contoh": {
+        "hanzi": "海边每年都有嘉年华。",
+        "pinyin": "Hǎibiān měi nián dōu yǒu jiāniánhuá.",
+        "arti": "Di pantai setiap tahun ada karnaval."
+      }
+    },
+    {
+      "hanzi": "吉利",
+      "pinyin": "jílì",
+      "arti": "membawa hoki",
+      "contoh": {
+        "hanzi": "很多人觉得“八”很吉利。",
+        "pinyin": "Hěn duō rén juéde “Bā” hěn jílì.",
+        "arti": "Banyak orang menganggap “delapan” membawa hoki."
+      }
+    },
+    {
+      "hanzi": "吉祥物",
+      "pinyin": "jíxiángwù",
+      "arti": "maskot",
+      "contoh": {
+        "hanzi": "熊猫是这次比赛的吉祥物。",
+        "pinyin": "Xióngmāo shì zhè cì bǐsài de jíxiángwù.",
+        "arti": "Panda adalah maskot pertandingan ini."
+      }
+    },
+    {
+      "hanzi": "福气",
+      "pinyin": "fúqi",
+      "arti": "rezeki; nasib baik",
+      "contoh": {
+        "hanzi": "有这样的女儿是你的福气。",
+        "pinyin": "Yǒu zhèyàng de nǚ'ér shì nǐ de fúqi.",
+        "arti": "Punya anak perempuan seperti ini adalah nasib baikmu."
+      },
+      "audio": "kata/798f-6c14"
+    },
+    {
+      "hanzi": "忌讳",
+      "pinyin": "jìhuì",
+      "arti": "pantangan; tabu",
+      "contoh": {
+        "hanzi": "送礼物有很多忌讳。",
+        "pinyin": "Sòng lǐwù yǒu hěn duō jìhuì.",
+        "arti": "Memberi hadiah punya banyak pantangan."
+      }
+    },
+    {
+      "hanzi": "禁忌",
+      "pinyin": "jìnjì",
+      "arti": "larangan adat",
+      "contoh": {
+        "hanzi": "你知道过年有什么禁忌吗？",
+        "pinyin": "Nǐ zhīdào guònián yǒu shénme jìnjì ma?",
+        "arti": "Tahukah kamu larangan adat saat tahun baru?"
+      }
+    },
+    {
+      "hanzi": "兆头",
+      "pinyin": "zhàotou",
+      "arti": "pertanda",
+      "contoh": {
+        "hanzi": "下雪是好兆头。",
+        "pinyin": "Xiàxuě shì hǎo zhàotou.",
+        "arti": "Turun salju itu pertanda baik."
+      }
+    },
+    {
+      "hanzi": "占卜",
+      "pinyin": "zhānbǔ",
+      "arti": "meramal",
+      "contoh": {
+        "hanzi": "古代人用骨头占卜。",
+        "pinyin": "Gǔdài rén yòng gǔtou zhānbǔ.",
+        "arti": "Orang zaman kuno meramal dengan tulang."
+      }
+    },
+    {
+      "hanzi": "风水",
+      "pinyin": "fēngshuǐ",
+      "arti": "feng shui",
+      "contoh": {
+        "hanzi": "他说这套房子风水很好。",
+        "pinyin": "Tā shuō zhè tào fángzi fēngshuǐ hěn hǎo.",
+        "arti": "Katanya feng shui rumah ini bagus."
+      }
+    },
+    {
+      "hanzi": "保佑",
+      "pinyin": "bǎoyòu",
+      "arti": "melindungi (oleh dewa)",
+      "contoh": {
+        "hanzi": "奶奶说祖先会保佑我们。",
+        "pinyin": "Nǎinai shuō zǔxiān huì bǎoyòu wǒmen.",
+        "arti": "Kata nenek, leluhur akan melindungi kita."
+      }
+    },
+    {
+      "hanzi": "迷信",
+      "pinyin": "míxìn",
+      "arti": "takhayul",
+      "contoh": {
+        "hanzi": "他不相信这些迷信。",
+        "pinyin": "Tā bù xiāngxìn zhèxiē míxìn.",
+        "arti": "Dia tidak percaya takhayul ini."
+      },
+      "audio": "kata/8ff7-4fe1"
+    },
+    {
+      "hanzi": "菩萨",
+      "pinyin": "púsà",
+      "arti": "bodhisatwa",
+      "contoh": {
+        "hanzi": "奶奶每天拜菩萨。",
+        "pinyin": "Nǎinai měitiān bài púsà.",
+        "arti": "Nenek bersembahyang kepada bodhisatwa setiap hari."
+      }
+    },
+    {
+      "hanzi": "佛",
+      "pinyin": "fó",
+      "arti": "Buddha",
+      "contoh": {
+        "hanzi": "寺庙里有一座大佛。",
+        "pinyin": "Sìmiào li yǒu yí zuò dà fó.",
+        "arti": "Di kuil ada patung Buddha besar."
+      },
+      "audio": "suku/fo2"
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "id": "langit-cuaca",
+  "judul": "Cuaca dan waktu hari",
+  "ringkasan": "Hujan es, badai, gerah, senja, dan fajar.",
+  "tataBahasa": [
+    {
+      "judul": "Sebentar lagi dengan 眼看",
+      "pola": "眼看 + 就要 + kejadian + 了",
+      "isi": "眼看 menyatakan sesuatu akan segera terjadi menurut tanda yang terlihat.",
+      "contoh": [
+        {
+          "hanzi": "眼看就要下雨了，快走吧。",
+          "pinyin": "Yǎnkàn jiùyào xià yǔ le, kuài zǒu ba.",
+          "arti": "Sebentar lagi hujan, ayo cepat jalan."
+        },
+        {
+          "hanzi": "眼看天就要黑了。",
+          "pinyin": "Yǎnkàn tiān jiùyào hēi le.",
+          "arti": "Sebentar lagi hari gelap."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "冰雹",
+      "pinyin": "bīngbáo",
+      "arti": "hujan es",
+      "contoh": {
+        "hanzi": "昨天下了一场冰雹。",
+        "pinyin": "Zuótiān xià le yì chǎng bīngbáo.",
+        "arti": "Kemarin turun hujan es."
+      }
+    },
+    {
+      "hanzi": "暴风骤雨",
+      "pinyin": "bàofēng-zhòuyǔ",
+      "arti": "hujan badai",
+      "contoh": {
+        "hanzi": "突然来了一场暴风骤雨。",
+        "pinyin": "Tūrán lái le yì chǎng bàofēng-zhòuyǔ.",
+        "arti": "Tiba-tiba datang hujan badai."
+      },
+      "audio": "kata/66b4-98ce-9aa4-96e8"
+    },
+    {
+      "hanzi": "风暴",
+      "pinyin": "fēngbào",
+      "arti": "badai",
+      "contoh": {
+        "hanzi": "海上有风暴，船不能出发。",
+        "pinyin": "Hǎi shang yǒu fēngbào, chuán bù néng chūfā.",
+        "arti": "Di laut ada badai, kapal tidak bisa berangkat."
+      },
+      "audio": "kata/98ce-66b4"
+    },
+    {
+      "hanzi": "风沙",
+      "pinyin": "fēngshā",
+      "arti": "angin berpasir",
+      "contoh": {
+        "hanzi": "北方春天风沙很大。",
+        "pinyin": "Běifāng chūntiān fēngshā hěn dà.",
+        "arti": "Di utara, musim semi banyak angin berpasir."
+      },
+      "audio": "kata/98ce-6c99"
+    },
+    {
+      "hanzi": "霜",
+      "pinyin": "shuāng",
+      "arti": "embun beku",
+      "contoh": {
+        "hanzi": "早上草上有一层霜。",
+        "pinyin": "Zǎoshang cǎo shang yǒu yì céng shuāng.",
+        "arti": "Pagi hari ada lapisan embun beku di rumput."
+      },
+      "audio": "suku/shuang1"
+    },
+    {
+      "hanzi": "瑞雪",
+      "pinyin": "ruìxuě",
+      "arti": "salju pembawa berkah",
+      "contoh": {
+        "hanzi": "过年时下了一场瑞雪。",
+        "pinyin": "Guònián shí xià le yì chǎng ruìxuě.",
+        "arti": "Saat tahun baru turun salju pembawa berkah."
+      },
+      "audio": "kata/745e-96ea"
+    },
+    {
+      "hanzi": "冰天雪地",
+      "pinyin": "bīngtiān-xuědì",
+      "arti": "serba es dan salju",
+      "contoh": {
+        "hanzi": "孩子们在冰天雪地里玩儿。",
+        "pinyin": "Háizimen zài bīngtiān-xuědì li wánr.",
+        "arti": "Anak-anak bermain di tengah es dan salju."
+      }
+    },
+    {
+      "hanzi": "刺骨",
+      "pinyin": "cìgǔ",
+      "arti": "menusuk tulang",
+      "contoh": {
+        "hanzi": "冬天的风冷得刺骨。",
+        "pinyin": "Dōngtiān de fēng lěng de cìgǔ.",
+        "arti": "Angin musim dingin menusuk tulang."
+      }
+    },
+    {
+      "hanzi": "烈日",
+      "pinyin": "lièrì",
+      "arti": "terik matahari",
+      "contoh": {
+        "hanzi": "工人在烈日下工作。",
+        "pinyin": "Gōngrén zài lièrì xià gōngzuò.",
+        "arti": "Pekerja bekerja di bawah terik matahari."
+      }
+    },
+    {
+      "hanzi": "闷热",
+      "pinyin": "mēnrè",
+      "arti": "gerah",
+      "contoh": {
+        "hanzi": "今天又闷热又没有风。",
+        "pinyin": "Jīntiān yòu mēnrè yòu méi yǒu fēng.",
+        "arti": "Hari ini gerah dan tidak ada angin."
+      }
+    },
+    {
+      "hanzi": "潮",
+      "pinyin": "cháo",
+      "arti": "lembap; pasang",
+      "contoh": {
+        "hanzi": "下雨天衣服有点儿潮。",
+        "pinyin": "Xià yǔ tiān yīfu yǒudiǎnr cháo.",
+        "arti": "Saat hujan baju agak lembap."
+      },
+      "audio": "suku/chao2"
+    },
+    {
+      "hanzi": "湿润",
+      "pinyin": "shīrùn",
+      "arti": "lembap segar",
+      "contoh": {
+        "hanzi": "南方的空气很湿润。",
+        "pinyin": "Nánfāng de kōngqì hěn shīrùn.",
+        "arti": "Udara di selatan lembap."
+      },
+      "audio": "kata/6e7f-6da6"
+    },
+    {
+      "hanzi": "凉爽",
+      "pinyin": "liángshuǎng",
+      "arti": "sejuk",
+      "contoh": {
+        "hanzi": "秋天的天气很凉爽。",
+        "pinyin": "Qiūtiān de tiānqì hěn liángshuǎng.",
+        "arti": "Cuaca musim gugur sejuk."
+      }
+    },
+    {
+      "hanzi": "清凉",
+      "pinyin": "qīngliáng",
+      "arti": "segar dan dingin",
+      "contoh": {
+        "hanzi": "海边的风很清凉。",
+        "pinyin": "Hǎibiān de fēng hěn qīngliáng.",
+        "arti": "Angin di tepi laut segar."
+      }
+    },
+    {
+      "hanzi": "风和日丽",
+      "pinyin": "fēnghé-rìlì",
+      "arti": "cerah dan berangin sepoi",
+      "contoh": {
+        "hanzi": "今天风和日丽，我们去爬山吧。",
+        "pinyin": "Jīntiān fēnghé-rìlì, wǒmen qù páshān ba.",
+        "arti": "Hari ini cerah, ayo mendaki gunung."
+      }
+    },
+    {
+      "hanzi": "乌云",
+      "pinyin": "wūyún",
+      "arti": "awan mendung",
+      "contoh": {
+        "hanzi": "天上都是乌云，快下雨了。",
+        "pinyin": "Tiān shang dōu shì wūyún, kuài xià yǔ le.",
+        "arti": "Langit penuh awan mendung, sebentar lagi hujan."
+      },
+      "audio": "kata/4e4c-4e91"
+    },
+    {
+      "hanzi": "寒带",
+      "pinyin": "hándài",
+      "arti": "zona kutub",
+      "contoh": {
+        "hanzi": "这种动物生活在寒带。",
+        "pinyin": "Zhè zhǒng dòngwù shēnghuó zài hándài.",
+        "arti": "Hewan ini hidup di zona kutub."
+      }
+    },
+    {
+      "hanzi": "热带",
+      "pinyin": "rèdài",
+      "arti": "tropis",
+      "contoh": {
+        "hanzi": "这里是热带，没有冬天。",
+        "pinyin": "Zhèlǐ shì rèdài, méi yǒu dōngtiān.",
+        "arti": "Di sini daerah tropis, tidak ada musim dingin."
+      },
+      "audio": "kata/70ed-5e26"
+    },
+    {
+      "hanzi": "温带",
+      "pinyin": "wēndài",
+      "arti": "daerah beriklim sedang",
+      "contoh": {
+        "hanzi": "温带有四个季节。",
+        "pinyin": "Wēndài yǒu sì gè jìjié.",
+        "arti": "Daerah beriklim sedang punya empat musim."
+      },
+      "audio": "kata/6e29-5e26"
+    },
+    {
+      "hanzi": "温差",
+      "pinyin": "wēnchā",
+      "arti": "selisih suhu",
+      "contoh": {
+        "hanzi": "这里白天和晚上的温差很大。",
+        "pinyin": "Zhèlǐ báitiān hé wǎnshang de wēnchā hěn dà.",
+        "arti": "Selisih suhu siang dan malam di sini besar."
+      }
+    },
+    {
+      "hanzi": "降临",
+      "pinyin": "jiànglín",
+      "arti": "tiba; turun (malam)",
+      "contoh": {
+        "hanzi": "夜晚降临了，路上很安静。",
+        "pinyin": "Yèwǎn jiànglín le, lù shang hěn ānjìng.",
+        "arti": "Malam tiba, jalanan sunyi."
+      },
+      "audio": "kata/964d-4e34"
+    },
+    {
+      "hanzi": "黎明",
+      "pinyin": "límíng",
+      "arti": "fajar",
+      "contoh": {
+        "hanzi": "他在黎明前就出发了。",
+        "pinyin": "Tā zài límíng qián jiù chūfā le.",
+        "arti": "Dia berangkat sebelum fajar."
+      },
+      "audio": "kata/9ece-660e"
+    },
+    {
+      "hanzi": "曙光",
+      "pinyin": "shǔguāng",
+      "arti": "cahaya fajar; harapan",
+      "contoh": {
+        "hanzi": "东方出现了曙光。",
+        "pinyin": "Dōngfāng chūxiàn le shǔguāng.",
+        "arti": "Cahaya fajar muncul di timur."
+      }
+    },
+    {
+      "hanzi": "旭日",
+      "pinyin": "xùrì",
+      "arti": "matahari terbit",
+      "contoh": {
+        "hanzi": "我们在山上看旭日。",
+        "pinyin": "Wǒmen zài shān shang kàn xùrì.",
+        "arti": "Kami melihat matahari terbit di gunung."
+      }
+    },
+    {
+      "hanzi": "黄昏",
+      "pinyin": "huánghūn",
+      "arti": "senja",
+      "contoh": {
+        "hanzi": "黄昏时，海边的景色最美。",
+        "pinyin": "Huánghūn shí, hǎibiān de jǐngsè zuì měi.",
+        "arti": "Saat senja, pemandangan pantai paling indah."
+      },
+      "audio": "kata/9ec4-660f"
+    },
+    {
+      "hanzi": "夕阳",
+      "pinyin": "xīyáng",
+      "arti": "matahari terbenam",
+      "contoh": {
+        "hanzi": "夕阳把湖水照成了红色。",
+        "pinyin": "Xīyáng bǎ húshuǐ zhào chéng le hóngsè.",
+        "arti": "Matahari terbenam memerahkan air danau."
+      }
+    },
+    {
+      "hanzi": "晚霞",
+      "pinyin": "wǎnxiá",
+      "arti": "lembayung senja",
+      "contoh": {
+        "hanzi": "今天的晚霞真漂亮。",
+        "pinyin": "Jīntiān de wǎnxiá zhēn piàoliang.",
+        "arti": "Lembayung senja hari ini indah sekali."
+      }
+    },
+    {
+      "hanzi": "盛夏",
+      "pinyin": "shèngxià",
+      "arti": "puncak musim panas",
+      "contoh": {
+        "hanzi": "盛夏的时候，海边人很多。",
+        "pinyin": "Shèngxià de shíhou, hǎibiān rén hěn duō.",
+        "arti": "Pada puncak musim panas, pantai ramai."
+      }
+    },
+    {
+      "hanzi": "新春",
+      "pinyin": "xīnchūn",
+      "arti": "awal musim semi; tahun baru",
+      "contoh": {
+        "hanzi": "祝大家新春快乐！",
+        "pinyin": "Zhù dàjiā xīnchūn kuàilè!",
+        "arti": "Selamat tahun baru untuk semua!"
+      }
+    }
+  ]
+}

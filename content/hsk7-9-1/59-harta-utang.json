@@ -1,0 +1,350 @@
+{
+  "id": "harta-utang",
+  "judul": "Harta dan utang",
+  "ringkasan": "Menabung, berutang, kaya, miskin, dan nafkah.",
+  "tataBahasa": [
+    {
+      "judul": "Berutang dengan 欠",
+      "pola": "欠 + orang + jumlah",
+      "isi": "欠 diikuti orang yang memberi utang, lalu jumlahnya. Bisa juga untuk utang budi.",
+      "contoh": [
+        {
+          "hanzi": "我欠他一百块钱。",
+          "pinyin": "Wǒ qiàn tā yìbǎi kuài qián.",
+          "arti": "Saya berutang seratus yuan kepadanya."
+        },
+        {
+          "hanzi": "你还欠我一顿饭呢。",
+          "pinyin": "Nǐ hái qiàn wǒ yí dùn fàn ne.",
+          "arti": "Kamu masih berutang traktiran kepada saya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "积蓄",
+      "pinyin": "jīxù",
+      "arti": "tabungan",
+      "contoh": {
+        "hanzi": "他用全部积蓄买了房子。",
+        "pinyin": "Tā yòng quánbù jīxù mǎi le fángzi.",
+        "arti": "Dia membeli rumah dengan seluruh tabungannya."
+      }
+    },
+    {
+      "hanzi": "积攒",
+      "pinyin": "jīzǎn",
+      "arti": "mengumpulkan sedikit demi sedikit",
+      "contoh": {
+        "hanzi": "她积攒了很多邮票。",
+        "pinyin": "Tā jīzǎn le hěn duō yóupiào.",
+        "arti": "Dia mengumpulkan banyak prangko."
+      }
+    },
+    {
+      "hanzi": "攒",
+      "pinyin": "zǎn",
+      "arti": "menabung",
+      "contoh": {
+        "hanzi": "我在攒钱买车。",
+        "pinyin": "Wǒ zài zǎn qián mǎi chē.",
+        "arti": "Saya sedang menabung untuk membeli mobil."
+      },
+      "audio": "suku/zan3"
+    },
+    {
+      "hanzi": "债",
+      "pinyin": "zhài",
+      "arti": "utang",
+      "contoh": {
+        "hanzi": "他三年才还完债。",
+        "pinyin": "Tā sān nián cái huán wán zhài.",
+        "arti": "Dia baru melunasi utang setelah tiga tahun."
+      },
+      "audio": "suku/zhai4"
+    },
+    {
+      "hanzi": "债务",
+      "pinyin": "zhàiwù",
+      "arti": "kewajiban utang",
+      "contoh": {
+        "hanzi": "公司有很多债务。",
+        "pinyin": "Gōngsī yǒu hěn duō zhàiwù.",
+        "arti": "Perusahaan punya banyak utang."
+      },
+      "audio": "kata/503a-52a1"
+    },
+    {
+      "hanzi": "欠条",
+      "pinyin": "qiàntiáo",
+      "arti": "surat pengakuan utang",
+      "contoh": {
+        "hanzi": "他给我写了一张欠条。",
+        "pinyin": "Tā gěi wǒ xiě le yì zhāng qiàntiáo.",
+        "arti": "Dia menulis surat pengakuan utang untuk saya."
+      }
+    },
+    {
+      "hanzi": "借条",
+      "pinyin": "jiètiáo",
+      "arti": "bon pinjaman",
+      "contoh": {
+        "hanzi": "借钱时最好写借条。",
+        "pinyin": "Jiè qián shí zuìhǎo xiě jiètiáo.",
+        "arti": "Saat meminjam uang sebaiknya menulis bon."
+      }
+    },
+    {
+      "hanzi": "借用",
+      "pinyin": "jièyòng",
+      "arti": "meminjam pakai",
+      "contoh": {
+        "hanzi": "我可以借用一下你的笔吗？",
+        "pinyin": "Wǒ kěyǐ jièyòng yíxià nǐ de bǐ ma?",
+        "arti": "Boleh saya pinjam pulpenmu?"
+      }
+    },
+    {
+      "hanzi": "贫穷",
+      "pinyin": "pínqióng",
+      "arti": "miskin",
+      "contoh": {
+        "hanzi": "他出生在一个贫穷的家庭。",
+        "pinyin": "Tā chūshēng zài yí gè pínqióng de jiātíng.",
+        "arti": "Dia lahir di keluarga miskin."
+      },
+      "audio": "kata/8d2b-7a77"
+    },
+    {
+      "hanzi": "贫乏",
+      "pinyin": "pínfá",
+      "arti": "kekurangan; miskin (isi)",
+      "contoh": {
+        "hanzi": "他的生活很贫乏。",
+        "pinyin": "Tā de shēnghuó hěn pínfá.",
+        "arti": "Hidupnya serba kurang."
+      },
+      "audio": "kata/8d2b-4e4f"
+    },
+    {
+      "hanzi": "富豪",
+      "pinyin": "fùháo",
+      "arti": "orang superkaya",
+      "contoh": {
+        "hanzi": "这座别墅是一位富豪的。",
+        "pinyin": "Zhè zuò biéshù shì yí wèi fùháo de.",
+        "arti": "Vila ini milik orang superkaya."
+      }
+    },
+    {
+      "hanzi": "富翁",
+      "pinyin": "fùwēng",
+      "arti": "hartawan",
+      "contoh": {
+        "hanzi": "他从农民变成了富翁。",
+        "pinyin": "Tā cóng nóngmín biàn chéng le fùwēng.",
+        "arti": "Dia berubah dari petani menjadi hartawan."
+      }
+    },
+    {
+      "hanzi": "富足",
+      "pinyin": "fùzú",
+      "arti": "berkecukupan",
+      "contoh": {
+        "hanzi": "他们过着富足的生活。",
+        "pinyin": "Tāmen guò zhe fùzú de shēnghuó.",
+        "arti": "Mereka hidup berkecukupan."
+      }
+    },
+    {
+      "hanzi": "阔绰",
+      "pinyin": "kuòchuò",
+      "arti": "royal",
+      "contoh": {
+        "hanzi": "他请客时很阔绰。",
+        "pinyin": "Tā qǐngkè shí hěn kuòchuò.",
+        "arti": "Dia royal saat menjamu orang."
+      }
+    },
+    {
+      "hanzi": "挥霍",
+      "pinyin": "huīhuò",
+      "arti": "menghamburkan uang",
+      "contoh": {
+        "hanzi": "他把父母的钱都挥霍完了。",
+        "pinyin": "Tā bǎ fùmǔ de qián dōu huīhuò wán le.",
+        "arti": "Dia menghamburkan semua uang orang tuanya."
+      },
+      "audio": "kata/6325-970d"
+    },
+    {
+      "hanzi": "本钱",
+      "pinyin": "běnqián",
+      "arti": "modal",
+      "contoh": {
+        "hanzi": "做生意需要本钱。",
+        "pinyin": "Zuò shēngyi xūyào běnqián.",
+        "arti": "Berdagang memerlukan modal."
+      },
+      "audio": "kata/672c-94b1"
+    },
+    {
+      "hanzi": "发财",
+      "pinyin": "fācái",
+      "arti": "menjadi kaya",
+      "contoh": {
+        "hanzi": "祝您新年发财！",
+        "pinyin": "Zhù nín xīnnián fācái!",
+        "arti": "Semoga tahun baru membawa rezeki!"
+      },
+      "audio": "kata/53d1-8d22"
+    },
+    {
+      "hanzi": "致富",
+      "pinyin": "zhìfù",
+      "arti": "meraih kemakmuran",
+      "contoh": {
+        "hanzi": "这个村子靠旅游致富。",
+        "pinyin": "Zhège cūnzi kào lǚyóu zhìfù.",
+        "arti": "Desa ini makmur berkat pariwisata."
+      },
+      "audio": "kata/81f4-5bcc"
+    },
+    {
+      "hanzi": "财力",
+      "pinyin": "cáilì",
+      "arti": "kemampuan finansial",
+      "contoh": {
+        "hanzi": "我们没有那么多财力。",
+        "pinyin": "Wǒmen méi yǒu nàme duō cáilì.",
+        "arti": "Kami tidak punya kemampuan finansial sebesar itu."
+      },
+      "audio": "kata/8d22-529b"
+    },
+    {
+      "hanzi": "租赁",
+      "pinyin": "zūlìn",
+      "arti": "sewa-menyewa",
+      "contoh": {
+        "hanzi": "这家公司做汽车租赁。",
+        "pinyin": "Zhè jiā gōngsī zuò qìchē zūlìn.",
+        "arti": "Perusahaan ini menyewakan mobil."
+      }
+    },
+    {
+      "hanzi": "押",
+      "pinyin": "yā",
+      "arti": "menjaminkan; menahan",
+      "contoh": {
+        "hanzi": "租车时要押身份证。",
+        "pinyin": "Zū chē shí yào yā shēnfènzhèng.",
+        "arti": "Saat menyewa mobil harus menjaminkan KTP."
+      },
+      "audio": "suku/ya1"
+    },
+    {
+      "hanzi": "抵押",
+      "pinyin": "dǐyā",
+      "arti": "menggadaikan",
+      "contoh": {
+        "hanzi": "他把房子抵押给了银行。",
+        "pinyin": "Tā bǎ fángzi dǐyā gěi le yínháng.",
+        "arti": "Dia menggadaikan rumahnya ke bank."
+      }
+    },
+    {
+      "hanzi": "倾家荡产",
+      "pinyin": "qīngjiā-dàngchǎn",
+      "arti": "bangkrut habis-habisan",
+      "contoh": {
+        "hanzi": "他因为赌博倾家荡产。",
+        "pinyin": "Tā yīnwèi dǔbó qīngjiā-dàngchǎn.",
+        "arti": "Dia bangkrut habis-habisan karena judi."
+      }
+    },
+    {
+      "hanzi": "家境",
+      "pinyin": "jiājìng",
+      "arti": "keadaan ekonomi keluarga",
+      "contoh": {
+        "hanzi": "他家境不好，很早就工作了。",
+        "pinyin": "Tā jiājìng bù hǎo, hěn zǎo jiù gōngzuò le.",
+        "arti": "Ekonomi keluarganya lemah, dia bekerja sejak muda."
+      }
+    },
+    {
+      "hanzi": "谋生",
+      "pinyin": "móushēng",
+      "arti": "mencari nafkah",
+      "contoh": {
+        "hanzi": "他靠画画儿谋生。",
+        "pinyin": "Tā kào huà huàr móushēng.",
+        "arti": "Dia mencari nafkah dengan melukis."
+      }
+    },
+    {
+      "hanzi": "饭碗",
+      "pinyin": "fànwǎn",
+      "arti": "mata pencaharian; mangkuk nasi",
+      "contoh": {
+        "hanzi": "他怕丢了饭碗。",
+        "pinyin": "Tā pà diū le fànwǎn.",
+        "arti": "Dia takut kehilangan pekerjaan."
+      },
+      "audio": "kata/996d-7897"
+    },
+    {
+      "hanzi": "年薪",
+      "pinyin": "niánxīn",
+      "arti": "gaji setahun",
+      "contoh": {
+        "hanzi": "他的年薪有三十万。",
+        "pinyin": "Tā de niánxīn yǒu sānshí wàn.",
+        "arti": "Gajinya setahun tiga ratus ribu."
+      }
+    },
+    {
+      "hanzi": "薪酬",
+      "pinyin": "xīnchóu",
+      "arti": "gaji dan tunjangan",
+      "contoh": {
+        "hanzi": "这份工作的薪酬很高。",
+        "pinyin": "Zhè fèn gōngzuò de xīnchóu hěn gāo.",
+        "arti": "Gaji pekerjaan ini tinggi."
+      }
+    },
+    {
+      "hanzi": "报酬",
+      "pinyin": "bàochou",
+      "arti": "imbalan",
+      "contoh": {
+        "hanzi": "他帮助别人，从不要报酬。",
+        "pinyin": "Tā bāngzhù biérén, cóng bú yào bàochou.",
+        "arti": "Dia membantu orang tanpa meminta imbalan."
+      },
+      "audio": "kata/62a5-916c"
+    },
+    {
+      "hanzi": "存货",
+      "pinyin": "cúnhuò",
+      "arti": "stok barang",
+      "contoh": {
+        "hanzi": "店里的存货不多了。",
+        "pinyin": "Diàn li de cúnhuò bù duō le.",
+        "arti": "Stok di toko tinggal sedikit."
+      }
+    },
+    {
+      "hanzi": "折合",
+      "pinyin": "zhéhé",
+      "arti": "setara dengan (kurs)",
+      "contoh": {
+        "hanzi": "一百块折合多少美元？",
+        "pinyin": "Yìbǎi kuài zhéhé duōshao měiyuán?",
+        "arti": "Seratus yuan setara berapa dolar?"
+      },
+      "audio": "kata/6298-5408"
+    }
+  ]
+}

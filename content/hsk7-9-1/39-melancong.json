@@ -1,0 +1,348 @@
+{
+  "id": "melancong",
+  "judul": "Melancong",
+  "ringkasan": "Berangkat, berkemah, menyusuri kota, dan kembali.",
+  "tataBahasa": [
+    {
+      "judul": "Mulai dari dengan 打",
+      "pola": "打 + tempat atau waktu",
+      "isi": "Dalam percakapan, 打 bisa berarti “dari, sejak”, sama dengan 从.",
+      "contoh": [
+        {
+          "hanzi": "你打哪儿来？",
+          "pinyin": "Nǐ dǎ nǎr lái?",
+          "arti": "Kamu dari mana?"
+        },
+        {
+          "hanzi": "打明天起，我每天跑步。",
+          "pinyin": "Dǎ míngtiān qǐ, wǒ měitiān pǎobù.",
+          "arti": "Mulai besok saya berlari setiap hari."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "启程",
+      "pinyin": "qǐchéng",
+      "arti": "memulai perjalanan",
+      "contoh": {
+        "hanzi": "我们明天早上启程。",
+        "pinyin": "Wǒmen míngtiān zǎoshang qǐchéng.",
+        "arti": "Kami memulai perjalanan besok pagi."
+      },
+      "audio": "kata/542f-7a0b"
+    },
+    {
+      "hanzi": "起程",
+      "pinyin": "qǐchéng",
+      "arti": "bertolak",
+      "contoh": {
+        "hanzi": "他们今天起程去上海。",
+        "pinyin": "Tāmen jīntiān qǐchéng qù Shànghǎi.",
+        "arti": "Hari ini mereka bertolak ke Shanghai."
+      }
+    },
+    {
+      "hanzi": "动身",
+      "pinyin": "dòngshēn",
+      "arti": "berangkat",
+      "contoh": {
+        "hanzi": "时间不早了，我们动身吧。",
+        "pinyin": "Shíjiān bù zǎo le, wǒmen dòngshēn ba.",
+        "arti": "Sudah siang, ayo berangkat."
+      },
+      "audio": "kata/52a8-8eab"
+    },
+    {
+      "hanzi": "游船",
+      "pinyin": "yóuchuán",
+      "arti": "kapal wisata",
+      "contoh": {
+        "hanzi": "我们坐游船看夜景。",
+        "pinyin": "Wǒmen zuò yóuchuán kàn yèjǐng.",
+        "arti": "Kami melihat pemandangan malam dari kapal wisata."
+      }
+    },
+    {
+      "hanzi": "漫游",
+      "pinyin": "mànyóu",
+      "arti": "berkelana; roaming",
+      "contoh": {
+        "hanzi": "他一个人漫游世界。",
+        "pinyin": "Tā yí gè rén mànyóu shìjiè.",
+        "arti": "Dia berkelana keliling dunia sendirian."
+      }
+    },
+    {
+      "hanzi": "郊游",
+      "pinyin": "jiāoyóu",
+      "arti": "tamasya ke luar kota",
+      "contoh": {
+        "hanzi": "春天学校组织郊游。",
+        "pinyin": "Chūntiān xuéxiào zǔzhī jiāoyóu.",
+        "arti": "Musim semi sekolah mengadakan tamasya."
+      }
+    },
+    {
+      "hanzi": "露营",
+      "pinyin": "lùyíng",
+      "arti": "berkemah",
+      "contoh": {
+        "hanzi": "周末我们去山里露营。",
+        "pinyin": "Zhōumò wǒmen qù shān li lùyíng.",
+        "arti": "Akhir pekan kami berkemah di gunung."
+      }
+    },
+    {
+      "hanzi": "路途",
+      "pinyin": "lùtú",
+      "arti": "perjalanan",
+      "contoh": {
+        "hanzi": "回老家的路途很远。",
+        "pinyin": "Huí lǎojiā de lùtú hěn yuǎn.",
+        "arti": "Perjalanan pulang kampung sangat jauh."
+      }
+    },
+    {
+      "hanzi": "沿途",
+      "pinyin": "yántú",
+      "arti": "sepanjang perjalanan",
+      "contoh": {
+        "hanzi": "沿途的风景真美。",
+        "pinyin": "Yántú de fēngjǐng zhēn měi.",
+        "arti": "Pemandangan sepanjang perjalanan indah sekali."
+      },
+      "audio": "kata/6cbf-9014"
+    },
+    {
+      "hanzi": "风景线",
+      "pinyin": "fēngjǐngxiàn",
+      "arti": "pemandangan khas",
+      "contoh": {
+        "hanzi": "他们成了城市的一道风景线。",
+        "pinyin": "Tāmen chéng le chéngshì de yí dào fēngjǐngxiàn.",
+        "arti": "Mereka menjadi pemandangan khas kota."
+      }
+    },
+    {
+      "hanzi": "风情",
+      "pinyin": "fēngqíng",
+      "arti": "suasana khas daerah",
+      "contoh": {
+        "hanzi": "这里有浓浓的南方风情。",
+        "pinyin": "Zhèlǐ yǒu nóng nóng de nánfāng fēngqíng.",
+        "arti": "Di sini terasa suasana khas selatan."
+      }
+    },
+    {
+      "hanzi": "风土人情",
+      "pinyin": "fēngtǔ-rénqíng",
+      "arti": "adat dan kebiasaan setempat",
+      "contoh": {
+        "hanzi": "我想了解当地的风土人情。",
+        "pinyin": "Wǒ xiǎng liǎojiě dāngdì de fēngtǔ-rénqíng.",
+        "arti": "Saya ingin mengenal adat kebiasaan setempat."
+      }
+    },
+    {
+      "hanzi": "乡下",
+      "pinyin": "xiāngxia",
+      "arti": "desa; kampung",
+      "contoh": {
+        "hanzi": "爷爷奶奶住在乡下。",
+        "pinyin": "Yéye nǎinai zhù zài xiāngxia.",
+        "arti": "Kakek dan nenek tinggal di desa."
+      },
+      "audio": "kata/4e61-4e0b"
+    },
+    {
+      "hanzi": "街坊",
+      "pinyin": "jiēfang",
+      "arti": "tetangga sekitar",
+      "contoh": {
+        "hanzi": "街坊都认识他。",
+        "pinyin": "Jiēfang dōu rènshi tā.",
+        "arti": "Semua tetangga mengenalnya."
+      },
+      "audio": "kata/8857-574a"
+    },
+    {
+      "hanzi": "巷",
+      "pinyin": "xiàng",
+      "arti": "gang",
+      "contoh": {
+        "hanzi": "他家在一条小巷里。",
+        "pinyin": "Tā jiā zài yì tiáo xiǎo xiàng li.",
+        "arti": "Rumahnya di sebuah gang kecil."
+      },
+      "audio": "suku/xiang4"
+    },
+    {
+      "hanzi": "大街小巷",
+      "pinyin": "dàjiē-xiǎoxiàng",
+      "arti": "seluruh pelosok kota",
+      "contoh": {
+        "hanzi": "大街小巷都是人。",
+        "pinyin": "Dàjiē-xiǎoxiàng dōu shì rén.",
+        "arti": "Seluruh pelosok kota penuh orang."
+      }
+    },
+    {
+      "hanzi": "四通八达",
+      "pinyin": "sìtōng-bādá",
+      "arti": "terhubung ke segala arah",
+      "contoh": {
+        "hanzi": "这里的地铁四通八达。",
+        "pinyin": "Zhèlǐ de dìtiě sìtōng-bādá.",
+        "arti": "Kereta bawah tanah di sini terhubung ke segala arah."
+      }
+    },
+    {
+      "hanzi": "抵",
+      "pinyin": "dǐ",
+      "arti": "tiba; menahan",
+      "contoh": {
+        "hanzi": "飞机晚上八点抵京。",
+        "pinyin": "Fēijī wǎnshang bā diǎn dǐ Jīng.",
+        "arti": "Pesawat tiba di Beijing jam delapan malam."
+      },
+      "audio": "suku/di3"
+    },
+    {
+      "hanzi": "临近",
+      "pinyin": "línjìn",
+      "arti": "mendekati",
+      "contoh": {
+        "hanzi": "临近春节，车票很难买。",
+        "pinyin": "Línjìn Chūnjié, chēpiào hěn nán mǎi.",
+        "arti": "Mendekati Imlek, tiket sulit dibeli."
+      },
+      "audio": "kata/4e34-8fd1"
+    },
+    {
+      "hanzi": "去处",
+      "pinyin": "qùchù",
+      "arti": "tempat tujuan",
+      "contoh": {
+        "hanzi": "周末公园是个好去处。",
+        "pinyin": "Zhōumò gōngyuán shì gè hǎo qùchù.",
+        "arti": "Akhir pekan taman menjadi tujuan yang bagus."
+      }
+    },
+    {
+      "hanzi": "穿越",
+      "pinyin": "chuānyuè",
+      "arti": "melintasi; menembus",
+      "contoh": {
+        "hanzi": "他们徒步穿越了沙漠。",
+        "pinyin": "Tāmen túbù chuānyuè le shāmò.",
+        "arti": "Mereka melintasi gurun dengan berjalan kaki."
+      }
+    },
+    {
+      "hanzi": "重返",
+      "pinyin": "chóngfǎn",
+      "arti": "kembali lagi ke",
+      "contoh": {
+        "hanzi": "十年后，他重返学校。",
+        "pinyin": "Shí nián hòu, tā chóngfǎn xuéxiào.",
+        "arti": "Sepuluh tahun kemudian dia kembali ke sekolah."
+      }
+    },
+    {
+      "hanzi": "归来",
+      "pinyin": "guīlái",
+      "arti": "kembali pulang",
+      "contoh": {
+        "hanzi": "妈妈等着儿子归来。",
+        "pinyin": "Māma děng zhe érzi guīlái.",
+        "arti": "Ibu menunggu putranya pulang."
+      }
+    },
+    {
+      "hanzi": "来回",
+      "pinyin": "láihuí",
+      "arti": "pulang pergi; bolak-balik",
+      "contoh": {
+        "hanzi": "来回的飞机票是三千块。",
+        "pinyin": "Láihuí de fēijī piào shì sānqiān kuài.",
+        "arti": "Tiket pesawat pulang pergi tiga ribu yuan."
+      },
+      "audio": "kata/6765-56de"
+    },
+    {
+      "hanzi": "指南",
+      "pinyin": "zhǐnán",
+      "arti": "panduan",
+      "contoh": {
+        "hanzi": "出发前我看了旅行指南。",
+        "pinyin": "Chūfā qián wǒ kàn le lǚxíng zhǐnán.",
+        "arti": "Sebelum berangkat saya membaca panduan wisata."
+      }
+    },
+    {
+      "hanzi": "向导",
+      "pinyin": "xiàngdǎo",
+      "arti": "pemandu",
+      "contoh": {
+        "hanzi": "我们在山里请了一位向导。",
+        "pinyin": "Wǒmen zài shān li qǐng le yí wèi xiàngdǎo.",
+        "arti": "Kami menyewa pemandu di gunung."
+      },
+      "audio": "kata/5411-5bfc"
+    },
+    {
+      "hanzi": "探险",
+      "pinyin": "tànxiǎn",
+      "arti": "berpetualang; ekspedisi",
+      "contoh": {
+        "hanzi": "他们去南极探险。",
+        "pinyin": "Tāmen qù Nánjí tànxiǎn.",
+        "arti": "Mereka berekspedisi ke Antartika."
+      }
+    },
+    {
+      "hanzi": "迷失",
+      "pinyin": "míshī",
+      "arti": "tersesat",
+      "contoh": {
+        "hanzi": "他们在森林里迷失了方向。",
+        "pinyin": "Tāmen zài sēnlín li míshī le fāngxiàng.",
+        "arti": "Mereka tersesat di hutan."
+      },
+      "audio": "kata/8ff7-5931"
+    },
+    {
+      "hanzi": "国土",
+      "pinyin": "guótǔ",
+      "arti": "wilayah negara",
+      "contoh": {
+        "hanzi": "中国的国土很大。",
+        "pinyin": "Zhōngguó de guótǔ hěn dà.",
+        "arti": "Wilayah Tiongkok sangat luas."
+      },
+      "audio": "kata/56fd-571f"
+    },
+    {
+      "hanzi": "境内",
+      "pinyin": "jìngnèi",
+      "arti": "di dalam wilayah",
+      "contoh": {
+        "hanzi": "这条河在中国境内。",
+        "pinyin": "Zhè tiáo hé zài Zhōngguó jìngnèi.",
+        "arti": "Sungai ini berada di wilayah Tiongkok."
+      }
+    },
+    {
+      "hanzi": "境外",
+      "pinyin": "jìngwài",
+      "arti": "di luar wilayah",
+      "contoh": {
+        "hanzi": "很多境外游客来这里旅游。",
+        "pinyin": "Hěn duō jìngwài yóukè lái zhèlǐ lǚyóu.",
+        "arti": "Banyak wisatawan luar negeri berwisata ke sini."
+      }
+    }
+  ]
+}

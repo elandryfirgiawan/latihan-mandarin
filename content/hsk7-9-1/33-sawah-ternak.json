@@ -1,0 +1,339 @@
+{
+  "id": "sawah-ternak",
+  "judul": "Ladang, ternak, dan ikan",
+  "ringkasan": "Membajak, memanen, memupuk, dan menangkap ikan.",
+  "tataBahasa": [
+    {
+      "judul": "Hidup dari dengan 以…为生",
+      "pola": "以 + pekerjaan + 为生 wéishēng",
+      "isi": "Pola ini menyebut sumber nafkah. 为 dibaca wéi.",
+      "contoh": [
+        {
+          "hanzi": "他们以种地为生。",
+          "pinyin": "Tāmen yǐ zhòng dì wéishēng.",
+          "arti": "Mereka hidup dari bertani."
+        },
+        {
+          "hanzi": "很多渔民以捕鱼为生。",
+          "pinyin": "Hěn duō yúmín yǐ bǔ yú wéishēng.",
+          "arti": "Banyak nelayan hidup dari menangkap ikan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "农场",
+      "pinyin": "nóngchǎng",
+      "arti": "lahan pertanian; ranch",
+      "contoh": {
+        "hanzi": "他在农场工作。",
+        "pinyin": "Tā zài nóngchǎng gōngzuò.",
+        "arti": "Dia bekerja di lahan pertanian."
+      },
+      "audio": "kata/519c-573a"
+    },
+    {
+      "hanzi": "耕",
+      "pinyin": "gēng",
+      "arti": "membajak",
+      "contoh": {
+        "hanzi": "春天农民开始耕地。",
+        "pinyin": "Chūntiān nóngmín kāishǐ gēng dì.",
+        "arti": "Musim semi petani mulai membajak."
+      },
+      "audio": "suku/geng1"
+    },
+    {
+      "hanzi": "耕地",
+      "pinyin": "gēngdì",
+      "arti": "lahan garapan",
+      "contoh": {
+        "hanzi": "这个地方的耕地很少。",
+        "pinyin": "Zhège dìfang de gēngdì hěn shǎo.",
+        "arti": "Lahan garapan di tempat ini sedikit."
+      },
+      "audio": "kata/8015-5730"
+    },
+    {
+      "hanzi": "耕耘",
+      "pinyin": "gēngyún",
+      "arti": "mengolah tanah; bekerja tekun",
+      "contoh": {
+        "hanzi": "他们在这块土地上辛勤耕耘。",
+        "pinyin": "Tāmen zài zhè kuài tǔdì shang xīnqín gēngyún.",
+        "arti": "Mereka tekun mengolah tanah ini."
+      }
+    },
+    {
+      "hanzi": "锄",
+      "pinyin": "chú",
+      "arti": "cangkul; mencangkul",
+      "contoh": {
+        "hanzi": "他在地里锄草。",
+        "pinyin": "Tā zài dì li chú cǎo.",
+        "arti": "Dia mencangkul rumput di ladang."
+      },
+      "audio": "suku/chu2"
+    },
+    {
+      "hanzi": "收割",
+      "pinyin": "shōugē",
+      "arti": "memanen (dengan sabit, mesin)",
+      "contoh": {
+        "hanzi": "农民用机器收割小麦。",
+        "pinyin": "Nóngmín yòng jīqì shōugē xiǎomài.",
+        "arti": "Petani memanen gandum dengan mesin."
+      },
+      "audio": "kata/6536-5272"
+    },
+    {
+      "hanzi": "采摘",
+      "pinyin": "cǎizhāi",
+      "arti": "memetik",
+      "contoh": {
+        "hanzi": "我们去果园采摘苹果。",
+        "pinyin": "Wǒmen qù guǒyuán cǎizhāi píngguǒ.",
+        "arti": "Kami memetik apel di kebun."
+      }
+    },
+    {
+      "hanzi": "栽",
+      "pinyin": "zāi",
+      "arti": "menanam (bibit)",
+      "contoh": {
+        "hanzi": "爷爷在院子里栽了一棵树。",
+        "pinyin": "Yéye zài yuànzi li zāi le yì kē shù.",
+        "arti": "Kakek menanam sebatang pohon di halaman."
+      },
+      "audio": "suku/zai1"
+    },
+    {
+      "hanzi": "栽培",
+      "pinyin": "zāipéi",
+      "arti": "membudidayakan; membina",
+      "contoh": {
+        "hanzi": "他会栽培各种花。",
+        "pinyin": "Tā huì zāipéi gè zhǒng huā.",
+        "arti": "Dia bisa membudidayakan berbagai bunga."
+      },
+      "audio": "kata/683d-57f9"
+    },
+    {
+      "hanzi": "稻草",
+      "pinyin": "dàocǎo",
+      "arti": "jerami",
+      "contoh": {
+        "hanzi": "小房子是用稻草盖的。",
+        "pinyin": "Xiǎo fángzi shì yòng dàocǎo gài de.",
+        "arti": "Rumah kecil itu dibuat dari jerami."
+      }
+    },
+    {
+      "hanzi": "禾苗",
+      "pinyin": "hémiáo",
+      "arti": "bibit padi",
+      "contoh": {
+        "hanzi": "下雨以后，禾苗更绿了。",
+        "pinyin": "Xià yǔ yǐhòu, hémiáo gèng lǜ le.",
+        "arti": "Setelah hujan, bibit padi makin hijau."
+      },
+      "audio": "kata/79be-82d7"
+    },
+    {
+      "hanzi": "灌溉",
+      "pinyin": "guàngài",
+      "arti": "mengairi; irigasi",
+      "contoh": {
+        "hanzi": "农民用河水灌溉农田。",
+        "pinyin": "Nóngmín yòng héshuǐ guàngài nóngtián.",
+        "arti": "Petani mengairi sawah dengan air sungai."
+      },
+      "audio": "kata/704c-6e89"
+    },
+    {
+      "hanzi": "肥料",
+      "pinyin": "féiliào",
+      "arti": "pupuk",
+      "contoh": {
+        "hanzi": "种菜需要肥料。",
+        "pinyin": "Zhòng cài xūyào féiliào.",
+        "arti": "Menanam sayur memerlukan pupuk."
+      },
+      "audio": "kata/80a5-6599"
+    },
+    {
+      "hanzi": "化肥",
+      "pinyin": "huàféi",
+      "arti": "pupuk kimia",
+      "contoh": {
+        "hanzi": "他种菜不用化肥。",
+        "pinyin": "Tā zhòng cài bú yòng huàféi.",
+        "arti": "Dia menanam sayur tanpa pupuk kimia."
+      },
+      "audio": "kata/5316-80a5"
+    },
+    {
+      "hanzi": "亩",
+      "pinyin": "mǔ",
+      "arti": "mu (sekitar 667 m²)",
+      "contoh": {
+        "hanzi": "他家有十亩地。",
+        "pinyin": "Tā jiā yǒu shí mǔ dì.",
+        "arti": "Keluarganya punya sepuluh mu lahan."
+      },
+      "audio": "suku/mu3"
+    },
+    {
+      "hanzi": "公顷",
+      "pinyin": "gōngqǐng",
+      "arti": "hektare",
+      "contoh": {
+        "hanzi": "这个公园有五十公顷。",
+        "pinyin": "Zhège gōngyuán yǒu wǔshí gōngqǐng.",
+        "arti": "Taman ini luasnya lima puluh hektare."
+      },
+      "audio": "kata/516c-9877"
+    },
+    {
+      "hanzi": "涝",
+      "pinyin": "lào",
+      "arti": "tergenang; kebanjiran",
+      "contoh": {
+        "hanzi": "今年雨水太多，地都涝了。",
+        "pinyin": "Jīnnián yǔshuǐ tài duō, dì dōu lào le.",
+        "arti": "Tahun ini hujan terlalu banyak, ladang tergenang."
+      },
+      "audio": "suku/lao4"
+    },
+    {
+      "hanzi": "田间",
+      "pinyin": "tiánjiān",
+      "arti": "di sawah; di ladang",
+      "contoh": {
+        "hanzi": "农民在田间工作。",
+        "pinyin": "Nóngmín zài tiánjiān gōngzuò.",
+        "arti": "Petani bekerja di sawah."
+      },
+      "audio": "kata/7530-95f4"
+    },
+    {
+      "hanzi": "田野",
+      "pinyin": "tiányě",
+      "arti": "padang luas; ladang",
+      "contoh": {
+        "hanzi": "我们在田野里散步。",
+        "pinyin": "Wǒmen zài tiányě li sànbù.",
+        "arti": "Kami berjalan-jalan di ladang."
+      },
+      "audio": "kata/7530-91ce"
+    },
+    {
+      "hanzi": "田园",
+      "pinyin": "tiányuán",
+      "arti": "pedesaan; ladang dan kebun",
+      "contoh": {
+        "hanzi": "她喜欢安静的田园生活。",
+        "pinyin": "Tā xǐhuan ānjìng de tiányuán shēnghuó.",
+        "arti": "Dia menyukai kehidupan pedesaan yang tenang."
+      }
+    },
+    {
+      "hanzi": "畜牧",
+      "pinyin": "xùmù",
+      "arti": "peternakan",
+      "contoh": {
+        "hanzi": "这里的畜牧业很发达。",
+        "pinyin": "Zhèlǐ de xùmù yè hěn fādá.",
+        "arti": "Peternakan di sini maju."
+      },
+      "audio": "kata/755c-7267"
+    },
+    {
+      "hanzi": "牧场",
+      "pinyin": "mùchǎng",
+      "arti": "padang gembala",
+      "contoh": {
+        "hanzi": "牧场上有很多牛羊。",
+        "pinyin": "Mùchǎng shang yǒu hěn duō niúyáng.",
+        "arti": "Di padang gembala banyak sapi dan kambing."
+      },
+      "audio": "kata/7267-573a"
+    },
+    {
+      "hanzi": "牧民",
+      "pinyin": "mùmín",
+      "arti": "penggembala",
+      "contoh": {
+        "hanzi": "牧民骑着马照看羊。",
+        "pinyin": "Mùmín qí zhe mǎ zhàokàn yáng.",
+        "arti": "Penggembala menunggang kuda menjaga domba."
+      },
+      "audio": "kata/7267-6c11"
+    },
+    {
+      "hanzi": "养殖",
+      "pinyin": "yǎngzhí",
+      "arti": "budi daya (ikan, ternak)",
+      "contoh": {
+        "hanzi": "他们在海边养殖虾。",
+        "pinyin": "Tāmen zài hǎibiān yǎngzhí xiā.",
+        "arti": "Mereka membudidayakan udang di tepi laut."
+      },
+      "audio": "kata/517b-6b96"
+    },
+    {
+      "hanzi": "水产",
+      "pinyin": "shuǐchǎn",
+      "arti": "hasil perairan",
+      "contoh": {
+        "hanzi": "这个市场卖各种水产。",
+        "pinyin": "Zhège shìchǎng mài gè zhǒng shuǐchǎn.",
+        "arti": "Pasar ini menjual berbagai hasil perairan."
+      },
+      "audio": "kata/6c34-4ea7"
+    },
+    {
+      "hanzi": "渔船",
+      "pinyin": "yúchuán",
+      "arti": "kapal nelayan",
+      "contoh": {
+        "hanzi": "晚上渔船都回来了。",
+        "pinyin": "Wǎnshang yúchuán dōu huílái le.",
+        "arti": "Malam hari kapal nelayan semuanya kembali."
+      }
+    },
+    {
+      "hanzi": "渔民",
+      "pinyin": "yúmín",
+      "arti": "nelayan",
+      "contoh": {
+        "hanzi": "渔民每天很早出海。",
+        "pinyin": "Yúmín měitiān hěn zǎo chūhǎi.",
+        "arti": "Nelayan melaut pagi-pagi setiap hari."
+      },
+      "audio": "kata/6e14-6c11"
+    },
+    {
+      "hanzi": "捕获",
+      "pinyin": "bǔhuò",
+      "arti": "menangkap",
+      "contoh": {
+        "hanzi": "渔民捕获了一条大鱼。",
+        "pinyin": "Yúmín bǔhuò le yì tiáo dà yú.",
+        "arti": "Nelayan menangkap seekor ikan besar."
+      }
+    },
+    {
+      "hanzi": "照料",
+      "pinyin": "zhàoliào",
+      "arti": "merawat; mengurus",
+      "contoh": {
+        "hanzi": "奶奶每天照料花园。",
+        "pinyin": "Nǎinai měitiān zhàoliào huāyuán.",
+        "arti": "Nenek merawat kebun setiap hari."
+      },
+      "audio": "kata/7167-6599"
+    }
+  ]
+}

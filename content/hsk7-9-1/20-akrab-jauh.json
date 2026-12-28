@@ -1,0 +1,339 @@
+{
+  "id": "akrab-jauh",
+  "judul": "Teman, tamu, dan perpisahan",
+  "ringkasan": "Sahabat, menginap, menjamu, dan melepas kepergian.",
+  "tataBahasa": [
+    {
+      "judul": "Saling dengan 互相 dan 相",
+      "pola": "互相 + kata kerja, atau 相 + satu suku kata",
+      "isi": "互相 berdiri sendiri di depan kata kerja. 相 menempel pada kata kerja satu suku, seperti 相爱 dan 相识.",
+      "contoh": [
+        {
+          "hanzi": "朋友应该互相帮助。",
+          "pinyin": "Péngyou yīnggāi hùxiāng bāngzhù.",
+          "arti": "Teman seharusnya saling membantu."
+        },
+        {
+          "hanzi": "他们相爱了很多年。",
+          "pinyin": "Tāmen xiāngài le hěn duō nián.",
+          "arti": "Mereka saling mencintai bertahun-tahun."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "知己",
+      "pinyin": "zhījǐ",
+      "arti": "sahabat sejati",
+      "contoh": {
+        "hanzi": "我们是多年的知己。",
+        "pinyin": "Wǒmen shì duōnián de zhījǐ.",
+        "arti": "Kami sahabat sejati selama bertahun-tahun."
+      }
+    },
+    {
+      "hanzi": "友人",
+      "pinyin": "yǒurén",
+      "arti": "teman (tulisan)",
+      "contoh": {
+        "hanzi": "他给远方的友人写信。",
+        "pinyin": "Tā gěi yuǎnfāng de yǒurén xiě xìn.",
+        "arti": "Dia menulis surat kepada teman di tempat jauh."
+      },
+      "audio": "kata/53cb-4eba"
+    },
+    {
+      "hanzi": "交情",
+      "pinyin": "jiāoqing",
+      "arti": "hubungan pertemanan",
+      "contoh": {
+        "hanzi": "他和我爸爸有很深的交情。",
+        "pinyin": "Tā hé wǒ bàba yǒu hěn shēn de jiāoqing.",
+        "arti": "Dia punya pertemanan yang erat dengan ayah saya."
+      }
+    },
+    {
+      "hanzi": "情谊",
+      "pinyin": "qíngyì",
+      "arti": "persahabatan; kasih",
+      "contoh": {
+        "hanzi": "我不会忘记同学的情谊。",
+        "pinyin": "Wǒ bú huì wàngjì tóngxué de qíngyì.",
+        "arti": "Saya tidak akan melupakan persahabatan teman sekelas."
+      }
+    },
+    {
+      "hanzi": "友善",
+      "pinyin": "yǒushàn",
+      "arti": "ramah; bersahabat",
+      "contoh": {
+        "hanzi": "这里的人都很友善。",
+        "pinyin": "Zhèlǐ de rén dōu hěn yǒushàn.",
+        "arti": "Orang-orang di sini ramah."
+      }
+    },
+    {
+      "hanzi": "亲近",
+      "pinyin": "qīnjìn",
+      "arti": "akrab; mendekatkan diri",
+      "contoh": {
+        "hanzi": "孩子跟奶奶最亲近。",
+        "pinyin": "Háizi gēn nǎinai zuì qīnjìn.",
+        "arti": "Anak itu paling akrab dengan nenek."
+      }
+    },
+    {
+      "hanzi": "亲热",
+      "pinyin": "qīnrè",
+      "arti": "hangat dan mesra",
+      "contoh": {
+        "hanzi": "她亲热地拉着我的手。",
+        "pinyin": "Tā qīnrè de lā zhe wǒ de shǒu.",
+        "arti": "Dia menggandeng tangan saya dengan hangat."
+      },
+      "audio": "kata/4eb2-70ed"
+    },
+    {
+      "hanzi": "和睦",
+      "pinyin": "hémù",
+      "arti": "rukun",
+      "contoh": {
+        "hanzi": "他们一家人很和睦。",
+        "pinyin": "Tāmen yì jiā rén hěn hémù.",
+        "arti": "Keluarga mereka rukun."
+      },
+      "audio": "kata/548c-7766"
+    },
+    {
+      "hanzi": "融洽",
+      "pinyin": "róngqià",
+      "arti": "harmonis (hubungan)",
+      "contoh": {
+        "hanzi": "同事之间的关系很融洽。",
+        "pinyin": "Tóngshì zhījiān de guānxì hěn róngqià.",
+        "arti": "Hubungan antarrekan kerja harmonis."
+      },
+      "audio": "kata/878d-6d3d"
+    },
+    {
+      "hanzi": "和解",
+      "pinyin": "héjiě",
+      "arti": "berdamai (perkara)",
+      "contoh": {
+        "hanzi": "他们最后和解了。",
+        "pinyin": "Tāmen zuìhòu héjiě le.",
+        "arti": "Akhirnya mereka berdamai."
+      },
+      "audio": "kata/548c-89e3"
+    },
+    {
+      "hanzi": "和好",
+      "pinyin": "héhǎo",
+      "arti": "berbaikan",
+      "contoh": {
+        "hanzi": "两个孩子很快就和好了。",
+        "pinyin": "Liǎng gè háizi hěn kuài jiù héhǎo le.",
+        "arti": "Kedua anak itu cepat berbaikan."
+      }
+    },
+    {
+      "hanzi": "默契",
+      "pinyin": "mòqì",
+      "arti": "saling memahami tanpa kata",
+      "contoh": {
+        "hanzi": "他们合作得很默契。",
+        "pinyin": "Tāmen hézuò de hěn mòqì.",
+        "arti": "Mereka bekerja sama dengan saling memahami."
+      }
+    },
+    {
+      "hanzi": "相识",
+      "pinyin": "xiāngshí",
+      "arti": "saling mengenal",
+      "contoh": {
+        "hanzi": "我们是在北京相识的。",
+        "pinyin": "Wǒmen shì zài Běijīng xiāngshí de.",
+        "arti": "Kami saling mengenal di Beijing."
+      },
+      "audio": "kata/76f8-8bc6"
+    },
+    {
+      "hanzi": "结识",
+      "pinyin": "jiéshí",
+      "arti": "berkenalan dengan",
+      "contoh": {
+        "hanzi": "旅行时我结识了很多朋友。",
+        "pinyin": "Lǚxíng shí wǒ jiéshí le hěn duō péngyou.",
+        "arti": "Saat berwisata saya berkenalan dengan banyak teman."
+      }
+    },
+    {
+      "hanzi": "串门",
+      "pinyin": "chuànmén",
+      "arti": "bertandang",
+      "contoh": {
+        "hanzi": "奶奶喜欢去邻居家串门。",
+        "pinyin": "Nǎinai xǐhuan qù línjū jiā chuànmén.",
+        "arti": "Nenek suka bertandang ke rumah tetangga."
+      }
+    },
+    {
+      "hanzi": "欢聚",
+      "pinyin": "huānjù",
+      "arti": "berkumpul gembira",
+      "contoh": {
+        "hanzi": "春节时全家欢聚在一起。",
+        "pinyin": "Chūnjié shí quánjiā huānjù zài yìqǐ.",
+        "arti": "Saat Imlek seluruh keluarga berkumpul gembira."
+      }
+    },
+    {
+      "hanzi": "团聚",
+      "pinyin": "tuánjù",
+      "arti": "berkumpul kembali (keluarga)",
+      "contoh": {
+        "hanzi": "他每年回家跟父母团聚。",
+        "pinyin": "Tā měi nián huí jiā gēn fùmǔ tuánjù.",
+        "arti": "Setiap tahun dia pulang berkumpul dengan orang tuanya."
+      },
+      "audio": "kata/56e2-805a"
+    },
+    {
+      "hanzi": "会面",
+      "pinyin": "huìmiàn",
+      "arti": "bertemu muka",
+      "contoh": {
+        "hanzi": "他们约好明天会面。",
+        "pinyin": "Tāmen yuē hǎo míngtiān huìmiàn.",
+        "arti": "Mereka sepakat bertemu besok."
+      }
+    },
+    {
+      "hanzi": "相约",
+      "pinyin": "xiāngyuē",
+      "arti": "membuat janji bersama",
+      "contoh": {
+        "hanzi": "我们相约明年再来。",
+        "pinyin": "Wǒmen xiāngyuē míngnián zài lái.",
+        "arti": "Kami berjanji datang lagi tahun depan."
+      }
+    },
+    {
+      "hanzi": "久违",
+      "pinyin": "jiǔwéi",
+      "arti": "lama tidak jumpa",
+      "contoh": {
+        "hanzi": "久违了，你最近好吗？",
+        "pinyin": "Jiǔwéi le, nǐ zuìjìn hǎo ma?",
+        "arti": "Lama tidak jumpa, apa kabar?"
+      }
+    },
+    {
+      "hanzi": "久仰",
+      "pinyin": "jiǔyǎng",
+      "arti": "sudah lama mendengar nama Anda",
+      "contoh": {
+        "hanzi": "久仰，久仰！很高兴认识您。",
+        "pinyin": "Jiǔyǎng, jiǔyǎng! Hěn gāoxìng rènshi nín.",
+        "arti": "Saya sudah lama mendengar nama Anda! Senang berkenalan."
+      }
+    },
+    {
+      "hanzi": "作客",
+      "pinyin": "zuòkè",
+      "arti": "bertamu; merantau",
+      "contoh": {
+        "hanzi": "欢迎来我家作客。",
+        "pinyin": "Huānyíng lái wǒ jiā zuòkè.",
+        "arti": "Selamat datang bertamu ke rumah saya."
+      }
+    },
+    {
+      "hanzi": "来访",
+      "pinyin": "láifǎng",
+      "arti": "datang berkunjung",
+      "contoh": {
+        "hanzi": "明天有客人来访。",
+        "pinyin": "Míngtiān yǒu kèrén láifǎng.",
+        "arti": "Besok ada tamu datang berkunjung."
+      },
+      "audio": "kata/6765-8bbf"
+    },
+    {
+      "hanzi": "来宾",
+      "pinyin": "láibīn",
+      "arti": "tamu undangan",
+      "contoh": {
+        "hanzi": "来宾请在这里签名。",
+        "pinyin": "Láibīn qǐng zài zhèlǐ qiānmíng.",
+        "arti": "Tamu undangan silakan tanda tangan di sini."
+      },
+      "audio": "kata/6765-5bbe"
+    },
+    {
+      "hanzi": "贵宾",
+      "pinyin": "guìbīn",
+      "arti": "tamu terhormat; VIP",
+      "contoh": {
+        "hanzi": "贵宾坐在第一排。",
+        "pinyin": "Guìbīn zuò zài dìyī pái.",
+        "arti": "Tamu terhormat duduk di baris pertama."
+      },
+      "audio": "kata/8d35-5bbe"
+    },
+    {
+      "hanzi": "送别",
+      "pinyin": "sòngbié",
+      "arti": "melepas kepergian",
+      "contoh": {
+        "hanzi": "朋友去留学，我们到机场送别。",
+        "pinyin": "Péngyou qù liúxué, wǒmen dào jīchǎng sòngbié.",
+        "arti": "Teman kami pergi belajar ke luar negeri, kami melepasnya di bandara."
+      }
+    },
+    {
+      "hanzi": "送行",
+      "pinyin": "sòngxíng",
+      "arti": "mengantar keberangkatan",
+      "contoh": {
+        "hanzi": "大家都来车站给他送行。",
+        "pinyin": "Dàjiā dōu lái chēzhàn gěi tā sòngxíng.",
+        "arti": "Semua datang ke stasiun mengantar keberangkatannya."
+      },
+      "audio": "kata/9001-884c"
+    },
+    {
+      "hanzi": "告辞",
+      "pinyin": "gàocí",
+      "arti": "pamit",
+      "contoh": {
+        "hanzi": "时间不早了，我该告辞了。",
+        "pinyin": "Shíjiān bù zǎo le, wǒ gāi gàocí le.",
+        "arti": "Sudah malam, saya harus pamit."
+      },
+      "audio": "kata/544a-8f9e"
+    },
+    {
+      "hanzi": "道别",
+      "pinyin": "dàobié",
+      "arti": "mengucapkan selamat tinggal",
+      "contoh": {
+        "hanzi": "他没有道别就走了。",
+        "pinyin": "Tā méi yǒu dàobié jiù zǒu le.",
+        "arti": "Dia pergi tanpa mengucapkan selamat tinggal."
+      }
+    },
+    {
+      "hanzi": "伴",
+      "pinyin": "bàn",
+      "arti": "teman; menemani",
+      "contoh": {
+        "hanzi": "小狗是奶奶的伴。",
+        "pinyin": "Xiǎogǒu shì nǎinai de bàn.",
+        "arti": "Anjing kecil itu teman nenek."
+      },
+      "audio": "suku/ban4"
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "id": "bunyi-cahaya",
+  "judul": "Bunyi dan cahaya",
+  "ringkasan": "Sunyi, gaduh, nyaring, berkilau, dan bayangan.",
+  "tataBahasa": [
+    {
+      "judul": "Nada dan logat dengan 调 diào",
+      "pola": "调 diào (benda)",
+      "isi": "调 dibaca diào saat berarti “nada, melodi, logat”. Dibaca tiáo, artinya “menyetel, mengatur”.",
+      "contoh": [
+        {
+          "hanzi": "他唱歌总是跑调。",
+          "pinyin": "Tā chànggē zǒngshì pǎo diào.",
+          "arti": "Kalau bernyanyi dia selalu sumbang."
+        },
+        {
+          "hanzi": "“马”是第三声调。",
+          "pinyin": "“Mǎ” shì dìsān shēngdiào.",
+          "arti": "“Mǎ” bernada tiga."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "鸣",
+      "pinyin": "míng",
+      "arti": "berbunyi; berkicau",
+      "contoh": {
+        "hanzi": "早上可以听到鸟鸣。",
+        "pinyin": "Zǎoshang kěyǐ tīng dào niǎo míng.",
+        "arti": "Pagi hari terdengar kicau burung."
+      },
+      "audio": "suku/ming2"
+    },
+    {
+      "hanzi": "轰",
+      "pinyin": "hōng",
+      "arti": "gemuruh; menghalau",
+      "contoh": {
+        "hanzi": "“轰”的一声，墙倒了。",
+        "pinyin": "“Hōng” de yì shēng, qiáng dǎo le.",
+        "arti": "Dengan suara gemuruh tembok itu roboh."
+      },
+      "audio": "suku/hong1"
+    },
+    {
+      "hanzi": "呼啸",
+      "pinyin": "hūxiào",
+      "arti": "menderu",
+      "contoh": {
+        "hanzi": "大风在窗外呼啸。",
+        "pinyin": "Dàfēng zài chuāng wài hūxiào.",
+        "arti": "Angin kencang menderu di luar jendela."
+      },
+      "audio": "kata/547c-5578"
+    },
+    {
+      "hanzi": "寂静",
+      "pinyin": "jìjìng",
+      "arti": "sunyi senyap",
+      "contoh": {
+        "hanzi": "夜晚的山里十分寂静。",
+        "pinyin": "Yèwǎn de shān li shífēn jìjìng.",
+        "arti": "Malam di gunung sunyi senyap."
+      },
+      "audio": "kata/5bc2-9759"
+    },
+    {
+      "hanzi": "宁静",
+      "pinyin": "níngjìng",
+      "arti": "tenteram",
+      "contoh": {
+        "hanzi": "我喜欢农村宁静的生活。",
+        "pinyin": "Wǒ xǐhuan nóngcūn níngjìng de shēnghuó.",
+        "arti": "Saya suka kehidupan desa yang tenteram."
+      },
+      "audio": "kata/5b81-9759"
+    },
+    {
+      "hanzi": "嘈杂",
+      "pinyin": "cáozá",
+      "arti": "bising campur aduk",
+      "contoh": {
+        "hanzi": "市场里很嘈杂。",
+        "pinyin": "Shìchǎng li hěn cáozá.",
+        "arti": "Pasar sangat bising."
+      }
+    },
+    {
+      "hanzi": "喧哗",
+      "pinyin": "xuānhuá",
+      "arti": "gaduh; ribut",
+      "contoh": {
+        "hanzi": "图书馆里请不要喧哗。",
+        "pinyin": "Túshūguǎn li qǐng búyào xuānhuá.",
+        "arti": "Mohon jangan ribut di perpustakaan."
+      }
+    },
+    {
+      "hanzi": "喧闹",
+      "pinyin": "xuānnào",
+      "arti": "riuh ramai",
+      "contoh": {
+        "hanzi": "他不喜欢喧闹的城市。",
+        "pinyin": "Tā bù xǐhuan xuānnào de chéngshì.",
+        "arti": "Dia tidak suka kota yang riuh."
+      }
+    },
+    {
+      "hanzi": "鸦雀无声",
+      "pinyin": "yāquè-wúshēng",
+      "arti": "hening tanpa suara",
+      "contoh": {
+        "hanzi": "老师一进来，教室就鸦雀无声。",
+        "pinyin": "Lǎoshī yí jìnlái, jiàoshì jiù yāquè-wúshēng.",
+        "arti": "Begitu guru masuk, kelas menjadi hening."
+      }
+    },
+    {
+      "hanzi": "洪亮",
+      "pinyin": "hóngliàng",
+      "arti": "lantang",
+      "contoh": {
+        "hanzi": "他的声音很洪亮。",
+        "pinyin": "Tā de shēngyīn hěn hóngliàng.",
+        "arti": "Suaranya lantang."
+      }
+    },
+    {
+      "hanzi": "响亮",
+      "pinyin": "xiǎngliàng",
+      "arti": "nyaring",
+      "contoh": {
+        "hanzi": "孩子们响亮地回答老师。",
+        "pinyin": "Háizimen xiǎngliàng de huídá lǎoshī.",
+        "arti": "Anak-anak menjawab guru dengan nyaring."
+      },
+      "audio": "kata/54cd-4eae"
+    },
+    {
+      "hanzi": "清脆",
+      "pinyin": "qīngcuì",
+      "arti": "jernih dan nyaring",
+      "contoh": {
+        "hanzi": "鸟的叫声很清脆。",
+        "pinyin": "Niǎo de jiàoshēng hěn qīngcuì.",
+        "arti": "Kicau burung itu jernih."
+      }
+    },
+    {
+      "hanzi": "悦耳",
+      "pinyin": "yuè'ěr",
+      "arti": "merdu",
+      "contoh": {
+        "hanzi": "这首歌很悦耳。",
+        "pinyin": "Zhè shǒu gē hěn yuè'ěr.",
+        "arti": "Lagu ini merdu."
+      }
+    },
+    {
+      "hanzi": "刺耳",
+      "pinyin": "cì'ěr",
+      "arti": "memekakkan telinga",
+      "contoh": {
+        "hanzi": "机器的声音很刺耳。",
+        "pinyin": "Jīqì de shēngyīn hěn cì'ěr.",
+        "arti": "Suara mesin itu memekakkan telinga."
+      }
+    },
+    {
+      "hanzi": "嗓音",
+      "pinyin": "sǎngyīn",
+      "arti": "warna suara",
+      "contoh": {
+        "hanzi": "她的嗓音很特别。",
+        "pinyin": "Tā de sǎngyīn hěn tèbié.",
+        "arti": "Warna suaranya khas."
+      }
+    },
+    {
+      "hanzi": "口音",
+      "pinyin": "kǒuyīn",
+      "arti": "logat",
+      "contoh": {
+        "hanzi": "他说话有南方口音。",
+        "pinyin": "Tā shuōhuà yǒu nánfāng kǒuyīn.",
+        "arti": "Dia berbicara dengan logat selatan."
+      }
+    },
+    {
+      "hanzi": "口哨儿",
+      "pinyin": "kǒushàor",
+      "arti": "siulan",
+      "contoh": {
+        "hanzi": "他一边走一边吹口哨儿。",
+        "pinyin": "Tā yìbiān zǒu yìbiān chuī kǒushàor.",
+        "arti": "Dia berjalan sambil bersiul."
+      }
+    },
+    {
+      "hanzi": "闪烁",
+      "pinyin": "shǎnshuò",
+      "arti": "berkelap-kelip",
+      "contoh": {
+        "hanzi": "星星在天空中闪烁。",
+        "pinyin": "Xīngxing zài tiānkōng zhōng shǎnshuò.",
+        "arti": "Bintang berkelap-kelip di langit."
+      },
+      "audio": "kata/95ea-70c1"
+    },
+    {
+      "hanzi": "照射",
+      "pinyin": "zhàoshè",
+      "arti": "menyinari",
+      "contoh": {
+        "hanzi": "阳光照射在雪上。",
+        "pinyin": "Yángguāng zhàoshè zài xuě shang.",
+        "arti": "Sinar matahari menyinari salju."
+      },
+      "audio": "kata/7167-5c04"
+    },
+    {
+      "hanzi": "照耀",
+      "pinyin": "zhàoyào",
+      "arti": "menerangi",
+      "contoh": {
+        "hanzi": "阳光照耀着大地。",
+        "pinyin": "Yángguāng zhàoyào zhe dàdì.",
+        "arti": "Matahari menerangi bumi."
+      },
+      "audio": "kata/7167-8000"
+    },
+    {
+      "hanzi": "耀眼",
+      "pinyin": "yàoyǎn",
+      "arti": "menyilaukan; gemerlap",
+      "contoh": {
+        "hanzi": "她是舞台上最耀眼的明星。",
+        "pinyin": "Tā shì wǔtái shang zuì yàoyǎn de míngxīng.",
+        "arti": "Dia bintang paling gemerlap di panggung."
+      },
+      "audio": "kata/8000-773c"
+    },
+    {
+      "hanzi": "刺眼",
+      "pinyin": "cìyǎn",
+      "arti": "menyakitkan mata",
+      "contoh": {
+        "hanzi": "灯光太刺眼了，请关一下。",
+        "pinyin": "Dēngguāng tài cìyǎn le, qǐng guān yíxià.",
+        "arti": "Lampunya terlalu silau, tolong matikan."
+      }
+    },
+    {
+      "hanzi": "灿烂",
+      "pinyin": "cànlàn",
+      "arti": "cemerlang; cerah",
+      "contoh": {
+        "hanzi": "她的笑容很灿烂。",
+        "pinyin": "Tā de xiàoróng hěn cànlàn.",
+        "arti": "Senyumnya cerah."
+      },
+      "audio": "kata/707f-70c2"
+    },
+    {
+      "hanzi": "璀璨",
+      "pinyin": "cuǐcàn",
+      "arti": "gemilang berkilau",
+      "contoh": {
+        "hanzi": "城市的夜景十分璀璨。",
+        "pinyin": "Chéngshì de yèjǐng shífēn cuǐcàn.",
+        "arti": "Pemandangan malam kota gemilang."
+      }
+    },
+    {
+      "hanzi": "荧光",
+      "pinyin": "yíngguāng",
+      "arti": "fluoresensi; cahaya pendar",
+      "contoh": {
+        "hanzi": "他用荧光笔画了重点。",
+        "pinyin": "Tā yòng yíngguāng bǐ huà le zhòngdiǎn.",
+        "arti": "Dia menandai hal penting dengan stabilo."
+      }
+    },
+    {
+      "hanzi": "光泽",
+      "pinyin": "guāngzé",
+      "arti": "kilap",
+      "contoh": {
+        "hanzi": "她的头发很有光泽。",
+        "pinyin": "Tā de tóufa hěn yǒu guāngzé.",
+        "arti": "Rambutnya berkilap."
+      }
+    },
+    {
+      "hanzi": "光芒",
+      "pinyin": "guāngmáng",
+      "arti": "pancaran sinar",
+      "contoh": {
+        "hanzi": "太阳发出金色的光芒。",
+        "pinyin": "Tàiyáng fā chū jīnsè de guāngmáng.",
+        "arti": "Matahari memancarkan sinar keemasan."
+      },
+      "audio": "kata/5149-8292"
+    },
+    {
+      "hanzi": "光环",
+      "pinyin": "guānghuán",
+      "arti": "lingkaran cahaya; pamor",
+      "contoh": {
+        "hanzi": "他不喜欢明星的光环。",
+        "pinyin": "Tā bù xǐhuan míngxīng de guānghuán.",
+        "arti": "Dia tidak suka pamor bintang."
+      }
+    },
+    {
+      "hanzi": "阴暗",
+      "pinyin": "yīn'àn",
+      "arti": "remang dan suram",
+      "contoh": {
+        "hanzi": "这间屋子又小又阴暗。",
+        "pinyin": "Zhè jiān wūzi yòu xiǎo yòu yīn'àn.",
+        "arti": "Ruangan ini kecil dan suram."
+      },
+      "audio": "kata/9634-6697"
+    },
+    {
+      "hanzi": "阴影",
+      "pinyin": "yīnyǐng",
+      "arti": "bayangan gelap; trauma",
+      "contoh": {
+        "hanzi": "那次事故给他留下了阴影。",
+        "pinyin": "Nà cì shìgù gěi tā liú xià le yīnyǐng.",
+        "arti": "Kecelakaan itu meninggalkan trauma baginya."
+      }
+    },
+    {
+      "hanzi": "朦胧",
+      "pinyin": "ménglóng",
+      "arti": "samar-samar",
+      "contoh": {
+        "hanzi": "朦胧的月光照在湖上。",
+        "pinyin": "Ménglóng de yuèguāng zhào zài hú shang.",
+        "arti": "Cahaya bulan yang samar menyinari danau."
+      }
+    }
+  ]
+}

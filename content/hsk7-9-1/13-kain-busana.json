@@ -1,0 +1,342 @@
+{
+  "id": "kain-busana",
+  "judul": "Kain, jahitan, dan busana",
+  "ringkasan": "Sutra, sulaman, kancing, dan baju tradisional.",
+  "tataBahasa": [
+    {
+      "judul": "Satu setel dengan 套",
+      "pola": "angka + 套 + benda",
+      "isi": "套 menghitung benda yang merupakan satu perangkat, seperti setelan baju, perabot, dan rumah.",
+      "contoh": [
+        {
+          "hanzi": "他买了一套新衣服。",
+          "pinyin": "Tā mǎi le yí tào xīn yīfu.",
+          "arti": "Dia membeli satu setel baju baru."
+        },
+        {
+          "hanzi": "这套家具很贵。",
+          "pinyin": "Zhè tào jiājù hěn guì.",
+          "arti": "Seperangkat perabot ini mahal."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "纱",
+      "pinyin": "shā",
+      "arti": "kain kasa; benang",
+      "contoh": {
+        "hanzi": "她戴着一条白纱。",
+        "pinyin": "Tā dài zhe yì tiáo bái shā.",
+        "arti": "Dia memakai kain kasa putih."
+      },
+      "audio": "suku/sha1"
+    },
+    {
+      "hanzi": "丝",
+      "pinyin": "sī",
+      "arti": "benang sutra; helai halus",
+      "contoh": {
+        "hanzi": "这件衣服是丝做的。",
+        "pinyin": "Zhè jiàn yīfu shì sī zuò de.",
+        "arti": "Baju ini terbuat dari sutra."
+      },
+      "audio": "suku/si1"
+    },
+    {
+      "hanzi": "丝绸",
+      "pinyin": "sīchóu",
+      "arti": "kain sutra",
+      "contoh": {
+        "hanzi": "中国的丝绸很有名。",
+        "pinyin": "Zhōngguó de sīchóu hěn yǒumíng.",
+        "arti": "Kain sutra Tiongkok terkenal."
+      }
+    },
+    {
+      "hanzi": "绣",
+      "pinyin": "xiù",
+      "arti": "menyulam",
+      "contoh": {
+        "hanzi": "她在手帕上绣了一朵花。",
+        "pinyin": "Tā zài shǒupà shang xiù le yì duǒ huā.",
+        "arti": "Dia menyulam bunga di saputangan."
+      },
+      "audio": "suku/xiu4"
+    },
+    {
+      "hanzi": "刺绣",
+      "pinyin": "cìxiù",
+      "arti": "sulaman; bordir",
+      "contoh": {
+        "hanzi": "这件刺绣是手工做的。",
+        "pinyin": "Zhè jiàn cìxiù shì shǒugōng zuò de.",
+        "arti": "Sulaman ini buatan tangan."
+      }
+    },
+    {
+      "hanzi": "棉花",
+      "pinyin": "miánhuā",
+      "arti": "kapas",
+      "contoh": {
+        "hanzi": "这里的农民种棉花。",
+        "pinyin": "Zhèlǐ de nóngmín zhòng miánhuā.",
+        "arti": "Petani di sini menanam kapas."
+      },
+      "audio": "kata/68c9-82b1"
+    },
+    {
+      "hanzi": "纺织",
+      "pinyin": "fǎngzhī",
+      "arti": "tekstil; memintal dan menenun",
+      "contoh": {
+        "hanzi": "这座城市的纺织工业很发达。",
+        "pinyin": "Zhè zuò chéngshì de fǎngzhī gōngyè hěn fādá.",
+        "arti": "Industri tekstil kota ini maju."
+      },
+      "audio": "kata/7eba-7ec7"
+    },
+    {
+      "hanzi": "织",
+      "pinyin": "zhī",
+      "arti": "menenun; merajut",
+      "contoh": {
+        "hanzi": "奶奶给我织了一件毛衣。",
+        "pinyin": "Nǎinai gěi wǒ zhī le yí jiàn máoyī.",
+        "arti": "Nenek merajutkan sweter untuk saya."
+      },
+      "audio": "suku/zhi1"
+    },
+    {
+      "hanzi": "缝",
+      "pinyin": "féng",
+      "arti": "menjahit; celah",
+      "contoh": {
+        "hanzi": "妈妈帮我缝衣服。",
+        "pinyin": "Māma bāng wǒ féng yīfu.",
+        "arti": "Ibu membantu saya menjahit baju."
+      },
+      "audio": "suku/feng2"
+    },
+    {
+      "hanzi": "缝合",
+      "pinyin": "fénghé",
+      "arti": "menjahit (luka)",
+      "contoh": {
+        "hanzi": "医生缝合了他的伤口。",
+        "pinyin": "Yīshēng fénghé le tā de shāngkǒu.",
+        "arti": "Dokter menjahit lukanya."
+      }
+    },
+    {
+      "hanzi": "裁",
+      "pinyin": "cái",
+      "arti": "memotong (kain, kertas); memangkas",
+      "contoh": {
+        "hanzi": "她用剪刀裁布。",
+        "pinyin": "Tā yòng jiǎndāo cái bù.",
+        "arti": "Dia memotong kain dengan gunting."
+      },
+      "audio": "suku/cai2"
+    },
+    {
+      "hanzi": "裁缝",
+      "pinyin": "cáifeng",
+      "arti": "penjahit",
+      "contoh": {
+        "hanzi": "裁缝给他做了一件衣服。",
+        "pinyin": "Cáifeng gěi tā zuò le yí jiàn yīfu.",
+        "arti": "Penjahit membuatkan baju untuknya."
+      },
+      "audio": "kata/88c1-7f1d"
+    },
+    {
+      "hanzi": "定做",
+      "pinyin": "dìngzuò",
+      "arti": "memesan khusus",
+      "contoh": {
+        "hanzi": "这条裙子是定做的。",
+        "pinyin": "Zhè tiáo qúnzi shì dìngzuò de.",
+        "arti": "Rok ini dipesan khusus."
+      }
+    },
+    {
+      "hanzi": "拉链",
+      "pinyin": "lāliàn",
+      "arti": "ritsleting",
+      "contoh": {
+        "hanzi": "我裤子的拉链坏了。",
+        "pinyin": "Wǒ kùzi de lāliàn huài le.",
+        "arti": "Ritsleting celana saya rusak."
+      }
+    },
+    {
+      "hanzi": "纽扣",
+      "pinyin": "niǔkòu",
+      "arti": "kancing",
+      "contoh": {
+        "hanzi": "衣服上少了一个纽扣。",
+        "pinyin": "Yīfu shang shǎo le yí gè niǔkòu.",
+        "arti": "Bajunya kurang satu kancing."
+      }
+    },
+    {
+      "hanzi": "靴子",
+      "pinyin": "xuēzi",
+      "arti": "sepatu bot",
+      "contoh": {
+        "hanzi": "下雪天要穿靴子。",
+        "pinyin": "Xiàxuě tiān yào chuān xuēzi.",
+        "arti": "Saat bersalju harus memakai sepatu bot."
+      },
+      "audio": "kata/9774-5b50"
+    },
+    {
+      "hanzi": "旗袍",
+      "pinyin": "qípáo",
+      "arti": "cheongsam; qipao",
+      "contoh": {
+        "hanzi": "她穿旗袍很好看。",
+        "pinyin": "Tā chuān qípáo hěn hǎokàn.",
+        "arti": "Dia cantik memakai cheongsam."
+      },
+      "audio": "kata/65d7-888d"
+    },
+    {
+      "hanzi": "汉服",
+      "pinyin": "Hànfú",
+      "arti": "busana tradisional Han",
+      "contoh": {
+        "hanzi": "很多年轻人喜欢穿汉服。",
+        "pinyin": "Hěn duō niánqīngrén xǐhuan chuān Hànfú.",
+        "arti": "Banyak anak muda suka memakai busana tradisional Han."
+      }
+    },
+    {
+      "hanzi": "婚纱",
+      "pinyin": "hūnshā",
+      "arti": "gaun pengantin",
+      "contoh": {
+        "hanzi": "她在试婚纱。",
+        "pinyin": "Tā zài shì hūnshā.",
+        "arti": "Dia sedang mencoba gaun pengantin."
+      }
+    },
+    {
+      "hanzi": "口罩",
+      "pinyin": "kǒuzhào",
+      "arti": "masker",
+      "contoh": {
+        "hanzi": "感冒时应该戴口罩。",
+        "pinyin": "Gǎnmào shí yīnggāi dài kǒuzhào.",
+        "arti": "Saat flu sebaiknya memakai masker."
+      }
+    },
+    {
+      "hanzi": "手帕",
+      "pinyin": "shǒupà",
+      "arti": "saputangan",
+      "contoh": {
+        "hanzi": "他用手帕擦汗。",
+        "pinyin": "Tā yòng shǒupà cā hàn.",
+        "arti": "Dia menyeka keringat dengan saputangan."
+      },
+      "audio": "kata/624b-5e15"
+    },
+    {
+      "hanzi": "首饰",
+      "pinyin": "shǒushì",
+      "arti": "perhiasan",
+      "contoh": {
+        "hanzi": "结婚时她戴了很多首饰。",
+        "pinyin": "Jiéhūn shí tā dài le hěn duō shǒushì.",
+        "arti": "Saat menikah dia memakai banyak perhiasan."
+      }
+    },
+    {
+      "hanzi": "时装",
+      "pinyin": "shízhuāng",
+      "arti": "mode; busana modis",
+      "contoh": {
+        "hanzi": "她是有名的时装设计师。",
+        "pinyin": "Tā shì yǒumíng de shízhuāng shèjìshī.",
+        "arti": "Dia perancang busana terkenal."
+      },
+      "audio": "kata/65f6-88c5"
+    },
+    {
+      "hanzi": "服饰",
+      "pinyin": "fúshì",
+      "arti": "pakaian dan aksesori",
+      "contoh": {
+        "hanzi": "每个民族都有自己的服饰。",
+        "pinyin": "Měi gè mínzú dōu yǒu zìjǐ de fúshì.",
+        "arti": "Setiap suku punya pakaian sendiri."
+      }
+    },
+    {
+      "hanzi": "衣裳",
+      "pinyin": "yīshang",
+      "arti": "baju (lisan)",
+      "contoh": {
+        "hanzi": "奶奶给我买了新衣裳。",
+        "pinyin": "Nǎinai gěi wǒ mǎi le xīn yīshang.",
+        "arti": "Nenek membelikan saya baju baru."
+      },
+      "audio": "kata/8863-88f3"
+    },
+    {
+      "hanzi": "穿着",
+      "pinyin": "chuānzhuó",
+      "arti": "cara berpakaian",
+      "contoh": {
+        "hanzi": "他的穿着很普通。",
+        "pinyin": "Tā de chuānzhuó hěn pǔtōng.",
+        "arti": "Cara berpakaiannya biasa saja."
+      }
+    },
+    {
+      "hanzi": "装扮",
+      "pinyin": "zhuāngbàn",
+      "arti": "berdandan; menyamar",
+      "contoh": {
+        "hanzi": "她把自己装扮成老人。",
+        "pinyin": "Tā bǎ zìjǐ zhuāngbàn chéng lǎorén.",
+        "arti": "Dia menyamar menjadi orang tua."
+      }
+    },
+    {
+      "hanzi": "皮革",
+      "pinyin": "pígé",
+      "arti": "kulit (bahan)",
+      "contoh": {
+        "hanzi": "这双鞋是皮革的。",
+        "pinyin": "Zhè shuāng xié shì pígé de.",
+        "arti": "Sepatu ini dari kulit."
+      },
+      "audio": "kata/76ae-9769"
+    },
+    {
+      "hanzi": "熨",
+      "pinyin": "yùn",
+      "arti": "menyetrika",
+      "contoh": {
+        "hanzi": "上班以前他要熨衬衫。",
+        "pinyin": "Shàngbān yǐqián tā yào yùn chènshān.",
+        "arti": "Sebelum bekerja dia menyetrika kemeja."
+      },
+      "audio": "suku/yun4"
+    },
+    {
+      "hanzi": "宽松",
+      "pinyin": "kuānsōng",
+      "arti": "longgar",
+      "contoh": {
+        "hanzi": "我喜欢穿宽松的衣服。",
+        "pinyin": "Wǒ xǐhuan chuān kuānsōng de yīfu.",
+        "arti": "Saya suka memakai baju longgar."
+      }
+    }
+  ]
+}

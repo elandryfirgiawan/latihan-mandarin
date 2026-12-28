@@ -1,0 +1,341 @@
+{
+  "id": "kebugaran",
+  "judul": "Bugar dan lelah",
+  "ringkasan": "Menjaga kesehatan, stamina, istirahat, dan kelelahan.",
+  "tataBahasa": [
+    {
+      "judul": "Mengandalkan dengan 靠",
+      "pola": "靠 + cara atau orang + kata kerja",
+      "isi": "靠 menyebut hal yang diandalkan untuk mencapai sesuatu, seperti “dengan mengandalkan”.",
+      "contoh": [
+        {
+          "hanzi": "他靠运动保持健康。",
+          "pinyin": "Tā kào yùndòng bǎochí jiànkāng.",
+          "arti": "Dia menjaga kesehatan dengan berolahraga."
+        },
+        {
+          "hanzi": "成功要靠自己。",
+          "pinyin": "Chénggōng yào kào zìjǐ.",
+          "arti": "Keberhasilan harus mengandalkan diri sendiri."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "养生",
+      "pinyin": "yǎngshēng",
+      "arti": "merawat kesehatan",
+      "contoh": {
+        "hanzi": "很多老人喜欢养生。",
+        "pinyin": "Hěn duō lǎorén xǐhuan yǎngshēng.",
+        "arti": "Banyak orang tua suka merawat kesehatan."
+      }
+    },
+    {
+      "hanzi": "休养",
+      "pinyin": "xiūyǎng",
+      "arti": "beristirahat memulihkan diri",
+      "contoh": {
+        "hanzi": "手术后要好好儿休养。",
+        "pinyin": "Shǒushù hòu yào hǎohāor xiūyǎng.",
+        "arti": "Setelah operasi harus beristirahat dengan baik."
+      },
+      "audio": "kata/4f11-517b"
+    },
+    {
+      "hanzi": "素食",
+      "pinyin": "sùshí",
+      "arti": "makanan vegetarian",
+      "contoh": {
+        "hanzi": "她觉得素食更健康。",
+        "pinyin": "Tā juéde sùshí gèng jiànkāng.",
+        "arti": "Menurutnya makanan vegetarian lebih sehat."
+      }
+    },
+    {
+      "hanzi": "荤",
+      "pinyin": "hūn",
+      "arti": "berdaging (makanan)",
+      "contoh": {
+        "hanzi": "他不吃荤，只吃蔬菜。",
+        "pinyin": "Tā bù chī hūn, zhǐ chī shūcài.",
+        "arti": "Dia tidak makan daging, hanya sayur."
+      },
+      "audio": "suku/hun1"
+    },
+    {
+      "hanzi": "素",
+      "pinyin": "sù",
+      "arti": "tanpa daging; polos",
+      "contoh": {
+        "hanzi": "今天我想吃素菜。",
+        "pinyin": "Jīntiān wǒ xiǎng chī sù cài.",
+        "arti": "Hari ini saya ingin makan masakan tanpa daging."
+      },
+      "audio": "suku/su4"
+    },
+    {
+      "hanzi": "忌口",
+      "pinyin": "jìkǒu",
+      "arti": "berpantang makan",
+      "contoh": {
+        "hanzi": "生病时需要忌口。",
+        "pinyin": "Shēngbìng shí xūyào jìkǒu.",
+        "arti": "Saat sakit perlu berpantang makan."
+      }
+    },
+    {
+      "hanzi": "体能",
+      "pinyin": "tǐnéng",
+      "arti": "kemampuan fisik; stamina",
+      "contoh": {
+        "hanzi": "运动员每天训练体能。",
+        "pinyin": "Yùndòngyuán měitiān xùnliàn tǐnéng.",
+        "arti": "Atlet melatih stamina setiap hari."
+      }
+    },
+    {
+      "hanzi": "体质",
+      "pinyin": "tǐzhì",
+      "arti": "kondisi tubuh",
+      "contoh": {
+        "hanzi": "他从小体质就很弱。",
+        "pinyin": "Tā cóngxiǎo tǐzhì jiù hěn ruò.",
+        "arti": "Sejak kecil kondisi tubuhnya lemah."
+      },
+      "audio": "kata/4f53-8d28"
+    },
+    {
+      "hanzi": "体魄",
+      "pinyin": "tǐpò",
+      "arti": "kebugaran jasmani",
+      "contoh": {
+        "hanzi": "锻炼让他有了健康的体魄。",
+        "pinyin": "Duànliàn ràng tā yǒu le jiànkāng de tǐpò.",
+        "arti": "Olahraga membuatnya memiliki jasmani yang sehat."
+      }
+    },
+    {
+      "hanzi": "健美",
+      "pinyin": "jiànměi",
+      "arti": "sehat dan indah (tubuh)",
+      "contoh": {
+        "hanzi": "她的身材很健美。",
+        "pinyin": "Tā de shēncái hěn jiànměi.",
+        "arti": "Tubuhnya sehat dan indah."
+      },
+      "audio": "kata/5065-7f8e"
+    },
+    {
+      "hanzi": "健壮",
+      "pinyin": "jiànzhuàng",
+      "arti": "tegap; kuat dan sehat",
+      "contoh": {
+        "hanzi": "他是一个健壮的小伙子。",
+        "pinyin": "Tā shì yí gè jiànzhuàng de xiǎohuǒzi.",
+        "arti": "Dia pemuda yang tegap."
+      },
+      "audio": "kata/5065-58ee"
+    },
+    {
+      "hanzi": "硬朗",
+      "pinyin": "yìnglang",
+      "arti": "sehat dan kuat (orang tua)",
+      "contoh": {
+        "hanzi": "爷爷八十岁了，身体还很硬朗。",
+        "pinyin": "Yéye bāshí suì le, shēntǐ hái hěn yìnglang.",
+        "arti": "Kakek berusia delapan puluh tahun, tetapi masih sehat dan kuat."
+      }
+    },
+    {
+      "hanzi": "桑拿",
+      "pinyin": "sāngná",
+      "arti": "sauna",
+      "contoh": {
+        "hanzi": "运动后他喜欢去洗桑拿。",
+        "pinyin": "Yùndòng hòu tā xǐhuan qù xǐ sāngná.",
+        "arti": "Setelah berolahraga dia suka pergi ke sauna."
+      }
+    },
+    {
+      "hanzi": "沐浴",
+      "pinyin": "mùyù",
+      "arti": "mandi (tulisan)",
+      "contoh": {
+        "hanzi": "他用热水沐浴。",
+        "pinyin": "Tā yòng rè shuǐ mùyù.",
+        "arti": "Dia mandi dengan air panas."
+      }
+    },
+    {
+      "hanzi": "沉睡",
+      "pinyin": "chénshuì",
+      "arti": "tidur nyenyak",
+      "contoh": {
+        "hanzi": "孩子还在沉睡。",
+        "pinyin": "Háizi hái zài chénshuì.",
+        "arti": "Anak itu masih tidur nyenyak."
+      }
+    },
+    {
+      "hanzi": "酣睡",
+      "pinyin": "hānshuì",
+      "arti": "tidur pulas",
+      "contoh": {
+        "hanzi": "小猫在沙发上酣睡。",
+        "pinyin": "Xiǎomāo zài shāfā shang hānshuì.",
+        "arti": "Anak kucing itu tidur pulas di sofa."
+      }
+    },
+    {
+      "hanzi": "催眠",
+      "pinyin": "cuīmián",
+      "arti": "menghipnosis; membuat mengantuk",
+      "contoh": {
+        "hanzi": "这种音乐有催眠的作用。",
+        "pinyin": "Zhè zhǒng yīnyuè yǒu cuīmián de zuòyòng.",
+        "arti": "Musik ini membuat mengantuk."
+      }
+    },
+    {
+      "hanzi": "疲倦",
+      "pinyin": "píjuàn",
+      "arti": "letih",
+      "contoh": {
+        "hanzi": "工作了一天，他很疲倦。",
+        "pinyin": "Gōngzuò le yì tiān, tā hěn píjuàn.",
+        "arti": "Setelah bekerja seharian dia letih."
+      },
+      "audio": "kata/75b2-5026"
+    },
+    {
+      "hanzi": "疲惫",
+      "pinyin": "píbèi",
+      "arti": "kelelahan; penat",
+      "contoh": {
+        "hanzi": "他看起来十分疲惫。",
+        "pinyin": "Tā kàn qǐlái shífēn píbèi.",
+        "arti": "Dia tampak sangat penat."
+      },
+      "audio": "kata/75b2-60eb"
+    },
+    {
+      "hanzi": "精疲力竭",
+      "pinyin": "jīngpí-lìjié",
+      "arti": "kehabisan tenaga",
+      "contoh": {
+        "hanzi": "跑完以后，他精疲力竭。",
+        "pinyin": "Pǎo wán yǐhòu, tā jīngpí-lìjié.",
+        "arti": "Setelah selesai berlari, dia kehabisan tenaga."
+      }
+    },
+    {
+      "hanzi": "劳累",
+      "pinyin": "láolèi",
+      "arti": "kecapekan karena kerja",
+      "contoh": {
+        "hanzi": "不要太劳累，注意休息。",
+        "pinyin": "Búyào tài láolèi, zhùyì xiūxi.",
+        "arti": "Jangan terlalu capek, ingat istirahat."
+      }
+    },
+    {
+      "hanzi": "乏力",
+      "pinyin": "fálì",
+      "arti": "lemas",
+      "contoh": {
+        "hanzi": "感冒会让人全身乏力。",
+        "pinyin": "Gǎnmào huì ràng rén quánshēn fálì.",
+        "arti": "Flu membuat seluruh badan lemas."
+      }
+    },
+    {
+      "hanzi": "虚弱",
+      "pinyin": "xūruò",
+      "arti": "lemah (setelah sakit)",
+      "contoh": {
+        "hanzi": "她刚出院，身体还很虚弱。",
+        "pinyin": "Tā gāng chūyuàn, shēntǐ hái hěn xūruò.",
+        "arti": "Dia baru keluar dari rumah sakit, tubuhnya masih lemah."
+      },
+      "audio": "kata/865a-5f31"
+    },
+    {
+      "hanzi": "衰弱",
+      "pinyin": "shuāiruò",
+      "arti": "melemah; ringkih",
+      "contoh": {
+        "hanzi": "病人的身体越来越衰弱。",
+        "pinyin": "Bìngrén de shēntǐ yuèláiyuè shuāiruò.",
+        "arti": "Tubuh pasien itu makin ringkih."
+      },
+      "audio": "kata/8870-5f31"
+    },
+    {
+      "hanzi": "衰竭",
+      "pinyin": "shuāijié",
+      "arti": "gagal fungsi (organ)",
+      "contoh": {
+        "hanzi": "他的心脏已经衰竭了。",
+        "pinyin": "Tā de xīnzàng yǐjīng shuāijié le.",
+        "arti": "Jantungnya sudah gagal berfungsi."
+      }
+    },
+    {
+      "hanzi": "衰退",
+      "pinyin": "shuāituì",
+      "arti": "menurun; mundur",
+      "contoh": {
+        "hanzi": "老了以后，记忆力会衰退。",
+        "pinyin": "Lǎo le yǐhòu, jìyìlì huì shuāituì.",
+        "arti": "Setelah tua, daya ingat akan menurun."
+      },
+      "audio": "kata/8870-9000"
+    },
+    {
+      "hanzi": "生理",
+      "pinyin": "shēnglǐ",
+      "arti": "fisiologi; fungsi tubuh",
+      "contoh": {
+        "hanzi": "这是正常的生理现象。",
+        "pinyin": "Zhè shì zhèngcháng de shēnglǐ xiànxiàng.",
+        "arti": "Ini gejala tubuh yang normal."
+      },
+      "audio": "kata/751f-7406"
+    },
+    {
+      "hanzi": "激素",
+      "pinyin": "jīsù",
+      "arti": "hormon",
+      "contoh": {
+        "hanzi": "运动会影响激素水平。",
+        "pinyin": "Yùndòng huì yǐngxiǎng jīsù shuǐpíng.",
+        "arti": "Olahraga memengaruhi kadar hormon."
+      },
+      "audio": "kata/6fc0-7d20"
+    },
+    {
+      "hanzi": "钙",
+      "pinyin": "gài",
+      "arti": "kalsium",
+      "contoh": {
+        "hanzi": "牛奶里有很多钙。",
+        "pinyin": "Niúnǎi li yǒu hěn duō gài.",
+        "arti": "Susu mengandung banyak kalsium."
+      },
+      "audio": "suku/gai4"
+    },
+    {
+      "hanzi": "新陈代谢",
+      "pinyin": "xīnchén-dàixiè",
+      "arti": "metabolisme",
+      "contoh": {
+        "hanzi": "运动可以加快新陈代谢。",
+        "pinyin": "Yùndòng kěyǐ jiākuài xīnchén-dàixiè.",
+        "arti": "Olahraga bisa mempercepat metabolisme."
+      },
+      "audio": "kata/65b0-9648-4ee3-8c22"
+    }
+  ]
+}

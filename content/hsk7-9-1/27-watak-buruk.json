@@ -1,0 +1,364 @@
+{
+  "id": "watak-buruk",
+  "judul": "Sifat buruk",
+  "ringkasan": "Sombong, serakah, licik, dan keras kepala.",
+  "tataBahasa": [
+    {
+      "judul": "Hanya memikirkan dengan 只顾",
+      "pola": "只顾 + kata kerja atau benda",
+      "isi": "只顾 berarti perhatian hanya tertuju pada satu hal sehingga hal lain terabaikan.",
+      "contoh": [
+        {
+          "hanzi": "他只顾自己，不管别人。",
+          "pinyin": "Tā zhǐgù zìjǐ, bù guǎn biérén.",
+          "arti": "Dia hanya memikirkan diri sendiri dan tidak peduli orang lain."
+        },
+        {
+          "hanzi": "别只顾玩儿手机。",
+          "pinyin": "Bié zhǐgù wánr shǒujī.",
+          "arti": "Jangan hanya sibuk bermain ponsel."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "傲慢",
+      "pinyin": "àomàn",
+      "arti": "angkuh",
+      "contoh": {
+        "hanzi": "他傲慢的态度让人生气。",
+        "pinyin": "Tā àomàn de tàidù ràng rén shēngqì.",
+        "arti": "Sikapnya yang angkuh membuat orang marah."
+      }
+    },
+    {
+      "hanzi": "傲",
+      "pinyin": "ào",
+      "arti": "congkak",
+      "contoh": {
+        "hanzi": "他有点儿傲，不爱理人。",
+        "pinyin": "Tā yǒudiǎnr ào, bú ài lǐ rén.",
+        "arti": "Dia agak congkak dan tidak suka menyapa orang."
+      },
+      "audio": "suku/ao4"
+    },
+    {
+      "hanzi": "高傲",
+      "pinyin": "gāo'ào",
+      "arti": "tinggi hati",
+      "contoh": {
+        "hanzi": "她看起来高傲，其实很热情。",
+        "pinyin": "Tā kàn qǐlái gāo'ào, qíshí hěn rèqíng.",
+        "arti": "Dia tampak tinggi hati, padahal ramah."
+      }
+    },
+    {
+      "hanzi": "自负",
+      "pinyin": "zìfù",
+      "arti": "terlalu percaya diri",
+      "contoh": {
+        "hanzi": "他太自负，听不进别人的意见。",
+        "pinyin": "Tā tài zìfù, tīng bú jìn biérén de yìjiàn.",
+        "arti": "Dia terlalu percaya diri dan tidak mau mendengar pendapat orang."
+      }
+    },
+    {
+      "hanzi": "自满",
+      "pinyin": "zìmǎn",
+      "arti": "cepat puas diri",
+      "contoh": {
+        "hanzi": "取得好成绩也不能自满。",
+        "pinyin": "Qǔdé hǎo chéngjì yě bù néng zìmǎn.",
+        "arti": "Meski nilainya bagus, jangan cepat puas diri."
+      },
+      "audio": "kata/81ea-6ee1"
+    },
+    {
+      "hanzi": "自私",
+      "pinyin": "zìsī",
+      "arti": "egois",
+      "contoh": {
+        "hanzi": "不要那么自私，想想别人。",
+        "pinyin": "Búyào nàme zìsī, xiǎngxiǎng biérén.",
+        "arti": "Jangan begitu egois, pikirkan orang lain."
+      },
+      "audio": "kata/81ea-79c1"
+    },
+    {
+      "hanzi": "贪婪",
+      "pinyin": "tānlán",
+      "arti": "serakah",
+      "contoh": {
+        "hanzi": "贪婪的人永远不会满足。",
+        "pinyin": "Tānlán de rén yǒngyuǎn bú huì mǎnzú.",
+        "arti": "Orang serakah tidak akan pernah puas."
+      }
+    },
+    {
+      "hanzi": "贪",
+      "pinyin": "tān",
+      "arti": "tamak",
+      "contoh": {
+        "hanzi": "别贪便宜，小心被骗。",
+        "pinyin": "Bié tān piányi, xiǎoxīn bèi piàn.",
+        "arti": "Jangan tergiur barang murah, nanti tertipu."
+      },
+      "audio": "suku/tan1"
+    },
+    {
+      "hanzi": "吝啬",
+      "pinyin": "lìnsè",
+      "arti": "kikir",
+      "contoh": {
+        "hanzi": "他很有钱，但是很吝啬。",
+        "pinyin": "Tā hěn yǒuqián, dànshì hěn lìnsè.",
+        "arti": "Dia kaya, tetapi kikir."
+      }
+    },
+    {
+      "hanzi": "虚伪",
+      "pinyin": "xūwěi",
+      "arti": "munafik",
+      "contoh": {
+        "hanzi": "我不喜欢虚伪的人。",
+        "pinyin": "Wǒ bù xǐhuan xūwěi de rén.",
+        "arti": "Saya tidak suka orang munafik."
+      },
+      "audio": "kata/865a-4f2a"
+    },
+    {
+      "hanzi": "虚荣",
+      "pinyin": "xūróng",
+      "arti": "suka pamer; gila gengsi",
+      "contoh": {
+        "hanzi": "他买名牌只是因为虚荣。",
+        "pinyin": "Tā mǎi míngpái zhǐ shì yīnwèi xūróng.",
+        "arti": "Dia membeli barang bermerek hanya karena gengsi."
+      }
+    },
+    {
+      "hanzi": "懒惰",
+      "pinyin": "lǎnduò",
+      "arti": "malas",
+      "contoh": {
+        "hanzi": "懒惰是他最大的缺点。",
+        "pinyin": "Lǎnduò shì tā zuì dà de quēdiǎn.",
+        "arti": "Kemalasan adalah kekurangan terbesarnya."
+      },
+      "audio": "kata/61d2-60f0"
+    },
+    {
+      "hanzi": "粗鲁",
+      "pinyin": "cūlǔ",
+      "arti": "kasar; tidak sopan",
+      "contoh": {
+        "hanzi": "他说话很粗鲁。",
+        "pinyin": "Tā shuōhuà hěn cūlǔ.",
+        "arti": "Bicaranya kasar."
+      },
+      "audio": "kata/7c97-9c81"
+    },
+    {
+      "hanzi": "粗暴",
+      "pinyin": "cūbào",
+      "arti": "kasar dan bengis",
+      "contoh": {
+        "hanzi": "他粗暴地推开了我。",
+        "pinyin": "Tā cūbào de tuī kāi le wǒ.",
+        "arti": "Dia mendorong saya dengan kasar."
+      },
+      "audio": "kata/7c97-66b4"
+    },
+    {
+      "hanzi": "残忍",
+      "pinyin": "cánrěn",
+      "arti": "kejam",
+      "contoh": {
+        "hanzi": "对动物不能那么残忍。",
+        "pinyin": "Duì dòngwù bù néng nàme cánrěn.",
+        "arti": "Jangan begitu kejam terhadap hewan."
+      },
+      "audio": "kata/6b8b-5fcd"
+    },
+    {
+      "hanzi": "残酷",
+      "pinyin": "cánkù",
+      "arti": "bengis; pahit (kenyataan)",
+      "contoh": {
+        "hanzi": "战争是残酷的。",
+        "pinyin": "Zhànzhēng shì cánkù de.",
+        "arti": "Perang itu kejam."
+      },
+      "audio": "kata/6b8b-9177"
+    },
+    {
+      "hanzi": "冷酷",
+      "pinyin": "lěngkù",
+      "arti": "berhati dingin",
+      "contoh": {
+        "hanzi": "他是一个冷酷的老板。",
+        "pinyin": "Tā shì yí gè lěngkù de lǎobǎn.",
+        "arti": "Dia bos yang berhati dingin."
+      }
+    },
+    {
+      "hanzi": "冷漠",
+      "pinyin": "lěngmò",
+      "arti": "acuh tak acuh",
+      "contoh": {
+        "hanzi": "邻居之间不应该这么冷漠。",
+        "pinyin": "Línjū zhījiān bù yīnggāi zhème lěngmò.",
+        "arti": "Antartetangga seharusnya tidak acuh tak acuh."
+      }
+    },
+    {
+      "hanzi": "冷淡",
+      "pinyin": "lěngdàn",
+      "arti": "dingin (sikap); sepi",
+      "contoh": {
+        "hanzi": "她今天对我很冷淡。",
+        "pinyin": "Tā jīntiān duì wǒ hěn lěngdàn.",
+        "arti": "Hari ini dia dingin kepada saya."
+      },
+      "audio": "kata/51b7-6de1"
+    },
+    {
+      "hanzi": "霸道",
+      "pinyin": "bàdào",
+      "arti": "semena-mena",
+      "contoh": {
+        "hanzi": "他太霸道了，什么都要听他的。",
+        "pinyin": "Tā tài bàdào le, shénme dōu yào tīng tā de.",
+        "arti": "Dia semena-mena, semua harus menurutinya."
+      },
+      "audio": "kata/9738-9053"
+    },
+    {
+      "hanzi": "狡猾",
+      "pinyin": "jiǎohuá",
+      "arti": "licik",
+      "contoh": {
+        "hanzi": "狐狸是狡猾的动物。",
+        "pinyin": "Húli shì jiǎohuá de dòngwù.",
+        "arti": "Rubah hewan yang licik."
+      },
+      "audio": "kata/72e1-733e"
+    },
+    {
+      "hanzi": "奸诈",
+      "pinyin": "jiānzhà",
+      "arti": "culas; penuh tipu daya",
+      "contoh": {
+        "hanzi": "故事里的坏人很奸诈。",
+        "pinyin": "Gùshi li de huàirén hěn jiānzhà.",
+        "arti": "Penjahat dalam cerita itu culas."
+      }
+    },
+    {
+      "hanzi": "固执",
+      "pinyin": "gùzhi",
+      "arti": "keras kepala",
+      "contoh": {
+        "hanzi": "爸爸很固执，不听我的话。",
+        "pinyin": "Bàba hěn gùzhi, bù tīng wǒ de huà.",
+        "arti": "Ayah keras kepala dan tidak mendengarkan saya."
+      },
+      "audio": "kata/56fa-6267"
+    },
+    {
+      "hanzi": "倔",
+      "pinyin": "juè",
+      "arti": "kaku dan ketus",
+      "contoh": {
+        "hanzi": "老人的脾气有点儿倔。",
+        "pinyin": "Lǎorén de píqi yǒudiǎnr juè.",
+        "arti": "Orang tua itu sifatnya agak kaku."
+      },
+      "audio": "suku/jue4"
+    },
+    {
+      "hanzi": "倔强",
+      "pinyin": "juéjiàng",
+      "arti": "pantang menyerah; bandel",
+      "contoh": {
+        "hanzi": "她倔强地不肯哭。",
+        "pinyin": "Tā juéjiàng de bù kěn kū.",
+        "arti": "Dia berkeras tidak mau menangis."
+      }
+    },
+    {
+      "hanzi": "鲁莽",
+      "pinyin": "lǔmǎng",
+      "arti": "gegabah",
+      "contoh": {
+        "hanzi": "这个决定太鲁莽了。",
+        "pinyin": "Zhège juédìng tài lǔmǎng le.",
+        "arti": "Keputusan ini terlalu gegabah."
+      }
+    },
+    {
+      "hanzi": "野蛮",
+      "pinyin": "yěmán",
+      "arti": "biadab; brutal",
+      "contoh": {
+        "hanzi": "打人是野蛮的行为。",
+        "pinyin": "Dǎ rén shì yěmán de xíngwéi.",
+        "arti": "Memukul orang adalah perbuatan biadab."
+      },
+      "audio": "kata/91ce-86ee"
+    },
+    {
+      "hanzi": "任性",
+      "pinyin": "rènxìng",
+      "arti": "semau sendiri",
+      "contoh": {
+        "hanzi": "她很任性，想做什么就做什么。",
+        "pinyin": "Tā hěn rènxìng, xiǎng zuò shénme jiù zuò shénme.",
+        "arti": "Dia semau sendiri, melakukan apa pun yang dia mau."
+      },
+      "audio": "kata/4efb-6027"
+    },
+    {
+      "hanzi": "娇气",
+      "pinyin": "jiāoqì",
+      "arti": "manja dan rapuh",
+      "contoh": {
+        "hanzi": "他不怕苦，一点儿也不娇气。",
+        "pinyin": "Tā bú pà kǔ, yìdiǎnr yě bù jiāoqì.",
+        "arti": "Dia tidak takut susah, sama sekali tidak manja."
+      },
+      "audio": "kata/5a07-6c14"
+    },
+    {
+      "hanzi": "嚣张",
+      "pinyin": "xiāozhāng",
+      "arti": "arogan; pongah",
+      "contoh": {
+        "hanzi": "别那么嚣张！",
+        "pinyin": "Bié nàme xiāozhāng!",
+        "arti": "Jangan sok jago!"
+      }
+    },
+    {
+      "hanzi": "逞强",
+      "pinyin": "chěngqiáng",
+      "arti": "sok kuat",
+      "contoh": {
+        "hanzi": "受伤了就休息，别逞强。",
+        "pinyin": "Shòushāng le jiù xiūxi, bié chěngqiáng.",
+        "arti": "Kalau cedera istirahatlah, jangan sok kuat."
+      }
+    },
+    {
+      "hanzi": "好胜",
+      "pinyin": "hàoshèng",
+      "arti": "tidak mau kalah",
+      "contoh": {
+        "hanzi": "他从小就很好胜。",
+        "pinyin": "Tā cóngxiǎo jiù hěn hàoshèng.",
+        "arti": "Sejak kecil dia tidak mau kalah."
+      }
+    }
+  ]
+}

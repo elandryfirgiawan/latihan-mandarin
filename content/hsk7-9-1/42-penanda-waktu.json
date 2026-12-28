@@ -1,0 +1,393 @@
+{
+  "id": "penanda-waktu",
+  "judul": "Penanda waktu",
+  "ringkasan": "Sekejap, dahulu, semalaman, dan sepanjang tahun.",
+  "tataBahasa": [
+    {
+      "judul": "Sepanjang tahun dengan 成年",
+      "pola": "成年 + kata kerja",
+      "isi": "Sebagai kata keterangan, 成年 berarti “sepanjang tahun, bertahun-tahun”. Sebagai kata kerja, artinya “mencapai usia dewasa”.",
+      "contoh": [
+        {
+          "hanzi": "山上成年都有雪。",
+          "pinyin": "Shān shang chéngnián dōu yǒu xuě.",
+          "arti": "Di gunung ada salju sepanjang tahun."
+        },
+        {
+          "hanzi": "他成年在外面工作。",
+          "pinyin": "Tā chéngnián zài wàimiàn gōngzuò.",
+          "arti": "Dia bekerja di luar sepanjang tahun."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "刹那",
+      "pinyin": "chànà",
+      "arti": "sekejap",
+      "contoh": {
+        "hanzi": "闪电刹那照亮了天空。",
+        "pinyin": "Shǎndiàn chànà zhào liàng le tiānkōng.",
+        "arti": "Kilat menerangi langit dalam sekejap."
+      },
+      "audio": "kata/5239-90a3"
+    },
+    {
+      "hanzi": "一晃",
+      "pinyin": "yíhuàng",
+      "arti": "sekejap mata berlalu",
+      "contoh": {
+        "hanzi": "一晃十年过去了。",
+        "pinyin": "Yíhuàng shí nián guòqù le.",
+        "arti": "Sekejap mata sepuluh tahun berlalu."
+      }
+    },
+    {
+      "hanzi": "早日",
+      "pinyin": "zǎorì",
+      "arti": "lekas; segera",
+      "contoh": {
+        "hanzi": "祝你早日恢复健康。",
+        "pinyin": "Zhù nǐ zǎorì huīfù jiànkāng.",
+        "arti": "Semoga lekas sembuh."
+      },
+      "audio": "kata/65e9-65e5"
+    },
+    {
+      "hanzi": "尽早",
+      "pinyin": "jǐnzǎo",
+      "arti": "sedini mungkin",
+      "contoh": {
+        "hanzi": "有问题请尽早告诉我。",
+        "pinyin": "Yǒu wèntí qǐng jǐnzǎo gàosu wǒ.",
+        "arti": "Jika ada masalah, beri tahu saya sedini mungkin."
+      }
+    },
+    {
+      "hanzi": "及早",
+      "pinyin": "jízǎo",
+      "arti": "mumpung masih awal",
+      "contoh": {
+        "hanzi": "生病要及早看医生。",
+        "pinyin": "Shēngbìng yào jízǎo kàn yīshēng.",
+        "arti": "Kalau sakit, periksakan ke dokter mumpung masih awal."
+      },
+      "audio": "kata/53ca-65e9"
+    },
+    {
+      "hanzi": "早年",
+      "pinyin": "zǎonián",
+      "arti": "masa muda; tahun-tahun awal",
+      "contoh": {
+        "hanzi": "他早年在国外工作。",
+        "pinyin": "Tā zǎonián zài guówài gōngzuò.",
+        "arti": "Pada masa mudanya dia bekerja di luar negeri."
+      }
+    },
+    {
+      "hanzi": "晚年",
+      "pinyin": "wǎnnián",
+      "arti": "masa tua",
+      "contoh": {
+        "hanzi": "爷爷的晚年生活很幸福。",
+        "pinyin": "Yéye de wǎnnián shēnghuó hěn xìngfú.",
+        "arti": "Masa tua kakek bahagia."
+      },
+      "audio": "kata/665a-5e74"
+    },
+    {
+      "hanzi": "晚期",
+      "pinyin": "wǎnqī",
+      "arti": "tahap akhir",
+      "contoh": {
+        "hanzi": "这是他晚期的作品。",
+        "pinyin": "Zhè shì tā wǎnqī de zuòpǐn.",
+        "arti": "Ini karyanya pada tahap akhir."
+      }
+    },
+    {
+      "hanzi": "昔日",
+      "pinyin": "xīrì",
+      "arti": "masa silam",
+      "contoh": {
+        "hanzi": "昔日的小村子变成了大城市。",
+        "pinyin": "Xīrì de xiǎo cūnzi biàn chéng le dà chéngshì.",
+        "arti": "Desa kecil masa silam itu menjadi kota besar."
+      }
+    },
+    {
+      "hanzi": "往日",
+      "pinyin": "wǎngrì",
+      "arti": "hari-hari lalu",
+      "contoh": {
+        "hanzi": "他常常想起往日的朋友。",
+        "pinyin": "Tā chángcháng xiǎngqǐ wǎngrì de péngyou.",
+        "arti": "Dia sering teringat teman-teman lamanya."
+      },
+      "audio": "kata/5f80-65e5"
+    },
+    {
+      "hanzi": "往事",
+      "pinyin": "wǎngshì",
+      "arti": "kejadian masa lalu",
+      "contoh": {
+        "hanzi": "奶奶喜欢讲往事。",
+        "pinyin": "Nǎinai xǐhuan jiǎng wǎngshì.",
+        "arti": "Nenek suka menceritakan masa lalu."
+      },
+      "audio": "kata/5f80-4e8b"
+    },
+    {
+      "hanzi": "往常",
+      "pinyin": "wǎngcháng",
+      "arti": "biasanya; seperti biasa",
+      "contoh": {
+        "hanzi": "他今天比往常早到了。",
+        "pinyin": "Tā jīntiān bǐ wǎngcháng zǎo dào le.",
+        "arti": "Hari ini dia datang lebih awal daripada biasanya."
+      },
+      "audio": "kata/5f80-5e38"
+    },
+    {
+      "hanzi": "平日",
+      "pinyin": "píngrì",
+      "arti": "hari biasa",
+      "contoh": {
+        "hanzi": "平日这里人不多。",
+        "pinyin": "Píngrì zhèlǐ rén bù duō.",
+        "arti": "Pada hari biasa tidak banyak orang di sini."
+      },
+      "audio": "kata/5e73-65e5"
+    },
+    {
+      "hanzi": "当日",
+      "pinyin": "dāngrì",
+      "arti": "hari itu juga",
+      "contoh": {
+        "hanzi": "这张票只能当日使用。",
+        "pinyin": "Zhè zhāng piào zhǐ néng dāngrì shǐyòng.",
+        "arti": "Tiket ini hanya berlaku hari itu juga."
+      }
+    },
+    {
+      "hanzi": "当晚",
+      "pinyin": "dàngwǎn",
+      "arti": "malam itu juga",
+      "contoh": {
+        "hanzi": "他当晚就回家了。",
+        "pinyin": "Tā dàngwǎn jiù huí jiā le.",
+        "arti": "Dia pulang malam itu juga."
+      }
+    },
+    {
+      "hanzi": "次日",
+      "pinyin": "cìrì",
+      "arti": "keesokan harinya",
+      "contoh": {
+        "hanzi": "他们次日早上离开了。",
+        "pinyin": "Tāmen cìrì zǎoshang líkāi le.",
+        "arti": "Mereka pergi keesokan paginya."
+      }
+    },
+    {
+      "hanzi": "改日",
+      "pinyin": "gǎirì",
+      "arti": "lain hari",
+      "contoh": {
+        "hanzi": "今天没空，我们改日再谈。",
+        "pinyin": "Jīntiān méi kòng, wǒmen gǎirì zài tán.",
+        "arti": "Hari ini tidak sempat, kita bicara lain hari."
+      }
+    },
+    {
+      "hanzi": "即日",
+      "pinyin": "jírì",
+      "arti": "mulai hari ini",
+      "contoh": {
+        "hanzi": "即日起，商店八点开门。",
+        "pinyin": "Jírì qǐ, shāngdiàn bā diǎn kāimén.",
+        "arti": "Mulai hari ini toko buka jam delapan."
+      }
+    },
+    {
+      "hanzi": "即时",
+      "pinyin": "jíshí",
+      "arti": "seketika",
+      "contoh": {
+        "hanzi": "手机可以即时收到消息。",
+        "pinyin": "Shǒujī kěyǐ jíshí shōu dào xiāoxi.",
+        "arti": "Ponsel bisa menerima pesan seketika."
+      }
+    },
+    {
+      "hanzi": "届时",
+      "pinyin": "jièshí",
+      "arti": "pada waktunya nanti",
+      "contoh": {
+        "hanzi": "届时请大家准时参加。",
+        "pinyin": "Jièshí qǐng dàjiā zhǔnshí cānjiā.",
+        "arti": "Pada waktunya nanti, mohon semua hadir tepat waktu."
+      }
+    },
+    {
+      "hanzi": "旬",
+      "pinyin": "xún",
+      "arti": "sepuluh hari; dasawarsa usia",
+      "contoh": {
+        "hanzi": "他们三月上旬回国。",
+        "pinyin": "Tāmen sān yuè shàng xún huíguó.",
+        "arti": "Mereka pulang pada sepuluh hari pertama bulan Maret."
+      },
+      "audio": "suku/xun2"
+    },
+    {
+      "hanzi": "中途",
+      "pinyin": "zhōngtú",
+      "arti": "di tengah jalan",
+      "contoh": {
+        "hanzi": "火车中途停了三次。",
+        "pinyin": "Huǒchē zhōngtú tíng le sān cì.",
+        "arti": "Kereta berhenti tiga kali di tengah perjalanan."
+      },
+      "audio": "kata/4e2d-9014"
+    },
+    {
+      "hanzi": "彻夜",
+      "pinyin": "chèyè",
+      "arti": "semalam suntuk",
+      "contoh": {
+        "hanzi": "他彻夜没睡，一直在写报告。",
+        "pinyin": "Tā chèyè méi shuì, yìzhí zài xiě bàogào.",
+        "arti": "Dia tidak tidur semalam suntuk untuk menulis laporan."
+      }
+    },
+    {
+      "hanzi": "通宵",
+      "pinyin": "tōngxiāo",
+      "arti": "begadang semalaman",
+      "contoh": {
+        "hanzi": "他们通宵看球赛。",
+        "pinyin": "Tāmen tōngxiāo kàn qiúsài.",
+        "arti": "Mereka begadang semalaman menonton pertandingan."
+      }
+    },
+    {
+      "hanzi": "昼夜",
+      "pinyin": "zhòuyè",
+      "arti": "siang dan malam",
+      "contoh": {
+        "hanzi": "机器昼夜不停地工作。",
+        "pinyin": "Jīqì zhòuyè bù tíng de gōngzuò.",
+        "arti": "Mesin bekerja siang dan malam tanpa henti."
+      },
+      "audio": "kata/663c-591c"
+    },
+    {
+      "hanzi": "成天",
+      "pinyin": "chéngtiān",
+      "arti": "sepanjang hari; melulu",
+      "contoh": {
+        "hanzi": "他成天玩儿手机。",
+        "pinyin": "Tā chéngtiān wánr shǒujī.",
+        "arti": "Dia bermain ponsel sepanjang hari."
+      },
+      "audio": "kata/6210-5929"
+    },
+    {
+      "hanzi": "终生",
+      "pinyin": "zhōngshēng",
+      "arti": "seumur hidup",
+      "contoh": {
+        "hanzi": "这是我终生难忘的旅行。",
+        "pinyin": "Zhè shì wǒ zhōngshēng nánwàng de lǚxíng.",
+        "arti": "Ini perjalanan yang tak terlupakan seumur hidup."
+      }
+    },
+    {
+      "hanzi": "毕生",
+      "pinyin": "bìshēng",
+      "arti": "sepanjang hayat",
+      "contoh": {
+        "hanzi": "他把毕生的时间给了科学。",
+        "pinyin": "Tā bǎ bìshēng de shíjiān gěi le kēxué.",
+        "arti": "Dia memberikan sepanjang hayatnya untuk ilmu pengetahuan."
+      }
+    },
+    {
+      "hanzi": "时节",
+      "pinyin": "shíjié",
+      "arti": "musim; masa (dalam setahun)",
+      "contoh": {
+        "hanzi": "秋天是收水果的时节。",
+        "pinyin": "Qiūtiān shì shōu shuǐguǒ de shíjié.",
+        "arti": "Musim gugur adalah masa memanen buah."
+      },
+      "audio": "kata/65f6-8282"
+    },
+    {
+      "hanzi": "时段",
+      "pinyin": "shíduàn",
+      "arti": "rentang waktu",
+      "contoh": {
+        "hanzi": "这个时段车很多。",
+        "pinyin": "Zhège shíduàn chē hěn duō.",
+        "arti": "Pada rentang waktu ini banyak kendaraan."
+      }
+    },
+    {
+      "hanzi": "世代",
+      "pinyin": "shìdài",
+      "arti": "turun-temurun; generasi",
+      "contoh": {
+        "hanzi": "他们家世代都是农民。",
+        "pinyin": "Tāmen jiā shìdài dōu shì nóngmín.",
+        "arti": "Keluarga mereka petani turun-temurun."
+      },
+      "audio": "kata/4e16-4ee3"
+    },
+    {
+      "hanzi": "来年",
+      "pinyin": "láinián",
+      "arti": "tahun mendatang",
+      "contoh": {
+        "hanzi": "希望来年一切顺利。",
+        "pinyin": "Xīwàng láinián yíqiè shùnlì.",
+        "arti": "Semoga tahun mendatang semuanya lancar."
+      },
+      "audio": "kata/6765-5e74"
+    },
+    {
+      "hanzi": "连年",
+      "pinyin": "liánnián",
+      "arti": "bertahun-tahun berturut-turut",
+      "contoh": {
+        "hanzi": "公司连年赚钱。",
+        "pinyin": "Gōngsī liánnián zhuànqián.",
+        "arti": "Perusahaan untung bertahun-tahun berturut-turut."
+      },
+      "audio": "kata/8fde-5e74"
+    },
+    {
+      "hanzi": "连夜",
+      "pinyin": "liányè",
+      "arti": "malam itu juga tanpa menunda",
+      "contoh": {
+        "hanzi": "工人们连夜修好了路。",
+        "pinyin": "Gōngrénmen liányè xiū hǎo le lù.",
+        "arti": "Para pekerja memperbaiki jalan malam itu juga."
+      },
+      "audio": "kata/8fde-591c"
+    },
+    {
+      "hanzi": "一早",
+      "pinyin": "yìzǎo",
+      "arti": "pagi-pagi sekali",
+      "contoh": {
+        "hanzi": "他一早就出门了。",
+        "pinyin": "Tā yìzǎo jiù chūmén le.",
+        "arti": "Dia keluar pagi-pagi sekali."
+      }
+    }
+  ]
+}

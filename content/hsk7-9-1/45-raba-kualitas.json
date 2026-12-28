@@ -1,0 +1,354 @@
+{
+  "id": "raba-kualitas",
+  "judul": "Tekstur dan kualitas",
+  "ringkasan": "Licin, kasar, lunak, usang, dan sempurna.",
+  "tataBahasa": [
+    {
+      "judul": "Bermutu rendah dengan 次",
+      "pola": "次 (sifat)",
+      "isi": "Selain “kali”, 次 dalam percakapan berarti “jelek mutunya”.",
+      "contoh": [
+        {
+          "hanzi": "这双鞋的质量太次了。",
+          "pinyin": "Zhè shuāng xié de zhìliàng tài cì le.",
+          "arti": "Mutu sepatu ini jelek sekali."
+        },
+        {
+          "hanzi": "别买次的，买好的。",
+          "pinyin": "Bié mǎi cì de, mǎi hǎo de.",
+          "arti": "Jangan beli yang jelek, beli yang bagus."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "光滑",
+      "pinyin": "guānghuá",
+      "arti": "licin; mulus",
+      "contoh": {
+        "hanzi": "孩子的皮肤很光滑。",
+        "pinyin": "Háizi de pífū hěn guānghuá.",
+        "arti": "Kulit anak itu mulus."
+      },
+      "audio": "kata/5149-6ed1"
+    },
+    {
+      "hanzi": "粗糙",
+      "pinyin": "cūcāo",
+      "arti": "kasar; tidak halus",
+      "contoh": {
+        "hanzi": "爷爷的手很粗糙。",
+        "pinyin": "Yéye de shǒu hěn cūcāo.",
+        "arti": "Tangan kakek kasar."
+      }
+    },
+    {
+      "hanzi": "坚实",
+      "pinyin": "jiānshí",
+      "arti": "kokoh; padat",
+      "contoh": {
+        "hanzi": "他打下了坚实的基础。",
+        "pinyin": "Tā dǎ xià le jiānshí de jīchǔ.",
+        "arti": "Dia membangun dasar yang kokoh."
+      },
+      "audio": "kata/575a-5b9e"
+    },
+    {
+      "hanzi": "僵硬",
+      "pinyin": "jiāngyìng",
+      "arti": "kaku",
+      "contoh": {
+        "hanzi": "坐了一天，我的脖子很僵硬。",
+        "pinyin": "Zuò le yì tiān, wǒ de bózi hěn jiāngyìng.",
+        "arti": "Setelah duduk seharian, leher saya kaku."
+      }
+    },
+    {
+      "hanzi": "僵",
+      "pinyin": "jiāng",
+      "arti": "beku kaku; buntu",
+      "contoh": {
+        "hanzi": "手都冻僵了。",
+        "pinyin": "Shǒu dōu dòng jiāng le.",
+        "arti": "Tangan sampai beku kaku."
+      },
+      "audio": "suku/jiang1"
+    },
+    {
+      "hanzi": "嫩",
+      "pinyin": "nèn",
+      "arti": "empuk; muda",
+      "contoh": {
+        "hanzi": "这块牛肉很嫩。",
+        "pinyin": "Zhè kuài niúròu hěn nèn.",
+        "arti": "Daging sapi ini empuk."
+      },
+      "audio": "suku/nen4"
+    },
+    {
+      "hanzi": "稀",
+      "pinyin": "xī",
+      "arti": "encer; jarang",
+      "contoh": {
+        "hanzi": "粥太稀了，我吃不饱。",
+        "pinyin": "Zhōu tài xī le, wǒ chī bù bǎo.",
+        "arti": "Buburnya terlalu encer, saya tidak kenyang."
+      },
+      "audio": "suku/xi1"
+    },
+    {
+      "hanzi": "稠",
+      "pinyin": "chóu",
+      "arti": "kental",
+      "contoh": {
+        "hanzi": "这个汤有点儿稠。",
+        "pinyin": "Zhège tāng yǒudiǎnr chóu.",
+        "arti": "Sup ini agak kental."
+      },
+      "audio": "suku/chou2"
+    },
+    {
+      "hanzi": "黏",
+      "pinyin": "nián",
+      "arti": "lengket",
+      "contoh": {
+        "hanzi": "米饭太黏了。",
+        "pinyin": "Mǐfàn tài nián le.",
+        "arti": "Nasinya terlalu lengket."
+      },
+      "audio": "suku/nian2"
+    },
+    {
+      "hanzi": "干枯",
+      "pinyin": "gānkū",
+      "arti": "kering kerontang",
+      "contoh": {
+        "hanzi": "树叶都干枯了。",
+        "pinyin": "Shùyè dōu gānkū le.",
+        "arti": "Daun-daun kering semua."
+      }
+    },
+    {
+      "hanzi": "松弛",
+      "pinyin": "sōngchí",
+      "arti": "kendur",
+      "contoh": {
+        "hanzi": "老了以后，皮肤会松弛。",
+        "pinyin": "Lǎo le yǐhòu, pífū huì sōngchí.",
+        "arti": "Setelah tua, kulit menjadi kendur."
+      }
+    },
+    {
+      "hanzi": "锋利",
+      "pinyin": "fēnglì",
+      "arti": "tajam (pisau)",
+      "contoh": {
+        "hanzi": "小心，这把刀很锋利。",
+        "pinyin": "Xiǎoxīn, zhè bǎ dāo hěn fēnglì.",
+        "arti": "Hati-hati, pisau ini tajam."
+      },
+      "audio": "kata/950b-5229"
+    },
+    {
+      "hanzi": "沉甸甸",
+      "pinyin": "chéndiàndiàn",
+      "arti": "berat berisi",
+      "contoh": {
+        "hanzi": "他背着一个沉甸甸的书包。",
+        "pinyin": "Tā bēi zhe yí gè chéndiàndiàn de shūbāo.",
+        "arti": "Dia menggendong tas yang berat."
+      }
+    },
+    {
+      "hanzi": "笨重",
+      "pinyin": "bènzhòng",
+      "arti": "berat dan besar; susah dibawa",
+      "contoh": {
+        "hanzi": "这种旧电脑很笨重。",
+        "pinyin": "Zhè zhǒng jiù diànnǎo hěn bènzhòng.",
+        "arti": "Komputer lama seperti ini berat dan besar."
+      },
+      "audio": "kata/7b28-91cd"
+    },
+    {
+      "hanzi": "精巧",
+      "pinyin": "jīngqiǎo",
+      "arti": "halus buatannya",
+      "contoh": {
+        "hanzi": "这个盒子做得十分精巧。",
+        "pinyin": "Zhège hézi zuò de shífēn jīngqiǎo.",
+        "arti": "Kotak ini dibuat dengan halus."
+      }
+    },
+    {
+      "hanzi": "精细",
+      "pinyin": "jīngxì",
+      "arti": "rinci dan teliti",
+      "contoh": {
+        "hanzi": "这件衣服的手工很精细。",
+        "pinyin": "Zhè jiàn yīfu de shǒugōng hěn jīngxì.",
+        "arti": "Jahitan baju ini rinci."
+      },
+      "audio": "kata/7cbe-7ec6"
+    },
+    {
+      "hanzi": "细腻",
+      "pinyin": "xìnì",
+      "arti": "lembut; halus",
+      "contoh": {
+        "hanzi": "蛋糕的口感很细腻。",
+        "pinyin": "Dàngāo de kǒugǎn hěn xìnì.",
+        "arti": "Tekstur kue ini lembut."
+      }
+    },
+    {
+      "hanzi": "劣质",
+      "pinyin": "lièzhì",
+      "arti": "bermutu rendah",
+      "contoh": {
+        "hanzi": "别买劣质的玩具。",
+        "pinyin": "Bié mǎi lièzhì de wánjù.",
+        "arti": "Jangan membeli mainan bermutu rendah."
+      }
+    },
+    {
+      "hanzi": "陈旧",
+      "pinyin": "chénjiù",
+      "arti": "usang; ketinggalan zaman",
+      "contoh": {
+        "hanzi": "这些设备太陈旧了。",
+        "pinyin": "Zhèxiē shèbèi tài chénjiù le.",
+        "arti": "Peralatan ini terlalu usang."
+      },
+      "audio": "kata/9648-65e7"
+    },
+    {
+      "hanzi": "破旧",
+      "pinyin": "pòjiù",
+      "arti": "bobrok",
+      "contoh": {
+        "hanzi": "他开着一辆破旧的车。",
+        "pinyin": "Tā kāi zhe yí liàng pòjiù de chē.",
+        "arti": "Dia mengemudikan mobil bobrok."
+      },
+      "audio": "kata/7834-65e7"
+    },
+    {
+      "hanzi": "残缺",
+      "pinyin": "cánquē",
+      "arti": "tidak lengkap; rusak sebagian",
+      "contoh": {
+        "hanzi": "这本古书有点儿残缺。",
+        "pinyin": "Zhè běn gǔshū yǒudiǎnr cánquē.",
+        "arti": "Buku kuno ini agak tidak lengkap."
+      }
+    },
+    {
+      "hanzi": "完好",
+      "pinyin": "wánhǎo",
+      "arti": "utuh",
+      "contoh": {
+        "hanzi": "那座老房子保存得很完好。",
+        "pinyin": "Nà zuò lǎo fángzi bǎocún de hěn wánhǎo.",
+        "arti": "Rumah tua itu terjaga utuh."
+      }
+    },
+    {
+      "hanzi": "晶莹",
+      "pinyin": "jīngyíng",
+      "arti": "bening berkilau",
+      "contoh": {
+        "hanzi": "晶莹的泪水从她脸上流下来。",
+        "pinyin": "Jīngyíng de lèishuǐ cóng tā liǎn shang liú xiàlái.",
+        "arti": "Air mata bening mengalir di wajahnya."
+      }
+    },
+    {
+      "hanzi": "饱满",
+      "pinyin": "bǎomǎn",
+      "arti": "berisi penuh; montok (biji)",
+      "contoh": {
+        "hanzi": "今年的花生颗颗饱满。",
+        "pinyin": "Jīnnián de huāshēng kēkē bǎomǎn.",
+        "arti": "Kacang tahun ini semuanya berisi penuh."
+      },
+      "audio": "kata/9971-6ee1"
+    },
+    {
+      "hanzi": "细微",
+      "pinyin": "xìwēi",
+      "arti": "sangat kecil; halus",
+      "contoh": {
+        "hanzi": "两张照片有细微的不同。",
+        "pinyin": "Liǎng zhāng zhàopiàn yǒu xìwēi de bùtóng.",
+        "arti": "Kedua foto itu punya perbedaan kecil."
+      }
+    },
+    {
+      "hanzi": "结晶",
+      "pinyin": "jiéjīng",
+      "arti": "kristal; buah hasil",
+      "contoh": {
+        "hanzi": "孩子是他们爱情的结晶。",
+        "pinyin": "Háizi shì tāmen àiqíng de jiéjīng.",
+        "arti": "Anak adalah buah cinta mereka."
+      },
+      "audio": "kata/7ed3-6676"
+    },
+    {
+      "hanzi": "粉末",
+      "pinyin": "fěnmò",
+      "arti": "bubuk halus",
+      "contoh": {
+        "hanzi": "药被磨成了粉末。",
+        "pinyin": "Yào bèi mó chéng le fěnmò.",
+        "arti": "Obat itu digiling menjadi bubuk."
+      },
+      "audio": "kata/7c89-672b"
+    },
+    {
+      "hanzi": "磨",
+      "pinyin": "mó",
+      "arti": "menggosok; mengasah",
+      "contoh": {
+        "hanzi": "他在石头上磨刀。",
+        "pinyin": "Tā zài shítou shang mó dāo.",
+        "arti": "Dia mengasah pisau di batu."
+      },
+      "audio": "suku/mo2"
+    },
+    {
+      "hanzi": "粉碎",
+      "pinyin": "fěnsuì",
+      "arti": "hancur berkeping-keping",
+      "contoh": {
+        "hanzi": "杯子掉在地上，摔得粉碎。",
+        "pinyin": "Bēizi diào zài dì shang, shuāi de fěnsuì.",
+        "arti": "Gelas jatuh ke lantai dan hancur berkeping-keping."
+      },
+      "audio": "kata/7c89-788e"
+    },
+    {
+      "hanzi": "裂",
+      "pinyin": "liè",
+      "arti": "retak",
+      "contoh": {
+        "hanzi": "手机的屏幕裂了。",
+        "pinyin": "Shǒujī de píngmù liè le.",
+        "arti": "Layar ponselnya retak."
+      },
+      "audio": "suku/lie4"
+    },
+    {
+      "hanzi": "裂缝",
+      "pinyin": "lièfèng",
+      "arti": "retakan; celah",
+      "contoh": {
+        "hanzi": "墙上有一条裂缝。",
+        "pinyin": "Qiáng shang yǒu yì tiáo lièfèng.",
+        "arti": "Di dinding ada retakan."
+      }
+    }
+  ]
+}
