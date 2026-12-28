@@ -1,0 +1,339 @@
+{
+  "id": "ruang-belajar",
+  "judul": "Belajar dan menulis",
+  "ringkasan": "Kuliah, bahan bacaan, tulisan tangan, dan tanda baca.",
+  "tataBahasa": [
+    {
+      "judul": "Tertulis di dengan 上说",
+      "pola": "sumber tulisan + 上 + 说",
+      "isi": "Untuk mengutip bacaan, tambahkan 上 setelah sumbernya, lalu 说 atau 写着.",
+      "contoh": [
+        {
+          "hanzi": "书上说这种鸟很少。",
+          "pinyin": "Shū shang shuō zhè zhǒng niǎo hěn shǎo.",
+          "arti": "Menurut buku, burung ini langka."
+        },
+        {
+          "hanzi": "报纸上说明天会下雪。",
+          "pinyin": "Bàozhǐ shang shuō míngtiān huì xiàxuě.",
+          "arti": "Menurut koran, besok turun salju."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "求学",
+      "pinyin": "qiúxué",
+      "arti": "menuntut ilmu",
+      "contoh": {
+        "hanzi": "他一个人在国外求学。",
+        "pinyin": "Tā yí gè rén zài guówài qiúxué.",
+        "arti": "Dia menuntut ilmu sendirian di luar negeri."
+      }
+    },
+    {
+      "hanzi": "攻读",
+      "pinyin": "gōngdú",
+      "arti": "menempuh studi",
+      "contoh": {
+        "hanzi": "她正在攻读博士。",
+        "pinyin": "Tā zhèngzài gōngdú bóshì.",
+        "arti": "Dia sedang menempuh studi doktor."
+      },
+      "audio": "kata/653b-8bfb"
+    },
+    {
+      "hanzi": "进修",
+      "pinyin": "jìnxiū",
+      "arti": "kursus lanjutan",
+      "contoh": {
+        "hanzi": "老师去北京进修了半年。",
+        "pinyin": "Lǎoshī qù Běijīng jìnxiū le bàn nián.",
+        "arti": "Guru mengikuti kursus lanjutan di Beijing selama setengah tahun."
+      },
+      "audio": "kata/8fdb-4fee"
+    },
+    {
+      "hanzi": "学业",
+      "pinyin": "xuéyè",
+      "arti": "studi; pelajaran",
+      "contoh": {
+        "hanzi": "他的学业很重。",
+        "pinyin": "Tā de xuéyè hěn zhòng.",
+        "arti": "Beban studinya berat."
+      }
+    },
+    {
+      "hanzi": "学子",
+      "pinyin": "xuézǐ",
+      "arti": "pelajar (tulisan)",
+      "contoh": {
+        "hanzi": "很多学子在这里读书。",
+        "pinyin": "Hěn duō xuézǐ zài zhèlǐ dúshū.",
+        "arti": "Banyak pelajar belajar di sini."
+      }
+    },
+    {
+      "hanzi": "学士",
+      "pinyin": "xuéshì",
+      "arti": "sarjana (S1)",
+      "contoh": {
+        "hanzi": "她去年拿到了学士学位。",
+        "pinyin": "Tā qùnián ná dào le xuéshì xuéwèi.",
+        "arti": "Tahun lalu dia meraih gelar sarjana."
+      }
+    },
+    {
+      "hanzi": "学说",
+      "pinyin": "xuéshuō",
+      "arti": "teori; doktrin",
+      "contoh": {
+        "hanzi": "他的学说影响很大。",
+        "pinyin": "Tā de xuéshuō yǐngxiǎng hěn dà.",
+        "arti": "Teorinya berpengaruh besar."
+      },
+      "audio": "kata/5b66-8bf4"
+    },
+    {
+      "hanzi": "文凭",
+      "pinyin": "wénpíng",
+      "arti": "ijazah",
+      "contoh": {
+        "hanzi": "没有文凭也能找到工作。",
+        "pinyin": "Méi yǒu wénpíng yě néng zhǎo dào gōngzuò.",
+        "arti": "Tanpa ijazah pun bisa mendapat pekerjaan."
+      },
+      "audio": "kata/6587-51ed"
+    },
+    {
+      "hanzi": "备课",
+      "pinyin": "bèikè",
+      "arti": "menyiapkan pelajaran",
+      "contoh": {
+        "hanzi": "老师每天晚上备课。",
+        "pinyin": "Lǎoshī měitiān wǎnshang bèikè.",
+        "arti": "Guru menyiapkan pelajaran setiap malam."
+      }
+    },
+    {
+      "hanzi": "旷课",
+      "pinyin": "kuàngkè",
+      "arti": "bolos",
+      "contoh": {
+        "hanzi": "他从不旷课。",
+        "pinyin": "Tā cóng bú kuàngkè.",
+        "arti": "Dia tidak pernah bolos."
+      },
+      "audio": "kata/65f7-8bfe"
+    },
+    {
+      "hanzi": "教科书",
+      "pinyin": "jiàokēshū",
+      "arti": "buku pelajaran",
+      "contoh": {
+        "hanzi": "新学期的教科书已经到了。",
+        "pinyin": "Xīn xuéqī de jiàokēshū yǐjīng dào le.",
+        "arti": "Buku pelajaran semester baru sudah tiba."
+      }
+    },
+    {
+      "hanzi": "读物",
+      "pinyin": "dúwù",
+      "arti": "bacaan",
+      "contoh": {
+        "hanzi": "这是很好的儿童读物。",
+        "pinyin": "Zhè shì hěn hǎo de értóng dúwù.",
+        "arti": "Ini bacaan anak yang bagus."
+      },
+      "audio": "kata/8bfb-7269"
+    },
+    {
+      "hanzi": "背诵",
+      "pinyin": "bèisòng",
+      "arti": "menghafalkan dan mengucapkan",
+      "contoh": {
+        "hanzi": "老师让我们背诵这首诗。",
+        "pinyin": "Lǎoshī ràng wǒmen bèisòng zhè shǒu shī.",
+        "arti": "Guru menyuruh kami menghafal puisi ini."
+      },
+      "audio": "kata/80cc-8bf5"
+    },
+    {
+      "hanzi": "朗诵",
+      "pinyin": "lǎngsòng",
+      "arti": "mendeklamasikan",
+      "contoh": {
+        "hanzi": "她在晚会上朗诵了一首诗。",
+        "pinyin": "Tā zài wǎnhuì shang lǎngsòng le yì shǒu shī.",
+        "arti": "Dia mendeklamasikan puisi di acara malam."
+      },
+      "audio": "kata/6717-8bf5"
+    },
+    {
+      "hanzi": "温习",
+      "pinyin": "wēnxí",
+      "arti": "mengulang pelajaran",
+      "contoh": {
+        "hanzi": "考试前要温习功课。",
+        "pinyin": "Kǎoshì qián yào wēnxí gōngkè.",
+        "arti": "Sebelum ujian harus mengulang pelajaran."
+      }
+    },
+    {
+      "hanzi": "测验",
+      "pinyin": "cèyàn",
+      "arti": "tes; ulangan",
+      "contoh": {
+        "hanzi": "明天有一个小测验。",
+        "pinyin": "Míngtiān yǒu yí gè xiǎo cèyàn.",
+        "arti": "Besok ada ulangan kecil."
+      },
+      "audio": "kata/6d4b-9a8c"
+    },
+    {
+      "hanzi": "笔墨",
+      "pinyin": "bǐmò",
+      "arti": "pena dan tinta; tulisan",
+      "contoh": {
+        "hanzi": "他用很多笔墨写了家乡。",
+        "pinyin": "Tā yòng hěn duō bǐmò xiě le jiāxiāng.",
+        "arti": "Dia banyak menulis tentang kampung halamannya."
+      }
+    },
+    {
+      "hanzi": "墨",
+      "pinyin": "mò",
+      "arti": "tinta batang",
+      "contoh": {
+        "hanzi": "爷爷写字用墨和毛笔。",
+        "pinyin": "Yéye xiě zì yòng mò hé máobǐ.",
+        "arti": "Kakek menulis dengan tinta dan kuas."
+      },
+      "audio": "suku/mo4"
+    },
+    {
+      "hanzi": "墨水",
+      "pinyin": "mòshuǐ",
+      "arti": "tinta",
+      "contoh": {
+        "hanzi": "钢笔没有墨水了。",
+        "pinyin": "Gāngbǐ méi yǒu mòshuǐ le.",
+        "arti": "Penanya kehabisan tinta."
+      }
+    },
+    {
+      "hanzi": "字体",
+      "pinyin": "zìtǐ",
+      "arti": "bentuk huruf; fon",
+      "contoh": {
+        "hanzi": "这种字体很好看。",
+        "pinyin": "Zhè zhǒng zìtǐ hěn hǎokàn.",
+        "arti": "Bentuk huruf ini bagus."
+      }
+    },
+    {
+      "hanzi": "字迹",
+      "pinyin": "zìjì",
+      "arti": "tulisan tangan",
+      "contoh": {
+        "hanzi": "他的字迹很清楚。",
+        "pinyin": "Tā de zìjì hěn qīngchu.",
+        "arti": "Tulisan tangannya jelas."
+      }
+    },
+    {
+      "hanzi": "工整",
+      "pinyin": "gōngzhěng",
+      "arti": "rapi (tulisan)",
+      "contoh": {
+        "hanzi": "她写的字很工整。",
+        "pinyin": "Tā xiě de zì hěn gōngzhěng.",
+        "arti": "Tulisannya rapi."
+      }
+    },
+    {
+      "hanzi": "错别字",
+      "pinyin": "cuòbiézì",
+      "arti": "huruf yang salah tulis",
+      "contoh": {
+        "hanzi": "这篇文章有几个错别字。",
+        "pinyin": "Zhè piān wénzhāng yǒu jǐ gè cuòbiézì.",
+        "arti": "Artikel ini punya beberapa huruf yang salah tulis."
+      }
+    },
+    {
+      "hanzi": "偏旁",
+      "pinyin": "piānpáng",
+      "arti": "komponen aksara",
+      "contoh": {
+        "hanzi": "“说”的偏旁跟语言有关。",
+        "pinyin": "“Shuō” de piānpáng gēn yǔyán yǒu guān.",
+        "arti": "Komponen pada aksara “说” berkaitan dengan bahasa."
+      }
+    },
+    {
+      "hanzi": "部首",
+      "pinyin": "bùshǒu",
+      "arti": "radikal aksara",
+      "contoh": {
+        "hanzi": "可以用部首查字典。",
+        "pinyin": "Kěyǐ yòng bùshǒu chá zìdiǎn.",
+        "arti": "Kamus bisa dicari dengan radikal."
+      }
+    },
+    {
+      "hanzi": "繁体字",
+      "pinyin": "fántǐzì",
+      "arti": "aksara tradisional",
+      "contoh": {
+        "hanzi": "他会读繁体字。",
+        "pinyin": "Tā huì dú fántǐzì.",
+        "arti": "Dia bisa membaca aksara tradisional."
+      },
+      "audio": "kata/7e41-4f53-5b57"
+    },
+    {
+      "hanzi": "简体字",
+      "pinyin": "jiǎntǐzì",
+      "arti": "aksara sederhana",
+      "contoh": {
+        "hanzi": "我们学习的是简体字。",
+        "pinyin": "Wǒmen xuéxí de shì jiǎntǐzì.",
+        "arti": "Yang kami pelajari aksara sederhana."
+      },
+      "audio": "kata/7b80-4f53-5b57"
+    },
+    {
+      "hanzi": "标点",
+      "pinyin": "biāodiǎn",
+      "arti": "tanda baca",
+      "contoh": {
+        "hanzi": "写作文要注意标点。",
+        "pinyin": "Xiě zuòwén yào zhùyì biāodiǎn.",
+        "arti": "Menulis karangan harus memperhatikan tanda baca."
+      },
+      "audio": "kata/6807-70b9"
+    },
+    {
+      "hanzi": "括号",
+      "pinyin": "kuòhào",
+      "arti": "tanda kurung",
+      "contoh": {
+        "hanzi": "请看括号里的字。",
+        "pinyin": "Qǐng kàn kuòhào li de zì.",
+        "arti": "Lihatlah tulisan di dalam kurung."
+      }
+    },
+    {
+      "hanzi": "抄袭",
+      "pinyin": "chāoxí",
+      "arti": "menjiplak",
+      "contoh": {
+        "hanzi": "抄袭别人的文章是不对的。",
+        "pinyin": "Chāoxí biérén de wénzhāng shì bú duì de.",
+        "arti": "Menjiplak tulisan orang lain itu salah."
+      }
+    }
+  ]
+}

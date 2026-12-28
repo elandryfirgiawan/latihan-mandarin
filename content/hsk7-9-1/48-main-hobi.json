@@ -1,0 +1,336 @@
+{
+  "id": "main-hobi",
+  "judul": "Permainan dan kegemaran",
+  "ringkasan": "Kartu, layang-layang, judi, teka-teki, dan kecanduan.",
+  "tataBahasa": [
+    {
+      "judul": "Lidi dan label dengan 签",
+      "pola": "签 (benda)",
+      "isi": "Sebagai kata benda, 签 berarti potongan tipis untuk mengundi atau menandai, seperti 抽签, 书签, dan 牙签.",
+      "contoh": [
+        {
+          "hanzi": "他抽到了一个好签。",
+          "pinyin": "Tā chōu dào le yí gè hǎo qiān.",
+          "arti": "Dia mendapat undian yang bagus."
+        },
+        {
+          "hanzi": "书签在第十页。",
+          "pinyin": "Shūqiān zài dìshí yè.",
+          "arti": "Pembatas bukunya di halaman sepuluh."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "扑克",
+      "pinyin": "pūkè",
+      "arti": "kartu remi",
+      "contoh": {
+        "hanzi": "晚饭后他们一起打扑克。",
+        "pinyin": "Wǎnfàn hòu tāmen yìqǐ dǎ pūkè.",
+        "arti": "Setelah makan malam mereka bermain kartu."
+      },
+      "audio": "kata/6251-514b"
+    },
+    {
+      "hanzi": "麻将",
+      "pinyin": "májiàng",
+      "arti": "mahyong",
+      "contoh": {
+        "hanzi": "奶奶周末喜欢打麻将。",
+        "pinyin": "Nǎinai zhōumò xǐhuan dǎ májiàng.",
+        "arti": "Akhir pekan nenek suka bermain mahyong."
+      }
+    },
+    {
+      "hanzi": "风筝",
+      "pinyin": "fēngzheng",
+      "arti": "layang-layang",
+      "contoh": {
+        "hanzi": "春天很多人在公园放风筝。",
+        "pinyin": "Chūntiān hěn duō rén zài gōngyuán fàng fēngzheng.",
+        "arti": "Musim semi banyak orang bermain layang-layang di taman."
+      },
+      "audio": "kata/98ce-7b5d"
+    },
+    {
+      "hanzi": "鞭炮",
+      "pinyin": "biānpào",
+      "arti": "petasan renteng",
+      "contoh": {
+        "hanzi": "过年时孩子们爱放鞭炮。",
+        "pinyin": "Guònián shí háizimen ài fàng biānpào.",
+        "arti": "Saat tahun baru anak-anak suka menyalakan petasan."
+      },
+      "audio": "kata/97ad-70ae"
+    },
+    {
+      "hanzi": "爆竹",
+      "pinyin": "bàozhú",
+      "arti": "mercon",
+      "contoh": {
+        "hanzi": "新年到了，到处都是爆竹声。",
+        "pinyin": "Xīnnián dào le, dàochù dōu shì bàozhú shēng.",
+        "arti": "Tahun baru tiba, suara mercon di mana-mana."
+      },
+      "audio": "kata/7206-7af9"
+    },
+    {
+      "hanzi": "烟花",
+      "pinyin": "yānhuā",
+      "arti": "kembang api",
+      "contoh": {
+        "hanzi": "晚上我们在河边看烟花。",
+        "pinyin": "Wǎnshang wǒmen zài hé biān kàn yānhuā.",
+        "arti": "Malam hari kami melihat kembang api di tepi sungai."
+      }
+    },
+    {
+      "hanzi": "燃放",
+      "pinyin": "ránfàng",
+      "arti": "menyalakan (petasan)",
+      "contoh": {
+        "hanzi": "城里不可以燃放烟花。",
+        "pinyin": "Chéng li bù kěyǐ ránfàng yānhuā.",
+        "arti": "Di kota tidak boleh menyalakan kembang api."
+      }
+    },
+    {
+      "hanzi": "滑梯",
+      "pinyin": "huátī",
+      "arti": "perosotan",
+      "contoh": {
+        "hanzi": "弟弟在玩儿滑梯。",
+        "pinyin": "Dìdi zài wánr huátī.",
+        "arti": "Adik laki-laki saya bermain perosotan."
+      }
+    },
+    {
+      "hanzi": "对弈",
+      "pinyin": "duìyì",
+      "arti": "bertanding catur",
+      "contoh": {
+        "hanzi": "两位老人在树下对弈。",
+        "pinyin": "Liǎng wèi lǎorén zài shù xià duìyì.",
+        "arti": "Dua orang tua bertanding catur di bawah pohon."
+      }
+    },
+    {
+      "hanzi": "赌",
+      "pinyin": "dǔ",
+      "arti": "bertaruh",
+      "contoh": {
+        "hanzi": "我跟你赌一顿饭。",
+        "pinyin": "Wǒ gēn nǐ dǔ yí dùn fàn.",
+        "arti": "Saya bertaruh sekali makan denganmu."
+      },
+      "audio": "suku/du3"
+    },
+    {
+      "hanzi": "赌博",
+      "pinyin": "dǔbó",
+      "arti": "berjudi",
+      "contoh": {
+        "hanzi": "赌博会毁了一个家。",
+        "pinyin": "Dǔbó huì huǐ le yí gè jiā.",
+        "arti": "Judi bisa menghancurkan keluarga."
+      },
+      "audio": "kata/8d4c-535a"
+    },
+    {
+      "hanzi": "打赌",
+      "pinyin": "dǎdǔ",
+      "arti": "taruhan",
+      "contoh": {
+        "hanzi": "我敢打赌他不会来。",
+        "pinyin": "Wǒ gǎn dǎdǔ tā bú huì lái.",
+        "arti": "Saya berani taruhan dia tidak akan datang."
+      }
+    },
+    {
+      "hanzi": "捉迷藏",
+      "pinyin": "zhuōmícáng",
+      "arti": "petak umpet",
+      "contoh": {
+        "hanzi": "孩子们在院子里捉迷藏。",
+        "pinyin": "Háizimen zài yuànzi li zhuōmícáng.",
+        "arti": "Anak-anak bermain petak umpet di halaman."
+      }
+    },
+    {
+      "hanzi": "谜",
+      "pinyin": "mí",
+      "arti": "teka-teki; misteri",
+      "contoh": {
+        "hanzi": "这件事到现在还是一个谜。",
+        "pinyin": "Zhè jiàn shì dào xiànzài hái shì yí gè mí.",
+        "arti": "Urusan ini sampai sekarang masih misteri."
+      },
+      "audio": "suku/mi2"
+    },
+    {
+      "hanzi": "谜语",
+      "pinyin": "míyǔ",
+      "arti": "tebakan",
+      "contoh": {
+        "hanzi": "老师给我们猜谜语。",
+        "pinyin": "Lǎoshī gěi wǒmen cāi míyǔ.",
+        "arti": "Guru memberi kami tebakan."
+      },
+      "audio": "kata/8c1c-8bed"
+    },
+    {
+      "hanzi": "谜底",
+      "pinyin": "mídǐ",
+      "arti": "jawaban teka-teki",
+      "contoh": {
+        "hanzi": "谁知道谜底？",
+        "pinyin": "Shéi zhīdào mídǐ?",
+        "arti": "Siapa tahu jawabannya?"
+      }
+    },
+    {
+      "hanzi": "抽签",
+      "pinyin": "chōuqiān",
+      "arti": "mengundi",
+      "contoh": {
+        "hanzi": "我们用抽签决定谁先走。",
+        "pinyin": "Wǒmen yòng chōuqiān juédìng shéi xiān zǒu.",
+        "arti": "Kami menentukan siapa jalan dulu dengan undian."
+      }
+    },
+    {
+      "hanzi": "玩耍",
+      "pinyin": "wánshuǎ",
+      "arti": "bermain-main",
+      "contoh": {
+        "hanzi": "孩子们在海边玩耍。",
+        "pinyin": "Háizimen zài hǎibiān wánshuǎ.",
+        "arti": "Anak-anak bermain di tepi laut."
+      }
+    },
+    {
+      "hanzi": "玩意儿",
+      "pinyin": "wányìr",
+      "arti": "barang kecil; benda lucu",
+      "contoh": {
+        "hanzi": "这是什么玩意儿？",
+        "pinyin": "Zhè shì shénme wányìr?",
+        "arti": "Benda apa ini?"
+      },
+      "audio": "kata/73a9-610f-513f"
+    },
+    {
+      "hanzi": "消遣",
+      "pinyin": "xiāoqiǎn",
+      "arti": "hiburan pengisi waktu",
+      "contoh": {
+        "hanzi": "看小说是她的消遣。",
+        "pinyin": "Kàn xiǎoshuō shì tā de xiāoqiǎn.",
+        "arti": "Membaca novel adalah hiburannya."
+      }
+    },
+    {
+      "hanzi": "嗜好",
+      "pinyin": "shìhào",
+      "arti": "kegemaran (sering berlebihan)",
+      "contoh": {
+        "hanzi": "他没有不好的嗜好。",
+        "pinyin": "Tā méi yǒu bù hǎo de shìhào.",
+        "arti": "Dia tidak punya kegemaran buruk."
+      }
+    },
+    {
+      "hanzi": "喜好",
+      "pinyin": "xǐhào",
+      "arti": "kesukaan",
+      "contoh": {
+        "hanzi": "每个人的喜好都不同。",
+        "pinyin": "Měi gè rén de xǐhào dōu bùtóng.",
+        "arti": "Kesukaan setiap orang berbeda."
+      }
+    },
+    {
+      "hanzi": "迷恋",
+      "pinyin": "míliàn",
+      "arti": "tergila-gila",
+      "contoh": {
+        "hanzi": "她迷恋这个歌手。",
+        "pinyin": "Tā míliàn zhège gēshǒu.",
+        "arti": "Dia tergila-gila pada penyanyi ini."
+      }
+    },
+    {
+      "hanzi": "沉迷",
+      "pinyin": "chénmí",
+      "arti": "terlena; ketagihan",
+      "contoh": {
+        "hanzi": "别沉迷于手机游戏。",
+        "pinyin": "Bié chénmí yú shǒujī yóuxì.",
+        "arti": "Jangan ketagihan permainan ponsel."
+      }
+    },
+    {
+      "hanzi": "痴迷",
+      "pinyin": "chīmí",
+      "arti": "keranjingan",
+      "contoh": {
+        "hanzi": "他对音乐很痴迷。",
+        "pinyin": "Tā duì yīnyuè hěn chīmí.",
+        "arti": "Dia keranjingan musik."
+      }
+    },
+    {
+      "hanzi": "着迷",
+      "pinyin": "zháomí",
+      "arti": "terpikat",
+      "contoh": {
+        "hanzi": "孩子们听故事听得着迷。",
+        "pinyin": "Háizimen tīng gùshi tīng de zháomí.",
+        "arti": "Anak-anak terpikat mendengarkan cerita."
+      }
+    },
+    {
+      "hanzi": "上瘾",
+      "pinyin": "shàngyǐn",
+      "arti": "kecanduan",
+      "contoh": {
+        "hanzi": "喝咖啡会上瘾。",
+        "pinyin": "Hē kāfēi huì shàngyǐn.",
+        "arti": "Minum kopi bisa membuat kecanduan."
+      }
+    },
+    {
+      "hanzi": "瘾",
+      "pinyin": "yǐn",
+      "arti": "candu",
+      "contoh": {
+        "hanzi": "爸爸的烟瘾很大。",
+        "pinyin": "Bàba de yān yǐn hěn dà.",
+        "arti": "Ayah sangat kecanduan rokok."
+      },
+      "audio": "suku/yin3"
+    },
+    {
+      "hanzi": "古董",
+      "pinyin": "gǔdǒng",
+      "arti": "barang antik",
+      "contoh": {
+        "hanzi": "他喜欢收集古董。",
+        "pinyin": "Tā xǐhuan shōují gǔdǒng.",
+        "arti": "Dia suka mengumpulkan barang antik."
+      }
+    },
+    {
+      "hanzi": "藏品",
+      "pinyin": "cángpǐn",
+      "arti": "koleksi",
+      "contoh": {
+        "hanzi": "博物馆有很多新藏品。",
+        "pinyin": "Bówùguǎn yǒu hěn duō xīn cángpǐn.",
+        "arti": "Museum punya banyak koleksi baru."
+      }
+    }
+  ]
+}

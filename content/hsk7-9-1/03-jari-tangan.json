@@ -1,0 +1,298 @@
+{
+  "id": "jari-tangan",
+  "judul": "Gerakan jari dan tangan",
+  "ringkasan": "Mencubit, memutar, mengoyak, dan menggosok.",
+  "tataBahasa": [
+    {
+      "judul": "Sampai lenyap dengan 掉",
+      "pola": "kata kerja + 掉",
+      "isi": "掉 setelah kata kerja berarti bendanya hilang, lepas, atau habis karena tindakan itu.",
+      "contoh": [
+        {
+          "hanzi": "请把墙上的画撕掉。",
+          "pinyin": "Qǐng bǎ qiáng shang de huà sī diào.",
+          "arti": "Tolong sobek dan lepaskan gambar di dinding."
+        },
+        {
+          "hanzi": "他把药都扔掉了。",
+          "pinyin": "Tā bǎ yào dōu rēng diào le.",
+          "arti": "Dia membuang semua obatnya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "扒",
+      "pinyin": "bā",
+      "arti": "berpegangan pada; menguak",
+      "contoh": {
+        "hanzi": "孩子扒着窗户往外看。",
+        "pinyin": "Háizi bā zhe chuānghu wǎng wài kàn.",
+        "arti": "Anak itu berpegangan pada jendela dan melihat ke luar."
+      },
+      "audio": "suku/ba1"
+    },
+    {
+      "hanzi": "拔",
+      "pinyin": "bá",
+      "arti": "mencabut",
+      "contoh": {
+        "hanzi": "医生给我拔了一颗牙。",
+        "pinyin": "Yīshēng gěi wǒ bá le yì kē yá.",
+        "arti": "Dokter mencabut satu gigi saya."
+      },
+      "audio": "suku/ba2"
+    },
+    {
+      "hanzi": "掰",
+      "pinyin": "bāi",
+      "arti": "mematahkan dengan tangan",
+      "contoh": {
+        "hanzi": "他把面包掰成两块。",
+        "pinyin": "Tā bǎ miànbāo bāi chéng liǎng kuài.",
+        "arti": "Dia mematahkan roti menjadi dua."
+      },
+      "audio": "suku/bai1"
+    },
+    {
+      "hanzi": "扳",
+      "pinyin": "bān",
+      "arti": "menarik (tuas); memutar",
+      "contoh": {
+        "hanzi": "他用力扳开了门。",
+        "pinyin": "Tā yònglì bān kāi le mén.",
+        "arti": "Dia menarik pintu sampai terbuka dengan sekuat tenaga."
+      },
+      "audio": "suku/ban1"
+    },
+    {
+      "hanzi": "绑",
+      "pinyin": "bǎng",
+      "arti": "mengikat",
+      "contoh": {
+        "hanzi": "请把箱子绑好。",
+        "pinyin": "Qǐng bǎ xiāngzi bǎng hǎo.",
+        "arti": "Tolong ikat kopernya dengan baik."
+      },
+      "audio": "suku/bang3"
+    },
+    {
+      "hanzi": "剥",
+      "pinyin": "bāo",
+      "arti": "mengupas",
+      "contoh": {
+        "hanzi": "他给奶奶剥花生。",
+        "pinyin": "Tā gěi nǎinai bāo huāshēng.",
+        "arti": "Dia mengupaskan kacang untuk nenek."
+      },
+      "audio": "suku/bao1"
+    },
+    {
+      "hanzi": "拨",
+      "pinyin": "bō",
+      "arti": "memutar (nomor); menggeser",
+      "contoh": {
+        "hanzi": "他拨了妈妈的电话。",
+        "pinyin": "Tā bō le māma de diànhuà.",
+        "arti": "Dia menelepon nomor ibunya."
+      },
+      "audio": "suku/bo1"
+    },
+    {
+      "hanzi": "搓",
+      "pinyin": "cuō",
+      "arti": "menggosok dengan kedua tangan",
+      "contoh": {
+        "hanzi": "天气冷，大家都在搓手。",
+        "pinyin": "Tiānqì lěng, dàjiā dōu zài cuō shǒu.",
+        "arti": "Cuaca dingin, semua orang menggosok-gosok tangan."
+      },
+      "audio": "suku/cuo1"
+    },
+    {
+      "hanzi": "戳",
+      "pinyin": "chuō",
+      "arti": "menusuk; mencolek",
+      "contoh": {
+        "hanzi": "别用手指戳我。",
+        "pinyin": "Bié yòng shǒuzhǐ chuō wǒ.",
+        "arti": "Jangan mencolek saya dengan jari."
+      },
+      "audio": "suku/chuo1"
+    },
+    {
+      "hanzi": "捏",
+      "pinyin": "niē",
+      "arti": "menjepit dengan jari; memencet",
+      "contoh": {
+        "hanzi": "她捏了一下孩子的脸。",
+        "pinyin": "Tā niē le yíxià háizi de liǎn.",
+        "arti": "Dia mencubit pelan pipi anak itu."
+      },
+      "audio": "suku/nie1"
+    },
+    {
+      "hanzi": "拧",
+      "pinyin": "níng",
+      "arti": "memutar; memeras",
+      "contoh": {
+        "hanzi": "她把毛巾拧干了。",
+        "pinyin": "Tā bǎ máojīn níng gān le.",
+        "arti": "Dia memeras handuk sampai kering."
+      },
+      "audio": "suku/ning2"
+    },
+    {
+      "hanzi": "抠",
+      "pinyin": "kōu",
+      "arti": "mencungkil; pelit",
+      "contoh": {
+        "hanzi": "别用手抠耳朵。",
+        "pinyin": "Bié yòng shǒu kōu ěrduo.",
+        "arti": "Jangan mencungkil telinga dengan tangan."
+      },
+      "audio": "suku/kou1"
+    },
+    {
+      "hanzi": "揪",
+      "pinyin": "jiū",
+      "arti": "menjambak; menarik kuat-kuat",
+      "contoh": {
+        "hanzi": "孩子揪住了妈妈的头发。",
+        "pinyin": "Háizi jiū zhù le māma de tóufa.",
+        "arti": "Anak itu menjambak rambut ibunya."
+      },
+      "audio": "suku/jiu1"
+    },
+    {
+      "hanzi": "揉",
+      "pinyin": "róu",
+      "arti": "mengucek; memijat",
+      "contoh": {
+        "hanzi": "别用手揉眼睛。",
+        "pinyin": "Bié yòng shǒu róu yǎnjing.",
+        "arti": "Jangan mengucek mata dengan tangan."
+      },
+      "audio": "suku/rou2"
+    },
+    {
+      "hanzi": "撕",
+      "pinyin": "sī",
+      "arti": "merobek",
+      "contoh": {
+        "hanzi": "他把信撕了。",
+        "pinyin": "Tā bǎ xìn sī le.",
+        "arti": "Dia merobek surat itu."
+      },
+      "audio": "suku/si1"
+    },
+    {
+      "hanzi": "捂",
+      "pinyin": "wǔ",
+      "arti": "menutup dengan tangan",
+      "contoh": {
+        "hanzi": "她捂着嘴笑。",
+        "pinyin": "Tā wǔ zhe zuǐ xiào.",
+        "arti": "Dia tertawa sambil menutup mulut."
+      },
+      "audio": "suku/wu3"
+    },
+    {
+      "hanzi": "抹",
+      "pinyin": "mǒ",
+      "arti": "mengoles; mengusap",
+      "contoh": {
+        "hanzi": "她在面包上抹了一点儿酱。",
+        "pinyin": "Tā zài miànbāo shang mǒ le yìdiǎnr jiàng.",
+        "arti": "Dia mengoleskan sedikit saus di roti."
+      },
+      "audio": "suku/mo3"
+    },
+    {
+      "hanzi": "掐",
+      "pinyin": "qiā",
+      "arti": "mencubit dengan kuku; memetik",
+      "contoh": {
+        "hanzi": "他掐了自己一下，发现不是梦。",
+        "pinyin": "Tā qiā le zìjǐ yíxià, fāxiàn bú shì mèng.",
+        "arti": "Dia mencubit dirinya dan sadar itu bukan mimpi."
+      },
+      "audio": "suku/qia1"
+    },
+    {
+      "hanzi": "挠",
+      "pinyin": "náo",
+      "arti": "menggaruk",
+      "contoh": {
+        "hanzi": "身上太痒了，他一直在挠。",
+        "pinyin": "Shēnshang tài yǎng le, tā yìzhí zài náo.",
+        "arti": "Badannya gatal sekali, dia terus menggaruk."
+      },
+      "audio": "suku/nao2"
+    },
+    {
+      "hanzi": "拣",
+      "pinyin": "jiǎn",
+      "arti": "memilih; memungut",
+      "contoh": {
+        "hanzi": "她拣了几个大苹果。",
+        "pinyin": "Tā jiǎn le jǐ gè dà píngguǒ.",
+        "arti": "Dia memilih beberapa apel besar."
+      },
+      "audio": "suku/jian3"
+    },
+    {
+      "hanzi": "捅",
+      "pinyin": "tǒng",
+      "arti": "menyodok; mencolok",
+      "contoh": {
+        "hanzi": "他轻轻捅了我一下。",
+        "pinyin": "Tā qīngqīng tǒng le wǒ yíxià.",
+        "arti": "Dia menyodok saya pelan."
+      },
+      "audio": "suku/tong3"
+    },
+    {
+      "hanzi": "抚摸",
+      "pinyin": "fǔmō",
+      "arti": "membelai",
+      "contoh": {
+        "hanzi": "她轻轻地抚摸小猫。",
+        "pinyin": "Tā qīngqīng de fǔmō xiǎomāo.",
+        "arti": "Dia membelai anak kucing dengan lembut."
+      }
+    },
+    {
+      "hanzi": "触摸",
+      "pinyin": "chùmō",
+      "arti": "menyentuh",
+      "contoh": {
+        "hanzi": "请不要触摸这些画。",
+        "pinyin": "Qǐng búyào chùmō zhèxiē huà.",
+        "arti": "Mohon jangan menyentuh lukisan-lukisan ini."
+      }
+    },
+    {
+      "hanzi": "折叠",
+      "pinyin": "zhédié",
+      "arti": "melipat",
+      "contoh": {
+        "hanzi": "这张桌子可以折叠。",
+        "pinyin": "Zhè zhāng zhuōzi kěyǐ zhédié.",
+        "arti": "Meja ini bisa dilipat."
+      }
+    },
+    {
+      "hanzi": "叠",
+      "pinyin": "dié",
+      "arti": "menumpuk; melipat rapi",
+      "contoh": {
+        "hanzi": "她每天早上叠被子。",
+        "pinyin": "Tā měitiān zǎoshang dié bèizi.",
+        "arti": "Setiap pagi dia melipat selimut."
+      },
+      "audio": "suku/die2"
+    }
+  ]
+}

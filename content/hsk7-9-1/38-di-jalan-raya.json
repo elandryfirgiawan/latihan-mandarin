@@ -1,0 +1,346 @@
+{
+  "id": "di-jalan-raya",
+  "judul": "Di jalan raya",
+  "ringkasan": "Truk, ban, penyeberangan, kemacetan, dan SIM.",
+  "tataBahasa": [
+    {
+      "judul": "Tersangkut dengan 卡 qiǎ",
+      "pola": "卡 qiǎ + 在 + tempat",
+      "isi": "卡 dibaca qiǎ saat berarti “tersangkut, terjepit”. Dibaca kǎ, artinya “kartu”.",
+      "contoh": [
+        {
+          "hanzi": "车卡在两棵树中间了。",
+          "pinyin": "Chē qiǎ zài liǎng kē shù zhōngjiān le.",
+          "arti": "Mobilnya terjepit di antara dua pohon."
+        },
+        {
+          "hanzi": "东西卡在他的喉咙里了。",
+          "pinyin": "Dōngxi qiǎ zài tā de hóulóng li le.",
+          "arti": "Ada yang tersangkut di tenggorokannya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "轿车",
+      "pinyin": "jiàochē",
+      "arti": "mobil sedan",
+      "contoh": {
+        "hanzi": "他买了一辆黑色的轿车。",
+        "pinyin": "Tā mǎi le yí liàng hēisè de jiàochē.",
+        "arti": "Dia membeli sedan hitam."
+      },
+      "audio": "kata/8f7f-8f66"
+    },
+    {
+      "hanzi": "卡车",
+      "pinyin": "kǎchē",
+      "arti": "truk",
+      "contoh": {
+        "hanzi": "卡车上有很多水果。",
+        "pinyin": "Kǎchē shang yǒu hěn duō shuǐguǒ.",
+        "arti": "Di truk ada banyak buah."
+      },
+      "audio": "kata/5361-8f66"
+    },
+    {
+      "hanzi": "缆车",
+      "pinyin": "lǎnchē",
+      "arti": "kereta gantung",
+      "contoh": {
+        "hanzi": "我们坐缆车上山。",
+        "pinyin": "Wǒmen zuò lǎnchē shàng shān.",
+        "arti": "Kami naik gunung dengan kereta gantung."
+      }
+    },
+    {
+      "hanzi": "客机",
+      "pinyin": "kèjī",
+      "arti": "pesawat penumpang",
+      "contoh": {
+        "hanzi": "这架客机能坐三百人。",
+        "pinyin": "Zhè jià kèjī néng zuò sānbǎi rén.",
+        "arti": "Pesawat penumpang ini memuat tiga ratus orang."
+      }
+    },
+    {
+      "hanzi": "机舱",
+      "pinyin": "jīcāng",
+      "arti": "kabin pesawat",
+      "contoh": {
+        "hanzi": "机舱里有点儿冷。",
+        "pinyin": "Jīcāng li yǒudiǎnr lěng.",
+        "arti": "Di kabin pesawat agak dingin."
+      }
+    },
+    {
+      "hanzi": "直升机",
+      "pinyin": "zhíshēngjī",
+      "arti": "helikopter",
+      "contoh": {
+        "hanzi": "直升机把病人送到了医院。",
+        "pinyin": "Zhíshēngjī bǎ bìngrén sòng dào le yīyuàn.",
+        "arti": "Helikopter mengantar pasien ke rumah sakit."
+      }
+    },
+    {
+      "hanzi": "舱",
+      "pinyin": "cāng",
+      "arti": "kabin; ruang kapal",
+      "contoh": {
+        "hanzi": "请大家回到舱里。",
+        "pinyin": "Qǐng dàjiā huí dào cāng li.",
+        "arti": "Mohon semua kembali ke kabin."
+      },
+      "audio": "suku/cang1"
+    },
+    {
+      "hanzi": "方向盘",
+      "pinyin": "fāngxiàngpán",
+      "arti": "setir",
+      "contoh": {
+        "hanzi": "开车时要握好方向盘。",
+        "pinyin": "Kāichē shí yào wò hǎo fāngxiàngpán.",
+        "arti": "Saat mengemudi pegang setir dengan baik."
+      }
+    },
+    {
+      "hanzi": "轮胎",
+      "pinyin": "lúntāi",
+      "arti": "ban",
+      "contoh": {
+        "hanzi": "自行车的轮胎坏了。",
+        "pinyin": "Zìxíngchē de lúntāi huài le.",
+        "arti": "Ban sepedanya rusak."
+      }
+    },
+    {
+      "hanzi": "后备箱",
+      "pinyin": "hòubèixiāng",
+      "arti": "bagasi mobil",
+      "contoh": {
+        "hanzi": "行李都放在后备箱里。",
+        "pinyin": "Xíngli dōu fàng zài hòubèixiāng li.",
+        "arti": "Koper semuanya di bagasi mobil."
+      }
+    },
+    {
+      "hanzi": "立交桥",
+      "pinyin": "lìjiāoqiáo",
+      "arti": "jalan layang",
+      "contoh": {
+        "hanzi": "这座立交桥有四层。",
+        "pinyin": "Zhè zuò lìjiāoqiáo yǒu sì céng.",
+        "arti": "Jalan layang ini empat tingkat."
+      },
+      "audio": "kata/7acb-4ea4-6865"
+    },
+    {
+      "hanzi": "天桥",
+      "pinyin": "tiānqiáo",
+      "arti": "jembatan penyeberangan",
+      "contoh": {
+        "hanzi": "过马路请走天桥。",
+        "pinyin": "Guò mǎlù qǐng zǒu tiānqiáo.",
+        "arti": "Menyeberanglah lewat jembatan penyeberangan."
+      }
+    },
+    {
+      "hanzi": "隧道",
+      "pinyin": "suìdào",
+      "arti": "terowongan",
+      "contoh": {
+        "hanzi": "火车开进了隧道。",
+        "pinyin": "Huǒchē kāi jìn le suìdào.",
+        "arti": "Kereta masuk ke terowongan."
+      },
+      "audio": "kata/96a7-9053"
+    },
+    {
+      "hanzi": "斑马线",
+      "pinyin": "bānmǎxiàn",
+      "arti": "zebra cross",
+      "contoh": {
+        "hanzi": "过马路要走斑马线。",
+        "pinyin": "Guò mǎlù yào zǒu bānmǎxiàn.",
+        "arti": "Menyeberang harus lewat zebra cross."
+      }
+    },
+    {
+      "hanzi": "路段",
+      "pinyin": "lùduàn",
+      "arti": "ruas jalan",
+      "contoh": {
+        "hanzi": "这个路段正在修路。",
+        "pinyin": "Zhège lùduàn zhèngzài xiū lù.",
+        "arti": "Ruas jalan ini sedang diperbaiki."
+      }
+    },
+    {
+      "hanzi": "堵塞",
+      "pinyin": "dǔsè",
+      "arti": "tersumbat; macet",
+      "contoh": {
+        "hanzi": "前面的交通堵塞了。",
+        "pinyin": "Qiánmiàn de jiāotōng dǔsè le.",
+        "arti": "Lalu lintas di depan macet."
+      },
+      "audio": "kata/5835-585e"
+    },
+    {
+      "hanzi": "绕行",
+      "pinyin": "ràoxíng",
+      "arti": "memutar lewat jalan lain",
+      "contoh": {
+        "hanzi": "前面修路，请绕行。",
+        "pinyin": "Qiánmiàn xiū lù, qǐng ràoxíng.",
+        "arti": "Di depan ada perbaikan jalan, silakan memutar."
+      }
+    },
+    {
+      "hanzi": "绕远儿",
+      "pinyin": "ràoyuǎnr",
+      "arti": "mengambil jalan lebih jauh",
+      "contoh": {
+        "hanzi": "走这条路会绕远儿。",
+        "pinyin": "Zǒu zhè tiáo lù huì ràoyuǎnr.",
+        "arti": "Lewat jalan ini lebih jauh."
+      }
+    },
+    {
+      "hanzi": "逆行",
+      "pinyin": "nìxíng",
+      "arti": "melawan arus",
+      "contoh": {
+        "hanzi": "骑自行车不要逆行。",
+        "pinyin": "Qí zìxíngchē búyào nìxíng.",
+        "arti": "Jangan melawan arus saat bersepeda."
+      }
+    },
+    {
+      "hanzi": "追尾",
+      "pinyin": "zhuīwěi",
+      "arti": "menabrak dari belakang",
+      "contoh": {
+        "hanzi": "两辆车追尾了。",
+        "pinyin": "Liǎng liàng chē zhuīwěi le.",
+        "arti": "Dua mobil bertabrakan dari belakang."
+      }
+    },
+    {
+      "hanzi": "牌照",
+      "pinyin": "páizhào",
+      "arti": "pelat nomor",
+      "contoh": {
+        "hanzi": "他的新车还没有牌照。",
+        "pinyin": "Tā de xīn chē hái méi yǒu páizhào.",
+        "arti": "Mobil barunya belum punya pelat nomor."
+      }
+    },
+    {
+      "hanzi": "执照",
+      "pinyin": "zhízhào",
+      "arti": "surat izin; lisensi",
+      "contoh": {
+        "hanzi": "开车要有驾驶执照。",
+        "pinyin": "Kāichē yào yǒu jiàshǐ zhízhào.",
+        "arti": "Mengemudi harus punya surat izin."
+      },
+      "audio": "kata/6267-7167"
+    },
+    {
+      "hanzi": "尾气",
+      "pinyin": "wěiqì",
+      "arti": "gas buang",
+      "contoh": {
+        "hanzi": "汽车尾气会污染空气。",
+        "pinyin": "Qìchē wěiqì huì wūrǎn kōngqì.",
+        "arti": "Gas buang mobil mencemari udara."
+      }
+    },
+    {
+      "hanzi": "柴油",
+      "pinyin": "cháiyóu",
+      "arti": "solar (bahan bakar)",
+      "contoh": {
+        "hanzi": "这辆卡车用柴油。",
+        "pinyin": "Zhè liàng kǎchē yòng cháiyóu.",
+        "arti": "Truk ini memakai solar."
+      },
+      "audio": "kata/67f4-6cb9"
+    },
+    {
+      "hanzi": "燃油",
+      "pinyin": "rányóu",
+      "arti": "bahan bakar minyak",
+      "contoh": {
+        "hanzi": "燃油的价格又涨了。",
+        "pinyin": "Rányóu de jiàgé yòu zhǎng le.",
+        "arti": "Harga bahan bakar naik lagi."
+      }
+    },
+    {
+      "hanzi": "驾",
+      "pinyin": "jià",
+      "arti": "mengemudikan",
+      "contoh": {
+        "hanzi": "他一个人驾车去旅行。",
+        "pinyin": "Tā yí gè rén jià chē qù lǚxíng.",
+        "arti": "Dia berwisata mengemudikan mobil sendirian."
+      },
+      "audio": "suku/jia4"
+    },
+    {
+      "hanzi": "私家车",
+      "pinyin": "sījiāchē",
+      "arti": "mobil pribadi",
+      "contoh": {
+        "hanzi": "现在很多家庭都有私家车。",
+        "pinyin": "Xiànzài hěn duō jiātíng dōu yǒu sījiāchē.",
+        "arti": "Sekarang banyak keluarga punya mobil pribadi."
+      }
+    },
+    {
+      "hanzi": "搭乘",
+      "pinyin": "dāchéng",
+      "arti": "menumpang (kendaraan)",
+      "contoh": {
+        "hanzi": "他搭乘早上的飞机离开了。",
+        "pinyin": "Tā dāchéng zǎoshang de fēijī líkāi le.",
+        "arti": "Dia berangkat dengan pesawat pagi."
+      }
+    },
+    {
+      "hanzi": "通车",
+      "pinyin": "tōngchē",
+      "arti": "dibuka untuk lalu lintas",
+      "contoh": {
+        "hanzi": "新地铁明年通车。",
+        "pinyin": "Xīn dìtiě míngnián tōngchē.",
+        "arti": "Kereta bawah tanah baru beroperasi tahun depan."
+      }
+    },
+    {
+      "hanzi": "直达",
+      "pinyin": "zhídá",
+      "arti": "langsung sampai",
+      "contoh": {
+        "hanzi": "这趟火车直达北京。",
+        "pinyin": "Zhè tàng huǒchē zhídá Běijīng.",
+        "arti": "Kereta ini langsung ke Beijing."
+      },
+      "audio": "kata/76f4-8fbe"
+    },
+    {
+      "hanzi": "客运",
+      "pinyin": "kèyùn",
+      "arti": "angkutan penumpang",
+      "contoh": {
+        "hanzi": "春节时客运很忙。",
+        "pinyin": "Chūnjié shí kèyùn hěn máng.",
+        "arti": "Saat Imlek angkutan penumpang sangat sibuk."
+      }
+    }
+  ]
+}

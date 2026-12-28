@@ -1,0 +1,339 @@
+{
+  "id": "isi-rumah",
+  "judul": "Rumah dan bagiannya",
+  "ringkasan": "Vila, loteng, atap, pagar, dan perabot.",
+  "tataBahasa": [
+    {
+      "judul": "Di sisi dengan 靠",
+      "pola": "靠 + tempat",
+      "isi": "靠 juga berarti “bersisian dengan, menempel pada”. Sering dipakai untuk letak tempat duduk dan kamar.",
+      "contoh": [
+        {
+          "hanzi": "我要一个靠窗的座位。",
+          "pinyin": "Wǒ yào yí gè kào chuāng de zuòwèi.",
+          "arti": "Saya mau tempat duduk dekat jendela."
+        },
+        {
+          "hanzi": "床靠着墙。",
+          "pinyin": "Chuáng kào zhe qiáng.",
+          "arti": "Tempat tidurnya menempel ke dinding."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "别墅",
+      "pinyin": "biéshù",
+      "arti": "vila",
+      "contoh": {
+        "hanzi": "他在海边买了一座别墅。",
+        "pinyin": "Tā zài hǎibiān mǎi le yí zuò biéshù.",
+        "arti": "Dia membeli vila di tepi laut."
+      }
+    },
+    {
+      "hanzi": "阁楼",
+      "pinyin": "gélóu",
+      "arti": "loteng",
+      "contoh": {
+        "hanzi": "旧东西都放在阁楼上。",
+        "pinyin": "Jiù dōngxi dōu fàng zài gélóu shang.",
+        "arti": "Barang lama semuanya disimpan di loteng."
+      }
+    },
+    {
+      "hanzi": "平房",
+      "pinyin": "píngfáng",
+      "arti": "rumah satu lantai",
+      "contoh": {
+        "hanzi": "老北京有很多平房。",
+        "pinyin": "Lǎo Běijīng yǒu hěn duō píngfáng.",
+        "arti": "Beijing lama punya banyak rumah satu lantai."
+      }
+    },
+    {
+      "hanzi": "民居",
+      "pinyin": "mínjū",
+      "arti": "rumah penduduk",
+      "contoh": {
+        "hanzi": "这个村子的民居很有特色。",
+        "pinyin": "Zhège cūnzi de mínjū hěn yǒu tèsè.",
+        "arti": "Rumah penduduk desa ini sangat khas."
+      }
+    },
+    {
+      "hanzi": "庄园",
+      "pinyin": "zhuāngyuán",
+      "arti": "rumah besar dengan kebun; perkebunan",
+      "contoh": {
+        "hanzi": "这个庄园有两百年历史。",
+        "pinyin": "Zhège zhuāngyuán yǒu liǎngbǎi nián lìshǐ.",
+        "arti": "Rumah kebun besar ini berusia dua ratus tahun."
+      }
+    },
+    {
+      "hanzi": "门槛",
+      "pinyin": "ménkǎn",
+      "arti": "ambang pintu; syarat masuk",
+      "contoh": {
+        "hanzi": "小心，这里有门槛。",
+        "pinyin": "Xiǎoxīn, zhèlǐ yǒu ménkǎn.",
+        "arti": "Hati-hati, di sini ada ambang pintu."
+      }
+    },
+    {
+      "hanzi": "窗帘",
+      "pinyin": "chuānglián",
+      "arti": "gorden",
+      "contoh": {
+        "hanzi": "早上她先拉开窗帘。",
+        "pinyin": "Zǎoshang tā xiān lā kāi chuānglián.",
+        "arti": "Pagi hari dia membuka gorden dulu."
+      },
+      "audio": "kata/7a97-5e18"
+    },
+    {
+      "hanzi": "帘子",
+      "pinyin": "liánzi",
+      "arti": "tirai",
+      "contoh": {
+        "hanzi": "门口挂着一块帘子。",
+        "pinyin": "Ménkǒu guà zhe yí kuài liánzi.",
+        "arti": "Di pintu tergantung sebuah tirai."
+      }
+    },
+    {
+      "hanzi": "地板",
+      "pinyin": "dìbǎn",
+      "arti": "lantai (kayu, ubin)",
+      "contoh": {
+        "hanzi": "地板太滑，小心点儿。",
+        "pinyin": "Dìbǎn tài huá, xiǎoxīn diǎnr.",
+        "arti": "Lantainya licin, hati-hati."
+      },
+      "audio": "kata/5730-677f"
+    },
+    {
+      "hanzi": "地毯",
+      "pinyin": "dìtǎn",
+      "arti": "karpet",
+      "contoh": {
+        "hanzi": "客厅里有一块红地毯。",
+        "pinyin": "Kètīng li yǒu yí kuài hóng dìtǎn.",
+        "arti": "Di ruang tamu ada karpet merah."
+      },
+      "audio": "kata/5730-6bef"
+    },
+    {
+      "hanzi": "毯子",
+      "pinyin": "tǎnzi",
+      "arti": "selimut tipis",
+      "contoh": {
+        "hanzi": "晚上冷，多盖一条毯子。",
+        "pinyin": "Wǎnshang lěng, duō gài yì tiáo tǎnzi.",
+        "arti": "Malam dingin, pakai selimut tambahan."
+      },
+      "audio": "kata/6bef-5b50"
+    },
+    {
+      "hanzi": "天花板",
+      "pinyin": "tiānhuābǎn",
+      "arti": "langit-langit; plafon",
+      "contoh": {
+        "hanzi": "天花板上有一个灯。",
+        "pinyin": "Tiānhuābǎn shang yǒu yí gè dēng.",
+        "arti": "Di langit-langit ada sebuah lampu."
+      }
+    },
+    {
+      "hanzi": "屋檐",
+      "pinyin": "wūyán",
+      "arti": "cucuran atap; tepi atap",
+      "contoh": {
+        "hanzi": "鸟在屋檐下休息。",
+        "pinyin": "Niǎo zài wūyán xià xiūxi.",
+        "arti": "Burung beristirahat di bawah tepi atap."
+      }
+    },
+    {
+      "hanzi": "栏杆",
+      "pinyin": "lángān",
+      "arti": "pagar pembatas; susuran",
+      "contoh": {
+        "hanzi": "不要坐在栏杆上。",
+        "pinyin": "Búyào zuò zài lángān shang.",
+        "arti": "Jangan duduk di pagar pembatas."
+      },
+      "audio": "kata/680f-6746"
+    },
+    {
+      "hanzi": "凳子",
+      "pinyin": "dèngzi",
+      "arti": "bangku",
+      "contoh": {
+        "hanzi": "请给我一个凳子。",
+        "pinyin": "Qǐng gěi wǒ yí gè dèngzi.",
+        "arti": "Tolong beri saya sebuah bangku."
+      },
+      "audio": "kata/51f3-5b50"
+    },
+    {
+      "hanzi": "柜台",
+      "pinyin": "guìtái",
+      "arti": "konter; meja layanan",
+      "contoh": {
+        "hanzi": "请到柜台付款。",
+        "pinyin": "Qǐng dào guìtái fùkuǎn.",
+        "arti": "Silakan membayar di konter."
+      },
+      "audio": "kata/67dc-53f0"
+    },
+    {
+      "hanzi": "抽屉",
+      "pinyin": "chōuti",
+      "arti": "laci",
+      "contoh": {
+        "hanzi": "护照在抽屉里。",
+        "pinyin": "Hùzhào zài chōuti li.",
+        "arti": "Paspornya di dalam laci."
+      },
+      "audio": "kata/62bd-5c49"
+    },
+    {
+      "hanzi": "架子",
+      "pinyin": "jiàzi",
+      "arti": "rak; lagak",
+      "contoh": {
+        "hanzi": "架子上放着很多书。",
+        "pinyin": "Jiàzi shang fàng zhe hěn duō shū.",
+        "arti": "Di rak ada banyak buku."
+      },
+      "audio": "kata/67b6-5b50"
+    },
+    {
+      "hanzi": "把手",
+      "pinyin": "bǎshou",
+      "arti": "gagang; pegangan",
+      "contoh": {
+        "hanzi": "门的把手坏了。",
+        "pinyin": "Mén de bǎshou huài le.",
+        "arti": "Gagang pintunya rusak."
+      },
+      "audio": "kata/628a-624b"
+    },
+    {
+      "hanzi": "阶梯",
+      "pinyin": "jiētī",
+      "arti": "anak tangga",
+      "contoh": {
+        "hanzi": "他一步一步走上阶梯。",
+        "pinyin": "Tā yí bù yí bù zǒu shàng jiētī.",
+        "arti": "Dia menaiki anak tangga selangkah demi selangkah."
+      }
+    },
+    {
+      "hanzi": "水龙头",
+      "pinyin": "shuǐlóngtóu",
+      "arti": "keran air",
+      "contoh": {
+        "hanzi": "请把水龙头关好。",
+        "pinyin": "Qǐng bǎ shuǐlóngtóu guān hǎo.",
+        "arti": "Tolong tutup keran air dengan benar."
+      }
+    },
+    {
+      "hanzi": "马桶",
+      "pinyin": "mǎtǒng",
+      "arti": "kloset",
+      "contoh": {
+        "hanzi": "马桶坏了，要找人修。",
+        "pinyin": "Mǎtǒng huài le, yào zhǎo rén xiū.",
+        "arti": "Klosetnya rusak, harus mencari tukang."
+      }
+    },
+    {
+      "hanzi": "客房",
+      "pinyin": "kèfáng",
+      "arti": "kamar tamu",
+      "contoh": {
+        "hanzi": "酒店还有三间客房。",
+        "pinyin": "Jiǔdiàn hái yǒu sān jiān kèfáng.",
+        "arti": "Hotel masih punya tiga kamar."
+      }
+    },
+    {
+      "hanzi": "寝室",
+      "pinyin": "qǐnshì",
+      "arti": "kamar asrama",
+      "contoh": {
+        "hanzi": "我们寝室有四个人。",
+        "pinyin": "Wǒmen qǐnshì yǒu sì gè rén.",
+        "arti": "Kamar asrama kami berisi empat orang."
+      }
+    },
+    {
+      "hanzi": "更衣室",
+      "pinyin": "gēngyīshì",
+      "arti": "ruang ganti",
+      "contoh": {
+        "hanzi": "更衣室在游泳池旁边。",
+        "pinyin": "Gēngyīshì zài yóuyǒngchí pángbiān.",
+        "arti": "Ruang ganti ada di samping kolam renang."
+      }
+    },
+    {
+      "hanzi": "围墙",
+      "pinyin": "wéiqiáng",
+      "arti": "tembok keliling",
+      "contoh": {
+        "hanzi": "学校的围墙很高。",
+        "pinyin": "Xuéxiào de wéiqiáng hěn gāo.",
+        "arti": "Tembok keliling sekolah tinggi."
+      }
+    },
+    {
+      "hanzi": "烟囱",
+      "pinyin": "yāncōng",
+      "arti": "cerobong asap",
+      "contoh": {
+        "hanzi": "那家工厂有三个大烟囱。",
+        "pinyin": "Nà jiā gōngchǎng yǒu sān gè dà yāncōng.",
+        "arti": "Pabrik itu punya tiga cerobong besar."
+      },
+      "audio": "kata/70df-56f1"
+    },
+    {
+      "hanzi": "住处",
+      "pinyin": "zhùchù",
+      "arti": "tempat tinggal",
+      "contoh": {
+        "hanzi": "他还没找到住处。",
+        "pinyin": "Tā hái méi zhǎo dào zhùchù.",
+        "arti": "Dia belum menemukan tempat tinggal."
+      }
+    },
+    {
+      "hanzi": "定居",
+      "pinyin": "dìngjū",
+      "arti": "menetap",
+      "contoh": {
+        "hanzi": "他们打算在上海定居。",
+        "pinyin": "Tāmen dǎsuàn zài Shànghǎi dìngjū.",
+        "arti": "Mereka berencana menetap di Shanghai."
+      },
+      "audio": "kata/5b9a-5c45"
+    },
+    {
+      "hanzi": "闸",
+      "pinyin": "zhá",
+      "arti": "pintu air; rem",
+      "contoh": {
+        "hanzi": "水太多了，快开闸！",
+        "pinyin": "Shuǐ tài duō le, kuài kāi zhá!",
+        "arti": "Airnya terlalu banyak, cepat buka pintu air!"
+      },
+      "audio": "suku/zha2"
+    }
+  ]
+}

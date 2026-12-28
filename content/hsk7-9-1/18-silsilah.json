@@ -1,0 +1,360 @@
+{
+  "id": "silsilah",
+  "judul": "Silsilah keluarga",
+  "ringkasan": "Paman, mertua, saudara kembar, dan keturunan.",
+  "tataBahasa": [
+    {
+      "judul": "Sepupu dengan 堂 dan 表",
+      "pola": "堂 / 表 + 哥, 姐, 弟, 妹",
+      "isi": "堂 dipakai untuk sepupu dari saudara laki-laki ayah. 表 dipakai untuk sepupu dari ibu dan dari saudara perempuan ayah.",
+      "contoh": [
+        {
+          "hanzi": "堂哥是伯父的儿子。",
+          "pinyin": "Tánggē shì bófù de érzi.",
+          "arti": "“Tánggē” adalah anak laki-laki kakak ayah."
+        },
+        {
+          "hanzi": "表姐是我妈妈姐姐的女儿。",
+          "pinyin": "Biǎojiě shì wǒ māma jiějie de nǚ'ér.",
+          "arti": "“Biǎojiě” adalah anak perempuan kakak ibu saya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "爹",
+      "pinyin": "diē",
+      "arti": "ayah (lisan, daerah)",
+      "contoh": {
+        "hanzi": "村子里的孩子叫爸爸“爹”。",
+        "pinyin": "Cūnzi li de háizi jiào bàba “Diē”.",
+        "arti": "Anak-anak di desa memanggil ayah “diē”."
+      },
+      "audio": "suku/die1"
+    },
+    {
+      "hanzi": "娘",
+      "pinyin": "niáng",
+      "arti": "ibu (lisan, daerah)",
+      "contoh": {
+        "hanzi": "他从小没有娘。",
+        "pinyin": "Tā cóngxiǎo méi yǒu niáng.",
+        "arti": "Sejak kecil dia tidak punya ibu."
+      },
+      "audio": "suku/niang2"
+    },
+    {
+      "hanzi": "伯伯",
+      "pinyin": "bóbo",
+      "arti": "paman (kakak ayah)",
+      "contoh": {
+        "hanzi": "伯伯比爸爸大五岁。",
+        "pinyin": "Bóbo bǐ bàba dà wǔ suì.",
+        "arti": "Paman lima tahun lebih tua daripada ayah."
+      },
+      "audio": "kata/4f2f-4f2f"
+    },
+    {
+      "hanzi": "伯父",
+      "pinyin": "bófù",
+      "arti": "paman (sopan)",
+      "contoh": {
+        "hanzi": "伯父，您请坐。",
+        "pinyin": "Bófù, nín qǐng zuò.",
+        "arti": "Silakan duduk, Paman."
+      }
+    },
+    {
+      "hanzi": "伯母",
+      "pinyin": "bómǔ",
+      "arti": "bibi (istri kakak ayah)",
+      "contoh": {
+        "hanzi": "伯母做的菜真好吃。",
+        "pinyin": "Bómǔ zuò de cài zhēn hǎochī.",
+        "arti": "Masakan Bibi enak sekali."
+      },
+      "audio": "kata/4f2f-6bcd"
+    },
+    {
+      "hanzi": "祖父",
+      "pinyin": "zǔfù",
+      "arti": "kakek (dari ayah)",
+      "contoh": {
+        "hanzi": "我祖父以前是医生。",
+        "pinyin": "Wǒ zǔfù yǐqián shì yīshēng.",
+        "arti": "Kakek saya dulu dokter."
+      },
+      "audio": "kata/7956-7236"
+    },
+    {
+      "hanzi": "祖母",
+      "pinyin": "zǔmǔ",
+      "arti": "nenek (dari ayah)",
+      "contoh": {
+        "hanzi": "祖母今年九十岁了。",
+        "pinyin": "Zǔmǔ jīnnián jiǔshí suì le.",
+        "arti": "Nenek tahun ini berusia sembilan puluh tahun."
+      },
+      "audio": "kata/7956-6bcd"
+    },
+    {
+      "hanzi": "岳父",
+      "pinyin": "yuèfù",
+      "arti": "ayah mertua (dari istri)",
+      "contoh": {
+        "hanzi": "他和岳父一起下棋。",
+        "pinyin": "Tā hé yuèfù yìqǐ xiàqí.",
+        "arti": "Dia bermain catur bersama ayah mertuanya."
+      }
+    },
+    {
+      "hanzi": "岳母",
+      "pinyin": "yuèmǔ",
+      "arti": "ibu mertua (dari istri)",
+      "contoh": {
+        "hanzi": "岳母对他很好。",
+        "pinyin": "Yuèmǔ duì tā hěn hǎo.",
+        "arti": "Ibu mertuanya baik kepadanya."
+      }
+    },
+    {
+      "hanzi": "女婿",
+      "pinyin": "nǚxu",
+      "arti": "menantu laki-laki",
+      "contoh": {
+        "hanzi": "她对女婿很满意。",
+        "pinyin": "Tā duì nǚxu hěn mǎnyì.",
+        "arti": "Dia puas dengan menantu laki-lakinya."
+      }
+    },
+    {
+      "hanzi": "嫂子",
+      "pinyin": "sǎozi",
+      "arti": "kakak ipar (istri kakak)",
+      "contoh": {
+        "hanzi": "嫂子是一位老师。",
+        "pinyin": "Sǎozi shì yí wèi lǎoshī.",
+        "arti": "Kakak ipar saya seorang guru."
+      },
+      "audio": "kata/5ac2-5b50"
+    },
+    {
+      "hanzi": "闺女",
+      "pinyin": "guīnü",
+      "arti": "anak perempuan (lisan)",
+      "contoh": {
+        "hanzi": "他有两个闺女。",
+        "pinyin": "Tā yǒu liǎng gè guīnü.",
+        "arti": "Dia punya dua anak perempuan."
+      },
+      "audio": "kata/95fa-5973"
+    },
+    {
+      "hanzi": "丫头",
+      "pinyin": "yātou",
+      "arti": "anak gadis (akrab)",
+      "contoh": {
+        "hanzi": "这个丫头真聪明。",
+        "pinyin": "Zhège yātou zhēn cōngmíng.",
+        "arti": "Gadis kecil ini pintar sekali."
+      }
+    },
+    {
+      "hanzi": "孪生",
+      "pinyin": "luánshēng",
+      "arti": "kembar (tulisan)",
+      "contoh": {
+        "hanzi": "她们是孪生姐妹。",
+        "pinyin": "Tāmen shì luánshēng jiěmèi.",
+        "arti": "Mereka saudari kembar."
+      }
+    },
+    {
+      "hanzi": "双胞胎",
+      "pinyin": "shuāngbāotāi",
+      "arti": "anak kembar",
+      "contoh": {
+        "hanzi": "她生了一对双胞胎。",
+        "pinyin": "Tā shēng le yí duì shuāngbāotāi.",
+        "arti": "Dia melahirkan sepasang anak kembar."
+      }
+    },
+    {
+      "hanzi": "继父",
+      "pinyin": "jìfù",
+      "arti": "ayah tiri",
+      "contoh": {
+        "hanzi": "继父对他像亲生儿子一样。",
+        "pinyin": "Jìfù duì tā xiàng qīnshēng érzi yíyàng.",
+        "arti": "Ayah tirinya memperlakukannya seperti anak kandung."
+      }
+    },
+    {
+      "hanzi": "继母",
+      "pinyin": "jìmǔ",
+      "arti": "ibu tiri",
+      "contoh": {
+        "hanzi": "她和继母的关系很好。",
+        "pinyin": "Tā hé jìmǔ de guānxì hěn hǎo.",
+        "arti": "Hubungannya dengan ibu tirinya baik."
+      }
+    },
+    {
+      "hanzi": "亲生",
+      "pinyin": "qīnshēng",
+      "arti": "kandung",
+      "contoh": {
+        "hanzi": "这是他的亲生女儿。",
+        "pinyin": "Zhè shì tā de qīnshēng nǚ'ér.",
+        "arti": "Ini anak perempuan kandungnya."
+      },
+      "audio": "kata/4eb2-751f"
+    },
+    {
+      "hanzi": "孤儿",
+      "pinyin": "gū'ér",
+      "arti": "anak yatim piatu",
+      "contoh": {
+        "hanzi": "他从小就是孤儿。",
+        "pinyin": "Tā cóngxiǎo jiù shì gū'ér.",
+        "arti": "Sejak kecil dia yatim piatu."
+      }
+    },
+    {
+      "hanzi": "寡妇",
+      "pinyin": "guǎfu",
+      "arti": "janda (ditinggal mati)",
+      "contoh": {
+        "hanzi": "那位寡妇一个人带孩子。",
+        "pinyin": "Nà wèi guǎfu yí gè rén dài háizi.",
+        "arti": "Janda itu membesarkan anaknya sendirian."
+      },
+      "audio": "kata/5be1-5987"
+    },
+    {
+      "hanzi": "老伴儿",
+      "pinyin": "lǎobànr",
+      "arti": "pasangan (suami atau istri tua)",
+      "contoh": {
+        "hanzi": "他和老伴儿每天去散步。",
+        "pinyin": "Tā hé lǎobànr měitiān qù sànbù.",
+        "arti": "Dia dan pasangannya berjalan-jalan setiap hari."
+      }
+    },
+    {
+      "hanzi": "两口子",
+      "pinyin": "liǎngkǒuzi",
+      "arti": "suami istri (lisan)",
+      "contoh": {
+        "hanzi": "那两口子总是一起上班。",
+        "pinyin": "Nà liǎngkǒuzi zǒngshì yìqǐ shàngbān.",
+        "arti": "Suami istri itu selalu berangkat kerja bersama."
+      },
+      "audio": "kata/4e24-53e3-5b50"
+    },
+    {
+      "hanzi": "配偶",
+      "pinyin": "pèi'ǒu",
+      "arti": "pasangan sah (resmi)",
+      "contoh": {
+        "hanzi": "请填写配偶的名字。",
+        "pinyin": "Qǐng tiánxiě pèi'ǒu de míngzi.",
+        "arti": "Silakan isi nama pasangan Anda."
+      },
+      "audio": "kata/914d-5076"
+    },
+    {
+      "hanzi": "伴侣",
+      "pinyin": "bànlǚ",
+      "arti": "pendamping hidup",
+      "contoh": {
+        "hanzi": "她找到了一生的伴侣。",
+        "pinyin": "Tā zhǎo dào le yìshēng de bànlǚ.",
+        "arti": "Dia menemukan pendamping hidupnya."
+      },
+      "audio": "kata/4f34-4fa3"
+    },
+    {
+      "hanzi": "子孙",
+      "pinyin": "zǐsūn",
+      "arti": "anak cucu",
+      "contoh": {
+        "hanzi": "我们要给子孙留下好环境。",
+        "pinyin": "Wǒmen yào gěi zǐsūn liú xià hǎo huánjìng.",
+        "arti": "Kita harus mewariskan lingkungan yang baik kepada anak cucu."
+      },
+      "audio": "kata/5b50-5b59"
+    },
+    {
+      "hanzi": "后世",
+      "pinyin": "hòushì",
+      "arti": "generasi kemudian",
+      "contoh": {
+        "hanzi": "他的作品影响了后世。",
+        "pinyin": "Tā de zuòpǐn yǐngxiǎng le hòushì.",
+        "arti": "Karyanya memengaruhi generasi kemudian."
+      }
+    },
+    {
+      "hanzi": "后裔",
+      "pinyin": "hòuyì",
+      "arti": "keturunan",
+      "contoh": {
+        "hanzi": "他们是古代国王的后裔。",
+        "pinyin": "Tāmen shì gǔdài guówáng de hòuyì.",
+        "arti": "Mereka keturunan raja zaman kuno."
+      }
+    },
+    {
+      "hanzi": "家族",
+      "pinyin": "jiāzú",
+      "arti": "keluarga besar; klan",
+      "contoh": {
+        "hanzi": "他的家族有很长的历史。",
+        "pinyin": "Tā de jiāzú yǒu hěn cháng de lìshǐ.",
+        "arti": "Keluarga besarnya punya sejarah panjang."
+      }
+    },
+    {
+      "hanzi": "祖籍",
+      "pinyin": "zǔjí",
+      "arti": "kampung asal leluhur",
+      "contoh": {
+        "hanzi": "他的祖籍是上海。",
+        "pinyin": "Tā de zǔjí shì Shànghǎi.",
+        "arti": "Leluhurnya berasal dari Shanghai."
+      }
+    },
+    {
+      "hanzi": "祖宗",
+      "pinyin": "zǔzong",
+      "arti": "leluhur",
+      "contoh": {
+        "hanzi": "过年时要祭祖宗。",
+        "pinyin": "Guònián shí yào jì zǔzong.",
+        "arti": "Saat tahun baru kita bersembahyang untuk leluhur."
+      }
+    },
+    {
+      "hanzi": "祖传",
+      "pinyin": "zǔchuán",
+      "arti": "warisan leluhur",
+      "contoh": {
+        "hanzi": "这是我家祖传的手表。",
+        "pinyin": "Zhè shì wǒ jiā zǔchuán de shǒubiǎo.",
+        "arti": "Ini jam tangan warisan leluhur keluarga saya."
+      }
+    },
+    {
+      "hanzi": "姓氏",
+      "pinyin": "xìngshì",
+      "arti": "nama keluarga; marga",
+      "contoh": {
+        "hanzi": "中国有很多姓氏。",
+        "pinyin": "Zhōngguó yǒu hěn duō xìngshì.",
+        "arti": "Di Tiongkok ada banyak marga."
+      }
+    }
+  ]
+}

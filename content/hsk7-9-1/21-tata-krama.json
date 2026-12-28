@@ -1,0 +1,356 @@
+{
+  "id": "tata-krama",
+  "judul": "Tata krama dan basa-basi",
+  "ringkasan": "Memohon bantuan, memberi hormat, dan mengundang.",
+  "tataBahasa": [
+    {
+      "judul": "Menghormati lawan bicara dengan 贵",
+      "pola": "贵 + 姓 / 公司 / 国",
+      "isi": "贵 di depan milik lawan bicara menunjukkan rasa hormat. Untuk milik sendiri kata ini tidak dipakai.",
+      "contoh": [
+        {
+          "hanzi": "请问，您贵姓？",
+          "pinyin": "Qǐngwèn, nín guìxìng?",
+          "arti": "Maaf, siapa nama keluarga Anda?"
+        },
+        {
+          "hanzi": "贵公司有多少人？",
+          "pinyin": "Guì gōngsī yǒu duōshao rén?",
+          "arti": "Berapa orang di perusahaan Anda?"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "拜托",
+      "pinyin": "bàituō",
+      "arti": "minta tolong",
+      "contoh": {
+        "hanzi": "这件事就拜托你了。",
+        "pinyin": "Zhè jiàn shì jiù bàituō nǐ le.",
+        "arti": "Urusan ini saya minta tolong kepadamu."
+      }
+    },
+    {
+      "hanzi": "劳驾",
+      "pinyin": "láojià",
+      "arti": "permisi; tolong",
+      "contoh": {
+        "hanzi": "劳驾，请让一下。",
+        "pinyin": "Láojià, qǐng ràng yíxià.",
+        "arti": "Permisi, tolong beri jalan."
+      },
+      "audio": "kata/52b3-9a7e"
+    },
+    {
+      "hanzi": "打搅",
+      "pinyin": "dǎjiǎo",
+      "arti": "mengganggu (sopan)",
+      "contoh": {
+        "hanzi": "对不起，打搅您了。",
+        "pinyin": "Duìbuqǐ, dǎjiǎo nín le.",
+        "arti": "Maaf mengganggu Anda."
+      }
+    },
+    {
+      "hanzi": "过奖",
+      "pinyin": "guòjiǎng",
+      "arti": "terlalu memuji",
+      "contoh": {
+        "hanzi": "您过奖了，我还要学习。",
+        "pinyin": "Nín guòjiǎng le, wǒ hái yào xuéxí.",
+        "arti": "Anda terlalu memuji, saya masih harus belajar."
+      }
+    },
+    {
+      "hanzi": "过意不去",
+      "pinyin": "guò yì bú qù",
+      "arti": "merasa tidak enak hati",
+      "contoh": {
+        "hanzi": "让您花钱，我真过意不去。",
+        "pinyin": "Ràng nín huā qián, wǒ zhēn guò yì bú qù.",
+        "arti": "Saya tidak enak hati membuat Anda keluar uang."
+      }
+    },
+    {
+      "hanzi": "礼节",
+      "pinyin": "lǐjié",
+      "arti": "tata cara sopan",
+      "contoh": {
+        "hanzi": "这是当地的礼节。",
+        "pinyin": "Zhè shì dāngdì de lǐjié.",
+        "arti": "Ini tata cara sopan setempat."
+      },
+      "audio": "kata/793c-8282"
+    },
+    {
+      "hanzi": "礼仪",
+      "pinyin": "lǐyí",
+      "arti": "etiket",
+      "contoh": {
+        "hanzi": "学校教学生礼仪。",
+        "pinyin": "Xuéxiào jiāo xuésheng lǐyí.",
+        "arti": "Sekolah mengajarkan etiket kepada siswa."
+      }
+    },
+    {
+      "hanzi": "礼品",
+      "pinyin": "lǐpǐn",
+      "arti": "hadiah; bingkisan",
+      "contoh": {
+        "hanzi": "他给每位客人准备了礼品。",
+        "pinyin": "Tā gěi měi wèi kèrén zhǔnbèi le lǐpǐn.",
+        "arti": "Dia menyiapkan bingkisan untuk setiap tamu."
+      },
+      "audio": "kata/793c-54c1"
+    },
+    {
+      "hanzi": "礼尚往来",
+      "pinyin": "lǐshàngwǎnglái",
+      "arti": "saling membalas kebaikan",
+      "contoh": {
+        "hanzi": "礼尚往来，我也送他一份礼物。",
+        "pinyin": "Lǐshàngwǎnglái, wǒ yě sòng tā yí fèn lǐwù.",
+        "arti": "Untuk membalas kebaikannya, saya juga memberinya hadiah."
+      }
+    },
+    {
+      "hanzi": "寒暄",
+      "pinyin": "hánxuān",
+      "arti": "berbasa-basi",
+      "contoh": {
+        "hanzi": "他们见面后先寒暄了几句。",
+        "pinyin": "Tāmen jiànmiàn hòu xiān hánxuān le jǐ jù.",
+        "arti": "Setelah bertemu, mereka berbasa-basi dulu."
+      },
+      "audio": "kata/5bd2-6684"
+    },
+    {
+      "hanzi": "鞠躬",
+      "pinyin": "jūgōng",
+      "arti": "membungkuk hormat",
+      "contoh": {
+        "hanzi": "演员向观众鞠躬。",
+        "pinyin": "Yǎnyuán xiàng guānzhòng jūgōng.",
+        "arti": "Aktor membungkuk hormat kepada penonton."
+      },
+      "audio": "kata/97a0-8eac"
+    },
+    {
+      "hanzi": "敬礼",
+      "pinyin": "jìnglǐ",
+      "arti": "memberi hormat",
+      "contoh": {
+        "hanzi": "孩子向老师敬礼。",
+        "pinyin": "Háizi xiàng lǎoshī jìnglǐ.",
+        "arti": "Anak itu memberi hormat kepada guru."
+      },
+      "audio": "kata/656c-793c"
+    },
+    {
+      "hanzi": "敬意",
+      "pinyin": "jìngyì",
+      "arti": "rasa hormat",
+      "contoh": {
+        "hanzi": "他送花表示敬意。",
+        "pinyin": "Tā sòng huā biǎoshì jìngyì.",
+        "arti": "Dia memberi bunga untuk menunjukkan rasa hormat."
+      }
+    },
+    {
+      "hanzi": "致敬",
+      "pinyin": "zhìjìng",
+      "arti": "memberi penghormatan",
+      "contoh": {
+        "hanzi": "我们向医生和护士致敬。",
+        "pinyin": "Wǒmen xiàng yīshēng hé hùshi zhìjìng.",
+        "arti": "Kami memberi penghormatan kepada dokter dan perawat."
+      },
+      "audio": "kata/81f4-656c"
+    },
+    {
+      "hanzi": "敬请",
+      "pinyin": "jìngqǐng",
+      "arti": "dengan hormat memohon",
+      "contoh": {
+        "hanzi": "敬请大家参加我们的晚会。",
+        "pinyin": "Jìngqǐng dàjiā cānjiā wǒmen de wǎnhuì.",
+        "arti": "Dengan hormat kami mengundang Anda ke acara malam kami."
+      }
+    },
+    {
+      "hanzi": "问候",
+      "pinyin": "wènhòu",
+      "arti": "menyapa; menyampaikan salam",
+      "contoh": {
+        "hanzi": "请替我问候你父母。",
+        "pinyin": "Qǐng tì wǒ wènhòu nǐ fùmǔ.",
+        "arti": "Sampaikan salam saya kepada orang tuamu."
+      },
+      "audio": "kata/95ee-5019"
+    },
+    {
+      "hanzi": "慰问",
+      "pinyin": "wèiwèn",
+      "arti": "menjenguk dan menghibur",
+      "contoh": {
+        "hanzi": "他们去医院慰问病人。",
+        "pinyin": "Tāmen qù yīyuàn wèiwèn bìngrén.",
+        "arti": "Mereka menjenguk pasien di rumah sakit."
+      },
+      "audio": "kata/6170-95ee"
+    },
+    {
+      "hanzi": "请帖",
+      "pinyin": "qǐngtiě",
+      "arti": "kartu undangan",
+      "contoh": {
+        "hanzi": "我收到了他的结婚请帖。",
+        "pinyin": "Wǒ shōu dào le tā de jiéhūn qǐngtiě.",
+        "arti": "Saya menerima kartu undangan pernikahannya."
+      },
+      "audio": "kata/8bf7-5e16"
+    },
+    {
+      "hanzi": "请柬",
+      "pinyin": "qǐngjiǎn",
+      "arti": "surat undangan resmi",
+      "contoh": {
+        "hanzi": "公司给客户发了请柬。",
+        "pinyin": "Gōngsī gěi kèhù fā le qǐngjiǎn.",
+        "arti": "Perusahaan mengirim surat undangan kepada klien."
+      },
+      "audio": "kata/8bf7-67ec"
+    },
+    {
+      "hanzi": "邀",
+      "pinyin": "yāo",
+      "arti": "mengajak; mengundang",
+      "contoh": {
+        "hanzi": "他邀我去看电影。",
+        "pinyin": "Tā yāo wǒ qù kàn diànyǐng.",
+        "arti": "Dia mengajak saya menonton film."
+      },
+      "audio": "suku/yao1"
+    },
+    {
+      "hanzi": "应邀",
+      "pinyin": "yìngyāo",
+      "arti": "memenuhi undangan",
+      "contoh": {
+        "hanzi": "他应邀参加了会议。",
+        "pinyin": "Tā yìngyāo cānjiā le huìyì.",
+        "arti": "Dia memenuhi undangan menghadiri rapat."
+      },
+      "audio": "kata/5e94-9080"
+    },
+    {
+      "hanzi": "有幸",
+      "pinyin": "yǒuxìng",
+      "arti": "beruntung; berkesempatan",
+      "contoh": {
+        "hanzi": "我有幸认识了这位作家。",
+        "pinyin": "Wǒ yǒuxìng rènshi le zhè wèi zuòjiā.",
+        "arti": "Saya beruntung mengenal penulis ini."
+      }
+    },
+    {
+      "hanzi": "荣幸",
+      "pinyin": "róngxìng",
+      "arti": "merasa terhormat",
+      "contoh": {
+        "hanzi": "能见到您，我很荣幸。",
+        "pinyin": "Néng jiàn dào nín, wǒ hěn róngxìng.",
+        "arti": "Saya merasa terhormat bisa bertemu Anda."
+      },
+      "audio": "kata/8363-5e78"
+    },
+    {
+      "hanzi": "款待",
+      "pinyin": "kuǎndài",
+      "arti": "menjamu",
+      "contoh": {
+        "hanzi": "谢谢你们的热情款待。",
+        "pinyin": "Xièxie nǐmen de rèqíng kuǎndài.",
+        "arti": "Terima kasih atas jamuan hangat kalian."
+      },
+      "audio": "kata/6b3e-5f85"
+    },
+    {
+      "hanzi": "应酬",
+      "pinyin": "yìngchou",
+      "arti": "menjamu relasi; acara basa-basi",
+      "contoh": {
+        "hanzi": "他晚上常常有应酬。",
+        "pinyin": "Tā wǎnshang chángcháng yǒu yìngchou.",
+        "arti": "Malam hari dia sering ada jamuan relasi."
+      },
+      "audio": "kata/5e94-916c"
+    },
+    {
+      "hanzi": "歉意",
+      "pinyin": "qiànyì",
+      "arti": "penyesalan; permintaan maaf",
+      "contoh": {
+        "hanzi": "他向大家表示歉意。",
+        "pinyin": "Tā xiàng dàjiā biǎoshì qiànyì.",
+        "arti": "Dia menyampaikan permintaan maaf kepada semua orang."
+      },
+      "audio": "kata/6b49-610f"
+    },
+    {
+      "hanzi": "感恩",
+      "pinyin": "gǎnēn",
+      "arti": "bersyukur; berterima kasih",
+      "contoh": {
+        "hanzi": "我们要学会感恩。",
+        "pinyin": "Wǒmen yào xué huì gǎnēn.",
+        "arti": "Kita harus belajar bersyukur."
+      }
+    },
+    {
+      "hanzi": "恩情",
+      "pinyin": "ēnqíng",
+      "arti": "budi baik",
+      "contoh": {
+        "hanzi": "我永远不会忘记您的恩情。",
+        "pinyin": "Wǒ yǒngyuǎn bú huì wàngjì nín de ēnqíng.",
+        "arti": "Saya tidak akan pernah melupakan budi baik Anda."
+      },
+      "audio": "kata/6069-60c5"
+    },
+    {
+      "hanzi": "恩人",
+      "pinyin": "ēnrén",
+      "arti": "orang yang berjasa",
+      "contoh": {
+        "hanzi": "他是我的救命恩人。",
+        "pinyin": "Tā shì wǒ de jiùmìng ēnrén.",
+        "arti": "Dia penyelamat hidup saya."
+      },
+      "audio": "kata/6069-4eba"
+    },
+    {
+      "hanzi": "报答",
+      "pinyin": "bàodá",
+      "arti": "membalas budi",
+      "contoh": {
+        "hanzi": "我要努力工作，报答父母。",
+        "pinyin": "Wǒ yào nǔlì gōngzuò, bàodá fùmǔ.",
+        "arti": "Saya mau bekerja keras untuk membalas budi orang tua."
+      },
+      "audio": "kata/62a5-7b54"
+    },
+    {
+      "hanzi": "此致",
+      "pinyin": "cǐzhì",
+      "arti": "demikianlah (penutup surat)",
+      "contoh": {
+        "hanzi": "信的最后要写“此致”。",
+        "pinyin": "Xìn de zuìhòu yào xiě “Cǐzhì”.",
+        "arti": "Di akhir surat perlu ditulis “cǐzhì”."
+      }
+    }
+  ]
+}

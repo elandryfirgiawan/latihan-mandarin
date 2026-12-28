@@ -1,0 +1,359 @@
+{
+  "id": "perkakas-rumah",
+  "judul": "Perkakas dan barang kecil",
+  "ringkasan": "Paku, tali, sisir, sapu, dan wadah.",
+  "tataBahasa": [
+    {
+      "judul": "Dipakai untuk dengan 用来",
+      "pola": "benda + 用来 + kata kerja",
+      "isi": "用来 menjelaskan kegunaan benda.",
+      "contoh": [
+        {
+          "hanzi": "这把刀是用来切菜的。",
+          "pinyin": "Zhè bǎ dāo shì yònglái qiē cài de.",
+          "arti": "Pisau ini dipakai untuk memotong sayur."
+        },
+        {
+          "hanzi": "这个盒子可以用来放笔。",
+          "pinyin": "Zhège hézi kěyǐ yònglái fàng bǐ.",
+          "arti": "Kotak ini bisa dipakai untuk menyimpan pulpen."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "钩",
+      "pinyin": "gōu",
+      "arti": "kait; mengait",
+      "contoh": {
+        "hanzi": "门后面有一个钩子。",
+        "pinyin": "Mén hòumiàn yǒu yí gè gōuzi.",
+        "arti": "Di belakang pintu ada sebuah kait."
+      },
+      "audio": "suku/gou1"
+    },
+    {
+      "hanzi": "钉子",
+      "pinyin": "dīngzi",
+      "arti": "paku",
+      "contoh": {
+        "hanzi": "墙上有一个钉子。",
+        "pinyin": "Qiáng shang yǒu yí gè dīngzi.",
+        "arti": "Di dinding ada sebuah paku."
+      },
+      "audio": "kata/9489-5b50"
+    },
+    {
+      "hanzi": "钉",
+      "pinyin": "dìng",
+      "arti": "memaku",
+      "contoh": {
+        "hanzi": "他把画钉在墙上。",
+        "pinyin": "Tā bǎ huà dìng zài qiáng shang.",
+        "arti": "Dia memaku lukisan di dinding."
+      },
+      "audio": "suku/ding4"
+    },
+    {
+      "hanzi": "螺丝",
+      "pinyin": "luósī",
+      "arti": "sekrup",
+      "contoh": {
+        "hanzi": "桌子上的螺丝松了。",
+        "pinyin": "Zhuōzi shang de luósī sōng le.",
+        "arti": "Sekrup mejanya longgar."
+      }
+    },
+    {
+      "hanzi": "绳子",
+      "pinyin": "shéngzi",
+      "arti": "tali",
+      "contoh": {
+        "hanzi": "请给我一条绳子。",
+        "pinyin": "Qǐng gěi wǒ yì tiáo shéngzi.",
+        "arti": "Tolong beri saya seutas tali."
+      },
+      "audio": "kata/7ef3-5b50"
+    },
+    {
+      "hanzi": "夹子",
+      "pinyin": "jiāzi",
+      "arti": "penjepit; klip",
+      "contoh": {
+        "hanzi": "她用夹子夹住头发。",
+        "pinyin": "Tā yòng jiāzi jiā zhù tóufa.",
+        "arti": "Dia menjepit rambutnya dengan penjepit."
+      },
+      "audio": "kata/5939-5b50"
+    },
+    {
+      "hanzi": "梳子",
+      "pinyin": "shūzi",
+      "arti": "sisir",
+      "contoh": {
+        "hanzi": "这把梳子是木头的。",
+        "pinyin": "Zhè bǎ shūzi shì mùtou de.",
+        "arti": "Sisir ini dari kayu."
+      },
+      "audio": "kata/68b3-5b50"
+    },
+    {
+      "hanzi": "梳",
+      "pinyin": "shū",
+      "arti": "menyisir",
+      "contoh": {
+        "hanzi": "妈妈给女儿梳头发。",
+        "pinyin": "Māma gěi nǚ'ér shū tóufa.",
+        "arti": "Ibu menyisir rambut putrinya."
+      },
+      "audio": "suku/shu1"
+    },
+    {
+      "hanzi": "扫帚",
+      "pinyin": "sàozhou",
+      "arti": "sapu",
+      "contoh": {
+        "hanzi": "他拿扫帚打扫院子。",
+        "pinyin": "Tā ná sàozhou dǎsǎo yuànzi.",
+        "arti": "Dia menyapu halaman dengan sapu."
+      }
+    },
+    {
+      "hanzi": "斧子",
+      "pinyin": "fǔzi",
+      "arti": "kapak",
+      "contoh": {
+        "hanzi": "他用斧子砍树。",
+        "pinyin": "Tā yòng fǔzi kǎn shù.",
+        "arti": "Dia menebang pohon dengan kapak."
+      },
+      "audio": "kata/65a7-5b50"
+    },
+    {
+      "hanzi": "筐",
+      "pinyin": "kuāng",
+      "arti": "keranjang",
+      "contoh": {
+        "hanzi": "筐里都是苹果。",
+        "pinyin": "Kuāng li dōu shì píngguǒ.",
+        "arti": "Keranjangnya penuh apel."
+      },
+      "audio": "suku/kuang1"
+    },
+    {
+      "hanzi": "笼子",
+      "pinyin": "lóngzi",
+      "arti": "kandang; sangkar",
+      "contoh": {
+        "hanzi": "笼子里有一只鸟。",
+        "pinyin": "Lóngzi li yǒu yì zhī niǎo.",
+        "arti": "Di dalam sangkar ada seekor burung."
+      },
+      "audio": "kata/7b3c-5b50"
+    },
+    {
+      "hanzi": "垫子",
+      "pinyin": "diànzi",
+      "arti": "bantal duduk; matras",
+      "contoh": {
+        "hanzi": "坐在垫子上比较舒服。",
+        "pinyin": "Zuò zài diànzi shang bǐjiào shūfu.",
+        "arti": "Duduk di atas bantal duduk lebih nyaman."
+      }
+    },
+    {
+      "hanzi": "罩",
+      "pinyin": "zhào",
+      "arti": "menutupi; penutup",
+      "contoh": {
+        "hanzi": "他用布把沙发罩住了。",
+        "pinyin": "Tā yòng bù bǎ shāfā zhào zhù le.",
+        "arti": "Dia menutupi sofa dengan kain."
+      },
+      "audio": "suku/zhao4"
+    },
+    {
+      "hanzi": "筒",
+      "pinyin": "tǒng",
+      "arti": "tabung",
+      "contoh": {
+        "hanzi": "他把画放在纸筒里。",
+        "pinyin": "Tā bǎ huà fàng zài zhǐ tǒng li.",
+        "arti": "Dia menyimpan lukisan di dalam tabung kertas."
+      },
+      "audio": "suku/tong3"
+    },
+    {
+      "hanzi": "铁",
+      "pinyin": "tiě",
+      "arti": "besi",
+      "contoh": {
+        "hanzi": "这扇门是铁的。",
+        "pinyin": "Zhè shàn mén shì tiě de.",
+        "arti": "Pintu ini dari besi."
+      },
+      "audio": "suku/tie3"
+    },
+    {
+      "hanzi": "磁铁",
+      "pinyin": "cítiě",
+      "arti": "magnet",
+      "contoh": {
+        "hanzi": "冰箱上有几块磁铁。",
+        "pinyin": "Bīngxiāng shang yǒu jǐ kuài cítiě.",
+        "arti": "Di kulkas ada beberapa magnet."
+      },
+      "audio": "kata/78c1-94c1"
+    },
+    {
+      "hanzi": "电线",
+      "pinyin": "diànxiàn",
+      "arti": "kabel listrik",
+      "contoh": {
+        "hanzi": "不要碰这条电线。",
+        "pinyin": "Búyào pèng zhè tiáo diànxiàn.",
+        "arti": "Jangan menyentuh kabel ini."
+      },
+      "audio": "kata/7535-7ebf"
+    },
+    {
+      "hanzi": "灯泡",
+      "pinyin": "dēngpào",
+      "arti": "bola lampu",
+      "contoh": {
+        "hanzi": "灯泡坏了，我去换一个。",
+        "pinyin": "Dēngpào huài le, wǒ qù huàn yí gè.",
+        "arti": "Bola lampunya putus, saya ganti dulu."
+      },
+      "audio": "kata/706f-6ce1"
+    },
+    {
+      "hanzi": "蜡烛",
+      "pinyin": "làzhú",
+      "arti": "lilin",
+      "contoh": {
+        "hanzi": "停电了，快点蜡烛。",
+        "pinyin": "Tíngdiàn le, kuài diǎn làzhú.",
+        "arti": "Listrik padam, cepat nyalakan lilin."
+      },
+      "audio": "kata/8721-70db"
+    },
+    {
+      "hanzi": "蜡",
+      "pinyin": "là",
+      "arti": "lilin (bahan)",
+      "contoh": {
+        "hanzi": "地板上了一层蜡。",
+        "pinyin": "Dìbǎn shang le yì céng là.",
+        "arti": "Lantai dilapisi lilin."
+      },
+      "audio": "suku/la4"
+    },
+    {
+      "hanzi": "帐篷",
+      "pinyin": "zhàngpeng",
+      "arti": "tenda",
+      "contoh": {
+        "hanzi": "我们晚上睡在帐篷里。",
+        "pinyin": "Wǒmen wǎnshang shuì zài zhàngpeng li.",
+        "arti": "Malam hari kami tidur di dalam tenda."
+      }
+    },
+    {
+      "hanzi": "蚊帐",
+      "pinyin": "wénzhàng",
+      "arti": "kelambu",
+      "contoh": {
+        "hanzi": "夏天蚊子多，要用蚊帐。",
+        "pinyin": "Xiàtiān wénzi duō, yào yòng wénzhàng.",
+        "arti": "Musim panas banyak nyamuk, perlu kelambu."
+      }
+    },
+    {
+      "hanzi": "肥皂",
+      "pinyin": "féizào",
+      "arti": "sabun batangan",
+      "contoh": {
+        "hanzi": "用肥皂洗手更干净。",
+        "pinyin": "Yòng féizào xǐ shǒu gèng gānjìng.",
+        "arti": "Mencuci tangan dengan sabun lebih bersih."
+      },
+      "audio": "kata/80a5-7682"
+    },
+    {
+      "hanzi": "拐杖",
+      "pinyin": "guǎizhàng",
+      "arti": "tongkat",
+      "contoh": {
+        "hanzi": "爷爷走路要用拐杖。",
+        "pinyin": "Yéye zǒulù yào yòng guǎizhàng.",
+        "arti": "Kakek berjalan memakai tongkat."
+      }
+    },
+    {
+      "hanzi": "拄",
+      "pinyin": "zhǔ",
+      "arti": "bertopang pada (tongkat)",
+      "contoh": {
+        "hanzi": "老人拄着拐杖慢慢地走。",
+        "pinyin": "Lǎorén zhǔ zhe guǎizhàng mànmàn de zǒu.",
+        "arti": "Orang tua itu berjalan pelan bertopang tongkat."
+      },
+      "audio": "suku/zhu3"
+    },
+    {
+      "hanzi": "秤",
+      "pinyin": "chèng",
+      "arti": "timbangan",
+      "contoh": {
+        "hanzi": "请把鱼放在秤上。",
+        "pinyin": "Qǐng bǎ yú fàng zài chèng shang.",
+        "arti": "Tolong letakkan ikannya di timbangan."
+      },
+      "audio": "suku/cheng4"
+    },
+    {
+      "hanzi": "框",
+      "pinyin": "kuàng",
+      "arti": "bingkai",
+      "contoh": {
+        "hanzi": "这个照片框很漂亮。",
+        "pinyin": "Zhège zhàopiàn kuàng hěn piàoliang.",
+        "arti": "Bingkai foto ini indah."
+      },
+      "audio": "suku/kuang4"
+    },
+    {
+      "hanzi": "炭",
+      "pinyin": "tàn",
+      "arti": "arang",
+      "contoh": {
+        "hanzi": "冬天他们用炭取暖。",
+        "pinyin": "Dōngtiān tāmen yòng tàn qǔnuǎn.",
+        "arti": "Musim dingin mereka menghangatkan diri dengan arang."
+      },
+      "audio": "suku/tan4"
+    },
+    {
+      "hanzi": "锡纸",
+      "pinyin": "xīzhǐ",
+      "arti": "kertas aluminium",
+      "contoh": {
+        "hanzi": "用锡纸包着鱼烤。",
+        "pinyin": "Yòng xīzhǐ bāo zhe yú kǎo.",
+        "arti": "Ikannya dipanggang dibungkus kertas aluminium."
+      }
+    },
+    {
+      "hanzi": "竹竿",
+      "pinyin": "zhúgān",
+      "arti": "galah bambu",
+      "contoh": {
+        "hanzi": "他用竹竿打树上的枣。",
+        "pinyin": "Tā yòng zhúgān dǎ shù shang de zǎo.",
+        "arti": "Dia menjolok kurma di pohon dengan galah bambu."
+      }
+    }
+  ]
+}

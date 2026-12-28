@@ -46,6 +46,11 @@ export const semuaTingkat: Tingkat[] = [
     nama: 'HSK 6',
     pengantar: '1.777 kata baru untuk sejarah, hukum, ekonomi, sastra, dan tulisan resmi, dengan banyak kata yang artinya berdekatan. Contoh kalimatnya hanya memakai huruf dari HSK 1 sampai HSK 6.',
   },
+  {
+    id: 'hsk7-9-1',
+    nama: 'HSK 7–9 bagian 1',
+    pengantar: '1.843 kata pertama dari sekitar 5.600 kata tingkat mahir: tubuh, rumah, sifat orang, perasaan, alam, hobi, dan uang. Contoh kalimatnya hanya memakai huruf dari HSK 1 sampai HSK 6 dan bagian ini.',
+  },
 ].map((t) => ({ ...t, pelajaran: baca(t.id) }));
 
 export const langkahTingkat = (t: Tingkat): Langkah[] =>

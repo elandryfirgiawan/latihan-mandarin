@@ -1,0 +1,353 @@
+{
+  "id": "masuk-kerja",
+  "judul": "Masuk dan keluar kerja",
+  "ringkasan": "Diterima, dilantik, dipecat, dan bawahan.",
+  "tataBahasa": [
+    {
+      "judul": "Berkiprah dengan 有作为",
+      "pola": "有 + 作为 zuòwéi",
+      "isi": "Sebagai kata benda, 作为 berarti “kiprah, prestasi”. Di depan kata benda, artinya “sebagai”.",
+      "contoh": [
+        {
+          "hanzi": "他是一个有作为的青年。",
+          "pinyin": "Tā shì yí gè yǒu zuòwéi de qīngnián.",
+          "arti": "Dia pemuda yang berprestasi."
+        },
+        {
+          "hanzi": "作为经理，他每天很忙。",
+          "pinyin": "Zuòwéi jīnglǐ, tā měitiān hěn máng.",
+          "arti": "Sebagai manajer, dia sibuk setiap hari."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "就职",
+      "pinyin": "jiùzhí",
+      "arti": "mulai menjabat",
+      "contoh": {
+        "hanzi": "新校长今天就职。",
+        "pinyin": "Xīn xiàozhǎng jīntiān jiùzhí.",
+        "arti": "Kepala sekolah baru mulai menjabat hari ini."
+      },
+      "audio": "kata/5c31-804c"
+    },
+    {
+      "hanzi": "就任",
+      "pinyin": "jiùrèn",
+      "arti": "dilantik",
+      "contoh": {
+        "hanzi": "他就任经理已经一年了。",
+        "pinyin": "Tā jiùrèn jīnglǐ yǐjīng yì nián le.",
+        "arti": "Sudah setahun dia menjabat manajer."
+      }
+    },
+    {
+      "hanzi": "上岗",
+      "pinyin": "shànggǎng",
+      "arti": "mulai bertugas",
+      "contoh": {
+        "hanzi": "新工人要先培训再上岗。",
+        "pinyin": "Xīn gōngrén yào xiān péixùn zài shànggǎng.",
+        "arti": "Pekerja baru harus dilatih dulu sebelum bertugas."
+      }
+    },
+    {
+      "hanzi": "上任",
+      "pinyin": "shàngrèn",
+      "arti": "memangku jabatan",
+      "contoh": {
+        "hanzi": "新老板下周上任。",
+        "pinyin": "Xīn lǎobǎn xià zhōu shàngrèn.",
+        "arti": "Bos baru memangku jabatan minggu depan."
+      },
+      "audio": "kata/4e0a-4efb"
+    },
+    {
+      "hanzi": "任职",
+      "pinyin": "rènzhí",
+      "arti": "bekerja sebagai pejabat",
+      "contoh": {
+        "hanzi": "她在一家银行任职。",
+        "pinyin": "Tā zài yì jiā yínháng rènzhí.",
+        "arti": "Dia bekerja di sebuah bank."
+      }
+    },
+    {
+      "hanzi": "在职",
+      "pinyin": "zàizhí",
+      "arti": "masih aktif bekerja",
+      "contoh": {
+        "hanzi": "他在职的时候很忙。",
+        "pinyin": "Tā zàizhí de shíhou hěn máng.",
+        "arti": "Saat masih aktif bekerja dia sangat sibuk."
+      }
+    },
+    {
+      "hanzi": "任命",
+      "pinyin": "rènmìng",
+      "arti": "mengangkat (jabatan)",
+      "contoh": {
+        "hanzi": "公司任命她为经理。",
+        "pinyin": "Gōngsī rènmìng tā wéi jīnglǐ.",
+        "arti": "Perusahaan mengangkatnya menjadi manajer."
+      },
+      "audio": "kata/4efb-547d"
+    },
+    {
+      "hanzi": "任期",
+      "pinyin": "rènqī",
+      "arti": "masa jabatan",
+      "contoh": {
+        "hanzi": "他的任期是四年。",
+        "pinyin": "Tā de rènqī shì sì nián.",
+        "arti": "Masa jabatannya empat tahun."
+      }
+    },
+    {
+      "hanzi": "跳槽",
+      "pinyin": "tiàocáo",
+      "arti": "pindah kerja",
+      "contoh": {
+        "hanzi": "他想跳槽到大公司。",
+        "pinyin": "Tā xiǎng tiàocáo dào dà gōngsī.",
+        "arti": "Dia ingin pindah kerja ke perusahaan besar."
+      }
+    },
+    {
+      "hanzi": "解雇",
+      "pinyin": "jiěgù",
+      "arti": "memecat",
+      "contoh": {
+        "hanzi": "他因为常常迟到被解雇了。",
+        "pinyin": "Tā yīnwèi chángcháng chídào bèi jiěgù le.",
+        "arti": "Dia dipecat karena sering terlambat."
+      },
+      "audio": "kata/89e3-96c7"
+    },
+    {
+      "hanzi": "辞退",
+      "pinyin": "cítuì",
+      "arti": "memberhentikan",
+      "contoh": {
+        "hanzi": "老板辞退了两个工人。",
+        "pinyin": "Lǎobǎn cítuì le liǎng gè gōngrén.",
+        "arti": "Bos memberhentikan dua pekerja."
+      }
+    },
+    {
+      "hanzi": "辞",
+      "pinyin": "cí",
+      "arti": "berhenti; pamit dari",
+      "contoh": {
+        "hanzi": "他把工作辞了。",
+        "pinyin": "Tā bǎ gōngzuò cí le.",
+        "arti": "Dia berhenti bekerja."
+      },
+      "audio": "suku/ci2"
+    },
+    {
+      "hanzi": "辞呈",
+      "pinyin": "cíchéng",
+      "arti": "surat pengunduran diri",
+      "contoh": {
+        "hanzi": "她昨天交了辞呈。",
+        "pinyin": "Tā zuótiān jiāo le cíchéng.",
+        "arti": "Kemarin dia menyerahkan surat pengunduran diri."
+      }
+    },
+    {
+      "hanzi": "裁员",
+      "pinyin": "cáiyuán",
+      "arti": "merumahkan karyawan",
+      "contoh": {
+        "hanzi": "很多公司今年都在裁员。",
+        "pinyin": "Hěn duō gōngsī jīnnián dōu zài cáiyuán.",
+        "arti": "Banyak perusahaan merumahkan karyawan tahun ini."
+      }
+    },
+    {
+      "hanzi": "雇",
+      "pinyin": "gù",
+      "arti": "mempekerjakan",
+      "contoh": {
+        "hanzi": "他们雇了一个司机。",
+        "pinyin": "Tāmen gù le yí gè sījī.",
+        "arti": "Mereka mempekerjakan seorang sopir."
+      },
+      "audio": "suku/gu4"
+    },
+    {
+      "hanzi": "雇佣",
+      "pinyin": "gùyōng",
+      "arti": "menyewa tenaga",
+      "contoh": {
+        "hanzi": "这家工厂雇佣了五百人。",
+        "pinyin": "Zhè jiā gōngchǎng gùyōng le wǔbǎi rén.",
+        "arti": "Pabrik ini mempekerjakan lima ratus orang."
+      },
+      "audio": "kata/96c7-4f63"
+    },
+    {
+      "hanzi": "雇员",
+      "pinyin": "gùyuán",
+      "arti": "pegawai",
+      "contoh": {
+        "hanzi": "公司有八十名雇员。",
+        "pinyin": "Gōngsī yǒu bāshí míng gùyuán.",
+        "arti": "Perusahaan punya delapan puluh pegawai."
+      },
+      "audio": "kata/96c7-5458"
+    },
+    {
+      "hanzi": "雇主",
+      "pinyin": "gùzhǔ",
+      "arti": "majikan; pemberi kerja",
+      "contoh": {
+        "hanzi": "雇主要按时发工资。",
+        "pinyin": "Gùzhǔ yào ànshí fā gōngzī.",
+        "arti": "Majikan harus membayar gaji tepat waktu."
+      }
+    },
+    {
+      "hanzi": "聘",
+      "pinyin": "pìn",
+      "arti": "merekrut (ahli)",
+      "contoh": {
+        "hanzi": "学校聘了一位外国老师。",
+        "pinyin": "Xuéxiào pìn le yí wèi wàiguó lǎoshī.",
+        "arti": "Sekolah merekrut seorang guru asing."
+      },
+      "audio": "suku/pin4"
+    },
+    {
+      "hanzi": "聘任",
+      "pinyin": "pìnrèn",
+      "arti": "mengangkat dengan kontrak",
+      "contoh": {
+        "hanzi": "大学聘任他为教授。",
+        "pinyin": "Dàxué pìnrèn tā wéi jiàoshòu.",
+        "arti": "Universitas mengangkatnya sebagai profesor."
+      },
+      "audio": "kata/8058-4efb"
+    },
+    {
+      "hanzi": "聘用",
+      "pinyin": "pìnyòng",
+      "arti": "menerima bekerja",
+      "contoh": {
+        "hanzi": "公司决定聘用她。",
+        "pinyin": "Gōngsī juédìng pìnyòng tā.",
+        "arti": "Perusahaan memutuskan menerimanya bekerja."
+      },
+      "audio": "kata/8058-7528"
+    },
+    {
+      "hanzi": "同仁",
+      "pinyin": "tóngrén",
+      "arti": "rekan sejawat",
+      "contoh": {
+        "hanzi": "各位同仁，大家好！",
+        "pinyin": "Gè wèi tóngrén, dàjiā hǎo!",
+        "arti": "Rekan-rekan sekalian, selamat bertemu!"
+      }
+    },
+    {
+      "hanzi": "上司",
+      "pinyin": "shàngsi",
+      "arti": "atasan",
+      "contoh": {
+        "hanzi": "他和上司的关系很好。",
+        "pinyin": "Tā hé shàngsi de guānxì hěn hǎo.",
+        "arti": "Hubungannya dengan atasan baik."
+      }
+    },
+    {
+      "hanzi": "下属",
+      "pinyin": "xiàshǔ",
+      "arti": "anak buah",
+      "contoh": {
+        "hanzi": "他对下属很关心。",
+        "pinyin": "Tā duì xiàshǔ hěn guānxīn.",
+        "arti": "Dia peduli kepada anak buahnya."
+      }
+    },
+    {
+      "hanzi": "下级",
+      "pinyin": "xiàjí",
+      "arti": "tingkat bawah; bawahan",
+      "contoh": {
+        "hanzi": "上级要听下级的意见。",
+        "pinyin": "Shàngjí yào tīng xiàjí de yìjiàn.",
+        "arti": "Atasan harus mendengar pendapat bawahan."
+      },
+      "audio": "kata/4e0b-7ea7"
+    },
+    {
+      "hanzi": "夜班",
+      "pinyin": "yèbān",
+      "arti": "sif malam",
+      "contoh": {
+        "hanzi": "护士今天上夜班。",
+        "pinyin": "Hùshi jīntiān shàng yèbān.",
+        "arti": "Perawat hari ini bertugas malam."
+      },
+      "audio": "kata/591c-73ed"
+    },
+    {
+      "hanzi": "怠工",
+      "pinyin": "dàigōng",
+      "arti": "mogok pelan; bermalas-malasan",
+      "contoh": {
+        "hanzi": "工人们用怠工表示不满。",
+        "pinyin": "Gōngrénmen yòng dàigōng biǎoshì bù mǎn.",
+        "arti": "Para pekerja memperlambat kerja sebagai tanda tidak puas."
+      },
+      "audio": "kata/6020-5de5"
+    },
+    {
+      "hanzi": "罢工",
+      "pinyin": "bàgōng",
+      "arti": "mogok kerja",
+      "contoh": {
+        "hanzi": "司机们今天罢工。",
+        "pinyin": "Sījīmen jīntiān bàgōng.",
+        "arti": "Para sopir mogok kerja hari ini."
+      },
+      "audio": "kata/7f62-5de5"
+    },
+    {
+      "hanzi": "报销",
+      "pinyin": "bàoxiāo",
+      "arti": "mengganti biaya; klaim",
+      "contoh": {
+        "hanzi": "出差的费用可以报销。",
+        "pinyin": "Chūchāi de fèiyong kěyǐ bàoxiāo.",
+        "arti": "Biaya perjalanan dinas bisa diklaim."
+      },
+      "audio": "kata/62a5-9500"
+    },
+    {
+      "hanzi": "职称",
+      "pinyin": "zhíchēng",
+      "arti": "gelar jabatan",
+      "contoh": {
+        "hanzi": "他去年拿到了教授的职称。",
+        "pinyin": "Tā qùnián ná dào le jiàoshòu de zhíchēng.",
+        "arti": "Tahun lalu dia mendapat jabatan profesor."
+      },
+      "audio": "kata/804c-79f0"
+    },
+    {
+      "hanzi": "专职",
+      "pinyin": "zhuānzhí",
+      "arti": "penuh waktu; khusus menangani",
+      "contoh": {
+        "hanzi": "她是一名专职司机。",
+        "pinyin": "Tā shì yì míng zhuānzhí sījī.",
+        "arti": "Dia sopir penuh waktu."
+      }
+    }
+  ]
+}

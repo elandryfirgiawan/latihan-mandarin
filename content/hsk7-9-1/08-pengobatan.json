@@ -1,0 +1,380 @@
+{
+  "id": "pengobatan",
+  "judul": "Pengobatan dan rumah sakit",
+  "ringkasan": "Berobat, disuntik, dibius, dan resep obat.",
+  "tataBahasa": [
+    {
+      "judul": "Menjalani dengan 做",
+      "pola": "做 + 手术 / 检查",
+      "isi": "Untuk tindakan medis dipakai 做. Orang yang menjalani menjadi pokok kalimat, dan 给 menyebut siapa yang ditangani.",
+      "contoh": [
+        {
+          "hanzi": "他明天要做手术。",
+          "pinyin": "Tā míngtiān yào zuò shǒushù.",
+          "arti": "Besok dia akan menjalani operasi."
+        },
+        {
+          "hanzi": "医生给我做了检查。",
+          "pinyin": "Yīshēng gěi wǒ zuò le jiǎnchá.",
+          "arti": "Dokter memeriksa saya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "就医",
+      "pinyin": "jiùyī",
+      "arti": "berobat",
+      "contoh": {
+        "hanzi": "如果发烧，请马上就医。",
+        "pinyin": "Rúguǒ fāshāo, qǐng mǎshàng jiùyī.",
+        "arti": "Jika demam, segeralah berobat."
+      }
+    },
+    {
+      "hanzi": "求医",
+      "pinyin": "qiúyī",
+      "arti": "mencari pengobatan",
+      "contoh": {
+        "hanzi": "他到大城市求医。",
+        "pinyin": "Tā dào dà chéngshì qiúyī.",
+        "arti": "Dia pergi ke kota besar mencari pengobatan."
+      }
+    },
+    {
+      "hanzi": "就诊",
+      "pinyin": "jiùzhěn",
+      "arti": "datang ke dokter",
+      "contoh": {
+        "hanzi": "今天来就诊的人很多。",
+        "pinyin": "Jīntiān lái jiùzhěn de rén hěn duō.",
+        "arti": "Hari ini banyak yang datang ke dokter."
+      }
+    },
+    {
+      "hanzi": "诊所",
+      "pinyin": "zhěnsuǒ",
+      "arti": "klinik",
+      "contoh": {
+        "hanzi": "我家附近有一个诊所。",
+        "pinyin": "Wǒ jiā fùjìn yǒu yí gè zhěnsuǒ.",
+        "arti": "Di dekat rumah saya ada klinik."
+      }
+    },
+    {
+      "hanzi": "会诊",
+      "pinyin": "huìzhěn",
+      "arti": "konsultasi antardokter",
+      "contoh": {
+        "hanzi": "几位专家一起会诊。",
+        "pinyin": "Jǐ wèi zhuānjiā yìqǐ huìzhěn.",
+        "arti": "Beberapa ahli berkonsultasi bersama."
+      }
+    },
+    {
+      "hanzi": "病历",
+      "pinyin": "bìnglì",
+      "arti": "rekam medis",
+      "contoh": {
+        "hanzi": "请把病历给医生看。",
+        "pinyin": "Qǐng bǎ bìnglì gěi yīshēng kàn.",
+        "arti": "Tolong tunjukkan rekam medis kepada dokter."
+      }
+    },
+    {
+      "hanzi": "处方",
+      "pinyin": "chǔfāng",
+      "arti": "resep dokter",
+      "contoh": {
+        "hanzi": "买这种药需要处方。",
+        "pinyin": "Mǎi zhè zhǒng yào xūyào chǔfāng.",
+        "arti": "Membeli obat ini memerlukan resep dokter."
+      },
+      "audio": "kata/5904-65b9"
+    },
+    {
+      "hanzi": "临床",
+      "pinyin": "línchuáng",
+      "arti": "klinis",
+      "contoh": {
+        "hanzi": "他有十年的临床经验。",
+        "pinyin": "Tā yǒu shí nián de línchuáng jīngyàn.",
+        "arti": "Dia punya pengalaman klinis sepuluh tahun."
+      },
+      "audio": "kata/4e34-5e8a"
+    },
+    {
+      "hanzi": "疗法",
+      "pinyin": "liáofǎ",
+      "arti": "terapi; metode pengobatan",
+      "contoh": {
+        "hanzi": "这种疗法很有效。",
+        "pinyin": "Zhè zhǒng liáofǎ hěn yǒuxiào.",
+        "arti": "Metode pengobatan ini sangat manjur."
+      }
+    },
+    {
+      "hanzi": "疗效",
+      "pinyin": "liáoxiào",
+      "arti": "khasiat",
+      "contoh": {
+        "hanzi": "这种新药的疗效很好。",
+        "pinyin": "Zhè zhǒng xīn yào de liáoxiào hěn hǎo.",
+        "arti": "Khasiat obat baru ini bagus."
+      },
+      "audio": "kata/7597-6548"
+    },
+    {
+      "hanzi": "疗养",
+      "pinyin": "liáoyǎng",
+      "arti": "pemulihan kesehatan",
+      "contoh": {
+        "hanzi": "他去海边疗养了一个月。",
+        "pinyin": "Tā qù hǎibiān liáoyǎng le yí gè yuè.",
+        "arti": "Dia memulihkan kesehatan di tepi laut selama sebulan."
+      },
+      "audio": "kata/7597-517b"
+    },
+    {
+      "hanzi": "治愈",
+      "pinyin": "zhìyù",
+      "arti": "menyembuhkan",
+      "contoh": {
+        "hanzi": "医生治愈了他的病。",
+        "pinyin": "Yīshēng zhìyù le tā de bìng.",
+        "arti": "Dokter menyembuhkan penyakitnya."
+      }
+    },
+    {
+      "hanzi": "愈合",
+      "pinyin": "yùhé",
+      "arti": "sembuh menutup (luka)",
+      "contoh": {
+        "hanzi": "他的伤口已经愈合了。",
+        "pinyin": "Tā de shāngkǒu yǐjīng yùhé le.",
+        "arti": "Lukanya sudah menutup."
+      }
+    },
+    {
+      "hanzi": "救治",
+      "pinyin": "jiùzhì",
+      "arti": "memberi pertolongan medis",
+      "contoh": {
+        "hanzi": "医生正在救治病人。",
+        "pinyin": "Yīshēng zhèngzài jiùzhì bìngrén.",
+        "arti": "Dokter sedang memberi pertolongan kepada pasien."
+      }
+    },
+    {
+      "hanzi": "输血",
+      "pinyin": "shūxuè",
+      "arti": "transfusi darah",
+      "contoh": {
+        "hanzi": "病人需要马上输血。",
+        "pinyin": "Bìngrén xūyào mǎshàng shūxuè.",
+        "arti": "Pasien perlu segera transfusi darah."
+      }
+    },
+    {
+      "hanzi": "输液",
+      "pinyin": "shūyè",
+      "arti": "infus",
+      "contoh": {
+        "hanzi": "护士在给他输液。",
+        "pinyin": "Hùshi zài gěi tā shūyè.",
+        "arti": "Perawat sedang memberinya infus."
+      }
+    },
+    {
+      "hanzi": "注射",
+      "pinyin": "zhùshè",
+      "arti": "suntik; injeksi",
+      "contoh": {
+        "hanzi": "这种药需要注射。",
+        "pinyin": "Zhè zhǒng yào xūyào zhùshè.",
+        "arti": "Obat ini harus disuntikkan."
+      },
+      "audio": "kata/6ce8-5c04"
+    },
+    {
+      "hanzi": "化验",
+      "pinyin": "huàyàn",
+      "arti": "uji laboratorium",
+      "contoh": {
+        "hanzi": "医生让我去化验血。",
+        "pinyin": "Yīshēng ràng wǒ qù huàyàn xiě.",
+        "arti": "Dokter meminta saya memeriksakan darah di laboratorium."
+      },
+      "audio": "kata/5316-9a8c"
+    },
+    {
+      "hanzi": "绷带",
+      "pinyin": "bēngdài",
+      "arti": "perban",
+      "contoh": {
+        "hanzi": "护士用绷带包好了伤口。",
+        "pinyin": "Hùshi yòng bēngdài bāo hǎo le shāngkǒu.",
+        "arti": "Perawat membungkus luka itu dengan perban."
+      },
+      "audio": "kata/7ef7-5e26"
+    },
+    {
+      "hanzi": "包扎",
+      "pinyin": "bāozā",
+      "arti": "membalut",
+      "contoh": {
+        "hanzi": "他给朋友包扎伤口。",
+        "pinyin": "Tā gěi péngyou bāozā shāngkǒu.",
+        "arti": "Dia membalut luka temannya."
+      }
+    },
+    {
+      "hanzi": "药材",
+      "pinyin": "yàocái",
+      "arti": "bahan obat",
+      "contoh": {
+        "hanzi": "这些药材都很贵。",
+        "pinyin": "Zhèxiē yàocái dōu hěn guì.",
+        "arti": "Bahan-bahan obat ini mahal semua."
+      },
+      "audio": "kata/836f-6750"
+    },
+    {
+      "hanzi": "药方",
+      "pinyin": "yàofāng",
+      "arti": "resep ramuan",
+      "contoh": {
+        "hanzi": "这是一个古老的药方。",
+        "pinyin": "Zhè shì yí gè gǔlǎo de yàofāng.",
+        "arti": "Ini resep ramuan kuno."
+      },
+      "audio": "kata/836f-65b9"
+    },
+    {
+      "hanzi": "草药",
+      "pinyin": "cǎoyào",
+      "arti": "jamu; tanaman obat",
+      "contoh": {
+        "hanzi": "山上有很多草药。",
+        "pinyin": "Shān shang yǒu hěn duō cǎoyào.",
+        "arti": "Di gunung ada banyak tanaman obat."
+      }
+    },
+    {
+      "hanzi": "安眠药",
+      "pinyin": "ānmiányào",
+      "arti": "obat tidur",
+      "contoh": {
+        "hanzi": "吃安眠药对身体不好。",
+        "pinyin": "Chī ānmiányào duì shēntǐ bù hǎo.",
+        "arti": "Minum obat tidur tidak baik untuk tubuh."
+      }
+    },
+    {
+      "hanzi": "胶囊",
+      "pinyin": "jiāonáng",
+      "arti": "kapsul",
+      "contoh": {
+        "hanzi": "这种胶囊一天吃两次。",
+        "pinyin": "Zhè zhǒng jiāonáng yì tiān chī liǎng cì.",
+        "arti": "Kapsul ini diminum dua kali sehari."
+      }
+    },
+    {
+      "hanzi": "剂",
+      "pinyin": "jì",
+      "arti": "dosis (kata penggolong obat)",
+      "contoh": {
+        "hanzi": "他吃了一剂中药。",
+        "pinyin": "Tā chī le yí jì zhōngyào.",
+        "arti": "Dia minum satu dosis obat tradisional."
+      },
+      "audio": "suku/ji4"
+    },
+    {
+      "hanzi": "剂量",
+      "pinyin": "jìliàng",
+      "arti": "takaran obat",
+      "contoh": {
+        "hanzi": "孩子吃药的剂量要小。",
+        "pinyin": "Háizi chī yào de jìliàng yào xiǎo.",
+        "arti": "Takaran obat untuk anak harus kecil."
+      }
+    },
+    {
+      "hanzi": "副作用",
+      "pinyin": "fùzuòyòng",
+      "arti": "efek samping",
+      "contoh": {
+        "hanzi": "这种药没有副作用。",
+        "pinyin": "Zhè zhǒng yào méiyǒu fùzuòyòng.",
+        "arti": "Obat ini tidak punya efek samping."
+      },
+      "audio": "kata/526f-4f5c-7528"
+    },
+    {
+      "hanzi": "抗生素",
+      "pinyin": "kàngshēngsù",
+      "arti": "antibiotik",
+      "contoh": {
+        "hanzi": "不要随便吃抗生素。",
+        "pinyin": "Búyào suíbiàn chī kàngshēngsù.",
+        "arti": "Jangan sembarangan minum antibiotik."
+      }
+    },
+    {
+      "hanzi": "疫苗",
+      "pinyin": "yìmiáo",
+      "arti": "vaksin",
+      "contoh": {
+        "hanzi": "孩子要打疫苗。",
+        "pinyin": "Háizi yào dǎ yìmiáo.",
+        "arti": "Anak harus divaksin."
+      }
+    },
+    {
+      "hanzi": "防疫",
+      "pinyin": "fángyì",
+      "arti": "pencegahan wabah",
+      "contoh": {
+        "hanzi": "学校很重视防疫工作。",
+        "pinyin": "Xuéxiào hěn zhòngshì fángyì gōngzuò.",
+        "arti": "Sekolah sangat mementingkan pencegahan wabah."
+      },
+      "audio": "kata/9632-75ab"
+    },
+    {
+      "hanzi": "针灸",
+      "pinyin": "zhēnjiǔ",
+      "arti": "akupunktur",
+      "contoh": {
+        "hanzi": "针灸可以治头疼。",
+        "pinyin": "Zhēnjiǔ kěyǐ zhì tóuténg.",
+        "arti": "Akupunktur bisa mengobati sakit kepala."
+      },
+      "audio": "kata/9488-7078"
+    },
+    {
+      "hanzi": "麻醉",
+      "pinyin": "mázuì",
+      "arti": "membius; anestesi",
+      "contoh": {
+        "hanzi": "手术前要先麻醉。",
+        "pinyin": "Shǒushù qián yào xiān mázuì.",
+        "arti": "Sebelum operasi harus dibius dulu."
+      },
+      "audio": "kata/9ebb-9189"
+    },
+    {
+      "hanzi": "对症下药",
+      "pinyin": "duìzhèng-xiàyào",
+      "arti": "obat sesuai penyakit; solusi yang tepat",
+      "contoh": {
+        "hanzi": "解决问题要对症下药。",
+        "pinyin": "Jiějué wèntí yào duìzhèng-xiàyào.",
+        "arti": "Menyelesaikan masalah harus dengan solusi yang tepat."
+      }
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "id": "mengasuh",
+  "judul": "Mengasuh dan merawat",
+  "ringkasan": "Hamil, menyusui, memanjakan, dan berbakti.",
+  "tataBahasa": [
+    {
+      "judul": "Membesarkan dengan 养大 dan 长大",
+      "pola": "养大 (orang lain) dan 长大 (sendiri)",
+      "isi": "大 setelah kata kerja berarti “sampai besar”. 养大 dilakukan orang tua, 长大 terjadi pada anaknya.",
+      "contoh": [
+        {
+          "hanzi": "奶奶把我养大。",
+          "pinyin": "Nǎinai bǎ wǒ yǎng dà.",
+          "arti": "Nenek membesarkan saya."
+        },
+        {
+          "hanzi": "他在农村长大。",
+          "pinyin": "Tā zài nóngcūn zhǎngdà.",
+          "arti": "Dia tumbuh besar di desa."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "孕妇",
+      "pinyin": "yùnfù",
+      "arti": "ibu hamil",
+      "contoh": {
+        "hanzi": "请给孕妇让座。",
+        "pinyin": "Qǐng gěi yùnfù ràng zuò.",
+        "arti": "Mohon beri tempat duduk kepada ibu hamil."
+      }
+    },
+    {
+      "hanzi": "孕育",
+      "pinyin": "yùnyù",
+      "arti": "mengandung; melahirkan (budaya)",
+      "contoh": {
+        "hanzi": "这条河孕育了古老的文化。",
+        "pinyin": "Zhè tiáo hé yùnyù le gǔlǎo de wénhuà.",
+        "arti": "Sungai ini melahirkan kebudayaan kuno."
+      },
+      "audio": "kata/5b55-80b2"
+    },
+    {
+      "hanzi": "胎儿",
+      "pinyin": "tāi'ér",
+      "arti": "janin",
+      "contoh": {
+        "hanzi": "医生说胎儿很健康。",
+        "pinyin": "Yīshēng shuō tāi'ér hěn jiànkāng.",
+        "arti": "Dokter mengatakan janinnya sehat."
+      }
+    },
+    {
+      "hanzi": "胎",
+      "pinyin": "tāi",
+      "arti": "kandungan; kehamilan (penggolong)",
+      "contoh": {
+        "hanzi": "这是她的第二胎。",
+        "pinyin": "Zhè shì tā de dì'èr tāi.",
+        "arti": "Ini kehamilan keduanya."
+      },
+      "audio": "suku/tai1"
+    },
+    {
+      "hanzi": "胚胎",
+      "pinyin": "pēitāi",
+      "arti": "embrio",
+      "contoh": {
+        "hanzi": "科学家在研究胚胎。",
+        "pinyin": "Kēxuéjiā zài yánjiū pēitāi.",
+        "arti": "Ilmuwan sedang meneliti embrio."
+      }
+    },
+    {
+      "hanzi": "生育",
+      "pinyin": "shēngyù",
+      "arti": "melahirkan anak",
+      "contoh": {
+        "hanzi": "她生育了三个孩子。",
+        "pinyin": "Tā shēngyù le sān gè háizi.",
+        "arti": "Dia melahirkan tiga anak."
+      },
+      "audio": "kata/751f-80b2"
+    },
+    {
+      "hanzi": "哺乳",
+      "pinyin": "bǔrǔ",
+      "arti": "menyusui",
+      "contoh": {
+        "hanzi": "哺乳的妈妈要注意营养。",
+        "pinyin": "Bǔrǔ de māma yào zhùyì yíngyǎng.",
+        "arti": "Ibu menyusui harus memperhatikan gizi."
+      }
+    },
+    {
+      "hanzi": "哺育",
+      "pinyin": "bǔyù",
+      "arti": "memberi makan dan membesarkan",
+      "contoh": {
+        "hanzi": "鸟妈妈每天哺育小鸟。",
+        "pinyin": "Niǎo māma měitiān bǔyù xiǎoniǎo.",
+        "arti": "Induk burung setiap hari memberi makan anaknya."
+      }
+    },
+    {
+      "hanzi": "养育",
+      "pinyin": "yǎngyù",
+      "arti": "membesarkan (anak)",
+      "contoh": {
+        "hanzi": "感谢父母养育了我。",
+        "pinyin": "Gǎnxiè fùmǔ yǎngyù le wǒ.",
+        "arti": "Terima kasih kepada orang tua yang telah membesarkan saya."
+      },
+      "audio": "kata/517b-80b2"
+    },
+    {
+      "hanzi": "抚养",
+      "pinyin": "fǔyǎng",
+      "arti": "mengasuh dan membiayai",
+      "contoh": {
+        "hanzi": "他一个人抚养两个孩子。",
+        "pinyin": "Tā yí gè rén fǔyǎng liǎng gè háizi.",
+        "arti": "Dia sendirian mengasuh dua anak."
+      },
+      "audio": "kata/629a-517b"
+    },
+    {
+      "hanzi": "喂养",
+      "pinyin": "wèiyǎng",
+      "arti": "memberi makan; memelihara",
+      "contoh": {
+        "hanzi": "她用牛奶喂养小猫。",
+        "pinyin": "Tā yòng niúnǎi wèiyǎng xiǎomāo.",
+        "arti": "Dia memberi makan anak kucing dengan susu."
+      }
+    },
+    {
+      "hanzi": "领养",
+      "pinyin": "lǐngyǎng",
+      "arti": "mengangkat anak; mengadopsi",
+      "contoh": {
+        "hanzi": "他们领养了一个女孩儿。",
+        "pinyin": "Tāmen lǐngyǎng le yí gè nǚháir.",
+        "arti": "Mereka mengadopsi seorang anak perempuan."
+      }
+    },
+    {
+      "hanzi": "收养",
+      "pinyin": "shōuyǎng",
+      "arti": "menampung dan memelihara",
+      "contoh": {
+        "hanzi": "她收养了很多小狗。",
+        "pinyin": "Tā shōuyǎng le hěn duō xiǎogǒu.",
+        "arti": "Dia memelihara banyak anak anjing telantar."
+      }
+    },
+    {
+      "hanzi": "保姆",
+      "pinyin": "bǎomǔ",
+      "arti": "pengasuh; pembantu",
+      "contoh": {
+        "hanzi": "他们请了一个保姆。",
+        "pinyin": "Tāmen qǐng le yí gè bǎomǔ.",
+        "arti": "Mereka mempekerjakan seorang pengasuh."
+      },
+      "audio": "kata/4fdd-59c6"
+    },
+    {
+      "hanzi": "摇篮",
+      "pinyin": "yáolán",
+      "arti": "buaian; tempat lahir",
+      "contoh": {
+        "hanzi": "孩子在摇篮里睡着了。",
+        "pinyin": "Háizi zài yáolán li shuì zháo le.",
+        "arti": "Anak itu tertidur di buaian."
+      }
+    },
+    {
+      "hanzi": "娇惯",
+      "pinyin": "jiāoguàn",
+      "arti": "memanjakan berlebihan",
+      "contoh": {
+        "hanzi": "不要娇惯孩子。",
+        "pinyin": "Búyào jiāoguàn háizi.",
+        "arti": "Jangan memanjakan anak berlebihan."
+      }
+    },
+    {
+      "hanzi": "宠",
+      "pinyin": "chǒng",
+      "arti": "memanjakan",
+      "contoh": {
+        "hanzi": "奶奶太宠他了。",
+        "pinyin": "Nǎinai tài chǒng tā le.",
+        "arti": "Nenek terlalu memanjakannya."
+      },
+      "audio": "suku/chong3"
+    },
+    {
+      "hanzi": "宠爱",
+      "pinyin": "chǒng'ài",
+      "arti": "sangat menyayangi; kesayangan",
+      "contoh": {
+        "hanzi": "她从小就受到父母的宠爱。",
+        "pinyin": "Tā cóngxiǎo jiù shòudào fùmǔ de chǒng'ài.",
+        "arti": "Sejak kecil dia kesayangan orang tuanya."
+      }
+    },
+    {
+      "hanzi": "疼爱",
+      "pinyin": "téngài",
+      "arti": "menyayangi",
+      "contoh": {
+        "hanzi": "爷爷非常疼爱我。",
+        "pinyin": "Yéye fēicháng téngài wǒ.",
+        "arti": "Kakek sangat menyayangi saya."
+      }
+    },
+    {
+      "hanzi": "乖",
+      "pinyin": "guāi",
+      "arti": "patuh; manis (anak)",
+      "contoh": {
+        "hanzi": "这孩子真乖。",
+        "pinyin": "Zhè háizi zhēn guāi.",
+        "arti": "Anak ini manis sekali."
+      },
+      "audio": "suku/guai1"
+    },
+    {
+      "hanzi": "乖巧",
+      "pinyin": "guāiqiǎo",
+      "arti": "penurut dan cerdik",
+      "contoh": {
+        "hanzi": "她是个乖巧的女孩儿。",
+        "pinyin": "Tā shì gè guāiqiǎo de nǚháir.",
+        "arti": "Dia anak perempuan yang penurut dan cerdik."
+      }
+    },
+    {
+      "hanzi": "顽皮",
+      "pinyin": "wánpí",
+      "arti": "nakal; jail",
+      "contoh": {
+        "hanzi": "弟弟小时候很顽皮。",
+        "pinyin": "Dìdi xiǎoshíhou hěn wánpí.",
+        "arti": "Adik laki-laki saya nakal waktu kecil."
+      }
+    },
+    {
+      "hanzi": "幼稚",
+      "pinyin": "yòuzhì",
+      "arti": "kekanak-kanakan",
+      "contoh": {
+        "hanzi": "你的想法太幼稚了。",
+        "pinyin": "Nǐ de xiǎngfǎ tài yòuzhì le.",
+        "arti": "Pikiranmu terlalu kekanak-kanakan."
+      },
+      "audio": "kata/5e7c-7a1a"
+    },
+    {
+      "hanzi": "稚嫩",
+      "pinyin": "zhìnèn",
+      "arti": "polos dan belum matang",
+      "contoh": {
+        "hanzi": "孩子的声音很稚嫩。",
+        "pinyin": "Háizi de shēngyīn hěn zhìnèn.",
+        "arti": "Suara anak itu masih polos."
+      }
+    },
+    {
+      "hanzi": "少女",
+      "pinyin": "shàonǚ",
+      "arti": "gadis remaja",
+      "contoh": {
+        "hanzi": "照片里是一个漂亮的少女。",
+        "pinyin": "Zhàopiàn li shì yí gè piàoliang de shàonǚ.",
+        "arti": "Di foto itu ada seorang gadis cantik."
+      },
+      "audio": "kata/5c11-5973"
+    },
+    {
+      "hanzi": "家教",
+      "pinyin": "jiājiào",
+      "arti": "didikan keluarga; guru les",
+      "contoh": {
+        "hanzi": "他很有礼貌，家教很好。",
+        "pinyin": "Tā hěn yǒu lǐmào, jiājiào hěn hǎo.",
+        "arti": "Dia sopan, didikan keluarganya baik."
+      }
+    },
+    {
+      "hanzi": "管教",
+      "pinyin": "guǎnjiào",
+      "arti": "mendisiplinkan",
+      "contoh": {
+        "hanzi": "父母要好好儿管教孩子。",
+        "pinyin": "Fùmǔ yào hǎohāor guǎnjiào háizi.",
+        "arti": "Orang tua harus mendisiplinkan anak dengan baik."
+      }
+    },
+    {
+      "hanzi": "赡养",
+      "pinyin": "shànyǎng",
+      "arti": "menafkahi orang tua",
+      "contoh": {
+        "hanzi": "子女应该赡养父母。",
+        "pinyin": "Zǐnǚ yīnggāi shànyǎng fùmǔ.",
+        "arti": "Anak-anak seharusnya menafkahi orang tua."
+      }
+    },
+    {
+      "hanzi": "孝敬",
+      "pinyin": "xiàojìng",
+      "arti": "berbakti dengan memberi",
+      "contoh": {
+        "hanzi": "他每个月给父母钱，很孝敬。",
+        "pinyin": "Tā měi gè yuè gěi fùmǔ qián, hěn xiàojìng.",
+        "arti": "Setiap bulan dia memberi uang kepada orang tuanya, dia sangat berbakti."
+      }
+    },
+    {
+      "hanzi": "孝顺",
+      "pinyin": "xiàoshùn",
+      "arti": "berbakti",
+      "contoh": {
+        "hanzi": "她是一个孝顺的女儿。",
+        "pinyin": "Tā shì yí gè xiàoshùn de nǚ'ér.",
+        "arti": "Dia anak perempuan yang berbakti."
+      },
+      "audio": "kata/5b5d-987a"
+    },
+    {
+      "hanzi": "周岁",
+      "pinyin": "zhōusuì",
+      "arti": "usia genap; ulang tahun pertama",
+      "contoh": {
+        "hanzi": "孩子今天一周岁了。",
+        "pinyin": "Háizi jīntiān yì zhōusuì le.",
+        "arti": "Hari ini anak itu genap berusia satu tahun."
+      }
+    }
+  ]
+}

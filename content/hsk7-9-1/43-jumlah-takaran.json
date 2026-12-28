@@ -1,0 +1,370 @@
+{
+  "id": "jumlah-takaran",
+  "judul": "Jumlah dan takaran",
+  "ringkasan": "Satuan, setengah, kira-kira, dan sangat banyak.",
+  "tataBahasa": [
+    {
+      "judul": "Ke atas dan ke bawah dengan 以上 dan 以下",
+      "pola": "angka + 以上 / 以下",
+      "isi": "以上 berarti “sekian ke atas”, 以下 berarti “sekian ke bawah”.",
+      "contoh": [
+        {
+          "hanzi": "六十岁以上的老人不用买票。",
+          "pinyin": "Liùshí suì yǐshàng de lǎorén bú yòng mǎi piào.",
+          "arti": "Orang tua berusia enam puluh ke atas tidak perlu membeli tiket."
+        },
+        {
+          "hanzi": "气温在十度以下。",
+          "pinyin": "Qìwēn zài shí dù yǐxià.",
+          "arti": "Suhunya di bawah sepuluh derajat."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "磅",
+      "pinyin": "bàng",
+      "arti": "pon",
+      "contoh": {
+        "hanzi": "这袋米有二十磅。",
+        "pinyin": "Zhè dài mǐ yǒu èrshí bàng.",
+        "arti": "Sekarung beras ini beratnya dua puluh pon."
+      },
+      "audio": "suku/bang4"
+    },
+    {
+      "hanzi": "码",
+      "pinyin": "mǎ",
+      "arti": "yard; menumpuk rapi",
+      "contoh": {
+        "hanzi": "他把书码得很整齐。",
+        "pinyin": "Tā bǎ shū mǎ de hěn zhěngqí.",
+        "arti": "Dia menumpuk buku dengan rapi."
+      },
+      "audio": "suku/ma3"
+    },
+    {
+      "hanzi": "枚",
+      "pinyin": "méi",
+      "arti": "keping (kata penggolong)",
+      "contoh": {
+        "hanzi": "他得了一枚金牌。",
+        "pinyin": "Tā dé le yì méi jīnpái.",
+        "arti": "Dia meraih sekeping medali emas."
+      },
+      "audio": "suku/mei2"
+    },
+    {
+      "hanzi": "缕",
+      "pinyin": "lǚ",
+      "arti": "helai; berkas (kata penggolong)",
+      "contoh": {
+        "hanzi": "一缕阳光照进了房间。",
+        "pinyin": "Yì lǚ yángguāng zhào jìn le fángjiān.",
+        "arti": "Seberkas sinar matahari masuk ke kamar."
+      },
+      "audio": "suku/lv3"
+    },
+    {
+      "hanzi": "幢",
+      "pinyin": "zhuàng",
+      "arti": "kata penggolong gedung",
+      "contoh": {
+        "hanzi": "前面有一幢白色的楼。",
+        "pinyin": "Qiánmiàn yǒu yí zhuàng báisè de lóu.",
+        "arti": "Di depan ada sebuah gedung putih."
+      },
+      "audio": "suku/zhuang4"
+    },
+    {
+      "hanzi": "盏",
+      "pinyin": "zhǎn",
+      "arti": "kata penggolong lampu",
+      "contoh": {
+        "hanzi": "桌子上有一盏小灯。",
+        "pinyin": "Zhuōzi shang yǒu yì zhǎn xiǎo dēng.",
+        "arti": "Di atas meja ada sebuah lampu kecil."
+      },
+      "audio": "suku/zhan3"
+    },
+    {
+      "hanzi": "股",
+      "pinyin": "gǔ",
+      "arti": "aliran (kata penggolong bau, tenaga)",
+      "contoh": {
+        "hanzi": "我闻到一股香味。",
+        "pinyin": "Wǒ wén dào yì gǔ xiāngwèi.",
+        "arti": "Saya mencium bau harum."
+      },
+      "audio": "suku/gu3"
+    },
+    {
+      "hanzi": "堂",
+      "pinyin": "táng",
+      "arti": "kata penggolong jam pelajaran; balai",
+      "contoh": {
+        "hanzi": "今天上午有四堂课。",
+        "pinyin": "Jīntiān shàngwǔ yǒu sì táng kè.",
+        "arti": "Pagi ini ada empat jam pelajaran."
+      },
+      "audio": "suku/tang2"
+    },
+    {
+      "hanzi": "宗",
+      "pinyin": "zōng",
+      "arti": "kata penggolong perkara; leluhur",
+      "contoh": {
+        "hanzi": "警察正在调查这宗案件。",
+        "pinyin": "Jǐngchá zhèngzài diàochá zhè zōng ànjiàn.",
+        "arti": "Polisi sedang menyelidiki perkara ini."
+      },
+      "audio": "suku/zong1"
+    },
+    {
+      "hanzi": "大宗",
+      "pinyin": "dàzōng",
+      "arti": "dalam jumlah besar (dagang)",
+      "contoh": {
+        "hanzi": "这是一笔大宗生意。",
+        "pinyin": "Zhè shì yì bǐ dàzōng shēngyi.",
+        "arti": "Ini transaksi dalam jumlah besar."
+      }
+    },
+    {
+      "hanzi": "半数",
+      "pinyin": "bànshù",
+      "arti": "separuh",
+      "contoh": {
+        "hanzi": "半数学生来自国外。",
+        "pinyin": "Bànshù xuésheng láizì guówài.",
+        "arti": "Separuh siswa berasal dari luar negeri."
+      },
+      "audio": "kata/534a-6570"
+    },
+    {
+      "hanzi": "过半",
+      "pinyin": "guòbàn",
+      "arti": "lebih dari setengah",
+      "contoh": {
+        "hanzi": "支持他的人已经过半。",
+        "pinyin": "Zhīchí tā de rén yǐjīng guòbàn.",
+        "arti": "Pendukungnya sudah lebih dari setengah."
+      }
+    },
+    {
+      "hanzi": "多半",
+      "pinyin": "duōbàn",
+      "arti": "kebanyakan; kemungkinan besar",
+      "contoh": {
+        "hanzi": "他这个时候多半在家。",
+        "pinyin": "Tā zhège shíhou duōbàn zài jiā.",
+        "arti": "Jam segini dia kemungkinan besar di rumah."
+      },
+      "audio": "kata/591a-534a"
+    },
+    {
+      "hanzi": "百分比",
+      "pinyin": "bǎifēnbǐ",
+      "arti": "persentase",
+      "contoh": {
+        "hanzi": "请算一下百分比。",
+        "pinyin": "Qǐng suàn yíxià bǎifēnbǐ.",
+        "arti": "Tolong hitung persentasenya."
+      },
+      "audio": "kata/767e-5206-6bd4"
+    },
+    {
+      "hanzi": "倒数",
+      "pinyin": "dàoshǔ",
+      "arti": "hitungan dari belakang",
+      "contoh": {
+        "hanzi": "他坐在倒数第二排。",
+        "pinyin": "Tā zuò zài dàoshǔ dì'èr pái.",
+        "arti": "Dia duduk di baris kedua dari belakang."
+      }
+    },
+    {
+      "hanzi": "均",
+      "pinyin": "jūn",
+      "arti": "semua; rata",
+      "contoh": {
+        "hanzi": "这些问题均已解决。",
+        "pinyin": "Zhèxiē wèntí jūn yǐ jiějué.",
+        "arti": "Semua masalah ini sudah diselesaikan."
+      },
+      "audio": "suku/jun1"
+    },
+    {
+      "hanzi": "略",
+      "pinyin": "lüè",
+      "arti": "sedikit; meringkas",
+      "contoh": {
+        "hanzi": "今天的气温略高。",
+        "pinyin": "Jīntiān de qìwēn lüè gāo.",
+        "arti": "Suhu hari ini sedikit tinggi."
+      },
+      "audio": "suku/lve4"
+    },
+    {
+      "hanzi": "略微",
+      "pinyin": "lüèwēi",
+      "arti": "agak sedikit",
+      "contoh": {
+        "hanzi": "他略微点了一下头。",
+        "pinyin": "Tā lüèwēi diǎn le yíxià tóu.",
+        "arti": "Dia sedikit mengangguk."
+      },
+      "audio": "kata/7565-5fae"
+    },
+    {
+      "hanzi": "稍稍",
+      "pinyin": "shāoshāo",
+      "arti": "sebentar; sekadar sedikit",
+      "contoh": {
+        "hanzi": "请稍稍等一下。",
+        "pinyin": "Qǐng shāoshāo děng yíxià.",
+        "arti": "Mohon tunggu sebentar."
+      }
+    },
+    {
+      "hanzi": "巨额",
+      "pinyin": "jù'é",
+      "arti": "dalam jumlah luar biasa besar (uang)",
+      "contoh": {
+        "hanzi": "他花了巨额的钱买画。",
+        "pinyin": "Tā huā le jù'é de qián mǎi huà.",
+        "arti": "Dia menghabiskan uang luar biasa banyak untuk membeli lukisan."
+      }
+    },
+    {
+      "hanzi": "额外",
+      "pinyin": "éwài",
+      "arti": "tambahan; ekstra",
+      "contoh": {
+        "hanzi": "周末工作有额外的工资。",
+        "pinyin": "Zhōumò gōngzuò yǒu éwài de gōngzī.",
+        "arti": "Bekerja akhir pekan mendapat upah tambahan."
+      },
+      "audio": "kata/989d-5916"
+    },
+    {
+      "hanzi": "寥寥无几",
+      "pinyin": "liáoliáo-wújǐ",
+      "arti": "hanya segelintir",
+      "contoh": {
+        "hanzi": "这么晚，路上的人寥寥无几。",
+        "pinyin": "Zhème wǎn, lù shang de rén liáoliáo-wújǐ.",
+        "arti": "Selarut ini, orang di jalan hanya segelintir."
+      }
+    },
+    {
+      "hanzi": "整数",
+      "pinyin": "zhěngshù",
+      "arti": "bilangan bulat; angka genap",
+      "contoh": {
+        "hanzi": "请写一个整数。",
+        "pinyin": "Qǐng xiě yí gè zhěngshù.",
+        "arti": "Tolong tulis sebuah bilangan bulat."
+      },
+      "audio": "kata/6574-6570"
+    },
+    {
+      "hanzi": "余",
+      "pinyin": "yú",
+      "arti": "sisa; lebih",
+      "contoh": {
+        "hanzi": "我们学校有两千余人。",
+        "pinyin": "Wǒmen xuéxiào yǒu liǎngqiān yú rén.",
+        "arti": "Sekolah kami punya dua ribu orang lebih."
+      },
+      "audio": "suku/yu2"
+    },
+    {
+      "hanzi": "成群结队",
+      "pinyin": "chéngqún-jiéduì",
+      "arti": "berbondong-bondong",
+      "contoh": {
+        "hanzi": "孩子们成群结队地去上学。",
+        "pinyin": "Háizimen chéngqún-jiéduì de qù shàngxué.",
+        "arti": "Anak-anak berbondong-bondong pergi ke sekolah."
+      }
+    },
+    {
+      "hanzi": "亿万",
+      "pinyin": "yìwàn",
+      "arti": "ratusan juta; tak terhitung",
+      "contoh": {
+        "hanzi": "亿万观众看了这场比赛。",
+        "pinyin": "Yìwàn guānzhòng kàn le zhè chǎng bǐsài.",
+        "arti": "Ratusan juta penonton menyaksikan pertandingan ini."
+      },
+      "audio": "kata/4ebf-4e07"
+    },
+    {
+      "hanzi": "万分",
+      "pinyin": "wànfēn",
+      "arti": "teramat sangat",
+      "contoh": {
+        "hanzi": "我万分感谢你们。",
+        "pinyin": "Wǒ wànfēn gǎnxiè nǐmen.",
+        "arti": "Saya teramat berterima kasih kepada kalian."
+      },
+      "audio": "kata/4e07-5206"
+    },
+    {
+      "hanzi": "立方",
+      "pinyin": "lìfāng",
+      "arti": "pangkat tiga; kubik",
+      "contoh": {
+        "hanzi": "二的立方是八。",
+        "pinyin": "Èr de lìfāng shì bā.",
+        "arti": "Dua pangkat tiga adalah delapan."
+      },
+      "audio": "kata/7acb-65b9"
+    },
+    {
+      "hanzi": "立方米",
+      "pinyin": "lìfāngmǐ",
+      "arti": "meter kubik",
+      "contoh": {
+        "hanzi": "这个水池有一百立方米。",
+        "pinyin": "Zhège shuǐ chí yǒu yìbǎi lìfāngmǐ.",
+        "arti": "Kolam air ini seratus meter kubik."
+      },
+      "audio": "kata/7acb-65b9-7c73"
+    },
+    {
+      "hanzi": "份额",
+      "pinyin": "fèn'é",
+      "arti": "bagian; pangsa",
+      "contoh": {
+        "hanzi": "公司的市场份额增加了。",
+        "pinyin": "Gōngsī de shìchǎng fèn'é zēngjiā le.",
+        "arti": "Pangsa pasar perusahaan bertambah."
+      }
+    },
+    {
+      "hanzi": "分量",
+      "pinyin": "fènliàng",
+      "arti": "bobot; porsi",
+      "contoh": {
+        "hanzi": "这道菜的分量很足。",
+        "pinyin": "Zhè dào cài de fènliàng hěn zú.",
+        "arti": "Porsi masakan ini banyak."
+      },
+      "audio": "kata/5206-91cf"
+    },
+    {
+      "hanzi": "容纳",
+      "pinyin": "róngnà",
+      "arti": "menampung",
+      "contoh": {
+        "hanzi": "这个教室能容纳五十个学生。",
+        "pinyin": "Zhège jiàoshì néng róngnà wǔshí gè xuésheng.",
+        "arti": "Kelas ini menampung lima puluh siswa."
+      },
+      "audio": "kata/5bb9-7eb3"
+    }
+  ]
+}

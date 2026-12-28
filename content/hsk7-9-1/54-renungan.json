@@ -1,0 +1,371 @@
+{
+  "id": "renungan",
+  "judul": "Berpikir dan mengingat",
+  "ringkasan": "Merenung, menduga, teringat, dan tersadar.",
+  "tataBahasa": [
+    {
+      "judul": "想起来 dan 想出来",
+      "pola": "想 + 起来 (teringat), 想 + 出来 (menemukan ide)",
+      "isi": "想起来 dipakai untuk hal yang dulu sudah diketahui. 想出来 dipakai untuk gagasan baru.",
+      "contoh": [
+        {
+          "hanzi": "我想起来了，他姓王。",
+          "pinyin": "Wǒ xiǎng qǐlái le, tā xìng wáng.",
+          "arti": "Saya ingat, nama keluarganya Wang."
+        },
+        {
+          "hanzi": "我想出来了一个好办法。",
+          "pinyin": "Wǒ xiǎng chūlái le yí gè hǎo bànfǎ.",
+          "arti": "Saya menemukan cara yang bagus."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "思索",
+      "pinyin": "sīsuǒ",
+      "arti": "menelaah dalam pikiran",
+      "contoh": {
+        "hanzi": "他坐在窗边思索问题。",
+        "pinyin": "Tā zuò zài chuāng biān sīsuǒ wèntí.",
+        "arti": "Dia duduk di dekat jendela memikirkan masalah."
+      },
+      "audio": "kata/601d-7d22"
+    },
+    {
+      "hanzi": "沉思",
+      "pinyin": "chénsī",
+      "arti": "termenung",
+      "contoh": {
+        "hanzi": "老人看着大海沉思。",
+        "pinyin": "Lǎorén kàn zhe dàhǎi chénsī.",
+        "arti": "Orang tua itu termenung memandang laut."
+      },
+      "audio": "kata/6c89-601d"
+    },
+    {
+      "hanzi": "深思",
+      "pinyin": "shēnsī",
+      "arti": "merenung dalam-dalam",
+      "contoh": {
+        "hanzi": "这个问题值得我们深思。",
+        "pinyin": "Zhège wèntí zhídé wǒmen shēnsī.",
+        "arti": "Masalah ini patut kita renungkan."
+      }
+    },
+    {
+      "hanzi": "胡思乱想",
+      "pinyin": "húsī-luànxiǎng",
+      "arti": "berpikir yang tidak-tidak",
+      "contoh": {
+        "hanzi": "别胡思乱想，快睡觉吧。",
+        "pinyin": "Bié húsī-luànxiǎng, kuài shuìjiào ba.",
+        "arti": "Jangan berpikir yang tidak-tidak, cepat tidur."
+      }
+    },
+    {
+      "hanzi": "思前想后",
+      "pinyin": "sīqián-xiǎnghòu",
+      "arti": "menimbang bolak-balik",
+      "contoh": {
+        "hanzi": "他思前想后，还是没去。",
+        "pinyin": "Tā sīqián-xiǎnghòu, hái shì méi qù.",
+        "arti": "Setelah menimbang bolak-balik, dia tetap tidak pergi."
+      },
+      "audio": "kata/601d-524d-60f3-540e"
+    },
+    {
+      "hanzi": "琢磨",
+      "pinyin": "zuómo",
+      "arti": "mengulik; memikir-mikir",
+      "contoh": {
+        "hanzi": "他一直在琢磨这句话。",
+        "pinyin": "Tā yìzhí zài zuómo zhè jù huà.",
+        "arti": "Dia terus memikirkan kalimat ini."
+      },
+      "audio": "kata/7422-78e8"
+    },
+    {
+      "hanzi": "揣摩",
+      "pinyin": "chuǎimó",
+      "arti": "menyelami; mencoba memahami",
+      "contoh": {
+        "hanzi": "演员要揣摩人物的感情。",
+        "pinyin": "Yǎnyuán yào chuǎimó rénwù de gǎnqíng.",
+        "arti": "Aktor harus menyelami perasaan tokohnya."
+      }
+    },
+    {
+      "hanzi": "揣测",
+      "pinyin": "chuǎicè",
+      "arti": "menerka",
+      "contoh": {
+        "hanzi": "别揣测别人的想法。",
+        "pinyin": "Bié chuǎicè biérén de xiǎngfǎ.",
+        "arti": "Jangan menerka pikiran orang lain."
+      }
+    },
+    {
+      "hanzi": "斟酌",
+      "pinyin": "zhēnzhuó",
+      "arti": "menimbang matang",
+      "contoh": {
+        "hanzi": "你说话以前要斟酌一下。",
+        "pinyin": "Nǐ shuōhuà yǐqián yào zhēnzhuó yíxià.",
+        "arti": "Timbanglah dulu sebelum berbicara."
+      }
+    },
+    {
+      "hanzi": "猜想",
+      "pinyin": "cāixiǎng",
+      "arti": "dugaan; menduga",
+      "contoh": {
+        "hanzi": "我猜想他已经知道了。",
+        "pinyin": "Wǒ cāixiǎng tā yǐjīng zhīdào le.",
+        "arti": "Saya menduga dia sudah tahu."
+      },
+      "audio": "kata/731c-60f3"
+    },
+    {
+      "hanzi": "推断",
+      "pinyin": "tuīduàn",
+      "arti": "menyimpulkan dari bukti",
+      "contoh": {
+        "hanzi": "从照片可以推断他的年龄。",
+        "pinyin": "Cóng zhàopiàn kěyǐ tuīduàn tā de niánlíng.",
+        "arti": "Umurnya bisa disimpulkan dari foto."
+      }
+    },
+    {
+      "hanzi": "回想",
+      "pinyin": "huíxiǎng",
+      "arti": "mengingat kembali",
+      "contoh": {
+        "hanzi": "她常常回想小时候的事。",
+        "pinyin": "Tā chángcháng huíxiǎng xiǎoshíhou de shì.",
+        "arti": "Dia sering mengingat masa kecilnya."
+      },
+      "audio": "kata/56de-60f3"
+    },
+    {
+      "hanzi": "回忆录",
+      "pinyin": "huíyìlù",
+      "arti": "memoar",
+      "contoh": {
+        "hanzi": "爷爷正在写回忆录。",
+        "pinyin": "Yéye zhèngzài xiě huíyìlù.",
+        "arti": "Kakek sedang menulis memoar."
+      }
+    },
+    {
+      "hanzi": "回首",
+      "pinyin": "huíshǒu",
+      "arti": "menoleh ke masa lalu",
+      "contoh": {
+        "hanzi": "回首过去，他没有后悔。",
+        "pinyin": "Huíshǒu guòqù, tā méi yǒu hòuhuǐ.",
+        "arti": "Menoleh ke masa lalu, dia tidak menyesal."
+      }
+    },
+    {
+      "hanzi": "回味",
+      "pinyin": "huíwèi",
+      "arti": "mengenang rasanya",
+      "contoh": {
+        "hanzi": "这部电影让人回味。",
+        "pinyin": "Zhè bù diànyǐng ràng rén huíwèi.",
+        "arti": "Film ini membekas di hati."
+      }
+    },
+    {
+      "hanzi": "惦记",
+      "pinyin": "diànjì",
+      "arti": "kepikiran; memikirkan terus",
+      "contoh": {
+        "hanzi": "妈妈总惦记着我。",
+        "pinyin": "Māma zǒng diànjì zhe wǒ.",
+        "arti": "Ibu selalu memikirkan saya."
+      },
+      "audio": "kata/60e6-8bb0"
+    },
+    {
+      "hanzi": "挂念",
+      "pinyin": "guàniàn",
+      "arti": "rindu dan khawatir",
+      "contoh": {
+        "hanzi": "别挂念我，我很好。",
+        "pinyin": "Bié guàniàn wǒ, wǒ hěn hǎo.",
+        "arti": "Jangan khawatirkan saya, saya baik-baik saja."
+      },
+      "audio": "kata/6302-5ff5"
+    },
+    {
+      "hanzi": "牵挂",
+      "pinyin": "qiānguà",
+      "arti": "terus terbayang; mencemaskan",
+      "contoh": {
+        "hanzi": "父母永远牵挂着孩子。",
+        "pinyin": "Fùmǔ yǒngyuǎn qiānguà zhe háizi.",
+        "arti": "Orang tua selalu mencemaskan anaknya."
+      }
+    },
+    {
+      "hanzi": "牢记",
+      "pinyin": "láojì",
+      "arti": "mengingat baik-baik",
+      "contoh": {
+        "hanzi": "请牢记这个密码。",
+        "pinyin": "Qǐng láojì zhège mìmǎ.",
+        "arti": "Ingat baik-baik kata sandi ini."
+      },
+      "audio": "kata/7262-8bb0"
+    },
+    {
+      "hanzi": "铭记",
+      "pinyin": "míngjì",
+      "arti": "mengukir dalam ingatan",
+      "contoh": {
+        "hanzi": "我们会铭记这一天。",
+        "pinyin": "Wǒmen huì míngjì zhè yì tiān.",
+        "arti": "Kami akan mengukir hari ini dalam ingatan."
+      }
+    },
+    {
+      "hanzi": "念念不忘",
+      "pinyin": "niànniàn-búwàng",
+      "arti": "tak bisa melupakan",
+      "contoh": {
+        "hanzi": "他对那碗面念念不忘。",
+        "pinyin": "Tā duì nà wǎn miàn niànniàn-búwàng.",
+        "arti": "Dia tak bisa melupakan mi itu."
+      }
+    },
+    {
+      "hanzi": "记性",
+      "pinyin": "jìxing",
+      "arti": "ingatan (kemampuan)",
+      "contoh": {
+        "hanzi": "我的记性越来越差。",
+        "pinyin": "Wǒ de jìxing yuèláiyuè chà.",
+        "arti": "Ingatan saya makin buruk."
+      },
+      "audio": "kata/8bb0-6027"
+    },
+    {
+      "hanzi": "记忆犹新",
+      "pinyin": "jìyì-yóuxīn",
+      "arti": "masih segar dalam ingatan",
+      "contoh": {
+        "hanzi": "那天的事，我记忆犹新。",
+        "pinyin": "Nà tiān de shì, wǒ jìyì-yóuxīn.",
+        "arti": "Kejadian hari itu masih segar dalam ingatan saya."
+      }
+    },
+    {
+      "hanzi": "念头",
+      "pinyin": "niàntou",
+      "arti": "gagasan sekilas; niat",
+      "contoh": {
+        "hanzi": "他突然有了一个念头。",
+        "pinyin": "Tā tūrán yǒu le yí gè niàntou.",
+        "arti": "Tiba-tiba dia mendapat gagasan."
+      },
+      "audio": "kata/5ff5-5934"
+    },
+    {
+      "hanzi": "觉悟",
+      "pinyin": "juéwù",
+      "arti": "kesadaran; tersadar",
+      "contoh": {
+        "hanzi": "他终于觉悟了。",
+        "pinyin": "Tā zhōngyú juéwù le.",
+        "arti": "Akhirnya dia sadar."
+      },
+      "audio": "kata/89c9-609f"
+    },
+    {
+      "hanzi": "领悟",
+      "pinyin": "lǐngwù",
+      "arti": "menangkap makna",
+      "contoh": {
+        "hanzi": "我慢慢领悟了他的话。",
+        "pinyin": "Wǒ mànmàn lǐngwù le tā de huà.",
+        "arti": "Pelan-pelan saya menangkap makna kata-katanya."
+      }
+    },
+    {
+      "hanzi": "醒悟",
+      "pinyin": "xǐngwù",
+      "arti": "insaf",
+      "contoh": {
+        "hanzi": "他醒悟得太晚了。",
+        "pinyin": "Tā xǐngwù de tài wǎn le.",
+        "arti": "Dia insaf terlalu terlambat."
+      }
+    },
+    {
+      "hanzi": "恍然大悟",
+      "pinyin": "huǎngrán-dàwù",
+      "arti": "mendadak mengerti",
+      "contoh": {
+        "hanzi": "听了他的话，我恍然大悟。",
+        "pinyin": "Tīng le tā de huà, wǒ huǎngrán-dàwù.",
+        "arti": "Mendengar kata-katanya, saya mendadak mengerti."
+      }
+    },
+    {
+      "hanzi": "心得",
+      "pinyin": "xīndé",
+      "arti": "hasil belajar; pelajaran yang dipetik",
+      "contoh": {
+        "hanzi": "请写一篇读书心得。",
+        "pinyin": "Qǐng xiě yì piān dúshū xīndé.",
+        "arti": "Tulislah apa yang kamu petik dari bacaan."
+      },
+      "audio": "kata/5fc3-5f97"
+    },
+    {
+      "hanzi": "幻觉",
+      "pinyin": "huànjué",
+      "arti": "halusinasi",
+      "contoh": {
+        "hanzi": "那不是真的，是幻觉。",
+        "pinyin": "Nà bú shì zhēn de, shì huànjué.",
+        "arti": "Itu tidak nyata, hanya halusinasi."
+      }
+    },
+    {
+      "hanzi": "妄想",
+      "pinyin": "wàngxiǎng",
+      "arti": "berkhayal muluk; delusi",
+      "contoh": {
+        "hanzi": "别妄想不工作就有钱。",
+        "pinyin": "Bié wàngxiǎng bù gōngzuò jiù yǒu qián.",
+        "arti": "Jangan berkhayal punya uang tanpa bekerja."
+      },
+      "audio": "kata/5984-60f3"
+    },
+    {
+      "hanzi": "脑海",
+      "pinyin": "nǎohǎi",
+      "arti": "benak",
+      "contoh": {
+        "hanzi": "她的样子一直在我的脑海里。",
+        "pinyin": "Tā de yàngzi yìzhí zài wǒ de nǎohǎi li.",
+        "arti": "Sosoknya terus ada di benak saya."
+      }
+    },
+    {
+      "hanzi": "思绪",
+      "pinyin": "sīxù",
+      "arti": "alur pikiran",
+      "contoh": {
+        "hanzi": "音乐打断了我的思绪。",
+        "pinyin": "Yīnyuè dǎduàn le wǒ de sīxù.",
+        "arti": "Musik memutus alur pikiran saya."
+      },
+      "audio": "kata/601d-7eea"
+    }
+  ]
+}

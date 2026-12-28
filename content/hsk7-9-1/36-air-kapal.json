@@ -1,0 +1,367 @@
+{
+  "id": "air-kapal",
+  "judul": "Air, ombak, dan kapal",
+  "ringkasan": "Gelombang, bendungan, kerang, layar, dan berlabuh.",
+  "tataBahasa": [
+    {
+      "judul": "Menyusuri dengan 顺着",
+      "pola": "顺着 + jalan, sungai, atau arah + kata kerja",
+      "isi": "顺着 berarti bergerak mengikuti sesuatu yang memanjang.",
+      "contoh": [
+        {
+          "hanzi": "顺着这条河走就到了。",
+          "pinyin": "Shùnzhe zhè tiáo hé zǒu jiù dào le.",
+          "arti": "Susuri sungai ini, nanti sampai."
+        },
+        {
+          "hanzi": "雨水顺着窗户流下来。",
+          "pinyin": "Yǔshuǐ shùnzhe chuānghu liú xiàlái.",
+          "arti": "Air hujan mengalir menyusuri jendela."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "潮水",
+      "pinyin": "cháoshuǐ",
+      "arti": "air pasang",
+      "contoh": {
+        "hanzi": "晚上潮水涨起来了。",
+        "pinyin": "Wǎnshang cháoshuǐ zhǎng qǐlái le.",
+        "arti": "Malam hari air pasang naik."
+      }
+    },
+    {
+      "hanzi": "波浪",
+      "pinyin": "bōlàng",
+      "arti": "ombak",
+      "contoh": {
+        "hanzi": "今天海上的波浪很大。",
+        "pinyin": "Jīntiān hǎi shang de bōlàng hěn dà.",
+        "arti": "Hari ini ombak di laut besar."
+      },
+      "audio": "kata/6ce2-6d6a"
+    },
+    {
+      "hanzi": "波涛",
+      "pinyin": "bōtāo",
+      "arti": "gelombang besar",
+      "contoh": {
+        "hanzi": "船在波涛中前进。",
+        "pinyin": "Chuán zài bōtāo zhōng qiánjìn.",
+        "arti": "Kapal maju di tengah gelombang besar."
+      },
+      "audio": "kata/6ce2-6d9b"
+    },
+    {
+      "hanzi": "波澜",
+      "pinyin": "bōlán",
+      "arti": "riak; gejolak",
+      "contoh": {
+        "hanzi": "他的心里起了波澜。",
+        "pinyin": "Tā de xīnli qǐ le bōlán.",
+        "arti": "Hatinya bergejolak."
+      }
+    },
+    {
+      "hanzi": "风浪",
+      "pinyin": "fēnglàng",
+      "arti": "angin dan ombak; badai hidup",
+      "contoh": {
+        "hanzi": "老船长见过很多风浪。",
+        "pinyin": "Lǎo chuánzhǎng jiàn guo hěn duō fēnglàng.",
+        "arti": "Kapten tua itu sudah melewati banyak badai."
+      },
+      "audio": "kata/98ce-6d6a"
+    },
+    {
+      "hanzi": "汹涌",
+      "pinyin": "xiōngyǒng",
+      "arti": "bergulung-gulung",
+      "contoh": {
+        "hanzi": "汹涌的海水冲上了岸。",
+        "pinyin": "Xiōngyǒng de hǎishuǐ chōng shàng le àn.",
+        "arti": "Air laut yang bergulung-gulung menerjang pantai."
+      },
+      "audio": "kata/6c79-6d8c"
+    },
+    {
+      "hanzi": "流淌",
+      "pinyin": "liútǎng",
+      "arti": "mengalir (sungai)",
+      "contoh": {
+        "hanzi": "小河在村子前面流淌。",
+        "pinyin": "Xiǎohé zài cūnzi qiánmiàn liútǎng.",
+        "arti": "Sungai kecil mengalir di depan desa."
+      }
+    },
+    {
+      "hanzi": "流水",
+      "pinyin": "liúshuǐ",
+      "arti": "air mengalir",
+      "contoh": {
+        "hanzi": "他喜欢听流水的声音。",
+        "pinyin": "Tā xǐhuan tīng liúshuǐ de shēngyīn.",
+        "arti": "Dia suka mendengar suara air mengalir."
+      },
+      "audio": "kata/6d41-6c34"
+    },
+    {
+      "hanzi": "海啸",
+      "pinyin": "hǎixiào",
+      "arti": "tsunami",
+      "contoh": {
+        "hanzi": "地震后可能有海啸。",
+        "pinyin": "Dìzhèn hòu kěnéng yǒu hǎixiào.",
+        "arti": "Setelah gempa mungkin ada tsunami."
+      }
+    },
+    {
+      "hanzi": "海藻",
+      "pinyin": "hǎizǎo",
+      "arti": "rumput laut",
+      "contoh": {
+        "hanzi": "海里有很多绿色的海藻。",
+        "pinyin": "Hǎi li yǒu hěn duō lǜsè de hǎizǎo.",
+        "arti": "Di laut banyak rumput laut hijau."
+      }
+    },
+    {
+      "hanzi": "海绵",
+      "pinyin": "hǎimián",
+      "arti": "spons",
+      "contoh": {
+        "hanzi": "他用海绵洗碗。",
+        "pinyin": "Tā yòng hǎimián xǐ wǎn.",
+        "arti": "Dia mencuci piring dengan spons."
+      }
+    },
+    {
+      "hanzi": "贝壳",
+      "pinyin": "bèiké",
+      "arti": "kulit kerang",
+      "contoh": {
+        "hanzi": "孩子在海边捡贝壳。",
+        "pinyin": "Háizi zài hǎibiān jiǎn bèiké.",
+        "arti": "Anak itu memungut kulit kerang di pantai."
+      },
+      "audio": "kata/8d1d-58f3"
+    },
+    {
+      "hanzi": "淡水",
+      "pinyin": "dànshuǐ",
+      "arti": "air tawar",
+      "contoh": {
+        "hanzi": "这种鱼生活在淡水里。",
+        "pinyin": "Zhè zhǒng yú shēnghuó zài dànshuǐ li.",
+        "arti": "Ikan ini hidup di air tawar."
+      },
+      "audio": "kata/6de1-6c34"
+    },
+    {
+      "hanzi": "水域",
+      "pinyin": "shuǐyù",
+      "arti": "wilayah perairan",
+      "contoh": {
+        "hanzi": "这片水域很危险。",
+        "pinyin": "Zhè piàn shuǐyù hěn wēixiǎn.",
+        "arti": "Perairan ini berbahaya."
+      }
+    },
+    {
+      "hanzi": "水源",
+      "pinyin": "shuǐyuán",
+      "arti": "sumber air",
+      "contoh": {
+        "hanzi": "我们要保护水源。",
+        "pinyin": "Wǒmen yào bǎohù shuǐyuán.",
+        "arti": "Kita harus melindungi sumber air."
+      },
+      "audio": "kata/6c34-6e90"
+    },
+    {
+      "hanzi": "水汽",
+      "pinyin": "shuǐqì",
+      "arti": "uap air",
+      "contoh": {
+        "hanzi": "窗户上有很多水汽。",
+        "pinyin": "Chuānghu shang yǒu hěn duō shuǐqì.",
+        "arti": "Di jendela banyak uap air."
+      }
+    },
+    {
+      "hanzi": "水利",
+      "pinyin": "shuǐlì",
+      "arti": "pengairan",
+      "contoh": {
+        "hanzi": "这是一个古老的水利工程。",
+        "pinyin": "Zhè shì yí gè gǔlǎo de shuǐlì gōngchéng.",
+        "arti": "Ini proyek pengairan kuno."
+      },
+      "audio": "kata/6c34-5229"
+    },
+    {
+      "hanzi": "运河",
+      "pinyin": "yùnhé",
+      "arti": "terusan; kanal",
+      "contoh": {
+        "hanzi": "这条运河有一千多年历史。",
+        "pinyin": "Zhè tiáo yùnhé yǒu yìqiānduō nián lìshǐ.",
+        "arti": "Kanal ini berusia lebih dari seribu tahun."
+      }
+    },
+    {
+      "hanzi": "池塘",
+      "pinyin": "chítáng",
+      "arti": "kolam; empang",
+      "contoh": {
+        "hanzi": "池塘里有很多小鱼。",
+        "pinyin": "Chítáng li yǒu hěn duō xiǎo yú.",
+        "arti": "Di empang banyak ikan kecil."
+      },
+      "audio": "kata/6c60-5858"
+    },
+    {
+      "hanzi": "堤",
+      "pinyin": "dī",
+      "arti": "tanggul",
+      "contoh": {
+        "hanzi": "他们在河边修了一道堤。",
+        "pinyin": "Tāmen zài hé biān xiū le yí dào dī.",
+        "arti": "Mereka membangun tanggul di tepi sungai."
+      },
+      "audio": "suku/di1"
+    },
+    {
+      "hanzi": "堤坝",
+      "pinyin": "dībà",
+      "arti": "bendungan; tanggul besar",
+      "contoh": {
+        "hanzi": "堤坝挡住了洪水。",
+        "pinyin": "Dībà dǎng zhù le hóngshuǐ.",
+        "arti": "Tanggul besar menahan banjir."
+      }
+    },
+    {
+      "hanzi": "坝",
+      "pinyin": "bà",
+      "arti": "dam",
+      "contoh": {
+        "hanzi": "这座坝有一百米高。",
+        "pinyin": "Zhè zuò bà yǒu yìbǎi mǐ gāo.",
+        "arti": "Dam ini tingginya seratus meter."
+      },
+      "audio": "suku/ba4"
+    },
+    {
+      "hanzi": "船舶",
+      "pinyin": "chuánbó",
+      "arti": "kapal (istilah)",
+      "contoh": {
+        "hanzi": "港口里停着很多船舶。",
+        "pinyin": "Gǎngkǒu li tíng zhe hěn duō chuánbó.",
+        "arti": "Di pelabuhan banyak kapal bersandar."
+      },
+      "audio": "kata/8239-8236"
+    },
+    {
+      "hanzi": "帆",
+      "pinyin": "fān",
+      "arti": "layar (kapal)",
+      "contoh": {
+        "hanzi": "风来了，快升起帆！",
+        "pinyin": "Fēng lái le, kuài shēng qǐ fān!",
+        "arti": "Angin datang, cepat naikkan layar!"
+      },
+      "audio": "suku/fan1"
+    },
+    {
+      "hanzi": "帆船",
+      "pinyin": "fānchuán",
+      "arti": "perahu layar",
+      "contoh": {
+        "hanzi": "他会开帆船。",
+        "pinyin": "Tā huì kāi fānchuán.",
+        "arti": "Dia bisa mengemudikan perahu layar."
+      },
+      "audio": "kata/5e06-8239"
+    },
+    {
+      "hanzi": "桨",
+      "pinyin": "jiǎng",
+      "arti": "dayung",
+      "contoh": {
+        "hanzi": "船上有两把桨。",
+        "pinyin": "Chuán shang yǒu liǎng bǎ jiǎng.",
+        "arti": "Di perahu ada dua dayung."
+      },
+      "audio": "suku/jiang3"
+    },
+    {
+      "hanzi": "航行",
+      "pinyin": "hángxíng",
+      "arti": "berlayar; mengudara",
+      "contoh": {
+        "hanzi": "船在海上航行了十天。",
+        "pinyin": "Chuán zài hǎi shang hángxíng le shí tiān.",
+        "arti": "Kapal berlayar di laut selama sepuluh hari."
+      },
+      "audio": "kata/822a-884c"
+    },
+    {
+      "hanzi": "航海",
+      "pinyin": "hánghǎi",
+      "arti": "pelayaran",
+      "contoh": {
+        "hanzi": "他从小就对航海感兴趣。",
+        "pinyin": "Tā cóngxiǎo jiù duì hánghǎi gǎn xìngqù.",
+        "arti": "Sejak kecil dia tertarik pada pelayaran."
+      },
+      "audio": "kata/822a-6d77"
+    },
+    {
+      "hanzi": "停泊",
+      "pinyin": "tíngbó",
+      "arti": "berlabuh",
+      "contoh": {
+        "hanzi": "大船停泊在港口。",
+        "pinyin": "Dà chuán tíngbó zài gǎngkǒu.",
+        "arti": "Kapal besar berlabuh di pelabuhan."
+      },
+      "audio": "kata/505c-6cca"
+    },
+    {
+      "hanzi": "海盗",
+      "pinyin": "hǎidào",
+      "arti": "bajak laut",
+      "contoh": {
+        "hanzi": "这是一个关于海盗的故事。",
+        "pinyin": "Zhè shì yí gè guānyú hǎidào de gùshi.",
+        "arti": "Ini cerita tentang bajak laut."
+      }
+    },
+    {
+      "hanzi": "汪洋",
+      "pinyin": "wāngyáng",
+      "arti": "samudra luas",
+      "contoh": {
+        "hanzi": "小船在汪洋中很渺小。",
+        "pinyin": "Xiǎochuán zài wāngyáng zhōng hěn miǎoxiǎo.",
+        "arti": "Perahu kecil tampak kerdil di samudra luas."
+      },
+      "audio": "kata/6c6a-6d0b"
+    },
+    {
+      "hanzi": "渺小",
+      "pinyin": "miǎoxiǎo",
+      "arti": "kerdil; tak berarti",
+      "contoh": {
+        "hanzi": "在大自然面前，人很渺小。",
+        "pinyin": "Zài dà zìrán miànqián, rén hěn miǎoxiǎo.",
+        "arti": "Di hadapan alam, manusia sangat kecil."
+      },
+      "audio": "kata/6e3a-5c0f"
+    }
+  ]
+}

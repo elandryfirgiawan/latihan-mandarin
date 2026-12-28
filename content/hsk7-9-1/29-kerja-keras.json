@@ -1,0 +1,332 @@
+{
+  "id": "kerja-keras",
+  "judul": "Kerja keras dan tekad",
+  "ringkasan": "Rajin, pantang menyerah, dan sepenuh hati.",
+  "tataBahasa": [
+    {
+      "judul": "Dengan susah payah dengan 好不容易",
+      "pola": "好不容易 + 才 + hasil",
+      "isi": "好不容易 berarti “tidak mudah”, sama dengan 好容易. Hasilnya sering didahului 才.",
+      "contoh": [
+        {
+          "hanzi": "我好不容易才买到票。",
+          "pinyin": "Wǒ hǎobùróngyì cái mǎi dào piào.",
+          "arti": "Dengan susah payah saya baru mendapat tiket."
+        },
+        {
+          "hanzi": "他好不容易找到了工作。",
+          "pinyin": "Tā hǎobùróngyì zhǎo dào le gōngzuò.",
+          "arti": "Dengan susah payah dia menemukan pekerjaan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "刻苦",
+      "pinyin": "kèkǔ",
+      "arti": "tekun dan tahan susah",
+      "contoh": {
+        "hanzi": "他学习非常刻苦。",
+        "pinyin": "Tā xuéxí fēicháng kèkǔ.",
+        "arti": "Dia belajar sangat tekun."
+      },
+      "audio": "kata/523b-82e6"
+    },
+    {
+      "hanzi": "勤快",
+      "pinyin": "qínkuai",
+      "arti": "rajin (bekerja)",
+      "contoh": {
+        "hanzi": "她很勤快，每天打扫房间。",
+        "pinyin": "Tā hěn qínkuai, měitiān dǎsǎo fángjiān.",
+        "arti": "Dia rajin, setiap hari membersihkan kamar."
+      }
+    },
+    {
+      "hanzi": "辛勤",
+      "pinyin": "xīnqín",
+      "arti": "giat; bersusah payah",
+      "contoh": {
+        "hanzi": "农民在地里辛勤工作。",
+        "pinyin": "Nóngmín zài dì li xīnqín gōngzuò.",
+        "arti": "Petani bekerja giat di ladang."
+      },
+      "audio": "kata/8f9b-52e4"
+    },
+    {
+      "hanzi": "吃苦",
+      "pinyin": "chīkǔ",
+      "arti": "menanggung kesusahan",
+      "contoh": {
+        "hanzi": "年轻人要能吃苦。",
+        "pinyin": "Niánqīngrén yào néng chīkǔ.",
+        "arti": "Anak muda harus sanggup menanggung kesusahan."
+      },
+      "audio": "kata/5403-82e6"
+    },
+    {
+      "hanzi": "拼搏",
+      "pinyin": "pīnbó",
+      "arti": "berjuang keras",
+      "contoh": {
+        "hanzi": "运动员在比赛中努力拼搏。",
+        "pinyin": "Yùndòngyuán zài bǐsài zhōng nǔlì pīnbó.",
+        "arti": "Atlet berjuang keras dalam pertandingan."
+      },
+      "audio": "kata/62fc-640f"
+    },
+    {
+      "hanzi": "拼命",
+      "pinyin": "pīnmìng",
+      "arti": "mati-matian",
+      "contoh": {
+        "hanzi": "他拼命地往前跑。",
+        "pinyin": "Tā pīnmìng de wǎng qián pǎo.",
+        "arti": "Dia berlari mati-matian ke depan."
+      },
+      "audio": "kata/62fc-547d"
+    },
+    {
+      "hanzi": "奋力",
+      "pinyin": "fènlì",
+      "arti": "sekuat tenaga",
+      "contoh": {
+        "hanzi": "他奋力游到了对岸。",
+        "pinyin": "Tā fènlì yóu dào le duì'àn.",
+        "arti": "Dia berenang sekuat tenaga sampai ke seberang."
+      }
+    },
+    {
+      "hanzi": "竭力",
+      "pinyin": "jiélì",
+      "arti": "berusaha sebisanya",
+      "contoh": {
+        "hanzi": "医生竭力救病人。",
+        "pinyin": "Yīshēng jiélì jiù bìngrén.",
+        "arti": "Dokter berusaha sebisanya menyelamatkan pasien."
+      },
+      "audio": "kata/7aed-529b"
+    },
+    {
+      "hanzi": "竭尽全力",
+      "pinyin": "jiéjìn-quánlì",
+      "arti": "mengerahkan segala kemampuan",
+      "contoh": {
+        "hanzi": "我们会竭尽全力帮助你。",
+        "pinyin": "Wǒmen huì jiéjìn-quánlì bāngzhù nǐ.",
+        "arti": "Kami akan mengerahkan segala kemampuan untuk membantumu."
+      }
+    },
+    {
+      "hanzi": "全力以赴",
+      "pinyin": "quánlìyǐfù",
+      "arti": "total; habis-habisan",
+      "contoh": {
+        "hanzi": "明天的比赛我们要全力以赴。",
+        "pinyin": "Míngtiān de bǐsài wǒmen yào quánlìyǐfù.",
+        "arti": "Besok kita harus bertanding habis-habisan."
+      },
+      "audio": "kata/5168-529b-4ee5-8d74"
+    },
+    {
+      "hanzi": "全心全意",
+      "pinyin": "quánxīn-quányì",
+      "arti": "sepenuh hati",
+      "contoh": {
+        "hanzi": "护士全心全意照顾病人。",
+        "pinyin": "Hùshi quánxīn-quányì zhàogù bìngrén.",
+        "arti": "Perawat merawat pasien sepenuh hati."
+      },
+      "audio": "kata/5168-5fc3-5168-610f"
+    },
+    {
+      "hanzi": "一心一意",
+      "pinyin": "yìxīn-yíyì",
+      "arti": "dengan satu tujuan; fokus",
+      "contoh": {
+        "hanzi": "他一心一意准备考试。",
+        "pinyin": "Tā yìxīn-yíyì zhǔnbèi kǎoshì.",
+        "arti": "Dia fokus menyiapkan ujian."
+      }
+    },
+    {
+      "hanzi": "埋头苦干",
+      "pinyin": "máitóu-kǔgàn",
+      "arti": "bekerja tekun tanpa banyak bicara",
+      "contoh": {
+        "hanzi": "他每天在办公室埋头苦干。",
+        "pinyin": "Tā měitiān zài bàngōngshì máitóu-kǔgàn.",
+        "arti": "Dia bekerja tekun di kantor setiap hari."
+      }
+    },
+    {
+      "hanzi": "兢兢业业",
+      "pinyin": "jīngjīngyèyè",
+      "arti": "teliti dan berdedikasi",
+      "contoh": {
+        "hanzi": "她兢兢业业地工作了三十年。",
+        "pinyin": "Tā jīngjīngyèyè de gōngzuò le sānshí nián.",
+        "arti": "Dia bekerja penuh dedikasi selama tiga puluh tahun."
+      },
+      "audio": "kata/5162-5162-4e1a-4e1a"
+    },
+    {
+      "hanzi": "废寝忘食",
+      "pinyin": "fèiqǐn-wàngshí",
+      "arti": "sampai lupa makan dan tidur",
+      "contoh": {
+        "hanzi": "他废寝忘食地写小说。",
+        "pinyin": "Tā fèiqǐn-wàngshí de xiě xiǎoshuō.",
+        "arti": "Dia menulis novel sampai lupa makan dan tidur."
+      }
+    },
+    {
+      "hanzi": "精益求精",
+      "pinyin": "jīngyìqiújīng",
+      "arti": "selalu ingin lebih sempurna",
+      "contoh": {
+        "hanzi": "他对自己的作品精益求精。",
+        "pinyin": "Tā duì zìjǐ de zuòpǐn jīngyìqiújīng.",
+        "arti": "Dia selalu ingin karyanya lebih sempurna."
+      },
+      "audio": "kata/7cbe-76ca-6c42-7cbe"
+    },
+    {
+      "hanzi": "持之以恒",
+      "pinyin": "chízhī-yǐhéng",
+      "arti": "konsisten terus-menerus",
+      "contoh": {
+        "hanzi": "学习外语要持之以恒。",
+        "pinyin": "Xuéxí wàiyǔ yào chízhī-yǐhéng.",
+        "arti": "Belajar bahasa asing harus konsisten."
+      }
+    },
+    {
+      "hanzi": "锲而不舍",
+      "pinyin": "qiè'érbùshě",
+      "arti": "gigih tanpa henti",
+      "contoh": {
+        "hanzi": "他锲而不舍地练习，最后成功了。",
+        "pinyin": "Tā qiè'érbùshě de liànxí, zuìhòu chénggōng le.",
+        "arti": "Dia berlatih gigih tanpa henti dan akhirnya berhasil."
+      }
+    },
+    {
+      "hanzi": "坚韧",
+      "pinyin": "jiānrèn",
+      "arti": "ulet; liat",
+      "contoh": {
+        "hanzi": "她有坚韧的性格。",
+        "pinyin": "Tā yǒu jiānrèn de xìnggé.",
+        "arti": "Dia berwatak ulet."
+      },
+      "audio": "kata/575a-97e7"
+    },
+    {
+      "hanzi": "毅力",
+      "pinyin": "yìlì",
+      "arti": "kegigihan; daya tahan",
+      "contoh": {
+        "hanzi": "跑马拉松需要毅力。",
+        "pinyin": "Pǎo mǎlāsōng xūyào yìlì.",
+        "arti": "Lari maraton memerlukan kegigihan."
+      },
+      "audio": "kata/6bc5-529b"
+    },
+    {
+      "hanzi": "毅然",
+      "pinyin": "yìrán",
+      "arti": "dengan tekad bulat",
+      "contoh": {
+        "hanzi": "他毅然离开了大城市。",
+        "pinyin": "Tā yìrán líkāi le dà chéngshì.",
+        "arti": "Dengan tekad bulat dia meninggalkan kota besar."
+      },
+      "audio": "kata/6bc5-7136"
+    },
+    {
+      "hanzi": "不懈",
+      "pinyin": "búxiè",
+      "arti": "tanpa kendur",
+      "contoh": {
+        "hanzi": "经过不懈努力，他考上了大学。",
+        "pinyin": "Jīngguò búxiè nǔlì, tā kǎo shàng le dàxué.",
+        "arti": "Setelah usaha tanpa kendur, dia diterima di universitas."
+      }
+    },
+    {
+      "hanzi": "夜以继日",
+      "pinyin": "yèyǐjìrì",
+      "arti": "siang malam",
+      "contoh": {
+        "hanzi": "工人们夜以继日地修路。",
+        "pinyin": "Gōngrénmen yèyǐjìrì de xiū lù.",
+        "arti": "Para pekerja memperbaiki jalan siang malam."
+      }
+    },
+    {
+      "hanzi": "脚踏实地",
+      "pinyin": "jiǎotāshídì",
+      "arti": "realistis dan bersungguh-sungguh",
+      "contoh": {
+        "hanzi": "做事要脚踏实地。",
+        "pinyin": "Zuò shì yào jiǎotāshídì.",
+        "arti": "Bekerjalah dengan sungguh-sungguh dan realistis."
+      }
+    },
+    {
+      "hanzi": "苦尽甘来",
+      "pinyin": "kǔjìn-gānlái",
+      "arti": "habis gelap terbitlah terang",
+      "contoh": {
+        "hanzi": "他们终于苦尽甘来了。",
+        "pinyin": "Tāmen zhōngyú kǔjìn-gānlái le.",
+        "arti": "Akhirnya masa sulit mereka berlalu."
+      }
+    },
+    {
+      "hanzi": "斗志",
+      "pinyin": "dòuzhì",
+      "arti": "semangat juang",
+      "contoh": {
+        "hanzi": "比赛还没结束，队员都很有斗志。",
+        "pinyin": "Bǐsài hái méi jiéshù, duìyuán dōu hěn yǒu dòuzhì.",
+        "arti": "Pertandingan belum selesai, para pemain masih bersemangat juang."
+      },
+      "audio": "kata/6597-5fd7"
+    },
+    {
+      "hanzi": "干劲",
+      "pinyin": "gànjìn",
+      "arti": "semangat kerja",
+      "contoh": {
+        "hanzi": "新同事很有干劲。",
+        "pinyin": "Xīn tóngshì hěn yǒu gànjìn.",
+        "arti": "Rekan baru itu punya semangat kerja."
+      },
+      "audio": "kata/5e72-52b2"
+    },
+    {
+      "hanzi": "劲头",
+      "pinyin": "jìntóu",
+      "arti": "tenaga; antusiasme",
+      "contoh": {
+        "hanzi": "他学习汉语的劲头很大。",
+        "pinyin": "Tā xuéxí Hànyǔ de jìntóu hěn dà.",
+        "arti": "Antusiasmenya belajar bahasa Mandarin besar sekali."
+      },
+      "audio": "kata/52b2-5934"
+    },
+    {
+      "hanzi": "热衷",
+      "pinyin": "rèzhōng",
+      "arti": "sangat menggemari",
+      "contoh": {
+        "hanzi": "他热衷于打篮球。",
+        "pinyin": "Tā rèzhōng yú dǎ lánqiú.",
+        "arti": "Dia sangat gemar bermain basket."
+      }
+    }
+  ]
+}

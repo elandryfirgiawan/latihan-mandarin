@@ -1,0 +1,350 @@
+{
+  "id": "bersih-kotor",
+  "judul": "Bersih, kotor, dan cairan",
+  "ringkasan": "Mencuci, limbah, karat, dan cairan yang menetes.",
+  "tataBahasa": [
+    {
+      "judul": "Sampai bersih dengan 干净",
+      "pola": "kata kerja + 干净",
+      "isi": "干净 setelah kata kerja menyebut hasil: bersih, atau habis sama sekali.",
+      "contoh": [
+        {
+          "hanzi": "请把手洗干净。",
+          "pinyin": "Qǐng bǎ shǒu xǐ gānjìng.",
+          "arti": "Cuci tanganmu sampai bersih."
+        },
+        {
+          "hanzi": "他把钱都花干净了。",
+          "pinyin": "Tā bǎ qián dōu huā gānjìng le.",
+          "arti": "Dia menghabiskan uangnya sampai ludes."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "清除",
+      "pinyin": "qīngchú",
+      "arti": "membersihkan; menyingkirkan",
+      "contoh": {
+        "hanzi": "他们正在清除路上的雪。",
+        "pinyin": "Tāmen zhèngzài qīngchú lù shang de xuě.",
+        "arti": "Mereka sedang menyingkirkan salju di jalan."
+      },
+      "audio": "kata/6e05-9664"
+    },
+    {
+      "hanzi": "洗涤",
+      "pinyin": "xǐdí",
+      "arti": "mencuci (tulisan)",
+      "contoh": {
+        "hanzi": "这种毛衣要用冷水洗涤。",
+        "pinyin": "Zhè zhǒng máoyī yào yòng lěng shuǐ xǐdí.",
+        "arti": "Sweter ini harus dicuci dengan air dingin."
+      },
+      "audio": "kata/6d17-6da4"
+    },
+    {
+      "hanzi": "冲洗",
+      "pinyin": "chōngxǐ",
+      "arti": "membilas; mencetak foto",
+      "contoh": {
+        "hanzi": "用清水冲洗伤口。",
+        "pinyin": "Yòng qīngshuǐ chōngxǐ shāngkǒu.",
+        "arti": "Bilas luka dengan air bersih."
+      }
+    },
+    {
+      "hanzi": "扫除",
+      "pinyin": "sǎochú",
+      "arti": "bersih-bersih; menghapus",
+      "contoh": {
+        "hanzi": "春节以前要做大扫除。",
+        "pinyin": "Chūnjié yǐqián yào zuò dà sǎochú.",
+        "arti": "Sebelum Imlek kita bersih-bersih besar."
+      },
+      "audio": "kata/626b-9664"
+    },
+    {
+      "hanzi": "整洁",
+      "pinyin": "zhěngjié",
+      "arti": "rapi dan bersih",
+      "contoh": {
+        "hanzi": "她的房间总是很整洁。",
+        "pinyin": "Tā de fángjiān zǒngshì hěn zhěngjié.",
+        "arti": "Kamarnya selalu rapi dan bersih."
+      },
+      "audio": "kata/6574-6d01"
+    },
+    {
+      "hanzi": "洁白",
+      "pinyin": "jiébái",
+      "arti": "putih bersih",
+      "contoh": {
+        "hanzi": "洁白的雪盖住了大地。",
+        "pinyin": "Jiébái de xuě gài zhù le dàdì.",
+        "arti": "Salju putih bersih menutupi bumi."
+      },
+      "audio": "kata/6d01-767d"
+    },
+    {
+      "hanzi": "洁净",
+      "pinyin": "jiéjìng",
+      "arti": "bersih murni",
+      "contoh": {
+        "hanzi": "这里的空气很洁净。",
+        "pinyin": "Zhèlǐ de kōngqì hěn jiéjìng.",
+        "arti": "Udara di sini sangat bersih."
+      }
+    },
+    {
+      "hanzi": "污秽",
+      "pinyin": "wūhuì",
+      "arti": "kotor; najis",
+      "contoh": {
+        "hanzi": "请不要说污秽的话。",
+        "pinyin": "Qǐng búyào shuō wūhuì de huà.",
+        "arti": "Mohon jangan berkata kotor."
+      }
+    },
+    {
+      "hanzi": "废物",
+      "pinyin": "fèiwù",
+      "arti": "limbah; orang tak berguna",
+      "contoh": {
+        "hanzi": "工厂不能随便倒废物。",
+        "pinyin": "Gōngchǎng bù néng suíbiàn dào fèiwù.",
+        "arti": "Pabrik tidak boleh sembarangan membuang limbah."
+      },
+      "audio": "kata/5e9f-7269"
+    },
+    {
+      "hanzi": "废品",
+      "pinyin": "fèipǐn",
+      "arti": "barang bekas; produk gagal",
+      "contoh": {
+        "hanzi": "他把旧报纸当废品卖了。",
+        "pinyin": "Tā bǎ jiù bàozhǐ dàng fèipǐn mài le.",
+        "arti": "Dia menjual koran lama sebagai barang bekas."
+      },
+      "audio": "kata/5e9f-54c1"
+    },
+    {
+      "hanzi": "废弃",
+      "pinyin": "fèiqì",
+      "arti": "membuang; tidak dipakai lagi",
+      "contoh": {
+        "hanzi": "这座工厂已经废弃了。",
+        "pinyin": "Zhè zuò gōngchǎng yǐjīng fèiqì le.",
+        "arti": "Pabrik ini sudah tidak dipakai lagi."
+      }
+    },
+    {
+      "hanzi": "泥土",
+      "pinyin": "nítǔ",
+      "arti": "tanah; lumpur",
+      "contoh": {
+        "hanzi": "鞋上有很多泥土。",
+        "pinyin": "Xié shang yǒu hěn duō nítǔ.",
+        "arti": "Di sepatu banyak tanah."
+      },
+      "audio": "kata/6ce5-571f"
+    },
+    {
+      "hanzi": "沾",
+      "pinyin": "zhān",
+      "arti": "terkena; menempel",
+      "contoh": {
+        "hanzi": "衣服上沾了一点儿酱油。",
+        "pinyin": "Yīfu shang zhān le yìdiǎnr jiàngyóu.",
+        "arti": "Bajunya terkena sedikit kecap."
+      },
+      "audio": "suku/zhan1"
+    },
+    {
+      "hanzi": "锈",
+      "pinyin": "xiù",
+      "arti": "karat; berkarat",
+      "contoh": {
+        "hanzi": "这把刀生锈了。",
+        "pinyin": "Zhè bǎ dāo shēng xiù le.",
+        "arti": "Pisau ini berkarat."
+      },
+      "audio": "suku/xiu4"
+    },
+    {
+      "hanzi": "腐蚀",
+      "pinyin": "fǔshí",
+      "arti": "menggerogoti; korosi",
+      "contoh": {
+        "hanzi": "海水会腐蚀铁。",
+        "pinyin": "Hǎishuǐ huì fǔshí tiě.",
+        "arti": "Air laut menggerogoti besi."
+      },
+      "audio": "kata/8150-8680"
+    },
+    {
+      "hanzi": "腐烂",
+      "pinyin": "fǔlàn",
+      "arti": "membusuk",
+      "contoh": {
+        "hanzi": "水果放太久会腐烂。",
+        "pinyin": "Shuǐguǒ fàng tài jiǔ huì fǔlàn.",
+        "arti": "Buah yang disimpan terlalu lama akan membusuk."
+      },
+      "audio": "kata/8150-70c2"
+    },
+    {
+      "hanzi": "粪",
+      "pinyin": "fèn",
+      "arti": "kotoran; tinja",
+      "contoh": {
+        "hanzi": "农民用牛粪种菜。",
+        "pinyin": "Nóngmín yòng niú fèn zhòng cài.",
+        "arti": "Petani menanam sayur dengan kotoran sapi."
+      },
+      "audio": "suku/fen4"
+    },
+    {
+      "hanzi": "粪便",
+      "pinyin": "fènbiàn",
+      "arti": "feses",
+      "contoh": {
+        "hanzi": "医生要检查孩子的粪便。",
+        "pinyin": "Yīshēng yào jiǎnchá háizi de fènbiàn.",
+        "arti": "Dokter akan memeriksa feses anak itu."
+      }
+    },
+    {
+      "hanzi": "尿",
+      "pinyin": "niào",
+      "arti": "air kencing",
+      "contoh": {
+        "hanzi": "医院要化验尿。",
+        "pinyin": "Yīyuàn yào huàyàn niào.",
+        "arti": "Rumah sakit akan memeriksa air kencing."
+      },
+      "audio": "suku/niao4"
+    },
+    {
+      "hanzi": "屎",
+      "pinyin": "shǐ",
+      "arti": "tahi",
+      "contoh": {
+        "hanzi": "地上有狗屎，小心！",
+        "pinyin": "Dì shang yǒu gǒu shǐ, xiǎoxīn!",
+        "arti": "Ada tahi anjing di tanah, hati-hati!"
+      },
+      "audio": "suku/shi3"
+    },
+    {
+      "hanzi": "渣",
+      "pinyin": "zhā",
+      "arti": "ampas; remah",
+      "contoh": {
+        "hanzi": "咖啡喝完了，只剩下渣。",
+        "pinyin": "Kāfēi hē wán le, zhǐ shèng xià zhā.",
+        "arti": "Kopinya habis, tinggal ampasnya."
+      },
+      "audio": "suku/zha1"
+    },
+    {
+      "hanzi": "渗",
+      "pinyin": "shèn",
+      "arti": "merembes",
+      "contoh": {
+        "hanzi": "水从墙里渗出来了。",
+        "pinyin": "Shuǐ cóng qiáng li shèn chūlái le.",
+        "arti": "Air merembes dari dinding."
+      },
+      "audio": "suku/shen4"
+    },
+    {
+      "hanzi": "渗透",
+      "pinyin": "shèntòu",
+      "arti": "meresap; menyusup",
+      "contoh": {
+        "hanzi": "雨水渗透到泥土里。",
+        "pinyin": "Yǔshuǐ shèntòu dào nítǔ li.",
+        "arti": "Air hujan meresap ke dalam tanah."
+      },
+      "audio": "kata/6e17-900f"
+    },
+    {
+      "hanzi": "淌",
+      "pinyin": "tǎng",
+      "arti": "mengalir (keringat, air mata)",
+      "contoh": {
+        "hanzi": "他热得直淌汗。",
+        "pinyin": "Tā rè de zhí tǎng hàn.",
+        "arti": "Dia kepanasan sampai keringatnya mengalir."
+      },
+      "audio": "suku/tang3"
+    },
+    {
+      "hanzi": "溅",
+      "pinyin": "jiàn",
+      "arti": "memercik",
+      "contoh": {
+        "hanzi": "汽车开过，水溅了我一身。",
+        "pinyin": "Qìchē kāi guò, shuǐ jiàn le wǒ yì shēn.",
+        "arti": "Mobil lewat dan airnya memercik ke seluruh badan saya."
+      },
+      "audio": "suku/jian4"
+    },
+    {
+      "hanzi": "溢",
+      "pinyin": "yì",
+      "arti": "meluap",
+      "contoh": {
+        "hanzi": "水从杯子里溢出来了。",
+        "pinyin": "Shuǐ cóng bēizi li yì chūlái le.",
+        "arti": "Airnya meluap dari gelas."
+      },
+      "audio": "suku/yi4"
+    },
+    {
+      "hanzi": "混浊",
+      "pinyin": "hùnzhuó",
+      "arti": "keruh",
+      "contoh": {
+        "hanzi": "下雨以后，河水变得混浊。",
+        "pinyin": "Xià yǔ yǐhòu, héshuǐ biàn de hùnzhuó.",
+        "arti": "Setelah hujan, air sungai menjadi keruh."
+      },
+      "audio": "kata/6df7-6d4a"
+    },
+    {
+      "hanzi": "清澈",
+      "pinyin": "qīngchè",
+      "arti": "jernih",
+      "contoh": {
+        "hanzi": "湖水清澈得可以看见鱼。",
+        "pinyin": "Húshuǐ qīngchè de kěyǐ kànjiàn yú.",
+        "arti": "Air danau begitu jernih sampai ikannya terlihat."
+      }
+    },
+    {
+      "hanzi": "溶解",
+      "pinyin": "róngjiě",
+      "arti": "larut",
+      "contoh": {
+        "hanzi": "糖在热水里溶解得很快。",
+        "pinyin": "Táng zài rè shuǐ li róngjiě de hěn kuài.",
+        "arti": "Gula cepat larut di air panas."
+      },
+      "audio": "kata/6eb6-89e3"
+    },
+    {
+      "hanzi": "泡沫",
+      "pinyin": "pàomò",
+      "arti": "busa; gelembung",
+      "contoh": {
+        "hanzi": "洗手液有很多泡沫。",
+        "pinyin": "Xǐshǒu yè yǒu hěn duō pàomò.",
+        "arti": "Sabun cuci tangan itu banyak busanya."
+      },
+      "audio": "kata/6ce1-6cab"
+    }
+  ]
+}

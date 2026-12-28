@@ -1,0 +1,322 @@
+{
+  "id": "duka-iman",
+  "judul": "Duka dan iman",
+  "ringkasan": "Pemakaman, wasiat, doa, biksu, dan agama.",
+  "tataBahasa": [
+    {
+      "judul": "Kata halus untuk meninggal",
+      "pola": "走了, 去世, 逝世, 牺牲",
+      "isi": "死 terdengar kasar untuk manusia. 去世 sopan, 走了 halus dalam percakapan, 逝世 untuk tokoh, dan 牺牲 untuk yang gugur.",
+      "contoh": [
+        {
+          "hanzi": "他爷爷去年去世了。",
+          "pinyin": "Tā yéye qùnián qùshì le.",
+          "arti": "Kakeknya meninggal tahun lalu."
+        },
+        {
+          "hanzi": "老人昨天晚上走了。",
+          "pinyin": "Lǎorén zuótiān wǎnshang zǒu le.",
+          "arti": "Orang tua itu berpulang tadi malam."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "葬",
+      "pinyin": "zàng",
+      "arti": "menguburkan",
+      "contoh": {
+        "hanzi": "他们把爷爷葬在山上。",
+        "pinyin": "Tāmen bǎ yéye zàng zài shān shang.",
+        "arti": "Mereka menguburkan kakek di gunung."
+      },
+      "audio": "suku/zang4"
+    },
+    {
+      "hanzi": "葬礼",
+      "pinyin": "zànglǐ",
+      "arti": "upacara pemakaman",
+      "contoh": {
+        "hanzi": "很多人参加了他的葬礼。",
+        "pinyin": "Hěn duō rén cānjiā le tā de zànglǐ.",
+        "arti": "Banyak orang menghadiri pemakamannya."
+      },
+      "audio": "kata/846c-793c"
+    },
+    {
+      "hanzi": "埋葬",
+      "pinyin": "máizàng",
+      "arti": "memakamkan",
+      "contoh": {
+        "hanzi": "他把小狗埋葬在树下。",
+        "pinyin": "Tā bǎ xiǎogǒu máizàng zài shù xià.",
+        "arti": "Dia memakamkan anjingnya di bawah pohon."
+      }
+    },
+    {
+      "hanzi": "坟",
+      "pinyin": "fén",
+      "arti": "kuburan",
+      "contoh": {
+        "hanzi": "村子后面有几座坟。",
+        "pinyin": "Cūnzi hòumiàn yǒu jǐ zuò fén.",
+        "arti": "Di belakang desa ada beberapa kuburan."
+      },
+      "audio": "suku/fen2"
+    },
+    {
+      "hanzi": "坟墓",
+      "pinyin": "fénmù",
+      "arti": "makam (tulisan)",
+      "contoh": {
+        "hanzi": "这是一座古老的坟墓。",
+        "pinyin": "Zhè shì yí zuò gǔlǎo de fénmù.",
+        "arti": "Ini makam kuno."
+      },
+      "audio": "kata/575f-5893"
+    },
+    {
+      "hanzi": "棺材",
+      "pinyin": "guāncai",
+      "arti": "peti mati",
+      "contoh": {
+        "hanzi": "棺材是用木头做的。",
+        "pinyin": "Guāncai shì yòng mùtou zuò de.",
+        "arti": "Peti mati terbuat dari kayu."
+      },
+      "audio": "kata/68fa-6750"
+    },
+    {
+      "hanzi": "尸体",
+      "pinyin": "shītǐ",
+      "arti": "mayat",
+      "contoh": {
+        "hanzi": "警察在河里发现了一具尸体。",
+        "pinyin": "Jǐngchá zài hé li fāxiàn le yí jù shītǐ.",
+        "arti": "Polisi menemukan mayat di sungai."
+      },
+      "audio": "kata/5c38-4f53"
+    },
+    {
+      "hanzi": "遗体",
+      "pinyin": "yítǐ",
+      "arti": "jenazah",
+      "contoh": {
+        "hanzi": "遗体已经送回老家。",
+        "pinyin": "Yítǐ yǐjīng sòng huí lǎojiā.",
+        "arti": "Jenazah sudah dipulangkan ke kampung halaman."
+      },
+      "audio": "kata/9057-4f53"
+    },
+    {
+      "hanzi": "遗嘱",
+      "pinyin": "yízhǔ",
+      "arti": "surat wasiat",
+      "contoh": {
+        "hanzi": "他去世以前写了遗嘱。",
+        "pinyin": "Tā qùshì yǐqián xiě le yízhǔ.",
+        "arti": "Dia menulis surat wasiat sebelum meninggal."
+      }
+    },
+    {
+      "hanzi": "遗物",
+      "pinyin": "yíwù",
+      "arti": "peninggalan (orang meninggal)",
+      "contoh": {
+        "hanzi": "这块手表是爷爷的遗物。",
+        "pinyin": "Zhè kuài shǒubiǎo shì yéye de yíwù.",
+        "arti": "Jam tangan ini peninggalan kakek."
+      }
+    },
+    {
+      "hanzi": "逝世",
+      "pinyin": "shìshì",
+      "arti": "wafat",
+      "contoh": {
+        "hanzi": "这位作家昨天逝世了。",
+        "pinyin": "Zhè wèi zuòjiā zuótiān shìshì le.",
+        "arti": "Penulis ini wafat kemarin."
+      },
+      "audio": "kata/901d-4e16"
+    },
+    {
+      "hanzi": "生死",
+      "pinyin": "shēngsǐ",
+      "arti": "hidup dan mati",
+      "contoh": {
+        "hanzi": "医生每天都面对生死。",
+        "pinyin": "Yīshēng měitiān dōu miànduì shēngsǐ.",
+        "arti": "Dokter setiap hari menghadapi hidup dan mati."
+      }
+    },
+    {
+      "hanzi": "悼念",
+      "pinyin": "dàoniàn",
+      "arti": "berkabung untuk",
+      "contoh": {
+        "hanzi": "大家送花悼念他。",
+        "pinyin": "Dàjiā sòng huā dàoniàn tā.",
+        "arti": "Orang-orang membawa bunga berkabung untuknya."
+      },
+      "audio": "kata/60bc-5ff5"
+    },
+    {
+      "hanzi": "追悼",
+      "pinyin": "zhuīdào",
+      "arti": "mengenang almarhum",
+      "contoh": {
+        "hanzi": "学校举行了追悼会。",
+        "pinyin": "Xuéxiào jǔxíng le zhuīdào huì.",
+        "arti": "Sekolah mengadakan acara mengenang almarhum."
+      },
+      "audio": "kata/8ffd-60bc"
+    },
+    {
+      "hanzi": "缅怀",
+      "pinyin": "miǎnhuái",
+      "arti": "mengenang (jasa)",
+      "contoh": {
+        "hanzi": "我们缅怀为国家牺牲的人。",
+        "pinyin": "Wǒmen miǎnhuái wèi guójiā xīshēng de rén.",
+        "arti": "Kita mengenang orang yang gugur demi negara."
+      }
+    },
+    {
+      "hanzi": "牺牲",
+      "pinyin": "xīshēng",
+      "arti": "berkorban; gugur",
+      "contoh": {
+        "hanzi": "他为救孩子牺牲了。",
+        "pinyin": "Tā wèi jiù háizi xīshēng le.",
+        "arti": "Dia gugur demi menyelamatkan anak."
+      },
+      "audio": "kata/727a-7272"
+    },
+    {
+      "hanzi": "灵魂",
+      "pinyin": "línghún",
+      "arti": "jiwa; roh",
+      "contoh": {
+        "hanzi": "音乐能感动人的灵魂。",
+        "pinyin": "Yīnyuè néng gǎndòng rén de línghún.",
+        "arti": "Musik bisa menyentuh jiwa manusia."
+      },
+      "audio": "kata/7075-9b42"
+    },
+    {
+      "hanzi": "祈祷",
+      "pinyin": "qídǎo",
+      "arti": "berdoa",
+      "contoh": {
+        "hanzi": "妈妈每天为我祈祷。",
+        "pinyin": "Māma měitiān wèi wǒ qídǎo.",
+        "arti": "Ibu berdoa untuk saya setiap hari."
+      }
+    },
+    {
+      "hanzi": "信仰",
+      "pinyin": "xìnyǎng",
+      "arti": "kepercayaan; iman",
+      "contoh": {
+        "hanzi": "每个人都有信仰自由。",
+        "pinyin": "Měi gè rén dōu yǒu xìnyǎng zìyóu.",
+        "arti": "Setiap orang punya kebebasan berkepercayaan."
+      },
+      "audio": "kata/4fe1-4ef0"
+    },
+    {
+      "hanzi": "宗教",
+      "pinyin": "zōngjiào",
+      "arti": "agama",
+      "contoh": {
+        "hanzi": "世界上有很多宗教。",
+        "pinyin": "Shìjiè shang yǒu hěn duō zōngjiào.",
+        "arti": "Di dunia ada banyak agama."
+      },
+      "audio": "kata/5b97-6559"
+    },
+    {
+      "hanzi": "虔诚",
+      "pinyin": "qiánchéng",
+      "arti": "khusyuk; saleh",
+      "contoh": {
+        "hanzi": "她虔诚地祈祷。",
+        "pinyin": "Tā qiánchéng de qídǎo.",
+        "arti": "Dia berdoa dengan khusyuk."
+      }
+    },
+    {
+      "hanzi": "和尚",
+      "pinyin": "héshang",
+      "arti": "biksu",
+      "contoh": {
+        "hanzi": "寺庙里有十个和尚。",
+        "pinyin": "Sìmiào li yǒu shí gè héshang.",
+        "arti": "Di kuil ada sepuluh biksu."
+      },
+      "audio": "kata/548c-5c1a"
+    },
+    {
+      "hanzi": "僧人",
+      "pinyin": "sēngrén",
+      "arti": "rahib Buddha",
+      "contoh": {
+        "hanzi": "一位僧人在门口扫地。",
+        "pinyin": "Yí wèi sēngrén zài ménkǒu sǎo dì.",
+        "arti": "Seorang rahib menyapu di depan pintu."
+      }
+    },
+    {
+      "hanzi": "圣贤",
+      "pinyin": "shèngxián",
+      "arti": "orang suci dan bijak",
+      "contoh": {
+        "hanzi": "他喜欢读古代圣贤的书。",
+        "pinyin": "Tā xǐhuan dú gǔdài shèngxián de shū.",
+        "arti": "Dia suka membaca kitab orang bijak zaman kuno."
+      }
+    },
+    {
+      "hanzi": "慈善",
+      "pinyin": "císhàn",
+      "arti": "amal",
+      "contoh": {
+        "hanzi": "他用赚的钱做慈善。",
+        "pinyin": "Tā yòng zhuàn de qián zuò císhàn.",
+        "arti": "Dia beramal dengan uang yang dihasilkannya."
+      }
+    },
+    {
+      "hanzi": "守护",
+      "pinyin": "shǒuhù",
+      "arti": "menjaga dan melindungi",
+      "contoh": {
+        "hanzi": "士兵守护着我们的国家。",
+        "pinyin": "Shìbīng shǒuhù zhe wǒmen de guójiā.",
+        "arti": "Prajurit menjaga negara kita."
+      }
+    },
+    {
+      "hanzi": "诞辰",
+      "pinyin": "dànchén",
+      "arti": "hari lahir (tokoh)",
+      "contoh": {
+        "hanzi": "今天是孔子的诞辰。",
+        "pinyin": "Jīntiān shì Kǒngzǐ de dànchén.",
+        "arti": "Hari ini hari lahir Konfusius."
+      },
+      "audio": "kata/8bde-8fb0"
+    },
+    {
+      "hanzi": "永恒",
+      "pinyin": "yǒnghéng",
+      "arti": "abadi",
+      "contoh": {
+        "hanzi": "父母的爱是永恒的。",
+        "pinyin": "Fùmǔ de ài shì yǒnghéng de.",
+        "arti": "Cinta orang tua abadi."
+      }
+    }
+  ]
+}

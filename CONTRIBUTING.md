@@ -2,7 +2,7 @@
 
 ## Memperbaiki materi
 
-Buka file pelajaran di `content/hsk1/`, `content/hsk2/`, `content/hsk3/`, `content/hsk4/`, `content/hsk5/`, atau `content/hsk6/`, ubah isinya, lalu kirim pull request. Setiap kata berbentuk seperti ini:
+Buka file pelajaran di folder tingkatnya, misalnya `content/hsk1/` atau `content/hsk7-9-1/`, ubah isinya, lalu kirim pull request. Setiap kata berbentuk seperti ini:
 
 ```json
 {

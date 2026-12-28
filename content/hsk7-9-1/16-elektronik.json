@@ -1,0 +1,318 @@
+{
+  "id": "elektronik",
+  "judul": "Alat elektronik dan instrumen",
+  "ringkasan": "Tombol, remote, mikroskop, dan suku cadang.",
+  "tataBahasa": [
+    {
+      "judul": "Tidak bisa dengan …不了",
+      "pola": "kata kerja + 不 + 了 liǎo",
+      "isi": "了 dibaca liǎo di sini. Artinya tindakan tidak mungkin dilakukan. Bentuk positifnya memakai 得了.",
+      "contoh": [
+        {
+          "hanzi": "手机坏了，用不了。",
+          "pinyin": "Shǒujī huài le, yòng bù liǎo.",
+          "arti": "Ponselnya rusak, tidak bisa dipakai."
+        },
+        {
+          "hanzi": "这么多菜，我吃不了。",
+          "pinyin": "Zhème duō cài, wǒ chī bù liǎo.",
+          "arti": "Sebanyak ini, saya tidak sanggup menghabiskannya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "按钮",
+      "pinyin": "ànniǔ",
+      "arti": "tombol",
+      "contoh": {
+        "hanzi": "按一下这个红色的按钮。",
+        "pinyin": "Àn yíxià zhège hóngsè de ànniǔ.",
+        "arti": "Tekan tombol merah ini."
+      }
+    },
+    {
+      "hanzi": "遥控",
+      "pinyin": "yáokòng",
+      "arti": "kendali jarak jauh; remote",
+      "contoh": {
+        "hanzi": "电视的遥控器在哪儿？",
+        "pinyin": "Diànshì de yáokòng qì zài nǎr?",
+        "arti": "Di mana remote televisinya?"
+      },
+      "audio": "kata/9065-63a7"
+    },
+    {
+      "hanzi": "微波炉",
+      "pinyin": "wēibōlú",
+      "arti": "microwave",
+      "contoh": {
+        "hanzi": "用微波炉热一下牛奶。",
+        "pinyin": "Yòng wēibōlú rè yíxià niúnǎi.",
+        "arti": "Panaskan susunya dengan microwave."
+      }
+    },
+    {
+      "hanzi": "显示器",
+      "pinyin": "xiǎnshìqì",
+      "arti": "layar monitor",
+      "contoh": {
+        "hanzi": "他买了一台新显示器。",
+        "pinyin": "Tā mǎi le yì tái xīn xiǎnshìqì.",
+        "arti": "Dia membeli monitor baru."
+      }
+    },
+    {
+      "hanzi": "硬盘",
+      "pinyin": "yìngpán",
+      "arti": "hard disk",
+      "contoh": {
+        "hanzi": "照片都在硬盘里。",
+        "pinyin": "Zhàopiàn dōu zài yìngpán li.",
+        "arti": "Fotonya semua di hard disk."
+      }
+    },
+    {
+      "hanzi": "光盘",
+      "pinyin": "guāngpán",
+      "arti": "cakram optik; CD",
+      "contoh": {
+        "hanzi": "这张光盘是我十年前买的。",
+        "pinyin": "Zhè zhāng guāngpán shì wǒ shí nián qián mǎi de.",
+        "arti": "CD ini saya beli sepuluh tahun lalu."
+      }
+    },
+    {
+      "hanzi": "磁带",
+      "pinyin": "cídài",
+      "arti": "kaset pita",
+      "contoh": {
+        "hanzi": "爸爸还留着以前的磁带。",
+        "pinyin": "Bàba hái liú zhe yǐqián de cídài.",
+        "arti": "Ayah masih menyimpan kaset lama."
+      },
+      "audio": "kata/78c1-5e26"
+    },
+    {
+      "hanzi": "数码",
+      "pinyin": "shùmǎ",
+      "arti": "digital",
+      "contoh": {
+        "hanzi": "他送我一台数码相机。",
+        "pinyin": "Tā sòng wǒ yì tái shùmǎ xiàngjī.",
+        "arti": "Dia menghadiahi saya kamera digital."
+      }
+    },
+    {
+      "hanzi": "收音机",
+      "pinyin": "shōuyīnjī",
+      "arti": "radio",
+      "contoh": {
+        "hanzi": "爷爷每天听收音机。",
+        "pinyin": "Yéye měitiān tīng shōuyīnjī.",
+        "arti": "Kakek mendengarkan radio setiap hari."
+      },
+      "audio": "kata/6536-97f3-673a"
+    },
+    {
+      "hanzi": "音响",
+      "pinyin": "yīnxiǎng",
+      "arti": "pengeras suara; sound system",
+      "contoh": {
+        "hanzi": "这套音响的声音很好。",
+        "pinyin": "Zhè tào yīnxiǎng de shēngyīn hěn hǎo.",
+        "arti": "Suara sound system ini bagus."
+      },
+      "audio": "kata/97f3-54cd"
+    },
+    {
+      "hanzi": "手册",
+      "pinyin": "shǒucè",
+      "arti": "buku panduan",
+      "contoh": {
+        "hanzi": "使用以前请先看手册。",
+        "pinyin": "Shǐyòng yǐqián qǐng xiān kàn shǒucè.",
+        "arti": "Sebelum dipakai, baca dulu buku panduannya."
+      }
+    },
+    {
+      "hanzi": "配件",
+      "pinyin": "pèijiàn",
+      "arti": "aksesori; suku cadang",
+      "contoh": {
+        "hanzi": "这家店卖手机配件。",
+        "pinyin": "Zhè jiā diàn mài shǒujī pèijiàn.",
+        "arti": "Toko ini menjual aksesori ponsel."
+      }
+    },
+    {
+      "hanzi": "零件",
+      "pinyin": "língjiàn",
+      "arti": "komponen",
+      "contoh": {
+        "hanzi": "这台机器少了一个零件。",
+        "pinyin": "Zhè tái jīqì shǎo le yí gè língjiàn.",
+        "arti": "Mesin ini kurang satu komponen."
+      },
+      "audio": "kata/96f6-4ef6"
+    },
+    {
+      "hanzi": "电网",
+      "pinyin": "diànwǎng",
+      "arti": "jaringan listrik",
+      "contoh": {
+        "hanzi": "台风破坏了电网。",
+        "pinyin": "Táifēng pòhuài le diànwǎng.",
+        "arti": "Topan merusak jaringan listrik."
+      }
+    },
+    {
+      "hanzi": "温度计",
+      "pinyin": "wēndùjì",
+      "arti": "termometer",
+      "contoh": {
+        "hanzi": "温度计显示三十八度。",
+        "pinyin": "Wēndùjì xiǎnshì sānshíbā dù.",
+        "arti": "Termometer menunjukkan 38 derajat."
+      },
+      "audio": "kata/6e29-5ea6-8ba1"
+    },
+    {
+      "hanzi": "望远镜",
+      "pinyin": "wàngyuǎnjìng",
+      "arti": "teropong; teleskop",
+      "contoh": {
+        "hanzi": "他用望远镜看星星。",
+        "pinyin": "Tā yòng wàngyuǎnjìng kàn xīngxing.",
+        "arti": "Dia melihat bintang dengan teleskop."
+      },
+      "audio": "kata/671b-8fdc-955c"
+    },
+    {
+      "hanzi": "显微镜",
+      "pinyin": "xiǎnwēijìng",
+      "arti": "mikroskop",
+      "contoh": {
+        "hanzi": "学生用显微镜观察细胞。",
+        "pinyin": "Xuésheng yòng xiǎnwēijìng guānchá xìbāo.",
+        "arti": "Siswa mengamati sel dengan mikroskop."
+      },
+      "audio": "kata/663e-5fae-955c"
+    },
+    {
+      "hanzi": "器械",
+      "pinyin": "qìxiè",
+      "arti": "peralatan (medis, olahraga)",
+      "contoh": {
+        "hanzi": "医院买了新的医疗器械。",
+        "pinyin": "Yīyuàn mǎi le xīn de yīliáo qìxiè.",
+        "arti": "Rumah sakit membeli peralatan medis baru."
+      },
+      "audio": "kata/5668-68b0"
+    },
+    {
+      "hanzi": "器具",
+      "pinyin": "qìjù",
+      "arti": "perkakas; peranti",
+      "contoh": {
+        "hanzi": "厨房里有很多器具。",
+        "pinyin": "Chúfáng li yǒu hěn duō qìjù.",
+        "arti": "Di dapur ada banyak perkakas."
+      },
+      "audio": "kata/5668-5177"
+    },
+    {
+      "hanzi": "器材",
+      "pinyin": "qìcái",
+      "arti": "perlengkapan",
+      "contoh": {
+        "hanzi": "学校需要更多体育器材。",
+        "pinyin": "Xuéxiào xūyào gèng duō tǐyù qìcái.",
+        "arti": "Sekolah memerlukan lebih banyak perlengkapan olahraga."
+      },
+      "audio": "kata/5668-6750"
+    },
+    {
+      "hanzi": "失灵",
+      "pinyin": "shīlíng",
+      "arti": "tidak berfungsi",
+      "contoh": {
+        "hanzi": "电梯突然失灵了。",
+        "pinyin": "Diàntī tūrán shīlíng le.",
+        "arti": "Lift tiba-tiba tidak berfungsi."
+      }
+    },
+    {
+      "hanzi": "耐用",
+      "pinyin": "nàiyòng",
+      "arti": "awet; tahan lama",
+      "contoh": {
+        "hanzi": "这种电池很耐用。",
+        "pinyin": "Zhè zhǒng diànchí hěn nàiyòng.",
+        "arti": "Baterai ini awet."
+      },
+      "audio": "kata/8010-7528"
+    },
+    {
+      "hanzi": "便携式",
+      "pinyin": "biànxiéshì",
+      "arti": "portabel",
+      "contoh": {
+        "hanzi": "我有一台便携式音响。",
+        "pinyin": "Wǒ yǒu yì tái biànxiéshì yīnxiǎng.",
+        "arti": "Saya punya pengeras suara portabel."
+      }
+    },
+    {
+      "hanzi": "启用",
+      "pinyin": "qǐyòng",
+      "arti": "mulai memakai",
+      "contoh": {
+        "hanzi": "新机场下个月启用。",
+        "pinyin": "Xīn jīchǎng xià gè yuè qǐyòng.",
+        "arti": "Bandara baru mulai dipakai bulan depan."
+      }
+    },
+    {
+      "hanzi": "组装",
+      "pinyin": "zǔzhuāng",
+      "arti": "merakit",
+      "contoh": {
+        "hanzi": "他自己组装了一台电脑。",
+        "pinyin": "Tā zìjǐ zǔzhuāng le yì tái diànnǎo.",
+        "arti": "Dia merakit komputer sendiri."
+      }
+    },
+    {
+      "hanzi": "调试",
+      "pinyin": "tiáoshì",
+      "arti": "menyetel dan menguji (mesin)",
+      "contoh": {
+        "hanzi": "工程师正在调试机器。",
+        "pinyin": "Gōngchéngshī zhèngzài tiáoshì jīqì.",
+        "arti": "Insinyur sedang menyetel mesin."
+      }
+    },
+    {
+      "hanzi": "液晶",
+      "pinyin": "yèjīng",
+      "arti": "kristal cair (LCD)",
+      "contoh": {
+        "hanzi": "这是一台液晶电视。",
+        "pinyin": "Zhè shì yì tái yèjīng diànshì.",
+        "arti": "Ini televisi LCD."
+      }
+    },
+    {
+      "hanzi": "芯片",
+      "pinyin": "xīnpiàn",
+      "arti": "cip; chip",
+      "contoh": {
+        "hanzi": "手机里有很小的芯片。",
+        "pinyin": "Shǒujī li yǒu hěn xiǎo de xīnpiàn.",
+        "arti": "Di dalam ponsel ada cip yang sangat kecil."
+      }
+    }
+  ]
+}
