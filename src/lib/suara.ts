@@ -12,19 +12,29 @@ function berhenti() {
   if ('speechSynthesis' in window) speechSynthesis.cancel();
 }
 
+/** Suara Mandarin milik perangkat, jika ada. */
+export function suaraMandarin() {
+  if (!('speechSynthesis' in window)) return undefined;
+  const suara = speechSynthesis.getVoices();
+  return suara.find((s) => /^(zh[-_]CN|zh[-_]Hans|cmn)/i.test(s.lang)) ?? suara.find((s) => /^zh[-_]TW/i.test(s.lang));
+}
+
 /** Membacakan teks dengan suara Mandarin milik perangkat. */
-export function bacakan(teks: string) {
+export function bacakan(teks: string, laju = 0.8) {
   berhenti();
   if (!('speechSynthesis' in window)) return beriTahu('Browser ini tidak bisa membacakan teks.');
-  const suara = speechSynthesis.getVoices();
-  const mandarin = suara.find((s) => /^(zh[-_]CN|zh[-_]Hans|cmn)/i.test(s.lang)) ?? suara.find((s) => /^zh[-_]TW/i.test(s.lang));
-  if (suara.length > 0 && !mandarin) {
+  const mandarin = suaraMandarin();
+  if (speechSynthesis.getVoices().length > 0 && !mandarin) {
     return beriTahu('Perangkat ini belum punya suara Mandarin. Tambahkan bahasa Mandarin di pengaturan suara perangkat.');
   }
   const u = new SpeechSynthesisUtterance(teks);
   u.lang = 'zh-CN';
   if (mandarin) u.voice = mandarin;
-  u.rate = 0.8;
+  u.rate = laju;
+  u.onerror = (e) => {
+    // Dibatalkan karena suara lain diputar bukanlah kegagalan.
+    if (e.error !== 'interrupted' && e.error !== 'canceled') beriTahu('Kalimat tidak bisa dibacakan. Periksa koneksi internet atau pengaturan suara perangkat Anda.');
+  };
   speechSynthesis.speak(u);
 }
 

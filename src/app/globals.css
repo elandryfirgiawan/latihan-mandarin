@@ -134,8 +134,22 @@ button.suku:hover, .bunyi:hover { border-color: var(--giok); background: var(--g
 .pilihan .benar { background: var(--benar-muda); border: 2px solid var(--benar); color: var(--benar); font-weight: 650; }
 .pilihan .salah { background: var(--salah-muda); border: 2px solid var(--salah); color: var(--salah); }
 .pilihan.empat { grid-template-columns: repeat(4, 1fr); }
-.umpan { min-height: 3.4rem; margin-top: 1rem; }
+.pilihan.satu { grid-template-columns: 1fr; }
+.pilihan.satu button { min-height: 3.2rem; text-align: left; }
+.umpan { display: flow-root; min-height: 3.4rem; margin-top: 1rem; }
 .umpan p { margin: 0 0 .75rem; }
+.putar { margin-bottom: 1.25rem; }
+.umpan .hanzi { font-size: 1.4rem; margin: 0; }
+.umpan .pinyin { margin: 0 0 .9rem; }
+.ubin { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+.ubin.jawaban { min-height: 7rem; align-content: flex-start; padding-bottom: .75rem; border-bottom: 2px solid var(--garis-tegas); }
+.ubin button { display: grid; justify-items: center; align-content: center; min-width: 2.9rem; min-height: 2.9rem; padding: .25rem .75rem; border: 1px solid var(--garis-tegas); border-radius: 6px; background: var(--kertas); font-size: 1.4rem; line-height: 1.35; }
+.ubin button:hover:enabled { border-color: var(--giok); }
+.ubin .pinyin { font-size: 1rem; }
+.ubin [aria-pressed='true'] { border-style: dashed; background: none; color: var(--garis-tegas); }
+.ubin [aria-pressed='true'] .pinyin { color: inherit; }
+.ubin .benar, .ubin .benar .pinyin { color: var(--benar); }
+.ubin .benar { background: var(--benar-muda); border-color: var(--benar); opacity: 1; }
 
 .nada { display: grid; grid-template-columns: repeat(4, 1fr); gap: .75rem; margin-bottom: 1.5rem; }
 .nada button { display: grid; justify-items: center; gap: .15rem; padding: 1rem .5rem; border: 1px solid var(--garis-tegas); border-radius: 6px; background: var(--lembar); }
@@ -174,7 +188,8 @@ span.suku { color: var(--tinta); }
   .tulis, .bunyi-awal { grid-template-columns: 1fr; }
   .nada, .pilihan.empat { grid-template-columns: 1fr 1fr; }
   .aturan { grid-template-columns: 1fr 1fr; gap: 1.5rem 1rem; }
-  .tab button { flex: 1; padding-inline: .25rem; }
+  .tab { gap: 0; }
+  .tab button { flex: 1 1 auto; padding-inline: .25rem; }
   .panel { padding: 1.15rem; }
   .sapaan { grid-template-columns: 1fr; }
   .sapaan .huruf { grid-template-columns: repeat(4, 2.75rem); justify-content: start; }
