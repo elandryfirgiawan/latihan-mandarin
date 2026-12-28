@@ -1,0 +1,347 @@
+{
+  "id": "urusan-kantor",
+  "judul": "Urusan kantor",
+  "ringkasan": "Mencari orang, memeriksa berkas, dan serah terima.",
+  "tataBahasa": [
+    {
+      "judul": "Sedikit demi sedikit dengan 逐",
+      "pola": "逐渐, 逐步, 逐个",
+      "isi": "逐 berarti “satu demi satu”. 逐渐 terjadi dengan sendirinya, 逐步 dilakukan setahap demi setahap, dan 逐个 satu per satu.",
+      "contoh": [
+        {
+          "hanzi": "他的身体逐渐好了。",
+          "pinyin": "Tā de shēntǐ zhújiàn hǎo le.",
+          "arti": "Kesehatannya berangsur membaik."
+        },
+        {
+          "hanzi": "问题要逐个解决。",
+          "pinyin": "Wèntí yào zhúgè jiějué.",
+          "arti": "Masalah harus diselesaikan satu per satu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "招募",
+      "pinyin": "zhāomù",
+      "arti": "merekrut",
+      "contoh": {
+        "hanzi": "公司在招募新人。",
+        "pinyin": "Gōngsī zài zhāomù xīnrén.",
+        "arti": "Perusahaan sedang merekrut orang baru."
+      }
+    },
+    {
+      "hanzi": "招标",
+      "pinyin": "zhāobiāo",
+      "arti": "mengadakan tender",
+      "contoh": {
+        "hanzi": "学校为新食堂招标。",
+        "pinyin": "Xuéxiào wèi xīn shítáng zhāobiāo.",
+        "arti": "Sekolah mengadakan tender untuk kantin baru."
+      }
+    },
+    {
+      "hanzi": "派遣",
+      "pinyin": "pàiqiǎn",
+      "arti": "mengutus; menugaskan",
+      "contoh": {
+        "hanzi": "公司派遣他去国外工作。",
+        "pinyin": "Gōngsī pàiqiǎn tā qù guówài gōngzuò.",
+        "arti": "Perusahaan menugaskannya bekerja di luar negeri."
+      },
+      "audio": "kata/6d3e-9063"
+    },
+    {
+      "hanzi": "调度",
+      "pinyin": "diàodù",
+      "arti": "mengatur armada atau tenaga",
+      "contoh": {
+        "hanzi": "她负责车辆的调度。",
+        "pinyin": "Tā fùzé chēliàng de diàodù.",
+        "arti": "Dia bertanggung jawab mengatur kendaraan."
+      },
+      "audio": "kata/8c03-5ea6"
+    },
+    {
+      "hanzi": "职能",
+      "pinyin": "zhínéng",
+      "arti": "fungsi jabatan",
+      "contoh": {
+        "hanzi": "每个部门有不同的职能。",
+        "pinyin": "Měi gè bùmén yǒu bùtóng de zhínéng.",
+        "arti": "Setiap bagian punya fungsi yang berbeda."
+      },
+      "audio": "kata/804c-80fd"
+    },
+    {
+      "hanzi": "敬业",
+      "pinyin": "jìngyè",
+      "arti": "berdedikasi pada pekerjaan",
+      "contoh": {
+        "hanzi": "她是一位很敬业的护士。",
+        "pinyin": "Tā shì yí wèi hěn jìngyè de hùshi.",
+        "arti": "Dia perawat yang sangat berdedikasi."
+      }
+    },
+    {
+      "hanzi": "业绩",
+      "pinyin": "yèjì",
+      "arti": "pencapaian kerja",
+      "contoh": {
+        "hanzi": "他这个月的业绩最好。",
+        "pinyin": "Tā zhège yuè de yèjì zuì hǎo.",
+        "arti": "Pencapaiannya bulan ini paling bagus."
+      }
+    },
+    {
+      "hanzi": "绩效",
+      "pinyin": "jìxiào",
+      "arti": "kinerja",
+      "contoh": {
+        "hanzi": "公司按绩效发奖金。",
+        "pinyin": "Gōngsī àn jìxiào fā jiǎngjīn.",
+        "arti": "Perusahaan memberi bonus menurut kinerja."
+      }
+    },
+    {
+      "hanzi": "考查",
+      "pinyin": "kǎochá",
+      "arti": "menguji pengetahuan",
+      "contoh": {
+        "hanzi": "老师考查学生的口语。",
+        "pinyin": "Lǎoshī kǎochá xuésheng de kǒuyǔ.",
+        "arti": "Guru menguji kemampuan lisan siswa."
+      }
+    },
+    {
+      "hanzi": "考量",
+      "pinyin": "kǎoliáng",
+      "arti": "pertimbangan",
+      "contoh": {
+        "hanzi": "价格是重要的考量。",
+        "pinyin": "Jiàgé shì zhòngyào de kǎoliáng.",
+        "arti": "Harga adalah pertimbangan penting."
+      }
+    },
+    {
+      "hanzi": "审批",
+      "pinyin": "shěnpī",
+      "arti": "memeriksa dan menyetujui",
+      "contoh": {
+        "hanzi": "这份申请要经理审批。",
+        "pinyin": "Zhè fèn shēnqǐng yào jīnglǐ shěnpī.",
+        "arti": "Permohonan ini harus disetujui manajer."
+      },
+      "audio": "kata/5ba1-6279"
+    },
+    {
+      "hanzi": "审核",
+      "pinyin": "shěnhé",
+      "arti": "memeriksa kebenaran berkas",
+      "contoh": {
+        "hanzi": "材料正在审核。",
+        "pinyin": "Cáiliào zhèngzài shěnhé.",
+        "arti": "Berkasnya sedang diperiksa."
+      }
+    },
+    {
+      "hanzi": "审定",
+      "pinyin": "shěndìng",
+      "arti": "mengesahkan setelah diperiksa",
+      "contoh": {
+        "hanzi": "这本教材由专家审定。",
+        "pinyin": "Zhè běn jiàocái yóu zhuānjiā shěndìng.",
+        "arti": "Buku pelajaran ini disahkan para ahli."
+      },
+      "audio": "kata/5ba1-5b9a"
+    },
+    {
+      "hanzi": "审查",
+      "pinyin": "shěnchá",
+      "arti": "meninjau; menyensor",
+      "contoh": {
+        "hanzi": "这部电影通过了审查。",
+        "pinyin": "Zhè bù diànyǐng tōngguò le shěnchá.",
+        "arti": "Film ini lulus sensor."
+      },
+      "audio": "kata/5ba1-67e5"
+    },
+    {
+      "hanzi": "申办",
+      "pinyin": "shēnbàn",
+      "arti": "mengajukan diri menjadi penyelenggara",
+      "contoh": {
+        "hanzi": "这座城市想申办比赛。",
+        "pinyin": "Zhè zuò chéngshì xiǎng shēnbàn bǐsài.",
+        "arti": "Kota ini ingin menjadi penyelenggara lomba."
+      }
+    },
+    {
+      "hanzi": "申报",
+      "pinyin": "shēnbào",
+      "arti": "melaporkan kepada yang berwenang",
+      "contoh": {
+        "hanzi": "进海关时要申报现金。",
+        "pinyin": "Jìn hǎiguān shí yào shēnbào xiànjīn.",
+        "arti": "Saat masuk bea cukai, uang tunai harus dilaporkan."
+      },
+      "audio": "kata/7533-62a5"
+    },
+    {
+      "hanzi": "申领",
+      "pinyin": "shēnlǐng",
+      "arti": "mengajukan untuk menerima (kartu, dana)",
+      "contoh": {
+        "hanzi": "你可以在网上申领卡片。",
+        "pinyin": "Nǐ kěyǐ zài wǎng shang shēnlǐng kǎpiàn.",
+        "arti": "Kamu bisa mengajukan kartu lewat internet."
+      }
+    },
+    {
+      "hanzi": "签署",
+      "pinyin": "qiānshǔ",
+      "arti": "menandatangani dokumen resmi",
+      "contoh": {
+        "hanzi": "两国签署了协议。",
+        "pinyin": "Liǎng guó qiānshǔ le xiéyì.",
+        "arti": "Kedua negara menandatangani kesepakatan."
+      },
+      "audio": "kata/7b7e-7f72"
+    },
+    {
+      "hanzi": "签约",
+      "pinyin": "qiānyuē",
+      "arti": "meneken kontrak",
+      "contoh": {
+        "hanzi": "双方今天上午签约。",
+        "pinyin": "Shuāngfāng jīntiān shàngwǔ qiānyuē.",
+        "arti": "Kedua pihak meneken kontrak pagi ini."
+      }
+    },
+    {
+      "hanzi": "接班",
+      "pinyin": "jiēbān",
+      "arti": "menggantikan giliran kerja",
+      "contoh": {
+        "hanzi": "晚上八点有人来接班。",
+        "pinyin": "Wǎnshang bā diǎn yǒu rén lái jiēbān.",
+        "arti": "Jam delapan malam ada yang datang menggantikan giliran."
+      },
+      "audio": "kata/63a5-73ed"
+    },
+    {
+      "hanzi": "接班人",
+      "pinyin": "jiēbānrén",
+      "arti": "penerus",
+      "contoh": {
+        "hanzi": "老板在找接班人。",
+        "pinyin": "Lǎobǎn zài zhǎo jiēbānrén.",
+        "arti": "Bos sedang mencari penerus."
+      }
+    },
+    {
+      "hanzi": "接手",
+      "pinyin": "jiēshǒu",
+      "arti": "mengambil alih pekerjaan",
+      "contoh": {
+        "hanzi": "这个项目由我接手。",
+        "pinyin": "Zhège xiàngmù yóu wǒ jiēshǒu.",
+        "arti": "Proyek ini saya ambil alih."
+      }
+    },
+    {
+      "hanzi": "接替",
+      "pinyin": "jiētì",
+      "arti": "menggantikan (jabatan)",
+      "contoh": {
+        "hanzi": "谁来接替他的工作？",
+        "pinyin": "Shéi lái jiētì tā de gōngzuò?",
+        "arti": "Siapa yang akan menggantikan pekerjaannya?"
+      }
+    },
+    {
+      "hanzi": "交接",
+      "pinyin": "jiāojiē",
+      "arti": "serah terima",
+      "contoh": {
+        "hanzi": "离开前要做好工作交接。",
+        "pinyin": "Líkāi qián yào zuò hǎo gōngzuò jiāojiē.",
+        "arti": "Sebelum pergi harus serah terima pekerjaan."
+      }
+    },
+    {
+      "hanzi": "替补",
+      "pinyin": "tìbǔ",
+      "arti": "cadangan (pemain)",
+      "contoh": {
+        "hanzi": "他是队里的替补队员。",
+        "pinyin": "Tā shì duì li de tìbǔ duìyuán.",
+        "arti": "Dia pemain cadangan di tim."
+      }
+    },
+    {
+      "hanzi": "替换",
+      "pinyin": "tìhuàn",
+      "arti": "mengganti dengan yang lain",
+      "contoh": {
+        "hanzi": "用新电池替换旧的。",
+        "pinyin": "Yòng xīn diànchí tìhuàn jiù de.",
+        "arti": "Ganti baterai lama dengan yang baru."
+      },
+      "audio": "kata/66ff-6362"
+    },
+    {
+      "hanzi": "轮换",
+      "pinyin": "lúnhuàn",
+      "arti": "bergiliran",
+      "contoh": {
+        "hanzi": "我们三个人轮换做饭。",
+        "pinyin": "Wǒmen sān gè rén lúnhuàn zuò fàn.",
+        "arti": "Kami bertiga bergiliran memasak."
+      }
+    },
+    {
+      "hanzi": "农民工",
+      "pinyin": "nóngmíngōng",
+      "arti": "buruh migran dari desa",
+      "contoh": {
+        "hanzi": "这些楼是农民工建的。",
+        "pinyin": "Zhèxiē lóu shì nóngmíngōng jiàn de.",
+        "arti": "Gedung-gedung ini dibangun buruh dari desa."
+      }
+    },
+    {
+      "hanzi": "劳务",
+      "pinyin": "láowù",
+      "arti": "jasa tenaga kerja",
+      "contoh": {
+        "hanzi": "公司跟他签了劳务合同。",
+        "pinyin": "Gōngsī gēn tā qiān le láowù hétóng.",
+        "arti": "Perusahaan menandatangani kontrak jasa kerja dengannya."
+      }
+    },
+    {
+      "hanzi": "工会",
+      "pinyin": "gōnghuì",
+      "arti": "serikat pekerja",
+      "contoh": {
+        "hanzi": "工会帮助工人解决问题。",
+        "pinyin": "Gōnghuì bāngzhù gōngrén jiějué wèntí.",
+        "arti": "Serikat pekerja membantu buruh menyelesaikan masalah."
+      },
+      "audio": "kata/5de5-4f1a"
+    },
+    {
+      "hanzi": "分担",
+      "pinyin": "fēndān",
+      "arti": "berbagi beban",
+      "contoh": {
+        "hanzi": "夫妻应该分担家务。",
+        "pinyin": "Fūqī yīnggāi fēndān jiāwù.",
+        "arti": "Suami istri sebaiknya berbagi pekerjaan rumah."
+      }
+    }
+  ]
+}

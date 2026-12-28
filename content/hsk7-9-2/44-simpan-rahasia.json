@@ -1,0 +1,361 @@
+{
+  "id": "simpan-rahasia",
+  "judul": "Menyimpan rahasia",
+  "ringkasan": "Menutupi, menyelinap, dan membocorkan.",
+  "tataBahasa": [
+    {
+      "judul": "Tak seorang pun dan tak apa pun",
+      "pola": "谁 / 什么 + 也 / 都 + 不 / 没",
+      "isi": "Kata tanya diikuti 也 atau 都 berarti “siapa pun, apa pun”. Dengan 不 atau 没 artinya menjadi ingkar total.",
+      "contoh": [
+        {
+          "hanzi": "谁也不知道这件事。",
+          "pinyin": "Shéi yě bù zhīdào zhè jiàn shì.",
+          "arti": "Tidak seorang pun tahu hal ini."
+        },
+        {
+          "hanzi": "他什么也没说。",
+          "pinyin": "Tā shénme yě méi shuō.",
+          "arti": "Dia tidak berkata apa-apa."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "保密",
+      "pinyin": "bǎomì",
+      "arti": "merahasiakan",
+      "contoh": {
+        "hanzi": "这件事请保密。",
+        "pinyin": "Zhè jiàn shì qǐng bǎomì.",
+        "arti": "Tolong rahasiakan hal ini."
+      },
+      "audio": "kata/4fdd-5bc6"
+    },
+    {
+      "hanzi": "机密",
+      "pinyin": "jīmì",
+      "arti": "rahasia negara atau perusahaan",
+      "contoh": {
+        "hanzi": "这是公司的机密。",
+        "pinyin": "Zhè shì gōngsī de jīmì.",
+        "arti": "Ini rahasia perusahaan."
+      },
+      "audio": "kata/673a-5bc6"
+    },
+    {
+      "hanzi": "泄密",
+      "pinyin": "xièmì",
+      "arti": "membocorkan rahasia",
+      "contoh": {
+        "hanzi": "有人向对手泄密。",
+        "pinyin": "Yǒu rén xiàng duìshǒu xièmì.",
+        "arti": "Ada yang membocorkan rahasia kepada pesaing."
+      }
+    },
+    {
+      "hanzi": "泄漏",
+      "pinyin": "xièlòu",
+      "arti": "bocor (gas, cairan)",
+      "contoh": {
+        "hanzi": "煤气泄漏了，快开窗！",
+        "pinyin": "Méiqì xièlòu le, kuài kāi chuāng!",
+        "arti": "Gasnya bocor, cepat buka jendela!"
+      }
+    },
+    {
+      "hanzi": "泄露",
+      "pinyin": "xièlòu",
+      "arti": "mengungkap data atau rahasia",
+      "contoh": {
+        "hanzi": "不要泄露个人信息。",
+        "pinyin": "Búyào xièlòu gèrén xìnxī.",
+        "arti": "Jangan mengungkap data pribadi."
+      },
+      "audio": "kata/6cc4-9732"
+    },
+    {
+      "hanzi": "走漏",
+      "pinyin": "zǒulòu",
+      "arti": "bocor ke luar (kabar)",
+      "contoh": {
+        "hanzi": "谁走漏了消息？",
+        "pinyin": "Shéi zǒulòu le xiāoxi?",
+        "arti": "Siapa yang membocorkan kabar?"
+      },
+      "audio": "kata/8d70-6f0f"
+    },
+    {
+      "hanzi": "隐瞒",
+      "pinyin": "yǐnmán",
+      "arti": "menutup-nutupi",
+      "contoh": {
+        "hanzi": "他隐瞒了自己的病情。",
+        "pinyin": "Tā yǐnmán le zìjǐ de bìngqíng.",
+        "arti": "Dia menutup-nutupi penyakitnya."
+      },
+      "audio": "kata/9690-7792"
+    },
+    {
+      "hanzi": "隐蔽",
+      "pinyin": "yǐnbì",
+      "arti": "tersembunyi dari pandangan",
+      "contoh": {
+        "hanzi": "门在很隐蔽的地方。",
+        "pinyin": "Mén zài hěn yǐnbì de dìfang.",
+        "arti": "Pintunya ada di tempat yang tersembunyi."
+      },
+      "audio": "kata/9690-853d"
+    },
+    {
+      "hanzi": "隐含",
+      "pinyin": "yǐnhán",
+      "arti": "mengandung makna tersirat",
+      "contoh": {
+        "hanzi": "他的话隐含着不满。",
+        "pinyin": "Tā de huà yǐnhán zhe bùmǎn.",
+        "arti": "Kata-katanya menyiratkan ketidakpuasan."
+      }
+    },
+    {
+      "hanzi": "隐情",
+      "pinyin": "yǐnqíng",
+      "arti": "hal yang ditutupi",
+      "contoh": {
+        "hanzi": "这件事有隐情。",
+        "pinyin": "Zhè jiàn shì yǒu yǐnqíng.",
+        "arti": "Ada yang ditutupi dalam hal ini."
+      }
+    },
+    {
+      "hanzi": "隐形",
+      "pinyin": "yǐnxíng",
+      "arti": "tak kasatmata",
+      "contoh": {
+        "hanzi": "我戴隐形眼镜。",
+        "pinyin": "Wǒ dài yǐnxíng yǎnjìng.",
+        "arti": "Saya memakai lensa kontak."
+      }
+    },
+    {
+      "hanzi": "隐性",
+      "pinyin": "yǐnxìng",
+      "arti": "laten; tak tampak",
+      "contoh": {
+        "hanzi": "这是一种隐性的风险。",
+        "pinyin": "Zhè shì yì zhǒng yǐnxìng de fēngxiǎn.",
+        "arti": "Ini risiko yang tak tampak."
+      }
+    },
+    {
+      "hanzi": "隐约",
+      "pinyin": "yǐnyuē",
+      "arti": "samar-samar",
+      "contoh": {
+        "hanzi": "我隐约听到有人在哭。",
+        "pinyin": "Wǒ yǐnyuē tīngdào yǒu rén zài kū.",
+        "arti": "Saya samar-samar mendengar orang menangis."
+      },
+      "audio": "kata/9690-7ea6"
+    },
+    {
+      "hanzi": "藏匿",
+      "pinyin": "cángnì",
+      "arti": "bersembunyi (pelaku); menyembunyikan",
+      "contoh": {
+        "hanzi": "小偷藏匿在山里。",
+        "pinyin": "Xiǎotōu cángnì zài shān li.",
+        "arti": "Pencuri bersembunyi di gunung."
+      }
+    },
+    {
+      "hanzi": "埋藏",
+      "pinyin": "máicáng",
+      "arti": "terkubur; terpendam",
+      "contoh": {
+        "hanzi": "地下埋藏着宝石。",
+        "pinyin": "Dì xià máicáng zhe bǎoshí.",
+        "arti": "Di bawah tanah terpendam batu permata."
+      }
+    },
+    {
+      "hanzi": "埋伏",
+      "pinyin": "máifú",
+      "arti": "menyergap; bersiaga menyergap",
+      "contoh": {
+        "hanzi": "敌人埋伏在树林里。",
+        "pinyin": "Dírén máifú zài shùlín li.",
+        "arti": "Musuh bersiaga menyergap di hutan."
+      }
+    },
+    {
+      "hanzi": "埋没",
+      "pinyin": "máimò",
+      "arti": "menyia-nyiakan (bakat)",
+      "contoh": {
+        "hanzi": "不要埋没了他的才能。",
+        "pinyin": "Búyào máimò le tā de cáinéng.",
+        "arti": "Jangan menyia-nyiakan bakatnya."
+      },
+      "audio": "kata/57cb-6ca1"
+    },
+    {
+      "hanzi": "潜伏",
+      "pinyin": "qiánfú",
+      "arti": "mengendap; laten (penyakit)",
+      "contoh": {
+        "hanzi": "这种病毒会潜伏十天。",
+        "pinyin": "Zhè zhǒng bìngdú huì qiánfú shí tiān.",
+        "arti": "Virus ini mengendap selama sepuluh hari."
+      },
+      "audio": "kata/6f5c-4f0f"
+    },
+    {
+      "hanzi": "潜入",
+      "pinyin": "qiánrù",
+      "arti": "menyelinap masuk",
+      "contoh": {
+        "hanzi": "小偷晚上潜入了博物馆。",
+        "pinyin": "Xiǎotōu wǎnshang qiánrù le bówùguǎn.",
+        "arti": "Pencuri menyelinap masuk ke museum malam hari."
+      }
+    },
+    {
+      "hanzi": "潜在",
+      "pinyin": "qiánzài",
+      "arti": "potensial; tersirat",
+      "contoh": {
+        "hanzi": "他是我们的潜在客户。",
+        "pinyin": "Tā shì wǒmen de qiánzài kèhù.",
+        "arti": "Dia calon pelanggan potensial kami."
+      }
+    },
+    {
+      "hanzi": "密封",
+      "pinyin": "mìfēng",
+      "arti": "menutup rapat; kedap",
+      "contoh": {
+        "hanzi": "食物要密封保存。",
+        "pinyin": "Shíwù yào mìfēng bǎocún.",
+        "arti": "Makanan harus disimpan tertutup rapat."
+      },
+      "audio": "kata/5bc6-5c01"
+    },
+    {
+      "hanzi": "秘方",
+      "pinyin": "mìfāng",
+      "arti": "resep rahasia",
+      "contoh": {
+        "hanzi": "这是奶奶的秘方。",
+        "pinyin": "Zhè shì nǎinai de mìfāng.",
+        "arti": "Ini resep rahasia nenek."
+      }
+    },
+    {
+      "hanzi": "秘诀",
+      "pinyin": "mìjué",
+      "arti": "kunci sukses",
+      "contoh": {
+        "hanzi": "她健康的秘诀是早睡。",
+        "pinyin": "Tā jiànkāng de mìjué shì zǎo shuì.",
+        "arti": "Kunci kesehatannya tidur lebih awal."
+      }
+    },
+    {
+      "hanzi": "诀窍",
+      "pinyin": "juéqiào",
+      "arti": "trik",
+      "contoh": {
+        "hanzi": "做饺子有诀窍。",
+        "pinyin": "Zuò jiǎozi yǒu juéqiào.",
+        "arti": "Membuat pangsit ada triknya."
+      }
+    },
+    {
+      "hanzi": "窍门",
+      "pinyin": "qiàomén",
+      "arti": "kiat praktis",
+      "contoh": {
+        "hanzi": "妈妈教了我一个省钱的窍门。",
+        "pinyin": "Māma jiāo le wǒ yí gè shěng qián de qiàomén.",
+        "arti": "Ibu mengajari saya kiat hemat uang."
+      }
+    },
+    {
+      "hanzi": "窃取",
+      "pinyin": "qièqǔ",
+      "arti": "mencuri (data, hasil)",
+      "contoh": {
+        "hanzi": "他窃取了公司的数据。",
+        "pinyin": "Tā qièqǔ le gōngsī de shùjù.",
+        "arti": "Dia mencuri data perusahaan."
+      },
+      "audio": "kata/7a83-53d6"
+    },
+    {
+      "hanzi": "偷窥",
+      "pinyin": "tōukuī",
+      "arti": "mengintip",
+      "contoh": {
+        "hanzi": "不要偷窥别人的手机。",
+        "pinyin": "Búyào tōukuī biérén de shǒujī.",
+        "arti": "Jangan mengintip ponsel orang lain."
+      }
+    },
+    {
+      "hanzi": "伪造",
+      "pinyin": "wěizào",
+      "arti": "memalsukan (dokumen, uang)",
+      "contoh": {
+        "hanzi": "他伪造了护照。",
+        "pinyin": "Tā wěizào le hùzhào.",
+        "arti": "Dia memalsukan paspor."
+      },
+      "audio": "kata/4f2a-9020"
+    },
+    {
+      "hanzi": "伪装",
+      "pinyin": "wěizhuāng",
+      "arti": "menyamar; samaran",
+      "contoh": {
+        "hanzi": "警察伪装成了顾客。",
+        "pinyin": "Jǐngchá wěizhuāng chéng le gùkè.",
+        "arti": "Polisi menyamar sebagai pelanggan."
+      }
+    },
+    {
+      "hanzi": "掩盖",
+      "pinyin": "yǎngài",
+      "arti": "menyelubungi (kebenaran)",
+      "contoh": {
+        "hanzi": "谎话掩盖不了事实。",
+        "pinyin": "Huǎnghuà yǎngài bù liǎo shìshí.",
+        "arti": "Kebohongan tidak bisa menyelubungi fakta."
+      },
+      "audio": "kata/63a9-76d6"
+    },
+    {
+      "hanzi": "掩护",
+      "pinyin": "yǎnhù",
+      "arti": "melindungi gerakan kawan",
+      "contoh": {
+        "hanzi": "你先走，我掩护你。",
+        "pinyin": "Nǐ xiān zǒu, wǒ yǎnhù nǐ.",
+        "arti": "Kamu jalan dulu, saya yang melindungi."
+      },
+      "audio": "kata/63a9-62a4"
+    },
+    {
+      "hanzi": "掩饰",
+      "pinyin": "yǎnshì",
+      "arti": "menyamarkan (perasaan, kesalahan)",
+      "contoh": {
+        "hanzi": "他用笑掩饰自己的紧张。",
+        "pinyin": "Tā yòng xiào yǎnshì zìjǐ de jǐnzhāng.",
+        "arti": "Dia menyamarkan kegugupannya dengan tawa."
+      },
+      "audio": "kata/63a9-9970"
+    }
+  ]
+}

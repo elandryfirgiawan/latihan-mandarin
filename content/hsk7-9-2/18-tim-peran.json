@@ -1,0 +1,372 @@
+{
+  "id": "tim-peran",
+  "judul": "Tim dan peran",
+  "ringkasan": "Memimpin, membantu, dan memikul tugas.",
+  "tataBahasa": [
+    {
+      "judul": "Menggantikan dengan 替",
+      "pola": "替 + orang + kata kerja",
+      "isi": "替 berarti melakukan sesuatu sebagai ganti orang lain atau atas nama orang itu.",
+      "contoh": [
+        {
+          "hanzi": "我替他去开会。",
+          "pinyin": "Wǒ tì tā qù kāihuì.",
+          "arti": "Saya rapat menggantikan dia."
+        },
+        {
+          "hanzi": "请替我谢谢你妈妈。",
+          "pinyin": "Qǐng tì wǒ xièxie nǐ māma.",
+          "arti": "Tolong sampaikan terima kasih saya kepada ibumu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "带头",
+      "pinyin": "dàitóu",
+      "arti": "memberi contoh; memelopori",
+      "contoh": {
+        "hanzi": "班长带头打扫教室。",
+        "pinyin": "Bānzhǎng dàitóu dǎsǎo jiàoshì.",
+        "arti": "Ketua kelas memelopori membersihkan kelas."
+      },
+      "audio": "kata/5e26-5934"
+    },
+    {
+      "hanzi": "带队",
+      "pinyin": "dàiduì",
+      "arti": "memimpin rombongan",
+      "contoh": {
+        "hanzi": "王老师带队去比赛。",
+        "pinyin": "Wáng lǎoshī dàiduì qù bǐsài.",
+        "arti": "Guru Wang memimpin rombongan ke lomba."
+      }
+    },
+    {
+      "hanzi": "代号",
+      "pinyin": "dàihào",
+      "arti": "nama sandi",
+      "contoh": {
+        "hanzi": "这个计划的代号是“春天”。",
+        "pinyin": "Zhège jìhuà de dàihào shì “Chūntiān”.",
+        "arti": "Nama sandi rencana ini “musim semi”."
+      },
+      "audio": "kata/4ee3-53f7"
+    },
+    {
+      "hanzi": "打下手",
+      "pinyin": "dǎ xiàshǒu",
+      "arti": "membantu sebagai asisten",
+      "contoh": {
+        "hanzi": "妈妈做饭，我打下手。",
+        "pinyin": "Māma zuò fàn, wǒ dǎ xiàshǒu.",
+        "arti": "Ibu memasak, saya membantu."
+      }
+    },
+    {
+      "hanzi": "后勤",
+      "pinyin": "hòuqín",
+      "arti": "logistik internal; urusan perbekalan",
+      "contoh": {
+        "hanzi": "他负责学校的后勤。",
+        "pinyin": "Tā fùzé xuéxiào de hòuqín.",
+        "arti": "Dia mengurus perbekalan sekolah."
+      },
+      "audio": "kata/540e-52e4"
+    },
+    {
+      "hanzi": "帮手",
+      "pinyin": "bāngshou",
+      "arti": "pembantu; tenaga bantuan",
+      "contoh": {
+        "hanzi": "店里需要一个帮手。",
+        "pinyin": "Diàn li xūyào yí gè bāngshou.",
+        "arti": "Toko membutuhkan seorang tenaga bantuan."
+      }
+    },
+    {
+      "hanzi": "搭档",
+      "pinyin": "dādàng",
+      "arti": "pasangan kerja; mitra",
+      "contoh": {
+        "hanzi": "他们是多年的搭档。",
+        "pinyin": "Tāmen shì duōnián de dādàng.",
+        "arti": "Mereka pasangan kerja bertahun-tahun."
+      }
+    },
+    {
+      "hanzi": "团员",
+      "pinyin": "tuányuán",
+      "arti": "anggota rombongan",
+      "contoh": {
+        "hanzi": "旅行团有二十名团员。",
+        "pinyin": "Lǚxíng tuán yǒu èrshí míng tuányuán.",
+        "arti": "Rombongan wisata punya dua puluh anggota."
+      },
+      "audio": "kata/56e2-5458"
+    },
+    {
+      "hanzi": "骨干",
+      "pinyin": "gǔgàn",
+      "arti": "tulang punggung (tim)",
+      "contoh": {
+        "hanzi": "她是公司的骨干。",
+        "pinyin": "Tā shì gōngsī de gǔgàn.",
+        "arti": "Dia tulang punggung perusahaan."
+      },
+      "audio": "kata/9aa8-5e72"
+    },
+    {
+      "hanzi": "主力",
+      "pinyin": "zhǔlì",
+      "arti": "pemain utama; kekuatan inti",
+      "contoh": {
+        "hanzi": "他是球队的主力。",
+        "pinyin": "Tā shì qiúduì de zhǔlì.",
+        "arti": "Dia pemain utama tim."
+      },
+      "audio": "kata/4e3b-529b"
+    },
+    {
+      "hanzi": "主编",
+      "pinyin": "zhǔbiān",
+      "arti": "pemimpin redaksi",
+      "contoh": {
+        "hanzi": "主编看了我的文章。",
+        "pinyin": "Zhǔbiān kàn le wǒ de wénzhāng.",
+        "arti": "Pemimpin redaksi membaca artikel saya."
+      },
+      "audio": "kata/4e3b-7f16"
+    },
+    {
+      "hanzi": "首席",
+      "pinyin": "shǒuxí",
+      "arti": "yang paling utama; kepala",
+      "contoh": {
+        "hanzi": "他是公司的首席设计师。",
+        "pinyin": "Tā shì gōngsī de shǒuxí shèjìshī.",
+        "arti": "Dia kepala desainer perusahaan."
+      },
+      "audio": "kata/9996-5e2d"
+    },
+    {
+      "hanzi": "助力",
+      "pinyin": "zhùlì",
+      "arti": "turut mendorong; bantuan",
+      "contoh": {
+        "hanzi": "新技术助力农业发展。",
+        "pinyin": "Xīn jìshù zhùlì nóngyè fāzhǎn.",
+        "arti": "Teknologi baru mendorong perkembangan pertanian."
+      }
+    },
+    {
+      "hanzi": "协同",
+      "pinyin": "xiétóng",
+      "arti": "bekerja terpadu",
+      "contoh": {
+        "hanzi": "各部门要协同工作。",
+        "pinyin": "Gè bùmén yào xiétóng gōngzuò.",
+        "arti": "Semua bagian harus bekerja terpadu."
+      }
+    },
+    {
+      "hanzi": "协作",
+      "pinyin": "xiézuò",
+      "arti": "kerja sama tim",
+      "contoh": {
+        "hanzi": "团队协作非常重要。",
+        "pinyin": "Tuánduì xiézuò fēicháng zhòngyào.",
+        "arti": "Kerja sama tim sangat penting."
+      },
+      "audio": "kata/534f-4f5c"
+    },
+    {
+      "hanzi": "携手",
+      "pinyin": "xiéshǒu",
+      "arti": "bergandengan tangan",
+      "contoh": {
+        "hanzi": "让我们携手努力。",
+        "pinyin": "Ràng wǒmen xiéshǒu nǔlì.",
+        "arti": "Mari kita bergandengan tangan berusaha."
+      }
+    },
+    {
+      "hanzi": "联手",
+      "pinyin": "liánshǒu",
+      "arti": "bersatu menghadapi",
+      "contoh": {
+        "hanzi": "两家公司联手开发新产品。",
+        "pinyin": "Liǎng jiā gōngsī liánshǒu kāifā xīn chǎnpǐn.",
+        "arti": "Kedua perusahaan bersatu mengembangkan produk baru."
+      }
+    },
+    {
+      "hanzi": "统筹",
+      "pinyin": "tǒngchóu",
+      "arti": "mengatur secara menyeluruh",
+      "contoh": {
+        "hanzi": "这件事由他统筹。",
+        "pinyin": "Zhè jiàn shì yóu tā tǒngchóu.",
+        "arti": "Urusan ini diatur menyeluruh olehnya."
+      },
+      "audio": "kata/7edf-7b79"
+    },
+    {
+      "hanzi": "筹",
+      "pinyin": "chóu",
+      "arti": "mengumpulkan (uang)",
+      "contoh": {
+        "hanzi": "他们在为病人筹钱。",
+        "pinyin": "Tāmen zài wèi bìngrén chóu qián.",
+        "arti": "Mereka sedang mengumpulkan uang untuk pasien."
+      },
+      "audio": "suku/chou2"
+    },
+    {
+      "hanzi": "筹办",
+      "pinyin": "chóubàn",
+      "arti": "mempersiapkan penyelenggaraan",
+      "contoh": {
+        "hanzi": "学校在筹办音乐会。",
+        "pinyin": "Xuéxiào zài chóubàn yīnyuèhuì.",
+        "arti": "Sekolah sedang mempersiapkan konser."
+      }
+    },
+    {
+      "hanzi": "筹划",
+      "pinyin": "chóuhuà",
+      "arti": "merancang kegiatan",
+      "contoh": {
+        "hanzi": "他们筹划了一次旅行。",
+        "pinyin": "Tāmen chóuhuà le yí cì lǚxíng.",
+        "arti": "Mereka merancang sebuah perjalanan."
+      }
+    },
+    {
+      "hanzi": "筹措",
+      "pinyin": "chóucuò",
+      "arti": "mengusahakan (dana)",
+      "contoh": {
+        "hanzi": "他在筹措学费。",
+        "pinyin": "Tā zài chóucuò xuéfèi.",
+        "arti": "Dia sedang mengusahakan biaya kuliah."
+      }
+    },
+    {
+      "hanzi": "牵头",
+      "pinyin": "qiāntóu",
+      "arti": "mengoordinasi; memprakarsai",
+      "contoh": {
+        "hanzi": "这个活动由学生会牵头。",
+        "pinyin": "Zhège huódòng yóu xuéshēnghuì qiāntóu.",
+        "arti": "Kegiatan ini diprakarsai organisasi siswa."
+      }
+    },
+    {
+      "hanzi": "参谋",
+      "pinyin": "cānmóu",
+      "arti": "penasihat; memberi saran",
+      "contoh": {
+        "hanzi": "买房子时，我请朋友当参谋。",
+        "pinyin": "Mǎi fángzi shí, wǒ qǐng péngyou dāng cānmóu.",
+        "arti": "Saat membeli rumah, saya meminta teman menjadi penasihat."
+      },
+      "audio": "kata/53c2-8c0b"
+    },
+    {
+      "hanzi": "主体",
+      "pinyin": "zhǔtǐ",
+      "arti": "bagian utama",
+      "contoh": {
+        "hanzi": "学生是学校的主体。",
+        "pinyin": "Xuésheng shì xuéxiào de zhǔtǐ.",
+        "arti": "Siswa adalah bagian utama sekolah."
+      },
+      "audio": "kata/4e3b-4f53"
+    },
+    {
+      "hanzi": "助威",
+      "pinyin": "zhùwēi",
+      "arti": "memberi semangat",
+      "contoh": {
+        "hanzi": "大家去给他助威。",
+        "pinyin": "Dàjiā qù gěi tā zhùwēi.",
+        "arti": "Semua pergi memberinya semangat."
+      }
+    },
+    {
+      "hanzi": "出面",
+      "pinyin": "chūmiàn",
+      "arti": "turun tangan atas nama pihak lain",
+      "contoh": {
+        "hanzi": "校长出面解决了问题。",
+        "pinyin": "Xiàozhǎng chūmiàn jiějué le wèntí.",
+        "arti": "Kepala sekolah turun tangan menyelesaikan masalah."
+      },
+      "audio": "kata/51fa-9762"
+    },
+    {
+      "hanzi": "担当",
+      "pinyin": "dāndāng",
+      "arti": "menerima tanggung jawab",
+      "contoh": {
+        "hanzi": "他很有担当。",
+        "pinyin": "Tā hěn yǒu dāndāng.",
+        "arti": "Dia orang yang bertanggung jawab."
+      }
+    },
+    {
+      "hanzi": "担负",
+      "pinyin": "dānfù",
+      "arti": "memikul (tugas, biaya)",
+      "contoh": {
+        "hanzi": "她一个人担负全家的生活。",
+        "pinyin": "Tā yí gè rén dānfù quán jiā de shēnghuó.",
+        "arti": "Dia memikul biaya hidup seluruh keluarga sendirian."
+      },
+      "audio": "kata/62c5-8d1f"
+    },
+    {
+      "hanzi": "肩负",
+      "pinyin": "jiānfù",
+      "arti": "mengemban",
+      "contoh": {
+        "hanzi": "青年肩负着国家的未来。",
+        "pinyin": "Qīngnián jiānfù zhe guójiā de wèilái.",
+        "arti": "Kaum muda mengemban masa depan negara."
+      }
+    },
+    {
+      "hanzi": "重任",
+      "pinyin": "zhòngrèn",
+      "arti": "tugas berat",
+      "contoh": {
+        "hanzi": "他接受了这个重任。",
+        "pinyin": "Tā jiēshòu le zhège zhòngrèn.",
+        "arti": "Dia menerima tugas berat ini."
+      }
+    },
+    {
+      "hanzi": "胜任",
+      "pinyin": "shèngrèn",
+      "arti": "mampu menjalankan tugas",
+      "contoh": {
+        "hanzi": "你一定能胜任这个工作。",
+        "pinyin": "Nǐ yídìng néng shèngrèn zhège gōngzuò.",
+        "arti": "Kamu pasti mampu menjalankan pekerjaan ini."
+      }
+    },
+    {
+      "hanzi": "担子",
+      "pinyin": "dànzi",
+      "arti": "beban tanggung jawab",
+      "contoh": {
+        "hanzi": "他肩上的担子很重。",
+        "pinyin": "Tā jiān shang de dànzi hěn zhòng.",
+        "arti": "Beban di pundaknya berat."
+      },
+      "audio": "kata/62c5-5b50"
+    }
+  ]
+}

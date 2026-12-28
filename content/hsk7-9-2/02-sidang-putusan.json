@@ -1,0 +1,354 @@
+{
+  "id": "sidang-putusan",
+  "judul": "Sidang dan putusan",
+  "ringkasan": "Perkara, pengadilan, dan pembelaan.",
+  "tataBahasa": [
+    {
+      "judul": "Karena … maka dengan 因…而",
+      "pola": "因 + sebab + 而 + akibat",
+      "isi": "Pola tulis ini menggabungkan sebab dan akibat dalam satu kalimat. Dalam percakapan dipakai 因为…所以.",
+      "contoh": [
+        {
+          "hanzi": "比赛因下雨而取消。",
+          "pinyin": "Bǐsài yīn xià yǔ ér qǔxiāo.",
+          "arti": "Pertandingan dibatalkan karena hujan."
+        },
+        {
+          "hanzi": "他因说假话而受到批评。",
+          "pinyin": "Tā yīn shuō jiǎhuà ér shòudào pīpíng.",
+          "arti": "Dia dikritik karena berkata bohong."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "案件",
+      "pinyin": "ànjiàn",
+      "arti": "perkara; kasus",
+      "contoh": {
+        "hanzi": "这个案件很复杂。",
+        "pinyin": "Zhège ànjiàn hěn fùzá.",
+        "arti": "Kasus ini rumit."
+      },
+      "audio": "kata/6848-4ef6"
+    },
+    {
+      "hanzi": "法庭",
+      "pinyin": "fǎtíng",
+      "arti": "ruang sidang; pengadilan",
+      "contoh": {
+        "hanzi": "他在法庭上说了真话。",
+        "pinyin": "Tā zài fǎtíng shang shuō le zhēnhuà.",
+        "arti": "Dia berkata jujur di pengadilan."
+      },
+      "audio": "kata/6cd5-5ead"
+    },
+    {
+      "hanzi": "开庭",
+      "pinyin": "kāitíng",
+      "arti": "memulai sidang",
+      "contoh": {
+        "hanzi": "案子下星期一开庭。",
+        "pinyin": "Ànzǐ xià xīngqīyī kāitíng.",
+        "arti": "Sidang kasusnya dimulai Senin depan."
+      }
+    },
+    {
+      "hanzi": "起诉",
+      "pinyin": "qǐsù",
+      "arti": "menggugat",
+      "contoh": {
+        "hanzi": "他决定起诉那家公司。",
+        "pinyin": "Tā juédìng qǐsù nà jiā gōngsī.",
+        "arti": "Dia memutuskan menggugat perusahaan itu."
+      },
+      "audio": "kata/8d77-8bc9"
+    },
+    {
+      "hanzi": "上诉",
+      "pinyin": "shàngsù",
+      "arti": "naik banding",
+      "contoh": {
+        "hanzi": "他不同意，要上诉。",
+        "pinyin": "Tā bù tóngyì, yào shàngsù.",
+        "arti": "Dia tidak setuju dan mau naik banding."
+      },
+      "audio": "kata/4e0a-8bc9"
+    },
+    {
+      "hanzi": "诉讼",
+      "pinyin": "sùsòng",
+      "arti": "proses hukum; litigasi",
+      "contoh": {
+        "hanzi": "这场诉讼花了两年。",
+        "pinyin": "Zhè chǎng sùsòng huā le liǎng nián.",
+        "arti": "Proses hukum ini memakan dua tahun."
+      },
+      "audio": "kata/8bc9-8bbc"
+    },
+    {
+      "hanzi": "申诉",
+      "pinyin": "shēnsù",
+      "arti": "mengajukan keberatan",
+      "contoh": {
+        "hanzi": "学生可以向学校申诉。",
+        "pinyin": "Xuésheng kěyǐ xiàng xuéxiào shēnsù.",
+        "arti": "Siswa boleh mengajukan keberatan kepada sekolah."
+      }
+    },
+    {
+      "hanzi": "控告",
+      "pinyin": "kònggào",
+      "arti": "mengadukan; menuduh secara hukum",
+      "contoh": {
+        "hanzi": "她控告老板不发工资。",
+        "pinyin": "Tā kònggào lǎobǎn bù fā gōngzī.",
+        "arti": "Dia mengadukan bosnya karena tidak membayar gaji."
+      }
+    },
+    {
+      "hanzi": "指控",
+      "pinyin": "zhǐkòng",
+      "arti": "tuduhan; mendakwa",
+      "contoh": {
+        "hanzi": "他不承认这些指控。",
+        "pinyin": "Tā bù chéngrèn zhèxiē zhǐkòng.",
+        "arti": "Dia tidak mengakui tuduhan ini."
+      }
+    },
+    {
+      "hanzi": "告状",
+      "pinyin": "gàozhuàng",
+      "arti": "mengadu (ke atasan)",
+      "contoh": {
+        "hanzi": "弟弟又去向妈妈告状了。",
+        "pinyin": "Dìdi yòu qù xiàng māma gàozhuàng le.",
+        "arti": "Adik mengadu lagi kepada Ibu."
+      },
+      "audio": "kata/544a-72b6"
+    },
+    {
+      "hanzi": "原告",
+      "pinyin": "yuángào",
+      "arti": "penggugat",
+      "contoh": {
+        "hanzi": "原告今天没来。",
+        "pinyin": "Yuángào jīntiān méi lái.",
+        "arti": "Penggugat tidak datang hari ini."
+      },
+      "audio": "kata/539f-544a"
+    },
+    {
+      "hanzi": "被告",
+      "pinyin": "bèigào",
+      "arti": "terdakwa; tergugat",
+      "contoh": {
+        "hanzi": "被告有两位律师。",
+        "pinyin": "Bèigào yǒu liǎng wèi lǜshī.",
+        "arti": "Terdakwa punya dua pengacara."
+      },
+      "audio": "kata/88ab-544a"
+    },
+    {
+      "hanzi": "证人",
+      "pinyin": "zhèngrén",
+      "arti": "saksi",
+      "contoh": {
+        "hanzi": "警察找到了一个证人。",
+        "pinyin": "Jǐngchá zhǎodào le yí gè zhèngrén.",
+        "arti": "Polisi menemukan seorang saksi."
+      }
+    },
+    {
+      "hanzi": "做证",
+      "pinyin": "zuòzhèng",
+      "arti": "bersaksi",
+      "contoh": {
+        "hanzi": "你愿意为他做证吗？",
+        "pinyin": "Nǐ yuànyì wèi tā zuòzhèng ma?",
+        "arti": "Kamu mau bersaksi untuknya?"
+      }
+    },
+    {
+      "hanzi": "物证",
+      "pinyin": "wùzhèng",
+      "arti": "barang bukti",
+      "contoh": {
+        "hanzi": "这把刀是重要的物证。",
+        "pinyin": "Zhè bǎ dāo shì zhòngyào de wùzhèng.",
+        "arti": "Pisau ini barang bukti penting."
+      }
+    },
+    {
+      "hanzi": "确凿",
+      "pinyin": "quèzáo",
+      "arti": "tak terbantahkan",
+      "contoh": {
+        "hanzi": "证据确凿，他只好承认。",
+        "pinyin": "Zhèngjù quèzáo, tā zhǐhǎo chéngrèn.",
+        "arti": "Buktinya tak terbantahkan, dia terpaksa mengaku."
+      },
+      "audio": "kata/786e-51ff"
+    },
+    {
+      "hanzi": "判决",
+      "pinyin": "pànjué",
+      "arti": "vonis; putusan hakim",
+      "contoh": {
+        "hanzi": "大家都在等判决。",
+        "pinyin": "Dàjiā dōu zài děng pànjué.",
+        "arti": "Semua orang menunggu vonis."
+      },
+      "audio": "kata/5224-51b3"
+    },
+    {
+      "hanzi": "裁决",
+      "pinyin": "cáijué",
+      "arti": "keputusan resmi pihak berwenang",
+      "contoh": {
+        "hanzi": "双方都接受了这个裁决。",
+        "pinyin": "Shuāngfāng dōu jiēshòu le zhège cáijué.",
+        "arti": "Kedua pihak menerima keputusan ini."
+      },
+      "audio": "kata/88c1-51b3"
+    },
+    {
+      "hanzi": "裁定",
+      "pinyin": "cáidìng",
+      "arti": "penetapan pengadilan",
+      "contoh": {
+        "hanzi": "法院裁定合同没有效果。",
+        "pinyin": "Fǎyuàn cáidìng hétóng méi yǒu xiàoguǒ.",
+        "arti": "Pengadilan menetapkan kontrak itu tidak berlaku."
+      }
+    },
+    {
+      "hanzi": "审理",
+      "pinyin": "shěnlǐ",
+      "arti": "menyidangkan; memeriksa perkara",
+      "contoh": {
+        "hanzi": "法院正在审理这个案子。",
+        "pinyin": "Fǎyuàn zhèngzài shěnlǐ zhège ànzǐ.",
+        "arti": "Pengadilan sedang menyidangkan kasus ini."
+      },
+      "audio": "kata/5ba1-7406"
+    },
+    {
+      "hanzi": "审判",
+      "pinyin": "shěnpàn",
+      "arti": "mengadili",
+      "contoh": {
+        "hanzi": "他正在接受审判。",
+        "pinyin": "Tā zhèngzài jiēshòu shěnpàn.",
+        "arti": "Dia sedang diadili."
+      },
+      "audio": "kata/5ba1-5224"
+    },
+    {
+      "hanzi": "判处",
+      "pinyin": "pànchǔ",
+      "arti": "menjatuhi hukuman",
+      "contoh": {
+        "hanzi": "他被判处五年。",
+        "pinyin": "Tā bèi pànchǔ wǔ nián.",
+        "arti": "Dia dijatuhi hukuman lima tahun."
+      },
+      "audio": "kata/5224-5904"
+    },
+    {
+      "hanzi": "判定",
+      "pinyin": "pàndìng",
+      "arti": "memutuskan (berdasarkan penilaian)",
+      "contoh": {
+        "hanzi": "很难判定谁对谁错。",
+        "pinyin": "Hěn nán pàndìng shéi duì shéi cuò.",
+        "arti": "Sulit memutuskan siapa benar siapa salah."
+      },
+      "audio": "kata/5224-5b9a"
+    },
+    {
+      "hanzi": "仲裁",
+      "pinyin": "zhòngcái",
+      "arti": "arbitrase",
+      "contoh": {
+        "hanzi": "他们申请了仲裁。",
+        "pinyin": "Tāmen shēnqǐng le zhòngcái.",
+        "arti": "Mereka mengajukan arbitrase."
+      }
+    },
+    {
+      "hanzi": "调解",
+      "pinyin": "tiáojiě",
+      "arti": "mendamaikan; mediasi",
+      "contoh": {
+        "hanzi": "邻居之间的问题可以调解。",
+        "pinyin": "Línjū zhījiān de wèntí kěyǐ tiáojiě.",
+        "arti": "Masalah antartetangga bisa dimediasi."
+      },
+      "audio": "kata/8c03-89e3"
+    },
+    {
+      "hanzi": "索赔",
+      "pinyin": "suǒpéi",
+      "arti": "menuntut ganti rugi",
+      "contoh": {
+        "hanzi": "乘客向航空公司索赔。",
+        "pinyin": "Chéngkè xiàng hángkōng gōngsī suǒpéi.",
+        "arti": "Penumpang menuntut ganti rugi kepada maskapai."
+      }
+    },
+    {
+      "hanzi": "辩护",
+      "pinyin": "biànhù",
+      "arti": "membela (terdakwa)",
+      "contoh": {
+        "hanzi": "律师为他辩护。",
+        "pinyin": "Lǜshī wèi tā biànhù.",
+        "arti": "Pengacara membelanya."
+      },
+      "audio": "kata/8fa9-62a4"
+    },
+    {
+      "hanzi": "立案",
+      "pinyin": "lì'àn",
+      "arti": "mendaftarkan perkara",
+      "contoh": {
+        "hanzi": "警察已经立案了。",
+        "pinyin": "Jǐngchá yǐjīng lì'àn le.",
+        "arti": "Polisi sudah mendaftarkan perkaranya."
+      }
+    },
+    {
+      "hanzi": "受理",
+      "pinyin": "shòulǐ",
+      "arti": "menerima untuk diproses",
+      "contoh": {
+        "hanzi": "法院没受理这个案子。",
+        "pinyin": "Fǎyuàn méi shòulǐ zhège ànzǐ.",
+        "arti": "Pengadilan tidak menerima kasus ini."
+      }
+    },
+    {
+      "hanzi": "驳回",
+      "pinyin": "bóhuí",
+      "arti": "menolak (permohonan)",
+      "contoh": {
+        "hanzi": "他的申请被驳回了。",
+        "pinyin": "Tā de shēnqǐng bèi bóhuí le.",
+        "arti": "Permohonannya ditolak."
+      }
+    },
+    {
+      "hanzi": "刑事",
+      "pinyin": "xíngshì",
+      "arti": "bersifat pidana",
+      "contoh": {
+        "hanzi": "这是一起刑事案件。",
+        "pinyin": "Zhè shì yì qǐ xíngshì ànjiàn.",
+        "arti": "Ini kasus pidana."
+      },
+      "audio": "kata/5211-4e8b"
+    }
+  ]
+}

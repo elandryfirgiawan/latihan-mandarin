@@ -1,0 +1,379 @@
+{
+  "id": "lalu-lintas-orang",
+  "judul": "Lalu lintas orang",
+  "ringkasan": "Berangkat, berbaris, dan mencari jalan.",
+  "tataBahasa": [
+    {
+      "judul": "Susul-menyusul dengan 一…接一…",
+      "pola": "一 + penggolong + 接 + 一 + penggolong + 地",
+      "isi": "Pola ini menggambarkan hal yang datang beruntun.",
+      "contoh": [
+        {
+          "hanzi": "客人一个接一个地来了。",
+          "pinyin": "Kèrén yí gè jiē yí gè de lái le.",
+          "arti": "Tamu datang satu demi satu."
+        },
+        {
+          "hanzi": "车一辆接一辆地开过去。",
+          "pinyin": "Chē yí liàng jiē yí liàng de kāi guòqù.",
+          "arti": "Mobil lewat susul-menyusul."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "奔波",
+      "pinyin": "bēnbō",
+      "arti": "sibuk ke sana kemari",
+      "contoh": {
+        "hanzi": "他为工作到处奔波。",
+        "pinyin": "Tā wèi gōngzuò dàochù bēnbō.",
+        "arti": "Dia sibuk ke sana kemari demi pekerjaan."
+      }
+    },
+    {
+      "hanzi": "奔驰",
+      "pinyin": "bēnchí",
+      "arti": "melaju kencang",
+      "contoh": {
+        "hanzi": "火车在草原上奔驰。",
+        "pinyin": "Huǒchē zài cǎoyuán shang bēnchí.",
+        "arti": "Kereta melaju kencang di padang rumput."
+      },
+      "audio": "kata/5954-9a70"
+    },
+    {
+      "hanzi": "奔赴",
+      "pinyin": "bēnfù",
+      "arti": "bergegas menuju (tugas)",
+      "contoh": {
+        "hanzi": "医生们奔赴灾区。",
+        "pinyin": "Yīshēng men bēnfù zāiqū.",
+        "arti": "Para dokter bergegas ke daerah bencana."
+      }
+    },
+    {
+      "hanzi": "赶赴",
+      "pinyin": "gǎnfù",
+      "arti": "segera pergi ke",
+      "contoh": {
+        "hanzi": "警察马上赶赴现场。",
+        "pinyin": "Jǐngchá mǎshàng gǎnfù xiànchǎng.",
+        "arti": "Polisi segera pergi ke tempat kejadian."
+      }
+    },
+    {
+      "hanzi": "起步",
+      "pinyin": "qǐbù",
+      "arti": "mulai melangkah; tahap awal",
+      "contoh": {
+        "hanzi": "他的公司刚起步。",
+        "pinyin": "Tā de gōngsī gāng qǐbù.",
+        "arti": "Perusahaannya baru mulai."
+      }
+    },
+    {
+      "hanzi": "掉头",
+      "pinyin": "diàotóu",
+      "arti": "putar balik",
+      "contoh": {
+        "hanzi": "前面可以掉头。",
+        "pinyin": "Qiánmiàn kěyǐ diàotóu.",
+        "arti": "Di depan bisa putar balik."
+      }
+    },
+    {
+      "hanzi": "掉队",
+      "pinyin": "diàoduì",
+      "arti": "tertinggal dari rombongan",
+      "contoh": {
+        "hanzi": "快点儿，别掉队！",
+        "pinyin": "Kuàidiǎnr, bié diàoduì!",
+        "arti": "Cepat, jangan tertinggal!"
+      }
+    },
+    {
+      "hanzi": "停放",
+      "pinyin": "tíngfàng",
+      "arti": "memarkir",
+      "contoh": {
+        "hanzi": "这里不能停放自行车。",
+        "pinyin": "Zhèlǐ bùnéng tíngfàng zìxíngchē.",
+        "arti": "Di sini tidak boleh memarkir sepeda."
+      }
+    },
+    {
+      "hanzi": "停顿",
+      "pinyin": "tíngdùn",
+      "arti": "jeda; berhenti sebentar",
+      "contoh": {
+        "hanzi": "他停顿了一下，又继续说。",
+        "pinyin": "Tā tíngdùn le yíxià, yòu jìxù shuō.",
+        "arti": "Dia berhenti sebentar, lalu melanjutkan bicara."
+      },
+      "audio": "kata/505c-987f"
+    },
+    {
+      "hanzi": "行列",
+      "pinyin": "hángliè",
+      "arti": "barisan",
+      "contoh": {
+        "hanzi": "她加入了志愿者的行列。",
+        "pinyin": "Tā jiārù le zhìyuànzhě de hángliè.",
+        "arti": "Dia bergabung ke barisan sukarelawan."
+      },
+      "audio": "kata/884c-5217"
+    },
+    {
+      "hanzi": "徐徐",
+      "pinyin": "xúxú",
+      "arti": "perlahan-lahan (tulis)",
+      "contoh": {
+        "hanzi": "火车徐徐开动。",
+        "pinyin": "Huǒchē xúxú kāidòng.",
+        "arti": "Kereta perlahan-lahan bergerak."
+      },
+      "audio": "kata/5f90-5f90"
+    },
+    {
+      "hanzi": "直至",
+      "pinyin": "zhízhì",
+      "arti": "sampai (waktu tertentu)",
+      "contoh": {
+        "hanzi": "他一直工作直至半夜。",
+        "pinyin": "Tā yìzhí gōngzuò zhízhì bànyè.",
+        "arti": "Dia bekerja terus sampai tengah malam."
+      },
+      "audio": "kata/76f4-81f3"
+    },
+    {
+      "hanzi": "登陆",
+      "pinyin": "dēnglù",
+      "arti": "mendarat (badai, kapal); log masuk",
+      "contoh": {
+        "hanzi": "台风今晚登陆。",
+        "pinyin": "Táifēng jīnwǎn dēnglù.",
+        "arti": "Topan mendarat malam ini."
+      },
+      "audio": "kata/767b-9646"
+    },
+    {
+      "hanzi": "巡回",
+      "pinyin": "xúnhuí",
+      "arti": "berkeliling (pentas)",
+      "contoh": {
+        "hanzi": "乐队在全国巡回演出。",
+        "pinyin": "Yuèduì zài quán guó xúnhuí yǎnchū.",
+        "arti": "Band itu pentas berkeliling negeri."
+      }
+    },
+    {
+      "hanzi": "巡视",
+      "pinyin": "xúnshì",
+      "arti": "inspeksi keliling",
+      "contoh": {
+        "hanzi": "校长在巡视教室。",
+        "pinyin": "Xiàozhǎng zài xúnshì jiàoshì.",
+        "arti": "Kepala sekolah berkeliling memeriksa kelas."
+      }
+    },
+    {
+      "hanzi": "出走",
+      "pinyin": "chūzǒu",
+      "arti": "minggat",
+      "contoh": {
+        "hanzi": "她生气离家出走了。",
+        "pinyin": "Tā shēngqì lí jiā chūzǒu le.",
+        "arti": "Dia marah lalu minggat dari rumah."
+      }
+    },
+    {
+      "hanzi": "出动",
+      "pinyin": "chūdòng",
+      "arti": "dikerahkan",
+      "contoh": {
+        "hanzi": "消防车已经出动了。",
+        "pinyin": "Xiāofángchē yǐjīng chūdòng le.",
+        "arti": "Mobil pemadam sudah dikerahkan."
+      },
+      "audio": "kata/51fa-52a8"
+    },
+    {
+      "hanzi": "入场",
+      "pinyin": "rùchǎng",
+      "arti": "masuk arena",
+      "contoh": {
+        "hanzi": "观众开始入场了。",
+        "pinyin": "Guānzhòng kāishǐ rùchǎng le.",
+        "arti": "Penonton mulai masuk."
+      }
+    },
+    {
+      "hanzi": "入场券",
+      "pinyin": "rùchǎngquàn",
+      "arti": "karcis masuk",
+      "contoh": {
+        "hanzi": "我有两张入场券。",
+        "pinyin": "Wǒ yǒu liǎng zhāng rùchǎngquàn.",
+        "arti": "Saya punya dua karcis masuk."
+      }
+    },
+    {
+      "hanzi": "客流",
+      "pinyin": "kèliú",
+      "arti": "arus penumpang",
+      "contoh": {
+        "hanzi": "周末地铁的客流很大。",
+        "pinyin": "Zhōumò dìtiě de kèliú hěn dà.",
+        "arti": "Arus penumpang kereta bawah tanah akhir pekan besar."
+      }
+    },
+    {
+      "hanzi": "人次",
+      "pinyin": "réncì",
+      "arti": "jumlah kunjungan orang",
+      "contoh": {
+        "hanzi": "今天来了三万人次。",
+        "pinyin": "Jīntiān lái le sānwàn réncì.",
+        "arti": "Hari ini ada tiga puluh ribu kunjungan."
+      }
+    },
+    {
+      "hanzi": "走弯路",
+      "pinyin": "zǒu wānlù",
+      "arti": "menempuh jalan yang salah",
+      "contoh": {
+        "hanzi": "他的经验让我少走弯路。",
+        "pinyin": "Tā de jīngyàn ràng wǒ shǎo zǒu wānlù.",
+        "arti": "Pengalamannya membuat saya tidak banyak salah jalan."
+      },
+      "audio": "kata/8d70-5f2f-8def"
+    },
+    {
+      "hanzi": "走投无路",
+      "pinyin": "zǒutóu-wúlù",
+      "arti": "tak punya jalan keluar",
+      "contoh": {
+        "hanzi": "他走投无路，只好借钱。",
+        "pinyin": "Tā zǒutóu-wúlù, zhǐhǎo jiè qián.",
+        "arti": "Dia tak punya jalan keluar dan terpaksa berutang."
+      }
+    },
+    {
+      "hanzi": "迎面",
+      "pinyin": "yíngmiàn",
+      "arti": "dari arah depan",
+      "contoh": {
+        "hanzi": "一辆车迎面开来。",
+        "pinyin": "Yí liàng chē yíngmiàn kāi lái.",
+        "arti": "Sebuah mobil datang dari arah depan."
+      },
+      "audio": "kata/8fce-9762"
+    },
+    {
+      "hanzi": "接轨",
+      "pinyin": "jiēguǐ",
+      "arti": "menyambung rel; menyesuaikan standar",
+      "contoh": {
+        "hanzi": "我们的标准要跟国际接轨。",
+        "pinyin": "Wǒmen de biāozhǔn yào gēn guójì jiēguǐ.",
+        "arti": "Standar kita harus menyesuaikan dengan internasional."
+      }
+    },
+    {
+      "hanzi": "川流不息",
+      "pinyin": "chuānliú-bùxī",
+      "arti": "mengalir tak putus (orang, mobil)",
+      "contoh": {
+        "hanzi": "街上的车川流不息。",
+        "pinyin": "Jiē shang de chē chuānliú-bùxī.",
+        "arti": "Mobil di jalan mengalir tak putus."
+      },
+      "audio": "kata/5ddd-6d41-4e0d-606f"
+    },
+    {
+      "hanzi": "络绎不绝",
+      "pinyin": "luòyì-bùjué",
+      "arti": "berdatangan tanpa henti",
+      "contoh": {
+        "hanzi": "来参观的人络绎不绝。",
+        "pinyin": "Lái cānguān de rén luòyì-bùjué.",
+        "arti": "Pengunjung berdatangan tanpa henti."
+      }
+    },
+    {
+      "hanzi": "捷径",
+      "pinyin": "jiéjìng",
+      "arti": "jalan pintas",
+      "contoh": {
+        "hanzi": "学习没有捷径。",
+        "pinyin": "Xuéxí méi yǒu jiéjìng.",
+        "arti": "Belajar tidak ada jalan pintasnya."
+      }
+    },
+    {
+      "hanzi": "路径",
+      "pinyin": "lùjìng",
+      "arti": "jalur; lintasan berkas",
+      "contoh": {
+        "hanzi": "请选择文件的路径。",
+        "pinyin": "Qǐng xuǎnzé wénjiàn de lùjìng.",
+        "arti": "Pilih lintasan berkasnya."
+      }
+    },
+    {
+      "hanzi": "路子",
+      "pinyin": "lùzi",
+      "arti": "cara; jalan (mencapai sesuatu)",
+      "contoh": {
+        "hanzi": "他的路子很多。",
+        "pinyin": "Tā de lùzi hěn duō.",
+        "arti": "Dia punya banyak cara."
+      },
+      "audio": "kata/8def-5b50"
+    },
+    {
+      "hanzi": "卧铺",
+      "pinyin": "wòpù",
+      "arti": "tempat tidur di kereta",
+      "contoh": {
+        "hanzi": "我买了一张卧铺票。",
+        "pinyin": "Wǒ mǎi le yì zhāng wòpù piào.",
+        "arti": "Saya membeli tiket tempat tidur kereta."
+      }
+    },
+    {
+      "hanzi": "床位",
+      "pinyin": "chuángwèi",
+      "arti": "kapasitas ranjang",
+      "contoh": {
+        "hanzi": "医院没有床位了。",
+        "pinyin": "Yīyuàn méi yǒu chuángwèi le.",
+        "arti": "Rumah sakit sudah tidak punya ranjang."
+      },
+      "audio": "kata/5e8a-4f4d"
+    },
+    {
+      "hanzi": "导航",
+      "pinyin": "dǎoháng",
+      "arti": "navigasi",
+      "contoh": {
+        "hanzi": "我用手机导航找到了你家。",
+        "pinyin": "Wǒ yòng shǒujī dǎoháng zhǎodào le nǐ jiā.",
+        "arti": "Saya menemukan rumahmu dengan navigasi ponsel."
+      },
+      "audio": "kata/5bfc-822a"
+    },
+    {
+      "hanzi": "避让",
+      "pinyin": "bìràng",
+      "arti": "memberi jalan; menyingkir",
+      "contoh": {
+        "hanzi": "车辆要避让行人。",
+        "pinyin": "Chēliàng yào bìràng xíngrén.",
+        "arti": "Kendaraan harus memberi jalan kepada pejalan kaki."
+      }
+    }
+  ]
+}

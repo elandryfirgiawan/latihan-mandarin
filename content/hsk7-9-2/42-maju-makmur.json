@@ -1,0 +1,354 @@
+{
+  "id": "maju-makmur",
+  "judul": "Maju dan makmur",
+  "ringkasan": "Bangkit, tumbuh subur, dan diperbarui.",
+  "tataBahasa": [
+    {
+      "judul": "Berada dalam keadaan dengan 处于",
+      "pola": "处于 + keadaan atau tahap",
+      "isi": "处于 dipakai untuk kondisi atau tahap, bukan tempat.",
+      "contoh": [
+        {
+          "hanzi": "经济处于发展阶段。",
+          "pinyin": "Jīngjì chǔyú fāzhǎn jiēduàn.",
+          "arti": "Ekonomi berada pada tahap berkembang."
+        },
+        {
+          "hanzi": "他处于危险之中。",
+          "pinyin": "Tā chǔyú wēixiǎn zhīzhōng.",
+          "arti": "Dia berada dalam bahaya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "兴隆",
+      "pinyin": "xīnglóng",
+      "arti": "laris (usaha)",
+      "contoh": {
+        "hanzi": "祝你们生意兴隆！",
+        "pinyin": "Zhù nǐmen shēngyi xīnglóng!",
+        "arti": "Semoga usaha kalian laris!"
+      }
+    },
+    {
+      "hanzi": "兴盛",
+      "pinyin": "xīngshèng",
+      "arti": "jaya; berkembang pesat (budaya, usaha)",
+      "contoh": {
+        "hanzi": "那时候这里的贸易很兴盛。",
+        "pinyin": "Nà shíhou zhèlǐ de màoyì hěn xīngshèng.",
+        "arti": "Waktu itu perdagangan di sini jaya."
+      }
+    },
+    {
+      "hanzi": "兴旺",
+      "pinyin": "xīngwàng",
+      "arti": "makmur berkembang",
+      "contoh": {
+        "hanzi": "他们的家族越来越兴旺。",
+        "pinyin": "Tāmen de jiāzú yuèláiyuè xīngwàng.",
+        "arti": "Keluarga besar mereka makin makmur."
+      },
+      "audio": "kata/5174-65fa"
+    },
+    {
+      "hanzi": "昌盛",
+      "pinyin": "chāngshèng",
+      "arti": "sejahtera (negara)",
+      "contoh": {
+        "hanzi": "人民希望国家昌盛。",
+        "pinyin": "Rénmín xīwàng guójiā chāngshèng.",
+        "arti": "Rakyat berharap negaranya sejahtera."
+      },
+      "audio": "kata/660c-76db"
+    },
+    {
+      "hanzi": "旺盛",
+      "pinyin": "wàngshèng",
+      "arti": "subur; penuh tenaga",
+      "contoh": {
+        "hanzi": "他的精力非常旺盛。",
+        "pinyin": "Tā de jīnglì fēicháng wàngshèng.",
+        "arti": "Tenaganya melimpah."
+      }
+    },
+    {
+      "hanzi": "旺",
+      "pinyin": "wàng",
+      "arti": "menyala besar; ramai",
+      "contoh": {
+        "hanzi": "火烧得很旺。",
+        "pinyin": "Huǒ shāo de hěn wàng.",
+        "arti": "Apinya menyala besar."
+      },
+      "audio": "suku/wang4"
+    },
+    {
+      "hanzi": "繁华",
+      "pinyin": "fánhuá",
+      "arti": "ramai dan makmur (kota)",
+      "contoh": {
+        "hanzi": "这是上海最繁华的街。",
+        "pinyin": "Zhè shì Shànghǎi zuì fánhuá de jiē.",
+        "arti": "Ini jalan paling ramai di Shanghai."
+      },
+      "audio": "kata/7e41-534e"
+    },
+    {
+      "hanzi": "蓬勃",
+      "pinyin": "péngbó",
+      "arti": "bergairah; tumbuh pesat",
+      "contoh": {
+        "hanzi": "旅游业蓬勃发展。",
+        "pinyin": "Lǚyóu yè péngbó fāzhǎn.",
+        "arti": "Industri wisata tumbuh pesat."
+      },
+      "audio": "kata/84ec-52c3"
+    },
+    {
+      "hanzi": "崛起",
+      "pinyin": "juéqǐ",
+      "arti": "bangkit menjadi kuat",
+      "contoh": {
+        "hanzi": "一个新的城市正在崛起。",
+        "pinyin": "Yí gè xīn de chéngshì zhèngzài juéqǐ.",
+        "arti": "Sebuah kota baru sedang bangkit."
+      }
+    },
+    {
+      "hanzi": "飞跃",
+      "pinyin": "fēiyuè",
+      "arti": "lompatan besar",
+      "contoh": {
+        "hanzi": "这是技术上的一次飞跃。",
+        "pinyin": "Zhè shì jìshù shang de yí cì fēiyuè.",
+        "arti": "Ini sebuah lompatan besar teknologi."
+      },
+      "audio": "kata/98de-8dc3"
+    },
+    {
+      "hanzi": "振兴",
+      "pinyin": "zhènxīng",
+      "arti": "menghidupkan kembali",
+      "contoh": {
+        "hanzi": "政府想振兴农村。",
+        "pinyin": "Zhèngfǔ xiǎng zhènxīng nóngcūn.",
+        "arti": "Pemerintah ingin menghidupkan kembali desa."
+      },
+      "audio": "kata/632f-5174"
+    },
+    {
+      "hanzi": "复兴",
+      "pinyin": "fùxīng",
+      "arti": "kebangkitan kembali",
+      "contoh": {
+        "hanzi": "这是传统文化的复兴。",
+        "pinyin": "Zhè shì chuántǒng wénhuà de fùxīng.",
+        "arti": "Ini kebangkitan kembali budaya tradisional."
+      },
+      "audio": "kata/590d-5174"
+    },
+    {
+      "hanzi": "富强",
+      "pinyin": "fùqiáng",
+      "arti": "kaya dan kuat (negara)",
+      "contoh": {
+        "hanzi": "我们希望国家富强。",
+        "pinyin": "Wǒmen xīwàng guójiā fùqiáng.",
+        "arti": "Kami berharap negara kaya dan kuat."
+      },
+      "audio": "kata/5bcc-5f3a"
+    },
+    {
+      "hanzi": "壮大",
+      "pinyin": "zhuàngdà",
+      "arti": "bertambah besar dan kuat",
+      "contoh": {
+        "hanzi": "我们的队伍不断壮大。",
+        "pinyin": "Wǒmen de duìwu búduàn zhuàngdà.",
+        "arti": "Pasukan kami terus bertambah besar."
+      },
+      "audio": "kata/58ee-5927"
+    },
+    {
+      "hanzi": "壮",
+      "pinyin": "zhuàng",
+      "arti": "kekar",
+      "contoh": {
+        "hanzi": "他长得又高又壮。",
+        "pinyin": "Tā zhǎng de yòu gāo yòu zhuàng.",
+        "arti": "Dia tinggi dan kekar."
+      },
+      "audio": "suku/zhuang4"
+    },
+    {
+      "hanzi": "腾",
+      "pinyin": "téng",
+      "arti": "mengosongkan (tempat, waktu)",
+      "contoh": {
+        "hanzi": "请腾一个座位给老人。",
+        "pinyin": "Qǐng téng yí gè zuòwèi gěi lǎorén.",
+        "arti": "Tolong kosongkan satu tempat duduk untuk orang tua."
+      },
+      "audio": "suku/teng2"
+    },
+    {
+      "hanzi": "盛行",
+      "pinyin": "shèngxíng",
+      "arti": "sedang marak",
+      "contoh": {
+        "hanzi": "这种舞在年轻人中盛行。",
+        "pinyin": "Zhè zhǒng wǔ zài niánqīngrén zhōng shèngxíng.",
+        "arti": "Tarian ini marak di kalangan anak muda."
+      },
+      "audio": "kata/76db-884c"
+    },
+    {
+      "hanzi": "盛产",
+      "pinyin": "shèngchǎn",
+      "arti": "banyak menghasilkan",
+      "contoh": {
+        "hanzi": "这个地方盛产茶叶。",
+        "pinyin": "Zhège dìfang shèngchǎn cháyè.",
+        "arti": "Daerah ini banyak menghasilkan teh."
+      },
+      "audio": "kata/76db-4ea7"
+    },
+    {
+      "hanzi": "日新月异",
+      "pinyin": "rìxīn-yuèyì",
+      "arti": "berubah pesat dari hari ke hari",
+      "contoh": {
+        "hanzi": "科技发展日新月异。",
+        "pinyin": "Kējì fāzhǎn rìxīn-yuèyì.",
+        "arti": "Teknologi berkembang pesat dari hari ke hari."
+      }
+    },
+    {
+      "hanzi": "与时俱进",
+      "pinyin": "yǔshí-jùjìn",
+      "arti": "maju mengikuti zaman",
+      "contoh": {
+        "hanzi": "老师也要与时俱进。",
+        "pinyin": "Lǎoshī yě yào yǔshí-jùjìn.",
+        "arti": "Guru pun harus maju mengikuti zaman."
+      }
+    },
+    {
+      "hanzi": "欣欣向荣",
+      "pinyin": "xīnxīn-xiàngróng",
+      "arti": "tumbuh makmur dan semarak",
+      "contoh": {
+        "hanzi": "这座小城欣欣向荣。",
+        "pinyin": "Zhè zuò xiǎochéng xīnxīn-xiàngróng.",
+        "arti": "Kota kecil ini tumbuh makmur."
+      },
+      "audio": "kata/6b23-6b23-5411-8363"
+    },
+    {
+      "hanzi": "朝气蓬勃",
+      "pinyin": "zhāoqì-péngbó",
+      "arti": "penuh semangat muda",
+      "contoh": {
+        "hanzi": "孩子们个个朝气蓬勃。",
+        "pinyin": "Háizi men gègè zhāoqì-péngbó.",
+        "arti": "Setiap anak penuh semangat muda."
+      },
+      "audio": "kata/671d-6c14-84ec-52c3"
+    },
+    {
+      "hanzi": "茁壮",
+      "pinyin": "zhuózhuàng",
+      "arti": "tumbuh kokoh dan sehat",
+      "contoh": {
+        "hanzi": "小树茁壮成长。",
+        "pinyin": "Xiǎo shù zhuózhuàng chéngzhǎng.",
+        "arti": "Pohon kecil itu tumbuh kokoh."
+      }
+    },
+    {
+      "hanzi": "焕发",
+      "pinyin": "huànfā",
+      "arti": "memancar (semangat)",
+      "contoh": {
+        "hanzi": "老城市焕发了活力。",
+        "pinyin": "Lǎo chéngshì huànfā le huólì.",
+        "arti": "Kota tua itu memancarkan semangat baru."
+      }
+    },
+    {
+      "hanzi": "焕然一新",
+      "pinyin": "huànrán-yìxīn",
+      "arti": "tampak baru sama sekali",
+      "contoh": {
+        "hanzi": "房间打扫后焕然一新。",
+        "pinyin": "Fángjiān dǎsǎo hòu huànrán-yìxīn.",
+        "arti": "Setelah dibersihkan, kamarnya tampak baru."
+      }
+    },
+    {
+      "hanzi": "翻新",
+      "pinyin": "fānxīn",
+      "arti": "merenovasi",
+      "contoh": {
+        "hanzi": "他们把老房子翻新了。",
+        "pinyin": "Tāmen bǎ lǎo fángzi fānxīn le.",
+        "arti": "Mereka merenovasi rumah tua itu."
+      }
+    },
+    {
+      "hanzi": "茂密",
+      "pinyin": "màomì",
+      "arti": "lebat; rapat (hutan)",
+      "contoh": {
+        "hanzi": "山上的树林很茂密。",
+        "pinyin": "Shān shang de shùlín hěn màomì.",
+        "arti": "Hutan di gunung itu lebat."
+      },
+      "audio": "kata/8302-5bc6"
+    },
+    {
+      "hanzi": "茂盛",
+      "pinyin": "màoshèng",
+      "arti": "rimbun",
+      "contoh": {
+        "hanzi": "院子里的花草很茂盛。",
+        "pinyin": "Yuànzi li de huācǎo hěn màoshèng.",
+        "arti": "Bunga dan rumput di halaman rimbun."
+      },
+      "audio": "kata/8302-76db"
+    },
+    {
+      "hanzi": "日趋",
+      "pinyin": "rìqū",
+      "arti": "semakin hari semakin",
+      "contoh": {
+        "hanzi": "两国关系日趋紧张。",
+        "pinyin": "Liǎng guó guānxì rìqū jǐnzhāng.",
+        "arti": "Hubungan kedua negara semakin tegang."
+      }
+    },
+    {
+      "hanzi": "长足",
+      "pinyin": "chángzú",
+      "arti": "pesat (kemajuan)",
+      "contoh": {
+        "hanzi": "他的中文有了长足的进步。",
+        "pinyin": "Tā de Zhōngwén yǒu le chángzú de jìnbù.",
+        "arti": "Bahasa Mandarinnya maju pesat."
+      }
+    },
+    {
+      "hanzi": "硕果",
+      "pinyin": "shuòguǒ",
+      "arti": "hasil gemilang",
+      "contoh": {
+        "hanzi": "多年的努力结出了硕果。",
+        "pinyin": "Duōnián de nǔlì jié chū le shuòguǒ.",
+        "arti": "Usaha bertahun-tahun membuahkan hasil gemilang."
+      }
+    }
+  ]
+}

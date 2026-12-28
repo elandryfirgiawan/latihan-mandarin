@@ -1,0 +1,363 @@
+{
+  "id": "sikap-moral",
+  "judul": "Sikap dan moral",
+  "ringkasan": "Kebenaran, watak luhur, dan harga diri.",
+  "tataBahasa": [
+    {
+      "judul": "Patut dengan 值得",
+      "pola": "值得 + kata kerja",
+      "isi": "值得 berarti sesuatu layak dilakukan karena ada nilainya. Bentuk ingkarnya 不值得.",
+      "contoh": [
+        {
+          "hanzi": "他的精神值得学习。",
+          "pinyin": "Tā de jīngshen zhídé xuéxí.",
+          "arti": "Semangatnya patut dicontoh."
+        },
+        {
+          "hanzi": "这本书值得看。",
+          "pinyin": "Zhè běn shū zhídé kàn.",
+          "arti": "Buku ini layak dibaca."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "真理",
+      "pinyin": "zhēnlǐ",
+      "arti": "kebenaran hakiki",
+      "contoh": {
+        "hanzi": "科学家追求真理。",
+        "pinyin": "Kēxuéjiā zhuīqiú zhēnlǐ.",
+        "arti": "Ilmuwan mengejar kebenaran."
+      },
+      "audio": "kata/771f-7406"
+    },
+    {
+      "hanzi": "哲理",
+      "pinyin": "zhélǐ",
+      "arti": "makna filosofis",
+      "contoh": {
+        "hanzi": "这个故事很有哲理。",
+        "pinyin": "Zhège gùshi hěn yǒu zhélǐ.",
+        "arti": "Cerita ini penuh makna filosofis."
+      }
+    },
+    {
+      "hanzi": "伦理",
+      "pinyin": "lúnlǐ",
+      "arti": "etika",
+      "contoh": {
+        "hanzi": "医生要遵守伦理。",
+        "pinyin": "Yīshēng yào zūnshǒu lúnlǐ.",
+        "arti": "Dokter harus mematuhi etika."
+      }
+    },
+    {
+      "hanzi": "美德",
+      "pinyin": "měidé",
+      "arti": "kebajikan",
+      "contoh": {
+        "hanzi": "诚实是一种美德。",
+        "pinyin": "Chéngshí shì yì zhǒng měidé.",
+        "arti": "Jujur adalah kebajikan."
+      },
+      "audio": "kata/7f8e-5fb7"
+    },
+    {
+      "hanzi": "品德",
+      "pinyin": "pǐndé",
+      "arti": "budi pekerti",
+      "contoh": {
+        "hanzi": "学校很重视学生的品德。",
+        "pinyin": "Xuéxiào hěn zhòngshì xuésheng de pǐndé.",
+        "arti": "Sekolah mementingkan budi pekerti siswa."
+      },
+      "audio": "kata/54c1-5fb7"
+    },
+    {
+      "hanzi": "品行",
+      "pinyin": "pǐnxíng",
+      "arti": "kelakuan",
+      "contoh": {
+        "hanzi": "这个学生品行很好。",
+        "pinyin": "Zhège xuésheng pǐnxíng hěn hǎo.",
+        "arti": "Kelakuan siswa ini baik."
+      },
+      "audio": "kata/54c1-884c"
+    },
+    {
+      "hanzi": "人品",
+      "pinyin": "rénpǐn",
+      "arti": "karakter pribadi",
+      "contoh": {
+        "hanzi": "大家都相信他的人品。",
+        "pinyin": "Dàjiā dōu xiāngxìn tā de rénpǐn.",
+        "arti": "Semua percaya pada karakternya."
+      }
+    },
+    {
+      "hanzi": "人格",
+      "pinyin": "réngé",
+      "arti": "martabat; kepribadian",
+      "contoh": {
+        "hanzi": "我们要尊重别人的人格。",
+        "pinyin": "Wǒmen yào zūnzhòng biérén de réngé.",
+        "arti": "Kita harus menghormati martabat orang lain."
+      },
+      "audio": "kata/4eba-683c"
+    },
+    {
+      "hanzi": "人性",
+      "pinyin": "rénxìng",
+      "arti": "sifat manusiawi",
+      "contoh": {
+        "hanzi": "小说写的是人性。",
+        "pinyin": "Xiǎoshuō xiě de shì rénxìng.",
+        "arti": "Novel itu bercerita tentang sifat manusia."
+      },
+      "audio": "kata/4eba-6027"
+    },
+    {
+      "hanzi": "良心",
+      "pinyin": "liángxīn",
+      "arti": "hati nurani",
+      "contoh": {
+        "hanzi": "他的良心让他不安。",
+        "pinyin": "Tā de liángxīn ràng tā bù'ān.",
+        "arti": "Hati nuraninya membuatnya gelisah."
+      }
+    },
+    {
+      "hanzi": "良",
+      "pinyin": "liáng",
+      "arti": "baik (nilai); sangat (tulis)",
+      "contoh": {
+        "hanzi": "他的成绩是“良”。",
+        "pinyin": "Tā de chéngjì shì “Liáng”.",
+        "arti": "Nilainya “baik”."
+      },
+      "audio": "suku/liang2"
+    },
+    {
+      "hanzi": "情理",
+      "pinyin": "qínglǐ",
+      "arti": "kewajaran; akal dan perasaan",
+      "contoh": {
+        "hanzi": "他的要求不合情理。",
+        "pinyin": "Tā de yāoqiú bù hé qínglǐ.",
+        "arti": "Permintaannya tidak wajar."
+      },
+      "audio": "kata/60c5-7406"
+    },
+    {
+      "hanzi": "公道",
+      "pinyin": "gōngdao",
+      "arti": "adil; masuk akal (harga)",
+      "contoh": {
+        "hanzi": "这家店价格公道。",
+        "pinyin": "Zhè jiā diàn jiàgé gōngdao.",
+        "arti": "Harga toko ini wajar."
+      },
+      "audio": "kata/516c-9053"
+    },
+    {
+      "hanzi": "正经",
+      "pinyin": "zhèngjing",
+      "arti": "serius; lurus",
+      "contoh": {
+        "hanzi": "别开玩笑，说正经的。",
+        "pinyin": "Bié kāi wánxiào, shuō zhèngjing de.",
+        "arti": "Jangan bercanda, bicaralah serius."
+      },
+      "audio": "kata/6b63-7ecf"
+    },
+    {
+      "hanzi": "正当",
+      "pinyin": "zhèngdàng",
+      "arti": "sah dan patut",
+      "contoh": {
+        "hanzi": "你有正当的理由吗？",
+        "pinyin": "Nǐ yǒu zhèngdàng de lǐyóu ma?",
+        "arti": "Kamu punya alasan yang patut?"
+      },
+      "audio": "kata/6b63-5f53"
+    },
+    {
+      "hanzi": "正气",
+      "pinyin": "zhèngqì",
+      "arti": "jiwa lurus dan benar",
+      "contoh": {
+        "hanzi": "他是一个有正气的人。",
+        "pinyin": "Tā shì yí gè yǒu zhèngqì de rén.",
+        "arti": "Dia orang yang berjiwa lurus."
+      },
+      "audio": "kata/6b63-6c14"
+    },
+    {
+      "hanzi": "正视",
+      "pinyin": "zhèngshì",
+      "arti": "menghadapi dengan jujur",
+      "contoh": {
+        "hanzi": "我们要正视自己的缺点。",
+        "pinyin": "Wǒmen yào zhèngshì zìjǐ de quēdiǎn.",
+        "arti": "Kita harus menghadapi kekurangan kita dengan jujur."
+      }
+    },
+    {
+      "hanzi": "尊严",
+      "pinyin": "zūnyán",
+      "arti": "harga diri",
+      "contoh": {
+        "hanzi": "每个人都有自己的尊严。",
+        "pinyin": "Měi gè rén dōu yǒu zìjǐ de zūnyán.",
+        "arti": "Setiap orang punya harga diri."
+      },
+      "audio": "kata/5c0a-4e25"
+    },
+    {
+      "hanzi": "骨气",
+      "pinyin": "gǔqì",
+      "arti": "pendirian teguh",
+      "contoh": {
+        "hanzi": "他穷，但是有骨气。",
+        "pinyin": "Tā qióng, dànshì yǒu gǔqì.",
+        "arti": "Dia miskin, tetapi berpendirian teguh."
+      }
+    },
+    {
+      "hanzi": "耿直",
+      "pinyin": "gěngzhí",
+      "arti": "blak-blakan dan jujur",
+      "contoh": {
+        "hanzi": "他性格耿直，有话就说。",
+        "pinyin": "Tā xìnggé gěngzhí, yǒu huà jiù shuō.",
+        "arti": "Sifatnya blak-blakan, berkata apa adanya."
+      }
+    },
+    {
+      "hanzi": "廉洁",
+      "pinyin": "liánjié",
+      "arti": "bersih dari korupsi",
+      "contoh": {
+        "hanzi": "干部应该廉洁。",
+        "pinyin": "Gànbù yīnggāi liánjié.",
+        "arti": "Pejabat harus bersih dari korupsi."
+      },
+      "audio": "kata/5ec9-6d01"
+    },
+    {
+      "hanzi": "廉正",
+      "pinyin": "liánzhèng",
+      "arti": "jujur dan berintegritas (pejabat)",
+      "contoh": {
+        "hanzi": "他当了一辈子廉正的官员。",
+        "pinyin": "Tā dāng le yí bèizi liánzhèng de guānyuán.",
+        "arti": "Seumur hidup dia pejabat yang berintegritas."
+      }
+    },
+    {
+      "hanzi": "大公无私",
+      "pinyin": "dàgōng-wúsī",
+      "arti": "mengutamakan umum tanpa pamrih",
+      "contoh": {
+        "hanzi": "他做事大公无私。",
+        "pinyin": "Tā zuòshì dàgōng-wúsī.",
+        "arti": "Dia bertindak demi kepentingan umum tanpa pamrih."
+      },
+      "audio": "kata/5927-516c-65e0-79c1"
+    },
+    {
+      "hanzi": "无私",
+      "pinyin": "wúsī",
+      "arti": "tanpa pamrih",
+      "contoh": {
+        "hanzi": "母爱是无私的。",
+        "pinyin": "Mǔ'ài shì wúsī de.",
+        "arti": "Kasih ibu tanpa pamrih."
+      }
+    },
+    {
+      "hanzi": "以身作则",
+      "pinyin": "yǐshēn-zuòzé",
+      "arti": "memberi teladan lewat perbuatan",
+      "contoh": {
+        "hanzi": "父母要以身作则。",
+        "pinyin": "Fùmǔ yào yǐshēn-zuòzé.",
+        "arti": "Orang tua harus memberi teladan."
+      },
+      "audio": "kata/4ee5-8eab-4f5c-5219"
+    },
+    {
+      "hanzi": "自尊",
+      "pinyin": "zìzūn",
+      "arti": "rasa hormat pada diri sendiri",
+      "contoh": {
+        "hanzi": "孩子也有自尊心。",
+        "pinyin": "Háizi yě yǒu zìzūn xīn.",
+        "arti": "Anak pun punya harga diri."
+      }
+    },
+    {
+      "hanzi": "自强不息",
+      "pinyin": "zìqiáng-bùxī",
+      "arti": "terus berjuang memperkuat diri",
+      "contoh": {
+        "hanzi": "他自强不息，终于成功了。",
+        "pinyin": "Tā zìqiáng-bùxī, zhōngyú chénggōng le.",
+        "arti": "Dia terus berjuang dan akhirnya berhasil."
+      }
+    },
+    {
+      "hanzi": "自立",
+      "pinyin": "zìlì",
+      "arti": "mandiri",
+      "contoh": {
+        "hanzi": "她十八岁就自立了。",
+        "pinyin": "Tā shíbā suì jiù zìlì le.",
+        "arti": "Umur delapan belas dia sudah mandiri."
+      }
+    },
+    {
+      "hanzi": "自理",
+      "pinyin": "zìlǐ",
+      "arti": "mengurus diri sendiri",
+      "contoh": {
+        "hanzi": "老人的生活可以自理。",
+        "pinyin": "Lǎorén de shēnghuó kěyǐ zìlǐ.",
+        "arti": "Orang tua itu bisa mengurus hidupnya sendiri."
+      }
+    },
+    {
+      "hanzi": "见义勇为",
+      "pinyin": "jiànyì-yǒngwéi",
+      "arti": "berani menolong demi kebenaran",
+      "contoh": {
+        "hanzi": "警察表扬他见义勇为。",
+        "pinyin": "Jǐngchá biǎoyáng tā jiànyì-yǒngwéi.",
+        "arti": "Polisi memujinya karena berani menolong."
+      }
+    },
+    {
+      "hanzi": "改邪归正",
+      "pinyin": "gǎixié-guīzhèng",
+      "arti": "bertobat ke jalan yang benar",
+      "contoh": {
+        "hanzi": "他出狱后改邪归正了。",
+        "pinyin": "Tā chū yù hòu gǎixié-guīzhèng le.",
+        "arti": "Setelah keluar penjara dia bertobat."
+      },
+      "audio": "kata/6539-90aa-5f52-6b63"
+    },
+    {
+      "hanzi": "光明磊落",
+      "pinyin": "guāngmíng-lěiluò",
+      "arti": "terbuka dan berhati bersih",
+      "contoh": {
+        "hanzi": "他一生光明磊落。",
+        "pinyin": "Tā yìshēng guāngmíng-lěiluò.",
+        "arti": "Seumur hidup dia terbuka dan berhati bersih."
+      }
+    }
+  ]
+}

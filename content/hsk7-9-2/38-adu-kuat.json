@@ -1,0 +1,342 @@
+{
+  "id": "adu-kuat",
+  "judul": "Adu kuat",
+  "ringkasan": "Bersaing, unggul, dan kalah.",
+  "tataBahasa": [
+    {
+      "judul": "Menang dengan skor memakai 以",
+      "pola": "以 + skor atau selisih + 赢 / 输",
+      "isi": "以 menyebut skor atau selisih yang menentukan hasil.",
+      "contoh": [
+        {
+          "hanzi": "我们以三比一赢了。",
+          "pinyin": "Wǒmen yǐ sān bǐ yī yíng le.",
+          "arti": "Kami menang tiga lawan satu."
+        },
+        {
+          "hanzi": "他以一分输了。",
+          "pinyin": "Tā yǐ yì fēn shū le.",
+          "arti": "Dia kalah satu poin."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "竞技",
+      "pinyin": "jìngjì",
+      "arti": "adu keterampilan (olahraga)",
+      "contoh": {
+        "hanzi": "他喜欢看竞技体育。",
+        "pinyin": "Tā xǐhuan kàn jìngjì tǐyù.",
+        "arti": "Dia suka menonton olahraga pertandingan."
+      }
+    },
+    {
+      "hanzi": "角逐",
+      "pinyin": "juézhú",
+      "arti": "berebut (gelar)",
+      "contoh": {
+        "hanzi": "八个队角逐冠军。",
+        "pinyin": "Bā gè duì juézhú guànjūn.",
+        "arti": "Delapan tim berebut gelar juara."
+      }
+    },
+    {
+      "hanzi": "抗衡",
+      "pinyin": "kànghéng",
+      "arti": "menandingi",
+      "contoh": {
+        "hanzi": "小公司很难跟大公司抗衡。",
+        "pinyin": "Xiǎo gōngsī hěn nán gēn dà gōngsī kànghéng.",
+        "arti": "Perusahaan kecil sulit menandingi perusahaan besar."
+      }
+    },
+    {
+      "hanzi": "较量",
+      "pinyin": "jiàoliàng",
+      "arti": "mengadu kemampuan",
+      "contoh": {
+        "hanzi": "两位高手要较量一下。",
+        "pinyin": "Liǎng wèi gāoshǒu yào jiàoliàng yíxià.",
+        "arti": "Kedua jago akan mengadu kemampuan."
+      },
+      "audio": "kata/8f83-91cf"
+    },
+    {
+      "hanzi": "比试",
+      "pinyin": "bǐshi",
+      "arti": "menjajal siapa lebih hebat",
+      "contoh": {
+        "hanzi": "我们比试比试吧！",
+        "pinyin": "Wǒmen bǐshi bǐshi ba!",
+        "arti": "Ayo kita jajal siapa yang lebih hebat!"
+      }
+    },
+    {
+      "hanzi": "联赛",
+      "pinyin": "liánsài",
+      "arti": "liga (pertandingan)",
+      "contoh": {
+        "hanzi": "足球联赛下周开始。",
+        "pinyin": "Zúqiú liánsài xià zhōu kāishǐ.",
+        "arti": "Liga sepak bola mulai minggu depan."
+      }
+    },
+    {
+      "hanzi": "胜出",
+      "pinyin": "shèngchū",
+      "arti": "keluar sebagai pemenang",
+      "contoh": {
+        "hanzi": "最后他以一分胜出。",
+        "pinyin": "Zuìhòu tā yǐ yì fēn shèngchū.",
+        "arti": "Akhirnya dia menang dengan selisih satu poin."
+      }
+    },
+    {
+      "hanzi": "取胜",
+      "pinyin": "qǔshèng",
+      "arti": "meraih kemenangan",
+      "contoh": {
+        "hanzi": "他们靠团结取胜。",
+        "pinyin": "Tāmen kào tuánjié qǔshèng.",
+        "arti": "Mereka meraih kemenangan berkat persatuan."
+      }
+    },
+    {
+      "hanzi": "名次",
+      "pinyin": "míngcì",
+      "arti": "peringkat",
+      "contoh": {
+        "hanzi": "他这次考试的名次很高。",
+        "pinyin": "Tā zhè cì kǎoshì de míngcì hěn gāo.",
+        "arti": "Peringkat ujiannya kali ini tinggi."
+      },
+      "audio": "kata/540d-6b21"
+    },
+    {
+      "hanzi": "黑马",
+      "pinyin": "hēimǎ",
+      "arti": "kuda hitam",
+      "contoh": {
+        "hanzi": "这个队是比赛的黑马。",
+        "pinyin": "Zhège duì shì bǐsài de hēimǎ.",
+        "arti": "Tim ini kuda hitam pertandingan."
+      }
+    },
+    {
+      "hanzi": "排行榜",
+      "pinyin": "páihángbǎng",
+      "arti": "tangga peringkat",
+      "contoh": {
+        "hanzi": "这首歌在排行榜上排第一。",
+        "pinyin": "Zhè shǒu gē zài páihángbǎng shang pái dìyī.",
+        "arti": "Lagu ini nomor satu di tangga lagu."
+      }
+    },
+    {
+      "hanzi": "冲刺",
+      "pinyin": "chōngcì",
+      "arti": "lari cepat menjelang garis akhir",
+      "contoh": {
+        "hanzi": "最后一百米，他开始冲刺。",
+        "pinyin": "Zuìhòu yìbǎi mǐ, tā kāishǐ chōngcì.",
+        "arti": "Seratus meter terakhir dia mulai berlari secepatnya."
+      }
+    },
+    {
+      "hanzi": "争光",
+      "pinyin": "zhēngguāng",
+      "arti": "mengharumkan nama",
+      "contoh": {
+        "hanzi": "运动员为国家争光。",
+        "pinyin": "Yùndòngyuán wèi guójiā zhēngguāng.",
+        "arti": "Atlet mengharumkan nama negara."
+      }
+    },
+    {
+      "hanzi": "争气",
+      "pinyin": "zhēngqì",
+      "arti": "berusaha membanggakan",
+      "contoh": {
+        "hanzi": "这个孩子很争气。",
+        "pinyin": "Zhège háizi hěn zhēngqì.",
+        "arti": "Anak ini membanggakan."
+      },
+      "audio": "kata/4e89-6c14"
+    },
+    {
+      "hanzi": "争相",
+      "pinyin": "zhēngxiāng",
+      "arti": "saling mendahului",
+      "contoh": {
+        "hanzi": "大家争相跟他照相。",
+        "pinyin": "Dàjiā zhēngxiāng gēn tā zhàoxiàng.",
+        "arti": "Semua berebut berfoto dengannya."
+      }
+    },
+    {
+      "hanzi": "竞相",
+      "pinyin": "jìngxiāng",
+      "arti": "berlomba-lomba",
+      "contoh": {
+        "hanzi": "花儿竞相开放。",
+        "pinyin": "Huār jìngxiāng kāifàng.",
+        "arti": "Bunga-bunga mekar berlomba-lomba."
+      }
+    },
+    {
+      "hanzi": "晋升",
+      "pinyin": "jìnshēng",
+      "arti": "naik pangkat",
+      "contoh": {
+        "hanzi": "他晋升为经理。",
+        "pinyin": "Tā jìnshēng wéi jīnglǐ.",
+        "arti": "Dia naik pangkat menjadi manajer."
+      },
+      "audio": "kata/664b-5347"
+    },
+    {
+      "hanzi": "领军",
+      "pinyin": "lǐngjūn",
+      "arti": "pemimpin terdepan; memimpin pasukan",
+      "contoh": {
+        "hanzi": "她是这个行业的领军人物。",
+        "pinyin": "Tā shì zhège hángyè de lǐngjūn rénwù.",
+        "arti": "Dia tokoh terdepan industri ini."
+      }
+    },
+    {
+      "hanzi": "王牌",
+      "pinyin": "wángpái",
+      "arti": "kartu as; andalan",
+      "contoh": {
+        "hanzi": "这是我们的王牌产品。",
+        "pinyin": "Zhè shì wǒmen de wángpái chǎnpǐn.",
+        "arti": "Ini produk andalan kami."
+      }
+    },
+    {
+      "hanzi": "巨头",
+      "pinyin": "jùtóu",
+      "arti": "raksasa (bisnis)",
+      "contoh": {
+        "hanzi": "两个科技巨头开始合作。",
+        "pinyin": "Liǎng gè kējì jùtóu kāishǐ hézuò.",
+        "arti": "Dua raksasa teknologi mulai bekerja sama."
+      }
+    },
+    {
+      "hanzi": "顶尖",
+      "pinyin": "dǐngjiān",
+      "arti": "papan atas",
+      "contoh": {
+        "hanzi": "他是世界顶尖的棋手。",
+        "pinyin": "Tā shì shìjiè dǐngjiān de qíshǒu.",
+        "arti": "Dia pecatur papan atas dunia."
+      }
+    },
+    {
+      "hanzi": "顶级",
+      "pinyin": "dǐngjí",
+      "arti": "kelas tertinggi",
+      "contoh": {
+        "hanzi": "他们住在顶级酒店。",
+        "pinyin": "Tāmen zhù zài dǐngjí jiǔdiàn.",
+        "arti": "Mereka menginap di hotel kelas tertinggi."
+      }
+    },
+    {
+      "hanzi": "压倒",
+      "pinyin": "yādǎo",
+      "arti": "mengalahkan mutlak",
+      "contoh": {
+        "hanzi": "他以压倒性的票数当选。",
+        "pinyin": "Tā yǐ yādǎo xìng de piàoshù dāngxuǎn.",
+        "arti": "Dia terpilih dengan suara mutlak."
+      }
+    },
+    {
+      "hanzi": "占用",
+      "pinyin": "zhànyòng",
+      "arti": "memakai (waktu, tempat)",
+      "contoh": {
+        "hanzi": "对不起，占用您一分钟。",
+        "pinyin": "Duìbuqǐ, zhànyòng nín yì fēnzhōng.",
+        "arti": "Maaf, saya minta waktu Anda semenit."
+      }
+    },
+    {
+      "hanzi": "逊色",
+      "pinyin": "xùnsè",
+      "arti": "kalah mutu",
+      "contoh": {
+        "hanzi": "妹妹的画一点儿也不逊色。",
+        "pinyin": "Mèimei de huà yìdiǎnr yě bú xùnsè.",
+        "arti": "Lukisan adik sama sekali tidak kalah."
+      }
+    },
+    {
+      "hanzi": "媲美",
+      "pinyin": "pìměi",
+      "arti": "setara indahnya dengan",
+      "contoh": {
+        "hanzi": "这里的风景可以跟欧洲媲美。",
+        "pinyin": "Zhèlǐ de fēngjǐng kěyǐ gēn Ōuzhōu pìměi.",
+        "arti": "Pemandangan di sini setara dengan Eropa."
+      }
+    },
+    {
+      "hanzi": "匹配",
+      "pinyin": "pǐpèi",
+      "arti": "cocok; berpasangan",
+      "contoh": {
+        "hanzi": "这两个颜色不匹配。",
+        "pinyin": "Zhè liǎng gè yánsè bù pǐpèi.",
+        "arti": "Kedua warna ini tidak cocok."
+      }
+    },
+    {
+      "hanzi": "并列",
+      "pinyin": "bìngliè",
+      "arti": "berbagi posisi yang sama",
+      "contoh": {
+        "hanzi": "他们俩并列第一。",
+        "pinyin": "Tāmen liǎ bìngliè dìyī.",
+        "arti": "Mereka berdua sama-sama peringkat pertama."
+      },
+      "audio": "kata/5e76-5217"
+    },
+    {
+      "hanzi": "优越",
+      "pinyin": "yōuyuè",
+      "arti": "unggul; istimewa",
+      "contoh": {
+        "hanzi": "这里的条件非常优越。",
+        "pinyin": "Zhèlǐ de tiáojiàn fēicháng yōuyuè.",
+        "arti": "Kondisi di sini sangat istimewa."
+      },
+      "audio": "kata/4f18-8d8a"
+    },
+    {
+      "hanzi": "优胜劣汰",
+      "pinyin": "yōushèng-liètài",
+      "arti": "yang kuat bertahan, yang lemah tersingkir",
+      "contoh": {
+        "hanzi": "市场竞争就是优胜劣汰。",
+        "pinyin": "Shìchǎng jìngzhēng jiùshì yōushèng-liètài.",
+        "arti": "Persaingan pasar berarti yang kuat bertahan."
+      }
+    },
+    {
+      "hanzi": "劣势",
+      "pinyin": "lièshì",
+      "arti": "posisi tidak menguntungkan",
+      "contoh": {
+        "hanzi": "我们队现在处于劣势。",
+        "pinyin": "Wǒmen duì xiànzài chǔyú lièshì.",
+        "arti": "Tim kami kini dalam posisi tidak menguntungkan."
+      }
+    }
+  ]
+}

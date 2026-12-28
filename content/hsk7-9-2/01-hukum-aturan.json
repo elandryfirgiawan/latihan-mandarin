@@ -1,0 +1,356 @@
+{
+  "id": "hukum-aturan",
+  "judul": "Hukum dan aturan",
+  "ringkasan": "Undang-undang, perjanjian, dan hak.",
+  "tataBahasa": [
+    {
+      "judul": "Setelah melalui dengan 经",
+      "pola": "经 + pihak + kata kerja，hasil",
+      "isi": "经 berarti “setelah melalui” izin, pemeriksaan, atau pembahasan. Banyak dipakai dalam tulisan resmi.",
+      "contoh": [
+        {
+          "hanzi": "经老师同意，他先走了。",
+          "pinyin": "Jīng lǎoshī tóngyì, tā xiān zǒu le.",
+          "arti": "Setelah diizinkan guru, dia pulang lebih dulu."
+        },
+        {
+          "hanzi": "经医生检查，他没有问题。",
+          "pinyin": "Jīng yīshēng jiǎnchá, tā méi yǒu wèntí.",
+          "arti": "Setelah diperiksa dokter, dia tidak bermasalah."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "法制",
+      "pinyin": "fǎzhì",
+      "arti": "sistem hukum",
+      "contoh": {
+        "hanzi": "这个国家的法制很健全。",
+        "pinyin": "Zhège guójiā de fǎzhì hěn jiànquán.",
+        "arti": "Sistem hukum negara ini baik."
+      },
+      "audio": "kata/6cd5-5236"
+    },
+    {
+      "hanzi": "法治",
+      "pinyin": "fǎzhì",
+      "arti": "pemerintahan berdasarkan hukum",
+      "contoh": {
+        "hanzi": "法治社会需要每个人的努力。",
+        "pinyin": "Fǎzhì shèhuì xūyào měi gè rén de nǔlì.",
+        "arti": "Masyarakat yang taat hukum memerlukan upaya setiap orang."
+      }
+    },
+    {
+      "hanzi": "法则",
+      "pinyin": "fǎzé",
+      "arti": "hukum alam; kaidah",
+      "contoh": {
+        "hanzi": "这是自然的法则。",
+        "pinyin": "Zhè shì zìrán de fǎzé.",
+        "arti": "Ini hukum alam."
+      },
+      "audio": "kata/6cd5-5219"
+    },
+    {
+      "hanzi": "宪法",
+      "pinyin": "xiànfǎ",
+      "arti": "undang-undang dasar",
+      "contoh": {
+        "hanzi": "宪法是国家最重要的法律。",
+        "pinyin": "Xiànfǎ shì guójiā zuì zhòngyào de fǎlǜ.",
+        "arti": "Undang-undang dasar adalah hukum terpenting negara."
+      },
+      "audio": "kata/5baa-6cd5"
+    },
+    {
+      "hanzi": "刑法",
+      "pinyin": "xíngfǎ",
+      "arti": "hukum pidana",
+      "contoh": {
+        "hanzi": "他在大学学习刑法。",
+        "pinyin": "Tā zài dàxué xuéxí xíngfǎ.",
+        "arti": "Dia belajar hukum pidana di universitas."
+      },
+      "audio": "kata/5211-6cd5"
+    },
+    {
+      "hanzi": "司法",
+      "pinyin": "sīfǎ",
+      "arti": "peradilan",
+      "contoh": {
+        "hanzi": "司法应该公平。",
+        "pinyin": "Sīfǎ yīnggāi gōngpíng.",
+        "arti": "Peradilan harus adil."
+      },
+      "audio": "kata/53f8-6cd5"
+    },
+    {
+      "hanzi": "执法",
+      "pinyin": "zhífǎ",
+      "arti": "menegakkan hukum",
+      "contoh": {
+        "hanzi": "警察正在执法。",
+        "pinyin": "Jǐngchá zhèngzài zhífǎ.",
+        "arti": "Polisi sedang menegakkan hukum."
+      },
+      "audio": "kata/6267-6cd5"
+    },
+    {
+      "hanzi": "依法",
+      "pinyin": "yīfǎ",
+      "arti": "menurut hukum",
+      "contoh": {
+        "hanzi": "公司应该依法交税。",
+        "pinyin": "Gōngsī yīnggāi yīfǎ jiāo shuì.",
+        "arti": "Perusahaan harus membayar pajak menurut hukum."
+      }
+    },
+    {
+      "hanzi": "条款",
+      "pinyin": "tiáokuǎn",
+      "arti": "pasal; ketentuan",
+      "contoh": {
+        "hanzi": "请仔细看合同里的条款。",
+        "pinyin": "Qǐng zǐxì kàn hétóng li de tiáokuǎn.",
+        "arti": "Baca baik-baik pasal dalam kontrak."
+      },
+      "audio": "kata/6761-6b3e"
+    },
+    {
+      "hanzi": "条例",
+      "pinyin": "tiáolì",
+      "arti": "peraturan (resmi)",
+      "contoh": {
+        "hanzi": "新的交通条例明年开始实行。",
+        "pinyin": "Xīn de jiāotōng tiáolì míngnián kāishǐ shíxíng.",
+        "arti": "Peraturan lalu lintas yang baru berlaku mulai tahun depan."
+      },
+      "audio": "kata/6761-4f8b"
+    },
+    {
+      "hanzi": "条约",
+      "pinyin": "tiáoyuē",
+      "arti": "traktat; perjanjian antarnegara",
+      "contoh": {
+        "hanzi": "两个国家签了和平条约。",
+        "pinyin": "Liǎng gè guójiā qiān le hépíng tiáoyuē.",
+        "arti": "Kedua negara menandatangani perjanjian damai."
+      },
+      "audio": "kata/6761-7ea6"
+    },
+    {
+      "hanzi": "章程",
+      "pinyin": "zhāngchéng",
+      "arti": "anggaran dasar organisasi",
+      "contoh": {
+        "hanzi": "俱乐部有自己的章程。",
+        "pinyin": "Jùlèbù yǒu zìjǐ de zhāngchéng.",
+        "arti": "Klub punya anggaran dasarnya sendiri."
+      },
+      "audio": "kata/7ae0-7a0b"
+    },
+    {
+      "hanzi": "规章",
+      "pinyin": "guīzhāng",
+      "arti": "tata tertib tertulis",
+      "contoh": {
+        "hanzi": "请遵守公司的规章。",
+        "pinyin": "Qǐng zūnshǒu gōngsī de guīzhāng.",
+        "arti": "Patuhi tata tertib perusahaan."
+      },
+      "audio": "kata/89c4-7ae0"
+    },
+    {
+      "hanzi": "准则",
+      "pinyin": "zhǔnzé",
+      "arti": "pedoman perilaku",
+      "contoh": {
+        "hanzi": "诚实是做人的准则。",
+        "pinyin": "Chéngshí shì zuò rén de zhǔnzé.",
+        "arti": "Jujur adalah pedoman hidup."
+      },
+      "audio": "kata/51c6-5219"
+    },
+    {
+      "hanzi": "公约",
+      "pinyin": "gōngyuē",
+      "arti": "konvensi; kesepakatan bersama",
+      "contoh": {
+        "hanzi": "很多国家加入了这个公约。",
+        "pinyin": "Hěn duō guójiā jiārù le zhège gōngyuē.",
+        "arti": "Banyak negara bergabung dalam konvensi ini."
+      },
+      "audio": "kata/516c-7ea6"
+    },
+    {
+      "hanzi": "公证",
+      "pinyin": "gōngzhèng",
+      "arti": "pengesahan notaris",
+      "contoh": {
+        "hanzi": "这份文件需要公证。",
+        "pinyin": "Zhè fèn wénjiàn xūyào gōngzhèng.",
+        "arti": "Dokumen ini perlu disahkan notaris."
+      },
+      "audio": "kata/516c-8bc1"
+    },
+    {
+      "hanzi": "版权",
+      "pinyin": "bǎnquán",
+      "arti": "hak cipta",
+      "contoh": {
+        "hanzi": "这本书的版权是他的。",
+        "pinyin": "Zhè běn shū de bǎnquán shì tā de.",
+        "arti": "Hak cipta buku ini miliknya."
+      }
+    },
+    {
+      "hanzi": "权益",
+      "pinyin": "quányì",
+      "arti": "hak dan kepentingan",
+      "contoh": {
+        "hanzi": "我们要保护消费者的权益。",
+        "pinyin": "Wǒmen yào bǎohù xiāofèizhě de quányì.",
+        "arti": "Kita harus melindungi hak konsumen."
+      },
+      "audio": "kata/6743-76ca"
+    },
+    {
+      "hanzi": "权限",
+      "pinyin": "quánxiàn",
+      "arti": "batas wewenang",
+      "contoh": {
+        "hanzi": "我没有权限打开这个文件。",
+        "pinyin": "Wǒ méiyǒu quánxiàn dǎkāi zhège wénjiàn.",
+        "arti": "Saya tidak punya wewenang membuka berkas ini."
+      },
+      "audio": "kata/6743-9650"
+    },
+    {
+      "hanzi": "授权",
+      "pinyin": "shòuquán",
+      "arti": "memberi kuasa",
+      "contoh": {
+        "hanzi": "经理授权我签合同。",
+        "pinyin": "Jīnglǐ shòuquán wǒ qiān hétóng.",
+        "arti": "Manajer memberi saya kuasa untuk menandatangani kontrak."
+      }
+    },
+    {
+      "hanzi": "侵权",
+      "pinyin": "qīnquán",
+      "arti": "melanggar hak",
+      "contoh": {
+        "hanzi": "随便用别人的照片是侵权。",
+        "pinyin": "Suíbiàn yòng biérén de zhàopiàn shì qīnquán.",
+        "arti": "Memakai foto orang lain sembarangan melanggar hak."
+      }
+    },
+    {
+      "hanzi": "维权",
+      "pinyin": "wéiquán",
+      "arti": "membela hak",
+      "contoh": {
+        "hanzi": "消费者学会了维权。",
+        "pinyin": "Xiāofèizhě xuéhuì le wéiquán.",
+        "arti": "Konsumen sudah belajar membela haknya."
+      }
+    },
+    {
+      "hanzi": "人权",
+      "pinyin": "rénquán",
+      "arti": "hak asasi manusia",
+      "contoh": {
+        "hanzi": "每个人都有人权。",
+        "pinyin": "Měi gè rén dōu yǒu rénquán.",
+        "arti": "Setiap orang punya hak asasi."
+      },
+      "audio": "kata/4eba-6743"
+    },
+    {
+      "hanzi": "主权",
+      "pinyin": "zhǔquán",
+      "arti": "kedaulatan",
+      "contoh": {
+        "hanzi": "国家的主权很重要。",
+        "pinyin": "Guójiā de zhǔquán hěn zhòngyào.",
+        "arti": "Kedaulatan negara sangat penting."
+      },
+      "audio": "kata/4e3b-6743"
+    },
+    {
+      "hanzi": "产权",
+      "pinyin": "chǎnquán",
+      "arti": "hak milik",
+      "contoh": {
+        "hanzi": "这套房子的产权是我妈妈的。",
+        "pinyin": "Zhè tào fángzi de chǎnquán shì wǒ māma de.",
+        "arti": "Hak milik rumah ini ada pada ibu saya."
+      }
+    },
+    {
+      "hanzi": "特权",
+      "pinyin": "tèquán",
+      "arti": "hak istimewa",
+      "contoh": {
+        "hanzi": "在这里，谁也没有特权。",
+        "pinyin": "Zài zhèlǐ, shéi yě méi yǒu tèquán.",
+        "arti": "Di sini tidak seorang pun punya hak istimewa."
+      },
+      "audio": "kata/7279-6743"
+    },
+    {
+      "hanzi": "合约",
+      "pinyin": "héyuē",
+      "arti": "kontrak",
+      "contoh": {
+        "hanzi": "歌手和公司签了三年的合约。",
+        "pinyin": "Gēshǒu hé gōngsī qiān le sān nián de héyuē.",
+        "arti": "Penyanyi itu menandatangani kontrak tiga tahun dengan perusahaan."
+      }
+    },
+    {
+      "hanzi": "违约",
+      "pinyin": "wéiyuē",
+      "arti": "ingkar kontrak; wanprestasi",
+      "contoh": {
+        "hanzi": "违约的一方要付钱。",
+        "pinyin": "Wéiyuē de yìfāng yào fù qián.",
+        "arti": "Pihak yang ingkar kontrak harus membayar."
+      }
+    },
+    {
+      "hanzi": "违章",
+      "pinyin": "wéizhāng",
+      "arti": "melanggar aturan",
+      "contoh": {
+        "hanzi": "他因为违章停车被罚了。",
+        "pinyin": "Tā yīnwèi wéizhāng tíngchē bèi fá le.",
+        "arti": "Dia didenda karena parkir melanggar aturan."
+      }
+    },
+    {
+      "hanzi": "解约",
+      "pinyin": "jiěyuē",
+      "arti": "membatalkan kontrak",
+      "contoh": {
+        "hanzi": "演员要跟公司解约。",
+        "pinyin": "Yǎnyuán yào gēn gōngsī jiěyuē.",
+        "arti": "Aktor itu ingin membatalkan kontrak dengan perusahaan."
+      }
+    },
+    {
+      "hanzi": "非法",
+      "pinyin": "fēifǎ",
+      "arti": "ilegal",
+      "contoh": {
+        "hanzi": "这是非法的生意。",
+        "pinyin": "Zhè shì fēifǎ de shēngyi.",
+        "arti": "Ini bisnis ilegal."
+      },
+      "audio": "kata/975e-6cd5"
+    }
+  ]
+}

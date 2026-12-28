@@ -1,0 +1,372 @@
+{
+  "id": "berita-kabar",
+  "judul": "Berita dan kabar",
+  "ringkasan": "Media, desas-desus, dan pengungkapan.",
+  "tataBahasa": [
+    {
+      "judul": "Mengenai dengan 有关",
+      "pola": "有关 + topik + 的 + kata benda",
+      "isi": "有关 di depan topik berarti “yang berkaitan dengan”. Mirip 关于, tetapi bisa berada di tengah kalimat.",
+      "contoh": [
+        {
+          "hanzi": "我看了有关地震的新闻。",
+          "pinyin": "Wǒ kàn le yǒuguān dìzhèn de xīnwén.",
+          "arti": "Saya membaca berita mengenai gempa."
+        },
+        {
+          "hanzi": "他在写有关环境的文章。",
+          "pinyin": "Tā zài xiě yǒuguān huánjìng de wénzhāng.",
+          "arti": "Dia menulis artikel mengenai lingkungan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "媒介",
+      "pinyin": "méijiè",
+      "arti": "perantara; medium",
+      "contoh": {
+        "hanzi": "语言是交流的媒介。",
+        "pinyin": "Yǔyán shì jiāoliú de méijiè.",
+        "arti": "Bahasa adalah medium komunikasi."
+      },
+      "audio": "kata/5a92-4ecb"
+    },
+    {
+      "hanzi": "传媒",
+      "pinyin": "chuánméi",
+      "arti": "media massa",
+      "contoh": {
+        "hanzi": "她在传媒公司上班。",
+        "pinyin": "Tā zài chuánméi gōngsī shàngbān.",
+        "arti": "Dia bekerja di perusahaan media."
+      }
+    },
+    {
+      "hanzi": "电台",
+      "pinyin": "diàntái",
+      "arti": "stasiun radio",
+      "contoh": {
+        "hanzi": "他在电台当主持人。",
+        "pinyin": "Tā zài diàntái dāng zhǔchírén.",
+        "arti": "Dia penyiar di stasiun radio."
+      },
+      "audio": "kata/7535-53f0"
+    },
+    {
+      "hanzi": "卫视",
+      "pinyin": "wèishì",
+      "arti": "televisi satelit",
+      "contoh": {
+        "hanzi": "这个节目在卫视播出。",
+        "pinyin": "Zhège jiémù zài wèishì bōchū.",
+        "arti": "Acara ini tayang di televisi satelit."
+      }
+    },
+    {
+      "hanzi": "收视率",
+      "pinyin": "shōushìlǜ",
+      "arti": "rating penonton",
+      "contoh": {
+        "hanzi": "新节目的收视率很高。",
+        "pinyin": "Xīn jiémù de shōushìlǜ hěn gāo.",
+        "arti": "Rating acara baru itu tinggi."
+      }
+    },
+    {
+      "hanzi": "栏目",
+      "pinyin": "lánmù",
+      "arti": "rubrik; program",
+      "contoh": {
+        "hanzi": "我喜欢报纸的美食栏目。",
+        "pinyin": "Wǒ xǐhuan bàozhǐ de měishí lánmù.",
+        "arti": "Saya suka rubrik kuliner di koran."
+      }
+    },
+    {
+      "hanzi": "专栏",
+      "pinyin": "zhuānlán",
+      "arti": "kolom tetap",
+      "contoh": {
+        "hanzi": "她给报纸写专栏。",
+        "pinyin": "Tā gěi bàozhǐ xiě zhuānlán.",
+        "arti": "Dia menulis kolom tetap untuk koran."
+      }
+    },
+    {
+      "hanzi": "头条",
+      "pinyin": "tóutiáo",
+      "arti": "berita utama",
+      "contoh": {
+        "hanzi": "他的婚礼上了头条。",
+        "pinyin": "Tā de hūnlǐ shàng le tóutiáo.",
+        "arti": "Pernikahannya menjadi berita utama."
+      }
+    },
+    {
+      "hanzi": "通报",
+      "pinyin": "tōngbào",
+      "arti": "mengedarkan pemberitahuan",
+      "contoh": {
+        "hanzi": "学校通报了考试结果。",
+        "pinyin": "Xuéxiào tōngbào le kǎoshì jiéguǒ.",
+        "arti": "Sekolah mengedarkan hasil ujian."
+      },
+      "audio": "kata/901a-62a5"
+    },
+    {
+      "hanzi": "通告",
+      "pinyin": "tōnggào",
+      "arti": "maklumat; pengumuman umum",
+      "contoh": {
+        "hanzi": "门上贴着停水通告。",
+        "pinyin": "Mén shang tiē zhe tíngshuǐ tōnggào.",
+        "arti": "Di pintu ditempel pengumuman air mati."
+      },
+      "audio": "kata/901a-544a"
+    },
+    {
+      "hanzi": "转播",
+      "pinyin": "zhuǎnbō",
+      "arti": "menyiarkan ulang; relai",
+      "contoh": {
+        "hanzi": "电视正在转播比赛。",
+        "pinyin": "Diànshì zhèngzài zhuǎnbō bǐsài.",
+        "arti": "Televisi sedang menyiarkan pertandingan."
+      },
+      "audio": "kata/8f6c-64ad"
+    },
+    {
+      "hanzi": "发言人",
+      "pinyin": "fāyánrén",
+      "arti": "juru bicara",
+      "contoh": {
+        "hanzi": "发言人回答了记者的问题。",
+        "pinyin": "Fāyánrén huídá le jìzhě de wèntí.",
+        "arti": "Juru bicara menjawab pertanyaan wartawan."
+      }
+    },
+    {
+      "hanzi": "舆论",
+      "pinyin": "yúlùn",
+      "arti": "opini publik",
+      "contoh": {
+        "hanzi": "舆论都支持他。",
+        "pinyin": "Yúlùn dōu zhīchí tā.",
+        "arti": "Opini publik mendukungnya."
+      },
+      "audio": "kata/8206-8bba"
+    },
+    {
+      "hanzi": "言论",
+      "pinyin": "yánlùn",
+      "arti": "pernyataan; ucapan di depan umum",
+      "contoh": {
+        "hanzi": "他要为自己的言论负责。",
+        "pinyin": "Tā yào wèi zìjǐ de yánlùn fùzé.",
+        "arti": "Dia harus bertanggung jawab atas ucapannya."
+      },
+      "audio": "kata/8a00-8bba"
+    },
+    {
+      "hanzi": "丑闻",
+      "pinyin": "chǒuwén",
+      "arti": "skandal",
+      "contoh": {
+        "hanzi": "公司的丑闻上了新闻。",
+        "pinyin": "Gōngsī de chǒuwén shàng le xīnwén.",
+        "arti": "Skandal perusahaan masuk berita."
+      }
+    },
+    {
+      "hanzi": "绯闻",
+      "pinyin": "fēiwén",
+      "arti": "gosip asmara",
+      "contoh": {
+        "hanzi": "歌手的绯闻越来越多。",
+        "pinyin": "Gēshǒu de fēiwén yuèláiyuè duō.",
+        "arti": "Gosip asmara penyanyi itu makin banyak."
+      }
+    },
+    {
+      "hanzi": "谣言",
+      "pinyin": "yáoyán",
+      "arti": "kabar bohong",
+      "contoh": {
+        "hanzi": "不要相信谣言。",
+        "pinyin": "Búyào xiāngxìn yáoyán.",
+        "arti": "Jangan percaya kabar bohong."
+      },
+      "audio": "kata/8c23-8a00"
+    },
+    {
+      "hanzi": "传闻",
+      "pinyin": "chuánwén",
+      "arti": "kabar burung",
+      "contoh": {
+        "hanzi": "这只是传闻，不是真的。",
+        "pinyin": "Zhè zhǐshì chuánwén, bú shì zhēn de.",
+        "arti": "Ini hanya kabar burung, bukan sungguhan."
+      }
+    },
+    {
+      "hanzi": "传言",
+      "pinyin": "chuányán",
+      "arti": "desas-desus",
+      "contoh": {
+        "hanzi": "有传言说他要离开。",
+        "pinyin": "Yǒu chuányán shuō tā yào líkāi.",
+        "arti": "Ada desas-desus dia akan pergi."
+      }
+    },
+    {
+      "hanzi": "曝光",
+      "pinyin": "bàoguāng",
+      "arti": "terkuak ke publik",
+      "contoh": {
+        "hanzi": "他们的照片被曝光了。",
+        "pinyin": "Tāmen de zhàopiàn bèi bàoguāng le.",
+        "arti": "Foto mereka terkuak ke publik."
+      }
+    },
+    {
+      "hanzi": "披露",
+      "pinyin": "pīlù",
+      "arti": "membeberkan",
+      "contoh": {
+        "hanzi": "报纸披露了事情的经过。",
+        "pinyin": "Bàozhǐ pīlù le shìqing de jīngguò.",
+        "arti": "Koran membeberkan jalannya peristiwa."
+      }
+    },
+    {
+      "hanzi": "揭露",
+      "pinyin": "jiēlù",
+      "arti": "membongkar (keburukan)",
+      "contoh": {
+        "hanzi": "记者揭露了真相。",
+        "pinyin": "Jìzhě jiēlù le zhēnxiàng.",
+        "arti": "Wartawan membongkar kebenarannya."
+      },
+      "audio": "kata/63ed-9732"
+    },
+    {
+      "hanzi": "揭示",
+      "pinyin": "jiēshì",
+      "arti": "menunjukkan (hal yang tak tampak)",
+      "contoh": {
+        "hanzi": "这本书揭示了历史的规律。",
+        "pinyin": "Zhè běn shū jiēshì le lìshǐ de guīlǜ.",
+        "arti": "Buku ini menunjukkan pola sejarah."
+      },
+      "audio": "kata/63ed-793a"
+    },
+    {
+      "hanzi": "揭晓",
+      "pinyin": "jiēxiǎo",
+      "arti": "diumumkan (hasil)",
+      "contoh": {
+        "hanzi": "比赛结果明天揭晓。",
+        "pinyin": "Bǐsài jiéguǒ míngtiān jiēxiǎo.",
+        "arti": "Hasil lomba diumumkan besok."
+      }
+    },
+    {
+      "hanzi": "揭发",
+      "pinyin": "jiēfā",
+      "arti": "melaporkan kejahatan orang",
+      "contoh": {
+        "hanzi": "他揭发了老板的罪行。",
+        "pinyin": "Tā jiēfā le lǎobǎn de zuìxíng.",
+        "arti": "Dia melaporkan kejahatan bosnya."
+      },
+      "audio": "kata/63ed-53d1"
+    },
+    {
+      "hanzi": "造假",
+      "pinyin": "zàojiǎ",
+      "arti": "memalsukan",
+      "contoh": {
+        "hanzi": "公司因为造假被罚款。",
+        "pinyin": "Gōngsī yīnwèi zàojiǎ bèi fákuǎn.",
+        "arti": "Perusahaan didenda karena memalsukan."
+      }
+    },
+    {
+      "hanzi": "诽谤",
+      "pinyin": "fěibàng",
+      "arti": "memfitnah",
+      "contoh": {
+        "hanzi": "他说这是诽谤。",
+        "pinyin": "Tā shuō zhè shì fěibàng.",
+        "arti": "Dia berkata ini fitnah."
+      },
+      "audio": "kata/8bfd-8c24"
+    },
+    {
+      "hanzi": "污蔑",
+      "pinyin": "wūmiè",
+      "arti": "mencemarkan nama dengan tuduhan palsu",
+      "contoh": {
+        "hanzi": "不要污蔑好人。",
+        "pinyin": "Búyào wūmiè hǎorén.",
+        "arti": "Jangan mencemarkan nama orang baik."
+      },
+      "audio": "kata/6c61-8511"
+    },
+    {
+      "hanzi": "据悉",
+      "pinyin": "jùxī",
+      "arti": "menurut kabar",
+      "contoh": {
+        "hanzi": "据悉，新地铁下个月通车。",
+        "pinyin": "Jùxī, xīn dìtiě xià gè yuè tōngchē.",
+        "arti": "Menurut kabar, kereta bawah tanah baru beroperasi bulan depan."
+      },
+      "audio": "kata/636e-6089"
+    },
+    {
+      "hanzi": "获悉",
+      "pinyin": "huòxī",
+      "arti": "memperoleh kabar",
+      "contoh": {
+        "hanzi": "记者获悉，比赛已经取消。",
+        "pinyin": "Jìzhě huòxī, bǐsài yǐjīng qǔxiāo.",
+        "arti": "Wartawan memperoleh kabar bahwa lomba dibatalkan."
+      }
+    },
+    {
+      "hanzi": "预告",
+      "pinyin": "yùgào",
+      "arti": "cuplikan; memberi tahu lebih dulu",
+      "contoh": {
+        "hanzi": "我看了电影的预告。",
+        "pinyin": "Wǒ kàn le diànyǐng de yùgào.",
+        "arti": "Saya sudah menonton cuplikan filmnya."
+      },
+      "audio": "kata/9884-544a"
+    },
+    {
+      "hanzi": "张贴",
+      "pinyin": "zhāngtiē",
+      "arti": "menempelkan (poster)",
+      "contoh": {
+        "hanzi": "这里不能张贴广告。",
+        "pinyin": "Zhèlǐ bùnéng zhāngtiē guǎnggào.",
+        "arti": "Di sini dilarang menempelkan iklan."
+      }
+    },
+    {
+      "hanzi": "报",
+      "pinyin": "bào",
+      "arti": "koran; melaporkan",
+      "contoh": {
+        "hanzi": "爷爷每天早上看报。",
+        "pinyin": "Yéye měitiān zǎoshang kàn bào.",
+        "arti": "Kakek membaca koran setiap pagi."
+      },
+      "audio": "suku/bao4"
+    }
+  ]
+}

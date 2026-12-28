@@ -1,0 +1,366 @@
+{
+  "id": "makhluk-hidup",
+  "judul": "Makhluk hidup",
+  "ringkasan": "Perubahan, sel, dan hewan yang terancam.",
+  "tataBahasa": [
+    {
+      "judul": "Dahulu pernah dengan 曾经",
+      "pola": "曾经 + kata kerja (+ 过)",
+      "isi": "曾经 menegaskan bahwa sesuatu terjadi pada masa lalu dan biasanya sudah tidak berlaku.",
+      "contoh": [
+        {
+          "hanzi": "这里曾经有很多熊猫。",
+          "pinyin": "Zhèlǐ céngjīng yǒu hěn duō xióngmāo.",
+          "arti": "Dahulu di sini ada banyak panda."
+        },
+        {
+          "hanzi": "我曾经去过那个岛。",
+          "pinyin": "Wǒ céngjīng qù guo nàge dǎo.",
+          "arti": "Saya pernah pergi ke pulau itu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "变异",
+      "pinyin": "biànyì",
+      "arti": "bermutasi",
+      "contoh": {
+        "hanzi": "病毒又变异了。",
+        "pinyin": "Bìngdú yòu biànyì le.",
+        "arti": "Virusnya bermutasi lagi."
+      }
+    },
+    {
+      "hanzi": "变形",
+      "pinyin": "biànxíng",
+      "arti": "berubah bentuk",
+      "contoh": {
+        "hanzi": "塑料盒子遇热会变形。",
+        "pinyin": "Sùliào hézi yù rè huì biànxíng.",
+        "arti": "Kotak plastik berubah bentuk kalau terkena panas."
+      },
+      "audio": "kata/53d8-5f62"
+    },
+    {
+      "hanzi": "演化",
+      "pinyin": "yǎnhuà",
+      "arti": "berevolusi",
+      "contoh": {
+        "hanzi": "鸟是从恐龙演化来的。",
+        "pinyin": "Niǎo shì cóng kǒnglóng yǎnhuà lái de.",
+        "arti": "Burung berevolusi dari dinosaurus."
+      }
+    },
+    {
+      "hanzi": "微生物",
+      "pinyin": "wēishēngwù",
+      "arti": "mikroba",
+      "contoh": {
+        "hanzi": "土里有很多微生物。",
+        "pinyin": "Tǔ li yǒu hěn duō wēishēngwù.",
+        "arti": "Di tanah ada banyak mikroba."
+      }
+    },
+    {
+      "hanzi": "纤维",
+      "pinyin": "xiānwéi",
+      "arti": "serat",
+      "contoh": {
+        "hanzi": "水果里有很多纤维。",
+        "pinyin": "Shuǐguǒ li yǒu hěn duō xiānwéi.",
+        "arti": "Buah mengandung banyak serat."
+      },
+      "audio": "kata/7ea4-7ef4"
+    },
+    {
+      "hanzi": "孵化",
+      "pinyin": "fūhuà",
+      "arti": "mengeram; menetas",
+      "contoh": {
+        "hanzi": "小鸡二十一天就能孵化。",
+        "pinyin": "Xiǎo jī èrshíyī tiān jiù néng fūhuà.",
+        "arti": "Anak ayam menetas dalam dua puluh satu hari."
+      }
+    },
+    {
+      "hanzi": "物种",
+      "pinyin": "wùzhǒng",
+      "arti": "spesies",
+      "contoh": {
+        "hanzi": "这个岛上有很多物种。",
+        "pinyin": "Zhège dǎo shang yǒu hěn duō wùzhǒng.",
+        "arti": "Di pulau ini ada banyak spesies."
+      }
+    },
+    {
+      "hanzi": "天敌",
+      "pinyin": "tiāndí",
+      "arti": "musuh alami",
+      "contoh": {
+        "hanzi": "猫是老鼠的天敌。",
+        "pinyin": "Māo shì lǎoshǔ de tiāndí.",
+        "arti": "Kucing adalah musuh alami tikus."
+      }
+    },
+    {
+      "hanzi": "濒危",
+      "pinyin": "bīnwēi",
+      "arti": "terancam punah",
+      "contoh": {
+        "hanzi": "熊猫曾经是濒危动物。",
+        "pinyin": "Xióngmāo céngjīng shì bīnwēi dòngwù.",
+        "arti": "Panda dulu hewan yang terancam punah."
+      }
+    },
+    {
+      "hanzi": "濒临",
+      "pinyin": "bīnlín",
+      "arti": "berada di ambang",
+      "contoh": {
+        "hanzi": "公司濒临破产。",
+        "pinyin": "Gōngsī bīnlín pòchǎn.",
+        "arti": "Perusahaan berada di ambang bangkrut."
+      }
+    },
+    {
+      "hanzi": "灭绝",
+      "pinyin": "mièjué",
+      "arti": "punah",
+      "contoh": {
+        "hanzi": "恐龙早就灭绝了。",
+        "pinyin": "Kǒnglóng zǎojiù mièjué le.",
+        "arti": "Dinosaurus sudah lama punah."
+      }
+    },
+    {
+      "hanzi": "绝迹",
+      "pinyin": "juéjì",
+      "arti": "lenyap tanpa sisa",
+      "contoh": {
+        "hanzi": "这种鱼在河里绝迹了。",
+        "pinyin": "Zhè zhǒng yú zài hé li juéjì le.",
+        "arti": "Ikan jenis ini sudah lenyap dari sungai."
+      }
+    },
+    {
+      "hanzi": "恐龙",
+      "pinyin": "kǒnglóng",
+      "arti": "dinosaurus",
+      "contoh": {
+        "hanzi": "孩子们都喜欢恐龙。",
+        "pinyin": "Háizi men dōu xǐhuan kǒnglóng.",
+        "arti": "Anak-anak suka dinosaurus."
+      }
+    },
+    {
+      "hanzi": "标本",
+      "pinyin": "biāoběn",
+      "arti": "spesimen",
+      "contoh": {
+        "hanzi": "博物馆里有蝴蝶标本。",
+        "pinyin": "Bówùguǎn li yǒu húdié biāoběn.",
+        "arti": "Di museum ada spesimen kupu-kupu."
+      },
+      "audio": "kata/6807-672c"
+    },
+    {
+      "hanzi": "样本",
+      "pinyin": "yàngběn",
+      "arti": "sampel",
+      "contoh": {
+        "hanzi": "医生取了血的样本。",
+        "pinyin": "Yīshēng qǔ le xiě de yàngběn.",
+        "arti": "Dokter mengambil sampel darah."
+      }
+    },
+    {
+      "hanzi": "解剖",
+      "pinyin": "jiěpōu",
+      "arti": "membedah; anatomi",
+      "contoh": {
+        "hanzi": "学生在解剖一条鱼。",
+        "pinyin": "Xuésheng zài jiěpōu yì tiáo yú.",
+        "arti": "Siswa sedang membedah seekor ikan."
+      },
+      "audio": "kata/89e3-5256"
+    },
+    {
+      "hanzi": "分泌",
+      "pinyin": "fēnmì",
+      "arti": "mengeluarkan cairan tubuh",
+      "contoh": {
+        "hanzi": "眼睛会分泌泪水。",
+        "pinyin": "Yǎnjing huì fēnmì lèishuǐ.",
+        "arti": "Mata mengeluarkan air mata."
+      },
+      "audio": "kata/5206-6ccc"
+    },
+    {
+      "hanzi": "分解",
+      "pinyin": "fēnjiě",
+      "arti": "mengurai",
+      "contoh": {
+        "hanzi": "塑料很难分解。",
+        "pinyin": "Sùliào hěn nán fēnjiě.",
+        "arti": "Plastik sulit terurai."
+      },
+      "audio": "kata/5206-89e3"
+    },
+    {
+      "hanzi": "分化",
+      "pinyin": "fēnhuà",
+      "arti": "berdiferensiasi; terpecah",
+      "contoh": {
+        "hanzi": "细胞开始分化了。",
+        "pinyin": "Xìbāo kāishǐ fēnhuà le.",
+        "arti": "Sel mulai berdiferensiasi."
+      },
+      "audio": "kata/5206-5316"
+    },
+    {
+      "hanzi": "阳性",
+      "pinyin": "yángxìng",
+      "arti": "positif (hasil tes)",
+      "contoh": {
+        "hanzi": "他的检查结果是阳性。",
+        "pinyin": "Tā de jiǎnchá jiéguǒ shì yángxìng.",
+        "arti": "Hasil pemeriksaannya positif."
+      }
+    },
+    {
+      "hanzi": "阴性",
+      "pinyin": "yīnxìng",
+      "arti": "negatif (hasil tes)",
+      "contoh": {
+        "hanzi": "结果是阴性，不用担心。",
+        "pinyin": "Jiéguǒ shì yīnxìng, búyòng dānxīn.",
+        "arti": "Hasilnya negatif, tidak perlu khawatir."
+      }
+    },
+    {
+      "hanzi": "移植",
+      "pinyin": "yízhí",
+      "arti": "mencangkokkan",
+      "contoh": {
+        "hanzi": "医生给他移植了心脏。",
+        "pinyin": "Yīshēng gěi tā yízhí le xīnzàng.",
+        "arti": "Dokter mencangkokkan jantung kepadanya."
+      }
+    },
+    {
+      "hanzi": "休眠",
+      "pinyin": "xiūmián",
+      "arti": "tidur panjang; dorman",
+      "contoh": {
+        "hanzi": "冬天很多植物会休眠。",
+        "pinyin": "Dōngtiān hěn duō zhíwù huì xiūmián.",
+        "arti": "Banyak tumbuhan dorman pada musim dingin."
+      }
+    },
+    {
+      "hanzi": "大雁",
+      "pinyin": "dàyàn",
+      "arti": "angsa liar",
+      "contoh": {
+        "hanzi": "秋天大雁往南飞。",
+        "pinyin": "Qiūtiān dàyàn wǎng nán fēi.",
+        "arti": "Angsa liar terbang ke selatan pada musim gugur."
+      },
+      "audio": "kata/5927-96c1"
+    },
+    {
+      "hanzi": "飞禽走兽",
+      "pinyin": "fēiqín-zǒushòu",
+      "arti": "segala burung dan binatang",
+      "contoh": {
+        "hanzi": "森林里有各种飞禽走兽。",
+        "pinyin": "Sēnlín li yǒu gè zhǒng fēiqín-zǒushòu.",
+        "arti": "Di hutan ada segala macam burung dan binatang."
+      }
+    },
+    {
+      "hanzi": "畸形",
+      "pinyin": "jīxíng",
+      "arti": "cacat bentuk; tidak normal",
+      "contoh": {
+        "hanzi": "污染使一些鱼变得畸形。",
+        "pinyin": "Wūrǎn shǐ yìxiē yú biànde jīxíng.",
+        "arti": "Polusi membuat sebagian ikan cacat bentuk."
+      }
+    },
+    {
+      "hanzi": "骏马",
+      "pinyin": "jùnmǎ",
+      "arti": "kuda gagah",
+      "contoh": {
+        "hanzi": "草原上跑着几匹骏马。",
+        "pinyin": "Cǎoyuán shang pǎo zhe jǐ pǐ jùnmǎ.",
+        "arti": "Beberapa kuda gagah berlari di padang rumput."
+      }
+    },
+    {
+      "hanzi": "自然界",
+      "pinyin": "zìránjiè",
+      "arti": "alam raya",
+      "contoh": {
+        "hanzi": "自然界有很多秘密。",
+        "pinyin": "Zìránjiè yǒu hěn duō mìmì.",
+        "arti": "Alam raya punya banyak rahasia."
+      }
+    },
+    {
+      "hanzi": "稀有",
+      "pinyin": "xīyǒu",
+      "arti": "jarang ada; langka",
+      "contoh": {
+        "hanzi": "这是一种稀有的金属。",
+        "pinyin": "Zhè shì yì zhǒng xīyǒu de jīnshǔ.",
+        "arti": "Ini logam langka."
+      }
+    },
+    {
+      "hanzi": "珍稀",
+      "pinyin": "zhēnxī",
+      "arti": "langka dan berharga",
+      "contoh": {
+        "hanzi": "他们保护珍稀动物。",
+        "pinyin": "Tāmen bǎohù zhēnxī dòngwù.",
+        "arti": "Mereka melindungi hewan langka yang berharga."
+      }
+    },
+    {
+      "hanzi": "稀少",
+      "pinyin": "xīshǎo",
+      "arti": "sedikit jumlahnya",
+      "contoh": {
+        "hanzi": "这里人口稀少。",
+        "pinyin": "Zhèlǐ rénkǒu xīshǎo.",
+        "arti": "Penduduk di sini sedikit."
+      }
+    },
+    {
+      "hanzi": "卵",
+      "pinyin": "luǎn",
+      "arti": "telur (biologi)",
+      "contoh": {
+        "hanzi": "鱼在水草里产卵。",
+        "pinyin": "Yú zài shuǐ cǎo li chǎn luǎn.",
+        "arti": "Ikan bertelur di rumput air."
+      },
+      "audio": "suku/luan3"
+    },
+    {
+      "hanzi": "芝麻",
+      "pinyin": "zhīma",
+      "arti": "wijen",
+      "contoh": {
+        "hanzi": "面包上有芝麻。",
+        "pinyin": "Miànbāo shang yǒu zhīma.",
+        "arti": "Di atas roti ada wijen."
+      },
+      "audio": "kata/829d-9ebb"
+    }
+  ]
+}

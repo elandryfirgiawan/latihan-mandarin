@@ -1,0 +1,367 @@
+{
+  "id": "jejak-sejarah",
+  "judul": "Jejak sejarah",
+  "ringkasan": "Peninggalan, pahlawan, dan masa lalu.",
+  "tataBahasa": [
+    {
+      "judul": "Menyebut abad dan dekade",
+      "pola": "angka + 世纪, angka + 年代",
+      "isi": "世纪 adalah abad. 年代 didahului puluhan tahun, misalnya 八十年代 “era 80-an”.",
+      "contoh": [
+        {
+          "hanzi": "这座桥是十五世纪建的。",
+          "pinyin": "Zhè zuò qiáo shì shíwǔ shìjì jiàn de.",
+          "arti": "Jembatan ini dibangun pada abad ke-15."
+        },
+        {
+          "hanzi": "这首歌是八十年代的。",
+          "pinyin": "Zhè shǒu gē shì bāshí niándài de.",
+          "arti": "Lagu ini dari era 80-an."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "古籍",
+      "pinyin": "gǔjí",
+      "arti": "buku kuno",
+      "contoh": {
+        "hanzi": "图书馆保存了很多古籍。",
+        "pinyin": "Túshūguǎn bǎocún le hěn duō gǔjí.",
+        "arti": "Perpustakaan menyimpan banyak buku kuno."
+      }
+    },
+    {
+      "hanzi": "古今中外",
+      "pinyin": "gǔjīn-zhōngwài",
+      "arti": "dulu dan kini, di mana pun",
+      "contoh": {
+        "hanzi": "古今中外，人都爱听故事。",
+        "pinyin": "Gǔjīn-zhōngwài, rén dōu ài tīng gùshi.",
+        "arti": "Dulu dan kini, di mana pun, orang suka cerita."
+      }
+    },
+    {
+      "hanzi": "历代",
+      "pinyin": "lìdài",
+      "arti": "berbagai generasi atau dinasti",
+      "contoh": {
+        "hanzi": "历代诗人都写过月亮。",
+        "pinyin": "Lìdài shīrén dōu xiě guo yuèliang.",
+        "arti": "Penyair dari berbagai zaman menulis tentang bulan."
+      },
+      "audio": "kata/5386-4ee3"
+    },
+    {
+      "hanzi": "历届",
+      "pinyin": "lìjiè",
+      "arti": "setiap angkatan yang lalu",
+      "contoh": {
+        "hanzi": "历届学生都喜欢他。",
+        "pinyin": "Lìjiè xuésheng dōu xǐhuan tā.",
+        "arti": "Siswa dari semua angkatan menyukainya."
+      }
+    },
+    {
+      "hanzi": "历程",
+      "pinyin": "lìchéng",
+      "arti": "perjalanan (proses panjang)",
+      "contoh": {
+        "hanzi": "这部电影讲的是她的成长历程。",
+        "pinyin": "Zhè bù diànyǐng jiǎng de shì tā de chéngzhǎng lìchéng.",
+        "arti": "Film ini tentang perjalanan tumbuh besarnya."
+      }
+    },
+    {
+      "hanzi": "状元",
+      "pinyin": "zhuàngyuan",
+      "arti": "peraih nilai tertinggi (ujian negara)",
+      "contoh": {
+        "hanzi": "他是今年的高考状元。",
+        "pinyin": "Tā shì jīnnián de gāokǎo zhuàngyuan.",
+        "arti": "Dia peraih nilai tertinggi ujian masuk universitas tahun ini."
+      }
+    },
+    {
+      "hanzi": "长征",
+      "pinyin": "chángzhēng",
+      "arti": "perjalanan panjang; Long March",
+      "contoh": {
+        "hanzi": "学习就像一次长征。",
+        "pinyin": "Xuéxí jiù xiàng yí cì chángzhēng.",
+        "arti": "Belajar itu seperti perjalanan panjang."
+      },
+      "audio": "kata/957f-5f81"
+    },
+    {
+      "hanzi": "陶瓷",
+      "pinyin": "táocí",
+      "arti": "keramik",
+      "contoh": {
+        "hanzi": "这座城市的陶瓷很有名。",
+        "pinyin": "Zhè zuò chéngshì de táocí hěn yǒumíng.",
+        "arti": "Keramik kota ini terkenal."
+      },
+      "audio": "kata/9676-74f7"
+    },
+    {
+      "hanzi": "青铜器",
+      "pinyin": "qīngtóngqì",
+      "arti": "benda perunggu",
+      "contoh": {
+        "hanzi": "博物馆里有古代的青铜器。",
+        "pinyin": "Bówùguǎn li yǒu gǔdài de qīngtóngqì.",
+        "arti": "Di museum ada benda perunggu kuno."
+      }
+    },
+    {
+      "hanzi": "瑰宝",
+      "pinyin": "guībǎo",
+      "arti": "harta tak ternilai",
+      "contoh": {
+        "hanzi": "京剧是中国文化的瑰宝。",
+        "pinyin": "Jīngjù shì Zhōngguó wénhuà de guībǎo.",
+        "arti": "Opera Beijing adalah harta budaya Tiongkok."
+      }
+    },
+    {
+      "hanzi": "宝藏",
+      "pinyin": "bǎozàng",
+      "arti": "harta karun",
+      "contoh": {
+        "hanzi": "他们在岛上找宝藏。",
+        "pinyin": "Tāmen zài dǎo shang zhǎo bǎozàng.",
+        "arti": "Mereka mencari harta karun di pulau."
+      }
+    },
+    {
+      "hanzi": "宝库",
+      "pinyin": "bǎokù",
+      "arti": "gudang harta",
+      "contoh": {
+        "hanzi": "图书馆是知识的宝库。",
+        "pinyin": "Túshūguǎn shì zhīshi de bǎokù.",
+        "arti": "Perpustakaan adalah gudang ilmu."
+      },
+      "audio": "kata/5b9d-5e93"
+    },
+    {
+      "hanzi": "宝石",
+      "pinyin": "bǎoshí",
+      "arti": "batu permata",
+      "contoh": {
+        "hanzi": "戒指上有一颗红宝石。",
+        "pinyin": "Jièzhi shang yǒu yì kē hóng bǎoshí.",
+        "arti": "Di cincin ada batu permata merah."
+      },
+      "audio": "kata/5b9d-77f3"
+    },
+    {
+      "hanzi": "玉",
+      "pinyin": "yù",
+      "arti": "giok",
+      "contoh": {
+        "hanzi": "奶奶送给我一块玉。",
+        "pinyin": "Nǎinai sòng gěi wǒ yí kuài yù.",
+        "arti": "Nenek memberi saya sepotong giok."
+      },
+      "audio": "suku/yu4"
+    },
+    {
+      "hanzi": "水晶",
+      "pinyin": "shuǐjīng",
+      "arti": "kristal",
+      "contoh": {
+        "hanzi": "她有一个水晶杯子。",
+        "pinyin": "Tā yǒu yí gè shuǐjīng bēizi.",
+        "arti": "Dia punya gelas kristal."
+      }
+    },
+    {
+      "hanzi": "钻石",
+      "pinyin": "zuànshí",
+      "arti": "berlian",
+      "contoh": {
+        "hanzi": "这颗钻石很亮。",
+        "pinyin": "Zhè kē zuànshí hěn liàng.",
+        "arti": "Berlian ini berkilau."
+      },
+      "audio": "kata/94bb-77f3"
+    },
+    {
+      "hanzi": "雕",
+      "pinyin": "diāo",
+      "arti": "mengukir",
+      "contoh": {
+        "hanzi": "爷爷用木头雕了一只鸟。",
+        "pinyin": "Yéye yòng mùtou diāo le yì zhī niǎo.",
+        "arti": "Kakek mengukir seekor burung dari kayu."
+      },
+      "audio": "suku/diao1"
+    },
+    {
+      "hanzi": "雕像",
+      "pinyin": "diāoxiàng",
+      "arti": "patung",
+      "contoh": {
+        "hanzi": "公园里有一座雕像。",
+        "pinyin": "Gōngyuán li yǒu yí zuò diāoxiàng.",
+        "arti": "Di taman ada sebuah patung."
+      }
+    },
+    {
+      "hanzi": "变迁",
+      "pinyin": "biànqiān",
+      "arti": "perubahan zaman",
+      "contoh": {
+        "hanzi": "这条街看到了城市的变迁。",
+        "pinyin": "Zhè tiáo jiē kàn dào le chéngshì de biànqiān.",
+        "arti": "Jalan ini menyaksikan perubahan kota."
+      },
+      "audio": "kata/53d8-8fc1"
+    },
+    {
+      "hanzi": "沧桑",
+      "pinyin": "cāngsāng",
+      "arti": "pasang surut zaman",
+      "contoh": {
+        "hanzi": "他的脸写满了沧桑。",
+        "pinyin": "Tā de liǎn xiě mǎn le cāngsāng.",
+        "arti": "Wajahnya penuh jejak pasang surut hidup."
+      }
+    },
+    {
+      "hanzi": "饱经沧桑",
+      "pinyin": "bǎojīng-cāngsāng",
+      "arti": "kenyang pahit getir hidup",
+      "contoh": {
+        "hanzi": "老人饱经沧桑，但是很乐观。",
+        "pinyin": "Lǎorén bǎojīng-cāngsāng, dànshì hěn lèguān.",
+        "arti": "Orang tua itu kenyang pahit getir, tetapi tetap optimis."
+      }
+    },
+    {
+      "hanzi": "千军万马",
+      "pinyin": "qiānjūn-wànmǎ",
+      "arti": "pasukan besar beribu-ribu",
+      "contoh": {
+        "hanzi": "他们跑起来像千军万马。",
+        "pinyin": "Tāmen pǎo qǐlái xiàng qiānjūn-wànmǎ.",
+        "arti": "Mereka berlari seperti pasukan besar."
+      },
+      "audio": "kata/5343-519b-4e07-9a6c"
+    },
+    {
+      "hanzi": "元老",
+      "pinyin": "yuánlǎo",
+      "arti": "sesepuh perintis",
+      "contoh": {
+        "hanzi": "他是公司的元老。",
+        "pinyin": "Tā shì gōngsī de yuánlǎo.",
+        "arti": "Dia sesepuh perusahaan."
+      }
+    },
+    {
+      "hanzi": "功臣",
+      "pinyin": "gōngchén",
+      "arti": "orang yang berjasa besar",
+      "contoh": {
+        "hanzi": "这次成功，她是最大的功臣。",
+        "pinyin": "Zhè cì chénggōng, tā shì zuì dà de gōngchén.",
+        "arti": "Dalam keberhasilan ini, dialah yang paling berjasa."
+      }
+    },
+    {
+      "hanzi": "烈士",
+      "pinyin": "lièshì",
+      "arti": "martir; pahlawan yang gugur",
+      "contoh": {
+        "hanzi": "这里纪念的是烈士。",
+        "pinyin": "Zhèlǐ jìniàn de shì lièshì.",
+        "arti": "Tempat ini mengenang para pahlawan yang gugur."
+      },
+      "audio": "kata/70c8-58eb"
+    },
+    {
+      "hanzi": "勋章",
+      "pinyin": "xūnzhāng",
+      "arti": "medali kehormatan",
+      "contoh": {
+        "hanzi": "爷爷有三枚勋章。",
+        "pinyin": "Yéye yǒu sān méi xūnzhāng.",
+        "arti": "Kakek punya tiga medali kehormatan."
+      }
+    },
+    {
+      "hanzi": "壁画",
+      "pinyin": "bìhuà",
+      "arti": "lukisan dinding",
+      "contoh": {
+        "hanzi": "古庙里有漂亮的壁画。",
+        "pinyin": "Gǔ miào li yǒu piàoliang de bìhuà.",
+        "arti": "Di kuil kuno ada lukisan dinding yang indah."
+      }
+    },
+    {
+      "hanzi": "史无前例",
+      "pinyin": "shǐwúqiánlì",
+      "arti": "belum pernah terjadi dalam sejarah",
+      "contoh": {
+        "hanzi": "这次活动的规模史无前例。",
+        "pinyin": "Zhè cì huódòng de guīmó shǐwúqiánlì.",
+        "arti": "Skala kegiatan ini belum pernah ada sebelumnya."
+      }
+    },
+    {
+      "hanzi": "里程碑",
+      "pinyin": "lǐchéngbēi",
+      "arti": "tonggak sejarah",
+      "contoh": {
+        "hanzi": "这是科学史上的里程碑。",
+        "pinyin": "Zhè shì kēxué shǐ shang de lǐchéngbēi.",
+        "arti": "Ini tonggak dalam sejarah ilmu pengetahuan."
+      }
+    },
+    {
+      "hanzi": "发源",
+      "pinyin": "fāyuán",
+      "arti": "berhulu; bermula di",
+      "contoh": {
+        "hanzi": "这条河发源于雪山。",
+        "pinyin": "Zhè tiáo hé fāyuán yú xuěshān.",
+        "arti": "Sungai ini berhulu di gunung salju."
+      }
+    },
+    {
+      "hanzi": "发源地",
+      "pinyin": "fāyuándì",
+      "arti": "tempat asal mula",
+      "contoh": {
+        "hanzi": "这里是茶文化的发源地。",
+        "pinyin": "Zhèlǐ shì chá wénhuà de fāyuándì.",
+        "arti": "Ini tempat asal mula budaya teh."
+      }
+    },
+    {
+      "hanzi": "源远流长",
+      "pinyin": "yuányuǎn-liúcháng",
+      "arti": "berakar panjang dan lama",
+      "contoh": {
+        "hanzi": "中国的茶文化源远流长。",
+        "pinyin": "Zhōngguó de chá wénhuà yuányuǎn-liúcháng.",
+        "arti": "Budaya teh Tiongkok berakar panjang."
+      }
+    },
+    {
+      "hanzi": "古朴",
+      "pinyin": "gǔpǔ",
+      "arti": "sederhana bergaya kuno",
+      "contoh": {
+        "hanzi": "这个小镇非常古朴。",
+        "pinyin": "Zhège xiǎozhèn fēicháng gǔpǔ.",
+        "arti": "Kota kecil ini sederhana bergaya kuno."
+      }
+    }
+  ]
+}

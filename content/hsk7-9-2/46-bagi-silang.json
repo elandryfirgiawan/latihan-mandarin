@@ -1,0 +1,340 @@
+{
+  "id": "bagi-silang",
+  "judul": "Terbagi dan bersilang",
+  "ringkasan": "Memecah, menyebar, dan saling menyambung.",
+  "tataBahasa": [
+    {
+      "judul": "Masing-masing dengan 分别",
+      "pola": "分别 + kata kerja",
+      "isi": "分别 berarti tindakan berlaku sendiri-sendiri untuk tiap pihak. Sebagai kata kerja, artinya “berpisah”.",
+      "contoh": [
+        {
+          "hanzi": "他们分别来自三个国家。",
+          "pinyin": "Tāmen fēnbié láizì sān gè guójiā.",
+          "arti": "Mereka masing-masing berasal dari tiga negara."
+        },
+        {
+          "hanzi": "老师分别跟他们谈话。",
+          "pinyin": "Lǎoshī fēnbié gēn tāmen tánhuà.",
+          "arti": "Guru berbicara dengan mereka satu per satu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "分成",
+      "pinyin": "fēnchéng",
+      "arti": "dibagi menjadi",
+      "contoh": {
+        "hanzi": "老师把学生分成三组。",
+        "pinyin": "Lǎoshī bǎ xuésheng fēnchéng sān zǔ.",
+        "arti": "Guru membagi siswa menjadi tiga kelompok."
+      }
+    },
+    {
+      "hanzi": "分割",
+      "pinyin": "fēngē",
+      "arti": "memisah-misahkan",
+      "contoh": {
+        "hanzi": "这两个问题不能分割。",
+        "pinyin": "Zhè liǎng gè wèntí bùnéng fēngē.",
+        "arti": "Kedua masalah ini tidak bisa dipisahkan."
+      },
+      "audio": "kata/5206-5272"
+    },
+    {
+      "hanzi": "分裂",
+      "pinyin": "fēnliè",
+      "arti": "terpecah belah; membelah",
+      "contoh": {
+        "hanzi": "这个组织分裂了。",
+        "pinyin": "Zhège zǔzhī fēnliè le.",
+        "arti": "Organisasi ini terpecah."
+      },
+      "audio": "kata/5206-88c2"
+    },
+    {
+      "hanzi": "分支",
+      "pinyin": "fēnzhī",
+      "arti": "cabang",
+      "contoh": {
+        "hanzi": "这是数学的一个分支。",
+        "pinyin": "Zhè shì shùxué de yí gè fēnzhī.",
+        "arti": "Ini sebuah cabang matematika."
+      }
+    },
+    {
+      "hanzi": "瓜分",
+      "pinyin": "guāfēn",
+      "arti": "membagi-bagi rampasan",
+      "contoh": {
+        "hanzi": "他们瓜分了偷来的钱。",
+        "pinyin": "Tāmen guāfēn le tōu lái de qián.",
+        "arti": "Mereka membagi-bagi uang curian."
+      },
+      "audio": "kata/74dc-5206"
+    },
+    {
+      "hanzi": "散布",
+      "pinyin": "sànbù",
+      "arti": "menyebarkan (kabar)",
+      "contoh": {
+        "hanzi": "有人在散布谣言。",
+        "pinyin": "Yǒu rén zài sànbù yáoyán.",
+        "arti": "Ada yang menyebarkan kabar bohong."
+      },
+      "audio": "kata/6563-5e03"
+    },
+    {
+      "hanzi": "散落",
+      "pinyin": "sànluò",
+      "arti": "berserakan",
+      "contoh": {
+        "hanzi": "书散落在地上。",
+        "pinyin": "Shū sànluò zài dì shang.",
+        "arti": "Buku berserakan di lantai."
+      }
+    },
+    {
+      "hanzi": "分发",
+      "pinyin": "fēnfā",
+      "arti": "membagikan (satu per satu)",
+      "contoh": {
+        "hanzi": "老师给学生分发课本。",
+        "pinyin": "Lǎoshī gěi xuésheng fēnfā kèběn.",
+        "arti": "Guru membagikan buku pelajaran kepada siswa."
+      }
+    },
+    {
+      "hanzi": "遍布",
+      "pinyin": "biànbù",
+      "arti": "tersebar di mana-mana",
+      "contoh": {
+        "hanzi": "他们的商店遍布全国。",
+        "pinyin": "Tāmen de shāngdiàn biànbù quán guó.",
+        "arti": "Toko mereka tersebar di seluruh negeri."
+      }
+    },
+    {
+      "hanzi": "贯穿",
+      "pinyin": "guànchuān",
+      "arti": "menembus dari ujung ke ujung",
+      "contoh": {
+        "hanzi": "这条河贯穿了三个省。",
+        "pinyin": "Zhè tiáo hé guànchuān le sān gè shěng.",
+        "arti": "Sungai ini melintasi tiga provinsi."
+      }
+    },
+    {
+      "hanzi": "贯通",
+      "pinyin": "guàntōng",
+      "arti": "terhubung penuh; memahami menyeluruh",
+      "contoh": {
+        "hanzi": "这条隧道终于贯通了。",
+        "pinyin": "Zhè tiáo suìdào zhōngyú guàntōng le.",
+        "arti": "Terowongan ini akhirnya tembus."
+      }
+    },
+    {
+      "hanzi": "衔接",
+      "pinyin": "xiánjiē",
+      "arti": "bersambung",
+      "contoh": {
+        "hanzi": "两段路衔接得很好。",
+        "pinyin": "Liǎng duàn lù xiánjiē de hěn hǎo.",
+        "arti": "Kedua ruas jalan bersambung dengan baik."
+      },
+      "audio": "kata/8854-63a5"
+    },
+    {
+      "hanzi": "连贯",
+      "pinyin": "liánguàn",
+      "arti": "runtut; berkesinambungan",
+      "contoh": {
+        "hanzi": "他说话不太连贯。",
+        "pinyin": "Tā shuōhuà bú tài liánguàn.",
+        "arti": "Bicaranya kurang runtut."
+      }
+    },
+    {
+      "hanzi": "交叉",
+      "pinyin": "jiāochā",
+      "arti": "bersilang",
+      "contoh": {
+        "hanzi": "两条路在前面交叉。",
+        "pinyin": "Liǎng tiáo lù zài qiánmiàn jiāochā.",
+        "arti": "Dua jalan bersilang di depan."
+      },
+      "audio": "kata/4ea4-53c9"
+    },
+    {
+      "hanzi": "交织",
+      "pinyin": "jiāozhī",
+      "arti": "berjalin",
+      "contoh": {
+        "hanzi": "快乐和悲伤交织在一起。",
+        "pinyin": "Kuàilè hé bēishāng jiāozhī zài yìqǐ.",
+        "arti": "Suka dan duka berjalin menjadi satu."
+      }
+    },
+    {
+      "hanzi": "交替",
+      "pinyin": "jiāotì",
+      "arti": "silih berganti",
+      "contoh": {
+        "hanzi": "白天和黑夜不断交替。",
+        "pinyin": "Báitiān hé hēiyè búduàn jiāotì.",
+        "arti": "Siang dan malam silih berganti."
+      },
+      "audio": "kata/4ea4-66ff"
+    },
+    {
+      "hanzi": "交集",
+      "pinyin": "jiāojí",
+      "arti": "titik temu; irisan",
+      "contoh": {
+        "hanzi": "我和他没有什么交集。",
+        "pinyin": "Wǒ hé tā méi yǒu shénme jiāojí.",
+        "arti": "Saya dan dia tidak punya titik temu."
+      }
+    },
+    {
+      "hanzi": "交互",
+      "pinyin": "jiāohù",
+      "arti": "interaktif; timbal balik",
+      "contoh": {
+        "hanzi": "这是一个交互式的软件。",
+        "pinyin": "Zhè shì yí gè jiāohù shì de ruǎnjiàn.",
+        "arti": "Ini perangkat lunak interaktif."
+      }
+    },
+    {
+      "hanzi": "重叠",
+      "pinyin": "chóngdié",
+      "arti": "bertumpuk; tumpang tindih",
+      "contoh": {
+        "hanzi": "两张照片重叠在一起了。",
+        "pinyin": "Liǎng zhāng zhàopiàn chóngdié zài yìqǐ le.",
+        "arti": "Dua foto itu bertumpuk."
+      },
+      "audio": "kata/91cd-53e0"
+    },
+    {
+      "hanzi": "重合",
+      "pinyin": "chónghé",
+      "arti": "berimpit",
+      "contoh": {
+        "hanzi": "两条线完全重合。",
+        "pinyin": "Liǎng tiáo xiàn wánquán chónghé.",
+        "arti": "Kedua garis berimpit sempurna."
+      }
+    },
+    {
+      "hanzi": "夹杂",
+      "pinyin": "jiāzá",
+      "arti": "bercampur (hal yang tak semestinya)",
+      "contoh": {
+        "hanzi": "他说汉语时夹杂着英语。",
+        "pinyin": "Tā shuō Hànyǔ shí jiāzá zhe Yīngyǔ.",
+        "arti": "Bahasa Mandarinnya bercampur bahasa Inggris."
+      },
+      "audio": "kata/5939-6742"
+    },
+    {
+      "hanzi": "掺",
+      "pinyin": "chān",
+      "arti": "mencampurkan",
+      "contoh": {
+        "hanzi": "牛奶里掺了水。",
+        "pinyin": "Niúnǎi li chān le shuǐ.",
+        "arti": "Susunya dicampur air."
+      },
+      "audio": "suku/chan1"
+    },
+    {
+      "hanzi": "调和",
+      "pinyin": "tiáohé",
+      "arti": "menyelaraskan; mendamaikan",
+      "contoh": {
+        "hanzi": "这两种颜色很调和。",
+        "pinyin": "Zhè liǎng zhǒng yánsè hěn tiáohé.",
+        "arti": "Kedua warna ini selaras."
+      },
+      "audio": "kata/8c03-548c"
+    },
+    {
+      "hanzi": "环绕",
+      "pinyin": "huánrào",
+      "arti": "mengelilingi",
+      "contoh": {
+        "hanzi": "群山环绕着村子。",
+        "pinyin": "Qúnshān huánrào zhe cūnzi.",
+        "arti": "Gunung-gunung mengelilingi desa."
+      }
+    },
+    {
+      "hanzi": "笼罩",
+      "pinyin": "lǒngzhào",
+      "arti": "menyelimuti (kabut, suasana)",
+      "contoh": {
+        "hanzi": "大雾笼罩了城市。",
+        "pinyin": "Dàwù lǒngzhào le chéngshì.",
+        "arti": "Kabut tebal menyelimuti kota."
+      },
+      "audio": "kata/7b3c-7f69"
+    },
+    {
+      "hanzi": "密布",
+      "pinyin": "mìbù",
+      "arti": "menutupi rapat (awan)",
+      "contoh": {
+        "hanzi": "天上乌云密布。",
+        "pinyin": "Tiān shang wūyún mìbù.",
+        "arti": "Langit tertutup awan gelap."
+      }
+    },
+    {
+      "hanzi": "剔除",
+      "pinyin": "tīchú",
+      "arti": "membuang yang tidak perlu",
+      "contoh": {
+        "hanzi": "要剔除坏的水果。",
+        "pinyin": "Yào tīchú huài de shuǐguǒ.",
+        "arti": "Buah yang busuk harus dibuang."
+      }
+    },
+    {
+      "hanzi": "去除",
+      "pinyin": "qùchú",
+      "arti": "menghilangkan (noda, bau)",
+      "contoh": {
+        "hanzi": "这种水可以去除臭味。",
+        "pinyin": "Zhè zhǒng shuǐ kěyǐ qùchú chòuwèi.",
+        "arti": "Cairan ini bisa menghilangkan bau busuk."
+      }
+    },
+    {
+      "hanzi": "脱落",
+      "pinyin": "tuōluò",
+      "arti": "rontok; terkelupas",
+      "contoh": {
+        "hanzi": "墙上的漆脱落了。",
+        "pinyin": "Qiáng shang de qī tuōluò le.",
+        "arti": "Cat di dinding terkelupas."
+      },
+      "audio": "kata/8131-843d"
+    },
+    {
+      "hanzi": "弥漫",
+      "pinyin": "mímàn",
+      "arti": "memenuhi udara",
+      "contoh": {
+        "hanzi": "房间里弥漫着花香。",
+        "pinyin": "Fángjiān li mímàn zhe huāxiāng.",
+        "arti": "Harum bunga memenuhi kamar."
+      },
+      "audio": "kata/5f25-6f2b"
+    }
+  ]
+}

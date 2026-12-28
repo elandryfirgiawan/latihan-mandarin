@@ -1,0 +1,367 @@
+{
+  "id": "meja-diplomasi",
+  "judul": "Meja diplomasi",
+  "ringkasan": "Kunjungan, perundingan, dan sengketa antarnegara.",
+  "tataBahasa": [
+    {
+      "judul": "Di antara dengan 之间",
+      "pola": "A 和 B + 之间",
+      "isi": "之间 menyebut hubungan atau jarak antara dua pihak atau lebih.",
+      "contoh": [
+        {
+          "hanzi": "朋友之间应该互相信任。",
+          "pinyin": "Péngyou zhījiān yīnggāi hùxiāng xìnrèn.",
+          "arti": "Antarteman seharusnya saling percaya."
+        },
+        {
+          "hanzi": "两国之间的贸易越来越多。",
+          "pinyin": "Liǎng guó zhījiān de màoyì yuèláiyuè duō.",
+          "arti": "Perdagangan antara kedua negara makin banyak."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "领事",
+      "pinyin": "lǐngshì",
+      "arti": "konsul",
+      "contoh": {
+        "hanzi": "领事帮我换了护照。",
+        "pinyin": "Lǐngshì bāng wǒ huàn le hùzhào.",
+        "arti": "Konsul membantu saya mengganti paspor."
+      },
+      "audio": "kata/9886-4e8b"
+    },
+    {
+      "hanzi": "领事馆",
+      "pinyin": "lǐngshìguǎn",
+      "arti": "konsulat",
+      "contoh": {
+        "hanzi": "领事馆周末不开门。",
+        "pinyin": "Lǐngshìguǎn zhōumò bù kāimén.",
+        "arti": "Konsulat tutup pada akhir pekan."
+      }
+    },
+    {
+      "hanzi": "使者",
+      "pinyin": "shǐzhě",
+      "arti": "utusan",
+      "contoh": {
+        "hanzi": "他是两国友谊的使者。",
+        "pinyin": "Tā shì liǎng guó yǒuyì de shǐzhě.",
+        "arti": "Dia utusan persahabatan kedua negara."
+      }
+    },
+    {
+      "hanzi": "使命",
+      "pinyin": "shǐmìng",
+      "arti": "misi; tugas mulia",
+      "contoh": {
+        "hanzi": "当老师是她的使命。",
+        "pinyin": "Dāng lǎoshī shì tā de shǐmìng.",
+        "arti": "Menjadi guru adalah misinya."
+      },
+      "audio": "kata/4f7f-547d"
+    },
+    {
+      "hanzi": "出访",
+      "pinyin": "chūfǎng",
+      "arti": "berkunjung resmi ke luar negeri",
+      "contoh": {
+        "hanzi": "总统下个月出访欧洲。",
+        "pinyin": "Zǒngtǒng xià gè yuè chūfǎng Ōuzhōu.",
+        "arti": "Presiden berkunjung ke Eropa bulan depan."
+      },
+      "audio": "kata/51fa-8bbf"
+    },
+    {
+      "hanzi": "会谈",
+      "pinyin": "huìtán",
+      "arti": "pembicaraan resmi; berunding",
+      "contoh": {
+        "hanzi": "两国领导人的会谈很顺利。",
+        "pinyin": "Liǎng guó lǐngdǎorén de huìtán hěn shùnlì.",
+        "arti": "Pembicaraan pemimpin kedua negara lancar."
+      },
+      "audio": "kata/4f1a-8c08"
+    },
+    {
+      "hanzi": "会晤",
+      "pinyin": "huìwù",
+      "arti": "pertemuan resmi; bertemu",
+      "contoh": {
+        "hanzi": "两位总统昨天会晤了。",
+        "pinyin": "Liǎng wèi zǒngtǒng zuótiān huìwù le.",
+        "arti": "Kedua presiden bertemu kemarin."
+      },
+      "audio": "kata/4f1a-6664"
+    },
+    {
+      "hanzi": "洽谈",
+      "pinyin": "qiàtán",
+      "arti": "berunding bisnis",
+      "contoh": {
+        "hanzi": "他们在洽谈一个新项目。",
+        "pinyin": "Tāmen zài qiàtán yí gè xīn xiàngmù.",
+        "arti": "Mereka merundingkan proyek baru."
+      },
+      "audio": "kata/6d3d-8c08"
+    },
+    {
+      "hanzi": "磋商",
+      "pinyin": "cuōshāng",
+      "arti": "konsultasi; bermusyawarah",
+      "contoh": {
+        "hanzi": "双方还要继续磋商。",
+        "pinyin": "Shuāngfāng hái yào jìxù cuōshāng.",
+        "arti": "Kedua pihak masih harus berkonsultasi."
+      },
+      "audio": "kata/78cb-5546"
+    },
+    {
+      "hanzi": "协商",
+      "pinyin": "xiéshāng",
+      "arti": "merundingkan bersama",
+      "contoh": {
+        "hanzi": "有问题可以协商解决。",
+        "pinyin": "Yǒu wèntí kěyǐ xiéshāng jiějué.",
+        "arti": "Masalah bisa diselesaikan dengan berunding."
+      },
+      "audio": "kata/534f-5546"
+    },
+    {
+      "hanzi": "协定",
+      "pinyin": "xiédìng",
+      "arti": "persetujuan resmi",
+      "contoh": {
+        "hanzi": "两国签了贸易协定。",
+        "pinyin": "Liǎng guó qiān le màoyì xiédìng.",
+        "arti": "Kedua negara menandatangani persetujuan dagang."
+      },
+      "audio": "kata/534f-5b9a"
+    },
+    {
+      "hanzi": "峰会",
+      "pinyin": "fēnghuì",
+      "arti": "konferensi tingkat tinggi; KTT",
+      "contoh": {
+        "hanzi": "今年的峰会在北京举行。",
+        "pinyin": "Jīnnián de fēnghuì zài Běijīng jǔxíng.",
+        "arti": "KTT tahun ini diadakan di Beijing."
+      }
+    },
+    {
+      "hanzi": "抗议",
+      "pinyin": "kàngyì",
+      "arti": "memprotes",
+      "contoh": {
+        "hanzi": "居民们抗议修这条路。",
+        "pinyin": "Jūmín men kàngyì xiū zhè tiáo lù.",
+        "arti": "Warga memprotes pembangunan jalan ini."
+      },
+      "audio": "kata/6297-8bae"
+    },
+    {
+      "hanzi": "谴责",
+      "pinyin": "qiǎnzé",
+      "arti": "mengecam",
+      "contoh": {
+        "hanzi": "各国都谴责了这次袭击。",
+        "pinyin": "Gè guó dōu qiǎnzé le zhè cì xíjī.",
+        "arti": "Berbagai negara mengecam serangan ini."
+      },
+      "audio": "kata/8c34-8d23"
+    },
+    {
+      "hanzi": "干涉",
+      "pinyin": "gānshè",
+      "arti": "mencampuri",
+      "contoh": {
+        "hanzi": "父母不应该干涉孩子的婚姻。",
+        "pinyin": "Fùmǔ bù yīnggāi gānshè háizi de hūnyīn.",
+        "arti": "Orang tua tidak seharusnya mencampuri pernikahan anak."
+      },
+      "audio": "kata/5e72-6d89"
+    },
+    {
+      "hanzi": "干预",
+      "pinyin": "gānyù",
+      "arti": "campur tangan; mengintervensi",
+      "contoh": {
+        "hanzi": "政府干预了房价。",
+        "pinyin": "Zhèngfǔ gānyù le fángjià.",
+        "arti": "Pemerintah mengintervensi harga rumah."
+      },
+      "audio": "kata/5e72-9884"
+    },
+    {
+      "hanzi": "和平共处",
+      "pinyin": "hépíng gòngchǔ",
+      "arti": "hidup berdampingan secara damai",
+      "contoh": {
+        "hanzi": "不同的国家可以和平共处。",
+        "pinyin": "Bùtóng de guójiā kěyǐ hépíng gòngchǔ.",
+        "arti": "Negara yang berbeda bisa hidup berdampingan damai."
+      },
+      "audio": "kata/548c-5e73-5171-5904"
+    },
+    {
+      "hanzi": "求同存异",
+      "pinyin": "qiútóng-cúnyì",
+      "arti": "mencari persamaan, menyisihkan perbedaan",
+      "contoh": {
+        "hanzi": "我们应该求同存异，一起合作。",
+        "pinyin": "Wǒmen yīnggāi qiútóng-cúnyì, yìqǐ hézuò.",
+        "arti": "Kita sebaiknya mencari persamaan dan bekerja sama."
+      }
+    },
+    {
+      "hanzi": "同盟",
+      "pinyin": "tóngméng",
+      "arti": "aliansi; sekutu",
+      "contoh": {
+        "hanzi": "三个国家结成了同盟。",
+        "pinyin": "Sān gè guójiā jiéchéng le tóngméng.",
+        "arti": "Tiga negara membentuk aliansi."
+      },
+      "audio": "kata/540c-76df"
+    },
+    {
+      "hanzi": "盟友",
+      "pinyin": "méngyǒu",
+      "arti": "negara atau kawan sekutu",
+      "contoh": {
+        "hanzi": "他们是多年的盟友。",
+        "pinyin": "Tāmen shì duōnián de méngyǒu.",
+        "arti": "Mereka kawan sekutu bertahun-tahun."
+      }
+    },
+    {
+      "hanzi": "联盟",
+      "pinyin": "liánméng",
+      "arti": "liga; persekutuan",
+      "contoh": {
+        "hanzi": "这些学校成立了一个联盟。",
+        "pinyin": "Zhèxiē xuéxiào chénglì le yí gè liánméng.",
+        "arti": "Sekolah-sekolah ini membentuk sebuah persekutuan."
+      },
+      "audio": "kata/8054-76df"
+    },
+    {
+      "hanzi": "争端",
+      "pinyin": "zhēngduān",
+      "arti": "sengketa",
+      "contoh": {
+        "hanzi": "两国的争端还没解决。",
+        "pinyin": "Liǎng guó de zhēngduān hái méi jiějué.",
+        "arti": "Sengketa kedua negara belum selesai."
+      },
+      "audio": "kata/4e89-7aef"
+    },
+    {
+      "hanzi": "僵局",
+      "pinyin": "jiāngjú",
+      "arti": "kebuntuan",
+      "contoh": {
+        "hanzi": "谈判又陷入了僵局。",
+        "pinyin": "Tánpàn yòu xiànrù le jiāngjú.",
+        "arti": "Perundingan kembali menemui kebuntuan."
+      }
+    },
+    {
+      "hanzi": "拜会",
+      "pinyin": "bàihuì",
+      "arti": "kunjungan kehormatan",
+      "contoh": {
+        "hanzi": "他去拜会了市长。",
+        "pinyin": "Tā qù bàihuì le shìzhǎng.",
+        "arti": "Dia melakukan kunjungan kehormatan kepada wali kota."
+      },
+      "audio": "kata/62dc-4f1a"
+    },
+    {
+      "hanzi": "接见",
+      "pinyin": "jiējiàn",
+      "arti": "menerima tamu (oleh pejabat)",
+      "contoh": {
+        "hanzi": "总统接见了运动员。",
+        "pinyin": "Zǒngtǒng jiējiàn le yùndòngyuán.",
+        "arti": "Presiden menerima para atlet."
+      },
+      "audio": "kata/63a5-89c1"
+    },
+    {
+      "hanzi": "单边",
+      "pinyin": "dānbiān",
+      "arti": "sepihak; unilateral",
+      "contoh": {
+        "hanzi": "单边行动解决不了问题。",
+        "pinyin": "Dānbiān xíngdòng jiějué bù liǎo wèntí.",
+        "arti": "Tindakan sepihak tidak bisa menyelesaikan masalah."
+      }
+    },
+    {
+      "hanzi": "双边",
+      "pinyin": "shuāngbiān",
+      "arti": "bilateral",
+      "contoh": {
+        "hanzi": "双边关系越来越好。",
+        "pinyin": "Shuāngbiān guānxì yuèláiyuè hǎo.",
+        "arti": "Hubungan bilateral makin baik."
+      }
+    },
+    {
+      "hanzi": "多边",
+      "pinyin": "duōbiān",
+      "arti": "multilateral",
+      "contoh": {
+        "hanzi": "他参加了多边会议。",
+        "pinyin": "Tā cānjiā le duōbiān huìyì.",
+        "arti": "Dia mengikuti pertemuan multilateral."
+      }
+    },
+    {
+      "hanzi": "双向",
+      "pinyin": "shuāngxiàng",
+      "arti": "dua arah",
+      "contoh": {
+        "hanzi": "学习和交流是双向的。",
+        "pinyin": "Xuéxí hé jiāoliú shì shuāngxiàng de.",
+        "arti": "Belajar dan bertukar pikiran itu dua arah."
+      }
+    },
+    {
+      "hanzi": "中立",
+      "pinyin": "zhōnglì",
+      "arti": "netral",
+      "contoh": {
+        "hanzi": "这个国家一直保持中立。",
+        "pinyin": "Zhège guójiā yìzhí bǎochí zhōnglì.",
+        "arti": "Negara ini selalu netral."
+      },
+      "audio": "kata/4e2d-7acb"
+    },
+    {
+      "hanzi": "交涉",
+      "pinyin": "jiāoshè",
+      "arti": "bernegosiasi menuntut penyelesaian",
+      "contoh": {
+        "hanzi": "我去跟房东交涉一下。",
+        "pinyin": "Wǒ qù gēn fángdōng jiāoshè yíxià.",
+        "arti": "Saya pergi bernegosiasi dengan pemilik rumah."
+      },
+      "audio": "kata/4ea4-6d89"
+    },
+    {
+      "hanzi": "对峙",
+      "pinyin": "duìzhì",
+      "arti": "berhadapan tegang",
+      "contoh": {
+        "hanzi": "两队在门口对峙了很久。",
+        "pinyin": "Liǎng duì zài ménkǒu duìzhì le hěn jiǔ.",
+        "arti": "Kedua kubu lama berhadapan tegang di pintu."
+      }
+    }
+  ]
+}

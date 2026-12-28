@@ -1,0 +1,337 @@
+{
+  "id": "kumpul-satu",
+  "judul": "Berkumpul menjadi satu",
+  "ringkasan": "Menghimpun, menyerap, dan mengisi.",
+  "tataBahasa": [
+    {
+      "judul": "Bersama-sama dengan …在一起",
+      "pola": "kata kerja + 在 + 一起",
+      "isi": "在一起 setelah kata kerja menyatakan bahwa orang atau benda berkumpul di satu tempat.",
+      "contoh": [
+        {
+          "hanzi": "大家坐在一起聊天儿。",
+          "pinyin": "Dàjiā zuò zài yìqǐ liáotiānr.",
+          "arti": "Semua duduk bersama sambil mengobrol."
+        },
+        {
+          "hanzi": "请把书放在一起。",
+          "pinyin": "Qǐng bǎ shū fàng zài yìqǐ.",
+          "arti": "Tolong kumpulkan bukunya menjadi satu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "汇合",
+      "pinyin": "huìhé",
+      "arti": "bertemu; bergabung (sungai, orang)",
+      "contoh": {
+        "hanzi": "两条河在这里汇合。",
+        "pinyin": "Liǎng tiáo hé zài zhèlǐ huìhé.",
+        "arti": "Dua sungai bertemu di sini."
+      }
+    },
+    {
+      "hanzi": "汇集",
+      "pinyin": "huìjí",
+      "arti": "terhimpun",
+      "contoh": {
+        "hanzi": "很多人才汇集在这里。",
+        "pinyin": "Hěn duō réncái huìjí zài zhèlǐ.",
+        "arti": "Banyak orang berbakat terhimpun di sini."
+      },
+      "audio": "kata/6c47-96c6"
+    },
+    {
+      "hanzi": "汇聚",
+      "pinyin": "huìjù",
+      "arti": "berpadu di satu tempat",
+      "contoh": {
+        "hanzi": "各地的美食汇聚在这条街。",
+        "pinyin": "Gè dì de měishí huìjù zài zhè tiáo jiē.",
+        "arti": "Makanan dari berbagai daerah berpadu di jalan ini."
+      }
+    },
+    {
+      "hanzi": "集会",
+      "pinyin": "jíhuì",
+      "arti": "berkumpul; rapat umum",
+      "contoh": {
+        "hanzi": "人们在广场上集会。",
+        "pinyin": "Rénmen zài guǎngchǎng shang jíhuì.",
+        "arti": "Orang-orang berkumpul di alun-alun."
+      },
+      "audio": "kata/96c6-4f1a"
+    },
+    {
+      "hanzi": "聚焦",
+      "pinyin": "jùjiāo",
+      "arti": "memfokuskan perhatian",
+      "contoh": {
+        "hanzi": "这个节目聚焦环境问题。",
+        "pinyin": "Zhège jiémù jùjiāo huánjìng wèntí.",
+        "arti": "Acara ini berfokus pada masalah lingkungan."
+      }
+    },
+    {
+      "hanzi": "征集",
+      "pinyin": "zhēngjí",
+      "arti": "mengumpulkan dari khalayak",
+      "contoh": {
+        "hanzi": "学校在征集照片。",
+        "pinyin": "Xuéxiào zài zhēngjí zhàopiàn.",
+        "arti": "Sekolah sedang mengumpulkan foto."
+      }
+    },
+    {
+      "hanzi": "召集",
+      "pinyin": "zhàojí",
+      "arti": "memanggil berkumpul",
+      "contoh": {
+        "hanzi": "经理召集大家开会。",
+        "pinyin": "Jīnglǐ zhàojí dàjiā kāihuì.",
+        "arti": "Manajer memanggil semua orang untuk rapat."
+      },
+      "audio": "kata/53ec-96c6"
+    },
+    {
+      "hanzi": "收复",
+      "pinyin": "shōufù",
+      "arti": "merebut kembali",
+      "contoh": {
+        "hanzi": "军队收复了这座城市。",
+        "pinyin": "Jūnduì shōufù le zhè zuò chéngshì.",
+        "arti": "Pasukan merebut kembali kota ini."
+      },
+      "audio": "kata/6536-590d"
+    },
+    {
+      "hanzi": "收买",
+      "pinyin": "shōumǎi",
+      "arti": "menyuap untuk menarik ke pihaknya",
+      "contoh": {
+        "hanzi": "他想用钱收买证人。",
+        "pinyin": "Tā xiǎng yòng qián shōumǎi zhèngrén.",
+        "arti": "Dia ingin menyuap saksi dengan uang."
+      },
+      "audio": "kata/6536-4e70"
+    },
+    {
+      "hanzi": "收留",
+      "pinyin": "shōuliú",
+      "arti": "memberi tempat menumpang",
+      "contoh": {
+        "hanzi": "老人收留了一只小狗。",
+        "pinyin": "Lǎorén shōuliú le yì zhī xiǎo gǒu.",
+        "arti": "Orang tua itu menampung seekor anak anjing."
+      }
+    },
+    {
+      "hanzi": "积",
+      "pinyin": "jī",
+      "arti": "menumpuk",
+      "contoh": {
+        "hanzi": "桌子上积了一层灰。",
+        "pinyin": "Zhuōzi shang jī le yì céng huī.",
+        "arti": "Di meja menumpuk selapis debu."
+      },
+      "audio": "suku/ji1"
+    },
+    {
+      "hanzi": "累积",
+      "pinyin": "lěijī",
+      "arti": "bertambah sedikit demi sedikit",
+      "contoh": {
+        "hanzi": "经验是慢慢累积的。",
+        "pinyin": "Jīngyàn shì mànmàn lěijī de.",
+        "arti": "Pengalaman bertambah sedikit demi sedikit."
+      }
+    },
+    {
+      "hanzi": "积淀",
+      "pinyin": "jīdiàn",
+      "arti": "kekayaan (budaya) yang terendap lama",
+      "contoh": {
+        "hanzi": "这座城市有深厚的文化积淀。",
+        "pinyin": "Zhè zuò chéngshì yǒu shēnhòu de wénhuà jīdiàn.",
+        "arti": "Kota ini punya kekayaan budaya yang dalam."
+      }
+    },
+    {
+      "hanzi": "沉淀",
+      "pinyin": "chéndiàn",
+      "arti": "mengendap; endapan",
+      "contoh": {
+        "hanzi": "咖啡沉淀在杯子底下。",
+        "pinyin": "Kāfēi chéndiàn zài bēizi dǐ xià.",
+        "arti": "Kopinya mengendap di dasar gelas."
+      },
+      "audio": "kata/6c89-6dc0"
+    },
+    {
+      "hanzi": "凝聚",
+      "pinyin": "níngjù",
+      "arti": "memadukan; menyatukan (kekuatan)",
+      "contoh": {
+        "hanzi": "这本书凝聚了他十年的心血。",
+        "pinyin": "Zhè běn shū níngjù le tā shí nián de xīnxuè.",
+        "arti": "Buku ini memadukan jerih payahnya selama sepuluh tahun."
+      }
+    },
+    {
+      "hanzi": "簇拥",
+      "pinyin": "cùyōng",
+      "arti": "mengerumuni",
+      "contoh": {
+        "hanzi": "球迷簇拥着冠军。",
+        "pinyin": "Qiúmí cùyōng zhe guànjūn.",
+        "arti": "Penggemar mengerumuni sang juara."
+      }
+    },
+    {
+      "hanzi": "拼接",
+      "pinyin": "pīnjiē",
+      "arti": "menyambung potongan",
+      "contoh": {
+        "hanzi": "他把两张照片拼接在一起。",
+        "pinyin": "Tā bǎ liǎng zhāng zhàopiàn pīnjiē zài yìqǐ.",
+        "arti": "Dia menyambung dua foto menjadi satu."
+      }
+    },
+    {
+      "hanzi": "融",
+      "pinyin": "róng",
+      "arti": "meleleh; menyatu",
+      "contoh": {
+        "hanzi": "雪融成了水。",
+        "pinyin": "Xuě róng chéng le shuǐ.",
+        "arti": "Salju meleleh menjadi air."
+      },
+      "audio": "suku/rong2"
+    },
+    {
+      "hanzi": "纳入",
+      "pinyin": "nàrù",
+      "arti": "memasukkan ke dalam (rencana)",
+      "contoh": {
+        "hanzi": "这个项目被纳入了计划。",
+        "pinyin": "Zhège xiàngmù bèi nàrù le jìhuà.",
+        "arti": "Proyek ini dimasukkan ke dalam rencana."
+      }
+    },
+    {
+      "hanzi": "吸纳",
+      "pinyin": "xīnà",
+      "arti": "menerima dan menampung",
+      "contoh": {
+        "hanzi": "公司今年吸纳了很多新人。",
+        "pinyin": "Gōngsī jīnnián xīnà le hěn duō xīnrén.",
+        "arti": "Perusahaan tahun ini menampung banyak orang baru."
+      }
+    },
+    {
+      "hanzi": "汲取",
+      "pinyin": "jíqǔ",
+      "arti": "menimba (ilmu, pengalaman)",
+      "contoh": {
+        "hanzi": "我们要从失败中汲取经验。",
+        "pinyin": "Wǒmen yào cóng shībài zhōng jíqǔ jīngyàn.",
+        "arti": "Kita harus menimba pengalaman dari kegagalan."
+      }
+    },
+    {
+      "hanzi": "涵盖",
+      "pinyin": "hángài",
+      "arti": "mencakup",
+      "contoh": {
+        "hanzi": "这门课涵盖了很多内容。",
+        "pinyin": "Zhè mén kè hángài le hěn duō nèiróng.",
+        "arti": "Mata kuliah ini mencakup banyak isi."
+      }
+    },
+    {
+      "hanzi": "蕴藏",
+      "pinyin": "yùncáng",
+      "arti": "menyimpan (kekayaan alam)",
+      "contoh": {
+        "hanzi": "海里蕴藏着丰富的资源。",
+        "pinyin": "Hǎi li yùncáng zhe fēngfù de zīyuán.",
+        "arti": "Laut menyimpan sumber daya yang kaya."
+      },
+      "audio": "kata/8574-85cf"
+    },
+    {
+      "hanzi": "蕴含",
+      "pinyin": "yùnhán",
+      "arti": "mengandung makna yang dalam",
+      "contoh": {
+        "hanzi": "这句话蕴含着深刻的道理。",
+        "pinyin": "Zhè jù huà yùnhán zhe shēnkè de dàolǐ.",
+        "arti": "Kalimat ini mengandung makna yang dalam."
+      }
+    },
+    {
+      "hanzi": "填补",
+      "pinyin": "tiánbǔ",
+      "arti": "menutup kekosongan",
+      "contoh": {
+        "hanzi": "这项研究填补了空白。",
+        "pinyin": "Zhè xiàng yánjiū tiánbǔ le kòngbái.",
+        "arti": "Penelitian ini menutup kekosongan."
+      },
+      "audio": "kata/586b-8865"
+    },
+    {
+      "hanzi": "填充",
+      "pinyin": "tiánchōng",
+      "arti": "mengisi (bahan)",
+      "contoh": {
+        "hanzi": "枕头里填充的是羽毛。",
+        "pinyin": "Zhěntou li tiánchōng de shì yǔmáo.",
+        "arti": "Isi bantalnya bulu."
+      }
+    },
+    {
+      "hanzi": "补给",
+      "pinyin": "bǔjǐ",
+      "arti": "pasokan bekal; memasok",
+      "contoh": {
+        "hanzi": "船要靠岸补给食物。",
+        "pinyin": "Chuán yào kào àn bǔjǐ shíwù.",
+        "arti": "Kapal harus merapat untuk mengisi bekal makanan."
+      }
+    },
+    {
+      "hanzi": "换取",
+      "pinyin": "huànqǔ",
+      "arti": "memperoleh sebagai ganti",
+      "contoh": {
+        "hanzi": "他用时间换取金钱。",
+        "pinyin": "Tā yòng shíjiān huànqǔ jīnqián.",
+        "arti": "Dia menukar waktu dengan uang."
+      },
+      "audio": "kata/6362-53d6"
+    },
+    {
+      "hanzi": "索取",
+      "pinyin": "suǒqǔ",
+      "arti": "meminta; menuntut",
+      "contoh": {
+        "hanzi": "不要总向父母索取。",
+        "pinyin": "Búyào zǒng xiàng fùmǔ suǒqǔ.",
+        "arti": "Jangan terus meminta kepada orang tua."
+      }
+    },
+    {
+      "hanzi": "靠拢",
+      "pinyin": "kàolǒng",
+      "arti": "merapat; mendekat",
+      "contoh": {
+        "hanzi": "大家向中间靠拢。",
+        "pinyin": "Dàjiā xiàng zhōngjiān kàolǒng.",
+        "arti": "Semuanya merapat ke tengah."
+      }
+    }
+  ]
+}

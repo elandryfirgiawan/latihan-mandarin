@@ -1,0 +1,362 @@
+{
+  "id": "polisi-penjara",
+  "judul": "Polisi dan penjara",
+  "ringkasan": "Penyelidikan, penangkapan, dan penjagaan.",
+  "tataBahasa": [
+    {
+      "judul": "Sampai jelas dengan 清楚",
+      "pola": "kata kerja + 清楚",
+      "isi": "清楚 setelah kata kerja menyebut hasil: terlihat, terdengar, atau terungkap dengan jelas. Bentuk ingkarnya memakai 没 atau 不.",
+      "contoh": [
+        {
+          "hanzi": "你看清楚了吗？",
+          "pinyin": "Nǐ kàn qīngchu le ma?",
+          "arti": "Sudah kamu lihat dengan jelas?"
+        },
+        {
+          "hanzi": "请把问题说清楚。",
+          "pinyin": "Qǐng bǎ wèntí shuō qīngchu.",
+          "arti": "Tolong jelaskan masalahnya sampai jelas."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "逮",
+      "pinyin": "dǎi",
+      "arti": "menangkap (dalam percakapan)",
+      "contoh": {
+        "hanzi": "猫逮住了一只老鼠。",
+        "pinyin": "Māo dǎi zhù le yì zhī lǎoshǔ.",
+        "arti": "Kucing itu menangkap seekor tikus."
+      },
+      "audio": "suku/dai3"
+    },
+    {
+      "hanzi": "逮捕",
+      "pinyin": "dàibǔ",
+      "arti": "menangkap secara hukum",
+      "contoh": {
+        "hanzi": "他昨天被逮捕了。",
+        "pinyin": "Tā zuótiān bèi dàibǔ le.",
+        "arti": "Dia ditangkap kemarin."
+      },
+      "audio": "kata/902e-6355"
+    },
+    {
+      "hanzi": "拘留",
+      "pinyin": "jūliú",
+      "arti": "penahanan sementara",
+      "contoh": {
+        "hanzi": "他被拘留了三天。",
+        "pinyin": "Tā bèi jūliú le sān tiān.",
+        "arti": "Dia ditahan sementara tiga hari."
+      },
+      "audio": "kata/62d8-7559"
+    },
+    {
+      "hanzi": "监狱",
+      "pinyin": "jiānyù",
+      "arti": "penjara",
+      "contoh": {
+        "hanzi": "他在监狱里学会了写字。",
+        "pinyin": "Tā zài jiānyù li xuéhuì le xiězì.",
+        "arti": "Dia belajar menulis di penjara."
+      },
+      "audio": "kata/76d1-72f1"
+    },
+    {
+      "hanzi": "囚犯",
+      "pinyin": "qiúfàn",
+      "arti": "tahanan; napi",
+      "contoh": {
+        "hanzi": "囚犯每天要工作。",
+        "pinyin": "Qiúfàn měitiān yào gōngzuò.",
+        "arti": "Para napi harus bekerja setiap hari."
+      }
+    },
+    {
+      "hanzi": "看守",
+      "pinyin": "kānshǒu",
+      "arti": "menjaga tahanan; sipir",
+      "contoh": {
+        "hanzi": "两个警察看守着他。",
+        "pinyin": "Liǎng gè jǐngchá kānshǒu zhe tā.",
+        "arti": "Dua polisi menjaganya."
+      }
+    },
+    {
+      "hanzi": "通缉",
+      "pinyin": "tōngjī",
+      "arti": "memasukkan ke daftar buronan",
+      "contoh": {
+        "hanzi": "警方正在通缉他。",
+        "pinyin": "Jǐngfāng zhèngzài tōngjī tā.",
+        "arti": "Polisi sedang memburunya sebagai buronan."
+      }
+    },
+    {
+      "hanzi": "侦查",
+      "pinyin": "zhēnchá",
+      "arti": "menyidik",
+      "contoh": {
+        "hanzi": "警察还在侦查这个案子。",
+        "pinyin": "Jǐngchá hái zài zhēnchá zhège ànzǐ.",
+        "arti": "Polisi masih menyidik kasus ini."
+      }
+    },
+    {
+      "hanzi": "侦探",
+      "pinyin": "zhēntàn",
+      "arti": "detektif",
+      "contoh": {
+        "hanzi": "我喜欢看侦探小说。",
+        "pinyin": "Wǒ xǐhuan kàn zhēntàn xiǎoshuō.",
+        "arti": "Saya suka membaca novel detektif."
+      },
+      "audio": "kata/4fa6-63a2"
+    },
+    {
+      "hanzi": "搜查",
+      "pinyin": "sōuchá",
+      "arti": "menggeledah",
+      "contoh": {
+        "hanzi": "警察搜查了他的房间。",
+        "pinyin": "Jǐngchá sōuchá le tā de fángjiān.",
+        "arti": "Polisi menggeledah kamarnya."
+      },
+      "audio": "kata/641c-67e5"
+    },
+    {
+      "hanzi": "破案",
+      "pinyin": "pò'àn",
+      "arti": "memecahkan kasus",
+      "contoh": {
+        "hanzi": "警察只用三天就破案了。",
+        "pinyin": "Jǐngchá zhǐ yòng sān tiān jiù pò'àn le.",
+        "arti": "Polisi memecahkan kasus itu hanya dalam tiga hari."
+      }
+    },
+    {
+      "hanzi": "报案",
+      "pinyin": "bào'àn",
+      "arti": "melapor ke polisi",
+      "contoh": {
+        "hanzi": "钱包被偷了，快去报案吧。",
+        "pinyin": "Qiánbāo bèi tōu le, kuài qù bào'àn ba.",
+        "arti": "Dompetmu dicuri, cepat lapor polisi."
+      }
+    },
+    {
+      "hanzi": "查获",
+      "pinyin": "cháhuò",
+      "arti": "menemukan dan menyita",
+      "contoh": {
+        "hanzi": "警察查获了一批毒品。",
+        "pinyin": "Jǐngchá cháhuò le yì pī dúpǐn.",
+        "arti": "Polisi menyita sejumlah narkoba."
+      },
+      "audio": "kata/67e5-83b7"
+    },
+    {
+      "hanzi": "查处",
+      "pinyin": "cháchǔ",
+      "arti": "memeriksa dan menindak",
+      "contoh": {
+        "hanzi": "违法的商店会被查处。",
+        "pinyin": "Wéifǎ de shāngdiàn huì bèi cháchǔ.",
+        "arti": "Toko yang melanggar hukum akan ditindak."
+      },
+      "audio": "kata/67e5-5904"
+    },
+    {
+      "hanzi": "查明",
+      "pinyin": "chámíng",
+      "arti": "menyelidiki sampai jelas",
+      "contoh": {
+        "hanzi": "事故的原因已经查明。",
+        "pinyin": "Shìgù de yuányīn yǐjīng chámíng.",
+        "arti": "Penyebab kecelakaan sudah jelas."
+      },
+      "audio": "kata/67e5-660e"
+    },
+    {
+      "hanzi": "取缔",
+      "pinyin": "qǔdì",
+      "arti": "melarang dan menutup",
+      "contoh": {
+        "hanzi": "这些非法网站被取缔了。",
+        "pinyin": "Zhèxiē fēifǎ wǎngzhàn bèi qǔdì le.",
+        "arti": "Situs-situs ilegal ini ditutup."
+      }
+    },
+    {
+      "hanzi": "制裁",
+      "pinyin": "zhìcái",
+      "arti": "sanksi; memberi sanksi",
+      "contoh": {
+        "hanzi": "他受到了法律的制裁。",
+        "pinyin": "Tā shòudào le fǎlǜ de zhìcái.",
+        "arti": "Dia mendapat sanksi hukum."
+      },
+      "audio": "kata/5236-88c1"
+    },
+    {
+      "hanzi": "枪毙",
+      "pinyin": "qiāngbì",
+      "arti": "menembak mati",
+      "contoh": {
+        "hanzi": "过去，这样的罪会被枪毙。",
+        "pinyin": "Guòqù, zhèyàng de zuì huì bèi qiāngbì.",
+        "arti": "Dahulu kejahatan seperti ini dihukum tembak mati."
+      },
+      "audio": "kata/67aa-6bd9"
+    },
+    {
+      "hanzi": "自首",
+      "pinyin": "zìshǒu",
+      "arti": "menyerahkan diri",
+      "contoh": {
+        "hanzi": "他第二天就去自首了。",
+        "pinyin": "Tā dì'èr tiān jiù qù zìshǒu le.",
+        "arti": "Keesokan harinya dia menyerahkan diri."
+      }
+    },
+    {
+      "hanzi": "扣押",
+      "pinyin": "kòuyā",
+      "arti": "menyita sementara",
+      "contoh": {
+        "hanzi": "法院扣押了他的汽车。",
+        "pinyin": "Fǎyuàn kòuyā le tā de qìchē.",
+        "arti": "Pengadilan menyita mobilnya."
+      }
+    },
+    {
+      "hanzi": "扣留",
+      "pinyin": "kòuliú",
+      "arti": "menahan (orang atau dokumen)",
+      "contoh": {
+        "hanzi": "他的护照被扣留了。",
+        "pinyin": "Tā de hùzhào bèi kòuliú le.",
+        "arti": "Paspornya ditahan."
+      }
+    },
+    {
+      "hanzi": "指纹",
+      "pinyin": "zhǐwén",
+      "arti": "sidik jari",
+      "contoh": {
+        "hanzi": "门上有他的指纹。",
+        "pinyin": "Mén shang yǒu tā de zhǐwén.",
+        "arti": "Di pintu ada sidik jarinya."
+      }
+    },
+    {
+      "hanzi": "监视",
+      "pinyin": "jiānshì",
+      "arti": "mengawasi diam-diam",
+      "contoh": {
+        "hanzi": "有人在监视我们。",
+        "pinyin": "Yǒu rén zài jiānshì wǒmen.",
+        "arti": "Ada yang mengawasi kita diam-diam."
+      },
+      "audio": "kata/76d1-89c6"
+    },
+    {
+      "hanzi": "嫌疑",
+      "pinyin": "xiányí",
+      "arti": "kecurigaan; dugaan",
+      "contoh": {
+        "hanzi": "他没有偷东西的嫌疑。",
+        "pinyin": "Tā méi yǒu tōu dōngxi de xiányí.",
+        "arti": "Dia tidak dicurigai mencuri."
+      },
+      "audio": "kata/5acc-7591"
+    },
+    {
+      "hanzi": "涉嫌",
+      "pinyin": "shèxián",
+      "arti": "diduga terlibat",
+      "contoh": {
+        "hanzi": "他涉嫌诈骗。",
+        "pinyin": "Tā shèxián zhàpiàn.",
+        "arti": "Dia diduga terlibat penipuan."
+      }
+    },
+    {
+      "hanzi": "警报",
+      "pinyin": "jǐngbào",
+      "arti": "alarm; sirene",
+      "contoh": {
+        "hanzi": "听到警报要马上离开。",
+        "pinyin": "Tīngdào jǐngbào yào mǎshàng líkāi.",
+        "arti": "Kalau mendengar alarm, segera keluar."
+      }
+    },
+    {
+      "hanzi": "警犬",
+      "pinyin": "jǐngquǎn",
+      "arti": "anjing pelacak",
+      "contoh": {
+        "hanzi": "警犬找到了毒品。",
+        "pinyin": "Jǐngquǎn zhǎodào le dúpǐn.",
+        "arti": "Anjing pelacak menemukan narkoba."
+      }
+    },
+    {
+      "hanzi": "巡逻",
+      "pinyin": "xúnluó",
+      "arti": "berpatroli",
+      "contoh": {
+        "hanzi": "晚上有警察巡逻。",
+        "pinyin": "Wǎnshang yǒu jǐngchá xúnluó.",
+        "arti": "Malam hari polisi berpatroli."
+      },
+      "audio": "kata/5de1-903b"
+    },
+    {
+      "hanzi": "逃亡",
+      "pinyin": "táowáng",
+      "arti": "melarikan diri; hidup dalam pelarian",
+      "contoh": {
+        "hanzi": "他逃亡了十年。",
+        "pinyin": "Tā táowáng le shí nián.",
+        "arti": "Dia hidup dalam pelarian selama sepuluh tahun."
+      }
+    },
+    {
+      "hanzi": "肇事",
+      "pinyin": "zhàoshì",
+      "arti": "menyebabkan kecelakaan",
+      "contoh": {
+        "hanzi": "肇事的司机跑了。",
+        "pinyin": "Zhàoshì de sījī pǎo le.",
+        "arti": "Sopir yang menyebabkan kecelakaan kabur."
+      }
+    },
+    {
+      "hanzi": "治安",
+      "pinyin": "zhì'ān",
+      "arti": "keamanan umum",
+      "contoh": {
+        "hanzi": "这个城市的治安很好。",
+        "pinyin": "Zhège chéngshì de zhì'ān hěn hǎo.",
+        "arti": "Keamanan kota ini baik."
+      },
+      "audio": "kata/6cbb-5b89"
+    },
+    {
+      "hanzi": "赎",
+      "pinyin": "shú",
+      "arti": "menebus",
+      "contoh": {
+        "hanzi": "家人拿钱去赎他。",
+        "pinyin": "Jiārén ná qián qù shú tā.",
+        "arti": "Keluarganya membawa uang untuk menebusnya."
+      },
+      "audio": "suku/shu2"
+    }
+  ]
+}

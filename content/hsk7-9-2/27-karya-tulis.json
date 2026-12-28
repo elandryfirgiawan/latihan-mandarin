@@ -1,0 +1,363 @@
+{
+  "id": "karya-tulis",
+  "judul": "Karya tulis",
+  "ringkasan": "Buku, gambar, dan gaya bercerita.",
+  "tataBahasa": [
+    {
+      "judul": "Mengerjakan sampai begitu dengan 把…得",
+      "pola": "把 + objek + kata kerja + 得 + hasil",
+      "isi": "Pola ini menilai hasil tindakan terhadap suatu benda.",
+      "contoh": [
+        {
+          "hanzi": "他把人物写得很生动。",
+          "pinyin": "Tā bǎ rénwù xiě de hěn shēngdòng.",
+          "arti": "Dia menulis tokohnya dengan hidup."
+        },
+        {
+          "hanzi": "她把房间打扫得很干净。",
+          "pinyin": "Tā bǎ fángjiān dǎsǎo de hěn gānjìng.",
+          "arti": "Dia membersihkan kamar sampai bersih sekali."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "文",
+      "pinyin": "wén",
+      "arti": "tulisan; karangan",
+      "contoh": {
+        "hanzi": "这篇文写得很好。",
+        "pinyin": "Zhè piān wén xiě de hěn hǎo.",
+        "arti": "Karangan ini ditulis dengan baik."
+      },
+      "audio": "suku/wen2"
+    },
+    {
+      "hanzi": "文人",
+      "pinyin": "wénrén",
+      "arti": "sastrawan; cendekiawan",
+      "contoh": {
+        "hanzi": "古代的文人喜欢喝酒。",
+        "pinyin": "Gǔdài de wénrén xǐhuan hējiǔ.",
+        "arti": "Sastrawan zaman kuno suka minum arak."
+      },
+      "audio": "kata/6587-4eba"
+    },
+    {
+      "hanzi": "名著",
+      "pinyin": "míngzhù",
+      "arti": "karya terkenal",
+      "contoh": {
+        "hanzi": "我想读外国名著。",
+        "pinyin": "Wǒ xiǎng dú wàiguó míngzhù.",
+        "arti": "Saya ingin membaca karya asing terkenal."
+      }
+    },
+    {
+      "hanzi": "寓言",
+      "pinyin": "yùyán",
+      "arti": "fabel",
+      "contoh": {
+        "hanzi": "老师给我们讲了一个寓言。",
+        "pinyin": "Lǎoshī gěi wǒmen jiǎng le yí gè yùyán.",
+        "arti": "Guru menceritakan sebuah fabel kepada kami."
+      },
+      "audio": "kata/5bd3-8a00"
+    },
+    {
+      "hanzi": "传奇",
+      "pinyin": "chuánqí",
+      "arti": "legenda; kisah luar biasa",
+      "contoh": {
+        "hanzi": "她的一生是一个传奇。",
+        "pinyin": "Tā de yì shēng shì yí gè chuánqí.",
+        "arti": "Hidupnya adalah sebuah legenda."
+      }
+    },
+    {
+      "hanzi": "传记",
+      "pinyin": "zhuànjì",
+      "arti": "biografi",
+      "contoh": {
+        "hanzi": "我在看一本名人传记。",
+        "pinyin": "Wǒ zài kàn yì běn míngrén zhuànjì.",
+        "arti": "Saya sedang membaca biografi tokoh."
+      },
+      "audio": "kata/4f20-8bb0"
+    },
+    {
+      "hanzi": "传人",
+      "pinyin": "chuánrén",
+      "arti": "pewaris keahlian",
+      "contoh": {
+        "hanzi": "他是这门手艺的传人。",
+        "pinyin": "Tā shì zhè mén shǒuyì de chuánrén.",
+        "arti": "Dia pewaris keahlian ini."
+      }
+    },
+    {
+      "hanzi": "歌谣",
+      "pinyin": "gēyáo",
+      "arti": "lagu rakyat",
+      "contoh": {
+        "hanzi": "奶奶会唱很多古老的歌谣。",
+        "pinyin": "Nǎinai huì chàng hěn duō gǔlǎo de gēyáo.",
+        "arti": "Nenek bisa banyak lagu rakyat lama."
+      }
+    },
+    {
+      "hanzi": "抒情",
+      "pinyin": "shūqíng",
+      "arti": "mengungkapkan perasaan; liris",
+      "contoh": {
+        "hanzi": "这首诗很抒情。",
+        "pinyin": "Zhè shǒu shī hěn shūqíng.",
+        "arti": "Puisi ini liris."
+      }
+    },
+    {
+      "hanzi": "体裁",
+      "pinyin": "tǐcái",
+      "arti": "genre tulisan",
+      "contoh": {
+        "hanzi": "小说是一种文学体裁。",
+        "pinyin": "Xiǎoshuō shì yì zhǒng wénxué tǐcái.",
+        "arti": "Novel adalah sebuah genre sastra."
+      }
+    },
+    {
+      "hanzi": "素材",
+      "pinyin": "sùcái",
+      "arti": "bahan mentah tulisan",
+      "contoh": {
+        "hanzi": "他去农村找写作素材。",
+        "pinyin": "Tā qù nóngcūn zhǎo xiězuò sùcái.",
+        "arti": "Dia ke desa mencari bahan tulisan."
+      }
+    },
+    {
+      "hanzi": "取材",
+      "pinyin": "qǔcái",
+      "arti": "mengambil bahan dari",
+      "contoh": {
+        "hanzi": "这部小说取材于真实的故事。",
+        "pinyin": "Zhè bù xiǎoshuō qǔcái yú zhēnshí de gùshi.",
+        "arti": "Novel ini diambil dari kisah nyata."
+      }
+    },
+    {
+      "hanzi": "插图",
+      "pinyin": "chātú",
+      "arti": "ilustrasi",
+      "contoh": {
+        "hanzi": "书里的插图很好看。",
+        "pinyin": "Shū li de chātú hěn hǎokàn.",
+        "arti": "Ilustrasi di buku itu bagus."
+      }
+    },
+    {
+      "hanzi": "插曲",
+      "pinyin": "chāqǔ",
+      "arti": "lagu sisipan; selingan",
+      "contoh": {
+        "hanzi": "这首歌是电影的插曲。",
+        "pinyin": "Zhè shǒu gē shì diànyǐng de chāqǔ.",
+        "arti": "Lagu ini lagu sisipan film."
+      }
+    },
+    {
+      "hanzi": "画册",
+      "pinyin": "huàcè",
+      "arti": "album gambar",
+      "contoh": {
+        "hanzi": "我买了一本风景画册。",
+        "pinyin": "Wǒ mǎi le yì běn fēngjǐng huàcè.",
+        "arti": "Saya membeli album gambar pemandangan."
+      }
+    },
+    {
+      "hanzi": "刻画",
+      "pinyin": "kèhuà",
+      "arti": "menggambarkan (tokoh)",
+      "contoh": {
+        "hanzi": "作家把人物刻画得很真实。",
+        "pinyin": "Zuòjiā bǎ rénwù kèhuà de hěn zhēnshí.",
+        "arti": "Penulis menggambarkan tokohnya dengan nyata."
+      }
+    },
+    {
+      "hanzi": "绘制",
+      "pinyin": "huìzhì",
+      "arti": "membuat gambar atau peta",
+      "contoh": {
+        "hanzi": "他绘制了一张地图。",
+        "pinyin": "Tā huìzhì le yì zhāng dìtú.",
+        "arti": "Dia membuat sebuah peta."
+      }
+    },
+    {
+      "hanzi": "写照",
+      "pinyin": "xiězhào",
+      "arti": "cerminan nyata",
+      "contoh": {
+        "hanzi": "这就是我们生活的写照。",
+        "pinyin": "Zhè jiù shì wǒmen shēnghuó de xiězhào.",
+        "arti": "Inilah cerminan hidup kami."
+      }
+    },
+    {
+      "hanzi": "绘声绘色",
+      "pinyin": "huìshēng-huìsè",
+      "arti": "hidup dan memikat (cerita)",
+      "contoh": {
+        "hanzi": "他绘声绘色地讲故事。",
+        "pinyin": "Tā huìshēng-huìsè de jiǎng gùshi.",
+        "arti": "Dia bercerita dengan hidup dan memikat."
+      }
+    },
+    {
+      "hanzi": "封面",
+      "pinyin": "fēngmiàn",
+      "arti": "sampul depan",
+      "contoh": {
+        "hanzi": "杂志的封面是一位演员。",
+        "pinyin": "Zázhì de fēngmiàn shì yí wèi yǎnyuán.",
+        "arti": "Sampul majalah itu seorang aktor."
+      }
+    },
+    {
+      "hanzi": "篇幅",
+      "pinyin": "piānfú",
+      "arti": "panjang tulisan",
+      "contoh": {
+        "hanzi": "这篇文章篇幅很长。",
+        "pinyin": "Zhè piān wénzhāng piānfú hěn cháng.",
+        "arti": "Artikel ini panjang."
+      }
+    },
+    {
+      "hanzi": "段落",
+      "pinyin": "duànluò",
+      "arti": "paragraf",
+      "contoh": {
+        "hanzi": "请读第二个段落。",
+        "pinyin": "Qǐng dú dì'èr gè duànluò.",
+        "arti": "Bacalah paragraf kedua."
+      }
+    },
+    {
+      "hanzi": "撰写",
+      "pinyin": "zhuànxiě",
+      "arti": "menulis (artikel, laporan)",
+      "contoh": {
+        "hanzi": "她在撰写毕业论文。",
+        "pinyin": "Tā zài zhuànxiě bìyè lùnwén.",
+        "arti": "Dia sedang menulis skripsi."
+      }
+    },
+    {
+      "hanzi": "编剧",
+      "pinyin": "biānjù",
+      "arti": "penulis skenario",
+      "contoh": {
+        "hanzi": "这部电影的编剧很有名。",
+        "pinyin": "Zhè bù diànyǐng de biānjù hěn yǒumíng.",
+        "arti": "Penulis skenario film ini terkenal."
+      }
+    },
+    {
+      "hanzi": "编排",
+      "pinyin": "biānpái",
+      "arti": "menata; mengatur urutan",
+      "contoh": {
+        "hanzi": "节目编排得很好。",
+        "pinyin": "Jiémù biānpái de hěn hǎo.",
+        "arti": "Acaranya ditata dengan baik."
+      }
+    },
+    {
+      "hanzi": "著称",
+      "pinyin": "zhùchēng",
+      "arti": "termasyhur karena",
+      "contoh": {
+        "hanzi": "这座城市以美食著称。",
+        "pinyin": "Zhè zuò chéngshì yǐ měishí zhùchēng.",
+        "arti": "Kota ini termasyhur karena makanannya."
+      }
+    },
+    {
+      "hanzi": "专著",
+      "pinyin": "zhuānzhù",
+      "arti": "buku ilmiah khusus",
+      "contoh": {
+        "hanzi": "教授写了三本专著。",
+        "pinyin": "Jiàoshòu xiě le sān běn zhuānzhù.",
+        "arti": "Profesor menulis tiga buku ilmiah."
+      }
+    },
+    {
+      "hanzi": "转载",
+      "pinyin": "zhuǎnzǎi",
+      "arti": "memuat ulang tulisan",
+      "contoh": {
+        "hanzi": "很多网站转载了这篇文章。",
+        "pinyin": "Hěn duō wǎngzhàn zhuǎnzǎi le zhè piān wénzhāng.",
+        "arti": "Banyak situs memuat ulang artikel ini."
+      }
+    },
+    {
+      "hanzi": "刊物",
+      "pinyin": "kānwù",
+      "arti": "terbitan berkala",
+      "contoh": {
+        "hanzi": "这是学校的刊物。",
+        "pinyin": "Zhè shì xuéxiào de kānwù.",
+        "arti": "Ini terbitan berkala sekolah."
+      },
+      "audio": "kata/520a-7269"
+    },
+    {
+      "hanzi": "刊登",
+      "pinyin": "kāndēng",
+      "arti": "memuat di koran",
+      "contoh": {
+        "hanzi": "报纸刊登了他的照片。",
+        "pinyin": "Bàozhǐ kāndēng le tā de zhàopiàn.",
+        "arti": "Koran memuat fotonya."
+      },
+      "audio": "kata/520a-767b"
+    },
+    {
+      "hanzi": "专辑",
+      "pinyin": "zhuānjí",
+      "arti": "album (musik)",
+      "contoh": {
+        "hanzi": "她的新专辑有十首歌。",
+        "pinyin": "Tā de xīn zhuānjí yǒu shí shǒu gē.",
+        "arti": "Album barunya berisi sepuluh lagu."
+      }
+    },
+    {
+      "hanzi": "引用",
+      "pinyin": "yǐnyòng",
+      "arti": "mengutip",
+      "contoh": {
+        "hanzi": "他引用了一句古诗。",
+        "pinyin": "Tā yǐnyòng le yí jù gǔ shī.",
+        "arti": "Dia mengutip sebaris puisi kuno."
+      },
+      "audio": "kata/5f15-7528"
+    },
+    {
+      "hanzi": "辞典",
+      "pinyin": "cídiǎn",
+      "arti": "kamus istilah",
+      "contoh": {
+        "hanzi": "他买了一本成语辞典。",
+        "pinyin": "Tā mǎi le yì běn chéngyǔ cídiǎn.",
+        "arti": "Dia membeli kamus idiom."
+      }
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "id": "bangun-lahan",
+  "judul": "Membangun di atas lahan",
+  "ringkasan": "Proyek, tanah, dan rancangan.",
+  "tataBahasa": [
+    {
+      "judul": "Belum dengan 未",
+      "pola": "未 + kata kerja",
+      "isi": "未 adalah bentuk tulis dari 没有 dan 还没有.",
+      "contoh": [
+        {
+          "hanzi": "工程还未完成。",
+          "pinyin": "Gōngchéng hái wèi wánchéng.",
+          "arti": "Proyeknya belum selesai."
+        },
+        {
+          "hanzi": "他未参加会议。",
+          "pinyin": "Tā wèi cānjiā huìyì.",
+          "arti": "Dia tidak menghadiri rapat."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "开工",
+      "pinyin": "kāigōng",
+      "arti": "mulai dikerjakan",
+      "contoh": {
+        "hanzi": "新地铁明天开工。",
+        "pinyin": "Xīn dìtiě míngtiān kāigōng.",
+        "arti": "Kereta bawah tanah baru mulai dikerjakan besok."
+      },
+      "audio": "kata/5f00-5de5"
+    },
+    {
+      "hanzi": "动工",
+      "pinyin": "dònggōng",
+      "arti": "memulai konstruksi",
+      "contoh": {
+        "hanzi": "图书馆年底动工。",
+        "pinyin": "Túshūguǎn niándǐ dònggōng.",
+        "arti": "Perpustakaan mulai dibangun akhir tahun."
+      },
+      "audio": "kata/52a8-5de5"
+    },
+    {
+      "hanzi": "基建",
+      "pinyin": "jījiàn",
+      "arti": "pembangunan infrastruktur",
+      "contoh": {
+        "hanzi": "这个国家很重视基建。",
+        "pinyin": "Zhège guójiā hěn zhòngshì jījiàn.",
+        "arti": "Negara ini mementingkan infrastruktur."
+      }
+    },
+    {
+      "hanzi": "兴建",
+      "pinyin": "xīngjiàn",
+      "arti": "mendirikan (bangunan besar)",
+      "contoh": {
+        "hanzi": "城市里兴建了一座体育馆。",
+        "pinyin": "Chéngshì li xīngjiàn le yí zuò tǐyùguǎn.",
+        "arti": "Di kota didirikan sebuah gelanggang olahraga."
+      },
+      "audio": "kata/5174-5efa"
+    },
+    {
+      "hanzi": "扩建",
+      "pinyin": "kuòjiàn",
+      "arti": "memperluas bangunan",
+      "contoh": {
+        "hanzi": "机场正在扩建。",
+        "pinyin": "Jīchǎng zhèngzài kuòjiàn.",
+        "arti": "Bandara sedang diperluas."
+      },
+      "audio": "kata/6269-5efa"
+    },
+    {
+      "hanzi": "搭建",
+      "pinyin": "dājiàn",
+      "arti": "merakit; mendirikan panggung",
+      "contoh": {
+        "hanzi": "他们搭建了一个舞台。",
+        "pinyin": "Tāmen dājiàn le yí gè wǔtái.",
+        "arti": "Mereka mendirikan sebuah panggung."
+      }
+    },
+    {
+      "hanzi": "构建",
+      "pinyin": "gòujiàn",
+      "arti": "membangun (sistem)",
+      "contoh": {
+        "hanzi": "我们要构建和谐社会。",
+        "pinyin": "Wǒmen yào gòujiàn héxié shèhuì.",
+        "arti": "Kita harus membangun masyarakat yang harmonis."
+      }
+    },
+    {
+      "hanzi": "组建",
+      "pinyin": "zǔjiàn",
+      "arti": "membentuk (tim)",
+      "contoh": {
+        "hanzi": "他组建了自己的乐队。",
+        "pinyin": "Tā zǔjiàn le zìjǐ de yuèduì.",
+        "arti": "Dia membentuk bandnya sendiri."
+      }
+    },
+    {
+      "hanzi": "修补",
+      "pinyin": "xiūbǔ",
+      "arti": "menambal",
+      "contoh": {
+        "hanzi": "爸爸在修补墙上的洞。",
+        "pinyin": "Bàba zài xiūbǔ qiáng shang de dòng.",
+        "arti": "Ayah menambal lubang di dinding."
+      }
+    },
+    {
+      "hanzi": "夯实",
+      "pinyin": "hāngshí",
+      "arti": "memadatkan; memperkuat dasar",
+      "contoh": {
+        "hanzi": "学语言要先夯实基础。",
+        "pinyin": "Xué yǔyán yào xiān hāngshí jīchǔ.",
+        "arti": "Belajar bahasa harus memperkuat dasar dulu."
+      }
+    },
+    {
+      "hanzi": "落成",
+      "pinyin": "luòchéng",
+      "arti": "rampung dibangun",
+      "contoh": {
+        "hanzi": "新大楼上个月落成了。",
+        "pinyin": "Xīn dàlóu shàng gè yuè luòchéng le.",
+        "arti": "Gedung baru rampung bulan lalu."
+      },
+      "audio": "kata/843d-6210"
+    },
+    {
+      "hanzi": "房地产",
+      "pinyin": "fángdìchǎn",
+      "arti": "properti; real estat",
+      "contoh": {
+        "hanzi": "他做房地产生意。",
+        "pinyin": "Tā zuò fángdìchǎn shēngyi.",
+        "arti": "Dia berbisnis properti."
+      }
+    },
+    {
+      "hanzi": "开发商",
+      "pinyin": "kāifāshāng",
+      "arti": "pengembang",
+      "contoh": {
+        "hanzi": "开发商买了这块地。",
+        "pinyin": "Kāifāshāng mǎi le zhè kuài dì.",
+        "arti": "Pengembang membeli tanah ini."
+      }
+    },
+    {
+      "hanzi": "开发区",
+      "pinyin": "kāifāqū",
+      "arti": "kawasan pengembangan industri",
+      "contoh": {
+        "hanzi": "工厂搬到了开发区。",
+        "pinyin": "Gōngchǎng bān dào le kāifāqū.",
+        "arti": "Pabrik pindah ke kawasan industri."
+      }
+    },
+    {
+      "hanzi": "不动产",
+      "pinyin": "búdòngchǎn",
+      "arti": "harta tak bergerak",
+      "contoh": {
+        "hanzi": "房子是不动产。",
+        "pinyin": "Fángzi shì búdòngchǎn.",
+        "arti": "Rumah adalah harta tak bergerak."
+      }
+    },
+    {
+      "hanzi": "地段",
+      "pinyin": "dìduàn",
+      "arti": "lokasi (properti)",
+      "contoh": {
+        "hanzi": "这套房子的地段很好。",
+        "pinyin": "Zhè tào fángzi de dìduàn hěn hǎo.",
+        "arti": "Lokasi rumah ini bagus."
+      }
+    },
+    {
+      "hanzi": "地带",
+      "pinyin": "dìdài",
+      "arti": "zona; sabuk wilayah",
+      "contoh": {
+        "hanzi": "这是危险地带，不要过去。",
+        "pinyin": "Zhè shì wēixiǎn dìdài, búyào guòqù.",
+        "arti": "Ini zona berbahaya, jangan ke sana."
+      },
+      "audio": "kata/5730-5e26"
+    },
+    {
+      "hanzi": "板块",
+      "pinyin": "bǎnkuài",
+      "arti": "lempeng; sektor",
+      "contoh": {
+        "hanzi": "科技板块的股票涨了。",
+        "pinyin": "Kējì bǎnkuài de gǔpiào zhǎng le.",
+        "arti": "Saham sektor teknologi naik."
+      }
+    },
+    {
+      "hanzi": "布局",
+      "pinyin": "bùjú",
+      "arti": "tata letak",
+      "contoh": {
+        "hanzi": "房间的布局很合理。",
+        "pinyin": "Fángjiān de bùjú hěn hélǐ.",
+        "arti": "Tata letak kamarnya masuk akal."
+      },
+      "audio": "kata/5e03-5c40"
+    },
+    {
+      "hanzi": "格局",
+      "pinyin": "géjú",
+      "arti": "susunan; pola umum",
+      "contoh": {
+        "hanzi": "市场的格局改变了。",
+        "pinyin": "Shìchǎng de géjú gǎibiàn le.",
+        "arti": "Susunan pasar sudah berubah."
+      },
+      "audio": "kata/683c-5c40"
+    },
+    {
+      "hanzi": "蓝图",
+      "pinyin": "lántú",
+      "arti": "cetak biru; rencana besar",
+      "contoh": {
+        "hanzi": "这是城市发展的蓝图。",
+        "pinyin": "Zhè shì chéngshì fāzhǎn de lántú.",
+        "arti": "Ini cetak biru pengembangan kota."
+      }
+    },
+    {
+      "hanzi": "图纸",
+      "pinyin": "túzhǐ",
+      "arti": "gambar teknik",
+      "contoh": {
+        "hanzi": "工人在看图纸。",
+        "pinyin": "Gōngrén zài kàn túzhǐ.",
+        "arti": "Pekerja sedang melihat gambar teknik."
+      },
+      "audio": "kata/56fe-7eb8"
+    },
+    {
+      "hanzi": "规格",
+      "pinyin": "guīgé",
+      "arti": "spesifikasi",
+      "contoh": {
+        "hanzi": "这两种纸的规格不一样。",
+        "pinyin": "Zhè liǎng zhǒng zhǐ de guīgé bù yíyàng.",
+        "arti": "Spesifikasi kedua kertas ini berbeda."
+      },
+      "audio": "kata/89c4-683c"
+    },
+    {
+      "hanzi": "工科",
+      "pinyin": "gōngkē",
+      "arti": "jurusan teknik",
+      "contoh": {
+        "hanzi": "他是工科学生。",
+        "pinyin": "Tā shì gōngkē xuésheng.",
+        "arti": "Dia mahasiswa teknik."
+      }
+    },
+    {
+      "hanzi": "拓宽",
+      "pinyin": "tuòkuān",
+      "arti": "melebarkan",
+      "contoh": {
+        "hanzi": "这条路要拓宽了。",
+        "pinyin": "Zhè tiáo lù yào tuòkuān le.",
+        "arti": "Jalan ini akan dilebarkan."
+      }
+    },
+    {
+      "hanzi": "铺路",
+      "pinyin": "pūlù",
+      "arti": "membuka jalan; mengaspal",
+      "contoh": {
+        "hanzi": "工人们在铺路。",
+        "pinyin": "Gōngrén men zài pūlù.",
+        "arti": "Para pekerja sedang mengaspal jalan."
+      }
+    },
+    {
+      "hanzi": "绿地",
+      "pinyin": "lǜdì",
+      "arti": "ruang hijau",
+      "contoh": {
+        "hanzi": "小区里有一片绿地。",
+        "pinyin": "Xiǎoqū li yǒu yí piàn lǜdì.",
+        "arti": "Di kompleks ada hamparan ruang hijau."
+      }
+    },
+    {
+      "hanzi": "露天",
+      "pinyin": "lùtiān",
+      "arti": "di udara terbuka",
+      "contoh": {
+        "hanzi": "他们在看露天电影。",
+        "pinyin": "Tāmen zài kàn lùtiān diànyǐng.",
+        "arti": "Mereka menonton film di udara terbuka."
+      }
+    },
+    {
+      "hanzi": "支架",
+      "pinyin": "zhījià",
+      "arti": "penyangga",
+      "contoh": {
+        "hanzi": "手机支架只要十块钱。",
+        "pinyin": "Shǒujī zhījià zhǐ yào shí kuài qián.",
+        "arti": "Penyangga ponsel hanya sepuluh yuan."
+      }
+    },
+    {
+      "hanzi": "桩",
+      "pinyin": "zhuāng",
+      "arti": "tiang pancang; kata penggolong untuk urusan",
+      "contoh": {
+        "hanzi": "河里打了很多桩。",
+        "pinyin": "Hé li dǎ le hěn duō zhuāng.",
+        "arti": "Di sungai dipasang banyak tiang pancang."
+      },
+      "audio": "suku/zhuang1"
+    },
+    {
+      "hanzi": "打磨",
+      "pinyin": "dǎmó",
+      "arti": "menghaluskan; mengasah",
+      "contoh": {
+        "hanzi": "他用纸打磨桌子。",
+        "pinyin": "Tā yòng zhǐ dǎmó zhuōzi.",
+        "arti": "Dia menghaluskan meja dengan ampelas."
+      }
+    },
+    {
+      "hanzi": "打捞",
+      "pinyin": "dǎlāo",
+      "arti": "mengangkat dari air",
+      "contoh": {
+        "hanzi": "他们在打捞沉船。",
+        "pinyin": "Tāmen zài dǎlāo chénchuán.",
+        "arti": "Mereka sedang mengangkat kapal karam."
+      }
+    }
+  ]
+}

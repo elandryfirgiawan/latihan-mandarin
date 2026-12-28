@@ -1,0 +1,363 @@
+{
+  "id": "medan-perang",
+  "judul": "Medan perang",
+  "ringkasan": "Pasukan, senjata, dan siasat.",
+  "tataBahasa": [
+    {
+      "judul": "Kata kerja serbaguna 打",
+      "pola": "打 + benda",
+      "isi": "打 tidak hanya berarti “memukul”. Artinya mengikuti benda di belakangnya, misalnya menelepon, mengambil air, atau membuka payung.",
+      "contoh": [
+        {
+          "hanzi": "他去打热水了。",
+          "pinyin": "Tā qù dǎ rèshuǐ le.",
+          "arti": "Dia pergi mengambil air panas."
+        },
+        {
+          "hanzi": "下雨了，快打伞。",
+          "pinyin": "Xià yǔ le, kuài dǎ sǎn.",
+          "arti": "Hujan, cepat buka payung."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "战场",
+      "pinyin": "zhànchǎng",
+      "arti": "medan perang",
+      "contoh": {
+        "hanzi": "他的爷爷上过战场。",
+        "pinyin": "Tā de yéye shàng guo zhànchǎng.",
+        "arti": "Kakeknya pernah ke medan perang."
+      },
+      "audio": "kata/6218-573a"
+    },
+    {
+      "hanzi": "战士",
+      "pinyin": "zhànshì",
+      "arti": "prajurit",
+      "contoh": {
+        "hanzi": "战士们正在训练。",
+        "pinyin": "Zhànshì men zhèngzài xùnliàn.",
+        "arti": "Para prajurit sedang berlatih."
+      },
+      "audio": "kata/6218-58eb"
+    },
+    {
+      "hanzi": "战术",
+      "pinyin": "zhànshù",
+      "arti": "taktik",
+      "contoh": {
+        "hanzi": "教练改变了比赛的战术。",
+        "pinyin": "Jiàoliàn gǎibiàn le bǐsài de zhànshù.",
+        "arti": "Pelatih mengubah taktik pertandingan."
+      },
+      "audio": "kata/6218-672f"
+    },
+    {
+      "hanzi": "战役",
+      "pinyin": "zhànyì",
+      "arti": "pertempuran besar; kampanye militer",
+      "contoh": {
+        "hanzi": "这场战役打了三个月。",
+        "pinyin": "Zhè chǎng zhànyì dǎ le sān gè yuè.",
+        "arti": "Pertempuran ini berlangsung tiga bulan."
+      },
+      "audio": "kata/6218-5f79"
+    },
+    {
+      "hanzi": "战略",
+      "pinyin": "zhànlüè",
+      "arti": "strategi",
+      "contoh": {
+        "hanzi": "公司的发展战略很清楚。",
+        "pinyin": "Gōngsī de fāzhǎn zhànlüè hěn qīngchu.",
+        "arti": "Strategi pengembangan perusahaan jelas."
+      },
+      "audio": "kata/6218-7565"
+    },
+    {
+      "hanzi": "战友",
+      "pinyin": "zhànyǒu",
+      "arti": "kawan seperjuangan",
+      "contoh": {
+        "hanzi": "他是我爸爸的战友。",
+        "pinyin": "Tā shì wǒ bàba de zhànyǒu.",
+        "arti": "Dia kawan seperjuangan ayah saya."
+      },
+      "audio": "kata/6218-53cb"
+    },
+    {
+      "hanzi": "作战",
+      "pinyin": "zuòzhàn",
+      "arti": "bertempur",
+      "contoh": {
+        "hanzi": "他们在海上作战。",
+        "pinyin": "Tāmen zài hǎi shang zuòzhàn.",
+        "arti": "Mereka bertempur di laut."
+      },
+      "audio": "kata/4f5c-6218"
+    },
+    {
+      "hanzi": "备战",
+      "pinyin": "bèizhàn",
+      "arti": "bersiap untuk perang atau lomba",
+      "contoh": {
+        "hanzi": "队员们在备战比赛。",
+        "pinyin": "Duìyuán men zài bèizhàn bǐsài.",
+        "arti": "Para anggota tim bersiap untuk pertandingan."
+      }
+    },
+    {
+      "hanzi": "冷战",
+      "pinyin": "lěngzhàn",
+      "arti": "perang dingin",
+      "contoh": {
+        "hanzi": "夫妻俩冷战了一个星期。",
+        "pinyin": "Fūqī liǎ lěngzhàn le yí gè xīngqī.",
+        "arti": "Suami istri itu perang dingin selama seminggu."
+      }
+    },
+    {
+      "hanzi": "官兵",
+      "pinyin": "guānbīng",
+      "arti": "perwira dan prajurit",
+      "contoh": {
+        "hanzi": "官兵们都去救人了。",
+        "pinyin": "Guānbīng men dōu qù jiù rén le.",
+        "arti": "Semua perwira dan prajurit pergi menolong orang."
+      }
+    },
+    {
+      "hanzi": "军官",
+      "pinyin": "jūnguān",
+      "arti": "perwira",
+      "contoh": {
+        "hanzi": "她的丈夫是军官。",
+        "pinyin": "Tā de zhàngfu shì jūnguān.",
+        "arti": "Suaminya seorang perwira."
+      },
+      "audio": "kata/519b-5b98"
+    },
+    {
+      "hanzi": "军舰",
+      "pinyin": "jūnjiàn",
+      "arti": "kapal perang",
+      "contoh": {
+        "hanzi": "港口停着一艘军舰。",
+        "pinyin": "Gǎngkǒu tíng zhe yì sōu jūnjiàn.",
+        "arti": "Di pelabuhan berlabuh sebuah kapal perang."
+      },
+      "audio": "kata/519b-8230"
+    },
+    {
+      "hanzi": "军事",
+      "pinyin": "jūnshì",
+      "arti": "kemiliteran",
+      "contoh": {
+        "hanzi": "他喜欢看军事杂志。",
+        "pinyin": "Tā xǐhuan kàn jūnshì zázhì.",
+        "arti": "Dia suka membaca majalah militer."
+      },
+      "audio": "kata/519b-4e8b"
+    },
+    {
+      "hanzi": "海军",
+      "pinyin": "hǎijūn",
+      "arti": "angkatan laut",
+      "contoh": {
+        "hanzi": "他想当海军。",
+        "pinyin": "Tā xiǎng dāng hǎijūn.",
+        "arti": "Dia ingin menjadi anggota angkatan laut."
+      },
+      "audio": "kata/6d77-519b"
+    },
+    {
+      "hanzi": "空军",
+      "pinyin": "kōngjūn",
+      "arti": "angkatan udara",
+      "contoh": {
+        "hanzi": "空军有很多新飞机。",
+        "pinyin": "Kōngjūn yǒu hěn duō xīn fēijī.",
+        "arti": "Angkatan udara punya banyak pesawat baru."
+      },
+      "audio": "kata/7a7a-519b"
+    },
+    {
+      "hanzi": "陆军",
+      "pinyin": "lùjūn",
+      "arti": "angkatan darat",
+      "contoh": {
+        "hanzi": "陆军的人最多。",
+        "pinyin": "Lùjūn de rén zuì duō.",
+        "arti": "Angkatan darat paling banyak orangnya."
+      },
+      "audio": "kata/9646-519b"
+    },
+    {
+      "hanzi": "核武器",
+      "pinyin": "héwǔqì",
+      "arti": "senjata nuklir",
+      "contoh": {
+        "hanzi": "世界不需要核武器。",
+        "pinyin": "Shìjiè bù xūyào héwǔqì.",
+        "arti": "Dunia tidak membutuhkan senjata nuklir."
+      },
+      "audio": "kata/6838-6b66-5668"
+    },
+    {
+      "hanzi": "武装",
+      "pinyin": "wǔzhuāng",
+      "arti": "bersenjata; mempersenjatai",
+      "contoh": {
+        "hanzi": "门口站着武装警察。",
+        "pinyin": "Ménkǒu zhàn zhe wǔzhuāng jǐngchá.",
+        "arti": "Di pintu berdiri polisi bersenjata."
+      },
+      "audio": "kata/6b66-88c5"
+    },
+    {
+      "hanzi": "武力",
+      "pinyin": "wǔlì",
+      "arti": "kekuatan senjata",
+      "contoh": {
+        "hanzi": "不要用武力解决问题。",
+        "pinyin": "Búyào yòng wǔlì jiějué wèntí.",
+        "arti": "Jangan selesaikan masalah dengan kekuatan senjata."
+      },
+      "audio": "kata/6b66-529b"
+    },
+    {
+      "hanzi": "坦克",
+      "pinyin": "tǎnkè",
+      "arti": "tank",
+      "contoh": {
+        "hanzi": "坦克从街上开过去。",
+        "pinyin": "Tǎnkè cóng jiē shang kāi guòqù.",
+        "arti": "Tank melintas di jalan."
+      },
+      "audio": "kata/5766-514b"
+    },
+    {
+      "hanzi": "导弹",
+      "pinyin": "dǎodàn",
+      "arti": "peluru kendali; rudal",
+      "contoh": {
+        "hanzi": "这种导弹飞得很远。",
+        "pinyin": "Zhè zhǒng dǎodàn fēi de hěn yuǎn.",
+        "arti": "Rudal ini terbang jauh."
+      },
+      "audio": "kata/5bfc-5f39"
+    },
+    {
+      "hanzi": "炸弹",
+      "pinyin": "zhàdàn",
+      "arti": "bom",
+      "contoh": {
+        "hanzi": "他们在地下发现了一颗炸弹。",
+        "pinyin": "Tāmen zài dì xià fāxiàn le yì kē zhàdàn.",
+        "arti": "Mereka menemukan sebuah bom di bawah tanah."
+      },
+      "audio": "kata/70b8-5f39"
+    },
+    {
+      "hanzi": "炸药",
+      "pinyin": "zhàyào",
+      "arti": "bahan peledak",
+      "contoh": {
+        "hanzi": "炸药要小心保管。",
+        "pinyin": "Zhàyào yào xiǎoxīn bǎoguǎn.",
+        "arti": "Bahan peledak harus disimpan hati-hati."
+      },
+      "audio": "kata/70b8-836f"
+    },
+    {
+      "hanzi": "子弹",
+      "pinyin": "zǐdàn",
+      "arti": "peluru",
+      "contoh": {
+        "hanzi": "枪里没有子弹。",
+        "pinyin": "Qiāng li méi yǒu zǐdàn.",
+        "arti": "Tidak ada peluru di senjata itu."
+      },
+      "audio": "kata/5b50-5f39"
+    },
+    {
+      "hanzi": "手枪",
+      "pinyin": "shǒuqiāng",
+      "arti": "pistol",
+      "contoh": {
+        "hanzi": "警察带着手枪。",
+        "pinyin": "Jǐngchá dài zhe shǒuqiāng.",
+        "arti": "Polisi membawa pistol."
+      },
+      "audio": "kata/624b-67aa"
+    },
+    {
+      "hanzi": "轰炸",
+      "pinyin": "hōngzhà",
+      "arti": "membombardir",
+      "contoh": {
+        "hanzi": "这座城市被轰炸过。",
+        "pinyin": "Zhè zuò chéngshì bèi hōngzhà guo.",
+        "arti": "Kota ini pernah dibombardir."
+      },
+      "audio": "kata/8f70-70b8"
+    },
+    {
+      "hanzi": "袭击",
+      "pinyin": "xíjī",
+      "arti": "menyerang tiba-tiba",
+      "contoh": {
+        "hanzi": "他在路上被狗袭击了。",
+        "pinyin": "Tā zài lù shang bèi gǒu xíjī le.",
+        "arti": "Dia diserang anjing di jalan."
+      },
+      "audio": "kata/88ad-51fb"
+    },
+    {
+      "hanzi": "突击",
+      "pinyin": "tūjī",
+      "arti": "menyerbu; mengebut pekerjaan",
+      "contoh": {
+        "hanzi": "考试前他突击复习了两天。",
+        "pinyin": "Kǎoshì qián tā tūjī fùxí le liǎng tiān.",
+        "arti": "Sebelum ujian dia mengebut belajar dua hari."
+      },
+      "audio": "kata/7a81-51fb"
+    },
+    {
+      "hanzi": "炮",
+      "pinyin": "pào",
+      "arti": "meriam",
+      "contoh": {
+        "hanzi": "城墙上有一门大炮。",
+        "pinyin": "Chéngqiáng shang yǒu yì mén dà pào.",
+        "arti": "Di tembok kota ada sebuah meriam besar."
+      },
+      "audio": "suku/pao4"
+    },
+    {
+      "hanzi": "潜艇",
+      "pinyin": "qiántǐng",
+      "arti": "kapal selam",
+      "contoh": {
+        "hanzi": "潜艇可以在水下待很久。",
+        "pinyin": "Qiántǐng kěyǐ zài shuǐ xià dāi hěn jiǔ.",
+        "arti": "Kapal selam bisa lama di bawah air."
+      }
+    },
+    {
+      "hanzi": "司令",
+      "pinyin": "sīlìng",
+      "arti": "panglima",
+      "contoh": {
+        "hanzi": "司令命令他们出发。",
+        "pinyin": "Sīlìng mìnglìng tāmen chūfā.",
+        "arti": "Panglima memerintahkan mereka berangkat."
+      },
+      "audio": "kata/53f8-4ee4"
+    }
+  ]
+}

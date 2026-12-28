@@ -1,0 +1,367 @@
+{
+  "id": "gejolak-massa",
+  "judul": "Gejolak massa",
+  "ringkasan": "Protes, ancaman, dan keadaan genting.",
+  "tataBahasa": [
+    {
+      "judul": "Mendadak dengan 突然 dan 忽然",
+      "pola": "突然 / 忽然 + kata kerja",
+      "isi": "Keduanya berarti “tiba-tiba”. Hanya 突然 yang bisa menjadi sifat, misalnya 很突然.",
+      "contoh": [
+        {
+          "hanzi": "天忽然黑了。",
+          "pinyin": "Tiān hūrán hēi le.",
+          "arti": "Langit tiba-tiba gelap."
+        },
+        {
+          "hanzi": "这个消息很突然。",
+          "pinyin": "Zhège xiāoxi hěn tūrán.",
+          "arti": "Kabar ini mendadak sekali."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "骚乱",
+      "pinyin": "sāoluàn",
+      "arti": "kerusuhan",
+      "contoh": {
+        "hanzi": "比赛后发生了骚乱。",
+        "pinyin": "Bǐsài hòu fāshēng le sāoluàn.",
+        "arti": "Setelah pertandingan terjadi kerusuhan."
+      }
+    },
+    {
+      "hanzi": "动荡",
+      "pinyin": "dòngdàng",
+      "arti": "bergejolak; tidak stabil",
+      "contoh": {
+        "hanzi": "那几年社会很动荡。",
+        "pinyin": "Nà jǐ nián shèhuì hěn dòngdàng.",
+        "arti": "Beberapa tahun itu masyarakat tidak stabil."
+      },
+      "audio": "kata/52a8-8361"
+    },
+    {
+      "hanzi": "风波",
+      "pinyin": "fēngbō",
+      "arti": "keributan; masalah yang ramai",
+      "contoh": {
+        "hanzi": "这场风波终于过去了。",
+        "pinyin": "Zhè chǎng fēngbō zhōngyú guòqù le.",
+        "arti": "Keributan ini akhirnya berlalu."
+      }
+    },
+    {
+      "hanzi": "示威",
+      "pinyin": "shìwēi",
+      "arti": "berunjuk rasa",
+      "contoh": {
+        "hanzi": "学生们在广场上示威。",
+        "pinyin": "Xuésheng men zài guǎngchǎng shang shìwēi.",
+        "arti": "Mahasiswa berunjuk rasa di alun-alun."
+      },
+      "audio": "kata/793a-5a01"
+    },
+    {
+      "hanzi": "游行",
+      "pinyin": "yóuxíng",
+      "arti": "pawai; berarak",
+      "contoh": {
+        "hanzi": "国庆节有游行。",
+        "pinyin": "Guóqìngjié yǒu yóuxíng.",
+        "arti": "Pada hari nasional ada pawai."
+      },
+      "audio": "kata/6e38-884c"
+    },
+    {
+      "hanzi": "呐喊",
+      "pinyin": "nàhǎn",
+      "arti": "berteriak memberi semangat",
+      "contoh": {
+        "hanzi": "球迷们为球队呐喊。",
+        "pinyin": "Qiúmí men wèi qiúduì nàhǎn.",
+        "arti": "Penggemar berteriak menyemangati tim."
+      }
+    },
+    {
+      "hanzi": "呼声",
+      "pinyin": "hūshēng",
+      "arti": "seruan; suara masyarakat",
+      "contoh": {
+        "hanzi": "政府听到了大家的呼声。",
+        "pinyin": "Zhèngfǔ tīngdào le dàjiā de hūshēng.",
+        "arti": "Pemerintah mendengar suara masyarakat."
+      },
+      "audio": "kata/547c-58f0"
+    },
+    {
+      "hanzi": "诉求",
+      "pinyin": "sùqiú",
+      "arti": "tuntutan; aspirasi",
+      "contoh": {
+        "hanzi": "工人的诉求是提高工资。",
+        "pinyin": "Gōngrén de sùqiú shì tígāo gōngzī.",
+        "arti": "Tuntutan buruh adalah kenaikan gaji."
+      }
+    },
+    {
+      "hanzi": "反抗",
+      "pinyin": "fǎnkàng",
+      "arti": "melawan",
+      "contoh": {
+        "hanzi": "他们起来反抗敌人。",
+        "pinyin": "Tāmen qǐlái fǎnkàng dírén.",
+        "arti": "Mereka bangkit melawan musuh."
+      },
+      "audio": "kata/53cd-6297"
+    },
+    {
+      "hanzi": "抗争",
+      "pinyin": "kàngzhēng",
+      "arti": "berjuang melawan",
+      "contoh": {
+        "hanzi": "她一直在和疾病抗争。",
+        "pinyin": "Tā yìzhí zài hé jíbìng kàngzhēng.",
+        "arti": "Dia terus berjuang melawan penyakit."
+      }
+    },
+    {
+      "hanzi": "屈服",
+      "pinyin": "qūfú",
+      "arti": "menyerah pada tekanan",
+      "contoh": {
+        "hanzi": "他不会向困难屈服。",
+        "pinyin": "Tā bú huì xiàng kùnnan qūfú.",
+        "arti": "Dia tidak akan tunduk pada kesulitan."
+      },
+      "audio": "kata/5c48-670d"
+    },
+    {
+      "hanzi": "恐吓",
+      "pinyin": "kǒnghè",
+      "arti": "mengancam",
+      "contoh": {
+        "hanzi": "有人打电话恐吓他。",
+        "pinyin": "Yǒu rén dǎ diànhuà kǒnghè tā.",
+        "arti": "Ada yang menelepon mengancamnya."
+      }
+    },
+    {
+      "hanzi": "入侵",
+      "pinyin": "rùqīn",
+      "arti": "menyerbu masuk",
+      "contoh": {
+        "hanzi": "病毒入侵了电脑。",
+        "pinyin": "Bìngdú rùqīn le diànnǎo.",
+        "arti": "Virus menyerbu masuk ke komputer."
+      },
+      "audio": "kata/5165-4fb5"
+    },
+    {
+      "hanzi": "侵犯",
+      "pinyin": "qīnfàn",
+      "arti": "melanggar (hak, wilayah)",
+      "contoh": {
+        "hanzi": "这样做侵犯了别人的权利。",
+        "pinyin": "Zhèyàng zuò qīnfàn le biérén de quánlì.",
+        "arti": "Berbuat begini melanggar hak orang lain."
+      },
+      "audio": "kata/4fb5-72af"
+    },
+    {
+      "hanzi": "挟持",
+      "pinyin": "xiéchí",
+      "arti": "menyandera; menahan paksa",
+      "contoh": {
+        "hanzi": "歹徒挟持了一名乘客。",
+        "pinyin": "Dǎitú xiéchí le yì míng chéngkè.",
+        "arti": "Bandit menyandera seorang penumpang."
+      },
+      "audio": "kata/631f-6301"
+    },
+    {
+      "hanzi": "祸害",
+      "pinyin": "huòhai",
+      "arti": "sumber bencana; merugikan",
+      "contoh": {
+        "hanzi": "毒品是社会的祸害。",
+        "pinyin": "Dúpǐn shì shèhuì de huòhai.",
+        "arti": "Narkoba adalah sumber bencana masyarakat."
+      },
+      "audio": "kata/7978-5bb3"
+    },
+    {
+      "hanzi": "遭殃",
+      "pinyin": "zāoyāng",
+      "arti": "tertimpa celaka",
+      "contoh": {
+        "hanzi": "大风一来，庄稼就遭殃了。",
+        "pinyin": "Dàfēng yì lái, zhuāngjia jiù zāoyāng le.",
+        "arti": "Begitu angin kencang datang, tanaman pun celaka."
+      },
+      "audio": "kata/906d-6b83"
+    },
+    {
+      "hanzi": "侵害",
+      "pinyin": "qīnhài",
+      "arti": "merugikan (hak, kesehatan)",
+      "contoh": {
+        "hanzi": "消费者的利益受到了侵害。",
+        "pinyin": "Xiāofèizhě de lìyì shòudào le qīnhài.",
+        "arti": "Kepentingan konsumen dirugikan."
+      },
+      "audio": "kata/4fb5-5bb3"
+    },
+    {
+      "hanzi": "激化",
+      "pinyin": "jīhuà",
+      "arti": "menajamkan (konflik)",
+      "contoh": {
+        "hanzi": "这句话激化了他们的矛盾。",
+        "pinyin": "Zhè jù huà jīhuà le tāmen de máodùn.",
+        "arti": "Kalimat itu menajamkan pertentangan mereka."
+      }
+    },
+    {
+      "hanzi": "冻结",
+      "pinyin": "dòngjié",
+      "arti": "membekukan (rekening)",
+      "contoh": {
+        "hanzi": "银行冻结了他的账户。",
+        "pinyin": "Yínháng dòngjié le tā de zhànghù.",
+        "arti": "Bank membekukan rekeningnya."
+      },
+      "audio": "kata/51bb-7ed3"
+    },
+    {
+      "hanzi": "停滞",
+      "pinyin": "tíngzhì",
+      "arti": "mandek",
+      "contoh": {
+        "hanzi": "这个项目停滞了半年。",
+        "pinyin": "Zhège xiàngmù tíngzhì le bàn nián.",
+        "arti": "Proyek ini mandek setengah tahun."
+      },
+      "audio": "kata/505c-6ede"
+    },
+    {
+      "hanzi": "停业",
+      "pinyin": "tíngyè",
+      "arti": "tutup usaha sementara",
+      "contoh": {
+        "hanzi": "饭店停业三天。",
+        "pinyin": "Fàndiàn tíngyè sān tiān.",
+        "arti": "Restoran tutup tiga hari."
+      }
+    },
+    {
+      "hanzi": "危及",
+      "pinyin": "wēijí",
+      "arti": "membahayakan",
+      "contoh": {
+        "hanzi": "这样做会危及生命。",
+        "pinyin": "Zhèyàng zuò huì wēijí shēngmìng.",
+        "arti": "Ini bisa membahayakan nyawa."
+      }
+    },
+    {
+      "hanzi": "危急",
+      "pinyin": "wēijí",
+      "arti": "kritis",
+      "contoh": {
+        "hanzi": "情况非常危急。",
+        "pinyin": "Qíngkuàng fēicháng wēijí.",
+        "arti": "Keadaannya sangat kritis."
+      },
+      "audio": "kata/5371-6025"
+    },
+    {
+      "hanzi": "隐患",
+      "pinyin": "yǐnhuàn",
+      "arti": "bahaya tersembunyi",
+      "contoh": {
+        "hanzi": "旧电线是安全隐患。",
+        "pinyin": "Jiù diànxiàn shì ānquán yǐnhuàn.",
+        "arti": "Kabel listrik lama adalah bahaya tersembunyi."
+      }
+    },
+    {
+      "hanzi": "泛滥",
+      "pinyin": "fànlàn",
+      "arti": "meluap; merajalela",
+      "contoh": {
+        "hanzi": "河水泛滥了。",
+        "pinyin": "Héshuǐ fànlàn le.",
+        "arti": "Air sungai meluap."
+      },
+      "audio": "kata/6cdb-6ee5"
+    },
+    {
+      "hanzi": "导火索",
+      "pinyin": "dǎohuǒsuǒ",
+      "arti": "pemicu; sumbu",
+      "contoh": {
+        "hanzi": "这件小事是吵架的导火索。",
+        "pinyin": "Zhè jiàn xiǎoshì shì chǎojià de dǎohuǒsuǒ.",
+        "arti": "Hal kecil ini pemicu pertengkaran."
+      }
+    },
+    {
+      "hanzi": "事态",
+      "pinyin": "shìtài",
+      "arti": "perkembangan keadaan",
+      "contoh": {
+        "hanzi": "事态越来越严重。",
+        "pinyin": "Shìtài yuèláiyuè yánzhòng.",
+        "arti": "Keadaannya makin serius."
+      },
+      "audio": "kata/4e8b-6001"
+    },
+    {
+      "hanzi": "局势",
+      "pinyin": "júshì",
+      "arti": "situasi (politik)",
+      "contoh": {
+        "hanzi": "国际局势很复杂。",
+        "pinyin": "Guójì júshì hěn fùzá.",
+        "arti": "Situasi internasional rumit."
+      },
+      "audio": "kata/5c40-52bf"
+    },
+    {
+      "hanzi": "镇定",
+      "pinyin": "zhèndìng",
+      "arti": "tetap tenang saat genting",
+      "contoh": {
+        "hanzi": "他很镇定地回答了问题。",
+        "pinyin": "Tā hěn zhèndìng de huídá le wèntí.",
+        "arti": "Dia menjawab pertanyaan dengan tetap tenang."
+      },
+      "audio": "kata/9547-5b9a"
+    },
+    {
+      "hanzi": "镇静",
+      "pinyin": "zhènjìng",
+      "arti": "menguasai diri",
+      "contoh": {
+        "hanzi": "请大家保持镇静。",
+        "pinyin": "Qǐng dàjiā bǎochí zhènjìng.",
+        "arti": "Semuanya harap tetap tenang."
+      },
+      "audio": "kata/9547-9759"
+    },
+    {
+      "hanzi": "震惊",
+      "pinyin": "zhènjīng",
+      "arti": "terguncang; kaget sekali",
+      "contoh": {
+        "hanzi": "这个消息让全国震惊。",
+        "pinyin": "Zhège xiāoxi ràng quán guó zhènjīng.",
+        "arti": "Kabar ini mengguncang seluruh negeri."
+      },
+      "audio": "kata/9707-60ca"
+    }
+  ]
+}

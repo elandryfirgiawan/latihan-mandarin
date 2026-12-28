@@ -1,0 +1,367 @@
+{
+  "id": "tindak-kejahatan",
+  "judul": "Tindak kejahatan",
+  "ringkasan": "Pelaku, pencurian, dan penipuan.",
+  "tataBahasa": [
+    {
+      "judul": "Dibawa pergi dengan 被…走",
+      "pola": "benda + 被 + pelaku + kata kerja + 走",
+      "isi": "走 setelah kata kerja berarti bendanya tidak lagi di tempat semula.",
+      "contoh": [
+        {
+          "hanzi": "我的自行车被人骑走了。",
+          "pinyin": "Wǒ de zìxíngchē bèi rén qí zǒu le.",
+          "arti": "Sepeda saya dibawa orang."
+        },
+        {
+          "hanzi": "他的钱包被小偷偷走了。",
+          "pinyin": "Tā de qiánbāo bèi xiǎotōu tōu zǒu le.",
+          "arti": "Dompetnya dicuri pencopet."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "罪犯",
+      "pinyin": "zuìfàn",
+      "arti": "penjahat; narapidana",
+      "contoh": {
+        "hanzi": "警察抓住了罪犯。",
+        "pinyin": "Jǐngchá zhuā zhù le zuìfàn.",
+        "arti": "Polisi menangkap penjahatnya."
+      },
+      "audio": "kata/7f6a-72af"
+    },
+    {
+      "hanzi": "犯罪",
+      "pinyin": "fànzuì",
+      "arti": "melakukan kejahatan",
+      "contoh": {
+        "hanzi": "偷东西是犯罪。",
+        "pinyin": "Tōu dōngxi shì fànzuì.",
+        "arti": "Mencuri adalah kejahatan."
+      },
+      "audio": "kata/72af-7f6a"
+    },
+    {
+      "hanzi": "凶手",
+      "pinyin": "xiōngshǒu",
+      "arti": "pembunuh; pelaku penyerangan",
+      "contoh": {
+        "hanzi": "凶手还没找到。",
+        "pinyin": "Xiōngshǒu hái méi zhǎodào.",
+        "arti": "Pembunuhnya belum ditemukan."
+      }
+    },
+    {
+      "hanzi": "歹徒",
+      "pinyin": "dǎitú",
+      "arti": "bandit",
+      "contoh": {
+        "hanzi": "两名歹徒跑了。",
+        "pinyin": "Liǎng míng dǎitú pǎo le.",
+        "arti": "Dua bandit melarikan diri."
+      },
+      "audio": "kata/6b79-5f92"
+    },
+    {
+      "hanzi": "强盗",
+      "pinyin": "qiángdào",
+      "arti": "perampok",
+      "contoh": {
+        "hanzi": "强盗抢了他的钱。",
+        "pinyin": "Qiángdào qiǎng le tā de qián.",
+        "arti": "Perampok merampas uangnya."
+      },
+      "audio": "kata/5f3a-76d7"
+    },
+    {
+      "hanzi": "贼",
+      "pinyin": "zéi",
+      "arti": "maling",
+      "contoh": {
+        "hanzi": "昨天晚上家里进了贼。",
+        "pinyin": "Zuótiān wǎnshang jiāli jìn le zéi.",
+        "arti": "Tadi malam rumah kemasukan maling."
+      },
+      "audio": "suku/zei2"
+    },
+    {
+      "hanzi": "抢劫",
+      "pinyin": "qiǎngjié",
+      "arti": "merampok",
+      "contoh": {
+        "hanzi": "银行被抢劫了。",
+        "pinyin": "Yínháng bèi qiǎngjié le.",
+        "arti": "Bank itu dirampok."
+      },
+      "audio": "kata/62a2-52ab"
+    },
+    {
+      "hanzi": "抢夺",
+      "pinyin": "qiǎngduó",
+      "arti": "merebut; menjambret",
+      "contoh": {
+        "hanzi": "他们在抢夺一个包。",
+        "pinyin": "Tāmen zài qiǎngduó yí gè bāo.",
+        "arti": "Mereka memperebutkan sebuah tas."
+      }
+    },
+    {
+      "hanzi": "盗窃",
+      "pinyin": "dàoqiè",
+      "arti": "pencurian; mencuri",
+      "contoh": {
+        "hanzi": "这里发生了一起盗窃案。",
+        "pinyin": "Zhèlǐ fāshēng le yì qǐ dàoqiè àn.",
+        "arti": "Terjadi kasus pencurian di sini."
+      },
+      "audio": "kata/76d7-7a83"
+    },
+    {
+      "hanzi": "盗",
+      "pinyin": "dào",
+      "arti": "mencuri (tulis)",
+      "contoh": {
+        "hanzi": "银行卡被盗了，请马上打电话。",
+        "pinyin": "Yínhángkǎ bèi dào le, qǐng mǎshàng dǎ diànhuà.",
+        "arti": "Kalau kartu bank dicuri, segera menelepon."
+      },
+      "audio": "suku/dao4"
+    },
+    {
+      "hanzi": "诈骗",
+      "pinyin": "zhàpiàn",
+      "arti": "penipuan",
+      "contoh": {
+        "hanzi": "接到诈骗电话不要怕。",
+        "pinyin": "Jiēdào zhàpiàn diànhuà búyào pà.",
+        "arti": "Jangan takut menerima telepon penipuan."
+      },
+      "audio": "kata/8bc8-9a97"
+    },
+    {
+      "hanzi": "欺诈",
+      "pinyin": "qīzhà",
+      "arti": "kecurangan; menipu dalam usaha",
+      "contoh": {
+        "hanzi": "商家不能欺诈顾客。",
+        "pinyin": "Shāngjiā bùnéng qīzhà gùkè.",
+        "arti": "Penjual tidak boleh menipu pelanggan."
+      }
+    },
+    {
+      "hanzi": "敲诈",
+      "pinyin": "qiāozhà",
+      "arti": "memeras",
+      "contoh": {
+        "hanzi": "有人敲诈他一万块钱。",
+        "pinyin": "Yǒu rén qiāozhà tā yíwàn kuài qián.",
+        "arti": "Ada yang memerasnya sepuluh ribu yuan."
+      }
+    },
+    {
+      "hanzi": "讹诈",
+      "pinyin": "ézhà",
+      "arti": "memeras dengan dalih palsu",
+      "contoh": {
+        "hanzi": "那个人假装摔倒，想讹诈司机。",
+        "pinyin": "Nà gè rén jiǎzhuāng shuāidǎo, xiǎng ézhà sījī.",
+        "arti": "Orang itu pura-pura jatuh untuk memeras sopir."
+      }
+    },
+    {
+      "hanzi": "绑架",
+      "pinyin": "bǎngjià",
+      "arti": "menculik",
+      "contoh": {
+        "hanzi": "孩子被绑架了，全家都很着急。",
+        "pinyin": "Háizi bèi bǎngjià le, quán jiā dōu hěn zháojí.",
+        "arti": "Anaknya diculik, seluruh keluarga cemas."
+      },
+      "audio": "kata/7ed1-67b6"
+    },
+    {
+      "hanzi": "劫持",
+      "pinyin": "jiéchí",
+      "arti": "membajak",
+      "contoh": {
+        "hanzi": "飞机被两个人劫持了。",
+        "pinyin": "Fēijī bèi liǎng gè rén jiéchí le.",
+        "arti": "Pesawat itu dibajak dua orang."
+      },
+      "audio": "kata/52ab-6301"
+    },
+    {
+      "hanzi": "劫",
+      "pinyin": "jié",
+      "arti": "merampas di jalan",
+      "contoh": {
+        "hanzi": "古代有人在路上劫钱。",
+        "pinyin": "Gǔdài yǒu rén zài lù shang jié qián.",
+        "arti": "Pada zaman kuno ada orang merampas uang di jalan."
+      },
+      "audio": "suku/jie2"
+    },
+    {
+      "hanzi": "人质",
+      "pinyin": "rénzhì",
+      "arti": "sandera",
+      "contoh": {
+        "hanzi": "人质都安全了。",
+        "pinyin": "Rénzhì dōu ānquán le.",
+        "arti": "Semua sandera sudah aman."
+      },
+      "audio": "kata/4eba-8d28"
+    },
+    {
+      "hanzi": "杀害",
+      "pinyin": "shāhài",
+      "arti": "membunuh dengan keji",
+      "contoh": {
+        "hanzi": "这些动物不能被杀害。",
+        "pinyin": "Zhèxiē dòngwù bùnéng bèi shāhài.",
+        "arti": "Hewan-hewan ini tidak boleh dibunuh."
+      },
+      "audio": "kata/6740-5bb3"
+    },
+    {
+      "hanzi": "杀手",
+      "pinyin": "shāshǒu",
+      "arti": "pembunuh bayaran",
+      "contoh": {
+        "hanzi": "电影里的杀手很年轻。",
+        "pinyin": "Diànyǐng li de shāshǒu hěn niánqīng.",
+        "arti": "Pembunuh bayaran di film itu masih muda."
+      }
+    },
+    {
+      "hanzi": "谋害",
+      "pinyin": "móuhài",
+      "arti": "berkomplot membunuh",
+      "contoh": {
+        "hanzi": "有人想谋害他。",
+        "pinyin": "Yǒu rén xiǎng móuhài tā.",
+        "arti": "Ada yang berkomplot membunuhnya."
+      }
+    },
+    {
+      "hanzi": "毒品",
+      "pinyin": "dúpǐn",
+      "arti": "narkoba",
+      "contoh": {
+        "hanzi": "千万不要碰毒品。",
+        "pinyin": "Qiānwàn búyào pèng dúpǐn.",
+        "arti": "Jangan sekali-kali menyentuh narkoba."
+      },
+      "audio": "kata/6bd2-54c1"
+    },
+    {
+      "hanzi": "吸毒",
+      "pinyin": "xīdú",
+      "arti": "memakai narkoba",
+      "contoh": {
+        "hanzi": "吸毒害了他一生。",
+        "pinyin": "Xīdú hài le tā yì shēng.",
+        "arti": "Memakai narkoba merusak seluruh hidupnya."
+      },
+      "audio": "kata/5438-6bd2"
+    },
+    {
+      "hanzi": "走私",
+      "pinyin": "zǒusī",
+      "arti": "menyelundupkan",
+      "contoh": {
+        "hanzi": "他们走私香烟。",
+        "pinyin": "Tāmen zǒusī xiāngyān.",
+        "arti": "Mereka menyelundupkan rokok."
+      },
+      "audio": "kata/8d70-79c1"
+    },
+    {
+      "hanzi": "贩卖",
+      "pinyin": "fànmài",
+      "arti": "memperdagangkan",
+      "contoh": {
+        "hanzi": "贩卖野生动物是违法的。",
+        "pinyin": "Fànmài yěshēng dòngwù shì wéifǎ de.",
+        "arti": "Memperdagangkan satwa liar melanggar hukum."
+      },
+      "audio": "kata/8d29-5356"
+    },
+    {
+      "hanzi": "贿赂",
+      "pinyin": "huìlù",
+      "arti": "menyuap; suap",
+      "contoh": {
+        "hanzi": "他想贿赂警察。",
+        "pinyin": "Tā xiǎng huìlù jǐngchá.",
+        "arti": "Dia ingin menyuap polisi."
+      },
+      "audio": "kata/8d3f-8d42"
+    },
+    {
+      "hanzi": "受贿",
+      "pinyin": "shòuhuì",
+      "arti": "menerima suap",
+      "contoh": {
+        "hanzi": "那位官员因为受贿被抓了。",
+        "pinyin": "Nà wèi guānyuán yīnwèi shòuhuì bèi zhuā le.",
+        "arti": "Pejabat itu ditangkap karena menerima suap."
+      }
+    },
+    {
+      "hanzi": "贪污",
+      "pinyin": "tānwū",
+      "arti": "korupsi; menggelapkan uang negara",
+      "contoh": {
+        "hanzi": "他贪污了很多钱。",
+        "pinyin": "Tā tānwū le hěn duō qián.",
+        "arti": "Dia menggelapkan banyak uang."
+      },
+      "audio": "kata/8d2a-6c61"
+    },
+    {
+      "hanzi": "腐败",
+      "pinyin": "fǔbài",
+      "arti": "korup; bobrok",
+      "contoh": {
+        "hanzi": "人们都讨厌腐败。",
+        "pinyin": "Rénmen dōu tǎoyàn fǔbài.",
+        "arti": "Orang-orang membenci korupsi."
+      },
+      "audio": "kata/8150-8d25"
+    },
+    {
+      "hanzi": "团伙",
+      "pinyin": "tuánhuǒ",
+      "arti": "komplotan",
+      "contoh": {
+        "hanzi": "警察抓了一个诈骗团伙。",
+        "pinyin": "Jǐngchá zhuā le yí gè zhàpiàn tuánhuǒ.",
+        "arti": "Polisi menangkap satu komplotan penipu."
+      }
+    },
+    {
+      "hanzi": "同伙",
+      "pinyin": "tónghuǒ",
+      "arti": "kaki tangan; kawan sekomplotan",
+      "contoh": {
+        "hanzi": "他的同伙也被抓了。",
+        "pinyin": "Tā de tónghuǒ yě bèi zhuā le.",
+        "arti": "Kawan sekomplotannya juga ditangkap."
+      }
+    },
+    {
+      "hanzi": "罪魁祸首",
+      "pinyin": "zuìkuí-huòshǒu",
+      "arti": "biang keladi",
+      "contoh": {
+        "hanzi": "这次事故的罪魁祸首是他。",
+        "pinyin": "Zhè cì shìgù de zuìkuí-huòshǒu shì tā.",
+        "arti": "Biang keladi kecelakaan ini adalah dia."
+      }
+    }
+  ]
+}

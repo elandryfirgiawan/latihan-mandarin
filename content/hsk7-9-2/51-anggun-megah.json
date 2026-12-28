@@ -1,0 +1,342 @@
+{
+  "id": "anggun-megah",
+  "judul": "Anggun dan megah",
+  "ringkasan": "Wibawa, gaya, dan kesan yang mencolok.",
+  "tataBahasa": [
+    {
+      "judul": "Berkesan dengan 显得",
+      "pola": "显得 + sifat",
+      "isi": "显得 menyatakan kesan yang timbul dari keadaan tertentu.",
+      "contoh": [
+        {
+          "hanzi": "她穿黑色显得很瘦。",
+          "pinyin": "Tā chuān hēisè xiǎnde hěn shòu.",
+          "arti": "Dia berkesan kurus dengan baju hitam."
+        },
+        {
+          "hanzi": "房间里没有人，显得很大。",
+          "pinyin": "Fángjiān li méi yǒu rén, xiǎnde hěn dà.",
+          "arti": "Kamar tanpa orang berkesan luas."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "优雅",
+      "pinyin": "yōuyǎ",
+      "arti": "anggun",
+      "contoh": {
+        "hanzi": "她走路的样子很优雅。",
+        "pinyin": "Tā zǒulù de yàngzi hěn yōuyǎ.",
+        "arti": "Cara jalannya anggun."
+      }
+    },
+    {
+      "hanzi": "高雅",
+      "pinyin": "gāoyǎ",
+      "arti": "berselera tinggi",
+      "contoh": {
+        "hanzi": "他的爱好很高雅。",
+        "pinyin": "Tā de àihào hěn gāoyǎ.",
+        "arti": "Hobinya berselera tinggi."
+      }
+    },
+    {
+      "hanzi": "文雅",
+      "pinyin": "wényǎ",
+      "arti": "halus dan santun",
+      "contoh": {
+        "hanzi": "他说话很文雅。",
+        "pinyin": "Tā shuōhuà hěn wényǎ.",
+        "arti": "Tutur katanya halus."
+      },
+      "audio": "kata/6587-96c5"
+    },
+    {
+      "hanzi": "华丽",
+      "pinyin": "huálì",
+      "arti": "mewah gemerlap",
+      "contoh": {
+        "hanzi": "她的裙子很华丽。",
+        "pinyin": "Tā de qúnzi hěn huálì.",
+        "arti": "Gaunnya mewah gemerlap."
+      },
+      "audio": "kata/534e-4e3d"
+    },
+    {
+      "hanzi": "豪华",
+      "pinyin": "háohuá",
+      "arti": "mewah",
+      "contoh": {
+        "hanzi": "这是一家豪华酒店。",
+        "pinyin": "Zhè shì yì jiā háohuá jiǔdiàn.",
+        "arti": "Ini hotel mewah."
+      },
+      "audio": "kata/8c6a-534e"
+    },
+    {
+      "hanzi": "气派",
+      "pinyin": "qìpài",
+      "arti": "megah berkelas",
+      "contoh": {
+        "hanzi": "新大楼看起来很气派。",
+        "pinyin": "Xīn dàlóu kànqǐlái hěn qìpài.",
+        "arti": "Gedung baru tampak megah."
+      }
+    },
+    {
+      "hanzi": "气势",
+      "pinyin": "qìshì",
+      "arti": "kesan dahsyat",
+      "contoh": {
+        "hanzi": "瀑布的气势很大。",
+        "pinyin": "Pùbù de qìshì hěn dà.",
+        "arti": "Air terjun itu berkesan dahsyat."
+      },
+      "audio": "kata/6c14-52bf"
+    },
+    {
+      "hanzi": "气魄",
+      "pinyin": "qìpò",
+      "arti": "keberanian bertindak besar",
+      "contoh": {
+        "hanzi": "他做事很有气魄。",
+        "pinyin": "Tā zuòshì hěn yǒu qìpò.",
+        "arti": "Dia bertindak dengan keberanian besar."
+      },
+      "audio": "kata/6c14-9b44"
+    },
+    {
+      "hanzi": "气息",
+      "pinyin": "qìxī",
+      "arti": "napas; nuansa",
+      "contoh": {
+        "hanzi": "这里充满了春天的气息。",
+        "pinyin": "Zhèlǐ chōngmǎn le chūntiān de qìxī.",
+        "arti": "Tempat ini penuh nuansa musim semi."
+      },
+      "audio": "kata/6c14-606f"
+    },
+    {
+      "hanzi": "出众",
+      "pinyin": "chūzhòng",
+      "arti": "menonjol",
+      "contoh": {
+        "hanzi": "她的才华很出众。",
+        "pinyin": "Tā de cáihuá hěn chūzhòng.",
+        "arti": "Bakatnya menonjol."
+      }
+    },
+    {
+      "hanzi": "与众不同",
+      "pinyin": "yǔzhòng-bùtóng",
+      "arti": "berbeda dari yang lain",
+      "contoh": {
+        "hanzi": "他的想法总是与众不同。",
+        "pinyin": "Tā de xiǎngfǎ zǒngshì yǔzhòng-bùtóng.",
+        "arti": "Pikirannya selalu berbeda dari yang lain."
+      }
+    },
+    {
+      "hanzi": "庄严",
+      "pinyin": "zhuāngyán",
+      "arti": "khidmat",
+      "contoh": {
+        "hanzi": "升国旗的时候很庄严。",
+        "pinyin": "Shēng guóqí de shíhou hěn zhuāngyán.",
+        "arti": "Saat pengibaran bendera suasananya khidmat."
+      },
+      "audio": "kata/5e84-4e25"
+    },
+    {
+      "hanzi": "庄重",
+      "pinyin": "zhuāngzhòng",
+      "arti": "serius dan berwibawa",
+      "contoh": {
+        "hanzi": "参加葬礼要穿得庄重。",
+        "pinyin": "Cānjiā zànglǐ yào chuān de zhuāngzhòng.",
+        "arti": "Menghadiri pemakaman harus berpakaian pantas."
+      },
+      "audio": "kata/5e84-91cd"
+    },
+    {
+      "hanzi": "盛大",
+      "pinyin": "shèngdà",
+      "arti": "akbar",
+      "contoh": {
+        "hanzi": "他们举行了盛大的婚礼。",
+        "pinyin": "Tāmen jǔxíng le shèngdà de hūnlǐ.",
+        "arti": "Mereka mengadakan pernikahan akbar."
+      },
+      "audio": "kata/76db-5927"
+    },
+    {
+      "hanzi": "隆重",
+      "pinyin": "lóngzhòng",
+      "arti": "megah dan resmi",
+      "contoh": {
+        "hanzi": "开幕式非常隆重。",
+        "pinyin": "Kāimùshì fēicháng lóngzhòng.",
+        "arti": "Upacara pembukaannya sangat megah."
+      },
+      "audio": "kata/9686-91cd"
+    },
+    {
+      "hanzi": "体面",
+      "pinyin": "tǐmiàn",
+      "arti": "terhormat; pantas dipandang",
+      "contoh": {
+        "hanzi": "他有一份体面的工作。",
+        "pinyin": "Tā yǒu yí fèn tǐmiàn de gōngzuò.",
+        "arti": "Dia punya pekerjaan terhormat."
+      },
+      "audio": "kata/4f53-9762"
+    },
+    {
+      "hanzi": "风度",
+      "pinyin": "fēngdù",
+      "arti": "pembawaan yang berwibawa",
+      "contoh": {
+        "hanzi": "他输了也很有风度。",
+        "pinyin": "Tā shū le yě hěn yǒu fēngdù.",
+        "arti": "Kalah pun dia tetap berpembawaan baik."
+      },
+      "audio": "kata/98ce-5ea6"
+    },
+    {
+      "hanzi": "风采",
+      "pinyin": "fēngcǎi",
+      "arti": "pesona penampilan",
+      "contoh": {
+        "hanzi": "大家都想看看冠军的风采。",
+        "pinyin": "Dàjiā dōu xiǎng kànkan guànjūn de fēngcǎi.",
+        "arti": "Semua ingin melihat pesona sang juara."
+      }
+    },
+    {
+      "hanzi": "风范",
+      "pinyin": "fēngfàn",
+      "arti": "gaya yang patut diteladani",
+      "contoh": {
+        "hanzi": "他有大师的风范。",
+        "pinyin": "Tā yǒu dàshī de fēngfàn.",
+        "arti": "Dia bergaya seorang maestro."
+      }
+    },
+    {
+      "hanzi": "风貌",
+      "pinyin": "fēngmào",
+      "arti": "wajah khas (daerah, zaman)",
+      "contoh": {
+        "hanzi": "小镇保留了古老的风貌。",
+        "pinyin": "Xiǎozhèn bǎoliú le gǔlǎo de fēngmào.",
+        "arti": "Kota kecil itu mempertahankan wajah lamanya."
+      }
+    },
+    {
+      "hanzi": "高贵",
+      "pinyin": "gāoguì",
+      "arti": "mulia; ningrat",
+      "contoh": {
+        "hanzi": "她有一颗高贵的心。",
+        "pinyin": "Tā yǒu yì kē gāoguì de xīn.",
+        "arti": "Dia berhati mulia."
+      },
+      "audio": "kata/9ad8-8d35"
+    },
+    {
+      "hanzi": "尊贵",
+      "pinyin": "zūnguì",
+      "arti": "dimuliakan (tamu)",
+      "contoh": {
+        "hanzi": "您是我们尊贵的客人。",
+        "pinyin": "Nín shì wǒmen zūnguì de kèrén.",
+        "arti": "Anda tamu kehormatan kami."
+      }
+    },
+    {
+      "hanzi": "绅士",
+      "pinyin": "shēnshì",
+      "arti": "pria santun; gentleman",
+      "contoh": {
+        "hanzi": "他像一位绅士。",
+        "pinyin": "Tā xiàng yí wèi shēnshì.",
+        "arti": "Dia seperti pria santun."
+      },
+      "audio": "kata/7ec5-58eb"
+    },
+    {
+      "hanzi": "潇洒",
+      "pinyin": "xiāosǎ",
+      "arti": "bergaya santai dan lepas",
+      "contoh": {
+        "hanzi": "他潇洒地挥了挥手。",
+        "pinyin": "Tā xiāosǎ de huī le huī shǒu.",
+        "arti": "Dia melambaikan tangan dengan santai."
+      }
+    },
+    {
+      "hanzi": "英俊",
+      "pinyin": "yīngjùn",
+      "arti": "tampan",
+      "contoh": {
+        "hanzi": "小伙子长得很英俊。",
+        "pinyin": "Xiǎohuǒzi zhǎng de hěn yīngjùn.",
+        "arti": "Pemuda itu tampan."
+      },
+      "audio": "kata/82f1-4fca"
+    },
+    {
+      "hanzi": "威风",
+      "pinyin": "wēifēng",
+      "arti": "gagah berwibawa",
+      "contoh": {
+        "hanzi": "穿上军装，他很威风。",
+        "pinyin": "Chuān shàng jūnzhuāng, tā hěn wēifēng.",
+        "arti": "Dengan seragam tentara dia tampak gagah."
+      },
+      "audio": "kata/5a01-98ce"
+    },
+    {
+      "hanzi": "抢眼",
+      "pinyin": "qiǎngyǎn",
+      "arti": "mencuri perhatian",
+      "contoh": {
+        "hanzi": "她今天的帽子很抢眼。",
+        "pinyin": "Tā jīntiān de màozi hěn qiǎngyǎn.",
+        "arti": "Topinya hari ini mencuri perhatian."
+      }
+    },
+    {
+      "hanzi": "醒目",
+      "pinyin": "xǐngmù",
+      "arti": "mudah terlihat",
+      "contoh": {
+        "hanzi": "请贴在醒目的地方。",
+        "pinyin": "Qǐng tiē zài xǐngmù de dìfang.",
+        "arti": "Tempelkan di tempat yang mudah terlihat."
+      }
+    },
+    {
+      "hanzi": "显眼",
+      "pinyin": "xiǎnyǎn",
+      "arti": "mencolok",
+      "contoh": {
+        "hanzi": "别把钱包放在显眼的地方。",
+        "pinyin": "Bié bǎ qiánbāo fàng zài xiǎnyǎn de dìfang.",
+        "arti": "Jangan taruh dompet di tempat yang mencolok."
+      }
+    },
+    {
+      "hanzi": "怪异",
+      "pinyin": "guàiyì",
+      "arti": "ganjil",
+      "contoh": {
+        "hanzi": "他的行为有点儿怪异。",
+        "pinyin": "Tā de xíngwéi yǒudiǎnr guàiyì.",
+        "arti": "Kelakuannya agak ganjil."
+      }
+    }
+  ]
+}

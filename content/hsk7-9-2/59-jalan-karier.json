@@ -1,0 +1,363 @@
+{
+  "id": "jalan-karier",
+  "judul": "Perjalanan karier",
+  "ringkasan": "Membuka usaha, jabatan, dan masa bakti.",
+  "tataBahasa": [
+    {
+      "judul": "Dari awal sampai akhir dengan 始终",
+      "pola": "始终 + kata kerja",
+      "isi": "始终 menekankan bahwa keadaan tidak berubah dari awal sampai akhir. Tidak bisa diikuti lama waktu, sedangkan 一直 bisa.",
+      "contoh": [
+        {
+          "hanzi": "他始终没有放弃。",
+          "pinyin": "Tā shǐzhōng méi yǒu fàngqì.",
+          "arti": "Dia tidak pernah menyerah dari awal sampai akhir."
+        },
+        {
+          "hanzi": "她始终相信自己。",
+          "pinyin": "Tā shǐzhōng xiāngxìn zìjǐ.",
+          "arti": "Dia selalu percaya pada diri sendiri."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "开办",
+      "pinyin": "kāibàn",
+      "arti": "membuka (sekolah, usaha)",
+      "contoh": {
+        "hanzi": "她开办了一个舞蹈班。",
+        "pinyin": "Tā kāibàn le yí gè wǔdǎo bān.",
+        "arti": "Dia membuka kelas tari."
+      },
+      "audio": "kata/5f00-529e"
+    },
+    {
+      "hanzi": "开除",
+      "pinyin": "kāichú",
+      "arti": "memecat; mengeluarkan (dari sekolah)",
+      "contoh": {
+        "hanzi": "他因为偷东西被开除了。",
+        "pinyin": "Tā yīnwèi tōu dōngxi bèi kāichú le.",
+        "arti": "Dia dipecat karena mencuri."
+      },
+      "audio": "kata/5f00-9664"
+    },
+    {
+      "hanzi": "开动",
+      "pinyin": "kāidòng",
+      "arti": "menjalankan (mesin, otak)",
+      "contoh": {
+        "hanzi": "请开动脑筋想想。",
+        "pinyin": "Qǐng kāidòng nǎojīn xiǎngxiǎng.",
+        "arti": "Putarlah otak dan pikirkan."
+      },
+      "audio": "kata/5f00-52a8"
+    },
+    {
+      "hanzi": "开张",
+      "pinyin": "kāizhāng",
+      "arti": "buka perdana (toko)",
+      "contoh": {
+        "hanzi": "他的饭店今天开张。",
+        "pinyin": "Tā de fàndiàn jīntiān kāizhāng.",
+        "arti": "Restorannya buka perdana hari ini."
+      }
+    },
+    {
+      "hanzi": "开采",
+      "pinyin": "kāicǎi",
+      "arti": "mengeksploitasi tambang",
+      "contoh": {
+        "hanzi": "这里开采石油。",
+        "pinyin": "Zhèlǐ kāicǎi shíyóu.",
+        "arti": "Di sini minyak dieksploitasi."
+      },
+      "audio": "kata/5f00-91c7"
+    },
+    {
+      "hanzi": "解散",
+      "pinyin": "jiěsàn",
+      "arti": "membubarkan",
+      "contoh": {
+        "hanzi": "会议结束，大家解散。",
+        "pinyin": "Huìyì jiéshù, dàjiā jiěsàn.",
+        "arti": "Rapat selesai, semua bubar."
+      },
+      "audio": "kata/89e3-6563"
+    },
+    {
+      "hanzi": "退役",
+      "pinyin": "tuìyì",
+      "arti": "pensiun dari militer atau olahraga",
+      "contoh": {
+        "hanzi": "这位运动员去年退役了。",
+        "pinyin": "Zhè wèi yùndòngyuán qùnián tuìyì le.",
+        "arti": "Atlet ini pensiun tahun lalu."
+      }
+    },
+    {
+      "hanzi": "重用",
+      "pinyin": "zhòngyòng",
+      "arti": "memberi jabatan penting",
+      "contoh": {
+        "hanzi": "老板很重用他。",
+        "pinyin": "Lǎobǎn hěn zhòngyòng tā.",
+        "arti": "Bos memberinya jabatan penting."
+      }
+    },
+    {
+      "hanzi": "器重",
+      "pinyin": "qìzhòng",
+      "arti": "sangat menghargai (bawahan)",
+      "contoh": {
+        "hanzi": "老师非常器重这个学生。",
+        "pinyin": "Lǎoshī fēicháng qìzhòng zhège xuésheng.",
+        "arti": "Guru sangat menghargai siswa ini."
+      }
+    },
+    {
+      "hanzi": "处分",
+      "pinyin": "chǔfèn",
+      "arti": "sanksi disiplin",
+      "contoh": {
+        "hanzi": "他受到了学校的处分。",
+        "pinyin": "Tā shòudào le xuéxiào de chǔfèn.",
+        "arti": "Dia mendapat sanksi dari sekolah."
+      },
+      "audio": "kata/5904-5206"
+    },
+    {
+      "hanzi": "处置",
+      "pinyin": "chǔzhì",
+      "arti": "menangani dan membereskan",
+      "contoh": {
+        "hanzi": "这些垃圾怎么处置？",
+        "pinyin": "Zhèxiē lājī zěnme chǔzhì?",
+        "arti": "Bagaimana menangani sampah ini?"
+      },
+      "audio": "kata/5904-7f6e"
+    },
+    {
+      "hanzi": "处事",
+      "pinyin": "chǔshì",
+      "arti": "cara bertindak dalam urusan",
+      "contoh": {
+        "hanzi": "他处事很公平。",
+        "pinyin": "Tā chǔshì hěn gōngpíng.",
+        "arti": "Dia bertindak adil."
+      }
+    },
+    {
+      "hanzi": "成才",
+      "pinyin": "chéngcái",
+      "arti": "menjadi orang berkemampuan",
+      "contoh": {
+        "hanzi": "父母都希望孩子成才。",
+        "pinyin": "Fùmǔ dōu xīwàng háizi chéngcái.",
+        "arti": "Orang tua berharap anaknya menjadi orang berhasil."
+      }
+    },
+    {
+      "hanzi": "成型",
+      "pinyin": "chéngxíng",
+      "arti": "terbentuk; jadi wujudnya",
+      "contoh": {
+        "hanzi": "计划已经基本成型。",
+        "pinyin": "Jìhuà yǐjīng jīběn chéngxíng.",
+        "arti": "Rencananya pada dasarnya sudah terbentuk."
+      }
+    },
+    {
+      "hanzi": "立功",
+      "pinyin": "lìgōng",
+      "arti": "berjasa",
+      "contoh": {
+        "hanzi": "他在战场上立功了。",
+        "pinyin": "Tā zài zhànchǎng shang lìgōng le.",
+        "arti": "Dia berjasa di medan perang."
+      }
+    },
+    {
+      "hanzi": "立足",
+      "pinyin": "lìzú",
+      "arti": "berpijak; mendapat tempat",
+      "contoh": {
+        "hanzi": "他靠自己在上海立足。",
+        "pinyin": "Tā kào zìjǐ zài Shànghǎi lìzú.",
+        "arti": "Dia bertahan di Shanghai dengan usahanya sendiri."
+      }
+    },
+    {
+      "hanzi": "前程",
+      "pinyin": "qiánchéng",
+      "arti": "masa depan (karier)",
+      "contoh": {
+        "hanzi": "祝你前程美好！",
+        "pinyin": "Zhù nǐ qiánchéng měihǎo!",
+        "arti": "Semoga masa depanmu cerah!"
+      },
+      "audio": "kata/524d-7a0b"
+    },
+    {
+      "hanzi": "前辈",
+      "pinyin": "qiánbèi",
+      "arti": "senior; pendahulu",
+      "contoh": {
+        "hanzi": "他是我们的前辈。",
+        "pinyin": "Tā shì wǒmen de qiánbèi.",
+        "arti": "Dia senior kami."
+      },
+      "audio": "kata/524d-8f88"
+    },
+    {
+      "hanzi": "前台",
+      "pinyin": "qiántái",
+      "arti": "resepsionis",
+      "contoh": {
+        "hanzi": "请到前台拿钥匙。",
+        "pinyin": "Qǐng dào qiántái ná yàoshi.",
+        "arti": "Silakan ambil kunci di resepsionis."
+      }
+    },
+    {
+      "hanzi": "后台",
+      "pinyin": "hòutái",
+      "arti": "belakang panggung; beking",
+      "contoh": {
+        "hanzi": "演员们在后台换衣服。",
+        "pinyin": "Yǎnyuán men zài hòutái huàn yīfu.",
+        "arti": "Para aktor berganti baju di belakang panggung."
+      },
+      "audio": "kata/540e-53f0"
+    },
+    {
+      "hanzi": "上层",
+      "pinyin": "shàngcéng",
+      "arti": "lapisan atas",
+      "contoh": {
+        "hanzi": "他住在楼的上层。",
+        "pinyin": "Tā zhù zài lóu de shàngcéng.",
+        "arti": "Dia tinggal di lantai atas gedung."
+      },
+      "audio": "kata/4e0a-5c42"
+    },
+    {
+      "hanzi": "基层",
+      "pinyin": "jīcéng",
+      "arti": "tingkat akar rumput",
+      "contoh": {
+        "hanzi": "她在基层工作了十年。",
+        "pinyin": "Tā zài jīcéng gōngzuò le shí nián.",
+        "arti": "Dia bekerja di tingkat akar rumput sepuluh tahun."
+      },
+      "audio": "kata/57fa-5c42"
+    },
+    {
+      "hanzi": "底层",
+      "pinyin": "dǐcéng",
+      "arti": "lapisan paling bawah",
+      "contoh": {
+        "hanzi": "他来自社会的底层。",
+        "pinyin": "Tā láizì shèhuì de dǐcéng.",
+        "arti": "Dia berasal dari lapisan paling bawah masyarakat."
+      }
+    },
+    {
+      "hanzi": "中止",
+      "pinyin": "zhōngzhǐ",
+      "arti": "terhenti di tengah jalan",
+      "contoh": {
+        "hanzi": "谈判突然中止了。",
+        "pinyin": "Tánpàn tūrán zhōngzhǐ le.",
+        "arti": "Perundingan tiba-tiba terhenti."
+      }
+    },
+    {
+      "hanzi": "终止",
+      "pinyin": "zhōngzhǐ",
+      "arti": "mengakhiri (kontrak)",
+      "contoh": {
+        "hanzi": "双方同意终止合同。",
+        "pinyin": "Shuāngfāng tóngyì zhōngzhǐ hétóng.",
+        "arti": "Kedua pihak sepakat mengakhiri kontrak."
+      },
+      "audio": "kata/7ec8-6b62"
+    },
+    {
+      "hanzi": "专人",
+      "pinyin": "zhuānrén",
+      "arti": "petugas khusus",
+      "contoh": {
+        "hanzi": "这里有专人看车。",
+        "pinyin": "Zhèlǐ yǒu zhuānrén kàn chē.",
+        "arti": "Di sini ada petugas khusus menjaga mobil."
+      },
+      "audio": "kata/4e13-4eba"
+    },
+    {
+      "hanzi": "专程",
+      "pinyin": "zhuānchéng",
+      "arti": "datang khusus untuk",
+      "contoh": {
+        "hanzi": "他专程从北京来看我。",
+        "pinyin": "Tā zhuānchéng cóng Běijīng lái kàn wǒ.",
+        "arti": "Dia datang khusus dari Beijing untuk menjenguk saya."
+      },
+      "audio": "kata/4e13-7a0b"
+    },
+    {
+      "hanzi": "专项",
+      "pinyin": "zhuānxiàng",
+      "arti": "khusus untuk satu bidang",
+      "contoh": {
+        "hanzi": "这是一笔专项资金。",
+        "pinyin": "Zhè shì yì bǐ zhuānxiàng zījīn.",
+        "arti": "Ini dana khusus."
+      }
+    },
+    {
+      "hanzi": "日程",
+      "pinyin": "rìchéng",
+      "arti": "jadwal harian",
+      "contoh": {
+        "hanzi": "明天的日程很紧。",
+        "pinyin": "Míngtiān de rìchéng hěn jǐn.",
+        "arti": "Jadwal besok padat."
+      },
+      "audio": "kata/65e5-7a0b"
+    },
+    {
+      "hanzi": "作息",
+      "pinyin": "zuòxī",
+      "arti": "pola kerja dan istirahat",
+      "contoh": {
+        "hanzi": "他的作息很有规律。",
+        "pinyin": "Tā de zuòxī hěn yǒu guīlǜ.",
+        "arti": "Pola kerja dan istirahatnya teratur."
+      }
+    },
+    {
+      "hanzi": "办事处",
+      "pinyin": "bànshìchù",
+      "arti": "kantor perwakilan",
+      "contoh": {
+        "hanzi": "公司在北京有办事处。",
+        "pinyin": "Gōngsī zài Běijīng yǒu bànshìchù.",
+        "arti": "Perusahaan punya kantor perwakilan di Beijing."
+      }
+    },
+    {
+      "hanzi": "当事人",
+      "pinyin": "dāngshìrén",
+      "arti": "pihak yang bersangkutan",
+      "contoh": {
+        "hanzi": "当事人不愿意说话。",
+        "pinyin": "Dāngshìrén bú yuànyì shuōhuà.",
+        "arti": "Pihak yang bersangkutan tidak mau bicara."
+      },
+      "audio": "kata/5f53-4e8b-4eba"
+    }
+  ]
+}

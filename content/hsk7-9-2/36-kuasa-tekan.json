@@ -1,0 +1,373 @@
+{
+  "id": "kuasa-tekan",
+  "judul": "Kuasa dan tekanan",
+  "ringkasan": "Mengendalikan, menindas, dan membatasi.",
+  "tataBahasa": [
+    {
+      "judul": "Dilarang dengan 不得",
+      "pola": "不得 + kata kerja",
+      "isi": "不得 dibaca bùdé dan berarti “tidak diperbolehkan” dalam aturan tertulis.",
+      "contoh": [
+        {
+          "hanzi": "考试时不得说话。",
+          "pinyin": "Kǎoshì shí bùdé shuōhuà.",
+          "arti": "Saat ujian dilarang berbicara."
+        },
+        {
+          "hanzi": "没有票不得入内。",
+          "pinyin": "Méi yǒu piào bùdé rù nèi.",
+          "arti": "Tanpa tiket dilarang masuk."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "掌管",
+      "pinyin": "zhǎngguǎn",
+      "arti": "memegang kendali atas",
+      "contoh": {
+        "hanzi": "她掌管公司的钱。",
+        "pinyin": "Tā zhǎngguǎn gōngsī de qián.",
+        "arti": "Dia memegang keuangan perusahaan."
+      },
+      "audio": "kata/638c-7ba1"
+    },
+    {
+      "hanzi": "管辖",
+      "pinyin": "guǎnxiá",
+      "arti": "berada di bawah wewenang",
+      "contoh": {
+        "hanzi": "这个岛归哪个市管辖？",
+        "pinyin": "Zhège dǎo guī nǎ gè shì guǎnxiá?",
+        "arti": "Pulau ini di bawah wewenang kota mana?"
+      },
+      "audio": "kata/7ba1-8f96"
+    },
+    {
+      "hanzi": "监管",
+      "pinyin": "jiānguǎn",
+      "arti": "mengawasi (lembaga)",
+      "contoh": {
+        "hanzi": "政府要监管食品安全。",
+        "pinyin": "Zhèngfǔ yào jiānguǎn shípǐn ānquán.",
+        "arti": "Pemerintah harus mengawasi keamanan makanan."
+      }
+    },
+    {
+      "hanzi": "监察",
+      "pinyin": "jiānchá",
+      "arti": "pengawasan pejabat",
+      "contoh": {
+        "hanzi": "监察部门收到了一封信。",
+        "pinyin": "Jiānchá bùmén shōu dào le yì fēng xìn.",
+        "arti": "Badan pengawas menerima sepucuk surat."
+      },
+      "audio": "kata/76d1-5bdf"
+    },
+    {
+      "hanzi": "检察",
+      "pinyin": "jiǎnchá",
+      "arti": "kejaksaan; penuntutan",
+      "contoh": {
+        "hanzi": "她在检察机关工作。",
+        "pinyin": "Tā zài jiǎnchá jīguān gōngzuò.",
+        "arti": "Dia bekerja di kejaksaan."
+      },
+      "audio": "kata/68c0-5bdf"
+    },
+    {
+      "hanzi": "监控",
+      "pinyin": "jiānkòng",
+      "arti": "memantau dengan kamera",
+      "contoh": {
+        "hanzi": "门口有监控。",
+        "pinyin": "Ménkǒu yǒu jiānkòng.",
+        "arti": "Di pintu ada kamera pemantau."
+      }
+    },
+    {
+      "hanzi": "监护",
+      "pinyin": "jiānhù",
+      "arti": "menjaga sebagai wali",
+      "contoh": {
+        "hanzi": "孩子由奶奶监护。",
+        "pinyin": "Háizi yóu nǎinai jiānhù.",
+        "arti": "Anak itu di bawah perwalian neneknya."
+      }
+    },
+    {
+      "hanzi": "掌舵",
+      "pinyin": "zhǎngduò",
+      "arti": "memegang kemudi",
+      "contoh": {
+        "hanzi": "公司需要有经验的人掌舵。",
+        "pinyin": "Gōngsī xūyào yǒu jīngyàn de rén zhǎngduò.",
+        "arti": "Perusahaan membutuhkan orang berpengalaman untuk memegang kemudi."
+      }
+    },
+    {
+      "hanzi": "操控",
+      "pinyin": "cāokòng",
+      "arti": "mengoperasikan; mengendalikan dari jauh",
+      "contoh": {
+        "hanzi": "他用手机操控飞机。",
+        "pinyin": "Tā yòng shǒujī cāokòng fēijī.",
+        "arti": "Dia mengendalikan pesawat dengan ponsel."
+      }
+    },
+    {
+      "hanzi": "操纵",
+      "pinyin": "cāozòng",
+      "arti": "memanipulasi",
+      "contoh": {
+        "hanzi": "有人在操纵价格。",
+        "pinyin": "Yǒu rén zài cāozòng jiàgé.",
+        "arti": "Ada yang memanipulasi harga."
+      },
+      "audio": "kata/64cd-7eb5"
+    },
+    {
+      "hanzi": "支配",
+      "pinyin": "zhīpèi",
+      "arti": "mengatur penggunaan; menguasai",
+      "contoh": {
+        "hanzi": "我自己支配我的时间。",
+        "pinyin": "Wǒ zìjǐ zhīpèi wǒ de shíjiān.",
+        "arti": "Saya sendiri yang mengatur waktu saya."
+      },
+      "audio": "kata/652f-914d"
+    },
+    {
+      "hanzi": "主宰",
+      "pinyin": "zhǔzǎi",
+      "arti": "menentukan segalanya; penguasa",
+      "contoh": {
+        "hanzi": "你要主宰自己的命运。",
+        "pinyin": "Nǐ yào zhǔzǎi zìjǐ de mìngyùn.",
+        "arti": "Kamu harus menentukan nasibmu sendiri."
+      }
+    },
+    {
+      "hanzi": "压迫",
+      "pinyin": "yāpò",
+      "arti": "menindas",
+      "contoh": {
+        "hanzi": "人民起来反抗压迫。",
+        "pinyin": "Rénmín qǐlái fǎnkàng yāpò.",
+        "arti": "Rakyat bangkit melawan penindasan."
+      },
+      "audio": "kata/538b-8feb"
+    },
+    {
+      "hanzi": "剥削",
+      "pinyin": "bōxuē",
+      "arti": "memeras tenaga; mengeksploitasi",
+      "contoh": {
+        "hanzi": "老板剥削工人。",
+        "pinyin": "Lǎobǎn bōxuē gōngrén.",
+        "arti": "Bos memeras tenaga buruh."
+      },
+      "audio": "kata/5265-524a"
+    },
+    {
+      "hanzi": "剥夺",
+      "pinyin": "bōduó",
+      "arti": "merampas (hak)",
+      "contoh": {
+        "hanzi": "谁也不能剥夺他的权利。",
+        "pinyin": "Shéi yě bùnéng bōduó tā de quánlì.",
+        "arti": "Tidak ada yang boleh merampas haknya."
+      }
+    },
+    {
+      "hanzi": "迫害",
+      "pinyin": "pòhài",
+      "arti": "menganiaya; mempersekusi",
+      "contoh": {
+        "hanzi": "他因为信仰受到迫害。",
+        "pinyin": "Tā yīnwèi xìnyǎng shòudào pòhài.",
+        "arti": "Dia dipersekusi karena kepercayaannya."
+      },
+      "audio": "kata/8feb-5bb3"
+    },
+    {
+      "hanzi": "压制",
+      "pinyin": "yāzhì",
+      "arti": "membungkam; menekan",
+      "contoh": {
+        "hanzi": "不要压制孩子的想法。",
+        "pinyin": "Búyào yāzhì háizi de xiǎngfǎ.",
+        "arti": "Jangan membungkam pikiran anak."
+      },
+      "audio": "kata/538b-5236"
+    },
+    {
+      "hanzi": "束缚",
+      "pinyin": "shùfù",
+      "arti": "membelenggu; ikatan",
+      "contoh": {
+        "hanzi": "传统束缚了他们的思想。",
+        "pinyin": "Chuántǒng shùfù le tāmen de sīxiǎng.",
+        "arti": "Tradisi membelenggu pikiran mereka."
+      },
+      "audio": "kata/675f-7f1a"
+    },
+    {
+      "hanzi": "迫使",
+      "pinyin": "pòshǐ",
+      "arti": "memaksa (keadaan)",
+      "contoh": {
+        "hanzi": "大雨迫使比赛停止。",
+        "pinyin": "Dà yǔ pòshǐ bǐsài tíngzhǐ.",
+        "arti": "Hujan deras memaksa pertandingan berhenti."
+      },
+      "audio": "kata/8feb-4f7f"
+    },
+    {
+      "hanzi": "逼迫",
+      "pinyin": "bīpò",
+      "arti": "mendesak dengan paksa",
+      "contoh": {
+        "hanzi": "别逼迫孩子吃饭。",
+        "pinyin": "Bié bīpò háizi chīfàn.",
+        "arti": "Jangan memaksa anak makan."
+      },
+      "audio": "kata/903c-8feb"
+    },
+    {
+      "hanzi": "强加",
+      "pinyin": "qiángjiā",
+      "arti": "memaksakan (kehendak)",
+      "contoh": {
+        "hanzi": "不要把想法强加给别人。",
+        "pinyin": "Búyào bǎ xiǎngfǎ qiángjiā gěi biérén.",
+        "arti": "Jangan memaksakan pikiran kepada orang lain."
+      }
+    },
+    {
+      "hanzi": "强行",
+      "pinyin": "qiángxíng",
+      "arti": "dengan paksa",
+      "contoh": {
+        "hanzi": "他强行打开了门。",
+        "pinyin": "Tā qiángxíng dǎkāi le mén.",
+        "arti": "Dia membuka pintu dengan paksa."
+      }
+    },
+    {
+      "hanzi": "强制",
+      "pinyin": "qiángzhì",
+      "arti": "wajib secara paksa",
+      "contoh": {
+        "hanzi": "学校不强制学生买书。",
+        "pinyin": "Xuéxiào bù qiángzhì xuésheng mǎi shū.",
+        "arti": "Sekolah tidak mewajibkan siswa membeli buku."
+      },
+      "audio": "kata/5f3a-5236"
+    },
+    {
+      "hanzi": "强占",
+      "pinyin": "qiángzhàn",
+      "arti": "merebut dengan kekerasan",
+      "contoh": {
+        "hanzi": "他强占了邻居的地。",
+        "pinyin": "Tā qiángzhàn le línjū de dì.",
+        "arti": "Dia merebut tanah tetangganya."
+      }
+    },
+    {
+      "hanzi": "敦促",
+      "pinyin": "dūncù",
+      "arti": "mendesak (resmi)",
+      "contoh": {
+        "hanzi": "联合国敦促双方停止战争。",
+        "pinyin": "Liánhéguó dūncù shuāngfāng tíngzhǐ zhànzhēng.",
+        "arti": "PBB mendesak kedua pihak menghentikan perang."
+      }
+    },
+    {
+      "hanzi": "督促",
+      "pinyin": "dūcù",
+      "arti": "mengingatkan agar dikerjakan",
+      "contoh": {
+        "hanzi": "妈妈每天督促我写作业。",
+        "pinyin": "Māma měitiān dūcù wǒ xiě zuòyè.",
+        "arti": "Ibu setiap hari mengingatkan saya mengerjakan PR."
+      },
+      "audio": "kata/7763-4fc3"
+    },
+    {
+      "hanzi": "限定",
+      "pinyin": "xiàndìng",
+      "arti": "menetapkan batas; edisi terbatas",
+      "contoh": {
+        "hanzi": "这是冬天限定的口味。",
+        "pinyin": "Zhè shì dōngtiān xiàndìng de kǒuwèi.",
+        "arti": "Ini rasa edisi khusus musim dingin."
+      }
+    },
+    {
+      "hanzi": "制约",
+      "pinyin": "zhìyuē",
+      "arti": "menghambat; saling membatasi",
+      "contoh": {
+        "hanzi": "交通制约了这里的发展。",
+        "pinyin": "Jiāotōng zhìyuē le zhèlǐ de fāzhǎn.",
+        "arti": "Transportasi menghambat perkembangan di sini."
+      },
+      "audio": "kata/5236-7ea6"
+    },
+    {
+      "hanzi": "制止",
+      "pinyin": "zhìzhǐ",
+      "arti": "menghentikan (perbuatan buruk)",
+      "contoh": {
+        "hanzi": "老师制止了他们打架。",
+        "pinyin": "Lǎoshī zhìzhǐ le tāmen dǎjià.",
+        "arti": "Guru menghentikan perkelahian mereka."
+      },
+      "audio": "kata/5236-6b62"
+    },
+    {
+      "hanzi": "遏制",
+      "pinyin": "èzhì",
+      "arti": "membendung; menahan laju",
+      "contoh": {
+        "hanzi": "政府努力遏制通货膨胀。",
+        "pinyin": "Zhèngfǔ nǔlì èzhì tōnghuò péngzhàng.",
+        "arti": "Pemerintah berusaha membendung inflasi."
+      }
+    },
+    {
+      "hanzi": "节制",
+      "pinyin": "jiézhì",
+      "arti": "menahan diri; berpantang berlebihan",
+      "contoh": {
+        "hanzi": "吃东西要有节制。",
+        "pinyin": "Chī dōngxi yào yǒu jiézhì.",
+        "arti": "Makan harus menahan diri."
+      }
+    },
+    {
+      "hanzi": "克制",
+      "pinyin": "kèzhì",
+      "arti": "mengekang perasaan",
+      "contoh": {
+        "hanzi": "他克制住了自己的感情。",
+        "pinyin": "Tā kèzhì zhù le zìjǐ de gǎnqíng.",
+        "arti": "Dia mengekang perasaannya."
+      }
+    },
+    {
+      "hanzi": "抗拒",
+      "pinyin": "kàngjù",
+      "arti": "menolak; melawan",
+      "contoh": {
+        "hanzi": "孩子很抗拒上学。",
+        "pinyin": "Háizi hěn kàngjù shàngxué.",
+        "arti": "Anak itu menolak bersekolah."
+      }
+    }
+  ]
+}

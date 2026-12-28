@@ -1,0 +1,372 @@
+{
+  "id": "negara-kerajaan",
+  "judul": "Negara dan kerajaan",
+  "ringkasan": "Pemerintahan, raja, dan partai.",
+  "tataBahasa": [
+    {
+      "judul": "Sejak … hingga dengan 自…至",
+      "pola": "自 + awal + 至 + akhir",
+      "isi": "Bentuk tulis dari 从…到. Sering ada di pengumuman dan jadwal.",
+      "contoh": [
+        {
+          "hanzi": "商店自星期一至星期五营业。",
+          "pinyin": "Shāngdiàn zì xīngqīyī zhì xīngqīwǔ yíngyè.",
+          "arti": "Toko buka dari Senin sampai Jumat."
+        },
+        {
+          "hanzi": "图书馆自九点至五点开放。",
+          "pinyin": "Túshūguǎn zì jiǔ diǎn zhì wǔ diǎn kāifàng.",
+          "arti": "Perpustakaan buka dari pukul sembilan sampai pukul lima."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "国务院",
+      "pinyin": "guówùyuàn",
+      "arti": "Dewan Negara (kabinet Tiongkok)",
+      "contoh": {
+        "hanzi": "国务院发布了新规定。",
+        "pinyin": "Guówùyuàn fābù le xīn guīdìng.",
+        "arti": "Dewan Negara mengeluarkan aturan baru."
+      },
+      "audio": "kata/56fd-52a1-9662"
+    },
+    {
+      "hanzi": "国防",
+      "pinyin": "guófáng",
+      "arti": "pertahanan negara",
+      "contoh": {
+        "hanzi": "国防需要很多钱。",
+        "pinyin": "Guófáng xūyào hěn duō qián.",
+        "arti": "Pertahanan negara butuh banyak biaya."
+      },
+      "audio": "kata/56fd-9632"
+    },
+    {
+      "hanzi": "国徽",
+      "pinyin": "guóhuī",
+      "arti": "lambang negara",
+      "contoh": {
+        "hanzi": "护照上有国徽。",
+        "pinyin": "Hùzhào shang yǒu guóhuī.",
+        "arti": "Di paspor ada lambang negara."
+      }
+    },
+    {
+      "hanzi": "国民",
+      "pinyin": "guómín",
+      "arti": "rakyat; warga suatu negara",
+      "contoh": {
+        "hanzi": "国民的生活越来越好。",
+        "pinyin": "Guómín de shēnghuó yuèláiyuè hǎo.",
+        "arti": "Kehidupan rakyat makin baik."
+      },
+      "audio": "kata/56fd-6c11"
+    },
+    {
+      "hanzi": "国有",
+      "pinyin": "guóyǒu",
+      "arti": "milik negara",
+      "contoh": {
+        "hanzi": "这是一家国有银行。",
+        "pinyin": "Zhè shì yì jiā guóyǒu yínháng.",
+        "arti": "Ini bank milik negara."
+      },
+      "audio": "kata/56fd-6709"
+    },
+    {
+      "hanzi": "共和国",
+      "pinyin": "gònghéguó",
+      "arti": "republik",
+      "contoh": {
+        "hanzi": "很多国家都是共和国。",
+        "pinyin": "Hěn duō guójiā dōu shì gònghéguó.",
+        "arti": "Banyak negara berbentuk republik."
+      },
+      "audio": "kata/5171-548c-56fd"
+    },
+    {
+      "hanzi": "帝国",
+      "pinyin": "dìguó",
+      "arti": "kekaisaran; imperium",
+      "contoh": {
+        "hanzi": "这个帝国有过很长的历史。",
+        "pinyin": "Zhège dìguó yǒu guo hěn cháng de lìshǐ.",
+        "arti": "Kekaisaran ini pernah punya sejarah panjang."
+      },
+      "audio": "kata/5e1d-56fd"
+    },
+    {
+      "hanzi": "王国",
+      "pinyin": "wángguó",
+      "arti": "kerajaan",
+      "contoh": {
+        "hanzi": "书里写的是一个动物王国。",
+        "pinyin": "Shū li xiě de shì yí gè dòngwù wángguó.",
+        "arti": "Buku itu bercerita tentang sebuah kerajaan hewan."
+      },
+      "audio": "kata/738b-56fd"
+    },
+    {
+      "hanzi": "王朝",
+      "pinyin": "wángcháo",
+      "arti": "dinasti",
+      "contoh": {
+        "hanzi": "这个王朝只有十五年。",
+        "pinyin": "Zhège wángcháo zhǐ yǒu shíwǔ nián.",
+        "arti": "Dinasti ini hanya bertahan lima belas tahun."
+      }
+    },
+    {
+      "hanzi": "皇后",
+      "pinyin": "huánghòu",
+      "arti": "permaisuri",
+      "contoh": {
+        "hanzi": "皇后喜欢看花。",
+        "pinyin": "Huánghòu xǐhuan kàn huā.",
+        "arti": "Permaisuri suka melihat bunga."
+      },
+      "audio": "kata/7687-540e"
+    },
+    {
+      "hanzi": "皇上",
+      "pinyin": "huángshang",
+      "arti": "baginda (sebutan untuk kaisar)",
+      "contoh": {
+        "hanzi": "皇上今天很高兴。",
+        "pinyin": "Huángshang jīntiān hěn gāoxìng.",
+        "arti": "Baginda sangat senang hari ini."
+      }
+    },
+    {
+      "hanzi": "皇室",
+      "pinyin": "huángshì",
+      "arti": "keluarga kaisar",
+      "contoh": {
+        "hanzi": "这些东西以前是皇室的。",
+        "pinyin": "Zhèxiē dōngxi yǐqián shì huángshì de.",
+        "arti": "Barang-barang ini dulu milik keluarga kaisar."
+      }
+    },
+    {
+      "hanzi": "宫廷",
+      "pinyin": "gōngtíng",
+      "arti": "istana; lingkungan istana",
+      "contoh": {
+        "hanzi": "这是一道宫廷菜。",
+        "pinyin": "Zhè shì yí dào gōngtíng cài.",
+        "arti": "Ini masakan istana."
+      }
+    },
+    {
+      "hanzi": "贵族",
+      "pinyin": "guìzú",
+      "arti": "bangsawan",
+      "contoh": {
+        "hanzi": "只有贵族才能进去。",
+        "pinyin": "Zhǐyǒu guìzú cái néng jìnqù.",
+        "arti": "Hanya bangsawan yang boleh masuk."
+      },
+      "audio": "kata/8d35-65cf"
+    },
+    {
+      "hanzi": "奴隶",
+      "pinyin": "núlì",
+      "arti": "budak",
+      "contoh": {
+        "hanzi": "古代的奴隶没有自由。",
+        "pinyin": "Gǔdài de núlì méi yǒu zìyóu.",
+        "arti": "Budak pada zaman kuno tidak punya kebebasan."
+      },
+      "audio": "kata/5974-96b6"
+    },
+    {
+      "hanzi": "领土",
+      "pinyin": "lǐngtǔ",
+      "arti": "wilayah negara",
+      "contoh": {
+        "hanzi": "这个岛是我国的领土。",
+        "pinyin": "Zhège dǎo shì wǒguó de lǐngtǔ.",
+        "arti": "Pulau ini wilayah negara kami."
+      },
+      "audio": "kata/9886-571f"
+    },
+    {
+      "hanzi": "领袖",
+      "pinyin": "lǐngxiù",
+      "arti": "pemimpin besar",
+      "contoh": {
+        "hanzi": "他是工人的领袖。",
+        "pinyin": "Tā shì gōngrén de lǐngxiù.",
+        "arti": "Dia pemimpin kaum buruh."
+      },
+      "audio": "kata/9886-8896"
+    },
+    {
+      "hanzi": "元首",
+      "pinyin": "yuánshǒu",
+      "arti": "kepala negara",
+      "contoh": {
+        "hanzi": "两国元首今天见面了。",
+        "pinyin": "Liǎng guó yuánshǒu jīntiān jiànmiàn le.",
+        "arti": "Kepala kedua negara bertemu hari ini."
+      },
+      "audio": "kata/5143-9996"
+    },
+    {
+      "hanzi": "首脑",
+      "pinyin": "shǒunǎo",
+      "arti": "pemimpin tertinggi",
+      "contoh": {
+        "hanzi": "各国首脑都来开会了。",
+        "pinyin": "Gè guó shǒunǎo dōu lái kāihuì le.",
+        "arti": "Para pemimpin berbagai negara datang rapat."
+      },
+      "audio": "kata/9996-8111"
+    },
+    {
+      "hanzi": "首府",
+      "pinyin": "shǒufǔ",
+      "arti": "ibu kota provinsi atau wilayah otonom",
+      "contoh": {
+        "hanzi": "这座城市是自治区的首府。",
+        "pinyin": "Zhè zuò chéngshì shì zìzhìqū de shǒufǔ.",
+        "arti": "Kota ini ibu kota wilayah otonom."
+      }
+    },
+    {
+      "hanzi": "直辖市",
+      "pinyin": "zhíxiáshì",
+      "arti": "kota setingkat provinsi",
+      "contoh": {
+        "hanzi": "北京是直辖市。",
+        "pinyin": "Běijīng shì zhíxiáshì.",
+        "arti": "Beijing adalah kota setingkat provinsi."
+      },
+      "audio": "kata/76f4-8f96-5e02"
+    },
+    {
+      "hanzi": "自治区",
+      "pinyin": "zìzhìqū",
+      "arti": "wilayah otonom",
+      "contoh": {
+        "hanzi": "中国有五个自治区。",
+        "pinyin": "Zhōngguó yǒu wǔ gè zìzhìqū.",
+        "arti": "Tiongkok punya lima wilayah otonom."
+      },
+      "audio": "kata/81ea-6cbb-533a"
+    },
+    {
+      "hanzi": "行政",
+      "pinyin": "xíngzhèng",
+      "arti": "administrasi pemerintahan",
+      "contoh": {
+        "hanzi": "她在学校做行政工作。",
+        "pinyin": "Tā zài xuéxiào zuò xíngzhèng gōngzuò.",
+        "arti": "Dia bekerja di bagian administrasi sekolah."
+      },
+      "audio": "kata/884c-653f"
+    },
+    {
+      "hanzi": "政党",
+      "pinyin": "zhèngdǎng",
+      "arti": "partai politik",
+      "contoh": {
+        "hanzi": "这个国家有好几个政党。",
+        "pinyin": "Zhège guójiā yǒu hǎojǐ gè zhèngdǎng.",
+        "arti": "Negara ini punya beberapa partai politik."
+      },
+      "audio": "kata/653f-515a"
+    },
+    {
+      "hanzi": "党",
+      "pinyin": "dǎng",
+      "arti": "partai",
+      "contoh": {
+        "hanzi": "他二十岁就入党了。",
+        "pinyin": "Tā èrshí suì jiù rù dǎng le.",
+        "arti": "Dia masuk partai pada usia dua puluh."
+      },
+      "audio": "suku/dang3"
+    },
+    {
+      "hanzi": "政权",
+      "pinyin": "zhèngquán",
+      "arti": "kekuasaan politik; rezim",
+      "contoh": {
+        "hanzi": "新政权改变了很多事情。",
+        "pinyin": "Xīn zhèngquán gǎibiàn le hěn duō shìqing.",
+        "arti": "Rezim baru mengubah banyak hal."
+      },
+      "audio": "kata/653f-6743"
+    },
+    {
+      "hanzi": "统治",
+      "pinyin": "tǒngzhì",
+      "arti": "memerintah; menguasai",
+      "contoh": {
+        "hanzi": "他统治了这个国家三十年。",
+        "pinyin": "Tā tǒngzhì le zhège guójiā sānshí nián.",
+        "arti": "Dia memerintah negara ini tiga puluh tahun."
+      },
+      "audio": "kata/7edf-6cbb"
+    },
+    {
+      "hanzi": "封建",
+      "pinyin": "fēngjiàn",
+      "arti": "feodal",
+      "contoh": {
+        "hanzi": "封建社会已经过去了。",
+        "pinyin": "Fēngjiàn shèhuì yǐjīng guòqù le.",
+        "arti": "Masyarakat feodal sudah berlalu."
+      },
+      "audio": "kata/5c01-5efa"
+    },
+    {
+      "hanzi": "阶级",
+      "pinyin": "jiējí",
+      "arti": "kelas (sosial politik)",
+      "contoh": {
+        "hanzi": "那时候有不同的阶级。",
+        "pinyin": "Nà shíhou yǒu bùtóng de jiējí.",
+        "arti": "Waktu itu ada berbagai kelas."
+      },
+      "audio": "kata/9636-7ea7"
+    },
+    {
+      "hanzi": "阶层",
+      "pinyin": "jiēcéng",
+      "arti": "lapisan masyarakat",
+      "contoh": {
+        "hanzi": "社会各阶层都很关心教育。",
+        "pinyin": "Shèhuì gè jiēcéng dōu hěn guānxīn jiàoyù.",
+        "arti": "Semua lapisan masyarakat peduli pendidikan."
+      },
+      "audio": "kata/9636-5c42"
+    },
+    {
+      "hanzi": "社会主义",
+      "pinyin": "shèhuì zhǔyì",
+      "arti": "sosialisme",
+      "contoh": {
+        "hanzi": "中国是社会主义国家。",
+        "pinyin": "Zhōngguó shì shèhuì zhǔyì guójiā.",
+        "arti": "Tiongkok adalah negara sosialis."
+      },
+      "audio": "kata/793e-4f1a-4e3b-4e49"
+    },
+    {
+      "hanzi": "资本主义",
+      "pinyin": "zīběn zhǔyì",
+      "arti": "kapitalisme",
+      "contoh": {
+        "hanzi": "这本书介绍了资本主义的历史。",
+        "pinyin": "Zhè běn shū jièshào le zīběn zhǔyì de lìshǐ.",
+        "arti": "Buku ini memperkenalkan sejarah kapitalisme."
+      },
+      "audio": "kata/8d44-672c-4e3b-4e49"
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "id": "sekolah-ilmu",
+  "judul": "Sekolah dan ilmu",
+  "ringkasan": "Mendidik, belajar, dan keahlian.",
+  "tataBahasa": [
+    {
+      "judul": "Selama masa dengan 期间",
+      "pola": "(在) + kegiatan + 期间",
+      "isi": "期间 menyebut rentang waktu suatu kegiatan atau peristiwa.",
+      "contoh": [
+        {
+          "hanzi": "在留学期间，他学会了做饭。",
+          "pinyin": "Zài liúxué qījiān, tā xuéhuì le zuò fàn.",
+          "arti": "Selama kuliah di luar negeri dia belajar memasak."
+        },
+        {
+          "hanzi": "考试期间不能说话。",
+          "pinyin": "Kǎoshì qījiān bùnéng shuōhuà.",
+          "arti": "Selama ujian tidak boleh berbicara."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "办学",
+      "pinyin": "bànxué",
+      "arti": "menyelenggarakan sekolah",
+      "contoh": {
+        "hanzi": "他用自己的钱办学。",
+        "pinyin": "Tā yòng zìjǐ de qián bànxué.",
+        "arti": "Dia menyelenggarakan sekolah dengan uangnya sendiri."
+      },
+      "audio": "kata/529e-5b66"
+    },
+    {
+      "hanzi": "师范",
+      "pinyin": "shīfàn",
+      "arti": "pendidikan keguruan",
+      "contoh": {
+        "hanzi": "她考上了师范大学。",
+        "pinyin": "Tā kǎo shàng le shīfàn dàxué.",
+        "arti": "Dia diterima di universitas keguruan."
+      },
+      "audio": "kata/5e08-8303"
+    },
+    {
+      "hanzi": "师长",
+      "pinyin": "shīzhǎng",
+      "arti": "guru dan orang yang dituakan",
+      "contoh": {
+        "hanzi": "学生应该尊敬师长。",
+        "pinyin": "Xuésheng yīnggāi zūnjìng shīzhǎng.",
+        "arti": "Siswa harus menghormati guru dan orang tua."
+      },
+      "audio": "kata/5e08-957f"
+    },
+    {
+      "hanzi": "师资",
+      "pinyin": "shīzī",
+      "arti": "tenaga pengajar",
+      "contoh": {
+        "hanzi": "这所学校的师资很强。",
+        "pinyin": "Zhè suǒ xuéxiào de shīzī hěn qiáng.",
+        "arti": "Tenaga pengajar sekolah ini hebat."
+      }
+    },
+    {
+      "hanzi": "教条",
+      "pinyin": "jiàotiáo",
+      "arti": "dogma",
+      "contoh": {
+        "hanzi": "学习不能只靠教条。",
+        "pinyin": "Xuéxí bùnéng zhǐ kào jiàotiáo.",
+        "arti": "Belajar tidak bisa hanya mengandalkan dogma."
+      },
+      "audio": "kata/6559-6761"
+    },
+    {
+      "hanzi": "教养",
+      "pinyin": "jiàoyǎng",
+      "arti": "sopan santun hasil didikan",
+      "contoh": {
+        "hanzi": "这个孩子很有教养。",
+        "pinyin": "Zhège háizi hěn yǒu jiàoyǎng.",
+        "arti": "Anak ini terdidik sopan."
+      },
+      "audio": "kata/6559-517b"
+    },
+    {
+      "hanzi": "启蒙",
+      "pinyin": "qǐméng",
+      "arti": "pendidikan dasar awal; mencerahkan",
+      "contoh": {
+        "hanzi": "妈妈是我的启蒙老师。",
+        "pinyin": "Māma shì wǒ de qǐméng lǎoshī.",
+        "arti": "Ibu adalah guru pertama saya."
+      }
+    },
+    {
+      "hanzi": "启迪",
+      "pinyin": "qǐdí",
+      "arti": "memberi inspirasi",
+      "contoh": {
+        "hanzi": "这本书启迪了很多人。",
+        "pinyin": "Zhè běn shū qǐdí le hěn duō rén.",
+        "arti": "Buku ini memberi inspirasi banyak orang."
+      }
+    },
+    {
+      "hanzi": "熏陶",
+      "pinyin": "xūntáo",
+      "arti": "pengaruh baik yang meresap",
+      "contoh": {
+        "hanzi": "他从小受音乐的熏陶。",
+        "pinyin": "Tā cóng xiǎo shòu yīnyuè de xūntáo.",
+        "arti": "Sejak kecil dia dipengaruhi musik."
+      }
+    },
+    {
+      "hanzi": "深造",
+      "pinyin": "shēnzào",
+      "arti": "melanjutkan studi",
+      "contoh": {
+        "hanzi": "她去国外深造了。",
+        "pinyin": "Tā qù guówài shēnzào le.",
+        "arti": "Dia melanjutkan studi ke luar negeri."
+      }
+    },
+    {
+      "hanzi": "夜校",
+      "pinyin": "yèxiào",
+      "arti": "sekolah malam",
+      "contoh": {
+        "hanzi": "他白天工作，晚上上夜校。",
+        "pinyin": "Tā báitiān gōngzuò, wǎnshang shàng yèxiào.",
+        "arti": "Dia bekerja siang hari dan sekolah malam."
+      }
+    },
+    {
+      "hanzi": "勤工俭学",
+      "pinyin": "qíngōng-jiǎnxué",
+      "arti": "kuliah sambil bekerja",
+      "contoh": {
+        "hanzi": "大学时他一直勤工俭学。",
+        "pinyin": "Dàxué shí tā yìzhí qíngōng-jiǎnxué.",
+        "arti": "Semasa kuliah dia selalu sambil bekerja."
+      },
+      "audio": "kata/52e4-5de5-4fed-5b66"
+    },
+    {
+      "hanzi": "文盲",
+      "pinyin": "wénmáng",
+      "arti": "buta huruf",
+      "contoh": {
+        "hanzi": "村里已经没有文盲了。",
+        "pinyin": "Cūn li yǐjīng méi yǒu wénmáng le.",
+        "arti": "Di desa sudah tidak ada yang buta huruf."
+      },
+      "audio": "kata/6587-76f2"
+    },
+    {
+      "hanzi": "百科全书",
+      "pinyin": "bǎikē quánshū",
+      "arti": "ensiklopedia",
+      "contoh": {
+        "hanzi": "他就像一本百科全书。",
+        "pinyin": "Tā jiù xiàng yì běn bǎikē quánshū.",
+        "arti": "Dia seperti ensiklopedia."
+      }
+    },
+    {
+      "hanzi": "学识",
+      "pinyin": "xuéshí",
+      "arti": "pengetahuan yang luas",
+      "contoh": {
+        "hanzi": "这位教授很有学识。",
+        "pinyin": "Zhè wèi jiàoshòu hěn yǒu xuéshí.",
+        "arti": "Profesor ini berpengetahuan luas."
+      }
+    },
+    {
+      "hanzi": "见识",
+      "pinyin": "jiànshi",
+      "arti": "wawasan; pengalaman",
+      "contoh": {
+        "hanzi": "旅行可以增长见识。",
+        "pinyin": "Lǚxíng kěyǐ zēngzhǎng jiànshi.",
+        "arti": "Bepergian bisa menambah wawasan."
+      },
+      "audio": "kata/89c1-8bc6"
+    },
+    {
+      "hanzi": "见解",
+      "pinyin": "jiànjiě",
+      "arti": "pandangan; pendapat",
+      "contoh": {
+        "hanzi": "他对教育有独特的见解。",
+        "pinyin": "Tā duì jiàoyù yǒu dútè de jiànjiě.",
+        "arti": "Dia punya pandangan khas tentang pendidikan."
+      },
+      "audio": "kata/89c1-89e3"
+    },
+    {
+      "hanzi": "见闻",
+      "pinyin": "jiànwén",
+      "arti": "hal yang dilihat dan didengar",
+      "contoh": {
+        "hanzi": "他写下了路上的见闻。",
+        "pinyin": "Tā xiě xià le lù shang de jiànwén.",
+        "arti": "Dia menulis apa yang dilihatnya di perjalanan."
+      }
+    },
+    {
+      "hanzi": "修养",
+      "pinyin": "xiūyǎng",
+      "arti": "pembinaan diri; kehalusan budi",
+      "contoh": {
+        "hanzi": "他说话很有修养。",
+        "pinyin": "Tā shuōhuà hěn yǒu xiūyǎng.",
+        "arti": "Tutur katanya halus."
+      },
+      "audio": "kata/4fee-517b"
+    },
+    {
+      "hanzi": "素养",
+      "pinyin": "sùyǎng",
+      "arti": "kecakapan dasar",
+      "contoh": {
+        "hanzi": "老师需要良好的专业素养。",
+        "pinyin": "Lǎoshī xūyào liánghǎo de zhuānyè sùyǎng.",
+        "arti": "Guru membutuhkan kecakapan profesional yang baik."
+      }
+    },
+    {
+      "hanzi": "知识分子",
+      "pinyin": "zhīshi fènzǐ",
+      "arti": "kaum intelektual",
+      "contoh": {
+        "hanzi": "他出生在知识分子家庭。",
+        "pinyin": "Tā chūshēng zài zhīshi fènzǐ jiātíng.",
+        "arti": "Dia lahir di keluarga intelektual."
+      },
+      "audio": "kata/77e5-8bc6-5206-5b50"
+    },
+    {
+      "hanzi": "美学",
+      "pinyin": "měixué",
+      "arti": "estetika",
+      "contoh": {
+        "hanzi": "她在大学教美学。",
+        "pinyin": "Tā zài dàxué jiāo měixué.",
+        "arti": "Dia mengajar estetika di universitas."
+      }
+    },
+    {
+      "hanzi": "琴棋书画",
+      "pinyin": "qín-qí-shū-huà",
+      "arti": "musik, catur, kaligrafi, dan lukisan",
+      "contoh": {
+        "hanzi": "她琴棋书画都会。",
+        "pinyin": "Tā qín-qí-shū-huà dōu huì.",
+        "arti": "Dia pandai musik, catur, kaligrafi, dan lukisan."
+      }
+    },
+    {
+      "hanzi": "国学",
+      "pinyin": "guóxué",
+      "arti": "kajian klasik Tiongkok",
+      "contoh": {
+        "hanzi": "爷爷对国学很有研究。",
+        "pinyin": "Yéye duì guóxué hěn yǒu yánjiū.",
+        "arti": "Kakek mendalami kajian klasik Tiongkok."
+      }
+    },
+    {
+      "hanzi": "答辩",
+      "pinyin": "dábiàn",
+      "arti": "sidang skripsi; ujian lisan",
+      "contoh": {
+        "hanzi": "明天是我的论文答辩。",
+        "pinyin": "Míngtiān shì wǒ de lùnwén dábiàn.",
+        "arti": "Besok sidang skripsi saya."
+      }
+    },
+    {
+      "hanzi": "专长",
+      "pinyin": "zhuāncháng",
+      "arti": "keahlian khusus",
+      "contoh": {
+        "hanzi": "修电脑是他的专长。",
+        "pinyin": "Xiū diànnǎo shì tā de zhuāncháng.",
+        "arti": "Memperbaiki komputer adalah keahliannya."
+      },
+      "audio": "kata/4e13-957f"
+    },
+    {
+      "hanzi": "资历",
+      "pinyin": "zīlì",
+      "arti": "pengalaman dan masa kerja",
+      "contoh": {
+        "hanzi": "她的资历比我深。",
+        "pinyin": "Tā de zīlì bǐ wǒ shēn.",
+        "arti": "Pengalamannya lebih banyak daripada saya."
+      }
+    },
+    {
+      "hanzi": "资质",
+      "pinyin": "zīzhì",
+      "arti": "kualifikasi",
+      "contoh": {
+        "hanzi": "这家公司没有资质。",
+        "pinyin": "Zhè jiā gōngsī méi yǒu zīzhì.",
+        "arti": "Perusahaan ini tidak punya kualifikasi."
+      }
+    },
+    {
+      "hanzi": "资深",
+      "pinyin": "zīshēn",
+      "arti": "senior",
+      "contoh": {
+        "hanzi": "他是一位资深记者。",
+        "pinyin": "Tā shì yí wèi zīshēn jìzhě.",
+        "arti": "Dia wartawan senior."
+      }
+    },
+    {
+      "hanzi": "弟子",
+      "pinyin": "dìzǐ",
+      "arti": "murid (seorang guru)",
+      "contoh": {
+        "hanzi": "孔子有三千个弟子。",
+        "pinyin": "Kǒngzǐ yǒu sānqiān gè dìzǐ.",
+        "arti": "Kongzi punya tiga ribu murid."
+      }
+    },
+    {
+      "hanzi": "陶冶",
+      "pinyin": "táoyě",
+      "arti": "memupuk (budi, selera)",
+      "contoh": {
+        "hanzi": "音乐能陶冶人的性情。",
+        "pinyin": "Yīnyuè néng táoyě rén de xìngqíng.",
+        "arti": "Musik bisa memupuk perangai orang."
+      }
+    },
+    {
+      "hanzi": "作弊",
+      "pinyin": "zuòbì",
+      "arti": "menyontek; curang",
+      "contoh": {
+        "hanzi": "考试时不能作弊。",
+        "pinyin": "Kǎoshì shí bùnéng zuòbì.",
+        "arti": "Saat ujian tidak boleh menyontek."
+      }
+    }
+  ]
+}

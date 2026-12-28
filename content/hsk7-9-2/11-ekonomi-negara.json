@@ -1,0 +1,359 @@
+{
+  "id": "ekonomi-negara",
+  "judul": "Ekonomi negara",
+  "ringkasan": "Anggaran, pajak, dan nilai uang.",
+  "tataBahasa": [
+    {
+      "judul": "Menambah dan mengurangi dengan 加 dan 减",
+      "pola": "加 + 大 / 快 / 强, 减 + 少 / 轻",
+      "isi": "加 dan 减 bergabung dengan sifat menjadi kata kerja: 加大 “memperbesar”, 减轻 “meringankan”.",
+      "contoh": [
+        {
+          "hanzi": "政府加大了投资。",
+          "pinyin": "Zhèngfǔ jiādà le tóuzī.",
+          "arti": "Pemerintah memperbesar investasi."
+        },
+        {
+          "hanzi": "老师减轻了学生的压力。",
+          "pinyin": "Lǎoshī jiǎnqīng le xuésheng de yālì.",
+          "arti": "Guru meringankan tekanan siswa."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "财政",
+      "pinyin": "cáizhèng",
+      "arti": "keuangan negara",
+      "contoh": {
+        "hanzi": "今年的财政收入增加了。",
+        "pinyin": "Jīnnián de cáizhèng shōurù zēngjiā le.",
+        "arti": "Pendapatan negara tahun ini bertambah."
+      },
+      "audio": "kata/8d22-653f"
+    },
+    {
+      "hanzi": "财经",
+      "pinyin": "cáijīng",
+      "arti": "keuangan dan ekonomi",
+      "contoh": {
+        "hanzi": "他每天看财经新闻。",
+        "pinyin": "Tā měitiān kàn cáijīng xīnwén.",
+        "arti": "Dia membaca berita ekonomi setiap hari."
+      },
+      "audio": "kata/8d22-7ecf"
+    },
+    {
+      "hanzi": "市场经济",
+      "pinyin": "shìchǎng jīngjì",
+      "arti": "ekonomi pasar",
+      "contoh": {
+        "hanzi": "市场经济需要竞争。",
+        "pinyin": "Shìchǎng jīngjì xūyào jìngzhēng.",
+        "arti": "Ekonomi pasar memerlukan persaingan."
+      }
+    },
+    {
+      "hanzi": "供求",
+      "pinyin": "gōngqiú",
+      "arti": "penawaran dan permintaan",
+      "contoh": {
+        "hanzi": "价格由供求决定。",
+        "pinyin": "Jiàgé yóu gōngqiú juédìng.",
+        "arti": "Harga ditentukan oleh penawaran dan permintaan."
+      }
+    },
+    {
+      "hanzi": "供需",
+      "pinyin": "gōngxū",
+      "arti": "pasokan dan kebutuhan",
+      "contoh": {
+        "hanzi": "蔬菜的供需很平衡。",
+        "pinyin": "Shūcài de gōngxū hěn pínghéng.",
+        "arti": "Pasokan dan kebutuhan sayur seimbang."
+      }
+    },
+    {
+      "hanzi": "供不应求",
+      "pinyin": "gōngbúyìngqiú",
+      "arti": "permintaan melebihi pasokan",
+      "contoh": {
+        "hanzi": "这款手机供不应求。",
+        "pinyin": "Zhè kuǎn shǒujī gōngbúyìngqiú.",
+        "arti": "Permintaan ponsel ini melebihi pasokannya."
+      },
+      "audio": "kata/4f9b-4e0d-5e94-6c42"
+    },
+    {
+      "hanzi": "内需",
+      "pinyin": "nèixū",
+      "arti": "permintaan dalam negeri",
+      "contoh": {
+        "hanzi": "政府想扩大内需。",
+        "pinyin": "Zhèngfǔ xiǎng kuòdà nèixū.",
+        "arti": "Pemerintah ingin memperbesar permintaan dalam negeri."
+      }
+    },
+    {
+      "hanzi": "通货膨胀",
+      "pinyin": "tōnghuò péngzhàng",
+      "arti": "inflasi",
+      "contoh": {
+        "hanzi": "通货膨胀让东西越来越贵。",
+        "pinyin": "Tōnghuò péngzhàng ràng dōngxi yuèláiyuè guì.",
+        "arti": "Inflasi membuat barang makin mahal."
+      },
+      "audio": "kata/901a-8d27-81a8-80c0"
+    },
+    {
+      "hanzi": "贬值",
+      "pinyin": "biǎnzhí",
+      "arti": "turun nilainya",
+      "contoh": {
+        "hanzi": "新车一开就贬值。",
+        "pinyin": "Xīnchē yì kāi jiù biǎnzhí.",
+        "arti": "Mobil baru langsung turun nilainya begitu dipakai."
+      },
+      "audio": "kata/8d2c-503c"
+    },
+    {
+      "hanzi": "增值",
+      "pinyin": "zēngzhí",
+      "arti": "bertambah nilainya",
+      "contoh": {
+        "hanzi": "这套房子增值了不少。",
+        "pinyin": "Zhè tào fángzi zēngzhí le bùshǎo.",
+        "arti": "Rumah ini bertambah nilainya cukup banyak."
+      }
+    },
+    {
+      "hanzi": "升值",
+      "pinyin": "shēngzhí",
+      "arti": "naik nilainya; apresiasi",
+      "contoh": {
+        "hanzi": "人民币最近升值了。",
+        "pinyin": "Rénmínbì zuìjìn shēngzhí le.",
+        "arti": "Nilai renminbi naik belakangan ini."
+      }
+    },
+    {
+      "hanzi": "利率",
+      "pinyin": "lìlǜ",
+      "arti": "suku bunga",
+      "contoh": {
+        "hanzi": "银行降低了利率。",
+        "pinyin": "Yínháng jiàngdī le lìlǜ.",
+        "arti": "Bank menurunkan suku bunga."
+      }
+    },
+    {
+      "hanzi": "外汇",
+      "pinyin": "wàihuì",
+      "arti": "devisa; valuta asing",
+      "contoh": {
+        "hanzi": "旅游带来了很多外汇。",
+        "pinyin": "Lǚyóu dàilái le hěn duō wàihuì.",
+        "arti": "Pariwisata mendatangkan banyak devisa."
+      },
+      "audio": "kata/5916-6c47"
+    },
+    {
+      "hanzi": "外币",
+      "pinyin": "wàibì",
+      "arti": "mata uang asing",
+      "contoh": {
+        "hanzi": "这里可以换外币。",
+        "pinyin": "Zhèlǐ kěyǐ huàn wàibì.",
+        "arti": "Di sini bisa menukar mata uang asing."
+      }
+    },
+    {
+      "hanzi": "税收",
+      "pinyin": "shuìshōu",
+      "arti": "penerimaan pajak",
+      "contoh": {
+        "hanzi": "税收用来修路和办学校。",
+        "pinyin": "Shuìshōu yònglái xiū lù hé bàn xuéxiào.",
+        "arti": "Penerimaan pajak dipakai untuk jalan dan sekolah."
+      },
+      "audio": "kata/7a0e-6536"
+    },
+    {
+      "hanzi": "税务",
+      "pinyin": "shuìwù",
+      "arti": "urusan perpajakan",
+      "contoh": {
+        "hanzi": "她在税务部门工作。",
+        "pinyin": "Tā zài shuìwù bùmén gōngzuò.",
+        "arti": "Dia bekerja di bagian perpajakan."
+      }
+    },
+    {
+      "hanzi": "纳税",
+      "pinyin": "nàshuì",
+      "arti": "membayar pajak",
+      "contoh": {
+        "hanzi": "依法纳税是每个人的责任。",
+        "pinyin": "Yīfǎ nàshuì shì měi gè rén de zérèn.",
+        "arti": "Membayar pajak adalah kewajiban setiap orang."
+      },
+      "audio": "kata/7eb3-7a0e"
+    },
+    {
+      "hanzi": "纳税人",
+      "pinyin": "nàshuìrén",
+      "arti": "wajib pajak",
+      "contoh": {
+        "hanzi": "政府要为纳税人服务。",
+        "pinyin": "Zhèngfǔ yào wèi nàshuìrén fúwù.",
+        "arti": "Pemerintah harus melayani wajib pajak."
+      }
+    },
+    {
+      "hanzi": "关税",
+      "pinyin": "guānshuì",
+      "arti": "bea masuk",
+      "contoh": {
+        "hanzi": "进口汽车的关税很高。",
+        "pinyin": "Jìnkǒu qìchē de guānshuì hěn gāo.",
+        "arti": "Bea masuk mobil impor tinggi."
+      }
+    },
+    {
+      "hanzi": "赤字",
+      "pinyin": "chìzì",
+      "arti": "defisit",
+      "contoh": {
+        "hanzi": "国家的财政有赤字。",
+        "pinyin": "Guójiā de cáizhèng yǒu chìzì.",
+        "arti": "Keuangan negara mengalami defisit."
+      },
+      "audio": "kata/8d64-5b57"
+    },
+    {
+      "hanzi": "顺差",
+      "pinyin": "shùnchā",
+      "arti": "surplus perdagangan",
+      "contoh": {
+        "hanzi": "今年的贸易顺差很大。",
+        "pinyin": "Jīnnián de màoyì shùnchā hěn dà.",
+        "arti": "Surplus perdagangan tahun ini besar."
+      }
+    },
+    {
+      "hanzi": "低迷",
+      "pinyin": "dīmí",
+      "arti": "lesu",
+      "contoh": {
+        "hanzi": "市场一直很低迷。",
+        "pinyin": "Shìchǎng yìzhí hěn dīmí.",
+        "arti": "Pasar terus lesu."
+      }
+    },
+    {
+      "hanzi": "萎缩",
+      "pinyin": "wěisuō",
+      "arti": "menyusut; mengerut",
+      "contoh": {
+        "hanzi": "这个行业正在萎缩。",
+        "pinyin": "Zhège hángyè zhèngzài wěisuō.",
+        "arti": "Industri ini sedang menyusut."
+      }
+    },
+    {
+      "hanzi": "复苏",
+      "pinyin": "fùsū",
+      "arti": "pulih kembali; bangkit",
+      "contoh": {
+        "hanzi": "经济开始复苏了。",
+        "pinyin": "Jīngjì kāishǐ fùsū le.",
+        "arti": "Ekonomi mulai pulih."
+      }
+    },
+    {
+      "hanzi": "不景气",
+      "pinyin": "bùjǐngqì",
+      "arti": "sepi; sedang lesu (usaha)",
+      "contoh": {
+        "hanzi": "最近生意不景气。",
+        "pinyin": "Zuìjìn shēngyi bùjǐngqì.",
+        "arti": "Belakangan usaha sedang sepi."
+      }
+    },
+    {
+      "hanzi": "调控",
+      "pinyin": "tiáokòng",
+      "arti": "mengendalikan (harga, pasar)",
+      "contoh": {
+        "hanzi": "政府正在调控房价。",
+        "pinyin": "Zhèngfǔ zhèngzài tiáokòng fángjià.",
+        "arti": "Pemerintah sedang mengendalikan harga rumah."
+      }
+    },
+    {
+      "hanzi": "宏观",
+      "pinyin": "hóngguān",
+      "arti": "makro",
+      "contoh": {
+        "hanzi": "我们要从宏观上看问题。",
+        "pinyin": "Wǒmen yào cóng hóngguān shang kàn wèntí.",
+        "arti": "Kita harus melihat masalah secara makro."
+      }
+    },
+    {
+      "hanzi": "微观",
+      "pinyin": "wēiguān",
+      "arti": "mikro",
+      "contoh": {
+        "hanzi": "他研究微观经济。",
+        "pinyin": "Tā yánjiū wēiguān jīngjì.",
+        "arti": "Dia meneliti ekonomi mikro."
+      },
+      "audio": "kata/5fae-89c2"
+    },
+    {
+      "hanzi": "产值",
+      "pinyin": "chǎnzhí",
+      "arti": "nilai produksi",
+      "contoh": {
+        "hanzi": "工厂的产值翻了一倍。",
+        "pinyin": "Gōngchǎng de chǎnzhí fān le yí bèi.",
+        "arti": "Nilai produksi pabrik berlipat dua."
+      },
+      "audio": "kata/4ea7-503c"
+    },
+    {
+      "hanzi": "过剩",
+      "pinyin": "guòshèng",
+      "arti": "berlebih; surplus barang",
+      "contoh": {
+        "hanzi": "今年的苹果过剩了。",
+        "pinyin": "Jīnnián de píngguǒ guòshèng le.",
+        "arti": "Apel tahun ini berlebih."
+      }
+    },
+    {
+      "hanzi": "总额",
+      "pinyin": "zǒng'é",
+      "arti": "jumlah total uang",
+      "contoh": {
+        "hanzi": "销售总额超过了一亿。",
+        "pinyin": "Xiāoshòu zǒng'é chāoguò le yíyì.",
+        "arti": "Total penjualan melebihi seratus juta."
+      },
+      "audio": "kata/603b-989d"
+    },
+    {
+      "hanzi": "收支",
+      "pinyin": "shōuzhī",
+      "arti": "pemasukan dan pengeluaran",
+      "contoh": {
+        "hanzi": "她每个月都记收支。",
+        "pinyin": "Tā měi gè yuè dōu jì shōuzhī.",
+        "arti": "Setiap bulan dia mencatat pemasukan dan pengeluaran."
+      },
+      "audio": "kata/6536-652f"
+    }
+  ]
+}

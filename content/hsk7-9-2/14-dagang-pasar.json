@@ -1,0 +1,385 @@
+{
+  "id": "dagang-pasar",
+  "judul": "Dagang dan pasar",
+  "ringkasan": "Menjual, mempromosikan, dan mutu barang.",
+  "tataBahasa": [
+    {
+      "judul": "Promosi beli satu gratis satu",
+      "pola": "买 + jumlah + 送 + jumlah",
+      "isi": "Pola promosi ini memakai 送 “memberi gratis”. Angkanya bisa diganti.",
+      "contoh": [
+        {
+          "hanzi": "这双鞋买一送一。",
+          "pinyin": "Zhè shuāng xié mǎi yī sòng yī.",
+          "arti": "Sepatu ini beli satu gratis satu."
+        },
+        {
+          "hanzi": "今天面包买二送一。",
+          "pinyin": "Jīntiān miànbāo mǎi èr sòng yī.",
+          "arti": "Hari ini roti beli dua gratis satu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "商贾",
+      "pinyin": "shānggǔ",
+      "arti": "saudagar (sastra)",
+      "contoh": {
+        "hanzi": "古代的商贾从这里经过。",
+        "pinyin": "Gǔdài de shānggǔ cóng zhèlǐ jīngguò.",
+        "arti": "Saudagar zaman kuno melewati tempat ini."
+      }
+    },
+    {
+      "hanzi": "商机",
+      "pinyin": "shāngjī",
+      "arti": "peluang bisnis",
+      "contoh": {
+        "hanzi": "他看到了新的商机。",
+        "pinyin": "Tā kàn dào le xīn de shāngjī.",
+        "arti": "Dia melihat peluang bisnis baru."
+      }
+    },
+    {
+      "hanzi": "商用",
+      "pinyin": "shāngyòng",
+      "arti": "untuk keperluan komersial",
+      "contoh": {
+        "hanzi": "这种车是商用的。",
+        "pinyin": "Zhè zhǒng chē shì shāngyòng de.",
+        "arti": "Mobil jenis ini untuk keperluan komersial."
+      }
+    },
+    {
+      "hanzi": "商议",
+      "pinyin": "shāngyì",
+      "arti": "merundingkan",
+      "contoh": {
+        "hanzi": "大家商议了半天。",
+        "pinyin": "Dàjiā shāngyì le bàn tiān.",
+        "arti": "Semua berunding lama sekali."
+      },
+      "audio": "kata/5546-8bae"
+    },
+    {
+      "hanzi": "商讨",
+      "pinyin": "shāngtǎo",
+      "arti": "membahas bersama",
+      "contoh": {
+        "hanzi": "双方正在商讨价格。",
+        "pinyin": "Shuāngfāng zhèngzài shāngtǎo jiàgé.",
+        "arti": "Kedua pihak sedang membahas harga."
+      },
+      "audio": "kata/5546-8ba8"
+    },
+    {
+      "hanzi": "招商",
+      "pinyin": "zhāoshāng",
+      "arti": "menarik investor",
+      "contoh": {
+        "hanzi": "市长去国外招商。",
+        "pinyin": "Shìzhǎng qù guówài zhāoshāng.",
+        "arti": "Wali kota ke luar negeri untuk menarik investor."
+      }
+    },
+    {
+      "hanzi": "外贸",
+      "pinyin": "wàimào",
+      "arti": "perdagangan luar negeri",
+      "contoh": {
+        "hanzi": "她做外贸生意。",
+        "pinyin": "Tā zuò wàimào shēngyi.",
+        "arti": "Dia berbisnis perdagangan luar negeri."
+      }
+    },
+    {
+      "hanzi": "经贸",
+      "pinyin": "jīngmào",
+      "arti": "ekonomi dan perdagangan",
+      "contoh": {
+        "hanzi": "两国的经贸关系很好。",
+        "pinyin": "Liǎng guó de jīngmào guānxì hěn hǎo.",
+        "arti": "Hubungan ekonomi dan dagang kedua negara baik."
+      }
+    },
+    {
+      "hanzi": "倾销",
+      "pinyin": "qīngxiāo",
+      "arti": "menjual rugi ke luar negeri; dumping",
+      "contoh": {
+        "hanzi": "他们被指控倾销商品。",
+        "pinyin": "Tāmen bèi zhǐkòng qīngxiāo shāngpǐn.",
+        "arti": "Mereka dituduh melakukan dumping."
+      }
+    },
+    {
+      "hanzi": "销",
+      "pinyin": "xiāo",
+      "arti": "terjual; memasarkan",
+      "contoh": {
+        "hanzi": "这本书销得很快。",
+        "pinyin": "Zhè běn shū xiāo de hěn kuài.",
+        "arti": "Buku ini cepat terjual."
+      },
+      "audio": "suku/xiao1"
+    },
+    {
+      "hanzi": "营销",
+      "pinyin": "yíngxiāo",
+      "arti": "pemasaran",
+      "contoh": {
+        "hanzi": "他负责产品的营销。",
+        "pinyin": "Tā fùzé chǎnpǐn de yíngxiāo.",
+        "arti": "Dia bertanggung jawab atas pemasaran produk."
+      }
+    },
+    {
+      "hanzi": "兜售",
+      "pinyin": "dōushòu",
+      "arti": "menjajakan",
+      "contoh": {
+        "hanzi": "有人在门口兜售雨伞。",
+        "pinyin": "Yǒu rén zài ménkǒu dōushòu yǔsǎn.",
+        "arti": "Ada yang menjajakan payung di depan pintu."
+      }
+    },
+    {
+      "hanzi": "拍卖",
+      "pinyin": "pāimài",
+      "arti": "melelang",
+      "contoh": {
+        "hanzi": "这幅画明天拍卖。",
+        "pinyin": "Zhè fú huà míngtiān pāimài.",
+        "arti": "Lukisan ini dilelang besok."
+      }
+    },
+    {
+      "hanzi": "代理人",
+      "pinyin": "dàilǐrén",
+      "arti": "agen; wakil",
+      "contoh": {
+        "hanzi": "他是这位作家的代理人。",
+        "pinyin": "Tā shì zhè wèi zuòjiā de dàilǐrén.",
+        "arti": "Dia agen penulis ini."
+      }
+    },
+    {
+      "hanzi": "代言",
+      "pinyin": "dàiyán",
+      "arti": "menjadi duta merek",
+      "contoh": {
+        "hanzi": "她代言了三个品牌。",
+        "pinyin": "Tā dàiyán le sān gè pǐnpái.",
+        "arti": "Dia menjadi duta tiga merek."
+      }
+    },
+    {
+      "hanzi": "专卖",
+      "pinyin": "zhuānmài",
+      "arti": "khusus menjual",
+      "contoh": {
+        "hanzi": "这家店专卖运动鞋。",
+        "pinyin": "Zhè jiā diàn zhuānmài yùndòngxié.",
+        "arti": "Toko ini khusus menjual sepatu olahraga."
+      }
+    },
+    {
+      "hanzi": "专柜",
+      "pinyin": "zhuānguì",
+      "arti": "konter khusus",
+      "contoh": {
+        "hanzi": "这个品牌在二楼有专柜。",
+        "pinyin": "Zhège pǐnpái zài èr lóu yǒu zhuānguì.",
+        "arti": "Merek ini punya konter khusus di lantai dua."
+      }
+    },
+    {
+      "hanzi": "橱窗",
+      "pinyin": "chúchuāng",
+      "arti": "etalase",
+      "contoh": {
+        "hanzi": "橱窗里放着新衣服。",
+        "pinyin": "Chúchuāng li fàng zhe xīn yīfu.",
+        "arti": "Di etalase dipajang baju baru."
+      }
+    },
+    {
+      "hanzi": "旺季",
+      "pinyin": "wàngjì",
+      "arti": "musim ramai",
+      "contoh": {
+        "hanzi": "夏天是旅游旺季。",
+        "pinyin": "Xiàtiān shì lǚyóu wàngjì.",
+        "arti": "Musim panas adalah musim ramai wisata."
+      }
+    },
+    {
+      "hanzi": "淡季",
+      "pinyin": "dànjì",
+      "arti": "musim sepi",
+      "contoh": {
+        "hanzi": "淡季的机票很便宜。",
+        "pinyin": "Dànjì de jīpiào hěn piányi.",
+        "arti": "Tiket pesawat di musim sepi murah."
+      },
+      "audio": "kata/6de1-5b63"
+    },
+    {
+      "hanzi": "行情",
+      "pinyin": "hángqíng",
+      "arti": "keadaan pasar",
+      "contoh": {
+        "hanzi": "他很了解市场行情。",
+        "pinyin": "Tā hěn liǎojiě shìchǎng hángqíng.",
+        "arti": "Dia paham betul keadaan pasar."
+      }
+    },
+    {
+      "hanzi": "炒作",
+      "pinyin": "chǎozuò",
+      "arti": "menggembar-gemborkan demi untung",
+      "contoh": {
+        "hanzi": "这只是商家的炒作。",
+        "pinyin": "Zhè zhǐshì shāngjiā de chǎozuò.",
+        "arti": "Ini hanya gembar-gembor penjual."
+      }
+    },
+    {
+      "hanzi": "投放",
+      "pinyin": "tóufàng",
+      "arti": "meluncurkan ke pasar",
+      "contoh": {
+        "hanzi": "新产品下个月投放市场。",
+        "pinyin": "Xīn chǎnpǐn xià gè yuè tóufàng shìchǎng.",
+        "arti": "Produk baru diluncurkan ke pasar bulan depan."
+      },
+      "audio": "kata/6295-653e"
+    },
+    {
+      "hanzi": "海报",
+      "pinyin": "hǎibào",
+      "arti": "poster",
+      "contoh": {
+        "hanzi": "墙上贴着电影海报。",
+        "pinyin": "Qiáng shang tiē zhe diànyǐng hǎibào.",
+        "arti": "Di dinding ditempel poster film."
+      }
+    },
+    {
+      "hanzi": "传单",
+      "pinyin": "chuándān",
+      "arti": "selebaran",
+      "contoh": {
+        "hanzi": "他在街上发传单。",
+        "pinyin": "Tā zài jiē shang fā chuándān.",
+        "arti": "Dia membagikan selebaran di jalan."
+      },
+      "audio": "kata/4f20-5355"
+    },
+    {
+      "hanzi": "招揽",
+      "pinyin": "zhāolǎn",
+      "arti": "menarik (pelanggan)",
+      "contoh": {
+        "hanzi": "老板用音乐招揽客人。",
+        "pinyin": "Lǎobǎn yòng yīnyuè zhāolǎn kèrén.",
+        "arti": "Pemilik menarik pelanggan dengan musik."
+      }
+    },
+    {
+      "hanzi": "市值",
+      "pinyin": "shìzhí",
+      "arti": "nilai pasar",
+      "contoh": {
+        "hanzi": "这家公司的市值很高。",
+        "pinyin": "Zhè jiā gōngsī de shìzhí hěn gāo.",
+        "arti": "Nilai pasar perusahaan ini tinggi."
+      }
+    },
+    {
+      "hanzi": "赢家",
+      "pinyin": "yíngjiā",
+      "arti": "pemenang",
+      "contoh": {
+        "hanzi": "他是这场比赛的赢家。",
+        "pinyin": "Tā shì zhè chǎng bǐsài de yíngjiā.",
+        "arti": "Dia pemenang pertandingan ini."
+      }
+    },
+    {
+      "hanzi": "次品",
+      "pinyin": "cìpǐn",
+      "arti": "barang cacat",
+      "contoh": {
+        "hanzi": "这件是次品，所以便宜。",
+        "pinyin": "Zhè jiàn shì cìpǐn, suǒyǐ piányi.",
+        "arti": "Yang ini barang cacat, makanya murah."
+      },
+      "audio": "kata/6b21-54c1"
+    },
+    {
+      "hanzi": "样品",
+      "pinyin": "yàngpǐn",
+      "arti": "contoh barang",
+      "contoh": {
+        "hanzi": "请先看看样品。",
+        "pinyin": "Qǐng xiān kànkan yàngpǐn.",
+        "arti": "Silakan lihat contoh barangnya dulu."
+      },
+      "audio": "kata/6837-54c1"
+    },
+    {
+      "hanzi": "成品",
+      "pinyin": "chéngpǐn",
+      "arti": "barang jadi",
+      "contoh": {
+        "hanzi": "工厂每天生产一千件成品。",
+        "pinyin": "Gōngchǎng měitiān shēngchǎn yìqiān jiàn chéngpǐn.",
+        "arti": "Pabrik menghasilkan seribu barang jadi per hari."
+      },
+      "audio": "kata/6210-54c1"
+    },
+    {
+      "hanzi": "精品",
+      "pinyin": "jīngpǐn",
+      "arti": "barang pilihan bermutu",
+      "contoh": {
+        "hanzi": "店里卖的都是精品。",
+        "pinyin": "Diàn li mài de dōu shì jīngpǐn.",
+        "arti": "Yang dijual di toko semuanya barang pilihan."
+      }
+    },
+    {
+      "hanzi": "正版",
+      "pinyin": "zhèngbǎn",
+      "arti": "edisi asli berlisensi",
+      "contoh": {
+        "hanzi": "我只买正版书。",
+        "pinyin": "Wǒ zhǐ mǎi zhèngbǎn shū.",
+        "arti": "Saya hanya membeli buku asli."
+      }
+    },
+    {
+      "hanzi": "盗版",
+      "pinyin": "dàobǎn",
+      "arti": "bajakan",
+      "contoh": {
+        "hanzi": "盗版光盘质量很差。",
+        "pinyin": "Dàobǎn guāngpán zhìliàng hěn chà.",
+        "arti": "Mutu cakram bajakan buruk."
+      }
+    },
+    {
+      "hanzi": "山寨",
+      "pinyin": "shānzhài",
+      "arti": "tiruan merek",
+      "contoh": {
+        "hanzi": "他买到了山寨手机。",
+        "pinyin": "Tā mǎi dào le shānzhài shǒujī.",
+        "arti": "Dia membeli ponsel tiruan."
+      }
+    }
+  ]
+}

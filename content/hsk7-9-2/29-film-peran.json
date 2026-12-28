@@ -1,0 +1,372 @@
+{
+  "id": "film-peran",
+  "judul": "Layar dan panggung",
+  "ringkasan": "Film, peran, dan pertunjukan.",
+  "tataBahasa": [
+    {
+      "judul": "Seolah-olah dengan 像…似的",
+      "pola": "像 / 好像 + … + 似的",
+      "isi": "似的 dibaca shìde dan menutup perbandingan. Kalimatnya tetap benar walaupun 像 dihilangkan.",
+      "contoh": [
+        {
+          "hanzi": "她高兴得像孩子似的。",
+          "pinyin": "Tā gāoxìng de xiàng háizi shìde.",
+          "arti": "Dia senang seperti anak kecil."
+        },
+        {
+          "hanzi": "他好像没听见似的。",
+          "pinyin": "Tā hǎoxiàng méi tīngjiàn shìde.",
+          "arti": "Dia seolah-olah tidak mendengar."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "片子",
+      "pinyin": "piānzi",
+      "arti": "film (percakapan)",
+      "contoh": {
+        "hanzi": "这部片子很感人。",
+        "pinyin": "Zhè bù piānzi hěn gǎnrén.",
+        "arti": "Film ini mengharukan."
+      }
+    },
+    {
+      "hanzi": "片段",
+      "pinyin": "piànduàn",
+      "arti": "cuplikan; penggalan",
+      "contoh": {
+        "hanzi": "我只看了一个片段。",
+        "pinyin": "Wǒ zhǐ kàn le yí gè piànduàn.",
+        "arti": "Saya hanya menonton satu penggalan."
+      }
+    },
+    {
+      "hanzi": "大片",
+      "pinyin": "dàpiàn",
+      "arti": "film besar berbiaya mahal",
+      "contoh": {
+        "hanzi": "暑假有很多大片上映。",
+        "pinyin": "Shǔjià yǒu hěn duō dàpiàn shàngyìng.",
+        "arti": "Banyak film besar tayang saat libur musim panas."
+      }
+    },
+    {
+      "hanzi": "剪辑",
+      "pinyin": "jiǎnjí",
+      "arti": "menyunting film",
+      "contoh": {
+        "hanzi": "他会剪辑视频。",
+        "pinyin": "Tā huì jiǎnjí shìpín.",
+        "arti": "Dia bisa menyunting video."
+      }
+    },
+    {
+      "hanzi": "银幕",
+      "pinyin": "yínmù",
+      "arti": "layar bioskop",
+      "contoh": {
+        "hanzi": "他第一次上银幕是五岁。",
+        "pinyin": "Tā dìyī cì shàng yínmù shì wǔ suì.",
+        "arti": "Dia pertama kali tampil di layar bioskop pada usia lima tahun."
+      },
+      "audio": "kata/94f6-5e55"
+    },
+    {
+      "hanzi": "配音",
+      "pinyin": "pèiyīn",
+      "arti": "sulih suara",
+      "contoh": {
+        "hanzi": "这部动画片的配音很好听。",
+        "pinyin": "Zhè bù dònghuàpiàn de pèiyīn hěn hǎotīng.",
+        "arti": "Sulih suara film animasi ini enak didengar."
+      }
+    },
+    {
+      "hanzi": "配角",
+      "pinyin": "pèijué",
+      "arti": "pemeran pembantu",
+      "contoh": {
+        "hanzi": "她演过很多配角。",
+        "pinyin": "Tā yǎn guo hěn duō pèijué.",
+        "arti": "Dia pernah banyak memerankan peran pembantu."
+      }
+    },
+    {
+      "hanzi": "主人公",
+      "pinyin": "zhǔréngōng",
+      "arti": "tokoh utama",
+      "contoh": {
+        "hanzi": "小说的主人公是一个医生。",
+        "pinyin": "Xiǎoshuō de zhǔréngōng shì yí gè yīshēng.",
+        "arti": "Tokoh utama novel itu seorang dokter."
+      }
+    },
+    {
+      "hanzi": "特邀",
+      "pinyin": "tèyāo",
+      "arti": "diundang khusus",
+      "contoh": {
+        "hanzi": "他是节目的特邀嘉宾。",
+        "pinyin": "Tā shì jiémù de tèyāo jiābīn.",
+        "arti": "Dia tamu undangan khusus acara itu."
+      }
+    },
+    {
+      "hanzi": "演技",
+      "pinyin": "yǎnjì",
+      "arti": "kemampuan akting",
+      "contoh": {
+        "hanzi": "这位演员的演技很好。",
+        "pinyin": "Zhè wèi yǎnyuán de yǎnjì hěn hǎo.",
+        "arti": "Akting aktor ini bagus."
+      }
+    },
+    {
+      "hanzi": "演绎",
+      "pinyin": "yǎnyì",
+      "arti": "membawakan (lagu, peran)",
+      "contoh": {
+        "hanzi": "她用歌声演绎了这个故事。",
+        "pinyin": "Tā yòng gēshēng yǎnyì le zhège gùshi.",
+        "arti": "Dia membawakan cerita ini dengan nyanyian."
+      }
+    },
+    {
+      "hanzi": "演示",
+      "pinyin": "yǎnshì",
+      "arti": "memperagakan",
+      "contoh": {
+        "hanzi": "老师演示了怎么使用机器。",
+        "pinyin": "Lǎoshī yǎnshì le zěnme shǐyòng jīqì.",
+        "arti": "Guru memperagakan cara memakai mesin."
+      }
+    },
+    {
+      "hanzi": "演练",
+      "pinyin": "yǎnliàn",
+      "arti": "latihan simulasi",
+      "contoh": {
+        "hanzi": "学校每年进行火灾演练。",
+        "pinyin": "Xuéxiào měinián jìnxíng huǒzāi yǎnliàn.",
+        "arti": "Sekolah mengadakan simulasi kebakaran setiap tahun."
+      }
+    },
+    {
+      "hanzi": "演习",
+      "pinyin": "yǎnxí",
+      "arti": "latihan militer; geladi",
+      "contoh": {
+        "hanzi": "军队在海上演习。",
+        "pinyin": "Jūnduì zài hǎi shang yǎnxí.",
+        "arti": "Pasukan mengadakan latihan di laut."
+      },
+      "audio": "kata/6f14-4e60"
+    },
+    {
+      "hanzi": "开场",
+      "pinyin": "kāichǎng",
+      "arti": "mulai (pertunjukan)",
+      "contoh": {
+        "hanzi": "电影八点开场。",
+        "pinyin": "Diànyǐng bā diǎn kāichǎng.",
+        "arti": "Filmnya mulai pukul delapan."
+      }
+    },
+    {
+      "hanzi": "开场白",
+      "pinyin": "kāichǎngbái",
+      "arti": "kata pembuka",
+      "contoh": {
+        "hanzi": "主持人的开场白很有趣。",
+        "pinyin": "Zhǔchírén de kāichǎngbái hěn yǒuqù.",
+        "arti": "Kata pembuka pembawa acara lucu."
+      }
+    },
+    {
+      "hanzi": "压轴",
+      "pinyin": "yāzhòu",
+      "arti": "penampilan puncak di akhir",
+      "contoh": {
+        "hanzi": "她的歌是今晚的压轴节目。",
+        "pinyin": "Tā de gē shì jīnwǎn de yāzhòu jiémù.",
+        "arti": "Lagunya menjadi penampilan puncak malam ini."
+      }
+    },
+    {
+      "hanzi": "幕",
+      "pinyin": "mù",
+      "arti": "babak; tirai panggung",
+      "contoh": {
+        "hanzi": "这部话剧有四幕。",
+        "pinyin": "Zhè bù huàjù yǒu sì mù.",
+        "arti": "Drama ini terdiri dari empat babak."
+      },
+      "audio": "suku/mu4"
+    },
+    {
+      "hanzi": "幕后",
+      "pinyin": "mùhòu",
+      "arti": "di balik layar",
+      "contoh": {
+        "hanzi": "他一直在幕后工作。",
+        "pinyin": "Tā yìzhí zài mùhòu gōngzuò.",
+        "arti": "Dia selalu bekerja di balik layar."
+      }
+    },
+    {
+      "hanzi": "登场",
+      "pinyin": "dēngchǎng",
+      "arti": "naik panggung; muncul",
+      "contoh": {
+        "hanzi": "主角终于登场了。",
+        "pinyin": "Zhǔjué zhōngyú dēngchǎng le.",
+        "arti": "Tokoh utama akhirnya muncul."
+      }
+    },
+    {
+      "hanzi": "道具",
+      "pinyin": "dàojù",
+      "arti": "properti panggung",
+      "contoh": {
+        "hanzi": "这把刀是道具，不是真的。",
+        "pinyin": "Zhè bǎ dāo shì dàojù, bú shì zhēn de.",
+        "arti": "Pisau ini properti panggung, bukan sungguhan."
+      }
+    },
+    {
+      "hanzi": "对白",
+      "pinyin": "duìbái",
+      "arti": "dialog (film)",
+      "contoh": {
+        "hanzi": "电影的对白很少。",
+        "pinyin": "Diànyǐng de duìbái hěn shǎo.",
+        "arti": "Dialog filmnya sedikit."
+      }
+    },
+    {
+      "hanzi": "悬念",
+      "pinyin": "xuánniàn",
+      "arti": "ketegangan cerita",
+      "contoh": {
+        "hanzi": "小说的结尾留下了悬念。",
+        "pinyin": "Xiǎoshuō de jiéwěi liú xià le xuánniàn.",
+        "arti": "Akhir novel itu menyisakan ketegangan."
+      },
+      "audio": "kata/60ac-5ff5"
+    },
+    {
+      "hanzi": "幻影",
+      "pinyin": "huànyǐng",
+      "arti": "bayangan semu",
+      "contoh": {
+        "hanzi": "他看到的只是一个幻影。",
+        "pinyin": "Tā kàn dào de zhǐshì yí gè huànyǐng.",
+        "arti": "Yang dilihatnya hanya bayangan semu."
+      }
+    },
+    {
+      "hanzi": "油画",
+      "pinyin": "yóuhuà",
+      "arti": "lukisan cat minyak",
+      "contoh": {
+        "hanzi": "客厅里挂着一幅油画。",
+        "pinyin": "Kètīng li guà zhe yì fú yóuhuà.",
+        "arti": "Di ruang tamu tergantung sebuah lukisan cat minyak."
+      },
+      "audio": "kata/6cb9-753b"
+    },
+    {
+      "hanzi": "梦幻",
+      "pinyin": "mènghuàn",
+      "arti": "seperti mimpi",
+      "contoh": {
+        "hanzi": "灯光让房间变得很梦幻。",
+        "pinyin": "Dēngguāng ràng fángjiān biànde hěn mènghuàn.",
+        "arti": "Cahaya lampu membuat kamar seperti dalam mimpi."
+      }
+    },
+    {
+      "hanzi": "综艺",
+      "pinyin": "zōngyì",
+      "arti": "acara hiburan",
+      "contoh": {
+        "hanzi": "年轻人喜欢看综艺节目。",
+        "pinyin": "Niánqīngrén xǐhuan kàn zōngyì jiémù.",
+        "arti": "Anak muda suka menonton acara hiburan."
+      }
+    },
+    {
+      "hanzi": "首创",
+      "pinyin": "shǒuchuàng",
+      "arti": "yang pertama menciptakan",
+      "contoh": {
+        "hanzi": "这种做法是他首创的。",
+        "pinyin": "Zhè zhǒng zuòfǎ shì tā shǒuchuàng de.",
+        "arti": "Cara ini pertama kali diciptakan olehnya."
+      },
+      "audio": "kata/9996-521b"
+    },
+    {
+      "hanzi": "原创",
+      "pinyin": "yuánchuàng",
+      "arti": "karya orisinal",
+      "contoh": {
+        "hanzi": "这首歌是她的原创。",
+        "pinyin": "Zhè shǒu gē shì tā de yuánchuàng.",
+        "arti": "Lagu ini karya orisinalnya."
+      }
+    },
+    {
+      "hanzi": "原型",
+      "pinyin": "yuánxíng",
+      "arti": "prototipe; tokoh nyata di balik cerita",
+      "contoh": {
+        "hanzi": "这个人物的原型是我爸爸。",
+        "pinyin": "Zhège rénwù de yuánxíng shì wǒ bàba.",
+        "arti": "Tokoh ini didasarkan pada ayah saya."
+      }
+    },
+    {
+      "hanzi": "逼真",
+      "pinyin": "bīzhēn",
+      "arti": "mirip sungguhan",
+      "contoh": {
+        "hanzi": "他画的鸟非常逼真。",
+        "pinyin": "Tā huà de niǎo fēicháng bīzhēn.",
+        "arti": "Burung yang dilukisnya mirip sungguhan."
+      }
+    },
+    {
+      "hanzi": "仿真",
+      "pinyin": "fǎngzhēn",
+      "arti": "simulasi yang menyerupai asli",
+      "contoh": {
+        "hanzi": "桌子上放着仿真花。",
+        "pinyin": "Zhuōzi shang fàng zhe fǎngzhēn huā.",
+        "arti": "Di meja ada bunga tiruan."
+      }
+    },
+    {
+      "hanzi": "鉴赏",
+      "pinyin": "jiànshǎng",
+      "arti": "mengapresiasi seni",
+      "contoh": {
+        "hanzi": "她教我们鉴赏音乐。",
+        "pinyin": "Tā jiāo wǒmen jiànshǎng yīnyuè.",
+        "arti": "Dia mengajari kami mengapresiasi musik."
+      }
+    },
+    {
+      "hanzi": "跑龙套",
+      "pinyin": "pǎo lóngtào",
+      "arti": "menjadi figuran",
+      "contoh": {
+        "hanzi": "他跑龙套跑了十年才出名。",
+        "pinyin": "Tā pǎo lóngtào pǎo le shí nián cái chūmíng.",
+        "arti": "Dia menjadi figuran sepuluh tahun baru terkenal."
+      }
+    }
+  ]
+}

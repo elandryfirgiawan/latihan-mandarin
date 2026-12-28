@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import { test } from 'node:test';
 import { potong, urutanBenar } from '../src/lib/potong.ts';
 
-const JUMLAH = { hsk1: 300, hsk2: 197, hsk3: 491, hsk4: 990, hsk5: 1579, hsk6: 1777, 'hsk7-9-1': 1843 };
+const JUMLAH = { hsk1: 300, hsk2: 197, hsk3: 491, hsk4: 990, hsk5: 1579, hsk6: 1777, 'hsk7-9-1': 1843, 'hsk7-9-2': 1955 };
 const baca = (id) => {
   const folder = new URL(`../content/${id}/`, import.meta.url);
   return fs.readdirSync(folder).sort().map((f) => JSON.parse(fs.readFileSync(new URL(f, folder), 'utf8')));
