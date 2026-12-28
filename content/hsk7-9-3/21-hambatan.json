@@ -1,0 +1,348 @@
+{
+  "id": "hambatan",
+  "judul": "Hambatan dan kesulitan",
+  "ringkasan": "Halangan, kegagalan, dan jalan buntu.",
+  "tataBahasa": [
+    {
+      "judul": "Kata kerja 起来 untuk kesan",
+      "pola": "kata kerja + 起来 + sifat",
+      "isi": "起来 setelah kata kerja berarti “kalau di-…, terasa …”. Sifatnya menyebut kesan orang yang melakukannya.",
+      "contoh": [
+        {
+          "hanzi": "这件事做起来很难。",
+          "pinyin": "Zhè jiàn shì zuò qǐlái hěn nán.",
+          "arti": "Hal ini sulit kalau dikerjakan."
+        },
+        {
+          "hanzi": "这个箱子搬起来很重。",
+          "pinyin": "Zhè gè xiāngzi bān qǐlái hěn zhòng.",
+          "arti": "Kotak ini berat kalau diangkat."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "碍事",
+      "pinyin": "àishì",
+      "arti": "menghalangi",
+      "contoh": {
+        "hanzi": "这张桌子放在这里很碍事。",
+        "pinyin": "Zhè zhāng zhuōzi fàng zài zhèlǐ hěn àishì.",
+        "arti": "Meja ini menghalangi kalau ditaruh di sini."
+      },
+      "audio": "kata/788d-4e8b"
+    },
+    {
+      "hanzi": "绊脚石",
+      "pinyin": "bànjiǎoshí",
+      "arti": "batu sandungan",
+      "contoh": {
+        "hanzi": "骄傲是进步的绊脚石。",
+        "pinyin": "Jiāo'ào shì jìnbù de bànjiǎoshí.",
+        "arti": "Kesombongan adalah batu sandungan bagi kemajuan."
+      }
+    },
+    {
+      "hanzi": "壁垒",
+      "pinyin": "bìlěi",
+      "arti": "sekat; penghalang (dagang)",
+      "contoh": {
+        "hanzi": "两国决定取消贸易壁垒。",
+        "pinyin": "Liǎng guó juédìng qǔxiāo màoyì bìlěi.",
+        "arti": "Kedua negara memutuskan menghapus penghalang dagang."
+      }
+    },
+    {
+      "hanzi": "波折",
+      "pinyin": "bōzhé",
+      "arti": "lika-liku",
+      "contoh": {
+        "hanzi": "这件事经过了很多波折。",
+        "pinyin": "Zhè jiàn shì jīngguò le hěn duō bōzhé.",
+        "arti": "Hal ini melewati banyak lika-liku."
+      }
+    },
+    {
+      "hanzi": "吃力",
+      "pinyin": "chīlì",
+      "arti": "payah; menguras tenaga",
+      "contoh": {
+        "hanzi": "他听中文新闻很吃力。",
+        "pinyin": "Tā tīng Zhōngwén xīnwén hěn chīlì.",
+        "arti": "Dia kepayahan mendengarkan berita berbahasa Mandarin."
+      },
+      "audio": "kata/5403-529b"
+    },
+    {
+      "hanzi": "挫败",
+      "pinyin": "cuòbài",
+      "arti": "kegagalan; menggagalkan",
+      "contoh": {
+        "hanzi": "挫败让他更坚强。",
+        "pinyin": "Cuòbài ràng tā gèng jiānqiáng.",
+        "arti": "Kegagalan membuatnya lebih tegar."
+      }
+    },
+    {
+      "hanzi": "费劲",
+      "pinyin": "fèijìn",
+      "arti": "susah payah",
+      "contoh": {
+        "hanzi": "这个箱子搬起来很费劲。",
+        "pinyin": "Zhè gè xiāngzi bān qǐlái hěn fèijìn.",
+        "arti": "Kotak ini susah payah diangkat."
+      }
+    },
+    {
+      "hanzi": "费力",
+      "pinyin": "fèilì",
+      "arti": "makan tenaga",
+      "contoh": {
+        "hanzi": "爬楼梯对老人来说很费力。",
+        "pinyin": "Pá lóutī duì lǎorén láishuō hěn fèilì.",
+        "arti": "Naik tangga makan tenaga bagi orang tua."
+      },
+      "audio": "kata/8d39-529b"
+    },
+    {
+      "hanzi": "够呛",
+      "pinyin": "gòuqiàng",
+      "arti": "berat sekali; payah",
+      "contoh": {
+        "hanzi": "今天累得够呛。",
+        "pinyin": "Jīntiān lèi de gòuqiàng.",
+        "arti": "Hari ini lelah sekali."
+      }
+    },
+    {
+      "hanzi": "棘手",
+      "pinyin": "jíshǒu",
+      "arti": "pelik",
+      "contoh": {
+        "hanzi": "这是个棘手的问题。",
+        "pinyin": "Zhè shì gè jíshǒu de wèntí.",
+        "arti": "Ini masalah yang pelik."
+      }
+    },
+    {
+      "hanzi": "艰巨",
+      "pinyin": "jiānjù",
+      "arti": "sangat berat (tugas)",
+      "contoh": {
+        "hanzi": "他们完成了艰巨的任务。",
+        "pinyin": "Tāmen wánchéng le jiānjù de rènwu.",
+        "arti": "Mereka menyelesaikan tugas yang sangat berat."
+      },
+      "audio": "kata/8270-5de8"
+    },
+    {
+      "hanzi": "艰险",
+      "pinyin": "jiānxiǎn",
+      "arti": "penuh bahaya",
+      "contoh": {
+        "hanzi": "前面的路很艰险。",
+        "pinyin": "Qiánmiàn de lù hěn jiānxiǎn.",
+        "arti": "Jalan di depan penuh bahaya."
+      },
+      "audio": "kata/8270-9669"
+    },
+    {
+      "hanzi": "窘迫",
+      "pinyin": "jiǒngpò",
+      "arti": "terdesak; serba kekurangan",
+      "contoh": {
+        "hanzi": "那时候他家生活很窘迫。",
+        "pinyin": "Nà shíhou tā jiā shēnghuó hěn jiǒngpò.",
+        "arti": "Waktu itu hidup keluarganya serba kekurangan."
+      }
+    },
+    {
+      "hanzi": "坎坷",
+      "pinyin": "kǎnkě",
+      "arti": "terjal; berliku",
+      "contoh": {
+        "hanzi": "他的一生非常坎坷。",
+        "pinyin": "Tā de yìshēng fēicháng kǎnkě.",
+        "arti": "Hidupnya sangat berliku."
+      }
+    },
+    {
+      "hanzi": "困境",
+      "pinyin": "kùnjìng",
+      "arti": "situasi terjepit",
+      "contoh": {
+        "hanzi": "朋友帮他走出了困境。",
+        "pinyin": "Péngyou bāng tā zǒu chū le kùnjìng.",
+        "arti": "Teman membantunya keluar dari situasi terjepit."
+      }
+    },
+    {
+      "hanzi": "累赘",
+      "pinyin": "léizhui",
+      "arti": "beban yang merepotkan",
+      "contoh": {
+        "hanzi": "行李太多会成为累赘。",
+        "pinyin": "Xíngli tài duō huì chéngwéi léizhui.",
+        "arti": "Terlalu banyak koper akan menjadi beban."
+      }
+    },
+    {
+      "hanzi": "力不从心",
+      "pinyin": "lìbùcóngxīn",
+      "arti": "ingin tetapi tidak sanggup",
+      "contoh": {
+        "hanzi": "他老了，做事力不从心。",
+        "pinyin": "Tā lǎo le, zuò shì lìbùcóngxīn.",
+        "arti": "Dia sudah tua, ingin bekerja tetapi tidak sanggup."
+      }
+    },
+    {
+      "hanzi": "没辙",
+      "pinyin": "méizhé",
+      "arti": "mati kutu",
+      "contoh": {
+        "hanzi": "孩子哭个不停，我真没辙。",
+        "pinyin": "Háizi kū gè bùtíng, wǒ zhēn méizhé.",
+        "arti": "Anak itu menangis terus, saya mati kutu."
+      },
+      "audio": "kata/6ca1-8f99"
+    },
+    {
+      "hanzi": "磨难",
+      "pinyin": "mónàn",
+      "arti": "cobaan hidup",
+      "contoh": {
+        "hanzi": "他经受了很多磨难。",
+        "pinyin": "Tā jīngshòu le hěn duō mónàn.",
+        "arti": "Dia menanggung banyak cobaan hidup."
+      }
+    },
+    {
+      "hanzi": "难处",
+      "pinyin": "nánchù",
+      "arti": "kesusahan",
+      "contoh": {
+        "hanzi": "每个人都有自己的难处。",
+        "pinyin": "Měi gè rén dōu yǒu zìjǐ de nánchù.",
+        "arti": "Setiap orang punya kesusahan masing-masing."
+      }
+    },
+    {
+      "hanzi": "难关",
+      "pinyin": "nánguān",
+      "arti": "masa sulit",
+      "contoh": {
+        "hanzi": "大家一起渡过了难关。",
+        "pinyin": "Dàjiā yìqǐ dùguò le nánguān.",
+        "arti": "Semua bersama-sama melewati masa sulit."
+      },
+      "audio": "kata/96be-5173"
+    },
+    {
+      "hanzi": "逆境",
+      "pinyin": "nìjìng",
+      "arti": "keadaan tidak menguntungkan",
+      "contoh": {
+        "hanzi": "人在逆境中会成长。",
+        "pinyin": "Rén zài nìjìng zhōng huì chéngzhǎng.",
+        "arti": "Orang bertumbuh dalam keadaan yang tidak menguntungkan."
+      }
+    },
+    {
+      "hanzi": "碰钉子",
+      "pinyin": "pèng dīngzi",
+      "arti": "kena tolak",
+      "contoh": {
+        "hanzi": "他去借钱，碰钉子了。",
+        "pinyin": "Tā qù jiè qián, pèng dīngzi le.",
+        "arti": "Dia pergi meminjam uang dan ditolak."
+      },
+      "audio": "kata/78b0-9489-5b50"
+    },
+    {
+      "hanzi": "瓶颈",
+      "pinyin": "píngjǐng",
+      "arti": "penyempitan; kebuntuan",
+      "contoh": {
+        "hanzi": "他的学习遇到了瓶颈。",
+        "pinyin": "Tā de xuéxí yùdào le píngjǐng.",
+        "arti": "Belajarnya menemui kebuntuan."
+      }
+    },
+    {
+      "hanzi": "曲折",
+      "pinyin": "qūzhé",
+      "arti": "berkelok-kelok",
+      "contoh": {
+        "hanzi": "这个故事很曲折。",
+        "pinyin": "Zhè gè gùshi hěn qūzhé.",
+        "arti": "Cerita ini berkelok-kelok."
+      },
+      "audio": "kata/66f2-6298"
+    },
+    {
+      "hanzi": "失利",
+      "pinyin": "shīlì",
+      "arti": "kalah (pertandingan)",
+      "contoh": {
+        "hanzi": "球队昨天失利了。",
+        "pinyin": "Qiúduì zuótiān shīlì le.",
+        "arti": "Tim kalah kemarin."
+      }
+    },
+    {
+      "hanzi": "徒劳",
+      "pinyin": "túláo",
+      "arti": "upaya sia-sia",
+      "contoh": {
+        "hanzi": "他的努力都是徒劳。",
+        "pinyin": "Tā de nǔlì dōu shì túláo.",
+        "arti": "Semua usahanya sia-sia."
+      }
+    },
+    {
+      "hanzi": "拖累",
+      "pinyin": "tuōlěi",
+      "arti": "membebani orang lain",
+      "contoh": {
+        "hanzi": "我不想拖累家人。",
+        "pinyin": "Wǒ bù xiǎng tuōlěi jiārén.",
+        "arti": "Saya tidak mau membebani keluarga."
+      }
+    },
+    {
+      "hanzi": "挣扎",
+      "pinyin": "zhēngzhá",
+      "arti": "meronta; berjuang bertahan",
+      "contoh": {
+        "hanzi": "鱼在网里挣扎。",
+        "pinyin": "Yú zài wǎng li zhēngzhá.",
+        "arti": "Ikan meronta di dalam jaring."
+      },
+      "audio": "kata/6323-624e"
+    },
+    {
+      "hanzi": "周折",
+      "pinyin": "zhōuzhé",
+      "arti": "kerepotan bolak-balik",
+      "contoh": {
+        "hanzi": "他费了很多周折才找到我。",
+        "pinyin": "Tā fèi le hěn duō zhōuzhé cái zhǎodào wǒ.",
+        "arti": "Dia harus banyak repot sebelum menemukan saya."
+      },
+      "audio": "kata/5468-6298"
+    },
+    {
+      "hanzi": "阻力",
+      "pinyin": "zǔlì",
+      "arti": "hambatan; daya tahan (fisika)",
+      "contoh": {
+        "hanzi": "改革遇到了很大的阻力。",
+        "pinyin": "Gǎigé yùdào le hěn dà de zǔlì.",
+        "arti": "Reformasi menemui hambatan besar."
+      },
+      "audio": "kata/963b-529b"
+    }
+  ]
+}

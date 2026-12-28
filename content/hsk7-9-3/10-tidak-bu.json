@@ -1,0 +1,257 @@
+{
+  "id": "tidak-bu",
+  "judul": "Kata dengan 不",
+  "ringkasan": "Terpaksa, tidak pantas, dan tidak kalah.",
+  "tataBahasa": [
+    {
+      "judul": "Tidak kalah dengan 不亚于",
+      "pola": "A + 不亚于 + B",
+      "isi": "不亚于 berarti A setara atau lebih baik daripada B. Kebalikannya, 不及, berarti A di bawah B.",
+      "contoh": [
+        {
+          "hanzi": "他的中文不亚于中国人。",
+          "pinyin": "Tā de Zhōngwén búyàyú Zhōngguórén.",
+          "arti": "Bahasa Mandarinnya tidak kalah dari orang Tiongkok."
+        },
+        {
+          "hanzi": "我跑步不及他。",
+          "pinyin": "Wǒ pǎobù bùjí tā.",
+          "arti": "Lari saya tidak secepat dia."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "不算",
+      "pinyin": "bú suàn",
+      "arti": "tidak terhitung",
+      "contoh": {
+        "hanzi": "今天不算冷。",
+        "pinyin": "Jīntiān bú suàn lěng.",
+        "arti": "Hari ini tidak terhitung dingin."
+      }
+    },
+    {
+      "hanzi": "不当",
+      "pinyin": "búdàng",
+      "arti": "tidak tepat",
+      "contoh": {
+        "hanzi": "用药不当会有危险。",
+        "pinyin": "Yòng yào búdàng huì yǒu wēixiǎn.",
+        "arti": "Pemakaian obat yang tidak tepat berbahaya."
+      },
+      "audio": "kata/4e0d-5f53"
+    },
+    {
+      "hanzi": "不愧",
+      "pinyin": "búkuì",
+      "arti": "memang layak disebut",
+      "contoh": {
+        "hanzi": "他不愧是冠军。",
+        "pinyin": "Tā búkuì shì guànjūn.",
+        "arti": "Dia memang layak disebut juara."
+      },
+      "audio": "kata/4e0d-6127"
+    },
+    {
+      "hanzi": "不力",
+      "pinyin": "búlì",
+      "arti": "kurang giat; kurang efektif",
+      "contoh": {
+        "hanzi": "因为管理不力，公司倒闭了。",
+        "pinyin": "Yīnwèi guǎnlǐ búlì, gōngsī dǎobì le.",
+        "arti": "Karena pengelolaan kurang efektif, perusahaan itu bangkrut."
+      }
+    },
+    {
+      "hanzi": "不妙",
+      "pinyin": "búmiào",
+      "arti": "gawat; tidak bagus",
+      "contoh": {
+        "hanzi": "情况不妙，我们快走！",
+        "pinyin": "Qíngkuàng búmiào, wǒmen kuài zǒu!",
+        "arti": "Keadaannya gawat, ayo cepat pergi!"
+      }
+    },
+    {
+      "hanzi": "不下",
+      "pinyin": "búxià",
+      "arti": "tidak kurang dari",
+      "contoh": {
+        "hanzi": "会场里不下五百人。",
+        "pinyin": "Huìchǎng li búxià wǔbǎi rén.",
+        "arti": "Di ruang acara ada tidak kurang dari lima ratus orang."
+      }
+    },
+    {
+      "hanzi": "不肖",
+      "pinyin": "búxiào",
+      "arti": "tidak berbakti; durhaka",
+      "contoh": {
+        "hanzi": "他说自己是个不肖的儿子。",
+        "pinyin": "Tā shuō zìjǐ shì gè búxiào de érzi.",
+        "arti": "Dia menyebut dirinya anak yang tidak berbakti."
+      }
+    },
+    {
+      "hanzi": "不亚于",
+      "pinyin": "búyàyú",
+      "arti": "tidak kalah dari",
+      "contoh": {
+        "hanzi": "她的水平不亚于老师。",
+        "pinyin": "Tā de shuǐpíng búyàyú lǎoshī.",
+        "arti": "Kemampuannya tidak kalah dari guru."
+      }
+    },
+    {
+      "hanzi": "不经意",
+      "pinyin": "bù jīngyì",
+      "arti": "tanpa sengaja",
+      "contoh": {
+        "hanzi": "他不经意说出了秘密。",
+        "pinyin": "Tā bù jīngyì shuō chū le mìmì.",
+        "arti": "Dia tanpa sengaja mengucapkan rahasia itu."
+      }
+    },
+    {
+      "hanzi": "不得已",
+      "pinyin": "bùdéyǐ",
+      "arti": "terpaksa",
+      "contoh": {
+        "hanzi": "他不得已卖了房子。",
+        "pinyin": "Tā bùdéyǐ mài le fángzi.",
+        "arti": "Dia terpaksa menjual rumahnya."
+      },
+      "audio": "kata/4e0d-5f97-5df2"
+    },
+    {
+      "hanzi": "不乏",
+      "pinyin": "bùfá",
+      "arti": "tidak sedikit",
+      "contoh": {
+        "hanzi": "学生中不乏优秀的人。",
+        "pinyin": "Xuésheng zhōng bùfá yōuxiù de rén.",
+        "arti": "Di antara siswa tidak sedikit yang unggul."
+      }
+    },
+    {
+      "hanzi": "不妨",
+      "pinyin": "bùfáng",
+      "arti": "tidak ada salahnya",
+      "contoh": {
+        "hanzi": "你不妨试一试。",
+        "pinyin": "Nǐ bùfáng shì yí shì.",
+        "arti": "Tidak ada salahnya kamu coba."
+      },
+      "audio": "kata/4e0d-59a8"
+    },
+    {
+      "hanzi": "不服",
+      "pinyin": "bùfú",
+      "arti": "tidak terima; tidak mau kalah",
+      "contoh": {
+        "hanzi": "他输了，可是心里不服。",
+        "pinyin": "Tā shū le, kěshì xīnli bùfú.",
+        "arti": "Dia kalah, tetapi dalam hati tidak terima."
+      }
+    },
+    {
+      "hanzi": "不敢当",
+      "pinyin": "bùgǎndāng",
+      "arti": "Anda terlalu memuji",
+      "contoh": {
+        "hanzi": "“您是专家。”“不敢当！”",
+        "pinyin": "“Nín shì zhuānjiā.” “Bùgǎndāng!”",
+        "arti": "“Anda ahli.” “Anda terlalu memuji!”"
+      },
+      "audio": "kata/4e0d-6562-5f53"
+    },
+    {
+      "hanzi": "不及",
+      "pinyin": "bùjí",
+      "arti": "tidak sebanding; tidak sebaik",
+      "contoh": {
+        "hanzi": "我的中文不及他。",
+        "pinyin": "Wǒ de Zhōngwén bùjí tā.",
+        "arti": "Bahasa Mandarin saya tidak sebaik dia."
+      }
+    },
+    {
+      "hanzi": "不解",
+      "pinyin": "bùjiě",
+      "arti": "bingung; tidak mengerti",
+      "contoh": {
+        "hanzi": "大家对他的决定很不解。",
+        "pinyin": "Dàjiā duì tā de juédìng hěn bùjiě.",
+        "arti": "Semua orang bingung dengan keputusannya."
+      },
+      "audio": "kata/4e0d-89e3"
+    },
+    {
+      "hanzi": "不堪",
+      "pinyin": "bùkān",
+      "arti": "tidak tertahankan",
+      "contoh": {
+        "hanzi": "他累得痛苦不堪。",
+        "pinyin": "Tā lèi de tòngkǔ bùkān.",
+        "arti": "Dia lelah sampai menderita tak tertahankan."
+      },
+      "audio": "kata/4e0d-582a"
+    },
+    {
+      "hanzi": "不免",
+      "pinyin": "bùmiǎn",
+      "arti": "mau tidak mau; tak ayal",
+      "contoh": {
+        "hanzi": "第一次上台，不免有点儿紧张。",
+        "pinyin": "Dìyī cì shàngtái, bùmiǎn yǒudiǎnr jǐnzhāng.",
+        "arti": "Pertama kali naik panggung, tak ayal agak gugup."
+      },
+      "audio": "kata/4e0d-514d"
+    },
+    {
+      "hanzi": "不平",
+      "pinyin": "bùpíng",
+      "arti": "ketidakadilan; merasa tidak adil",
+      "contoh": {
+        "hanzi": "他为朋友感到不平。",
+        "pinyin": "Tā wèi péngyou gǎndào bùpíng.",
+        "arti": "Dia merasa temannya diperlakukan tidak adil."
+      },
+      "audio": "kata/4e0d-5e73"
+    },
+    {
+      "hanzi": "不惜",
+      "pinyin": "bùxī",
+      "arti": "rela mengorbankan",
+      "contoh": {
+        "hanzi": "他不惜一切代价救孩子。",
+        "pinyin": "Tā bùxī yíqiè dàijià jiù háizi.",
+        "arti": "Dia rela mengorbankan apa pun demi menyelamatkan anaknya."
+      },
+      "audio": "kata/4e0d-60dc"
+    },
+    {
+      "hanzi": "不由得",
+      "pinyin": "bùyóude",
+      "arti": "tidak bisa menahan (reaksi)",
+      "contoh": {
+        "hanzi": "听到这首歌，她不由得哭了。",
+        "pinyin": "Tīng dào zhè shǒu gē, tā bùyóude kū le.",
+        "arti": "Mendengar lagu ini, dia tidak bisa menahan tangis."
+      },
+      "audio": "kata/4e0d-7531-5f97"
+    },
+    {
+      "hanzi": "禁不住",
+      "pinyin": "jīnbuzhù",
+      "arti": "tidak tahan",
+      "contoh": {
+        "hanzi": "他禁不住笑了起来。",
+        "pinyin": "Tā jīnbuzhù xiào le qǐlái.",
+        "arti": "Dia tidak tahan lalu tertawa."
+      }
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "id": "sadar-rasa",
+  "judul": "Sadar dan merasakan",
+  "ringkasan": "Terbangun, tersentuh, dan terkenang.",
+  "tataBahasa": [
+    {
+      "judul": "Larut dalam dengan 沉浸在…里",
+      "pola": "沉浸 在 + suasana + 里 / 中",
+      "isi": "沉浸 selalu diikuti 在 dan suasana atau kegiatan, lalu ditutup 里 atau 中.",
+      "contoh": [
+        {
+          "hanzi": "他沉浸在书里。",
+          "pinyin": "Tā chénjìn zài shū li.",
+          "arti": "Dia larut dalam buku."
+        },
+        {
+          "hanzi": "全家沉浸在快乐中。",
+          "pinyin": "Quán jiā chénjìn zài kuàilè zhōng.",
+          "arti": "Seluruh keluarga larut dalam kegembiraan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "沉浸",
+      "pinyin": "chénjìn",
+      "arti": "larut dalam",
+      "contoh": {
+        "hanzi": "她沉浸在音乐里。",
+        "pinyin": "Tā chénjìn zài yīnyuè li.",
+        "arti": "Dia larut dalam musik."
+      }
+    },
+    {
+      "hanzi": "出神",
+      "pinyin": "chūshén",
+      "arti": "melamun terpukau",
+      "contoh": {
+        "hanzi": "他看着窗外出神。",
+        "pinyin": "Tā kàn zhe chuāngwài chūshén.",
+        "arti": "Dia melamun memandang ke luar jendela."
+      },
+      "audio": "kata/51fa-795e"
+    },
+    {
+      "hanzi": "触动",
+      "pinyin": "chùdòng",
+      "arti": "menyentuh hati",
+      "contoh": {
+        "hanzi": "这句话触动了我。",
+        "pinyin": "Zhè jù huà chùdòng le wǒ.",
+        "arti": "Kalimat ini menyentuh hati saya."
+      }
+    },
+    {
+      "hanzi": "反省",
+      "pinyin": "fǎnxǐng",
+      "arti": "introspeksi",
+      "contoh": {
+        "hanzi": "你应该反省自己的错误。",
+        "pinyin": "Nǐ yīnggāi fǎnxǐng zìjǐ de cuòwù.",
+        "arti": "Kamu harus introspeksi atas kesalahanmu."
+      }
+    },
+    {
+      "hanzi": "感悟",
+      "pinyin": "gǎnwù",
+      "arti": "pencerahan; memahami dengan hati",
+      "contoh": {
+        "hanzi": "旅行让他有很多感悟。",
+        "pinyin": "Lǚxíng ràng tā yǒu hěn duō gǎnwù.",
+        "arti": "Perjalanan memberinya banyak pencerahan."
+      }
+    },
+    {
+      "hanzi": "感性",
+      "pinyin": "gǎnxìng",
+      "arti": "emosional; perasaan",
+      "contoh": {
+        "hanzi": "她是一个感性的人。",
+        "pinyin": "Tā shì yí gè gǎnxìng de rén.",
+        "arti": "Dia orang yang mengutamakan perasaan."
+      }
+    },
+    {
+      "hanzi": "怀旧",
+      "pinyin": "huáijiù",
+      "arti": "bernostalgia",
+      "contoh": {
+        "hanzi": "老歌让人怀旧。",
+        "pinyin": "Lǎo gē ràng rén huáijiù.",
+        "arti": "Lagu lama membuat orang bernostalgia."
+      }
+    },
+    {
+      "hanzi": "唤起",
+      "pinyin": "huànqǐ",
+      "arti": "membangkitkan (kenangan)",
+      "contoh": {
+        "hanzi": "照片唤起了他的回忆。",
+        "pinyin": "Zhàopiàn huànqǐ le tā de huíyì.",
+        "arti": "Foto membangkitkan kenangannya."
+      }
+    },
+    {
+      "hanzi": "唤醒",
+      "pinyin": "huànxǐng",
+      "arti": "membangunkan",
+      "contoh": {
+        "hanzi": "音乐唤醒了他。",
+        "pinyin": "Yīnyuè huànxǐng le tā.",
+        "arti": "Musik membangunkannya."
+      }
+    },
+    {
+      "hanzi": "会意",
+      "pinyin": "huìyì",
+      "arti": "paham tanpa kata",
+      "contoh": {
+        "hanzi": "她会意地笑了笑。",
+        "pinyin": "Tā huìyì de xiào le xiào.",
+        "arti": "Dia tersenyum tanda paham."
+      }
+    },
+    {
+      "hanzi": "检讨",
+      "pinyin": "jiǎntǎo",
+      "arti": "mengakui kesalahan; mengevaluasi",
+      "contoh": {
+        "hanzi": "他向老师做了检讨。",
+        "pinyin": "Tā xiàng lǎoshī zuò le jiǎntǎo.",
+        "arti": "Dia mengakui kesalahannya kepada guru."
+      },
+      "audio": "kata/68c0-8ba8"
+    },
+    {
+      "hanzi": "解析",
+      "pinyin": "jiěxī",
+      "arti": "mengurai (analisis)",
+      "contoh": {
+        "hanzi": "老师解析了这道难题。",
+        "pinyin": "Lǎoshī jiěxī le zhè dào nántí.",
+        "arti": "Guru mengurai soal sulit ini."
+      }
+    },
+    {
+      "hanzi": "觉醒",
+      "pinyin": "juéxǐng",
+      "arti": "bangkit kesadarannya",
+      "contoh": {
+        "hanzi": "人们的环保意识正在觉醒。",
+        "pinyin": "Rénmen de huánbǎo yìshí zhèngzài juéxǐng.",
+        "arti": "Kesadaran lingkungan masyarakat sedang bangkit."
+      },
+      "audio": "kata/89c9-9192"
+    },
+    {
+      "hanzi": "领会",
+      "pinyin": "lǐnghuì",
+      "arti": "menangkap maksud",
+      "contoh": {
+        "hanzi": "我没有领会他的意思。",
+        "pinyin": "Wǒ méi yǒu lǐnghuì tā de yìsi.",
+        "arti": "Saya tidak menangkap maksudnya."
+      },
+      "audio": "kata/9886-4f1a"
+    },
+    {
+      "hanzi": "领略",
+      "pinyin": "lǐnglüè",
+      "arti": "menikmati (keindahan)",
+      "contoh": {
+        "hanzi": "我们领略了高原的美景。",
+        "pinyin": "Wǒmen lǐnglüè le gāoyuán de měijǐng.",
+        "arti": "Kami menikmati keindahan dataran tinggi."
+      }
+    },
+    {
+      "hanzi": "切身",
+      "pinyin": "qièshēn",
+      "arti": "menyangkut diri sendiri",
+      "contoh": {
+        "hanzi": "这是我切身的感受。",
+        "pinyin": "Zhè shì wǒ qièshēn de gǎnshòu.",
+        "arti": "Ini yang saya rasakan sendiri."
+      }
+    },
+    {
+      "hanzi": "情不自禁",
+      "pinyin": "qíngbúzìjīn",
+      "arti": "tak kuasa menahan perasaan",
+      "contoh": {
+        "hanzi": "她情不自禁地唱起了歌。",
+        "pinyin": "Tā qíngbúzìjīn de chàng qǐ le gē.",
+        "arti": "Dia tak kuasa menahan perasaan lalu bernyanyi."
+      }
+    },
+    {
+      "hanzi": "情结",
+      "pinyin": "qíngjié",
+      "arti": "ikatan batin",
+      "contoh": {
+        "hanzi": "他有很深的家乡情结。",
+        "pinyin": "Tā yǒu hěn shēn de jiāxiāng qíngjié.",
+        "arti": "Dia punya ikatan batin yang dalam dengan kampung halaman."
+      }
+    },
+    {
+      "hanzi": "诠释",
+      "pinyin": "quánshì",
+      "arti": "menafsirkan",
+      "contoh": {
+        "hanzi": "演员诠释了母亲的爱。",
+        "pinyin": "Yǎnyuán quánshì le mǔqīn de ài.",
+        "arti": "Aktor itu menafsirkan kasih seorang ibu."
+      }
+    },
+    {
+      "hanzi": "下意识",
+      "pinyin": "xiàyìshí",
+      "arti": "refleks bawah sadar",
+      "contoh": {
+        "hanzi": "他下意识地看了看手机。",
+        "pinyin": "Tā xiàyìshí de kàn le kàn shǒujī.",
+        "arti": "Tanpa sadar dia melihat ponselnya."
+      }
+    },
+    {
+      "hanzi": "遗忘",
+      "pinyin": "yíwàng",
+      "arti": "melupakan",
+      "contoh": {
+        "hanzi": "这段历史不应该被遗忘。",
+        "pinyin": "Zhè duàn lìshǐ bù yīnggāi bèi yíwàng.",
+        "arti": "Sejarah ini tidak boleh dilupakan."
+      }
+    },
+    {
+      "hanzi": "滋味",
+      "pinyin": "zīwèi",
+      "arti": "rasa; pengalaman batin",
+      "contoh": {
+        "hanzi": "失败的滋味不好受。",
+        "pinyin": "Shībài de zīwèi bù hǎoshòu.",
+        "arti": "Rasa gagal itu tidak enak."
+      },
+      "audio": "kata/6ecb-5473"
+    }
+  ]
+}

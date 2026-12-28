@@ -1,0 +1,359 @@
+{
+  "id": "nasib-hidup",
+  "judul": "Nasib dan perjalanan hidup",
+  "ringkasan": "Kebetulan, keberuntungan, dan kehidupan.",
+  "tataBahasa": [
+    {
+      "judul": "Untung ada dengan 幸亏 dan 好在",
+      "pola": "幸亏 / 好在 + keadaan baik，(才 / 否则) + akibat",
+      "isi": "幸亏 dan 幸好 menyebut hal yang menyelamatkan. 好在 menyebut keadaan yang memang sudah menguntungkan.",
+      "contoh": [
+        {
+          "hanzi": "幸亏你来了，否则我会迷路。",
+          "pinyin": "Xìngkuī nǐ lái le, fǒuzé wǒ huì mílù.",
+          "arti": "Untung kamu datang, kalau tidak saya tersesat."
+        },
+        {
+          "hanzi": "好在路不远，我们走过去吧。",
+          "pinyin": "Hǎozài lù bù yuǎn, wǒmen zǒu guòqù ba.",
+          "arti": "Untungnya tidak jauh, kita berjalan kaki saja."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "变故",
+      "pinyin": "biàngù",
+      "arti": "musibah tak terduga",
+      "contoh": {
+        "hanzi": "他家发生了变故。",
+        "pinyin": "Tā jiā fāshēng le biàngù.",
+        "arti": "Keluarganya mengalami musibah tak terduga."
+      }
+    },
+    {
+      "hanzi": "趁机",
+      "pinyin": "chènjī",
+      "arti": "memanfaatkan kesempatan",
+      "contoh": {
+        "hanzi": "老师不在，他趁机玩手机。",
+        "pinyin": "Lǎoshī bú zài, tā chènjī wán shǒujī.",
+        "arti": "Guru tidak ada, dia memanfaatkan kesempatan bermain ponsel."
+      }
+    },
+    {
+      "hanzi": "出路",
+      "pinyin": "chūlù",
+      "arti": "jalan keluar; prospek",
+      "contoh": {
+        "hanzi": "学好外语会有更多出路。",
+        "pinyin": "Xué hǎo wàiyǔ huì yǒu gèng duō chūlù.",
+        "arti": "Menguasai bahasa asing memberi lebih banyak prospek."
+      },
+      "audio": "kata/51fa-8def"
+    },
+    {
+      "hanzi": "凑巧",
+      "pinyin": "còuqiǎo",
+      "arti": "kebetulan pas",
+      "contoh": {
+        "hanzi": "我去找他，凑巧他不在。",
+        "pinyin": "Wǒ qù zhǎo tā, còuqiǎo tā bú zài.",
+        "arti": "Saya mencarinya, kebetulan dia tidak ada."
+      },
+      "audio": "kata/51d1-5de7"
+    },
+    {
+      "hanzi": "大有可为",
+      "pinyin": "dàyǒu-kěwéi",
+      "arti": "berprospek cerah",
+      "contoh": {
+        "hanzi": "这个行业大有可为。",
+        "pinyin": "Zhè gè hángyè dàyǒu-kěwéi.",
+        "arti": "Industri ini berprospek cerah."
+      },
+      "audio": "kata/5927-6709-53ef-4e3a"
+    },
+    {
+      "hanzi": "倒霉",
+      "pinyin": "dǎoméi",
+      "arti": "sial",
+      "contoh": {
+        "hanzi": "今天真倒霉，车又坏了。",
+        "pinyin": "Jīntiān zhēn dǎoméi, chē yòu huài le.",
+        "arti": "Hari ini sial, mobil rusak lagi."
+      },
+      "audio": "kata/5012-9709"
+    },
+    {
+      "hanzi": "厄运",
+      "pinyin": "èyùn",
+      "arti": "nasib buruk",
+      "contoh": {
+        "hanzi": "他终于摆脱了厄运。",
+        "pinyin": "Tā zhōngyú bǎituō le èyùn.",
+        "arti": "Dia akhirnya lepas dari nasib buruk."
+      }
+    },
+    {
+      "hanzi": "归宿",
+      "pinyin": "guīsù",
+      "arti": "tempat berlabuh",
+      "contoh": {
+        "hanzi": "她找到了幸福的归宿。",
+        "pinyin": "Tā zhǎodào le xìngfú de guīsù.",
+        "arti": "Dia menemukan tempat berlabuh yang bahagia."
+      }
+    },
+    {
+      "hanzi": "好在",
+      "pinyin": "hǎozài",
+      "arti": "untungnya",
+      "contoh": {
+        "hanzi": "好在我带了雨伞。",
+        "pinyin": "Hǎozài wǒ dài le yǔsǎn.",
+        "arti": "Untungnya saya membawa payung."
+      },
+      "audio": "kata/597d-5728"
+    },
+    {
+      "hanzi": "侥幸",
+      "pinyin": "jiǎoxìng",
+      "arti": "beruntung semata",
+      "contoh": {
+        "hanzi": "他侥幸通过了考试。",
+        "pinyin": "Tā jiǎoxìng tōngguò le kǎoshì.",
+        "arti": "Dia lulus ujian karena beruntung semata."
+      }
+    },
+    {
+      "hanzi": "空难",
+      "pinyin": "kōngnàn",
+      "arti": "kecelakaan pesawat",
+      "contoh": {
+        "hanzi": "他在空难中活了下来。",
+        "pinyin": "Tā zài kōngnàn zhōng huó le xiàlái.",
+        "arti": "Dia selamat dari kecelakaan pesawat."
+      }
+    },
+    {
+      "hanzi": "碰巧",
+      "pinyin": "pèngqiǎo",
+      "arti": "kebetulan (bertemu)",
+      "contoh": {
+        "hanzi": "我碰巧在车站看见他。",
+        "pinyin": "Wǒ pèngqiǎo zài chēzhàn kànjiàn tā.",
+        "arti": "Saya kebetulan melihatnya di stasiun."
+      }
+    },
+    {
+      "hanzi": "恰巧",
+      "pinyin": "qiàqiǎo",
+      "arti": "tepat kebetulan",
+      "contoh": {
+        "hanzi": "那天恰巧是我的生日。",
+        "pinyin": "Nàtiān qiàqiǎo shì wǒ de shēngrì.",
+        "arti": "Hari itu tepat kebetulan ulang tahun saya."
+      },
+      "audio": "kata/6070-5de7"
+    },
+    {
+      "hanzi": "巧合",
+      "pinyin": "qiǎohé",
+      "arti": "suatu kebetulan",
+      "contoh": {
+        "hanzi": "我们同一天生日，真是巧合。",
+        "pinyin": "Wǒmen tóng yì tiān shēngrì, zhēn shì qiǎohé.",
+        "arti": "Ulang tahun kami sama, sungguh suatu kebetulan."
+      }
+    },
+    {
+      "hanzi": "顺路",
+      "pinyin": "shùnlù",
+      "arti": "searah; sekalian lewat",
+      "contoh": {
+        "hanzi": "我顺路送你回家吧。",
+        "pinyin": "Wǒ shùnlù sòng nǐ huí jiā ba.",
+        "arti": "Kita searah, saya antar kamu pulang."
+      }
+    },
+    {
+      "hanzi": "顺势",
+      "pinyin": "shùnshì",
+      "arti": "mengikuti arus keadaan",
+      "contoh": {
+        "hanzi": "他顺势坐了下来。",
+        "pinyin": "Tā shùnshì zuò le xiàlái.",
+        "arti": "Dia sekalian duduk mengikuti gerakan."
+      }
+    },
+    {
+      "hanzi": "伺机",
+      "pinyin": "sìjī",
+      "arti": "menunggu saat yang tepat",
+      "contoh": {
+        "hanzi": "小偷在人多的地方伺机下手。",
+        "pinyin": "Xiǎotōu zài rén duō de dìfang sìjī xiàshǒu.",
+        "arti": "Pencuri menunggu saat yang tepat di tempat ramai."
+      }
+    },
+    {
+      "hanzi": "幸好",
+      "pinyin": "xìnghǎo",
+      "arti": "beruntung sekali",
+      "contoh": {
+        "hanzi": "幸好你提醒了我。",
+        "pinyin": "Xìnghǎo nǐ tíxǐng le wǒ.",
+        "arti": "Beruntung sekali kamu mengingatkan saya."
+      },
+      "audio": "kata/5e78-597d"
+    },
+    {
+      "hanzi": "幸亏",
+      "pinyin": "xìngkuī",
+      "arti": "syukurlah",
+      "contoh": {
+        "hanzi": "幸亏医生来得早。",
+        "pinyin": "Xìngkuī yīshēng lái de zǎo.",
+        "arti": "Syukurlah dokter datang cepat."
+      },
+      "audio": "kata/5e78-4e8f"
+    },
+    {
+      "hanzi": "缘分",
+      "pinyin": "yuánfèn",
+      "arti": "jodoh; takdir pertemuan",
+      "contoh": {
+        "hanzi": "我们能认识是一种缘分。",
+        "pinyin": "Wǒmen néng rènshi shì yì zhǒng yuánfèn.",
+        "arti": "Kita bisa saling kenal karena takdir."
+      }
+    },
+    {
+      "hanzi": "注定",
+      "pinyin": "zhùdìng",
+      "arti": "sudah ditakdirkan",
+      "contoh": {
+        "hanzi": "他们注定会成为朋友。",
+        "pinyin": "Tāmen zhùdìng huì chéngwéi péngyou.",
+        "arti": "Mereka sudah ditakdirkan menjadi teman."
+      }
+    },
+    {
+      "hanzi": "悲欢离合",
+      "pinyin": "bēihuān-líhé",
+      "arti": "suka duka pertemuan dan perpisahan",
+      "contoh": {
+        "hanzi": "这部小说写了人生的悲欢离合。",
+        "pinyin": "Zhè bù xiǎoshuō xiě le rénshēng de bēihuān-líhé.",
+        "arti": "Novel ini menulis suka duka, pertemuan, dan perpisahan dalam hidup."
+      }
+    },
+    {
+      "hanzi": "成家立业",
+      "pinyin": "chéngjiā-lìyè",
+      "arti": "berkeluarga dan mapan",
+      "contoh": {
+        "hanzi": "父母希望他早日成家立业。",
+        "pinyin": "Fùmǔ xīwàng tā zǎo rì chéngjiā-lìyè.",
+        "arti": "Orang tua berharap dia segera berkeluarga dan mapan."
+      }
+    },
+    {
+      "hanzi": "吃喝玩乐",
+      "pinyin": "chī-hē-wán-lè",
+      "arti": "berfoya-foya",
+      "contoh": {
+        "hanzi": "他整天只知道吃喝玩乐。",
+        "pinyin": "Tā zhěngtiān zhǐ zhīdào chī-hē-wán-lè.",
+        "arti": "Sepanjang hari dia hanya tahu berfoya-foya."
+      }
+    },
+    {
+      "hanzi": "存活",
+      "pinyin": "cúnhuó",
+      "arti": "bertahan hidup",
+      "contoh": {
+        "hanzi": "这种动物在沙漠里也能存活。",
+        "pinyin": "Zhè zhǒng dòngwù zài shāmò li yě néng cúnhuó.",
+        "arti": "Hewan ini bisa bertahan hidup di gurun."
+      }
+    },
+    {
+      "hanzi": "复活",
+      "pinyin": "fùhuó",
+      "arti": "hidup kembali",
+      "contoh": {
+        "hanzi": "故事里的英雄复活了。",
+        "pinyin": "Gùshi li de yīngxióng fùhuó le.",
+        "arti": "Pahlawan dalam cerita itu hidup kembali."
+      },
+      "audio": "kata/590d-6d3b"
+    },
+    {
+      "hanzi": "生机",
+      "pinyin": "shēngjī",
+      "arti": "daya hidup; harapan hidup",
+      "contoh": {
+        "hanzi": "春天到了，到处充满生机。",
+        "pinyin": "Chūntiān dào le, dàochù chōngmǎn shēngjī.",
+        "arti": "Musim semi tiba, di mana-mana penuh daya hidup."
+      },
+      "audio": "kata/751f-673a"
+    },
+    {
+      "hanzi": "生平",
+      "pinyin": "shēngpíng",
+      "arti": "riwayat hidup",
+      "contoh": {
+        "hanzi": "这本书介绍了他的生平。",
+        "pinyin": "Zhè běn shū jièshào le tā de shēngpíng.",
+        "arti": "Buku ini menceritakan riwayat hidupnya."
+      }
+    },
+    {
+      "hanzi": "生前",
+      "pinyin": "shēngqián",
+      "arti": "semasa hidup",
+      "contoh": {
+        "hanzi": "爷爷生前很爱喝茶。",
+        "pinyin": "Yéye shēngqián hěn ài hē chá.",
+        "arti": "Semasa hidup, Kakek suka minum teh."
+      },
+      "audio": "kata/751f-524d"
+    },
+    {
+      "hanzi": "生涯",
+      "pinyin": "shēngyá",
+      "arti": "masa karier",
+      "contoh": {
+        "hanzi": "他结束了自己的运动生涯。",
+        "pinyin": "Tā jiéshù le zìjǐ de yùndòng shēngyá.",
+        "arti": "Dia mengakhiri karier olahraganya."
+      }
+    },
+    {
+      "hanzi": "事迹",
+      "pinyin": "shìjì",
+      "arti": "kisah teladan",
+      "contoh": {
+        "hanzi": "他的事迹感动了很多人。",
+        "pinyin": "Tā de shìjì gǎndòng le hěn duō rén.",
+        "arti": "Kisah teladannya mengharukan banyak orang."
+      },
+      "audio": "kata/4e8b-8ff9"
+    },
+    {
+      "hanzi": "养活",
+      "pinyin": "yǎnghuo",
+      "arti": "menafkahi",
+      "contoh": {
+        "hanzi": "他一个人养活全家。",
+        "pinyin": "Tā yí gè rén yǎnghuo quán jiā.",
+        "arti": "Dia menafkahi seluruh keluarga seorang diri."
+      },
+      "audio": "kata/517b-6d3b"
+    }
+  ]
+}

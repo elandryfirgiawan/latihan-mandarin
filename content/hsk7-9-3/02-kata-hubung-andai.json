@@ -1,0 +1,313 @@
+{
+  "id": "kata-hubung-andai",
+  "judul": "Andai, meski, dan selain",
+  "ringkasan": "Kata hubung untuk syarat dan pertentangan.",
+  "tataBahasa": [
+    {
+      "judul": "Lebih memilih dengan 宁可…也",
+      "pola": "宁可 + pilihan berat + 也 不 / 也 要 + tujuan",
+      "isi": "宁可 menandai pilihan yang tidak enak tetapi tetap diambil. 也不 menolak pilihan lain, 也要 menyebut tujuannya.",
+      "contoh": [
+        {
+          "hanzi": "他宁可饿着，也不吃鱼。",
+          "pinyin": "Tā nìngkě è zhe, yě bù chī yú.",
+          "arti": "Dia lebih memilih lapar daripada makan ikan."
+        },
+        {
+          "hanzi": "我宁可少睡，也要写完作业。",
+          "pinyin": "Wǒ nìngkě shǎo shuì, yě yào xiě wán zuòyè.",
+          "arti": "Saya rela kurang tidur demi menyelesaikan PR."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "别看",
+      "pinyin": "biékàn",
+      "arti": "meskipun kelihatannya",
+      "contoh": {
+        "hanzi": "别看他年纪小，懂的很多。",
+        "pinyin": "Biékàn tā niánjì xiǎo, dǒng de hěn duō.",
+        "arti": "Meskipun masih kecil, dia tahu banyak hal."
+      }
+    },
+    {
+      "hanzi": "别说",
+      "pinyin": "biéshuō",
+      "arti": "jangankan",
+      "contoh": {
+        "hanzi": "别说你，我也不知道。",
+        "pinyin": "Biéshuō nǐ, wǒ yě bù zhīdào.",
+        "arti": "Jangankan kamu, saya pun tidak tahu."
+      }
+    },
+    {
+      "hanzi": "除去",
+      "pinyin": "chúqù",
+      "arti": "selain; kecuali",
+      "contoh": {
+        "hanzi": "除去周末，我每天都上班。",
+        "pinyin": "Chúqù zhōumò, wǒ měitiān dōu shàngbān.",
+        "arti": "Selain akhir pekan, saya bekerja setiap hari."
+      }
+    },
+    {
+      "hanzi": "除外",
+      "pinyin": "chúwài",
+      "arti": "tidak termasuk",
+      "contoh": {
+        "hanzi": "商店每天开门，星期一除外。",
+        "pinyin": "Shāngdiàn měitiān kāimén, xīngqīyī chúwài.",
+        "arti": "Toko buka setiap hari, kecuali Senin."
+      },
+      "audio": "kata/9664-5916"
+    },
+    {
+      "hanzi": "反倒",
+      "pinyin": "fǎndào",
+      "arti": "malah",
+      "contoh": {
+        "hanzi": "吃了药，他反倒更难受了。",
+        "pinyin": "Chī le yào, tā fǎndào gèng nánshòu le.",
+        "arti": "Setelah minum obat, dia malah makin tidak enak badan."
+      },
+      "audio": "kata/53cd-5012"
+    },
+    {
+      "hanzi": "反之",
+      "pinyin": "fǎnzhī",
+      "arti": "sebaliknya",
+      "contoh": {
+        "hanzi": "多练习就会进步，反之会退步。",
+        "pinyin": "Duō liànxí jiù huì jìnbù, fǎnzhī huì tuìbù.",
+        "arti": "Banyak berlatih akan maju, sebaliknya akan mundur."
+      },
+      "audio": "kata/53cd-4e4b"
+    },
+    {
+      "hanzi": "非但",
+      "pinyin": "fēidàn",
+      "arti": "bukan hanya",
+      "contoh": {
+        "hanzi": "他非但不帮忙，还笑我。",
+        "pinyin": "Tā fēidàn bù bāngmáng, hái xiào wǒ.",
+        "arti": "Dia bukan hanya tidak membantu, malah menertawakan saya."
+      }
+    },
+    {
+      "hanzi": "固然",
+      "pinyin": "gùrán",
+      "arti": "memang (tetapi)",
+      "contoh": {
+        "hanzi": "钱固然重要，但是健康更重要。",
+        "pinyin": "Qián gùrán zhòngyào, dànshì jiànkāng gèng zhòngyào.",
+        "arti": "Uang memang penting, tetapi kesehatan lebih penting."
+      },
+      "audio": "kata/56fa-7136"
+    },
+    {
+      "hanzi": "好比",
+      "pinyin": "hǎobǐ",
+      "arti": "ibarat",
+      "contoh": {
+        "hanzi": "学习好比爬山，要一步一步来。",
+        "pinyin": "Xuéxí hǎobǐ pá shān, yào yí bù yí bù lái.",
+        "arti": "Belajar ibarat mendaki gunung, harus selangkah demi selangkah."
+      },
+      "audio": "kata/597d-6bd4"
+    },
+    {
+      "hanzi": "好似",
+      "pinyin": "hǎosì",
+      "arti": "seakan-akan",
+      "contoh": {
+        "hanzi": "她的笑容好似春天的阳光。",
+        "pinyin": "Tā de xiàoróng hǎosì chūntiān de yángguāng.",
+        "arti": "Senyumnya seakan-akan sinar matahari musim semi."
+      }
+    },
+    {
+      "hanzi": "何况",
+      "pinyin": "hékuàng",
+      "arti": "apalagi",
+      "contoh": {
+        "hanzi": "大人都搬不动，何况孩子。",
+        "pinyin": "Dàren dōu bān bú dòng, hékuàng háizi.",
+        "arti": "Orang dewasa saja tidak kuat mengangkatnya, apalagi anak-anak."
+      },
+      "audio": "kata/4f55-51b5"
+    },
+    {
+      "hanzi": "加之",
+      "pinyin": "jiāzhī",
+      "arti": "ditambah lagi",
+      "contoh": {
+        "hanzi": "天黑了，加之下雨，路很难走。",
+        "pinyin": "Tiān hēi le, jiāzhī xià yǔ, lù hěn nán zǒu.",
+        "arti": "Hari sudah gelap, ditambah lagi hujan, jalannya sulit dilalui."
+      }
+    },
+    {
+      "hanzi": "假使",
+      "pinyin": "jiǎshǐ",
+      "arti": "andaikata",
+      "contoh": {
+        "hanzi": "假使明天下雨，我们就在家看电影。",
+        "pinyin": "Jiǎshǐ míngtiān xià yǔ, wǒmen jiù zài jiā kàn diànyǐng.",
+        "arti": "Andaikata besok hujan, kita menonton film di rumah."
+      },
+      "audio": "kata/5047-4f7f"
+    },
+    {
+      "hanzi": "况且",
+      "pinyin": "kuàngqiě",
+      "arti": "lagi pula",
+      "contoh": {
+        "hanzi": "太晚了，况且你也累了，休息吧。",
+        "pinyin": "Tài wǎn le, kuàngqiě nǐ yě lèi le, xiūxi ba.",
+        "arti": "Sudah terlalu malam, lagi pula kamu juga lelah, istirahatlah."
+      },
+      "audio": "kata/51b5-4e14"
+    },
+    {
+      "hanzi": "连同",
+      "pinyin": "liántóng",
+      "arti": "beserta",
+      "contoh": {
+        "hanzi": "请把护照连同照片一起给我。",
+        "pinyin": "Qǐng bǎ hùzhào liántóng zhàopiàn yìqǐ gěi wǒ.",
+        "arti": "Tolong berikan paspor beserta fotonya kepada saya."
+      },
+      "audio": "kata/8fde-540c"
+    },
+    {
+      "hanzi": "免得",
+      "pinyin": "miǎnde",
+      "arti": "supaya tidak",
+      "contoh": {
+        "hanzi": "早点儿出发，免得迟到。",
+        "pinyin": "Zǎodiǎnr chūfā, miǎnde chídào.",
+        "arti": "Berangkatlah lebih awal supaya tidak terlambat."
+      },
+      "audio": "kata/514d-5f97"
+    },
+    {
+      "hanzi": "宁可",
+      "pinyin": "nìngkě",
+      "arti": "lebih memilih (daripada)",
+      "contoh": {
+        "hanzi": "我宁可走路，也不坐他的车。",
+        "pinyin": "Wǒ nìngkě zǒulù, yě bú zuò tā de chē.",
+        "arti": "Saya lebih memilih berjalan kaki daripada naik mobilnya."
+      },
+      "audio": "kata/5b81-53ef"
+    },
+    {
+      "hanzi": "宁愿",
+      "pinyin": "nìngyuàn",
+      "arti": "lebih rela",
+      "contoh": {
+        "hanzi": "他宁愿自己辛苦，也要让孩子上大学。",
+        "pinyin": "Tā nìngyuàn zìjǐ xīnkǔ, yě yào ràng háizi shàng dàxué.",
+        "arti": "Dia rela bersusah payah asalkan anaknya bisa kuliah."
+      },
+      "audio": "kata/5b81-613f"
+    },
+    {
+      "hanzi": "譬如",
+      "pinyin": "pìrú",
+      "arti": "misalnya",
+      "contoh": {
+        "hanzi": "我喜欢运动，譬如游泳和跑步。",
+        "pinyin": "Wǒ xǐhuan yùndòng, pìrú yóuyǒng hé pǎobù.",
+        "arti": "Saya suka olahraga, misalnya berenang dan lari."
+      },
+      "audio": "kata/8b6c-5982"
+    },
+    {
+      "hanzi": "若",
+      "pinyin": "ruò",
+      "arti": "bila (tulis)",
+      "contoh": {
+        "hanzi": "若有问题，请给我打电话。",
+        "pinyin": "Ruò yǒu wèntí, qǐng gěi wǒ dǎ diànhuà.",
+        "arti": "Bila ada pertanyaan, silakan telepon saya."
+      },
+      "audio": "suku/ruo4"
+    },
+    {
+      "hanzi": "若是",
+      "pinyin": "ruòshì",
+      "arti": "jika",
+      "contoh": {
+        "hanzi": "若是你不来，我也不去。",
+        "pinyin": "Ruòshì nǐ bù lái, wǒ yě bú qù.",
+        "arti": "Jika kamu tidak datang, saya juga tidak pergi."
+      }
+    },
+    {
+      "hanzi": "虽说",
+      "pinyin": "suīshuō",
+      "arti": "walaupun dikatakan",
+      "contoh": {
+        "hanzi": "虽说是春天，可是天气还很冷。",
+        "pinyin": "Suīshuō shì chūntiān, kěshì tiānqì hái hěn lěng.",
+        "arti": "Walaupun sudah musim semi, cuaca masih sangat dingin."
+      },
+      "audio": "kata/867d-8bf4"
+    },
+    {
+      "hanzi": "倘若",
+      "pinyin": "tǎngruò",
+      "arti": "seandainya",
+      "contoh": {
+        "hanzi": "倘若我有时间，一定去看你。",
+        "pinyin": "Tǎngruò wǒ yǒu shíjiān, yídìng qù kàn nǐ.",
+        "arti": "Seandainya ada waktu, saya pasti menjengukmu."
+      },
+      "audio": "kata/5018-82e5"
+    },
+    {
+      "hanzi": "唯有",
+      "pinyin": "wéiyǒu",
+      "arti": "hanya dengan",
+      "contoh": {
+        "hanzi": "唯有努力，才能成功。",
+        "pinyin": "Wéiyǒu nǔlì, cái néng chénggōng.",
+        "arti": "Hanya dengan berusaha, kita bisa berhasil."
+      }
+    },
+    {
+      "hanzi": "与否",
+      "pinyin": "yǔ fǒu",
+      "arti": "atau tidak",
+      "contoh": {
+        "hanzi": "成功与否，都要试一试。",
+        "pinyin": "Chénggōng yǔ fǒu, dōu yào shì yí shì.",
+        "arti": "Berhasil atau tidak, tetap harus dicoba."
+      }
+    },
+    {
+      "hanzi": "总而言之",
+      "pinyin": "zǒng'éryánzhī",
+      "arti": "singkatnya",
+      "contoh": {
+        "hanzi": "总而言之，这是一次好机会。",
+        "pinyin": "Zǒng'éryánzhī, zhè shì yí cì hǎo jīhuì.",
+        "arti": "Singkatnya, ini kesempatan yang bagus."
+      },
+      "audio": "kata/603b-800c-8a00-4e4b"
+    },
+    {
+      "hanzi": "纵然",
+      "pinyin": "zòngrán",
+      "arti": "sekalipun",
+      "contoh": {
+        "hanzi": "纵然困难再大，我们也不放弃。",
+        "pinyin": "Zòngrán kùnnan zài dà, wǒmen yě bú fàngqì.",
+        "arti": "Sekalipun kesulitannya besar, kami tidak menyerah."
+      }
+    }
+  ]
+}

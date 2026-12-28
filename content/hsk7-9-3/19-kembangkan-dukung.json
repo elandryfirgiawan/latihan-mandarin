@@ -1,0 +1,350 @@
+{
+  "id": "kembangkan-dukung",
+  "judul": "Mengembangkan dan mendukung",
+  "ringkasan": "Meneruskan, menyemangati, dan bekerja sama.",
+  "tataBahasa": [
+    {
+      "judul": "Menggantikan orang dengan 替",
+      "pola": "替 + orang + kata kerja",
+      "isi": "替 berarti melakukan sesuatu mewakili atau demi orang lain. Lebih khusus daripada 帮.",
+      "contoh": [
+        {
+          "hanzi": "他替我解围。",
+          "pinyin": "Tā tì wǒ jiěwéi.",
+          "arti": "Dia menolong saya keluar dari kesulitan."
+        },
+        {
+          "hanzi": "我替你高兴。",
+          "pinyin": "Wǒ tì nǐ gāoxìng.",
+          "arti": "Saya ikut senang untukmu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "秉承",
+      "pinyin": "bǐngchéng",
+      "arti": "meneruskan (amanat)",
+      "contoh": {
+        "hanzi": "他秉承了父亲的精神。",
+        "pinyin": "Tā bǐngchéng le fùqīn de jīngshen.",
+        "arti": "Dia meneruskan semangat ayahnya."
+      }
+    },
+    {
+      "hanzi": "秉持",
+      "pinyin": "bǐngchí",
+      "arti": "berpegang teguh pada",
+      "contoh": {
+        "hanzi": "我们秉持公平的原则。",
+        "pinyin": "Wǒmen bǐngchí gōngpíng de yuánzé.",
+        "arti": "Kami berpegang teguh pada prinsip keadilan."
+      }
+    },
+    {
+      "hanzi": "持",
+      "pinyin": "chí",
+      "arti": "memegang; berpendapat",
+      "contoh": {
+        "hanzi": "他对这件事持不同看法。",
+        "pinyin": "Tā duì zhè jiàn shì chí bùtóng kànfǎ.",
+        "arti": "Dia berpendapat lain tentang hal ini."
+      },
+      "audio": "suku/chi2"
+    },
+    {
+      "hanzi": "发扬",
+      "pinyin": "fāyáng",
+      "arti": "mengembangkan (tradisi baik)",
+      "contoh": {
+        "hanzi": "我们要发扬好的传统。",
+        "pinyin": "Wǒmen yào fāyáng hǎo de chuántǒng.",
+        "arti": "Kita harus mengembangkan tradisi yang baik."
+      },
+      "audio": "kata/53d1-626c"
+    },
+    {
+      "hanzi": "发扬光大",
+      "pinyin": "fāyáng-guāngdà",
+      "arti": "mengembangkan sampai gemilang",
+      "contoh": {
+        "hanzi": "年轻人把这门艺术发扬光大。",
+        "pinyin": "Niánqīngrén bǎ zhè mén yìshù fāyáng-guāngdà.",
+        "arti": "Anak muda mengembangkan seni ini sampai gemilang."
+      },
+      "audio": "kata/53d1-626c-5149-5927"
+    },
+    {
+      "hanzi": "弘扬",
+      "pinyin": "hóngyáng",
+      "arti": "menyebarluaskan nilai luhur",
+      "contoh": {
+        "hanzi": "学校弘扬传统文化。",
+        "pinyin": "Xuéxiào hóngyáng chuántǒng wénhuà.",
+        "arti": "Sekolah menyebarluaskan budaya tradisional."
+      }
+    },
+    {
+      "hanzi": "美化",
+      "pinyin": "měihuà",
+      "arti": "memperindah",
+      "contoh": {
+        "hanzi": "花草美化了城市。",
+        "pinyin": "Huācǎo měihuà le chéngshì.",
+        "arti": "Bunga dan rumput memperindah kota."
+      }
+    },
+    {
+      "hanzi": "伸张",
+      "pinyin": "shēnzhāng",
+      "arti": "menegakkan (keadilan)",
+      "contoh": {
+        "hanzi": "法官要伸张正义。",
+        "pinyin": "Fǎguān yào shēnzhāng zhèngyì.",
+        "arti": "Hakim harus menegakkan keadilan."
+      }
+    },
+    {
+      "hanzi": "升华",
+      "pinyin": "shēnghuá",
+      "arti": "meningkat ke taraf luhur",
+      "contoh": {
+        "hanzi": "他把感情升华成了艺术。",
+        "pinyin": "Tā bǎ gǎnqíng shēnghuá chéng le yìshù.",
+        "arti": "Dia mengangkat perasaannya menjadi seni."
+      }
+    },
+    {
+      "hanzi": "扬",
+      "pinyin": "yáng",
+      "arti": "mengangkat; menyebar",
+      "contoh": {
+        "hanzi": "他扬起头，笑了。",
+        "pinyin": "Tā yáng qǐ tóu, xiào le.",
+        "arti": "Dia mengangkat kepala dan tersenyum."
+      },
+      "audio": "suku/yang2"
+    },
+    {
+      "hanzi": "营造",
+      "pinyin": "yíngzào",
+      "arti": "menciptakan suasana",
+      "contoh": {
+        "hanzi": "灯光营造了温暖的气氛。",
+        "pinyin": "Dēngguāng yíngzào le wēnnuǎn de qìfēn.",
+        "arti": "Cahaya lampu menciptakan suasana hangat."
+      }
+    },
+    {
+      "hanzi": "造就",
+      "pinyin": "zàojiù",
+      "arti": "melahirkan (tokoh); membentuk",
+      "contoh": {
+        "hanzi": "这所学校造就了很多人才。",
+        "pinyin": "Zhè suǒ xuéxiào zàojiù le hěn duō réncái.",
+        "arti": "Sekolah ini melahirkan banyak orang berbakat."
+      }
+    },
+    {
+      "hanzi": "筑",
+      "pinyin": "zhù",
+      "arti": "membangun (tembok, jalan)",
+      "contoh": {
+        "hanzi": "他们在河边筑了一道墙。",
+        "pinyin": "Tāmen zài hé biān zhù le yí dào qiáng.",
+        "arti": "Mereka membangun tembok di tepi sungai."
+      },
+      "audio": "suku/zhu4"
+    },
+    {
+      "hanzi": "鞭策",
+      "pinyin": "biāncè",
+      "arti": "memacu diri",
+      "contoh": {
+        "hanzi": "他用这句话鞭策自己。",
+        "pinyin": "Tā yòng zhè jù huà biāncè zìjǐ.",
+        "arti": "Dia memacu dirinya dengan kalimat ini."
+      },
+      "audio": "kata/97ad-7b56"
+    },
+    {
+      "hanzi": "并肩",
+      "pinyin": "bìngjiān",
+      "arti": "bahu-membahu",
+      "contoh": {
+        "hanzi": "我们并肩作战。",
+        "pinyin": "Wǒmen bìngjiān zuòzhàn.",
+        "arti": "Kami berjuang bahu-membahu."
+      }
+    },
+    {
+      "hanzi": "成全",
+      "pinyin": "chéngquán",
+      "arti": "membantu mewujudkan keinginan",
+      "contoh": {
+        "hanzi": "父母成全了他们的婚姻。",
+        "pinyin": "Fùmǔ chéngquán le tāmen de hūnyīn.",
+        "arti": "Orang tua merestui pernikahan mereka."
+      }
+    },
+    {
+      "hanzi": "动员",
+      "pinyin": "dòngyuán",
+      "arti": "menggerakkan massa",
+      "contoh": {
+        "hanzi": "学校动员学生参加劳动。",
+        "pinyin": "Xuéxiào dòngyuán xuésheng cānjiā láodòng.",
+        "arti": "Sekolah menggerakkan siswa ikut kerja bakti."
+      },
+      "audio": "kata/52a8-5458"
+    },
+    {
+      "hanzi": "鼓动",
+      "pinyin": "gǔdòng",
+      "arti": "membujuk; menghasut",
+      "contoh": {
+        "hanzi": "朋友鼓动他去参加比赛。",
+        "pinyin": "Péngyou gǔdòng tā qù cānjiā bǐsài.",
+        "arti": "Temannya membujuknya ikut lomba."
+      },
+      "audio": "kata/9f13-52a8"
+    },
+    {
+      "hanzi": "关照",
+      "pinyin": "guānzhào",
+      "arti": "memperhatikan; menjaga",
+      "contoh": {
+        "hanzi": "我是新来的，请多关照。",
+        "pinyin": "Wǒ shì xīn lái de, qǐng duō guānzhào.",
+        "arti": "Saya orang baru, mohon bimbingannya."
+      },
+      "audio": "kata/5173-7167"
+    },
+    {
+      "hanzi": "护",
+      "pinyin": "hù",
+      "arti": "menjaga (dengan tubuh)",
+      "contoh": {
+        "hanzi": "妈妈用手护着孩子。",
+        "pinyin": "Māma yòng shǒu hù zhe háizi.",
+        "arti": "Ibu menjaga anaknya dengan tangan."
+      },
+      "audio": "suku/hu4"
+    },
+    {
+      "hanzi": "接力",
+      "pinyin": "jiēlì",
+      "arti": "estafet",
+      "contoh": {
+        "hanzi": "他参加了接力比赛。",
+        "pinyin": "Tā cānjiā le jiēlì bǐsài.",
+        "arti": "Dia ikut lomba estafet."
+      }
+    },
+    {
+      "hanzi": "解围",
+      "pinyin": "jiěwéi",
+      "arti": "menolong keluar dari situasi sulit",
+      "contoh": {
+        "hanzi": "谢谢你刚才替我解围。",
+        "pinyin": "Xièxie nǐ gāngcái tì wǒ jiěwéi.",
+        "arti": "Terima kasih tadi sudah menolong saya keluar dari situasi sulit."
+      }
+    },
+    {
+      "hanzi": "拉动",
+      "pinyin": "lādòng",
+      "arti": "mendongkrak (ekonomi)",
+      "contoh": {
+        "hanzi": "旅游能拉动经济发展。",
+        "pinyin": "Lǚyóu néng lādòng jīngjì fāzhǎn.",
+        "arti": "Pariwisata bisa mendongkrak perkembangan ekonomi."
+      }
+    },
+    {
+      "hanzi": "勉励",
+      "pinyin": "miǎnlì",
+      "arti": "menyemangati",
+      "contoh": {
+        "hanzi": "老师勉励我们努力学习。",
+        "pinyin": "Lǎoshī miǎnlì wǒmen nǔlì xuéxí.",
+        "arti": "Guru menyemangati kami untuk belajar giat."
+      },
+      "audio": "kata/52c9-52b1"
+    },
+    {
+      "hanzi": "外援",
+      "pinyin": "wàiyuán",
+      "arti": "bantuan luar; pemain asing",
+      "contoh": {
+        "hanzi": "球队今年有两个外援。",
+        "pinyin": "Qiúduì jīnnián yǒu liǎng gè wàiyuán.",
+        "arti": "Tahun ini tim punya dua pemain asing."
+      }
+    },
+    {
+      "hanzi": "响应",
+      "pinyin": "xiǎngyìng",
+      "arti": "menyambut ajakan",
+      "contoh": {
+        "hanzi": "大家都响应他的建议。",
+        "pinyin": "Dàjiā dōu xiǎngyìng tā de jiànyì.",
+        "arti": "Semua orang menyambut usulannya."
+      },
+      "audio": "kata/54cd-5e94"
+    },
+    {
+      "hanzi": "效仿",
+      "pinyin": "xiàofǎng",
+      "arti": "meniru teladan",
+      "contoh": {
+        "hanzi": "他的做法值得我们效仿。",
+        "pinyin": "Tā de zuòfǎ zhídé wǒmen xiàofǎng.",
+        "arti": "Caranya patut kita tiru."
+      }
+    },
+    {
+      "hanzi": "引荐",
+      "pinyin": "yǐnjiàn",
+      "arti": "merekomendasikan (orang)",
+      "contoh": {
+        "hanzi": "朋友把他引荐给了经理。",
+        "pinyin": "Péngyou bǎ tā yǐnjiàn gěi le jīnglǐ.",
+        "arti": "Teman merekomendasikan dia kepada manajer."
+      }
+    },
+    {
+      "hanzi": "拥护",
+      "pinyin": "yōnghù",
+      "arti": "mendukung penuh",
+      "contoh": {
+        "hanzi": "人民拥护这个决定。",
+        "pinyin": "Rénmín yōnghù zhè gè juédìng.",
+        "arti": "Rakyat mendukung penuh keputusan ini."
+      },
+      "audio": "kata/62e5-62a4"
+    },
+    {
+      "hanzi": "支援",
+      "pinyin": "zhīyuán",
+      "arti": "bantuan; menyokong",
+      "contoh": {
+        "hanzi": "全国都在支援灾区。",
+        "pinyin": "Quánguó dōu zài zhīyuán zāiqū.",
+        "arti": "Seluruh negeri menyokong daerah bencana."
+      },
+      "audio": "kata/652f-63f4"
+    },
+    {
+      "hanzi": "追随",
+      "pinyin": "zhuīsuí",
+      "arti": "mengikuti (pemimpin)",
+      "contoh": {
+        "hanzi": "很多年轻人追随他。",
+        "pinyin": "Hěn duō niánqīngrén zhuīsuí tā.",
+        "arti": "Banyak anak muda mengikutinya."
+      }
+    }
+  ]
+}

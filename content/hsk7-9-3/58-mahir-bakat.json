@@ -1,0 +1,283 @@
+{
+  "id": "mahir-bakat",
+  "judul": "Kemahiran dan bakat",
+  "ringkasan": "Ketangkasan, dasar, dan jurus.",
+  "tataBahasa": [
+    {
+      "judul": "Mengakui kebolehan dengan 有两下子",
+      "pola": "orang + 真 有 两下子",
+      "isi": "有两下子 adalah pujian lisan untuk kemampuan seseorang. Sering didahului 真 atau 还真.",
+      "contoh": [
+        {
+          "hanzi": "你真有两下子！",
+          "pinyin": "Nǐ zhēn yǒu liǎngxiàzi!",
+          "arti": "Kamu memang hebat!"
+        },
+        {
+          "hanzi": "他修电脑真有两下子。",
+          "pinyin": "Tā xiū diànnǎo zhēn yǒu liǎngxiàzi.",
+          "arti": "Dia memang pandai memperbaiki komputer."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "操练",
+      "pinyin": "cāoliàn",
+      "arti": "latihan baris; berlatih",
+      "contoh": {
+        "hanzi": "士兵们每天早上操练。",
+        "pinyin": "Shìbīngmen měitiān zǎoshang cāoliàn.",
+        "arti": "Para prajurit berlatih setiap pagi."
+      },
+      "audio": "kata/64cd-7ec3"
+    },
+    {
+      "hanzi": "高明",
+      "pinyin": "gāomíng",
+      "arti": "sangat cakap; cerdik",
+      "contoh": {
+        "hanzi": "这位医生的医术很高明。",
+        "pinyin": "Zhè wèi yīshēng de yīshù hěn gāomíng.",
+        "arti": "Keahlian dokter ini sangat tinggi."
+      },
+      "audio": "kata/9ad8-660e"
+    },
+    {
+      "hanzi": "功底",
+      "pinyin": "gōngdǐ",
+      "arti": "dasar keterampilan",
+      "contoh": {
+        "hanzi": "她的舞蹈功底很好。",
+        "pinyin": "Tā de wǔdǎo gōngdǐ hěn hǎo.",
+        "arti": "Dasar keterampilan tarinya bagus."
+      }
+    },
+    {
+      "hanzi": "功力",
+      "pinyin": "gōnglì",
+      "arti": "kematangan keahlian",
+      "contoh": {
+        "hanzi": "他写字很有功力。",
+        "pinyin": "Tā xiě zì hěn yǒu gōnglì.",
+        "arti": "Tulisannya menunjukkan keahlian yang matang."
+      }
+    },
+    {
+      "hanzi": "过硬",
+      "pinyin": "guòyìng",
+      "arti": "benar-benar mumpuni",
+      "contoh": {
+        "hanzi": "他的技术很过硬。",
+        "pinyin": "Tā de jìshù hěn guòyìng.",
+        "arti": "Tekniknya benar-benar mumpuni."
+      }
+    },
+    {
+      "hanzi": "基本功",
+      "pinyin": "jīběngōng",
+      "arti": "kemampuan dasar",
+      "contoh": {
+        "hanzi": "学音乐要练基本功。",
+        "pinyin": "Xué yīnyuè yào liàn jīběngōng.",
+        "arti": "Belajar musik harus melatih kemampuan dasar."
+      }
+    },
+    {
+      "hanzi": "精",
+      "pinyin": "jīng",
+      "arti": "ahli; teliti",
+      "contoh": {
+        "hanzi": "他对电脑很精。",
+        "pinyin": "Tā duì diànnǎo hěn jīng.",
+        "arti": "Dia ahli soal komputer."
+      },
+      "audio": "suku/jing1"
+    },
+    {
+      "hanzi": "精妙",
+      "pinyin": "jīngmiào",
+      "arti": "halus dan cerdik",
+      "contoh": {
+        "hanzi": "这个设计很精妙。",
+        "pinyin": "Zhè gè shèjì hěn jīngmiào.",
+        "arti": "Rancangan ini halus dan cerdik."
+      }
+    },
+    {
+      "hanzi": "精湛",
+      "pinyin": "jīngzhàn",
+      "arti": "sangat terampil",
+      "contoh": {
+        "hanzi": "演员的演技很精湛。",
+        "pinyin": "Yǎnyuán de yǎnjì hěn jīngzhàn.",
+        "arti": "Akting aktor itu sangat terampil."
+      }
+    },
+    {
+      "hanzi": "绝技",
+      "pinyin": "juéjì",
+      "arti": "jurus andalan",
+      "contoh": {
+        "hanzi": "他表演了自己的绝技。",
+        "pinyin": "Tā biǎoyǎn le zìjǐ de juéjì.",
+        "arti": "Dia mempertunjukkan jurus andalannya."
+      }
+    },
+    {
+      "hanzi": "利索",
+      "pinyin": "lìsuo",
+      "arti": "cekatan",
+      "contoh": {
+        "hanzi": "奶奶做事很利索。",
+        "pinyin": "Nǎinai zuò shì hěn lìsuo.",
+        "arti": "Nenek cekatan bekerja."
+      }
+    },
+    {
+      "hanzi": "两下子",
+      "pinyin": "liǎngxiàzi",
+      "arti": "kebolehan",
+      "contoh": {
+        "hanzi": "他做饭真有两下子。",
+        "pinyin": "Tā zuò fàn zhēn yǒu liǎngxiàzi.",
+        "arti": "Dia benar-benar punya kebolehan memasak."
+      }
+    },
+    {
+      "hanzi": "灵",
+      "pinyin": "líng",
+      "arti": "manjur; tangkas",
+      "contoh": {
+        "hanzi": "他的鼻子很灵。",
+        "pinyin": "Tā de bízi hěn líng.",
+        "arti": "Hidungnya tajam."
+      },
+      "audio": "suku/ling2"
+    },
+    {
+      "hanzi": "灵通",
+      "pinyin": "língtōng",
+      "arti": "cepat dapat kabar",
+      "contoh": {
+        "hanzi": "他的消息很灵通。",
+        "pinyin": "Tā de xiāoxi hěn língtōng.",
+        "arti": "Dia cepat mendapat kabar."
+      }
+    },
+    {
+      "hanzi": "潜能",
+      "pinyin": "qiánnéng",
+      "arti": "potensi terpendam",
+      "contoh": {
+        "hanzi": "每个孩子都有潜能。",
+        "pinyin": "Měi gè háizi dōu yǒu qiánnéng.",
+        "arti": "Setiap anak punya potensi terpendam."
+      }
+    },
+    {
+      "hanzi": "潜心",
+      "pinyin": "qiánxīn",
+      "arti": "menekuni dengan tenang",
+      "contoh": {
+        "hanzi": "他潜心研究历史。",
+        "pinyin": "Tā qiánxīn yánjiū lìshǐ.",
+        "arti": "Dia menekuni penelitian sejarah."
+      }
+    },
+    {
+      "hanzi": "情商",
+      "pinyin": "qíngshāng",
+      "arti": "kecerdasan emosional",
+      "contoh": {
+        "hanzi": "她的情商很高。",
+        "pinyin": "Tā de qíngshāng hěn gāo.",
+        "arti": "Kecerdasan emosionalnya tinggi."
+      }
+    },
+    {
+      "hanzi": "全能",
+      "pinyin": "quánnéng",
+      "arti": "serbabisa (atlet)",
+      "contoh": {
+        "hanzi": "他是体操全能冠军。",
+        "pinyin": "Tā shì tǐcāo quánnéng guànjūn.",
+        "arti": "Dia juara serbabisa senam."
+      }
+    },
+    {
+      "hanzi": "施展",
+      "pinyin": "shīzhǎn",
+      "arti": "menunjukkan (kemampuan)",
+      "contoh": {
+        "hanzi": "他终于有机会施展才能。",
+        "pinyin": "Tā zhōngyú yǒu jīhuì shīzhǎn cáinéng.",
+        "arti": "Akhirnya dia punya kesempatan menunjukkan bakatnya."
+      },
+      "audio": "kata/65bd-5c55"
+    },
+    {
+      "hanzi": "手艺",
+      "pinyin": "shǒuyì",
+      "arti": "keterampilan tangan",
+      "contoh": {
+        "hanzi": "妈妈做菜的手艺很好。",
+        "pinyin": "Māma zuòcài de shǒuyì hěn hǎo.",
+        "arti": "Keterampilan memasak Ibu bagus."
+      },
+      "audio": "kata/624b-827a"
+    },
+    {
+      "hanzi": "天生",
+      "pinyin": "tiānshēng",
+      "arti": "bawaan lahir",
+      "contoh": {
+        "hanzi": "他天生就会唱歌。",
+        "pinyin": "Tā tiānshēng jiù huì chànggē.",
+        "arti": "Dia pandai bernyanyi sejak lahir."
+      },
+      "audio": "kata/5929-751f"
+    },
+    {
+      "hanzi": "先天",
+      "pinyin": "xiāntiān",
+      "arti": "kongenital; sejak dalam kandungan",
+      "contoh": {
+        "hanzi": "这是一种先天的病。",
+        "pinyin": "Zhè shì yì zhǒng xiāntiān de bìng.",
+        "arti": "Ini penyakit bawaan sejak dalam kandungan."
+      }
+    },
+    {
+      "hanzi": "招数",
+      "pinyin": "zhāoshù",
+      "arti": "siasat; langkah silat",
+      "contoh": {
+        "hanzi": "他用了很多招数。",
+        "pinyin": "Tā yòng le hěn duō zhāoshù.",
+        "arti": "Dia memakai banyak siasat."
+      }
+    },
+    {
+      "hanzi": "智商",
+      "pinyin": "zhìshāng",
+      "arti": "IQ",
+      "contoh": {
+        "hanzi": "这个孩子的智商很高。",
+        "pinyin": "Zhè gè háizi de zhìshāng hěn gāo.",
+        "arti": "IQ anak ini tinggi."
+      }
+    },
+    {
+      "hanzi": "自如",
+      "pinyin": "zìrú",
+      "arti": "leluasa dan lancar",
+      "contoh": {
+        "hanzi": "他能自如地用中文聊天儿。",
+        "pinyin": "Tā néng zìrú de yòng Zhōngwén liáotiānr.",
+        "arti": "Dia bisa mengobrol dalam bahasa Mandarin dengan leluasa."
+      }
+    }
+  ]
+}

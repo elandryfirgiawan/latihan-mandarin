@@ -1,0 +1,317 @@
+{
+  "id": "saling-terkait",
+  "judul": "Saling terkait",
+  "ringkasan": "Bergantung, melekat, dan memengaruhi.",
+  "tataBahasa": [
+    {
+      "judul": "Di antara dengan 介于…之间",
+      "pola": "介于 + A + 和 / 与 + B + 之间",
+      "isi": "介于 menyebut posisi di antara dua angka atau dua keadaan.",
+      "contoh": [
+        {
+          "hanzi": "价钱介于五十和一百之间。",
+          "pinyin": "Jiàqián jièyú wǔshí hé yìbǎi zhījiān.",
+          "arti": "Harganya antara lima puluh dan seratus."
+        },
+        {
+          "hanzi": "颜色介于红和黄之间。",
+          "pinyin": "Yánsè jièyú hóng hé huáng zhījiān.",
+          "arti": "Warnanya antara merah dan kuning."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "并行",
+      "pinyin": "bìngxíng",
+      "arti": "berjalan beriringan",
+      "contoh": {
+        "hanzi": "两条路并行向前。",
+        "pinyin": "Liǎng tiáo lù bìngxíng xiàng qián.",
+        "arti": "Dua jalan berjalan beriringan ke depan."
+      }
+    },
+    {
+      "hanzi": "波及",
+      "pinyin": "bōjí",
+      "arti": "merembet ke",
+      "contoh": {
+        "hanzi": "火灾波及了旁边的商店。",
+        "pinyin": "Huǒzāi bōjí le pángbiān de shāngdiàn.",
+        "arti": "Kebakaran merembet ke toko di sebelahnya."
+      }
+    },
+    {
+      "hanzi": "复合",
+      "pinyin": "fùhé",
+      "arti": "gabungan; rujuk",
+      "contoh": {
+        "hanzi": "这是一种复合材料。",
+        "pinyin": "Zhè shì yì zhǒng fùhé cáiliào.",
+        "arti": "Ini bahan gabungan."
+      },
+      "audio": "kata/590d-5408"
+    },
+    {
+      "hanzi": "附属",
+      "pinyin": "fùshǔ",
+      "arti": "berada di bawah (lembaga)",
+      "contoh": {
+        "hanzi": "这是大学的附属医院。",
+        "pinyin": "Zhè shì dàxué de fùshǔ yīyuàn.",
+        "arti": "Ini rumah sakit di bawah universitas."
+      },
+      "audio": "kata/9644-5c5e"
+    },
+    {
+      "hanzi": "固有",
+      "pinyin": "gùyǒu",
+      "arti": "sudah melekat sejak awal",
+      "contoh": {
+        "hanzi": "这是他们固有的习惯。",
+        "pinyin": "Zhè shì tāmen gùyǒu de xíguàn.",
+        "arti": "Ini kebiasaan yang sudah melekat pada mereka."
+      },
+      "audio": "kata/56fa-6709"
+    },
+    {
+      "hanzi": "挂钩",
+      "pinyin": "guàgōu",
+      "arti": "terhubung langsung dengan; gantungan",
+      "contoh": {
+        "hanzi": "工资跟成绩挂钩。",
+        "pinyin": "Gōngzī gēn chéngjì guàgōu.",
+        "arti": "Gaji terhubung langsung dengan prestasi."
+      },
+      "audio": "kata/6302-94a9"
+    },
+    {
+      "hanzi": "归属",
+      "pinyin": "guīshǔ",
+      "arti": "kepemilikan; rasa memiliki",
+      "contoh": {
+        "hanzi": "这块土地的归属不清楚。",
+        "pinyin": "Zhè kuài tǔdì de guīshǔ bù qīngchu.",
+        "arti": "Kepemilikan tanah ini tidak jelas."
+      }
+    },
+    {
+      "hanzi": "合乎",
+      "pinyin": "héhū",
+      "arti": "cocok dengan (aturan)",
+      "contoh": {
+        "hanzi": "他的回答合乎要求。",
+        "pinyin": "Tā de huídá héhū yāoqiú.",
+        "arti": "Jawabannya sesuai dengan syarat."
+      },
+      "audio": "kata/5408-4e4e"
+    },
+    {
+      "hanzi": "呼应",
+      "pinyin": "hūyìng",
+      "arti": "saling menyahut (bagian)",
+      "contoh": {
+        "hanzi": "文章的开头和结尾互相呼应。",
+        "pinyin": "Wénzhāng de kāitóu hé jiéwěi hùxiāng hūyìng.",
+        "arti": "Awal dan akhir tulisan saling menyahut."
+      }
+    },
+    {
+      "hanzi": "介于",
+      "pinyin": "jièyú",
+      "arti": "berada di antara",
+      "contoh": {
+        "hanzi": "他的年龄介于三十和四十之间。",
+        "pinyin": "Tā de niánlíng jièyú sānshí hé sìshí zhījiān.",
+        "arti": "Umurnya berada di antara tiga puluh dan empat puluh."
+      }
+    },
+    {
+      "hanzi": "卷入",
+      "pinyin": "juǎnrù",
+      "arti": "terseret ke dalam",
+      "contoh": {
+        "hanzi": "他不想卷入这场争吵。",
+        "pinyin": "Tā bù xiǎng juǎnrù zhè chǎng zhēngchǎo.",
+        "arti": "Dia tidak mau terseret ke dalam pertengkaran ini."
+      }
+    },
+    {
+      "hanzi": "蔓延",
+      "pinyin": "mànyán",
+      "arti": "menjalar",
+      "contoh": {
+        "hanzi": "大火很快蔓延开了。",
+        "pinyin": "Dàhuǒ hěn kuài mànyán kāi le.",
+        "arti": "Api besar cepat menjalar."
+      },
+      "audio": "kata/8513-5ef6"
+    },
+    {
+      "hanzi": "磨合",
+      "pinyin": "móhé",
+      "arti": "saling menyesuaikan diri",
+      "contoh": {
+        "hanzi": "新队员需要时间磨合。",
+        "pinyin": "Xīn duìyuán xūyào shíjiān móhé.",
+        "arti": "Anggota tim baru perlu waktu untuk saling menyesuaikan diri."
+      }
+    },
+    {
+      "hanzi": "内在",
+      "pinyin": "nèizài",
+      "arti": "yang ada di dalam diri",
+      "contoh": {
+        "hanzi": "内在的美更重要。",
+        "pinyin": "Nèizài de měi gèng zhòngyào.",
+        "arti": "Keindahan di dalam diri lebih penting."
+      },
+      "audio": "kata/5185-5728"
+    },
+    {
+      "hanzi": "纽带",
+      "pinyin": "niǔdài",
+      "arti": "tali pengikat",
+      "contoh": {
+        "hanzi": "孩子是夫妻之间的纽带。",
+        "pinyin": "Háizi shì fūqī zhījiān de niǔdài.",
+        "arti": "Anak adalah tali pengikat suami istri."
+      }
+    },
+    {
+      "hanzi": "牵扯",
+      "pinyin": "qiānchě",
+      "arti": "menyangkut-nyangkutkan",
+      "contoh": {
+        "hanzi": "这件事牵扯到很多人。",
+        "pinyin": "Zhè jiàn shì qiānchě dào hěn duō rén.",
+        "arti": "Hal ini menyangkut banyak orang."
+      },
+      "audio": "kata/7275-626f"
+    },
+    {
+      "hanzi": "牵涉",
+      "pinyin": "qiānshè",
+      "arti": "melibatkan (pihak lain)",
+      "contoh": {
+        "hanzi": "这个案子牵涉两家公司。",
+        "pinyin": "Zhè gè ànzi qiānshè liǎng jiā gōngsī.",
+        "arti": "Kasus ini melibatkan dua perusahaan."
+      }
+    },
+    {
+      "hanzi": "人造",
+      "pinyin": "rénzào",
+      "arti": "buatan manusia",
+      "contoh": {
+        "hanzi": "这是一个人造湖。",
+        "pinyin": "Zhè shì yí gè rénzào hú.",
+        "arti": "Ini danau buatan manusia."
+      },
+      "audio": "kata/4eba-9020"
+    },
+    {
+      "hanzi": "枢纽",
+      "pinyin": "shūniǔ",
+      "arti": "simpul penghubung",
+      "contoh": {
+        "hanzi": "这座城市是交通枢纽。",
+        "pinyin": "Zhè zuò chéngshì shì jiāotōng shūniǔ.",
+        "arti": "Kota ini simpul penghubung transportasi."
+      }
+    },
+    {
+      "hanzi": "顺应",
+      "pinyin": "shùnyìng",
+      "arti": "menyesuaikan diri dengan (zaman)",
+      "contoh": {
+        "hanzi": "我们要顺应时代的变化。",
+        "pinyin": "Wǒmen yào shùnyìng shídài de biànhuà.",
+        "arti": "Kita harus menyesuaikan diri dengan perubahan zaman."
+      }
+    },
+    {
+      "hanzi": "所属",
+      "pinyin": "suǒshǔ",
+      "arti": "milik; tempat bernaung",
+      "contoh": {
+        "hanzi": "请写上你所属的部门。",
+        "pinyin": "Qǐng xiě shàng nǐ suǒshǔ de bùmén.",
+        "arti": "Tulislah bagian tempatmu bernaung."
+      },
+      "audio": "kata/6240-5c5e"
+    },
+    {
+      "hanzi": "外在",
+      "pinyin": "wàizài",
+      "arti": "yang tampak dari luar",
+      "contoh": {
+        "hanzi": "不要只看外在的东西。",
+        "pinyin": "Bú yào zhǐ kàn wàizài de dōngxi.",
+        "arti": "Jangan hanya melihat yang tampak dari luar."
+      }
+    },
+    {
+      "hanzi": "吻合",
+      "pinyin": "wěnhé",
+      "arti": "sama persis (keterangan)",
+      "contoh": {
+        "hanzi": "他说的跟事实吻合。",
+        "pinyin": "Tā shuō de gēn shìshí wěnhé.",
+        "arti": "Ucapannya sama persis dengan kenyataan."
+      }
+    },
+    {
+      "hanzi": "息息相关",
+      "pinyin": "xīxī-xiāngguān",
+      "arti": "berhubungan erat sekali",
+      "contoh": {
+        "hanzi": "环境跟每个人息息相关。",
+        "pinyin": "Huánjìng gēn měi gè rén xīxī-xiāngguān.",
+        "arti": "Lingkungan berhubungan erat sekali dengan setiap orang."
+      }
+    },
+    {
+      "hanzi": "相辅相成",
+      "pinyin": "xiāngfǔ-xiāngchéng",
+      "arti": "saling melengkapi",
+      "contoh": {
+        "hanzi": "听和说相辅相成。",
+        "pinyin": "Tīng hé shuō xiāngfǔ-xiāngchéng.",
+        "arti": "Menyimak dan berbicara saling melengkapi."
+      }
+    },
+    {
+      "hanzi": "依",
+      "pinyin": "yī",
+      "arti": "menurut; bersandar",
+      "contoh": {
+        "hanzi": "依我看，这个办法不错。",
+        "pinyin": "Yī wǒ kàn, zhè gè bànfǎ búcuò.",
+        "arti": "Menurut saya, cara ini bagus."
+      },
+      "audio": "suku/yi1"
+    },
+    {
+      "hanzi": "依附",
+      "pinyin": "yīfù",
+      "arti": "bergantung pada (yang kuat)",
+      "contoh": {
+        "hanzi": "她不想依附别人生活。",
+        "pinyin": "Tā bù xiǎng yīfù biérén shēnghuó.",
+        "arti": "Dia tidak mau hidup bergantung pada orang lain."
+      }
+    },
+    {
+      "hanzi": "依托",
+      "pinyin": "yītuō",
+      "arti": "bertumpu pada",
+      "contoh": {
+        "hanzi": "学校依托网络开了新课。",
+        "pinyin": "Xuéxiào yītuō wǎngluò kāi le xīn kè.",
+        "arti": "Sekolah membuka kelas baru dengan bertumpu pada internet."
+      }
+    }
+  ]
+}

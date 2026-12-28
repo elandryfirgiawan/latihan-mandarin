@@ -1,0 +1,322 @@
+{
+  "id": "derajat-kadar",
+  "judul": "Derajat dan kadar",
+  "ringkasan": "Sangat, semakin, dan sedikit saja.",
+  "tataBahasa": [
+    {
+      "judul": "Makin … makin … dengan 愈…愈",
+      "pola": "愈 + kata 1 + 愈 + kata 2",
+      "isi": "愈…愈 sama artinya dengan 越…越, tetapi lebih resmi. 愈加 dan 越发 dipakai sendiri, tanpa pasangan.",
+      "contoh": [
+        {
+          "hanzi": "风愈刮愈大。",
+          "pinyin": "Fēng yù guā yù dà.",
+          "arti": "Angin bertiup makin lama makin kencang."
+        },
+        {
+          "hanzi": "天气愈加冷了。",
+          "pinyin": "Tiānqì yùjiā lěng le.",
+          "arti": "Cuaca kian dingin."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "大肆",
+      "pinyin": "dàsì",
+      "arti": "secara besar-besaran (buruk)",
+      "contoh": {
+        "hanzi": "他们大肆宣传这种假药。",
+        "pinyin": "Tāmen dàsì xuānchuán zhè zhǒng jiǎ yào.",
+        "arti": "Mereka mempromosikan obat palsu itu secara besar-besaran."
+      },
+      "audio": "kata/5927-8086"
+    },
+    {
+      "hanzi": "大为",
+      "pinyin": "dàwéi",
+      "arti": "amat sangat",
+      "contoh": {
+        "hanzi": "听了这个消息，他大为吃惊。",
+        "pinyin": "Tīng le zhè gè xiāoxi, tā dàwéi chījīng.",
+        "arti": "Mendengar berita ini, dia amat sangat terkejut."
+      }
+    },
+    {
+      "hanzi": "分外",
+      "pinyin": "fènwài",
+      "arti": "terasa lebih",
+      "contoh": {
+        "hanzi": "今天的月亮分外圆。",
+        "pinyin": "Jīntiān de yuèliang fènwài yuán.",
+        "arti": "Bulan malam ini terasa lebih bulat."
+      },
+      "audio": "kata/5206-5916"
+    },
+    {
+      "hanzi": "极度",
+      "pinyin": "jídù",
+      "arti": "luar biasa (kadar)",
+      "contoh": {
+        "hanzi": "他工作了三天，极度疲劳。",
+        "pinyin": "Tā gōngzuò le sān tiān, jídù píláo.",
+        "arti": "Dia bekerja tiga hari dan luar biasa lelah."
+      },
+      "audio": "kata/6781-5ea6"
+    },
+    {
+      "hanzi": "急剧",
+      "pinyin": "jíjù",
+      "arti": "drastis",
+      "contoh": {
+        "hanzi": "天气急剧变化。",
+        "pinyin": "Tiānqì jíjù biànhuà.",
+        "arti": "Cuaca berubah drastis."
+      },
+      "audio": "kata/6025-5267"
+    },
+    {
+      "hanzi": "漫",
+      "pinyin": "màn",
+      "arti": "meluap; memenuhi",
+      "contoh": {
+        "hanzi": "河水漫过了小桥。",
+        "pinyin": "Héshuǐ màn guò le xiǎo qiáo.",
+        "arti": "Air sungai meluap melewati jembatan kecil."
+      },
+      "audio": "suku/man4"
+    },
+    {
+      "hanzi": "猛",
+      "pinyin": "měng",
+      "arti": "keras; kuat sekali",
+      "contoh": {
+        "hanzi": "风刮得很猛。",
+        "pinyin": "Fēng guā de hěn měng.",
+        "arti": "Angin bertiup sangat keras."
+      },
+      "audio": "suku/meng3"
+    },
+    {
+      "hanzi": "猛烈",
+      "pinyin": "měngliè",
+      "arti": "dahsyat",
+      "contoh": {
+        "hanzi": "昨晚的风非常猛烈。",
+        "pinyin": "Zuówǎn de fēng fēicháng měngliè.",
+        "arti": "Angin tadi malam sangat dahsyat."
+      },
+      "audio": "kata/731b-70c8"
+    },
+    {
+      "hanzi": "莫大",
+      "pinyin": "mòdà",
+      "arti": "terbesar; besar sekali",
+      "contoh": {
+        "hanzi": "得到您的帮助是我莫大的幸福。",
+        "pinyin": "Dédào nín de bāngzhù shì wǒ mòdà de xìngfú.",
+        "arti": "Mendapat bantuan Anda adalah kebahagiaan besar bagi saya."
+      }
+    },
+    {
+      "hanzi": "颇",
+      "pinyin": "pō",
+      "arti": "cukup; lumayan",
+      "contoh": {
+        "hanzi": "这本书颇有意思。",
+        "pinyin": "Zhè běn shū pō yǒu yìsi.",
+        "arti": "Buku ini cukup menarik."
+      },
+      "audio": "suku/po1"
+    },
+    {
+      "hanzi": "丝毫",
+      "pinyin": "sīháo",
+      "arti": "sedikit pun",
+      "contoh": {
+        "hanzi": "他丝毫不害怕。",
+        "pinyin": "Tā sīháo bú hàipà.",
+        "arti": "Dia tidak takut sedikit pun."
+      },
+      "audio": "kata/4e1d-6beb"
+    },
+    {
+      "hanzi": "通通",
+      "pinyin": "tōngtōng",
+      "arti": "semuanya tanpa sisa",
+      "contoh": {
+        "hanzi": "把旧衣服通通拿出来。",
+        "pinyin": "Bǎ jiù yīfu tōngtōng ná chūlái.",
+        "arti": "Keluarkan semua baju lama tanpa sisa."
+      }
+    },
+    {
+      "hanzi": "统统",
+      "pinyin": "tǒngtǒng",
+      "arti": "seluruhnya",
+      "contoh": {
+        "hanzi": "他把钱统统花光了。",
+        "pinyin": "Tā bǎ qián tǒngtǒng huā guāng le.",
+        "arti": "Dia menghabiskan seluruh uangnya."
+      },
+      "audio": "kata/7edf-7edf"
+    },
+    {
+      "hanzi": "迅猛",
+      "pinyin": "xùnměng",
+      "arti": "cepat dan kuat",
+      "contoh": {
+        "hanzi": "网络技术发展迅猛。",
+        "pinyin": "Wǎngluò jìshù fāzhǎn xùnměng.",
+        "arti": "Teknologi internet berkembang cepat dan kuat."
+      }
+    },
+    {
+      "hanzi": "要命",
+      "pinyin": "yàomìng",
+      "arti": "setengah mati",
+      "contoh": {
+        "hanzi": "今天热得要命。",
+        "pinyin": "Jīntiān rè de yàomìng.",
+        "arti": "Hari ini panasnya setengah mati."
+      },
+      "audio": "kata/8981-547d"
+    },
+    {
+      "hanzi": "尤为",
+      "pinyin": "yóuwéi",
+      "arti": "terutama; khususnya",
+      "contoh": {
+        "hanzi": "对孩子来说，睡眠尤为重要。",
+        "pinyin": "Duì háizi láishuō, shuìmián yóuwéi zhòngyào.",
+        "arti": "Bagi anak-anak, tidur khususnya penting."
+      }
+    },
+    {
+      "hanzi": "愈",
+      "pinyin": "yù",
+      "arti": "makin (tulis)",
+      "contoh": {
+        "hanzi": "雨愈下愈大。",
+        "pinyin": "Yǔ yù xià yù dà.",
+        "arti": "Hujan makin lama makin deras."
+      },
+      "audio": "suku/yu4"
+    },
+    {
+      "hanzi": "愈加",
+      "pinyin": "yùjiā",
+      "arti": "kian",
+      "contoh": {
+        "hanzi": "他的病愈加严重了。",
+        "pinyin": "Tā de bìng yùjiā yánzhòng le.",
+        "arti": "Penyakitnya kian parah."
+      }
+    },
+    {
+      "hanzi": "越发",
+      "pinyin": "yuèfā",
+      "arti": "semakin",
+      "contoh": {
+        "hanzi": "她越发漂亮了。",
+        "pinyin": "Tā yuèfā piàoliang le.",
+        "arti": "Dia semakin cantik."
+      }
+    },
+    {
+      "hanzi": "着实",
+      "pinyin": "zhuóshí",
+      "arti": "benar-benar",
+      "contoh": {
+        "hanzi": "这件事着实让我吃惊。",
+        "pinyin": "Zhè jiàn shì zhuóshí ràng wǒ chījīng.",
+        "arti": "Hal ini benar-benar membuat saya terkejut."
+      }
+    },
+    {
+      "hanzi": "过量",
+      "pinyin": "guòliàng",
+      "arti": "berlebihan takarannya",
+      "contoh": {
+        "hanzi": "过量喝酒对身体不好。",
+        "pinyin": "Guòliàng hējiǔ duì shēntǐ bù hǎo.",
+        "arti": "Minum alkohol berlebihan tidak baik untuk tubuh."
+      }
+    },
+    {
+      "hanzi": "过头",
+      "pinyin": "guòtóu",
+      "arti": "kelewatan",
+      "contoh": {
+        "hanzi": "你这个玩笑开过头了。",
+        "pinyin": "Nǐ zhè gè wánxiào kāi guòtóu le.",
+        "arti": "Candaanmu ini kelewatan."
+      }
+    },
+    {
+      "hanzi": "适量",
+      "pinyin": "shìliàng",
+      "arti": "secukupnya",
+      "contoh": {
+        "hanzi": "请放适量的盐。",
+        "pinyin": "Qǐng fàng shìliàng de yán.",
+        "arti": "Masukkan garam secukupnya."
+      }
+    },
+    {
+      "hanzi": "轻微",
+      "pinyin": "qīngwēi",
+      "arti": "ringan (tidak parah)",
+      "contoh": {
+        "hanzi": "他只受了轻微的伤。",
+        "pinyin": "Tā zhǐ shòu le qīngwēi de shāng.",
+        "arti": "Dia hanya terluka ringan."
+      },
+      "audio": "kata/8f7b-5fae"
+    },
+    {
+      "hanzi": "微",
+      "pinyin": "wēi",
+      "arti": "kecil; tipis (tulis)",
+      "contoh": {
+        "hanzi": "她面带微笑。",
+        "pinyin": "Tā miàn dài wēi xiào.",
+        "arti": "Wajahnya tersenyum tipis."
+      },
+      "audio": "suku/wei1"
+    },
+    {
+      "hanzi": "微微",
+      "pinyin": "wēiwēi",
+      "arti": "agak; pelan",
+      "contoh": {
+        "hanzi": "他微微点了点头。",
+        "pinyin": "Tā wēiwēi diǎn le diǎn tóu.",
+        "arti": "Dia mengangguk pelan."
+      }
+    },
+    {
+      "hanzi": "微不足道",
+      "pinyin": "wēibùzúdào",
+      "arti": "tidak berarti (terlalu kecil)",
+      "contoh": {
+        "hanzi": "这点儿小事微不足道。",
+        "pinyin": "Zhè diǎnr xiǎo shì wēibùzúdào.",
+        "arti": "Hal kecil ini tidak berarti."
+      },
+      "audio": "kata/5fae-4e0d-8db3-9053"
+    },
+    {
+      "hanzi": "深切",
+      "pinyin": "shēnqiè",
+      "arti": "mendalam",
+      "contoh": {
+        "hanzi": "我们对您表示深切的感谢。",
+        "pinyin": "Wǒmen duì nín biǎoshì shēnqiè de gǎnxiè.",
+        "arti": "Kami menyampaikan terima kasih yang mendalam kepada Anda."
+      },
+      "audio": "kata/6df1-5207"
+    }
+  ]
+}

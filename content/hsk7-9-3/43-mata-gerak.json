@@ -1,0 +1,404 @@
+{
+  "id": "mata-gerak",
+  "judul": "Pandangan dan gerak tubuh",
+  "ringkasan": "Menatap, mengintai, dan bergerak.",
+  "tataBahasa": [
+    {
+      "judul": "Keadaan yang bertahan dengan 着",
+      "pola": "kata kerja + 着 + (benda)",
+      "isi": "着 menggambarkan posisi atau sikap tubuh yang bertahan. Bisa menjadi keterangan untuk kerja kedua.",
+      "contoh": [
+        {
+          "hanzi": "他皱着眉头看书。",
+          "pinyin": "Tā zhòu zhe méitóu kàn shū.",
+          "arti": "Dia membaca sambil mengerutkan alis."
+        },
+        {
+          "hanzi": "她垂着头坐着。",
+          "pinyin": "Tā chuí zhe tóu zuò zhe.",
+          "arti": "Dia duduk menundukkan kepala."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "察看",
+      "pinyin": "chákàn",
+      "arti": "memeriksa keadaan",
+      "contoh": {
+        "hanzi": "工人在察看机器。",
+        "pinyin": "Gōngrén zài chákàn jīqì.",
+        "arti": "Pekerja sedang memeriksa mesin."
+      }
+    },
+    {
+      "hanzi": "打量",
+      "pinyin": "dǎliang",
+      "arti": "mengamati dari atas ke bawah",
+      "contoh": {
+        "hanzi": "他打量了我一下。",
+        "pinyin": "Tā dǎliang le wǒ yíxià.",
+        "arti": "Dia mengamati saya dari atas ke bawah."
+      },
+      "audio": "kata/6253-91cf"
+    },
+    {
+      "hanzi": "东张西望",
+      "pinyin": "dōngzhāng-xīwàng",
+      "arti": "celingak-celinguk",
+      "contoh": {
+        "hanzi": "考试时不要东张西望。",
+        "pinyin": "Kǎoshì shí bú yào dōngzhāng-xīwàng.",
+        "arti": "Waktu ujian jangan celingak-celinguk."
+      }
+    },
+    {
+      "hanzi": "观望",
+      "pinyin": "guānwàng",
+      "arti": "menunggu sambil melihat keadaan",
+      "contoh": {
+        "hanzi": "很多人还在观望，没有买房。",
+        "pinyin": "Hěn duō rén hái zài guānwàng, méi yǒu mǎi fáng.",
+        "arti": "Banyak orang masih menunggu sambil melihat keadaan dan belum membeli rumah."
+      }
+    },
+    {
+      "hanzi": "聚精会神",
+      "pinyin": "jùjīng-huìshén",
+      "arti": "memusatkan perhatian penuh",
+      "contoh": {
+        "hanzi": "学生们聚精会神地听课。",
+        "pinyin": "Xuéshengmen jùjīng-huìshén de tīng kè.",
+        "arti": "Para siswa mendengarkan pelajaran dengan perhatian penuh."
+      },
+      "audio": "kata/805a-7cbe-4f1a-795e"
+    },
+    {
+      "hanzi": "瞄准",
+      "pinyin": "miáozhǔn",
+      "arti": "membidik",
+      "contoh": {
+        "hanzi": "他瞄准了目标。",
+        "pinyin": "Tā miáozhǔn le mùbiāo.",
+        "arti": "Dia membidik sasaran."
+      }
+    },
+    {
+      "hanzi": "目不转睛",
+      "pinyin": "mùbùzhuǎnjīng",
+      "arti": "menatap tanpa berkedip",
+      "contoh": {
+        "hanzi": "她目不转睛地看着屏幕。",
+        "pinyin": "Tā mùbùzhuǎnjīng de kàn zhe píngmù.",
+        "arti": "Dia menatap layar tanpa berkedip."
+      }
+    },
+    {
+      "hanzi": "神情",
+      "pinyin": "shénqíng",
+      "arti": "raut wajah",
+      "contoh": {
+        "hanzi": "他的神情很紧张。",
+        "pinyin": "Tā de shénqíng hěn jǐnzhāng.",
+        "arti": "Raut wajahnya tegang."
+      },
+      "audio": "kata/795e-60c5"
+    },
+    {
+      "hanzi": "神态",
+      "pinyin": "shéntài",
+      "arti": "pembawaan (ekspresi)",
+      "contoh": {
+        "hanzi": "画里的人神态自然。",
+        "pinyin": "Huà li de rén shéntài zìrán.",
+        "arti": "Orang dalam lukisan itu tampak alami."
+      },
+      "audio": "kata/795e-6001"
+    },
+    {
+      "hanzi": "视线",
+      "pinyin": "shìxiàn",
+      "arti": "garis pandang",
+      "contoh": {
+        "hanzi": "大树挡住了我的视线。",
+        "pinyin": "Dàshù dǎng zhù le wǒ de shìxiàn.",
+        "arti": "Pohon besar menghalangi pandangan saya."
+      },
+      "audio": "kata/89c6-7ebf"
+    },
+    {
+      "hanzi": "围观",
+      "pinyin": "wéiguān",
+      "arti": "menonton berkerumun",
+      "contoh": {
+        "hanzi": "很多人围观这场事故。",
+        "pinyin": "Hěn duō rén wéiguān zhè chǎng shìgù.",
+        "arti": "Banyak orang berkerumun menonton kecelakaan ini."
+      }
+    },
+    {
+      "hanzi": "眼色",
+      "pinyin": "yǎnsè",
+      "arti": "isyarat mata",
+      "contoh": {
+        "hanzi": "妈妈给我使了个眼色。",
+        "pinyin": "Māma gěi wǒ shǐ le gè yǎnsè.",
+        "arti": "Ibu memberi saya isyarat mata."
+      },
+      "audio": "kata/773c-8272"
+    },
+    {
+      "hanzi": "眼神",
+      "pinyin": "yǎnshén",
+      "arti": "sorot mata",
+      "contoh": {
+        "hanzi": "孩子的眼神很可爱。",
+        "pinyin": "Háizi de yǎnshén hěn kě'ài.",
+        "arti": "Sorot mata anak itu lucu."
+      },
+      "audio": "kata/773c-795e"
+    },
+    {
+      "hanzi": "直视",
+      "pinyin": "zhíshì",
+      "arti": "menatap lurus",
+      "contoh": {
+        "hanzi": "他不敢直视我的眼睛。",
+        "pinyin": "Tā bù gǎn zhíshì wǒ de yǎnjing.",
+        "arti": "Dia tidak berani menatap mata saya."
+      }
+    },
+    {
+      "hanzi": "驻足",
+      "pinyin": "zhùzú",
+      "arti": "berhenti sejenak (untuk melihat)",
+      "contoh": {
+        "hanzi": "游客们驻足拍照。",
+        "pinyin": "Yóukèmen zhùzú pāizhào.",
+        "arti": "Para wisatawan berhenti sejenak untuk memotret."
+      }
+    },
+    {
+      "hanzi": "纵观",
+      "pinyin": "zòngguān",
+      "arti": "meninjau secara menyeluruh",
+      "contoh": {
+        "hanzi": "纵观历史，和平最重要。",
+        "pinyin": "Zòngguān lìshǐ, hépíng zuì zhòngyào.",
+        "arti": "Meninjau seluruh sejarah, perdamaianlah yang terpenting."
+      }
+    },
+    {
+      "hanzi": "左顾右盼",
+      "pinyin": "zuǒgù-yòupàn",
+      "arti": "melirik kiri kanan",
+      "contoh": {
+        "hanzi": "他站在路口左顾右盼。",
+        "pinyin": "Tā zhàn zài lùkǒu zuǒgù-yòupàn.",
+        "arti": "Dia berdiri di persimpangan melirik kiri kanan."
+      }
+    },
+    {
+      "hanzi": "挨",
+      "pinyin": "āi",
+      "arti": "berdekatan; bersebelahan",
+      "contoh": {
+        "hanzi": "我家挨着学校。",
+        "pinyin": "Wǒ jiā āi zhe xuéxiào.",
+        "arti": "Rumah saya bersebelahan dengan sekolah."
+      },
+      "audio": "suku/ai1"
+    },
+    {
+      "hanzi": "憋",
+      "pinyin": "biē",
+      "arti": "menahan (napas, tawa)",
+      "contoh": {
+        "hanzi": "他憋住笑，没说话。",
+        "pinyin": "Tā biē zhù xiào, méi shuōhuà.",
+        "arti": "Dia menahan tawa dan tidak bicara."
+      },
+      "audio": "suku/bie1"
+    },
+    {
+      "hanzi": "出手",
+      "pinyin": "chūshǒu",
+      "arti": "turun tangan; menjual barang",
+      "contoh": {
+        "hanzi": "看到朋友有难处，他马上出手帮忙。",
+        "pinyin": "Kàndào péngyou yǒu nánchù, tā mǎshàng chūshǒu bāngmáng.",
+        "arti": "Melihat temannya susah, dia segera turun tangan."
+      }
+    },
+    {
+      "hanzi": "垂",
+      "pinyin": "chuí",
+      "arti": "terjuntai; menundukkan",
+      "contoh": {
+        "hanzi": "她垂着头不说话。",
+        "pinyin": "Tā chuí zhe tóu bù shuōhuà.",
+        "arti": "Dia menundukkan kepala tanpa bicara."
+      },
+      "audio": "suku/chui2"
+    },
+    {
+      "hanzi": "点火",
+      "pinyin": "diǎnhuǒ",
+      "arti": "menyalakan api",
+      "contoh": {
+        "hanzi": "这里不能点火。",
+        "pinyin": "Zhèlǐ bù néng diǎnhuǒ.",
+        "arti": "Di sini tidak boleh menyalakan api."
+      },
+      "audio": "kata/70b9-706b"
+    },
+    {
+      "hanzi": "耳光",
+      "pinyin": "ěrguāng",
+      "arti": "tamparan",
+      "contoh": {
+        "hanzi": "她打了他一个耳光。",
+        "pinyin": "Tā dǎ le tā yí gè ěrguāng.",
+        "arti": "Dia menamparnya."
+      }
+    },
+    {
+      "hanzi": "俯首",
+      "pinyin": "fǔshǒu",
+      "arti": "membungkuk tunduk",
+      "contoh": {
+        "hanzi": "他从不向困难俯首。",
+        "pinyin": "Tā cóng bú xiàng kùnnan fǔshǒu.",
+        "arti": "Dia tidak pernah tunduk pada kesulitan."
+      }
+    },
+    {
+      "hanzi": "呵",
+      "pinyin": "hē",
+      "arti": "meniupkan napas hangat",
+      "contoh": {
+        "hanzi": "天太冷了，他往手上呵气。",
+        "pinyin": "Tiān tài lěng le, tā wǎng shǒu shang hē qì.",
+        "arti": "Udara terlalu dingin, dia meniupkan napas hangat ke tangannya."
+      },
+      "audio": "suku/he1"
+    },
+    {
+      "hanzi": "怀抱",
+      "pinyin": "huáibào",
+      "arti": "pelukan; mendekap",
+      "contoh": {
+        "hanzi": "孩子在妈妈的怀抱里睡着了。",
+        "pinyin": "Háizi zài māma de huáibào li shuì zháo le.",
+        "arti": "Anak itu tertidur dalam pelukan ibunya."
+      }
+    },
+    {
+      "hanzi": "晃",
+      "pinyin": "huǎng",
+      "arti": "menyilaukan",
+      "contoh": {
+        "hanzi": "灯光晃得我睁不开眼。",
+        "pinyin": "Dēngguāng huǎng de wǒ zhēng bù kāi yǎn.",
+        "arti": "Cahaya lampu menyilaukan sampai saya tidak bisa membuka mata."
+      },
+      "audio": "suku/huang3"
+    },
+    {
+      "hanzi": "晃荡",
+      "pinyin": "huàngdang",
+      "arti": "terombang-ambing",
+      "contoh": {
+        "hanzi": "小船在水上晃荡。",
+        "pinyin": "Xiǎo chuán zài shuǐ shang huàngdang.",
+        "arti": "Perahu kecil terombang-ambing di air."
+      }
+    },
+    {
+      "hanzi": "架势",
+      "pinyin": "jiàshi",
+      "arti": "pose; gelagat",
+      "contoh": {
+        "hanzi": "他摆出了打架的架势。",
+        "pinyin": "Tā bǎi chū le dǎjià de jiàshi.",
+        "arti": "Dia memasang pose hendak berkelahi."
+      }
+    },
+    {
+      "hanzi": "两手",
+      "pinyin": "liǎngshǒu",
+      "arti": "kedua tangan; dua keahlian",
+      "contoh": {
+        "hanzi": "他两手拿着东西。",
+        "pinyin": "Tā liǎngshǒu ná zhe dōngxi.",
+        "arti": "Dia membawa barang dengan kedua tangan."
+      },
+      "audio": "kata/4e24-624b"
+    },
+    {
+      "hanzi": "手头",
+      "pinyin": "shǒutóu",
+      "arti": "di tangan; keuangan pribadi",
+      "contoh": {
+        "hanzi": "我手头有很多工作。",
+        "pinyin": "Wǒ shǒutóu yǒu hěn duō gōngzuò.",
+        "arti": "Saya punya banyak pekerjaan di tangan."
+      }
+    },
+    {
+      "hanzi": "卧",
+      "pinyin": "wò",
+      "arti": "berbaring",
+      "contoh": {
+        "hanzi": "猫卧在沙发上。",
+        "pinyin": "Māo wò zài shāfā shang.",
+        "arti": "Kucing berbaring di sofa."
+      },
+      "audio": "suku/wo4"
+    },
+    {
+      "hanzi": "下手",
+      "pinyin": "xiàshǒu",
+      "arti": "bertindak; mulai mengerjakan",
+      "contoh": {
+        "hanzi": "这么多事，我不知道从哪儿下手。",
+        "pinyin": "Zhème duō shì, wǒ bù zhīdào cóng nǎr xiàshǒu.",
+        "arti": "Urusannya sebanyak ini, saya tidak tahu mulai dari mana."
+      }
+    },
+    {
+      "hanzi": "削",
+      "pinyin": "xiāo",
+      "arti": "mengupas (dengan pisau)",
+      "contoh": {
+        "hanzi": "妈妈在削苹果。",
+        "pinyin": "Māma zài xiāo píngguǒ.",
+        "arti": "Ibu sedang mengupas apel."
+      },
+      "audio": "suku/xiao1"
+    },
+    {
+      "hanzi": "皱",
+      "pinyin": "zhòu",
+      "arti": "mengerutkan",
+      "contoh": {
+        "hanzi": "他皱着眉头。",
+        "pinyin": "Tā zhòu zhe méitóu.",
+        "arti": "Dia mengerutkan alis."
+      },
+      "audio": "suku/zhou4"
+    },
+    {
+      "hanzi": "姿态",
+      "pinyin": "zītài",
+      "arti": "postur; sikap",
+      "contoh": {
+        "hanzi": "她跳舞的姿态很美。",
+        "pinyin": "Tā tiàowǔ de zītài hěn měi.",
+        "arti": "Posturnya saat menari sangat indah."
+      },
+      "audio": "kata/59ff-6001"
+    }
+  ]
+}

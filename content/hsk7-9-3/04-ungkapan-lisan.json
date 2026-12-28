@@ -1,0 +1,311 @@
+{
+  "id": "ungkapan-lisan",
+  "judul": "Ungkapan percakapan",
+  "ringkasan": "Mengapa repot, paling-paling, dan sekalian saja.",
+  "tataBahasa": [
+    {
+      "judul": "Buat apa dengan 何必 dan 何苦",
+      "pola": "何必 / 何苦 + kata kerja + 呢",
+      "isi": "何必 berarti tindakan itu tidak perlu. 何苦 menambahkan rasa kasihan, karena tindakan itu menyusahkan diri sendiri.",
+      "contoh": [
+        {
+          "hanzi": "这么晚了，何必出去呢？",
+          "pinyin": "Zhème wǎn le, hébì chūqù ne?",
+          "arti": "Sudah selarut ini, buat apa keluar?"
+        },
+        {
+          "hanzi": "你何苦天天熬夜呢？",
+          "pinyin": "Nǐ hékǔ tiāntiān áoyè ne?",
+          "arti": "Mengapa kamu menyiksa diri begadang setiap hari?"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "罢了",
+      "pinyin": "bàle",
+      "arti": "hanya itu saja",
+      "contoh": {
+        "hanzi": "别生气，他开玩笑罢了。",
+        "pinyin": "Bié shēngqì, tā kāi wánxiào bàle.",
+        "arti": "Jangan marah, dia hanya bercanda."
+      }
+    },
+    {
+      "hanzi": "大不了",
+      "pinyin": "dàbuliǎo",
+      "arti": "paling-paling",
+      "contoh": {
+        "hanzi": "大不了我们明天再来一次。",
+        "pinyin": "Dàbuliǎo wǒmen míngtiān zài lái yí cì.",
+        "arti": "Paling-paling besok kita datang sekali lagi."
+      }
+    },
+    {
+      "hanzi": "对得起",
+      "pinyin": "duìdeqǐ",
+      "arti": "tidak mengecewakan",
+      "contoh": {
+        "hanzi": "你要努力，才对得起父母。",
+        "pinyin": "Nǐ yào nǔlì, cái duìdeqǐ fùmǔ.",
+        "arti": "Kamu harus berusaha supaya tidak mengecewakan orang tua."
+      },
+      "audio": "kata/5bf9-5f97-8d77"
+    },
+    {
+      "hanzi": "而已",
+      "pinyin": "éryǐ",
+      "arti": "sekadar; saja",
+      "contoh": {
+        "hanzi": "我只是问问而已。",
+        "pinyin": "Wǒ zhǐ shì wèn wèn éryǐ.",
+        "arti": "Saya sekadar bertanya saja."
+      },
+      "audio": "kata/800c-5df2"
+    },
+    {
+      "hanzi": "姑且",
+      "pinyin": "gūqiě",
+      "arti": "untuk sementara (lisan)",
+      "contoh": {
+        "hanzi": "你姑且先住在我这儿。",
+        "pinyin": "Nǐ gūqiě xiān zhù zài wǒ zhèr.",
+        "arti": "Untuk sementara tinggallah dulu di tempat saya."
+      },
+      "audio": "kata/59d1-4e14"
+    },
+    {
+      "hanzi": "管用",
+      "pinyin": "guǎnyòng",
+      "arti": "manjur",
+      "contoh": {
+        "hanzi": "这个办法很管用。",
+        "pinyin": "Zhè gè bànfǎ hěn guǎnyòng.",
+        "arti": "Cara ini manjur."
+      }
+    },
+    {
+      "hanzi": "过不去",
+      "pinyin": "guòbuqù",
+      "arti": "menyusahkan; tidak bisa lewat",
+      "contoh": {
+        "hanzi": "你为什么总跟我过不去？",
+        "pinyin": "Nǐ wèishénme zǒng gēn wǒ guòbuqù?",
+        "arti": "Mengapa kamu selalu menyusahkan saya?"
+      }
+    },
+    {
+      "hanzi": "好歹",
+      "pinyin": "hǎodǎi",
+      "arti": "bagaimanapun juga",
+      "contoh": {
+        "hanzi": "你好歹吃一点儿吧。",
+        "pinyin": "Nǐ hǎodǎi chī yìdiǎnr ba.",
+        "arti": "Bagaimanapun juga, makanlah sedikit."
+      }
+    },
+    {
+      "hanzi": "好说",
+      "pinyin": "hǎoshuō",
+      "arti": "gampang diatur",
+      "contoh": {
+        "hanzi": "价钱好说，您先看东西。",
+        "pinyin": "Jiàqián hǎoshuō, nín xiān kàn dōngxi.",
+        "arti": "Harga gampang diatur, lihat dulu barangnya."
+      },
+      "audio": "kata/597d-8bf4"
+    },
+    {
+      "hanzi": "何",
+      "pinyin": "hé",
+      "arti": "apa (tulis)",
+      "contoh": {
+        "hanzi": "你是何时来的？",
+        "pinyin": "Nǐ shì hé shí lái de?",
+        "arti": "Kapan kamu datang?"
+      },
+      "audio": "suku/he2"
+    },
+    {
+      "hanzi": "何必",
+      "pinyin": "hébì",
+      "arti": "buat apa; tidak perlu",
+      "contoh": {
+        "hanzi": "这么近，何必坐车呢？",
+        "pinyin": "Zhème jìn, hébì zuò chē ne?",
+        "arti": "Sedekat ini, buat apa naik mobil?"
+      },
+      "audio": "kata/4f55-5fc5"
+    },
+    {
+      "hanzi": "何等",
+      "pinyin": "héděng",
+      "arti": "betapa",
+      "contoh": {
+        "hanzi": "这是何等重要的事！",
+        "pinyin": "Zhè shì héděng zhòngyào de shì!",
+        "arti": "Betapa pentingnya hal ini!"
+      },
+      "audio": "kata/4f55-7b49"
+    },
+    {
+      "hanzi": "何苦",
+      "pinyin": "hékǔ",
+      "arti": "mengapa menyusahkan diri",
+      "contoh": {
+        "hanzi": "你何苦为小事生气呢？",
+        "pinyin": "Nǐ hékǔ wèi xiǎo shì shēngqì ne?",
+        "arti": "Mengapa menyusahkan diri dengan marah karena hal kecil?"
+      }
+    },
+    {
+      "hanzi": "何止",
+      "pinyin": "hézhǐ",
+      "arti": "jauh lebih dari sekadar",
+      "contoh": {
+        "hanzi": "他会的何止两种语言！",
+        "pinyin": "Tā huì de hézhǐ liǎng zhǒng yǔyán!",
+        "arti": "Bahasa yang dia kuasai jauh lebih dari dua!"
+      }
+    },
+    {
+      "hanzi": "可不是",
+      "pinyin": "kěbúshi",
+      "arti": "benar sekali",
+      "contoh": {
+        "hanzi": "“今天真热！”“可不是，我都不想出门。”",
+        "pinyin": "“Jīntiān zhēn rè!” “Kěbúshi, wǒ dōu bù xiǎng chūmén.”",
+        "arti": "“Hari ini panas sekali!” “Benar sekali, saya sampai tidak mau keluar.”"
+      },
+      "audio": "kata/53ef-4e0d-662f"
+    },
+    {
+      "hanzi": "懒得",
+      "pinyin": "lǎnde",
+      "arti": "malas untuk",
+      "contoh": {
+        "hanzi": "太晚了，我懒得做饭。",
+        "pinyin": "Tài wǎn le, wǒ lǎnde zuò fàn.",
+        "arti": "Sudah terlalu malam, saya malas memasak."
+      }
+    },
+    {
+      "hanzi": "莫非",
+      "pinyin": "mòfēi",
+      "arti": "jangan-jangan",
+      "contoh": {
+        "hanzi": "他没接电话，莫非睡着了？",
+        "pinyin": "Tā méi jiē diànhuà, mòfēi shuì zháo le?",
+        "arti": "Dia tidak mengangkat telepon, jangan-jangan sudah tidur?"
+      }
+    },
+    {
+      "hanzi": "偏偏",
+      "pinyin": "piānpiān",
+      "arti": "justru",
+      "contoh": {
+        "hanzi": "我要出门，偏偏下雨了。",
+        "pinyin": "Wǒ yào chūmén, piānpiān xià yǔ le.",
+        "arti": "Saya mau keluar, justru turun hujan."
+      },
+      "audio": "kata/504f-504f"
+    },
+    {
+      "hanzi": "说不上",
+      "pinyin": "shuōbushàng",
+      "arti": "tidak bisa dibilang",
+      "contoh": {
+        "hanzi": "这个菜说不上好吃。",
+        "pinyin": "Zhè gè cài shuōbushàng hǎochī.",
+        "arti": "Masakan ini tidak bisa dibilang enak."
+      }
+    },
+    {
+      "hanzi": "索性",
+      "pinyin": "suǒxìng",
+      "arti": "sekalian saja",
+      "contoh": {
+        "hanzi": "雨这么大，索性不去了。",
+        "pinyin": "Yǔ zhème dà, suǒxìng bú qù le.",
+        "arti": "Hujannya sederas ini, sekalian saja tidak pergi."
+      },
+      "audio": "kata/7d22-6027"
+    },
+    {
+      "hanzi": "唯独",
+      "pinyin": "wéidú",
+      "arti": "cuma; satu-satunya",
+      "contoh": {
+        "hanzi": "他什么都吃，唯独不吃鱼。",
+        "pinyin": "Tā shénme dōu chī, wéidú bù chī yú.",
+        "arti": "Dia makan apa saja, cuma ikan yang tidak."
+      }
+    },
+    {
+      "hanzi": "现成",
+      "pinyin": "xiànchéng",
+      "arti": "sudah jadi; siap pakai",
+      "contoh": {
+        "hanzi": "家里有现成的饭，快吃吧。",
+        "pinyin": "Jiā li yǒu xiànchéng de fàn, kuài chī ba.",
+        "arti": "Di rumah ada nasi yang sudah jadi, cepat makan."
+      },
+      "audio": "kata/73b0-6210"
+    },
+    {
+      "hanzi": "休想",
+      "pinyin": "xiūxiǎng",
+      "arti": "jangan harap",
+      "contoh": {
+        "hanzi": "你休想骗我！",
+        "pinyin": "Nǐ xiūxiǎng piàn wǒ!",
+        "arti": "Jangan harap bisa menipu saya!"
+      }
+    },
+    {
+      "hanzi": "暂且",
+      "pinyin": "zànqiě",
+      "arti": "sementara ini",
+      "contoh": {
+        "hanzi": "这件事暂且不谈。",
+        "pinyin": "Zhè jiàn shì zànqiě bù tán.",
+        "arti": "Hal ini sementara tidak kita bicarakan."
+      },
+      "audio": "kata/6682-4e14"
+    },
+    {
+      "hanzi": "只管",
+      "pinyin": "zhǐguǎn",
+      "arti": "silakan saja",
+      "contoh": {
+        "hanzi": "有问题只管问我。",
+        "pinyin": "Yǒu wèntí zhǐguǎn wèn wǒ.",
+        "arti": "Kalau ada pertanyaan, silakan saja tanya saya."
+      },
+      "audio": "kata/53ea-7ba1"
+    },
+    {
+      "hanzi": "终究",
+      "pinyin": "zhōngjiū",
+      "arti": "biar bagaimanapun",
+      "contoh": {
+        "hanzi": "他终究还是个孩子。",
+        "pinyin": "Tā zhōngjiū hái shì gè háizi.",
+        "arti": "Biar bagaimanapun, dia masih anak-anak."
+      },
+      "audio": "kata/7ec8-7a76"
+    },
+    {
+      "hanzi": "真是",
+      "pinyin": "zhēnshi",
+      "arti": "sungguh; keterlaluan",
+      "contoh": {
+        "hanzi": "你真是，怎么又忘了！",
+        "pinyin": "Nǐ zhēnshi, zěnme yòu wàng le!",
+        "arti": "Kamu ini sungguh, kok lupa lagi!"
+      },
+      "audio": "kata/771f-662f"
+    }
+  ]
+}

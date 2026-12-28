@@ -1,0 +1,248 @@
+{
+  "id": "idiom-banyak-ragam",
+  "judul": "Idiom jumlah dan ragam",
+  "ringkasan": "Di mana-mana, beraneka rupa, dan makin menjadi.",
+  "tataBahasa": [
+    {
+      "judul": "Makin hari makin dengan 与日俱增",
+      "pola": "subjek + 与日俱增 / 层出不穷",
+      "isi": "Idiom ini langsung menjadi predikat, tanpa 很 dan tanpa objek. Subjeknya biasanya benda abstrak.",
+      "contoh": [
+        {
+          "hanzi": "他的信心与日俱增。",
+          "pinyin": "Tā de xìnxīn yǔrì-jùzēng.",
+          "arti": "Keyakinannya bertambah hari demi hari."
+        },
+        {
+          "hanzi": "新产品层出不穷。",
+          "pinyin": "Xīn chǎnpǐn céngchū-bùqióng.",
+          "arti": "Produk baru bermunculan tanpa henti."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "挨家挨户",
+      "pinyin": "āijiā-āihù",
+      "arti": "dari rumah ke rumah",
+      "contoh": {
+        "hanzi": "他们挨家挨户地送报纸。",
+        "pinyin": "Tāmen āijiā-āihù de sòng bàozhǐ.",
+        "arti": "Mereka mengantar koran dari rumah ke rumah."
+      }
+    },
+    {
+      "hanzi": "包罗万象",
+      "pinyin": "bāoluó-wànxiàng",
+      "arti": "mencakup segala hal",
+      "contoh": {
+        "hanzi": "博物馆里的东西包罗万象。",
+        "pinyin": "Bówùguǎn li de dōngxi bāoluó-wànxiàng.",
+        "arti": "Isi museum mencakup segala hal."
+      }
+    },
+    {
+      "hanzi": "比比皆是",
+      "pinyin": "bǐbǐ-jiēshì",
+      "arti": "ada di mana-mana",
+      "contoh": {
+        "hanzi": "这种商店在上海比比皆是。",
+        "pinyin": "Zhè zhǒng shāngdiàn zài Shànghǎi bǐbǐ-jiēshì.",
+        "arti": "Toko seperti ini ada di mana-mana di Shanghai."
+      }
+    },
+    {
+      "hanzi": "层出不穷",
+      "pinyin": "céngchū-bùqióng",
+      "arti": "bermunculan tanpa henti",
+      "contoh": {
+        "hanzi": "新问题层出不穷。",
+        "pinyin": "Xīn wèntí céngchū-bùqióng.",
+        "arti": "Masalah baru bermunculan tanpa henti."
+      },
+      "audio": "kata/5c42-51fa-4e0d-7a77"
+    },
+    {
+      "hanzi": "此起彼伏",
+      "pinyin": "cǐqǐ-bǐfú",
+      "arti": "bersahut-sahutan",
+      "contoh": {
+        "hanzi": "歌声此起彼伏。",
+        "pinyin": "Gēshēng cǐqǐ-bǐfú.",
+        "arti": "Nyanyian bersahut-sahutan."
+      }
+    },
+    {
+      "hanzi": "错综复杂",
+      "pinyin": "cuòzōng-fùzá",
+      "arti": "ruwet dan berjalin",
+      "contoh": {
+        "hanzi": "他们的关系错综复杂。",
+        "pinyin": "Tāmen de guānxì cuòzōng-fùzá.",
+        "arti": "Hubungan mereka ruwet dan berjalin."
+      }
+    },
+    {
+      "hanzi": "千变万化",
+      "pinyin": "qiānbiàn-wànhuà",
+      "arti": "berubah tak terhitung",
+      "contoh": {
+        "hanzi": "天上的云千变万化。",
+        "pinyin": "Tiān shang de yún qiānbiàn-wànhuà.",
+        "arti": "Awan di langit berubah tak terhitung."
+      }
+    },
+    {
+      "hanzi": "千姿百态",
+      "pinyin": "qiānzī-bǎitài",
+      "arti": "beraneka bentuk dan gaya",
+      "contoh": {
+        "hanzi": "山上的石头千姿百态。",
+        "pinyin": "Shān shang de shítou qiānzī-bǎitài.",
+        "arti": "Batu di gunung beraneka bentuk."
+      }
+    },
+    {
+      "hanzi": "变幻莫测",
+      "pinyin": "biànhuàn-mòcè",
+      "arti": "berubah tak terduga",
+      "contoh": {
+        "hanzi": "山里的天气变幻莫测。",
+        "pinyin": "Shān li de tiānqì biànhuàn-mòcè.",
+        "arti": "Cuaca di gunung berubah tak terduga."
+      }
+    },
+    {
+      "hanzi": "四面八方",
+      "pinyin": "sìmiàn-bāfāng",
+      "arti": "segala arah",
+      "contoh": {
+        "hanzi": "人们从四面八方来到这里。",
+        "pinyin": "Rénmen cóng sìmiàn-bāfāng láidào zhèlǐ.",
+        "arti": "Orang datang ke sini dari segala arah."
+      },
+      "audio": "kata/56db-9762-516b-65b9"
+    },
+    {
+      "hanzi": "随处可见",
+      "pinyin": "suíchù kě jiàn",
+      "arti": "mudah dijumpai",
+      "contoh": {
+        "hanzi": "在这里，自行车随处可见。",
+        "pinyin": "Zài zhèlǐ, zìxíngchē suíchù kě jiàn.",
+        "arti": "Di sini sepeda mudah dijumpai."
+      }
+    },
+    {
+      "hanzi": "随时随地",
+      "pinyin": "suíshí-suídì",
+      "arti": "kapan saja di mana saja",
+      "contoh": {
+        "hanzi": "有了手机，随时随地都能学习。",
+        "pinyin": "Yǒu le shǒujī, suíshí-suídì dōu néng xuéxí.",
+        "arti": "Dengan ponsel, bisa belajar kapan saja di mana saja."
+      }
+    },
+    {
+      "hanzi": "熙熙攘攘",
+      "pinyin": "xīxī-rǎngrǎng",
+      "arti": "hiruk pikuk",
+      "contoh": {
+        "hanzi": "街上的人熙熙攘攘。",
+        "pinyin": "Jiē shang de rén xīxī-rǎngrǎng.",
+        "arti": "Orang di jalan hiruk pikuk."
+      }
+    },
+    {
+      "hanzi": "形形色色",
+      "pinyin": "xíngxíngsèsè",
+      "arti": "bermacam-macam orang",
+      "contoh": {
+        "hanzi": "他见过形形色色的人。",
+        "pinyin": "Tā jiàn guo xíngxíngsèsè de rén.",
+        "arti": "Dia pernah bertemu bermacam-macam orang."
+      }
+    },
+    {
+      "hanzi": "应有尽有",
+      "pinyin": "yīngyǒu-jìnyǒu",
+      "arti": "segala yang dibutuhkan ada",
+      "contoh": {
+        "hanzi": "超市里的商品应有尽有。",
+        "pinyin": "Chāoshìlǐ de shāngpǐn yīngyǒu-jìnyǒu.",
+        "arti": "Di supermarket, segala barang yang dibutuhkan ada."
+      }
+    },
+    {
+      "hanzi": "与日俱增",
+      "pinyin": "yǔrì-jùzēng",
+      "arti": "bertambah hari demi hari",
+      "contoh": {
+        "hanzi": "他的压力与日俱增。",
+        "pinyin": "Tā de yālì yǔrì-jùzēng.",
+        "arti": "Tekanannya bertambah hari demi hari."
+      }
+    },
+    {
+      "hanzi": "愈演愈烈",
+      "pinyin": "yùyǎn-yùliè",
+      "arti": "makin menjadi-jadi",
+      "contoh": {
+        "hanzi": "两家公司的竞争愈演愈烈。",
+        "pinyin": "Liǎng jiā gōngsī de jìngzhēng yùyǎn-yùliè.",
+        "arti": "Persaingan kedua perusahaan makin menjadi-jadi."
+      }
+    },
+    {
+      "hanzi": "翻天覆地",
+      "pinyin": "fāntiān-fùdì",
+      "arti": "perubahan total",
+      "contoh": {
+        "hanzi": "家乡发生了翻天覆地的变化。",
+        "pinyin": "Jiāxiāng fāshēng le fāntiān-fùdì de biànhuà.",
+        "arti": "Kampung halaman mengalami perubahan total."
+      }
+    },
+    {
+      "hanzi": "面目全非",
+      "pinyin": "miànmù-quánfēi",
+      "arti": "berubah sampai tidak dikenali",
+      "contoh": {
+        "hanzi": "老街已经面目全非了。",
+        "pinyin": "Lǎo jiē yǐjīng miànmù-quánfēi le.",
+        "arti": "Jalan lama sudah berubah sampai tidak dikenali."
+      }
+    },
+    {
+      "hanzi": "远近闻名",
+      "pinyin": "yuǎnjìn-wénmíng",
+      "arti": "terkenal ke mana-mana",
+      "contoh": {
+        "hanzi": "这家饭馆远近闻名。",
+        "pinyin": "Zhè jiā fànguǎn yuǎnjìn-wénmíng.",
+        "arti": "Rumah makan ini terkenal ke mana-mana."
+      }
+    },
+    {
+      "hanzi": "势不可当",
+      "pinyin": "shìbùkědāng",
+      "arti": "tak terbendung",
+      "contoh": {
+        "hanzi": "这支球队势不可当。",
+        "pinyin": "Zhè zhī qiúduì shìbùkědāng.",
+        "arti": "Tim ini tak terbendung."
+      }
+    },
+    {
+      "hanzi": "司空见惯",
+      "pinyin": "sīkōng-jiànguàn",
+      "arti": "sudah biasa dilihat",
+      "contoh": {
+        "hanzi": "堵车在这里司空见惯。",
+        "pinyin": "Dǔ chē zài zhèlǐ sīkōng-jiànguàn.",
+        "arti": "Kemacetan di sini sudah biasa dilihat."
+      }
+    }
+  ]
+}

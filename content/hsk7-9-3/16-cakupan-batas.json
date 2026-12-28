@@ -1,0 +1,267 @@
+{
+  "id": "cakupan-batas",
+  "judul": "Cakupan dan batas",
+  "ringkasan": "Sebagian, menyeluruh, dan ukuran.",
+  "tataBahasa": [
+    {
+      "judul": "Masih ada ruang dengan 余地",
+      "pola": "有 / 没 有 + kata kerja + 的 余地",
+      "isi": "余地 berarti ruang untuk berubah atau menawar. Kata kerjanya diletakkan sebelum 的.",
+      "contoh": [
+        {
+          "hanzi": "这件事没有商量的余地。",
+          "pinyin": "Zhè jiàn shì méi yǒu shāngliang de yúdì.",
+          "arti": "Hal ini tidak bisa ditawar."
+        },
+        {
+          "hanzi": "计划还有改变的余地。",
+          "pinyin": "Jìhuà hái yǒu gǎibiàn de yúdì.",
+          "arti": "Rencana masih bisa diubah."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "半边天",
+      "pinyin": "bànbiāntiān",
+      "arti": "setengah langit; peran perempuan",
+      "contoh": {
+        "hanzi": "人们说妇女能顶半边天。",
+        "pinyin": "Rénmen shuō fùnǚ néng dǐng bànbiāntiān.",
+        "arti": "Orang bilang perempuan mampu menopang setengah langit."
+      },
+      "audio": "kata/534a-8fb9-5929"
+    },
+    {
+      "hanzi": "侧重",
+      "pinyin": "cèzhòng",
+      "arti": "menitikberatkan",
+      "contoh": {
+        "hanzi": "这门课侧重口语。",
+        "pinyin": "Zhè mén kè cèzhòng kǒuyǔ.",
+        "arti": "Mata kuliah ini menitikberatkan percakapan."
+      }
+    },
+    {
+      "hanzi": "尺度",
+      "pinyin": "chǐdù",
+      "arti": "tolok ukur",
+      "contoh": {
+        "hanzi": "我们不能用一个尺度看所有人。",
+        "pinyin": "Wǒmen bù néng yòng yí gè chǐdù kàn suǒyǒu rén.",
+        "arti": "Kita tidak bisa menilai semua orang dengan satu tolok ukur."
+      }
+    },
+    {
+      "hanzi": "次要",
+      "pinyin": "cìyào",
+      "arti": "sekunder",
+      "contoh": {
+        "hanzi": "价钱是次要的，质量最重要。",
+        "pinyin": "Jiàqián shì cìyào de, zhìliàng zuì zhòngyào.",
+        "arti": "Harga itu sekunder, mutu yang terpenting."
+      },
+      "audio": "kata/6b21-8981"
+    },
+    {
+      "hanzi": "大体",
+      "pinyin": "dàtǐ",
+      "arti": "secara garis besar",
+      "contoh": {
+        "hanzi": "我大体同意你的看法。",
+        "pinyin": "Wǒ dàtǐ tóngyì nǐ de kànfǎ.",
+        "arti": "Saya secara garis besar setuju dengan pendapatmu."
+      },
+      "audio": "kata/5927-4f53"
+    },
+    {
+      "hanzi": "单方面",
+      "pinyin": "dānfāngmiàn",
+      "arti": "sepihak",
+      "contoh": {
+        "hanzi": "他单方面取消了合作。",
+        "pinyin": "Tā dānfāngmiàn qǔxiāo le hézuò.",
+        "arti": "Dia membatalkan kerja sama secara sepihak."
+      }
+    },
+    {
+      "hanzi": "档次",
+      "pinyin": "dàngcì",
+      "arti": "kelas; tingkatan mutu",
+      "contoh": {
+        "hanzi": "这家酒店的档次很高。",
+        "pinyin": "Zhè jiā jiǔdiàn de dàngcì hěn gāo.",
+        "arti": "Hotel ini kelasnya tinggi."
+      },
+      "audio": "kata/6863-6b21"
+    },
+    {
+      "hanzi": "底线",
+      "pinyin": "dǐxiàn",
+      "arti": "batas toleransi",
+      "contoh": {
+        "hanzi": "做人要有底线。",
+        "pinyin": "Zuò rén yào yǒu dǐxiàn.",
+        "arti": "Sebagai manusia harus punya batas."
+      }
+    },
+    {
+      "hanzi": "范畴",
+      "pinyin": "fànchóu",
+      "arti": "ranah",
+      "contoh": {
+        "hanzi": "这个问题属于经济范畴。",
+        "pinyin": "Zhè gè wèntí shǔyú jīngjì fànchóu.",
+        "arti": "Masalah ini termasuk ranah ekonomi."
+      },
+      "audio": "kata/8303-7574"
+    },
+    {
+      "hanzi": "概",
+      "pinyin": "gài",
+      "arti": "sama sekali (aturan); garis besar",
+      "contoh": {
+        "hanzi": "食品售出，概不退换。",
+        "pinyin": "Shípǐn shòuchū, gài bú tuìhuàn.",
+        "arti": "Makanan yang sudah dijual sama sekali tidak bisa ditukar."
+      },
+      "audio": "suku/gai4"
+    },
+    {
+      "hanzi": "级别",
+      "pinyin": "jíbié",
+      "arti": "tingkat jabatan",
+      "contoh": {
+        "hanzi": "他在公司的级别很高。",
+        "pinyin": "Tā zài gōngsī de jíbié hěn gāo.",
+        "arti": "Tingkat jabatannya di perusahaan tinggi."
+      },
+      "audio": "kata/7ea7-522b"
+    },
+    {
+      "hanzi": "极限",
+      "pinyin": "jíxiàn",
+      "arti": "batas maksimum",
+      "contoh": {
+        "hanzi": "他的体力到了极限。",
+        "pinyin": "Tā de tǐlì dào le jíxiàn.",
+        "arti": "Tenaganya sudah sampai batas maksimum."
+      },
+      "audio": "kata/6781-9650"
+    },
+    {
+      "hanzi": "居于",
+      "pinyin": "jūyú",
+      "arti": "menempati (posisi)",
+      "contoh": {
+        "hanzi": "他的成绩居于全班第一。",
+        "pinyin": "Tā de chéngjì jūyú quán bān dìyī.",
+        "arti": "Nilainya menempati posisi pertama di kelas."
+      }
+    },
+    {
+      "hanzi": "局部",
+      "pinyin": "júbù",
+      "arti": "bagian tertentu; lokal",
+      "contoh": {
+        "hanzi": "明天局部地区有雨。",
+        "pinyin": "Míngtiān júbù dìqū yǒu yǔ.",
+        "arti": "Besok ada hujan di wilayah tertentu."
+      },
+      "audio": "kata/5c40-90e8"
+    },
+    {
+      "hanzi": "跨度",
+      "pinyin": "kuàdù",
+      "arti": "rentang",
+      "contoh": {
+        "hanzi": "这部小说的时间跨度很大。",
+        "pinyin": "Zhè bù xiǎoshuō de shíjiān kuàdù hěn dà.",
+        "arti": "Rentang waktu novel ini sangat panjang."
+      }
+    },
+    {
+      "hanzi": "偏向",
+      "pinyin": "piānxiàng",
+      "arti": "condong ke; memihak",
+      "contoh": {
+        "hanzi": "妈妈总是偏向弟弟。",
+        "pinyin": "Māma zǒngshì piānxiàng dìdi.",
+        "arti": "Ibu selalu memihak adik."
+      },
+      "audio": "kata/504f-5411"
+    },
+    {
+      "hanzi": "区间",
+      "pinyin": "qūjiān",
+      "arti": "interval; ruas",
+      "contoh": {
+        "hanzi": "价格在这个区间里变化。",
+        "pinyin": "Jiàgé zài zhè gè qūjiān li biànhuà.",
+        "arti": "Harga berubah dalam interval ini."
+      }
+    },
+    {
+      "hanzi": "全方位",
+      "pinyin": "quánfāngwèi",
+      "arti": "dari segala arah",
+      "contoh": {
+        "hanzi": "学校为学生提供全方位的服务。",
+        "pinyin": "Xuéxiào wèi xuésheng tígōng quánfāngwèi de fúwù.",
+        "arti": "Sekolah memberi layanan yang menyeluruh dari segala segi kepada siswa."
+      }
+    },
+    {
+      "hanzi": "双重",
+      "pinyin": "shuāngchóng",
+      "arti": "ganda",
+      "contoh": {
+        "hanzi": "他有工作和家庭的双重压力。",
+        "pinyin": "Tā yǒu gōngzuò hé jiātíng de shuāngchóng yālì.",
+        "arti": "Dia menanggung tekanan ganda, pekerjaan dan keluarga."
+      }
+    },
+    {
+      "hanzi": "水准",
+      "pinyin": "shuǐzhǔn",
+      "arti": "standar mutu",
+      "contoh": {
+        "hanzi": "这次演出的水准很高。",
+        "pinyin": "Zhè cì yǎnchū de shuǐzhǔn hěn gāo.",
+        "arti": "Standar mutu pertunjukan ini tinggi."
+      }
+    },
+    {
+      "hanzi": "余地",
+      "pinyin": "yúdì",
+      "arti": "ruang gerak",
+      "contoh": {
+        "hanzi": "价钱还有商量的余地。",
+        "pinyin": "Jiàqián hái yǒu shāngliang de yúdì.",
+        "arti": "Harga masih ada ruang untuk ditawar."
+      }
+    },
+    {
+      "hanzi": "重中之重",
+      "pinyin": "zhòngzhōngzhīzhòng",
+      "arti": "prioritas utama",
+      "contoh": {
+        "hanzi": "安全是工作的重中之重。",
+        "pinyin": "Ānquán shì gōngzuò de zhòngzhōngzhīzhòng.",
+        "arti": "Keselamatan adalah prioritas utama pekerjaan."
+      }
+    },
+    {
+      "hanzi": "着重",
+      "pinyin": "zhuózhòng",
+      "arti": "memberi tekanan pada",
+      "contoh": {
+        "hanzi": "老师着重讲了语法。",
+        "pinyin": "Lǎoshī zhuózhòng jiǎng le yǔfǎ.",
+        "arti": "Guru memberi tekanan pada tata bahasa."
+      },
+      "audio": "kata/7740-91cd"
+    }
+  ]
+}

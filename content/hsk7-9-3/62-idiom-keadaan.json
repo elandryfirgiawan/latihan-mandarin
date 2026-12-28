@@ -1,0 +1,251 @@
+{
+  "id": "idiom-keadaan",
+  "judul": "Idiom keadaan dan cara",
+  "ringkasan": "Wajar, hati-hati, dan sesuai tempatnya.",
+  "tataBahasa": [
+    {
+      "judul": "Menurut keadaan dengan 因…而异",
+      "pola": "因 + faktor + 而 异",
+      "isi": "Pola ini berarti “berbeda menurut …”. Faktornya bisa 人, 地, atau 时.",
+      "contoh": [
+        {
+          "hanzi": "吃饭的习惯因地而异。",
+          "pinyin": "Chīfàn de xíguàn yīn dì ér yì.",
+          "arti": "Kebiasaan makan berbeda menurut tempat."
+        },
+        {
+          "hanzi": "价格因时而异。",
+          "pinyin": "Jiàgé yīn shí ér yì.",
+          "arti": "Harga berbeda menurut waktu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "半信半疑",
+      "pinyin": "bànxìn-bànyí",
+      "arti": "setengah percaya",
+      "contoh": {
+        "hanzi": "他半信半疑地看着我。",
+        "pinyin": "Tā bànxìn-bànyí de kàn zhe wǒ.",
+        "arti": "Dia memandang saya setengah percaya."
+      }
+    },
+    {
+      "hanzi": "根深蒂固",
+      "pinyin": "gēnshēn-dìgù",
+      "arti": "berurat berakar",
+      "contoh": {
+        "hanzi": "这种观念根深蒂固。",
+        "pinyin": "Zhè zhǒng guānniàn gēnshēn-dìgù.",
+        "arti": "Pandangan ini sudah berurat berakar."
+      },
+      "audio": "kata/6839-6df1-8482-56fa"
+    },
+    {
+      "hanzi": "来龙去脉",
+      "pinyin": "láilóng-qùmài",
+      "arti": "duduk perkara dari awal sampai akhir",
+      "contoh": {
+        "hanzi": "请告诉我事情的来龙去脉。",
+        "pinyin": "Qǐng gàosu wǒ shìqing de láilóng-qùmài.",
+        "arti": "Tolong ceritakan duduk perkaranya dari awal sampai akhir."
+      }
+    },
+    {
+      "hanzi": "潜移默化",
+      "pinyin": "qiányí-mòhuà",
+      "arti": "memengaruhi perlahan tanpa terasa",
+      "contoh": {
+        "hanzi": "父母潜移默化地影响孩子。",
+        "pinyin": "Fùmǔ qiányí-mòhuà de yǐngxiǎng háizi.",
+        "arti": "Orang tua memengaruhi anak perlahan tanpa terasa."
+      }
+    },
+    {
+      "hanzi": "取而代之",
+      "pinyin": "qǔ'érdàizhī",
+      "arti": "menggantikan posisinya",
+      "contoh": {
+        "hanzi": "信少了，取而代之的是短信。",
+        "pinyin": "Xìn shǎo le, qǔ'érdàizhī de shì duǎnxìn.",
+        "arti": "Surat berkurang, digantikan oleh pesan singkat."
+      }
+    },
+    {
+      "hanzi": "顺理成章",
+      "pinyin": "shùnlǐ-chéngzhāng",
+      "arti": "wajar dan logis",
+      "contoh": {
+        "hanzi": "他努力工作，升职是顺理成章的。",
+        "pinyin": "Tā nǔlì gōngzuò, shēngzhí shì shùnlǐ-chéngzhāng de.",
+        "arti": "Dia bekerja giat, naik jabatan itu wajar."
+      }
+    },
+    {
+      "hanzi": "顺其自然",
+      "pinyin": "shùnqízìrán",
+      "arti": "biarkan mengalir apa adanya",
+      "contoh": {
+        "hanzi": "感情的事要顺其自然。",
+        "pinyin": "Gǎnqíng de shì yào shùnqízìrán.",
+        "arti": "Soal perasaan, biarkan mengalir apa adanya."
+      }
+    },
+    {
+      "hanzi": "似是而非",
+      "pinyin": "sìshì-érfēi",
+      "arti": "tampak benar padahal salah",
+      "contoh": {
+        "hanzi": "这种说法似是而非。",
+        "pinyin": "Zhè zhǒng shuōfǎ sìshì-érfēi.",
+        "arti": "Pernyataan ini tampak benar padahal salah."
+      },
+      "audio": "kata/4f3c-662f-800c-975e"
+    },
+    {
+      "hanzi": "素不相识",
+      "pinyin": "sùbùxiāngshí",
+      "arti": "tidak saling kenal",
+      "contoh": {
+        "hanzi": "他帮助了一个素不相识的人。",
+        "pinyin": "Tā bāngzhù le yí gè sùbùxiāngshí de rén.",
+        "arti": "Dia menolong orang yang tidak dikenalnya."
+      }
+    },
+    {
+      "hanzi": "万无一失",
+      "pinyin": "wànwú-yìshī",
+      "arti": "dijamin tidak meleset",
+      "contoh": {
+        "hanzi": "准备好了，才能万无一失。",
+        "pinyin": "Zhǔnbèi hǎo le, cái néng wànwú-yìshī.",
+        "arti": "Kalau persiapan matang, barulah dijamin tidak meleset."
+      }
+    },
+    {
+      "hanzi": "显而易见",
+      "pinyin": "xiǎn'éryìjiàn",
+      "arti": "terang benderang; kentara",
+      "contoh": {
+        "hanzi": "他的错误显而易见。",
+        "pinyin": "Tā de cuòwù xiǎn'éryìjiàn.",
+        "arti": "Kesalahannya kentara."
+      },
+      "audio": "kata/663e-800c-6613-89c1"
+    },
+    {
+      "hanzi": "小心翼翼",
+      "pinyin": "xiǎoxīn-yìyì",
+      "arti": "sangat berhati-hati",
+      "contoh": {
+        "hanzi": "她小心翼翼地端着汤。",
+        "pinyin": "Tā xiǎoxīn-yìyì de duān zhe tāng.",
+        "arti": "Dia membawa sup dengan sangat berhati-hati."
+      },
+      "audio": "kata/5c0f-5fc3-7ffc-7ffc"
+    },
+    {
+      "hanzi": "形影不离",
+      "pinyin": "xíngyǐng-bùlí",
+      "arti": "selalu bersama seperti bayangan",
+      "contoh": {
+        "hanzi": "她们两个形影不离。",
+        "pinyin": "Tāmen liǎng gè xíngyǐng-bùlí.",
+        "arti": "Mereka berdua selalu bersama seperti bayangan."
+      }
+    },
+    {
+      "hanzi": "摇摇欲坠",
+      "pinyin": "yáoyáo-yùzhuì",
+      "arti": "goyah hampir roboh",
+      "contoh": {
+        "hanzi": "那座老房子摇摇欲坠。",
+        "pinyin": "Nà zuò lǎo fángzi yáoyáo-yùzhuì.",
+        "arti": "Rumah tua itu goyah hampir roboh."
+      }
+    },
+    {
+      "hanzi": "异想天开",
+      "pinyin": "yìxiǎng-tiānkāi",
+      "arti": "berkhayal yang bukan-bukan",
+      "contoh": {
+        "hanzi": "不学习就想考第一，真是异想天开。",
+        "pinyin": "Bù xuéxí jiù xiǎng kǎo dìyī, zhēn shì yìxiǎng-tiānkāi.",
+        "arti": "Tidak belajar tetapi ingin peringkat satu, sungguh khayalan."
+      }
+    },
+    {
+      "hanzi": "犹豫不决",
+      "pinyin": "yóuyù-bùjué",
+      "arti": "ragu tidak kunjung memutuskan",
+      "contoh": {
+        "hanzi": "她犹豫不决，不知道选哪个。",
+        "pinyin": "Tā yóuyù-bùjué, bù zhīdào xuǎn nǎ gè.",
+        "arti": "Dia ragu, tidak tahu harus memilih yang mana."
+      }
+    },
+    {
+      "hanzi": "有条不紊",
+      "pinyin": "yǒutiáo-bùwěn",
+      "arti": "tertib dan teratur",
+      "contoh": {
+        "hanzi": "护士们有条不紊地工作。",
+        "pinyin": "Hùshìmen yǒutiáo-bùwěn de gōngzuò.",
+        "arti": "Para perawat bekerja dengan tertib dan teratur."
+      }
+    },
+    {
+      "hanzi": "晕头转向",
+      "pinyin": "yūntóu-zhuànxiàng",
+      "arti": "pusing tujuh keliling",
+      "contoh": {
+        "hanzi": "他忙得晕头转向。",
+        "pinyin": "Tā máng de yūntóu-zhuànxiàng.",
+        "arti": "Dia sibuk sampai pusing tujuh keliling."
+      }
+    },
+    {
+      "hanzi": "自然而然",
+      "pinyin": "zìrán'érrán",
+      "arti": "dengan sendirinya",
+      "contoh": {
+        "hanzi": "多听多说，自然而然就会了。",
+        "pinyin": "Duō tīng duō shuō, zìrán'érrán jiù huì le.",
+        "arti": "Banyak mendengar dan bicara, dengan sendirinya akan bisa."
+      }
+    },
+    {
+      "hanzi": "自始至终",
+      "pinyin": "zìshǐ-zhìzhōng",
+      "arti": "dari awal sampai akhir",
+      "contoh": {
+        "hanzi": "他自始至终没说一句话。",
+        "pinyin": "Tā zìshǐ-zhìzhōng méi shuō yí jù huà.",
+        "arti": "Dari awal sampai akhir dia tidak berkata sepatah pun."
+      },
+      "audio": "kata/81ea-59cb-81f3-7ec8"
+    },
+    {
+      "hanzi": "因地制宜",
+      "pinyin": "yīndì-zhìyí",
+      "arti": "menyesuaikan dengan kondisi setempat",
+      "contoh": {
+        "hanzi": "种什么要因地制宜。",
+        "pinyin": "Zhòng shénme yào yīndì-zhìyí.",
+        "arti": "Menanam apa harus disesuaikan dengan kondisi setempat."
+      }
+    },
+    {
+      "hanzi": "因人而异",
+      "pinyin": "yīnrén'éryì",
+      "arti": "berbeda untuk tiap orang",
+      "contoh": {
+        "hanzi": "学习方法因人而异。",
+        "pinyin": "Xuéxí fāngfǎ yīnrén'éryì.",
+        "arti": "Cara belajar berbeda untuk tiap orang."
+      }
+    }
+  ]
+}

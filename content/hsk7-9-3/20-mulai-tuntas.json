@@ -1,0 +1,327 @@
+{
+  "id": "mulai-tuntas",
+  "judul": "Mulai, lanjut, dan tuntas",
+  "ringkasan": "Dari langkah awal sampai batas waktu.",
+  "tataBahasa": [
+    {
+      "judul": "Mulai dari dengan 从…入手",
+      "pola": "从 + titik awal + 入手 / 着手",
+      "isi": "Pola ini menyebut dari mana suatu pekerjaan dimulai. 着手 juga bisa langsung diikuti kata kerja.",
+      "contoh": [
+        {
+          "hanzi": "学汉字要从笔画入手。",
+          "pinyin": "Xué Hànzì yào cóng bǐhuà rùshǒu.",
+          "arti": "Belajar aksara Han harus mulai dari guratan."
+        },
+        {
+          "hanzi": "他着手写报告了。",
+          "pinyin": "Tā zhuóshǒu xiě bàogào le.",
+          "arti": "Dia mulai menulis laporan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "罢休",
+      "pinyin": "bàxiū",
+      "arti": "berhenti; menyerah",
+      "contoh": {
+        "hanzi": "不成功，他决不罢休。",
+        "pinyin": "Bù chénggōng, tā jué bú bàxiū.",
+        "arti": "Kalau belum berhasil, dia tidak akan berhenti."
+      }
+    },
+    {
+      "hanzi": "创",
+      "pinyin": "chuàng",
+      "arti": "mencetak; merintis",
+      "contoh": {
+        "hanzi": "他创了新的世界纪录。",
+        "pinyin": "Tā chuàng le xīn de shìjiè jìlù.",
+        "arti": "Dia mencetak rekor dunia baru."
+      },
+      "audio": "suku/chuang4"
+    },
+    {
+      "hanzi": "从头",
+      "pinyin": "cóngtóu",
+      "arti": "dari awal",
+      "contoh": {
+        "hanzi": "我们从头开始吧。",
+        "pinyin": "Wǒmen cóngtóu kāishǐ ba.",
+        "arti": "Mari kita mulai dari awal."
+      },
+      "audio": "kata/4ece-5934"
+    },
+    {
+      "hanzi": "达标",
+      "pinyin": "dábiāo",
+      "arti": "memenuhi standar",
+      "contoh": {
+        "hanzi": "这里的水质没有达标。",
+        "pinyin": "Zhèlǐ de shuǐzhì méi yǒu dábiāo.",
+        "arti": "Mutu air di sini tidak memenuhi standar."
+      }
+    },
+    {
+      "hanzi": "到头来",
+      "pinyin": "dàotóulái",
+      "arti": "ujung-ujungnya",
+      "contoh": {
+        "hanzi": "他忙了半天，到头来什么都没做成。",
+        "pinyin": "Tā máng le bàntiān, dàotóulái shénme dōu méi zuòchéng.",
+        "arti": "Dia sibuk lama, ujung-ujungnya tidak ada yang jadi."
+      }
+    },
+    {
+      "hanzi": "到位",
+      "pinyin": "dàowèi",
+      "arti": "sudah sesuai tempatnya; tuntas",
+      "contoh": {
+        "hanzi": "准备工作已经到位了。",
+        "pinyin": "Zhǔnbèi gōngzuò yǐjīng dàowèi le.",
+        "arti": "Persiapan sudah tuntas."
+      }
+    },
+    {
+      "hanzi": "奠定",
+      "pinyin": "diàndìng",
+      "arti": "meletakkan dasar",
+      "contoh": {
+        "hanzi": "这本书奠定了他的地位。",
+        "pinyin": "Zhè běn shū diàndìng le tā de dìwèi.",
+        "arti": "Buku ini meletakkan dasar kedudukannya."
+      },
+      "audio": "kata/5960-5b9a"
+    },
+    {
+      "hanzi": "过关",
+      "pinyin": "guòguān",
+      "arti": "lolos ujian",
+      "contoh": {
+        "hanzi": "这次考试他顺利过关了。",
+        "pinyin": "Zhè cì kǎoshì tā shùnlì guòguān le.",
+        "arti": "Dia lolos ujian kali ini dengan lancar."
+      }
+    },
+    {
+      "hanzi": "后续",
+      "pinyin": "hòuxù",
+      "arti": "lanjutan",
+      "contoh": {
+        "hanzi": "后续的工作由他负责。",
+        "pinyin": "Hòuxù de gōngzuò yóu tā fùzé.",
+        "arti": "Pekerjaan lanjutan ditanggung olehnya."
+      }
+    },
+    {
+      "hanzi": "继而",
+      "pinyin": "jì'ér",
+      "arti": "lalu kemudian",
+      "contoh": {
+        "hanzi": "他先是笑，继而哭了起来。",
+        "pinyin": "Tā xiān shì xiào, jì'ér kū le qǐlái.",
+        "arti": "Dia mula-mula tertawa, lalu kemudian menangis."
+      }
+    },
+    {
+      "hanzi": "结局",
+      "pinyin": "jiéjú",
+      "arti": "akhir cerita",
+      "contoh": {
+        "hanzi": "这部电影的结局很感人。",
+        "pinyin": "Zhè bù diànyǐng de jiéjú hěn gǎnrén.",
+        "arti": "Akhir cerita film ini mengharukan."
+      },
+      "audio": "kata/7ed3-5c40"
+    },
+    {
+      "hanzi": "就绪",
+      "pinyin": "jiùxù",
+      "arti": "siap sedia",
+      "contoh": {
+        "hanzi": "一切准备就绪。",
+        "pinyin": "Yíqiè zhǔnbèi jiùxù.",
+        "arti": "Semua sudah siap sedia."
+      }
+    },
+    {
+      "hanzi": "了结",
+      "pinyin": "liǎojié",
+      "arti": "menuntaskan",
+      "contoh": {
+        "hanzi": "他终于了结了这件事。",
+        "pinyin": "Tā zhōngyú liǎojié le zhè jiàn shì.",
+        "arti": "Dia akhirnya menuntaskan hal ini."
+      }
+    },
+    {
+      "hanzi": "如期",
+      "pinyin": "rúqī",
+      "arti": "sesuai jadwal",
+      "contoh": {
+        "hanzi": "运动会如期举行。",
+        "pinyin": "Yùndònghuì rúqī jǔxíng.",
+        "arti": "Pekan olahraga berlangsung sesuai jadwal."
+      }
+    },
+    {
+      "hanzi": "入手",
+      "pinyin": "rùshǒu",
+      "arti": "mulai dari; memperoleh",
+      "contoh": {
+        "hanzi": "学中文可以从拼音入手。",
+        "pinyin": "Xué Zhōngwén kěyǐ cóng pīnyīn rùshǒu.",
+        "arti": "Belajar bahasa Mandarin bisa mulai dari pinyin."
+      },
+      "audio": "kata/5165-624b"
+    },
+    {
+      "hanzi": "上场",
+      "pinyin": "shàngchǎng",
+      "arti": "turun ke lapangan; naik panggung",
+      "contoh": {
+        "hanzi": "教练让他上场比赛。",
+        "pinyin": "Jiàoliàn ràng tā shàngchǎng bǐsài.",
+        "arti": "Pelatih menyuruhnya turun ke lapangan."
+      }
+    },
+    {
+      "hanzi": "设",
+      "pinyin": "shè",
+      "arti": "mendirikan; memasang",
+      "contoh": {
+        "hanzi": "公司在上海设了办公室。",
+        "pinyin": "Gōngsī zài Shànghǎi shè le bàngōngshì.",
+        "arti": "Perusahaan mendirikan kantor di Shanghai."
+      },
+      "audio": "suku/she4"
+    },
+    {
+      "hanzi": "设定",
+      "pinyin": "shèdìng",
+      "arti": "mengatur (setelan)",
+      "contoh": {
+        "hanzi": "请设定一个新密码。",
+        "pinyin": "Qǐng shèdìng yí gè xīn mìmǎ.",
+        "arti": "Aturlah kata sandi baru."
+      }
+    },
+    {
+      "hanzi": "顺延",
+      "pinyin": "shùnyán",
+      "arti": "mundur jadwalnya",
+      "contoh": {
+        "hanzi": "如果下雨，比赛顺延一天。",
+        "pinyin": "Rúguǒ xià yǔ, bǐsài shùnyán yì tiān.",
+        "arti": "Jika hujan, pertandingan mundur satu hari."
+      }
+    },
+    {
+      "hanzi": "完毕",
+      "pinyin": "wánbì",
+      "arti": "selesai seluruhnya",
+      "contoh": {
+        "hanzi": "工作完毕，大家可以休息了。",
+        "pinyin": "Gōngzuò wánbì, dàjiā kěyǐ xiūxi le.",
+        "arti": "Pekerjaan selesai seluruhnya, semua boleh beristirahat."
+      },
+      "audio": "kata/5b8c-6bd5"
+    },
+    {
+      "hanzi": "尾声",
+      "pinyin": "wěishēng",
+      "arti": "bagian penutup",
+      "contoh": {
+        "hanzi": "晚会接近尾声了。",
+        "pinyin": "Wǎnhuì jiējìn wěishēng le.",
+        "arti": "Acara malam ini mendekati bagian penutup."
+      }
+    },
+    {
+      "hanzi": "问世",
+      "pinyin": "wènshì",
+      "arti": "terbit; lahir ke dunia",
+      "contoh": {
+        "hanzi": "他的新书终于问世了。",
+        "pinyin": "Tā de xīn shū zhōngyú wènshì le.",
+        "arti": "Buku barunya akhirnya terbit."
+      },
+      "audio": "kata/95ee-4e16"
+    },
+    {
+      "hanzi": "续",
+      "pinyin": "xù",
+      "arti": "menyambung; memperpanjang",
+      "contoh": {
+        "hanzi": "我想续借这本书。",
+        "pinyin": "Wǒ xiǎng xù jiè zhè běn shū.",
+        "arti": "Saya ingin memperpanjang pinjaman buku ini."
+      },
+      "audio": "suku/xu4"
+    },
+    {
+      "hanzi": "延",
+      "pinyin": "yán",
+      "arti": "diundur",
+      "contoh": {
+        "hanzi": "会议延到下周了。",
+        "pinyin": "Huìyì yán dào xià zhōu le.",
+        "arti": "Rapat diundur ke minggu depan."
+      },
+      "audio": "suku/yan2"
+    },
+    {
+      "hanzi": "逾期",
+      "pinyin": "yúqī",
+      "arti": "lewat batas waktu",
+      "contoh": {
+        "hanzi": "逾期还书要交钱。",
+        "pinyin": "Yúqī hái shū yào jiāo qián.",
+        "arti": "Mengembalikan buku lewat batas waktu harus membayar."
+      }
+    },
+    {
+      "hanzi": "止步",
+      "pinyin": "zhǐbù",
+      "arti": "berhenti melangkah; dilarang masuk",
+      "contoh": {
+        "hanzi": "游客止步。",
+        "pinyin": "Yóukè zhǐbù.",
+        "arti": "Pengunjung dilarang masuk."
+      }
+    },
+    {
+      "hanzi": "终极",
+      "pinyin": "zhōngjí",
+      "arti": "tertinggi; terakhir",
+      "contoh": {
+        "hanzi": "他的终极目标是世界冠军。",
+        "pinyin": "Tā de zhōngjí mùbiāo shì shìjiè guànjūn.",
+        "arti": "Sasaran tertingginya adalah juara dunia."
+      }
+    },
+    {
+      "hanzi": "终结",
+      "pinyin": "zhōngjié",
+      "arti": "mengakhiri",
+      "contoh": {
+        "hanzi": "这场比赛终结了他们的连胜。",
+        "pinyin": "Zhè chǎng bǐsài zhōngjié le tāmen de liánshèng.",
+        "arti": "Pertandingan ini mengakhiri kemenangan beruntun mereka."
+      }
+    },
+    {
+      "hanzi": "着手",
+      "pinyin": "zhuóshǒu",
+      "arti": "mulai menggarap",
+      "contoh": {
+        "hanzi": "他已经着手准备论文了。",
+        "pinyin": "Tā yǐjīng zhuóshǒu zhǔnbèi lùnwén le.",
+        "arti": "Dia sudah mulai menggarap skripsinya."
+      },
+      "audio": "kata/7740-624b"
+    }
+  ]
+}

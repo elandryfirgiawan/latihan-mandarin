@@ -1,0 +1,407 @@
+{
+  "id": "mengalah-menekan",
+  "judul": "Mengalah dan menekan",
+  "ringkasan": "Toleransi, maaf, paksaan, dan kekangan.",
+  "tataBahasa": [
+    {
+      "judul": "Jangan memaksa dengan 给…施加",
+      "pola": "给 / 对 + orang + 施加 + 压力 / 影响",
+      "isi": "施加 berpasangan dengan benda abstrak seperti 压力 atau 影响. Bentuk singkatnya 施压.",
+      "contoh": [
+        {
+          "hanzi": "老师不要给学生施加压力。",
+          "pinyin": "Lǎoshī bú yào gěi xuésheng shījiā yālì.",
+          "arti": "Guru jangan memberi tekanan pada siswa."
+        },
+        {
+          "hanzi": "他们对公司施加影响。",
+          "pinyin": "Tāmen duì gōngsī shījiā yǐngxiǎng.",
+          "arti": "Mereka memberi pengaruh pada perusahaan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "包容",
+      "pinyin": "bāoróng",
+      "arti": "berlapang dada menerima",
+      "contoh": {
+        "hanzi": "朋友之间要互相包容。",
+        "pinyin": "Péngyou zhījiān yào hùxiāng bāoróng.",
+        "arti": "Antarteman harus saling menerima."
+      }
+    },
+    {
+      "hanzi": "放过",
+      "pinyin": "fàngguò",
+      "arti": "membiarkan lolos",
+      "contoh": {
+        "hanzi": "这次我放过你。",
+        "pinyin": "Zhè cì wǒ fàngguò nǐ.",
+        "arti": "Kali ini saya biarkan kamu lolos."
+      }
+    },
+    {
+      "hanzi": "放宽",
+      "pinyin": "fàngkuān",
+      "arti": "melonggarkan",
+      "contoh": {
+        "hanzi": "学校放宽了要求。",
+        "pinyin": "Xuéxiào fàngkuān le yāoqiú.",
+        "arti": "Sekolah melonggarkan syarat."
+      }
+    },
+    {
+      "hanzi": "服气",
+      "pinyin": "fúqì",
+      "arti": "mengakui keunggulan",
+      "contoh": {
+        "hanzi": "他赢了，我很服气。",
+        "pinyin": "Tā yíng le, wǒ hěn fúqì.",
+        "arti": "Dia menang, saya mengakui keunggulannya."
+      },
+      "audio": "kata/670d-6c14"
+    },
+    {
+      "hanzi": "甘心",
+      "pinyin": "gānxīn",
+      "arti": "rela hati",
+      "contoh": {
+        "hanzi": "只得第二，他不甘心。",
+        "pinyin": "Zhǐ de dì'èr, tā bù gānxīn.",
+        "arti": "Hanya menjadi kedua, dia tidak rela."
+      },
+      "audio": "kata/7518-5fc3"
+    },
+    {
+      "hanzi": "将就",
+      "pinyin": "jiāngjiu",
+      "arti": "menerima seadanya",
+      "contoh": {
+        "hanzi": "房间小，您将就住一晚吧。",
+        "pinyin": "Fángjiān xiǎo, nín jiāngjiu zhù yì wǎn ba.",
+        "arti": "Kamarnya kecil, terimalah seadanya untuk semalam."
+      }
+    },
+    {
+      "hanzi": "讲理",
+      "pinyin": "jiǎnglǐ",
+      "arti": "mau diajak berpikir adil",
+      "contoh": {
+        "hanzi": "他是个讲理的人。",
+        "pinyin": "Tā shì gè jiǎnglǐ de rén.",
+        "arti": "Dia orang yang mau diajak bicara baik-baik."
+      },
+      "audio": "kata/8bb2-7406"
+    },
+    {
+      "hanzi": "宽恕",
+      "pinyin": "kuānshù",
+      "arti": "mengampuni",
+      "contoh": {
+        "hanzi": "请宽恕我的过错。",
+        "pinyin": "Qǐng kuānshù wǒ de guòcuò.",
+        "arti": "Ampunilah kesalahan saya."
+      }
+    },
+    {
+      "hanzi": "谅解",
+      "pinyin": "liàngjiě",
+      "arti": "saling pengertian",
+      "contoh": {
+        "hanzi": "谢谢您的谅解。",
+        "pinyin": "Xièxie nín de liàngjiě.",
+        "arti": "Terima kasih atas pengertian Anda."
+      },
+      "audio": "kata/8c05-89e3"
+    },
+    {
+      "hanzi": "破例",
+      "pinyin": "pòlì",
+      "arti": "membuat pengecualian",
+      "contoh": {
+        "hanzi": "老师破例让他补考。",
+        "pinyin": "Lǎoshī pòlì ràng tā bǔ kǎo.",
+        "arti": "Guru membuat pengecualian dan mengizinkannya ujian susulan."
+      }
+    },
+    {
+      "hanzi": "迁就",
+      "pinyin": "qiānjiù",
+      "arti": "menuruti kemauan",
+      "contoh": {
+        "hanzi": "妈妈总是迁就他。",
+        "pinyin": "Māma zǒngshì qiānjiù tā.",
+        "arti": "Ibu selalu menuruti kemauannya."
+      },
+      "audio": "kata/8fc1-5c31"
+    },
+    {
+      "hanzi": "让步",
+      "pinyin": "ràngbù",
+      "arti": "berkompromi mundur",
+      "contoh": {
+        "hanzi": "双方都不愿让步。",
+        "pinyin": "Shuāngfāng dōu bú yuàn ràngbù.",
+        "arti": "Kedua pihak tidak mau mengalah."
+      },
+      "audio": "kata/8ba9-6b65"
+    },
+    {
+      "hanzi": "饶",
+      "pinyin": "ráo",
+      "arti": "memberi ampun",
+      "contoh": {
+        "hanzi": "求你饶了我吧！",
+        "pinyin": "Qiú nǐ ráo le wǒ ba!",
+        "arti": "Tolong ampuni saya!"
+      },
+      "audio": "suku/rao2"
+    },
+    {
+      "hanzi": "饶恕",
+      "pinyin": "ráoshù",
+      "arti": "memaafkan (kesalahan besar)",
+      "contoh": {
+        "hanzi": "这种罪不能饶恕。",
+        "pinyin": "Zhè zhǒng zuì bù néng ráoshù.",
+        "arti": "Dosa seperti ini tidak bisa dimaafkan."
+      }
+    },
+    {
+      "hanzi": "忍耐",
+      "pinyin": "rěnnài",
+      "arti": "menahan sabar",
+      "contoh": {
+        "hanzi": "再忍耐一下，马上就好。",
+        "pinyin": "Zài rěnnài yíxià, mǎshàng jiù hǎo.",
+        "arti": "Bersabarlah sedikit lagi, sebentar lagi selesai."
+      },
+      "audio": "kata/5fcd-8010"
+    },
+    {
+      "hanzi": "容忍",
+      "pinyin": "róngrěn",
+      "arti": "menoleransi",
+      "contoh": {
+        "hanzi": "我不能容忍他说假话。",
+        "pinyin": "Wǒ bù néng róngrěn tā shuō jiǎhuà.",
+        "arti": "Saya tidak bisa menoleransi kebohongannya."
+      },
+      "audio": "kata/5bb9-5fcd"
+    },
+    {
+      "hanzi": "说情",
+      "pinyin": "shuōqíng",
+      "arti": "memintakan keringanan",
+      "contoh": {
+        "hanzi": "他替朋友向老师说情。",
+        "pinyin": "Tā tì péngyou xiàng lǎoshī shuōqíng.",
+        "arti": "Dia memintakan keringanan untuk temannya kepada guru."
+      },
+      "audio": "kata/8bf4-60c5"
+    },
+    {
+      "hanzi": "退让",
+      "pinyin": "tuìràng",
+      "arti": "mengalah mundur",
+      "contoh": {
+        "hanzi": "他退让了一步。",
+        "pinyin": "Tā tuìràng le yí bù.",
+        "arti": "Dia mengalah selangkah."
+      }
+    },
+    {
+      "hanzi": "妥协",
+      "pinyin": "tuǒxié",
+      "arti": "kompromi",
+      "contoh": {
+        "hanzi": "最后双方妥协了。",
+        "pinyin": "Zuìhòu shuāngfāng tuǒxié le.",
+        "arti": "Akhirnya kedua pihak berkompromi."
+      },
+      "audio": "kata/59a5-534f"
+    },
+    {
+      "hanzi": "迎合",
+      "pinyin": "yínghé",
+      "arti": "menyenangkan selera",
+      "contoh": {
+        "hanzi": "电影不能只迎合市场。",
+        "pinyin": "Diànyǐng bù néng zhǐ yínghé shìchǎng.",
+        "arti": "Film tidak boleh hanya menyenangkan selera pasar."
+      }
+    },
+    {
+      "hanzi": "纵容",
+      "pinyin": "zòngróng",
+      "arti": "membiarkan (perbuatan buruk)",
+      "contoh": {
+        "hanzi": "父母不能纵容孩子。",
+        "pinyin": "Fùmǔ bù néng zòngróng háizi.",
+        "arti": "Orang tua tidak boleh membiarkan anak berbuat semaunya."
+      }
+    },
+    {
+      "hanzi": "杜绝",
+      "pinyin": "dùjué",
+      "arti": "memberantas tuntas",
+      "contoh": {
+        "hanzi": "我们要杜绝浪费。",
+        "pinyin": "Wǒmen yào dùjué làngfèi.",
+        "arti": "Kita harus memberantas pemborosan."
+      },
+      "audio": "kata/675c-7edd"
+    },
+    {
+      "hanzi": "拘束",
+      "pinyin": "jūshù",
+      "arti": "kikuk; mengekang",
+      "contoh": {
+        "hanzi": "别拘束，像在家里一样。",
+        "pinyin": "Bié jūshù, xiàng zài jiā li yíyàng.",
+        "arti": "Jangan kikuk, anggap seperti di rumah."
+      },
+      "audio": "kata/62d8-675f"
+    },
+    {
+      "hanzi": "苛刻",
+      "pinyin": "kēkè",
+      "arti": "terlalu menuntut",
+      "contoh": {
+        "hanzi": "他的条件太苛刻了。",
+        "pinyin": "Tā de tiáojiàn tài kēkè le.",
+        "arti": "Syaratnya terlalu menuntut."
+      }
+    },
+    {
+      "hanzi": "勒",
+      "pinyin": "lēi",
+      "arti": "mengikat kencang",
+      "contoh": {
+        "hanzi": "绳子勒得太紧了。",
+        "pinyin": "Shéngzi lēi de tài jǐn le.",
+        "arti": "Talinya terikat terlalu kencang."
+      },
+      "audio": "suku/lei1"
+    },
+    {
+      "hanzi": "牵制",
+      "pinyin": "qiānzhì",
+      "arti": "menahan gerak (lawan)",
+      "contoh": {
+        "hanzi": "他们用两个人牵制对方。",
+        "pinyin": "Tāmen yòng liǎng gè rén qiānzhì duìfāng.",
+        "arti": "Mereka memakai dua orang untuk menahan gerak lawan."
+      },
+      "audio": "kata/7275-5236"
+    },
+    {
+      "hanzi": "施加",
+      "pinyin": "shījiā",
+      "arti": "memberikan (tekanan)",
+      "contoh": {
+        "hanzi": "不要给孩子施加太大压力。",
+        "pinyin": "Bú yào gěi háizi shījiā tài dà yālì.",
+        "arti": "Jangan memberi tekanan terlalu besar pada anak."
+      },
+      "audio": "kata/65bd-52a0"
+    },
+    {
+      "hanzi": "施压",
+      "pinyin": "shīyā",
+      "arti": "menekan pihak lain",
+      "contoh": {
+        "hanzi": "对方不断向我们施压。",
+        "pinyin": "Duìfāng búduàn xiàng wǒmen shīyā.",
+        "arti": "Pihak lain terus menekan kami."
+      }
+    },
+    {
+      "hanzi": "锁定",
+      "pinyin": "suǒdìng",
+      "arti": "mengunci; memastikan sasaran",
+      "contoh": {
+        "hanzi": "请锁定手机屏幕。",
+        "pinyin": "Qǐng suǒdìng shǒujī píngmù.",
+        "arti": "Kuncilah layar ponsel."
+      }
+    },
+    {
+      "hanzi": "威慑",
+      "pinyin": "wēishè",
+      "arti": "menggertak dengan kekuatan",
+      "contoh": {
+        "hanzi": "警察的出现威慑了小偷。",
+        "pinyin": "Jǐngchá de chūxiàn wēishè le xiǎotōu.",
+        "arti": "Kehadiran polisi membuat pencuri gentar."
+      }
+    },
+    {
+      "hanzi": "驯",
+      "pinyin": "xùn",
+      "arti": "menjinakkan",
+      "contoh": {
+        "hanzi": "他会驯马。",
+        "pinyin": "Tā huì xùn mǎ.",
+        "arti": "Dia bisa menjinakkan kuda."
+      },
+      "audio": "suku/xun4"
+    },
+    {
+      "hanzi": "压榨",
+      "pinyin": "yāzhà",
+      "arti": "memeras (tenaga, sari)",
+      "contoh": {
+        "hanzi": "老板压榨工人。",
+        "pinyin": "Lǎobǎn yāzhà gōngrén.",
+        "arti": "Bos memeras tenaga pekerja."
+      }
+    },
+    {
+      "hanzi": "制服",
+      "pinyin": "zhìfú",
+      "arti": "seragam; menaklukkan",
+      "contoh": {
+        "hanzi": "警察制服了小偷。",
+        "pinyin": "Jǐngchá zhìfú le xiǎotōu.",
+        "arti": "Polisi meringkus pencuri."
+      },
+      "audio": "kata/5236-670d"
+    },
+    {
+      "hanzi": "专制",
+      "pinyin": "zhuānzhì",
+      "arti": "otoriter",
+      "contoh": {
+        "hanzi": "他的父亲很专制。",
+        "pinyin": "Tā de fùqīn hěn zhuānzhì.",
+        "arti": "Ayahnya otoriter."
+      },
+      "audio": "kata/4e13-5236"
+    },
+    {
+      "hanzi": "阻拦",
+      "pinyin": "zǔlán",
+      "arti": "menghadang",
+      "contoh": {
+        "hanzi": "没有人能阻拦他。",
+        "pinyin": "Méi yǒu rén néng zǔlán tā.",
+        "arti": "Tidak ada yang bisa menghadangnya."
+      },
+      "audio": "kata/963b-62e6"
+    },
+    {
+      "hanzi": "阻挠",
+      "pinyin": "zǔnáo",
+      "arti": "merintangi",
+      "contoh": {
+        "hanzi": "有人阻挠这个计划。",
+        "pinyin": "Yǒurén zǔnáo zhè gè jìhuà.",
+        "arti": "Ada yang merintangi rencana ini."
+      },
+      "audio": "kata/963b-6320"
+    }
+  ]
+}

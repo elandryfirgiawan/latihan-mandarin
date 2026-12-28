@@ -1,0 +1,210 @@
+{
+  "id": "idiom-bu",
+  "judul": "Idiom dengan 不",
+  "ringkasan": "Ungkapan empat huruf yang diawali 不.",
+  "tataBahasa": [
+    {
+      "judul": "Idiom sebagai keterangan dengan 地",
+      "pola": "idiom + 地 + kata kerja",
+      "isi": "Idiom empat huruf bisa menerangkan cara dengan 地. Jika menjadi predikat, idiom berdiri sendiri tanpa 很.",
+      "contoh": [
+        {
+          "hanzi": "他不知不觉地睡着了。",
+          "pinyin": "Tā bùzhī-bùjué de shuì zháo le.",
+          "arti": "Tanpa terasa dia tertidur."
+        },
+        {
+          "hanzi": "他们不约而同地笑了。",
+          "pinyin": "Tāmen bùyuē'értóng de xiào le.",
+          "arti": "Mereka serentak tertawa."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "不厌其烦",
+      "pinyin": "búyàn-qífán",
+      "arti": "sabar mengulang-ulang",
+      "contoh": {
+        "hanzi": "老师不厌其烦地解释。",
+        "pinyin": "Lǎoshī búyàn-qífán de jiěshì.",
+        "arti": "Guru menjelaskan berulang-ulang dengan sabar."
+      }
+    },
+    {
+      "hanzi": "不翼而飞",
+      "pinyin": "búyì'érfēi",
+      "arti": "raib tanpa jejak",
+      "contoh": {
+        "hanzi": "我的钱包不翼而飞了。",
+        "pinyin": "Wǒ de qiánbāo búyì'érfēi le.",
+        "arti": "Dompet saya raib tanpa jejak."
+      }
+    },
+    {
+      "hanzi": "不亦乐乎",
+      "pinyin": "búyìlèhū",
+      "arti": "asyik sekali",
+      "contoh": {
+        "hanzi": "孩子们玩得不亦乐乎。",
+        "pinyin": "Háizimen wán de búyìlèhū.",
+        "arti": "Anak-anak bermain asyik sekali."
+      }
+    },
+    {
+      "hanzi": "不耻下问",
+      "pinyin": "bùchǐ-xiàwèn",
+      "arti": "tidak malu bertanya",
+      "contoh": {
+        "hanzi": "我们要学会不耻下问。",
+        "pinyin": "Wǒmen yào xuéhuì bùchǐ-xiàwèn.",
+        "arti": "Kita harus belajar tidak malu bertanya kepada siapa pun."
+      }
+    },
+    {
+      "hanzi": "不辞而别",
+      "pinyin": "bùcí'érbié",
+      "arti": "pergi tanpa pamit",
+      "contoh": {
+        "hanzi": "他昨晚不辞而别。",
+        "pinyin": "Tā zuówǎn bùcí'érbié.",
+        "arti": "Tadi malam dia pergi tanpa pamit."
+      },
+      "audio": "kata/4e0d-8f9e-800c-522b"
+    },
+    {
+      "hanzi": "不得而知",
+      "pinyin": "bùdé'érzhī",
+      "arti": "tidak ada yang tahu",
+      "contoh": {
+        "hanzi": "他为什么离开，我们不得而知。",
+        "pinyin": "Tā wèishénme líkāi, wǒmen bùdé'érzhī.",
+        "arti": "Mengapa dia pergi, kami tidak tahu."
+      }
+    },
+    {
+      "hanzi": "不假思索",
+      "pinyin": "bùjiǎ-sīsuǒ",
+      "arti": "tanpa pikir panjang",
+      "contoh": {
+        "hanzi": "他不假思索地答应了。",
+        "pinyin": "Tā bùjiǎ-sīsuǒ de dāying le.",
+        "arti": "Dia menyanggupi tanpa pikir panjang."
+      }
+    },
+    {
+      "hanzi": "不可或缺",
+      "pinyin": "bùkě-huòquē",
+      "arti": "tidak boleh kurang",
+      "contoh": {
+        "hanzi": "朋友是生活中不可或缺的。",
+        "pinyin": "Péngyou shì shēnghuó zhōng bùkě-huòquē de.",
+        "arti": "Teman adalah hal yang tidak boleh kurang dalam hidup."
+      }
+    },
+    {
+      "hanzi": "不可思议",
+      "pinyin": "bùkě-sīyì",
+      "arti": "sulit dipercaya",
+      "contoh": {
+        "hanzi": "这个故事真是不可思议。",
+        "pinyin": "Zhè gè gùshi zhēn shì bùkě-sīyì.",
+        "arti": "Cerita ini sungguh sulit dipercaya."
+      }
+    },
+    {
+      "hanzi": "不了了之",
+      "pinyin": "bùliǎo-liǎozhī",
+      "arti": "menguap begitu saja",
+      "contoh": {
+        "hanzi": "那件事最后不了了之。",
+        "pinyin": "Nà jiàn shì zuìhòu bùliǎo-liǎozhī.",
+        "arti": "Hal itu akhirnya menguap begitu saja."
+      }
+    },
+    {
+      "hanzi": "不相上下",
+      "pinyin": "bùxiāng-shàngxià",
+      "arti": "setara; seimbang",
+      "contoh": {
+        "hanzi": "两个队的水平不相上下。",
+        "pinyin": "Liǎng gè duì de shuǐpíng bùxiāng-shàngxià.",
+        "arti": "Kemampuan kedua tim setara."
+      },
+      "audio": "kata/4e0d-76f8-4e0a-4e0b"
+    },
+    {
+      "hanzi": "不言而喻",
+      "pinyin": "bùyán'éryù",
+      "arti": "jelas tanpa dikatakan",
+      "contoh": {
+        "hanzi": "健康的重要性不言而喻。",
+        "pinyin": "Jiànkāng de zhòngyàoxìng bùyán'éryù.",
+        "arti": "Pentingnya kesehatan jelas tanpa perlu dikatakan."
+      },
+      "audio": "kata/4e0d-8a00-800c-55bb"
+    },
+    {
+      "hanzi": "不以为然",
+      "pinyin": "bùyǐwéirán",
+      "arti": "tidak sependapat; menganggap remeh",
+      "contoh": {
+        "hanzi": "大家都说好，他却不以为然。",
+        "pinyin": "Dàjiā dōu shuō hǎo, tā què bùyǐwéirán.",
+        "arti": "Semua bilang bagus, tetapi dia tidak sependapat."
+      }
+    },
+    {
+      "hanzi": "不由自主",
+      "pinyin": "bùyóuzìzhǔ",
+      "arti": "di luar kendali diri",
+      "contoh": {
+        "hanzi": "他不由自主地跟着唱起来。",
+        "pinyin": "Tā bùyóuzìzhǔ de gēn zhe chàng qǐlái.",
+        "arti": "Tanpa sadar dia ikut bernyanyi."
+      }
+    },
+    {
+      "hanzi": "不约而同",
+      "pinyin": "bùyuē'értóng",
+      "arti": "serentak tanpa janjian",
+      "contoh": {
+        "hanzi": "大家不约而同地站了起来。",
+        "pinyin": "Dàjiā bùyuē'értóng de zhàn le qǐlái.",
+        "arti": "Semua orang serentak berdiri tanpa janjian."
+      }
+    },
+    {
+      "hanzi": "不折不扣",
+      "pinyin": "bùzhé-búkòu",
+      "arti": "sepenuhnya; tulen",
+      "contoh": {
+        "hanzi": "他是个不折不扣的球迷。",
+        "pinyin": "Tā shì gè bùzhé-búkòu de qiúmí.",
+        "arti": "Dia penggemar bola tulen."
+      }
+    },
+    {
+      "hanzi": "不知不觉",
+      "pinyin": "bùzhī-bùjué",
+      "arti": "tanpa terasa",
+      "contoh": {
+        "hanzi": "不知不觉，天已经黑了。",
+        "pinyin": "Bùzhī-bùjué, tiān yǐjīng hēi le.",
+        "arti": "Tanpa terasa, hari sudah gelap."
+      },
+      "audio": "kata/4e0d-77e5-4e0d-89c9"
+    },
+    {
+      "hanzi": "不知所措",
+      "pinyin": "bùzhī-suǒcuò",
+      "arti": "tidak tahu harus berbuat apa",
+      "contoh": {
+        "hanzi": "突然停电，她不知所措。",
+        "pinyin": "Tūrán tíngdiàn, tā bùzhī-suǒcuò.",
+        "arti": "Listrik tiba-tiba padam, dia tidak tahu harus berbuat apa."
+      }
+    }
+  ]
+}

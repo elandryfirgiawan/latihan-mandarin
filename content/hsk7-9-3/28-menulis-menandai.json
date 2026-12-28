@@ -1,0 +1,330 @@
+{
+  "id": "menulis-menandai",
+  "judul": "Menulis dan menandai",
+  "ringkasan": "Catatan, terjemahan, dan gaya tulisan.",
+  "tataBahasa": [
+    {
+      "judul": "Pemberitahuan dengan 特此 dan 须知",
+      "pola": "isi + 特此 通知; topik + 须知",
+      "isi": "特此 menutup pengumuman resmi dan diikuti kata kerja seperti 通知 atau 证明. 须知 menjadi judul aturan.",
+      "contoh": [
+        {
+          "hanzi": "今天不上课，特此通知。",
+          "pinyin": "Jīntiān bú shàngkè, tècǐ tōngzhī.",
+          "arti": "Hari ini tidak ada kelas, dengan ini diberitahukan."
+        },
+        {
+          "hanzi": "请看旅客须知。",
+          "pinyin": "Qǐng kàn lǚkè xūzhī.",
+          "arti": "Silakan baca hal yang perlu diketahui penumpang."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "标",
+      "pinyin": "biāo",
+      "arti": "membubuhi tanda",
+      "contoh": {
+        "hanzi": "请在地图上标出学校。",
+        "pinyin": "Qǐng zài dìtú shang biāo chū xuéxiào.",
+        "arti": "Tandai sekolah di peta."
+      },
+      "audio": "suku/biao1"
+    },
+    {
+      "hanzi": "标记",
+      "pinyin": "biāojì",
+      "arti": "menandai; tanda",
+      "contoh": {
+        "hanzi": "他在书里做了标记。",
+        "pinyin": "Tā zài shū li zuò le biāojì.",
+        "arti": "Dia membuat tanda di dalam buku."
+      }
+    },
+    {
+      "hanzi": "标识",
+      "pinyin": "biāoshí",
+      "arti": "penanda; logo",
+      "contoh": {
+        "hanzi": "这种食品上有绿色标识。",
+        "pinyin": "Zhè zhǒng shípǐn shang yǒu lǜsè biāoshí.",
+        "arti": "Makanan ini punya logo hijau."
+      }
+    },
+    {
+      "hanzi": "标示",
+      "pinyin": "biāoshì",
+      "arti": "menunjukkan dengan tanda",
+      "contoh": {
+        "hanzi": "图上标示了出口的位置。",
+        "pinyin": "Tú shang biāoshì le chūkǒu de wèizhì.",
+        "arti": "Gambar ini menunjukkan letak pintu keluar."
+      }
+    },
+    {
+      "hanzi": "参见",
+      "pinyin": "cānjiàn",
+      "arti": "lihat juga (rujukan)",
+      "contoh": {
+        "hanzi": "详细内容请参见第十页。",
+        "pinyin": "Xiángxì nèiróng qǐng cānjiàn dìshí yè.",
+        "arti": "Untuk rincian, lihat juga halaman sepuluh."
+      }
+    },
+    {
+      "hanzi": "参照",
+      "pinyin": "cānzhào",
+      "arti": "merujuk pada",
+      "contoh": {
+        "hanzi": "我们参照这个标准做事。",
+        "pinyin": "Wǒmen cānzhào zhè gè biāozhǔn zuò shì.",
+        "arti": "Kami bekerja merujuk pada standar ini."
+      },
+      "audio": "kata/53c2-7167"
+    },
+    {
+      "hanzi": "陈列",
+      "pinyin": "chénliè",
+      "arti": "memajang",
+      "contoh": {
+        "hanzi": "博物馆里陈列着古代的杯子。",
+        "pinyin": "Bówùguǎn li chénliè zhe gǔdài de bēizi.",
+        "arti": "Museum memajang cangkir zaman kuno."
+      },
+      "audio": "kata/9648-5217"
+    },
+    {
+      "hanzi": "顾名思义",
+      "pinyin": "gùmíng-sīyì",
+      "arti": "seperti namanya",
+      "contoh": {
+        "hanzi": "顾名思义，花店就是卖花的地方。",
+        "pinyin": "Gùmíng-sīyì, huādiàn jiù shì mài huā de dìfang.",
+        "arti": "Seperti namanya, toko bunga adalah tempat menjual bunga."
+      }
+    },
+    {
+      "hanzi": "记号",
+      "pinyin": "jìhao",
+      "arti": "coretan penanda",
+      "contoh": {
+        "hanzi": "他在树上做了一个记号。",
+        "pinyin": "Tā zài shù shang zuò le yí gè jìhao.",
+        "arti": "Dia membuat penanda di pohon."
+      },
+      "audio": "kata/8bb0-53f7"
+    },
+    {
+      "hanzi": "纪实",
+      "pinyin": "jìshí",
+      "arti": "dokumenter",
+      "contoh": {
+        "hanzi": "这是一部纪实文学作品。",
+        "pinyin": "Zhè shì yí bù jìshí wénxué zuòpǐn.",
+        "arti": "Ini karya sastra dokumenter."
+      }
+    },
+    {
+      "hanzi": "简洁",
+      "pinyin": "jiǎnjié",
+      "arti": "ringkas",
+      "contoh": {
+        "hanzi": "他的文章语言简洁。",
+        "pinyin": "Tā de wénzhāng yǔyán jiǎnjié.",
+        "arti": "Bahasa tulisannya ringkas."
+      }
+    },
+    {
+      "hanzi": "简练",
+      "pinyin": "jiǎnliàn",
+      "arti": "padat dan terlatih (bahasa)",
+      "contoh": {
+        "hanzi": "这篇新闻写得很简练。",
+        "pinyin": "Zhè piān xīnwén xiě de hěn jiǎnliàn.",
+        "arti": "Berita ini ditulis dengan padat."
+      }
+    },
+    {
+      "hanzi": "精练",
+      "pinyin": "jīngliàn",
+      "arti": "singkat dan berisi",
+      "contoh": {
+        "hanzi": "这首诗只有四句，非常精练。",
+        "pinyin": "Zhè shǒu shī zhǐ yǒu sì jù, fēicháng jīngliàn.",
+        "arti": "Puisi ini hanya empat baris, singkat dan berisi."
+      }
+    },
+    {
+      "hanzi": "空洞",
+      "pinyin": "kōngdòng",
+      "arti": "hampa isi",
+      "contoh": {
+        "hanzi": "他的报告内容空洞。",
+        "pinyin": "Tā de bàogào nèiróng kōngdòng.",
+        "arti": "Isi laporannya hampa."
+      },
+      "audio": "kata/7a7a-6d1e"
+    },
+    {
+      "hanzi": "列举",
+      "pinyin": "lièjǔ",
+      "arti": "menyebutkan satu per satu",
+      "contoh": {
+        "hanzi": "他列举了三个例子。",
+        "pinyin": "Tā lièjǔ le sān gè lìzi.",
+        "arti": "Dia menyebutkan tiga contoh."
+      },
+      "audio": "kata/5217-4e3e"
+    },
+    {
+      "hanzi": "冗长",
+      "pinyin": "rǒngcháng",
+      "arti": "bertele-tele",
+      "contoh": {
+        "hanzi": "这篇论文太冗长了。",
+        "pinyin": "Zhè piān lùnwén tài rǒngcháng le.",
+        "arti": "Makalah ini terlalu bertele-tele."
+      }
+    },
+    {
+      "hanzi": "特此",
+      "pinyin": "tècǐ",
+      "arti": "dengan ini (pemberitahuan)",
+      "contoh": {
+        "hanzi": "明天放假，特此通知。",
+        "pinyin": "Míngtiān fàngjià, tècǐ tōngzhī.",
+        "arti": "Besok libur, dengan ini diberitahukan."
+      },
+      "audio": "kata/7279-6b64"
+    },
+    {
+      "hanzi": "贴切",
+      "pinyin": "tiēqiè",
+      "arti": "pas (pilihan kata)",
+      "contoh": {
+        "hanzi": "这个词用得很贴切。",
+        "pinyin": "Zhè gè cí yòng de hěn tiēqiè.",
+        "arti": "Pemakaian kata ini pas."
+      }
+    },
+    {
+      "hanzi": "通顺",
+      "pinyin": "tōngshùn",
+      "arti": "lancar dibaca",
+      "contoh": {
+        "hanzi": "这个句子不太通顺。",
+        "pinyin": "Zhè gè jùzi bú tài tōngshùn.",
+        "arti": "Kalimat ini kurang lancar dibaca."
+      },
+      "audio": "kata/901a-987a"
+    },
+    {
+      "hanzi": "通俗",
+      "pinyin": "tōngsú",
+      "arti": "mudah dipahami umum",
+      "contoh": {
+        "hanzi": "这本书写得通俗易懂。",
+        "pinyin": "Zhè běn shū xiě de tōngsú yìdǒng.",
+        "arti": "Buku ini ditulis dengan bahasa yang mudah dipahami umum."
+      },
+      "audio": "kata/901a-4fd7"
+    },
+    {
+      "hanzi": "投稿",
+      "pinyin": "tóugǎo",
+      "arti": "mengirim naskah",
+      "contoh": {
+        "hanzi": "他常给杂志投稿。",
+        "pinyin": "Tā cháng gěi zázhì tóugǎo.",
+        "arti": "Dia sering mengirim naskah ke majalah."
+      }
+    },
+    {
+      "hanzi": "委婉",
+      "pinyin": "wěiwǎn",
+      "arti": "halus tidak langsung",
+      "contoh": {
+        "hanzi": "她委婉地拒绝了他。",
+        "pinyin": "Tā wěiwǎn de jùjué le tā.",
+        "arti": "Dia menolaknya secara halus."
+      }
+    },
+    {
+      "hanzi": "详尽",
+      "pinyin": "xiángjìn",
+      "arti": "sangat terperinci",
+      "contoh": {
+        "hanzi": "书里有详尽的说明。",
+        "pinyin": "Shū li yǒu xiángjìn de shuōmíng.",
+        "arti": "Di buku ada penjelasan yang sangat terperinci."
+      }
+    },
+    {
+      "hanzi": "须知",
+      "pinyin": "xūzhī",
+      "arti": "hal yang perlu diketahui",
+      "contoh": {
+        "hanzi": "请先看考试须知。",
+        "pinyin": "Qǐng xiān kàn kǎoshì xūzhī.",
+        "arti": "Bacalah dulu hal yang perlu diketahui tentang ujian."
+      },
+      "audio": "kata/987b-77e5"
+    },
+    {
+      "hanzi": "译",
+      "pinyin": "yì",
+      "arti": "menerjemahkan",
+      "contoh": {
+        "hanzi": "他把这本书译成了中文。",
+        "pinyin": "Tā bǎ zhè běn shū yì chéng le Zhōngwén.",
+        "arti": "Dia menerjemahkan buku ini ke bahasa Mandarin."
+      },
+      "audio": "suku/yi4"
+    },
+    {
+      "hanzi": "注",
+      "pinyin": "zhù",
+      "arti": "memberi keterangan",
+      "contoh": {
+        "hanzi": "难的字旁边注着拼音。",
+        "pinyin": "Nán de zì pángbiān zhù zhe pīnyīn.",
+        "arti": "Di samping huruf yang sulit diberi keterangan pinyin."
+      },
+      "audio": "suku/zhu4"
+    },
+    {
+      "hanzi": "注释",
+      "pinyin": "zhùshì",
+      "arti": "catatan kaki",
+      "contoh": {
+        "hanzi": "这篇古文有很多注释。",
+        "pinyin": "Zhè piān gǔwén yǒu hěn duō zhùshì.",
+        "arti": "Teks kuno ini punya banyak catatan kaki."
+      },
+      "audio": "kata/6ce8-91ca"
+    },
+    {
+      "hanzi": "字眼",
+      "pinyin": "zìyǎn",
+      "arti": "pilihan kata",
+      "contoh": {
+        "hanzi": "他说话很注意字眼。",
+        "pinyin": "Tā shuōhuà hěn zhùyì zìyǎn.",
+        "arti": "Dia memperhatikan pilihan kata saat bicara."
+      }
+    },
+    {
+      "hanzi": "座右铭",
+      "pinyin": "zuòyòumíng",
+      "arti": "semboyan hidup",
+      "contoh": {
+        "hanzi": "“坚持”是我的座右铭。",
+        "pinyin": "“Jiānchí” shì wǒ de zuòyòumíng.",
+        "arti": "“Bertahan” adalah semboyan hidup saya."
+      },
+      "audio": "kata/5ea7-53f3-94ed"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "id": "stabil-kuat",
+  "judul": "Stabil dan kuat",
+  "ringkasan": "Tenang, kokoh, dan tahan lama.",
+  "tataBahasa": [
+    {
+      "judul": "Tahan dengan 耐",
+      "pola": "耐 + kata kerja",
+      "isi": "耐 ditambah kata kerja satu suku kata berarti tahan lama untuk kegiatan itu: 耐穿, 耐用, 耐看.",
+      "contoh": [
+        {
+          "hanzi": "这种手机很耐用。",
+          "pinyin": "Zhè zhǒng shǒujī hěn nài yòng.",
+          "arti": "Ponsel ini tahan lama."
+        },
+        {
+          "hanzi": "黑色的鞋很耐脏。",
+          "pinyin": "Hēisè de xié hěn nài zāng.",
+          "arti": "Sepatu hitam tidak mudah kelihatan kotor."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "沉稳",
+      "pinyin": "chénwěn",
+      "arti": "tenang dan mantap",
+      "contoh": {
+        "hanzi": "他说话的声音很沉稳。",
+        "pinyin": "Tā shuōhuà de shēngyīn hěn chénwěn.",
+        "arti": "Suaranya saat bicara tenang dan mantap."
+      }
+    },
+    {
+      "hanzi": "沉着",
+      "pinyin": "chénzhuó",
+      "arti": "berkepala dingin",
+      "contoh": {
+        "hanzi": "遇到火灾要沉着。",
+        "pinyin": "Yùdào huǒzāi yào chénzhuó.",
+        "arti": "Saat kebakaran harus berkepala dingin."
+      },
+      "audio": "kata/6c89-7740"
+    },
+    {
+      "hanzi": "从容",
+      "pinyin": "cóngróng",
+      "arti": "tidak tergesa",
+      "contoh": {
+        "hanzi": "他从容地回答了问题。",
+        "pinyin": "Tā cóngróng de huídá le wèntí.",
+        "arti": "Dia menjawab pertanyaan tanpa tergesa."
+      },
+      "audio": "kata/4ece-5bb9"
+    },
+    {
+      "hanzi": "从容不迫",
+      "pinyin": "cóngróng-búpò",
+      "arti": "tenang tanpa panik",
+      "contoh": {
+        "hanzi": "他做事总是从容不迫。",
+        "pinyin": "Tā zuò shì zǒngshì cóngróng-búpò.",
+        "arti": "Dia selalu bekerja dengan tenang tanpa panik."
+      },
+      "audio": "kata/4ece-5bb9-4e0d-8feb"
+    },
+    {
+      "hanzi": "均衡",
+      "pinyin": "jūnhéng",
+      "arti": "seimbang",
+      "contoh": {
+        "hanzi": "饮食要均衡。",
+        "pinyin": "Yǐnshí yào jūnhéng.",
+        "arti": "Makanan harus seimbang."
+      }
+    },
+    {
+      "hanzi": "牢固",
+      "pinyin": "láogù",
+      "arti": "kokoh",
+      "contoh": {
+        "hanzi": "这座桥非常牢固。",
+        "pinyin": "Zhè zuò qiáo fēicháng láogù.",
+        "arti": "Jembatan ini sangat kokoh."
+      },
+      "audio": "kata/7262-56fa"
+    },
+    {
+      "hanzi": "牢牢",
+      "pinyin": "láoláo",
+      "arti": "erat-erat",
+      "contoh": {
+        "hanzi": "他牢牢地抓住我的手。",
+        "pinyin": "Tā láoláo de zhuā zhù wǒ de shǒu.",
+        "arti": "Dia menggenggam tangan saya erat-erat."
+      }
+    },
+    {
+      "hanzi": "耐",
+      "pinyin": "nài",
+      "arti": "tahan (dipakai)",
+      "contoh": {
+        "hanzi": "这双鞋很耐穿。",
+        "pinyin": "Zhè shuāng xié hěn nài chuān.",
+        "arti": "Sepatu ini tahan lama dipakai."
+      },
+      "audio": "suku/nai4"
+    },
+    {
+      "hanzi": "平稳",
+      "pinyin": "píngwěn",
+      "arti": "stabil tanpa goncangan",
+      "contoh": {
+        "hanzi": "飞机飞得很平稳。",
+        "pinyin": "Fēijī fēi de hěn píngwěn.",
+        "arti": "Pesawat terbang dengan stabil."
+      },
+      "audio": "kata/5e73-7a33"
+    },
+    {
+      "hanzi": "强势",
+      "pinyin": "qiángshì",
+      "arti": "dominan",
+      "contoh": {
+        "hanzi": "她是一个强势的女老板。",
+        "pinyin": "Tā shì yí gè qiángshì de nǚ lǎobǎn.",
+        "arti": "Dia bos perempuan yang dominan."
+      }
+    },
+    {
+      "hanzi": "强硬",
+      "pinyin": "qiángyìng",
+      "arti": "tegas keras (sikap)",
+      "contoh": {
+        "hanzi": "对方的态度很强硬。",
+        "pinyin": "Duìfāng de tàidù hěn qiángyìng.",
+        "arti": "Sikap pihak lain sangat keras."
+      }
+    },
+    {
+      "hanzi": "韧性",
+      "pinyin": "rènxìng",
+      "arti": "keuletan; kelenturan",
+      "contoh": {
+        "hanzi": "他是一个有韧性的人。",
+        "pinyin": "Tā shì yí gè yǒu rènxìng de rén.",
+        "arti": "Dia orang yang ulet."
+      }
+    },
+    {
+      "hanzi": "如一",
+      "pinyin": "rúyī",
+      "arti": "konsisten sama",
+      "contoh": {
+        "hanzi": "他几十年如一地工作。",
+        "pinyin": "Tā jǐshí nián rúyī de gōngzuò.",
+        "arti": "Dia bekerja konsisten selama puluhan tahun."
+      }
+    },
+    {
+      "hanzi": "坦然",
+      "pinyin": "tǎnrán",
+      "arti": "lapang hati",
+      "contoh": {
+        "hanzi": "他坦然接受了失败。",
+        "pinyin": "Tā tǎnrán jiēshòu le shībài.",
+        "arti": "Dia menerima kegagalan dengan lapang hati."
+      }
+    },
+    {
+      "hanzi": "威力",
+      "pinyin": "wēilì",
+      "arti": "daya dahsyat",
+      "contoh": {
+        "hanzi": "台风的威力很大。",
+        "pinyin": "Táifēng de wēilì hěn dà.",
+        "arti": "Daya topan sangat dahsyat."
+      },
+      "audio": "kata/5a01-529b"
+    },
+    {
+      "hanzi": "稳",
+      "pinyin": "wěn",
+      "arti": "mantap; tidak goyang",
+      "contoh": {
+        "hanzi": "请站稳，车要开了。",
+        "pinyin": "Qǐng zhàn wěn, chē yào kāi le.",
+        "arti": "Berdirilah yang mantap, kendaraan akan berangkat."
+      },
+      "audio": "suku/wen3"
+    },
+    {
+      "hanzi": "稳固",
+      "pinyin": "wěngù",
+      "arti": "kuat fondasinya",
+      "contoh": {
+        "hanzi": "他在公司的地位很稳固。",
+        "pinyin": "Tā zài gōngsī de dìwèi hěn wěngù.",
+        "arti": "Kedudukannya di perusahaan kuat."
+      }
+    },
+    {
+      "hanzi": "稳健",
+      "pinyin": "wěnjiàn",
+      "arti": "mantap dan hati-hati",
+      "contoh": {
+        "hanzi": "公司发展得很稳健。",
+        "pinyin": "Gōngsī fāzhǎn de hěn wěnjiàn.",
+        "arti": "Perusahaan berkembang dengan mantap."
+      }
+    },
+    {
+      "hanzi": "稳妥",
+      "pinyin": "wěntuǒ",
+      "arti": "aman dan pasti",
+      "contoh": {
+        "hanzi": "这个办法比较稳妥。",
+        "pinyin": "Zhè gè bànfǎ bǐjiào wěntuǒ.",
+        "arti": "Cara ini lebih aman."
+      },
+      "audio": "kata/7a33-59a5"
+    },
+    {
+      "hanzi": "屹立",
+      "pinyin": "yìlì",
+      "arti": "berdiri kukuh",
+      "contoh": {
+        "hanzi": "长城屹立在高山上。",
+        "pinyin": "Chángchéng yìlì zài gāo shān shang.",
+        "arti": "Tembok Besar berdiri kukuh di atas gunung."
+      }
+    },
+    {
+      "hanzi": "扎实",
+      "pinyin": "zhāshi",
+      "arti": "solid (dasar ilmu)",
+      "contoh": {
+        "hanzi": "他的基本功夫很扎实。",
+        "pinyin": "Tā de jīběn gōngfu hěn zhāshi.",
+        "arti": "Kemampuan dasarnya solid."
+      },
+      "audio": "kata/624e-5b9e"
+    }
+  ]
+}

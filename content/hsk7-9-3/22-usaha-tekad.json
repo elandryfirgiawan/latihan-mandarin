@@ -1,0 +1,269 @@
+{
+  "id": "usaha-tekad",
+  "judul": "Usaha dan tekad",
+  "ringkasan": "Bekerja keras dan pantang mundur.",
+  "tataBahasa": [
+    {
+      "judul": "Mengabdikan diri dengan 致力于",
+      "pola": "致力于 + kegiatan atau bidang",
+      "isi": "于 di sini sudah menjadi bagian kata, jadi langsung diikuti kegiatan tanpa kata depan lain. 投身于 polanya sama.",
+      "contoh": [
+        {
+          "hanzi": "他致力于研究历史。",
+          "pinyin": "Tā zhìlìyú yánjiū lìshǐ.",
+          "arti": "Dia mengabdikan diri pada penelitian sejarah."
+        },
+        {
+          "hanzi": "她投身于环保事业。",
+          "pinyin": "Tā tóushēn yú huánbǎo shìyè.",
+          "arti": "Dia terjun ke bidang lingkungan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "操劳",
+      "pinyin": "cāoláo",
+      "arti": "bersusah payah mengurus",
+      "contoh": {
+        "hanzi": "母亲为家庭操劳了一辈子。",
+        "pinyin": "Mǔqīn wèi jiātíng cāoláo le yíbèizi.",
+        "arti": "Ibu bersusah payah mengurus keluarga seumur hidup."
+      },
+      "audio": "kata/64cd-52b3"
+    },
+    {
+      "hanzi": "发誓",
+      "pinyin": "fāshì",
+      "arti": "bersumpah",
+      "contoh": {
+        "hanzi": "他发誓再也不抽烟。",
+        "pinyin": "Tā fāshì zài yě bù chōuyān.",
+        "arti": "Dia bersumpah tidak akan merokok lagi."
+      },
+      "audio": "kata/53d1-8a93"
+    },
+    {
+      "hanzi": "豁",
+      "pinyin": "huō",
+      "arti": "mempertaruhkan",
+      "contoh": {
+        "hanzi": "他豁上性命救人。",
+        "pinyin": "Tā huō shàng xìngmìng jiù rén.",
+        "arti": "Dia mempertaruhkan nyawa untuk menolong orang."
+      },
+      "audio": "suku/huo1"
+    },
+    {
+      "hanzi": "豁出去",
+      "pinyin": "huōchuqu",
+      "arti": "nekat; habis-habisan",
+      "contoh": {
+        "hanzi": "这次我豁出去了！",
+        "pinyin": "Zhè cì wǒ huōchuqu le!",
+        "arti": "Kali ini saya nekat!"
+      }
+    },
+    {
+      "hanzi": "极力",
+      "pinyin": "jílì",
+      "arti": "sekuat tenaga",
+      "contoh": {
+        "hanzi": "父母极力反对他们结婚。",
+        "pinyin": "Fùmǔ jílì fǎnduì tāmen jiéhūn.",
+        "arti": "Orang tua sekuat tenaga menentang pernikahan mereka."
+      },
+      "audio": "kata/6781-529b"
+    },
+    {
+      "hanzi": "坚守",
+      "pinyin": "jiānshǒu",
+      "arti": "bertahan di pos",
+      "contoh": {
+        "hanzi": "过年时医生还坚守岗位。",
+        "pinyin": "Guònián shí yīshēng hái jiānshǒu gǎngwèi.",
+        "arti": "Saat tahun baru pun dokter bertahan di posnya."
+      }
+    },
+    {
+      "hanzi": "坚信",
+      "pinyin": "jiānxìn",
+      "arti": "percaya teguh",
+      "contoh": {
+        "hanzi": "我坚信你会成功。",
+        "pinyin": "Wǒ jiānxìn nǐ huì chénggōng.",
+        "arti": "Saya percaya teguh kamu akan berhasil."
+      },
+      "audio": "kata/575a-4fe1"
+    },
+    {
+      "hanzi": "进取",
+      "pinyin": "jìnqǔ",
+      "arti": "berjuang maju",
+      "contoh": {
+        "hanzi": "年轻人应该有进取精神。",
+        "pinyin": "Niánqīngrén yīnggāi yǒu jìnqǔ jīngshen.",
+        "arti": "Anak muda harus punya semangat berjuang maju."
+      },
+      "audio": "kata/8fdb-53d6"
+    },
+    {
+      "hanzi": "力求",
+      "pinyin": "lìqiú",
+      "arti": "berupaya keras mencapai",
+      "contoh": {
+        "hanzi": "他做事力求完美。",
+        "pinyin": "Tā zuò shì lìqiú wánměi.",
+        "arti": "Dia berupaya keras mencapai kesempurnaan."
+      },
+      "audio": "kata/529b-6c42"
+    },
+    {
+      "hanzi": "力争",
+      "pinyin": "lìzhēng",
+      "arti": "berjuang mendapatkan",
+      "contoh": {
+        "hanzi": "我们力争第一。",
+        "pinyin": "Wǒmen lìzhēng dìyī.",
+        "arti": "Kami berjuang mendapatkan posisi pertama."
+      },
+      "audio": "kata/529b-4e89"
+    },
+    {
+      "hanzi": "励志",
+      "pinyin": "lìzhì",
+      "arti": "memotivasi",
+      "contoh": {
+        "hanzi": "这是一部励志电影。",
+        "pinyin": "Zhè shì yí bù lìzhì diànyǐng.",
+        "arti": "Ini film yang memotivasi."
+      }
+    },
+    {
+      "hanzi": "忙活",
+      "pinyin": "mánghuo",
+      "arti": "sibuk bekerja (lisan)",
+      "contoh": {
+        "hanzi": "妈妈在厨房忙活了一上午。",
+        "pinyin": "Māma zài chúfáng mánghuo le yí shàngwǔ.",
+        "arti": "Ibu sibuk di dapur sepanjang pagi."
+      }
+    },
+    {
+      "hanzi": "摸索",
+      "pinyin": "mōsuǒ",
+      "arti": "meraba-raba; mencari cara",
+      "contoh": {
+        "hanzi": "他自己摸索出了学习方法。",
+        "pinyin": "Tā zìjǐ mōsuǒ chū le xuéxí fāngfǎ.",
+        "arti": "Dia menemukan sendiri cara belajar dengan mencoba-coba."
+      },
+      "audio": "kata/6478-7d22"
+    },
+    {
+      "hanzi": "磨炼",
+      "pinyin": "móliàn",
+      "arti": "menempa diri",
+      "contoh": {
+        "hanzi": "困难能磨炼人的意志。",
+        "pinyin": "Kùnnan néng móliàn rén de yìzhì.",
+        "arti": "Kesulitan bisa menempa kemauan seseorang."
+      }
+    },
+    {
+      "hanzi": "全身心",
+      "pinyin": "quánshēnxīn",
+      "arti": "sepenuh jiwa raga",
+      "contoh": {
+        "hanzi": "她全身心地照顾孩子。",
+        "pinyin": "Tā quánshēnxīn de zhàogù háizi.",
+        "arti": "Dia merawat anaknya sepenuh jiwa raga."
+      }
+    },
+    {
+      "hanzi": "设法",
+      "pinyin": "shèfǎ",
+      "arti": "mengupayakan cara",
+      "contoh": {
+        "hanzi": "我们会设法帮助你。",
+        "pinyin": "Wǒmen huì shèfǎ bāngzhù nǐ.",
+        "arti": "Kami akan mengupayakan cara membantumu."
+      },
+      "audio": "kata/8bbe-6cd5"
+    },
+    {
+      "hanzi": "投身",
+      "pinyin": "tóushēn",
+      "arti": "terjun ke bidang",
+      "contoh": {
+        "hanzi": "他投身于教育事业。",
+        "pinyin": "Tā tóushēn yú jiàoyù shìyè.",
+        "arti": "Dia terjun ke dunia pendidikan."
+      }
+    },
+    {
+      "hanzi": "意志",
+      "pinyin": "yìzhì",
+      "arti": "kemauan; daya tekad",
+      "contoh": {
+        "hanzi": "他的意志很坚强。",
+        "pinyin": "Tā de yìzhì hěn jiānqiáng.",
+        "arti": "Kemauannya sangat kuat."
+      },
+      "audio": "kata/610f-5fd7"
+    },
+    {
+      "hanzi": "折腾",
+      "pinyin": "zhēteng",
+      "arti": "mondar-mandir tidak karuan; menyiksa",
+      "contoh": {
+        "hanzi": "别折腾了，早点儿睡吧。",
+        "pinyin": "Bié zhēteng le, zǎodiǎnr shuì ba.",
+        "arti": "Jangan ribut terus, tidurlah lebih awal."
+      },
+      "audio": "kata/6298-817e"
+    },
+    {
+      "hanzi": "执着",
+      "pinyin": "zhízhuó",
+      "arti": "gigih",
+      "contoh": {
+        "hanzi": "他对艺术很执着。",
+        "pinyin": "Tā duì yìshù hěn zhízhuó.",
+        "arti": "Dia gigih dalam seni."
+      }
+    },
+    {
+      "hanzi": "致力于",
+      "pinyin": "zhìlìyú",
+      "arti": "mengabdikan diri pada",
+      "contoh": {
+        "hanzi": "她致力于保护动物。",
+        "pinyin": "Tā zhìlìyú bǎohù dòngwù.",
+        "arti": "Dia mengabdikan diri pada perlindungan hewan."
+      }
+    },
+    {
+      "hanzi": "志气",
+      "pinyin": "zhìqì",
+      "arti": "harga diri dan cita-cita",
+      "contoh": {
+        "hanzi": "这个孩子很有志气。",
+        "pinyin": "Zhè gè háizi hěn yǒu zhìqì.",
+        "arti": "Anak ini punya cita-cita dan pantang rendah diri."
+      },
+      "audio": "kata/5fd7-6c14"
+    },
+    {
+      "hanzi": "着力",
+      "pinyin": "zhuólì",
+      "arti": "memusatkan tenaga",
+      "contoh": {
+        "hanzi": "政府着力解决住房问题。",
+        "pinyin": "Zhèngfǔ zhuólì jiějué zhùfáng wèntí.",
+        "arti": "Pemerintah memusatkan tenaga menyelesaikan masalah perumahan."
+      }
+    }
+  ]
+}
