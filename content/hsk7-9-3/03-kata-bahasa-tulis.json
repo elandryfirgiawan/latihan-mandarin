@@ -1,0 +1,296 @@
+{
+  "id": "kata-bahasa-tulis",
+  "judul": "Kata pendek bahasa tulis",
+  "ringkasan": "Kata satu huruf dari tulisan resmi dan klasik.",
+  "tataBahasa": [
+    {
+      "judul": "Kata tulis dan padanan lisannya",
+      "pola": "皆 = 都, 亦 = 也, 即 = 就 是, 尚 = 还, 乃 = 是",
+      "isi": "Kata satu huruf ini dipakai dalam berita, pengumuman, dan peribahasa. Dalam percakapan, pakailah padanan lisannya.",
+      "contoh": [
+        {
+          "hanzi": "人人皆知。",
+          "pinyin": "Rén rén jiē zhī.",
+          "arti": "Semua orang tahu."
+        },
+        {
+          "hanzi": "时间尚早。",
+          "pinyin": "Shíjiān shàng zǎo.",
+          "arti": "Waktu masih awal."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "丙",
+      "pinyin": "bǐng",
+      "arti": "ketiga (urutan C)",
+      "contoh": {
+        "hanzi": "甲、乙、丙三个班一起上课。",
+        "pinyin": "Jiǎ, yǐ, bǐng sān gè bān yìqǐ shàngkè.",
+        "arti": "Kelas A, B, dan C belajar bersama."
+      },
+      "audio": "suku/bing3"
+    },
+    {
+      "hanzi": "丁",
+      "pinyin": "dīng",
+      "arti": "keempat (urutan D)",
+      "contoh": {
+        "hanzi": "他在丁班学习。",
+        "pinyin": "Tā zài dīng bān xuéxí.",
+        "arti": "Dia belajar di kelas D."
+      },
+      "audio": "suku/ding1"
+    },
+    {
+      "hanzi": "并非",
+      "pinyin": "bìngfēi",
+      "arti": "bukanlah",
+      "contoh": {
+        "hanzi": "事情并非你想的那样。",
+        "pinyin": "Shìqing bìngfēi nǐ xiǎng de nàyàng.",
+        "arti": "Masalahnya bukanlah seperti yang kamu pikirkan."
+      },
+      "audio": "kata/5e76-975e"
+    },
+    {
+      "hanzi": "非",
+      "pinyin": "fēi",
+      "arti": "bukan; tidak",
+      "contoh": {
+        "hanzi": "这件事非我能决定。",
+        "pinyin": "Zhè jiàn shì fēi wǒ néng juédìng.",
+        "arti": "Hal ini bukan saya yang bisa memutuskan."
+      },
+      "audio": "suku/fei1"
+    },
+    {
+      "hanzi": "即",
+      "pinyin": "jí",
+      "arti": "yaitu",
+      "contoh": {
+        "hanzi": "他的生日是元旦，即一月一日。",
+        "pinyin": "Tā de shēngrì shì yuándàn, jí yīyuè yí rì.",
+        "arti": "Ulang tahunnya pada Tahun Baru, yaitu 1 Januari."
+      },
+      "audio": "suku/ji2"
+    },
+    {
+      "hanzi": "继",
+      "pinyin": "jì",
+      "arti": "menyusul setelah",
+      "contoh": {
+        "hanzi": "继北京之后，上海也开了分店。",
+        "pinyin": "Jì Běijīng zhīhòu, Shànghǎi yě kāi le fēndiàn.",
+        "arti": "Menyusul Beijing, cabang juga dibuka di Shanghai."
+      },
+      "audio": "suku/ji4"
+    },
+    {
+      "hanzi": "暨",
+      "pinyin": "jì",
+      "arti": "serta; sekaligus",
+      "contoh": {
+        "hanzi": "今天是毕业典礼暨学校生日。",
+        "pinyin": "Jīntiān shì bìyè diǎnlǐ jì xuéxiào shēngrì.",
+        "arti": "Hari ini adalah acara kelulusan sekaligus ulang tahun sekolah."
+      },
+      "audio": "suku/ji4"
+    },
+    {
+      "hanzi": "兼",
+      "pinyin": "jiān",
+      "arti": "merangkap",
+      "contoh": {
+        "hanzi": "他是老师兼作家。",
+        "pinyin": "Tā shì lǎoshī jiān zuòjiā.",
+        "arti": "Dia guru merangkap penulis."
+      },
+      "audio": "suku/jian1"
+    },
+    {
+      "hanzi": "皆",
+      "pinyin": "jiē",
+      "arti": "semuanya (tulis)",
+      "contoh": {
+        "hanzi": "人人皆知这个道理。",
+        "pinyin": "Rén rén jiē zhī zhè gè dàolǐ.",
+        "arti": "Semua orang tahu kebenaran ini."
+      },
+      "audio": "suku/jie1"
+    },
+    {
+      "hanzi": "竟",
+      "pinyin": "jìng",
+      "arti": "ternyata; malah",
+      "contoh": {
+        "hanzi": "他竟忘了自己的生日。",
+        "pinyin": "Tā jìng wàng le zìjǐ de shēngrì.",
+        "arti": "Dia ternyata lupa ulang tahunnya sendiri."
+      },
+      "audio": "suku/jing4"
+    },
+    {
+      "hanzi": "乃",
+      "pinyin": "nǎi",
+      "arti": "adalah (tulis)",
+      "contoh": {
+        "hanzi": "失败乃成功之母。",
+        "pinyin": "Shībài nǎi chénggōng zhī mǔ.",
+        "arti": "Kegagalan adalah ibu dari keberhasilan."
+      },
+      "audio": "suku/nai3"
+    },
+    {
+      "hanzi": "乃至",
+      "pinyin": "nǎizhì",
+      "arti": "bahkan sampai",
+      "contoh": {
+        "hanzi": "他在全国乃至全世界都很有名。",
+        "pinyin": "Tā zài quánguó nǎizhì quán shìjiè dōu hěn yǒumíng.",
+        "arti": "Dia terkenal di seluruh negeri, bahkan sampai seluruh dunia."
+      }
+    },
+    {
+      "hanzi": "且",
+      "pinyin": "qiě",
+      "arti": "dan juga",
+      "contoh": {
+        "hanzi": "这家店的东西便宜且好用。",
+        "pinyin": "Zhè jiā diàn de dōngxi piányi qiě hǎo yòng.",
+        "arti": "Barang toko ini murah dan juga enak dipakai."
+      },
+      "audio": "suku/qie3"
+    },
+    {
+      "hanzi": "尚",
+      "pinyin": "shàng",
+      "arti": "masih (tulis)",
+      "contoh": {
+        "hanzi": "时间尚早，再坐一会儿吧。",
+        "pinyin": "Shíjiān shàng zǎo, zài zuò yíhuìr ba.",
+        "arti": "Waktu masih awal, duduklah sebentar lagi."
+      },
+      "audio": "suku/shang4"
+    },
+    {
+      "hanzi": "尚且",
+      "pinyin": "shàngqiě",
+      "arti": "saja sudah",
+      "contoh": {
+        "hanzi": "老师尚且不懂，学生更不懂了。",
+        "pinyin": "Lǎoshī shàngqiě bù dǒng, xuésheng gèng bù dǒng le.",
+        "arti": "Guru saja tidak mengerti, apalagi siswa."
+      }
+    },
+    {
+      "hanzi": "唯",
+      "pinyin": "wéi",
+      "arti": "hanya (tulis)",
+      "contoh": {
+        "hanzi": "大家都来了，唯他没来。",
+        "pinyin": "Dàjiā dōu lái le, wéi tā méi lái.",
+        "arti": "Semua datang, hanya dia yang tidak."
+      },
+      "audio": "suku/wei2"
+    },
+    {
+      "hanzi": "亦",
+      "pinyin": "yì",
+      "arti": "juga (tulis)",
+      "contoh": {
+        "hanzi": "他是我的老师，亦是我的朋友。",
+        "pinyin": "Tā shì wǒ de lǎoshī, yì shì wǒ de péngyou.",
+        "arti": "Dia guru saya, juga teman saya."
+      },
+      "audio": "suku/yi4"
+    },
+    {
+      "hanzi": "矣",
+      "pinyin": "yǐ",
+      "arti": "partikel klasik penanda selesai",
+      "contoh": {
+        "hanzi": "古人说：“晚矣！”",
+        "pinyin": "Gǔrén shuō: “Wǎn yǐ!”",
+        "arti": "Orang zaman dulu berkata, “Sudah terlambat!”"
+      },
+      "audio": "suku/yi3"
+    },
+    {
+      "hanzi": "曰",
+      "pinyin": "yuē",
+      "arti": "berkata (klasik)",
+      "contoh": {
+        "hanzi": "孔子曰：“学而时习之。”",
+        "pinyin": "Kǒngzǐ yuē: “Xué ér shí xí zhī.”",
+        "arti": "Konfusius berkata, “Belajar lalu mengulanginya pada waktunya.”"
+      },
+      "audio": "suku/yue1"
+    },
+    {
+      "hanzi": "兹",
+      "pinyin": "zī",
+      "arti": "dengan ini (surat resmi)",
+      "contoh": {
+        "hanzi": "兹定于五月一日开会。",
+        "pinyin": "Zī dìng yú wǔyuè yí rì kāihuì.",
+        "arti": "Dengan ini rapat ditetapkan pada 1 Mei."
+      },
+      "audio": "suku/zi1"
+    },
+    {
+      "hanzi": "可谓",
+      "pinyin": "kěwèi",
+      "arti": "bisa dikatakan",
+      "contoh": {
+        "hanzi": "这里的风景可谓全国第一。",
+        "pinyin": "Zhèlǐ de fēngjǐng kěwèi quánguó dìyī.",
+        "arti": "Pemandangan di sini bisa dikatakan nomor satu di seluruh negeri."
+      }
+    },
+    {
+      "hanzi": "所谓",
+      "pinyin": "suǒwèi",
+      "arti": "yang disebut",
+      "contoh": {
+        "hanzi": "所谓朋友，就是互相帮助的人。",
+        "pinyin": "Suǒwèi péngyou, jiù shì hùxiāng bāngzhù de rén.",
+        "arti": "Yang disebut teman adalah orang yang saling membantu."
+      },
+      "audio": "kata/6240-8c13"
+    },
+    {
+      "hanzi": "俗称",
+      "pinyin": "súchēng",
+      "arti": "nama umumnya",
+      "contoh": {
+        "hanzi": "马铃薯俗称土豆。",
+        "pinyin": "Mǎlíngshǔ súchēng tǔdòu.",
+        "arti": "Nama umum kentang adalah tudou."
+      }
+    },
+    {
+      "hanzi": "自称",
+      "pinyin": "zìchēng",
+      "arti": "menyebut diri",
+      "contoh": {
+        "hanzi": "他自称是有名的画家。",
+        "pinyin": "Tā zìchēng shì yǒumíng de huàjiā.",
+        "arti": "Dia menyebut dirinya pelukis terkenal."
+      }
+    },
+    {
+      "hanzi": "诸如此类",
+      "pinyin": "zhūrú-cǐlèi",
+      "arti": "dan yang semacamnya",
+      "contoh": {
+        "hanzi": "他喜欢看书、听歌，诸如此类的活动。",
+        "pinyin": "Tā xǐhuan kàn shū, tīng gē, zhūrú-cǐlèi de huódòng.",
+        "arti": "Dia suka membaca, mendengarkan lagu, dan kegiatan semacamnya."
+      },
+      "audio": "kata/8bf8-5982-6b64-7c7b"
+    }
+  ]
+}

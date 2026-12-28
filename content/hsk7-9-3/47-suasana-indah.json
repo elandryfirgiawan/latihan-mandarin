@@ -1,0 +1,374 @@
+{
+  "id": "suasana-indah",
+  "judul": "Suasana dan keindahan",
+  "ringkasan": "Hangat, sepi, cerah, dan memikat.",
+  "tataBahasa": [
+    {
+      "judul": "Sifat berulang seperti 热腾腾",
+      "pola": "sifat + huruf berulang + 的",
+      "isi": "Bentuk tiga huruf seperti 空荡荡 atau 暖烘烘 sudah menggambarkan kesan kuat, jadi tidak memakai 很.",
+      "contoh": [
+        {
+          "hanzi": "房间里空荡荡的。",
+          "pinyin": "Fángjiān li kōngdàngdàng de.",
+          "arti": "Kamar itu kosong melompong."
+        },
+        {
+          "hanzi": "我要一碗热腾腾的汤。",
+          "pinyin": "Wǒ yào yì wǎn rèténgténg de tāng.",
+          "arti": "Saya mau semangkuk sup panas mengepul."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "沉闷",
+      "pinyin": "chénmèn",
+      "arti": "menjemukan; muram",
+      "contoh": {
+        "hanzi": "会议的气氛很沉闷。",
+        "pinyin": "Huìyì de qìfēn hěn chénmèn.",
+        "arti": "Suasana rapat menjemukan."
+      },
+      "audio": "kata/6c89-95f7"
+    },
+    {
+      "hanzi": "荡漾",
+      "pinyin": "dàngyàng",
+      "arti": "beriak",
+      "contoh": {
+        "hanzi": "湖水在风中荡漾。",
+        "pinyin": "Húshuǐ zài fēng zhōng dàngyàng.",
+        "arti": "Air danau beriak ditiup angin."
+      }
+    },
+    {
+      "hanzi": "动感",
+      "pinyin": "dònggǎn",
+      "arti": "terasa dinamis",
+      "contoh": {
+        "hanzi": "这首歌很有动感。",
+        "pinyin": "Zhè shǒu gē hěn yǒu dònggǎn.",
+        "arti": "Lagu ini terasa dinamis."
+      }
+    },
+    {
+      "hanzi": "红火",
+      "pinyin": "hónghuo",
+      "arti": "laris; meriah",
+      "contoh": {
+        "hanzi": "他的生意很红火。",
+        "pinyin": "Tā de shēngyi hěn hónghuo.",
+        "arti": "Usahanya laris."
+      }
+    },
+    {
+      "hanzi": "火爆",
+      "pinyin": "huǒbào",
+      "arti": "heboh; meledak-ledak",
+      "contoh": {
+        "hanzi": "演唱会现场非常火爆。",
+        "pinyin": "Yǎnchànghuì xiànchǎng fēicháng huǒbào.",
+        "arti": "Suasana konser sangat heboh."
+      }
+    },
+    {
+      "hanzi": "火热",
+      "pinyin": "huǒrè",
+      "arti": "membara; bergelora",
+      "contoh": {
+        "hanzi": "大家用火热的心欢迎我们。",
+        "pinyin": "Dàjiā yòng huǒrè de xīn huānyíng wǒmen.",
+        "arti": "Semua menyambut kami dengan hati yang membara."
+      }
+    },
+    {
+      "hanzi": "激荡",
+      "pinyin": "jīdàng",
+      "arti": "bergolak",
+      "contoh": {
+        "hanzi": "歌声在我心中激荡。",
+        "pinyin": "Gēshēng zài wǒ xīn zhōng jīdàng.",
+        "arti": "Nyanyian itu bergolak di hati saya."
+      }
+    },
+    {
+      "hanzi": "空荡荡",
+      "pinyin": "kōngdàngdàng",
+      "arti": "kosong melompong",
+      "contoh": {
+        "hanzi": "放假后，教室里空荡荡的。",
+        "pinyin": "Fàngjià hòu, jiàoshì li kōngdàngdàng de.",
+        "arti": "Setelah libur, kelas kosong melompong."
+      }
+    },
+    {
+      "hanzi": "闷",
+      "pinyin": "mēn",
+      "arti": "pengap",
+      "contoh": {
+        "hanzi": "房间里很闷，开一下窗户吧。",
+        "pinyin": "Fángjiān li hěn mēn, kāi yíxià chuānghu ba.",
+        "arti": "Kamar ini pengap, buka jendelanya."
+      },
+      "audio": "suku/men1"
+    },
+    {
+      "hanzi": "明媚",
+      "pinyin": "míngmèi",
+      "arti": "cerah indah",
+      "contoh": {
+        "hanzi": "今天阳光明媚。",
+        "pinyin": "Jīntiān yángguāng míngmèi.",
+        "arti": "Hari ini matahari cerah indah."
+      }
+    },
+    {
+      "hanzi": "暖烘烘",
+      "pinyin": "nuǎnhōnghōng",
+      "arti": "hangat nyaman",
+      "contoh": {
+        "hanzi": "屋子里暖烘烘的。",
+        "pinyin": "Wūzi li nuǎnhōnghōng de.",
+        "arti": "Di dalam rumah hangat nyaman."
+      }
+    },
+    {
+      "hanzi": "澎湃",
+      "pinyin": "péngpài",
+      "arti": "menggelora (ombak, hati)",
+      "contoh": {
+        "hanzi": "听到国歌，他心中澎湃。",
+        "pinyin": "Tīng dào guógē, tā xīn zhōng péngpài.",
+        "arti": "Mendengar lagu kebangsaan, hatinya menggelora."
+      }
+    },
+    {
+      "hanzi": "僻静",
+      "pinyin": "pìjìng",
+      "arti": "sepi terpencil",
+      "contoh": {
+        "hanzi": "他住在一条僻静的街上。",
+        "pinyin": "Tā zhù zài yì tiáo pìjìng de jiē shang.",
+        "arti": "Dia tinggal di jalan yang sepi."
+      }
+    },
+    {
+      "hanzi": "扑面而来",
+      "pinyin": "pūmiàn'érlái",
+      "arti": "menerpa wajah",
+      "contoh": {
+        "hanzi": "一进门，香味扑面而来。",
+        "pinyin": "Yí jìnmén, xiāngwèi pūmiàn'érlái.",
+        "arti": "Begitu masuk, aroma harum menerpa wajah."
+      }
+    },
+    {
+      "hanzi": "清新",
+      "pinyin": "qīngxīn",
+      "arti": "segar (udara, gaya)",
+      "contoh": {
+        "hanzi": "山里的空气很清新。",
+        "pinyin": "Shān li de kōngqì hěn qīngxīn.",
+        "arti": "Udara di gunung sangat segar."
+      },
+      "audio": "kata/6e05-65b0"
+    },
+    {
+      "hanzi": "热腾腾",
+      "pinyin": "rèténgténg",
+      "arti": "panas mengepul",
+      "contoh": {
+        "hanzi": "桌子上有一碗热腾腾的面条。",
+        "pinyin": "Zhuōzi shang yǒu yì wǎn rèténgténg de miàntiáo.",
+        "arti": "Di meja ada semangkuk mi panas mengepul."
+      }
+    },
+    {
+      "hanzi": "祥和",
+      "pinyin": "xiánghé",
+      "arti": "damai sejahtera",
+      "contoh": {
+        "hanzi": "节日里到处一片祥和。",
+        "pinyin": "Jiérì li dàochù yí piàn xiánghé.",
+        "arti": "Pada hari raya, di mana-mana damai sejahtera."
+      }
+    },
+    {
+      "hanzi": "萧条",
+      "pinyin": "xiāotiáo",
+      "arti": "lesu; sunyi",
+      "contoh": {
+        "hanzi": "最近生意很萧条。",
+        "pinyin": "Zuìjìn shēngyi hěn xiāotiáo.",
+        "arti": "Belakangan ini usaha lesu."
+      }
+    },
+    {
+      "hanzi": "烟火",
+      "pinyin": "yānhuǒ",
+      "arti": "kembang api",
+      "contoh": {
+        "hanzi": "人们在海边看烟火。",
+        "pinyin": "Rénmen zài hǎibiān kàn yānhuǒ.",
+        "arti": "Orang-orang menonton kembang api di pantai."
+      }
+    },
+    {
+      "hanzi": "洋溢",
+      "pinyin": "yángyì",
+      "arti": "meluap (kegembiraan)",
+      "contoh": {
+        "hanzi": "孩子们脸上洋溢着笑容。",
+        "pinyin": "Háizimen liǎn shang yángyì zhe xiàoróng.",
+        "arti": "Wajah anak-anak dipenuhi senyum."
+      }
+    },
+    {
+      "hanzi": "宜人",
+      "pinyin": "yírén",
+      "arti": "menyenangkan (iklim)",
+      "contoh": {
+        "hanzi": "这个城市气候宜人。",
+        "pinyin": "Zhè gè chéngshì qìhòu yírén.",
+        "arti": "Iklim kota ini menyenangkan."
+      }
+    },
+    {
+      "hanzi": "标致",
+      "pinyin": "biāozhì",
+      "arti": "cantik rupawan",
+      "contoh": {
+        "hanzi": "这个姑娘长得很标致。",
+        "pinyin": "Zhè gè gūniang zhǎng de hěn biāozhì.",
+        "arti": "Gadis ini cantik rupawan."
+      }
+    },
+    {
+      "hanzi": "别具匠心",
+      "pinyin": "biéjù-jiàngxīn",
+      "arti": "dirancang dengan kreativitas khas",
+      "contoh": {
+        "hanzi": "这座楼的设计别具匠心。",
+        "pinyin": "Zhè zuò lóu de shèjì biéjù-jiàngxīn.",
+        "arti": "Rancangan gedung ini punya kreativitas yang khas."
+      }
+    },
+    {
+      "hanzi": "别致",
+      "pinyin": "biézhì",
+      "arti": "unik dan apik",
+      "contoh": {
+        "hanzi": "这个杯子的样子很别致。",
+        "pinyin": "Zhè gè bēizi de yàngzi hěn biézhì.",
+        "arti": "Bentuk cangkir ini unik dan apik."
+      }
+    },
+    {
+      "hanzi": "缤纷",
+      "pinyin": "bīnfēn",
+      "arti": "warna-warni",
+      "contoh": {
+        "hanzi": "花园里的花五色缤纷。",
+        "pinyin": "Huāyuán li de huā wǔ sè bīnfēn.",
+        "arti": "Bunga di taman berwarna-warni."
+      }
+    },
+    {
+      "hanzi": "衬托",
+      "pinyin": "chèntuō",
+      "arti": "menonjolkan lewat latar",
+      "contoh": {
+        "hanzi": "绿叶衬托着红花。",
+        "pinyin": "Lǜyè chèntuō zhe hónghuā.",
+        "arti": "Daun hijau menonjolkan bunga merah."
+      }
+    },
+    {
+      "hanzi": "点缀",
+      "pinyin": "diǎnzhuì",
+      "arti": "menghias sedikit",
+      "contoh": {
+        "hanzi": "桌子上用鲜花点缀。",
+        "pinyin": "Zhuōzi shang yòng xiānhuā diǎnzhuì.",
+        "arti": "Meja dihiasi sedikit bunga segar."
+      },
+      "audio": "kata/70b9-7f00"
+    },
+    {
+      "hanzi": "光彩",
+      "pinyin": "guāngcǎi",
+      "arti": "kilau; kebanggaan",
+      "contoh": {
+        "hanzi": "她的眼睛里有光彩。",
+        "pinyin": "Tā de yǎnjing li yǒu guāngcǎi.",
+        "arti": "Matanya berkilau."
+      },
+      "audio": "kata/5149-5f69"
+    },
+    {
+      "hanzi": "烘托",
+      "pinyin": "hōngtuō",
+      "arti": "menguatkan (suasana)",
+      "contoh": {
+        "hanzi": "音乐烘托了晚会的气氛。",
+        "pinyin": "Yīnyuè hōngtuō le wǎnhuì de qìfēn.",
+        "arti": "Musik menguatkan suasana pesta."
+      }
+    },
+    {
+      "hanzi": "美妙",
+      "pinyin": "měimiào",
+      "arti": "indah memukau",
+      "contoh": {
+        "hanzi": "这是多么美妙的声音！",
+        "pinyin": "Zhè shì duōme měimiào de shēngyīn!",
+        "arti": "Betapa indah memukau suara ini!"
+      },
+      "audio": "kata/7f8e-5999"
+    },
+    {
+      "hanzi": "面貌",
+      "pinyin": "miànmào",
+      "arti": "wajah; rupa",
+      "contoh": {
+        "hanzi": "城市的面貌变了。",
+        "pinyin": "Chéngshì de miànmào biàn le.",
+        "arti": "Wajah kota berubah."
+      },
+      "audio": "kata/9762-8c8c"
+    },
+    {
+      "hanzi": "挺拔",
+      "pinyin": "tǐngbá",
+      "arti": "tegak menjulang",
+      "contoh": {
+        "hanzi": "路边的树很挺拔。",
+        "pinyin": "Lù biān de shù hěn tǐngbá.",
+        "arti": "Pohon di tepi jalan tegak menjulang."
+      },
+      "audio": "kata/633a-62d4"
+    },
+    {
+      "hanzi": "鲜活",
+      "pinyin": "xiānhuó",
+      "arti": "hidup dan nyata; segar",
+      "contoh": {
+        "hanzi": "小说里的人物很鲜活。",
+        "pinyin": "Xiǎoshuō li de rénwù hěn xiānhuó.",
+        "arti": "Tokoh dalam novel ini terasa hidup."
+      }
+    },
+    {
+      "hanzi": "韵味",
+      "pinyin": "yùnwèi",
+      "arti": "pesona halus",
+      "contoh": {
+        "hanzi": "这首老歌很有韵味。",
+        "pinyin": "Zhè shǒu lǎo gē hěn yǒu yùnwèi.",
+        "arti": "Lagu lama ini punya pesona halus."
+      }
+    }
+  ]
+}

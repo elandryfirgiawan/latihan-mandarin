@@ -1,0 +1,391 @@
+{
+  "id": "dekat-berselisih",
+  "judul": "Dekat dan berselisih",
+  "ringkasan": "Hubungan, menjauh, dan pertentangan.",
+  "tataBahasa": [
+    {
+      "judul": "Pasangan dengan 跟",
+      "pola": "跟 + orang + 作对 / 较劲 / 联络",
+      "isi": "Kata kerja yang melibatkan dua pihak tidak bisa langsung diberi objek. Letakkan pihak lain setelah 跟.",
+      "contoh": [
+        {
+          "hanzi": "别跟自己较劲。",
+          "pinyin": "Bié gēn zìjǐ jiàojìn.",
+          "arti": "Jangan memaksa dirimu sendiri."
+        },
+        {
+          "hanzi": "我还跟他联络。",
+          "pinyin": "Wǒ hái gēn tā liánluò.",
+          "arti": "Saya masih berhubungan dengannya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "见外",
+      "pinyin": "jiànwài",
+      "arti": "terlalu sungkan",
+      "contoh": {
+        "hanzi": "我们是朋友，别见外。",
+        "pinyin": "Wǒmen shì péngyou, bié jiànwài.",
+        "arti": "Kita teman, jangan sungkan."
+      }
+    },
+    {
+      "hanzi": "敬而远之",
+      "pinyin": "jìng'éryuǎnzhī",
+      "arti": "hormat tetapi menjaga jarak",
+      "contoh": {
+        "hanzi": "大家对他敬而远之。",
+        "pinyin": "Dàjiā duì tā jìng'éryuǎnzhī.",
+        "arti": "Semua orang hormat tetapi menjaga jarak darinya."
+      },
+      "audio": "kata/656c-800c-8fdc-4e4b"
+    },
+    {
+      "hanzi": "理睬",
+      "pinyin": "lǐcǎi",
+      "arti": "memedulikan; menggubris",
+      "contoh": {
+        "hanzi": "他生气了，不理睬我。",
+        "pinyin": "Tā shēngqì le, bù lǐcǎi wǒ.",
+        "arti": "Dia marah, tidak menggubris saya."
+      },
+      "audio": "kata/7406-776c"
+    },
+    {
+      "hanzi": "理会",
+      "pinyin": "lǐhuì",
+      "arti": "mengindahkan",
+      "contoh": {
+        "hanzi": "不要理会他的话。",
+        "pinyin": "Bú yào lǐhuì tā de huà.",
+        "arti": "Jangan mengindahkan kata-katanya."
+      },
+      "audio": "kata/7406-4f1a"
+    },
+    {
+      "hanzi": "联络",
+      "pinyin": "liánluò",
+      "arti": "menghubungi; kontak",
+      "contoh": {
+        "hanzi": "毕业后我们还常联络。",
+        "pinyin": "Bìyè hòu wǒmen hái cháng liánluò.",
+        "arti": "Setelah lulus kami masih sering kontak."
+      },
+      "audio": "kata/8054-7edc"
+    },
+    {
+      "hanzi": "漠然",
+      "pinyin": "mòrán",
+      "arti": "acuh tak acuh",
+      "contoh": {
+        "hanzi": "她漠然地看着我。",
+        "pinyin": "Tā mòrán de kàn zhe wǒ.",
+        "arti": "Dia memandang saya acuh tak acuh."
+      }
+    },
+    {
+      "hanzi": "人情",
+      "pinyin": "rénqíng",
+      "arti": "hubungan budi; perasaan manusiawi",
+      "contoh": {
+        "hanzi": "我欠他一个人情。",
+        "pinyin": "Wǒ qiàn tā yí gè rénqíng.",
+        "arti": "Saya berutang budi padanya."
+      },
+      "audio": "kata/4eba-60c5"
+    },
+    {
+      "hanzi": "人缘儿",
+      "pinyin": "rényuánr",
+      "arti": "daya pergaulan",
+      "contoh": {
+        "hanzi": "她的人缘儿很好。",
+        "pinyin": "Tā de rényuánr hěn hǎo.",
+        "arti": "Dia disukai banyak orang."
+      }
+    },
+    {
+      "hanzi": "生疏",
+      "pinyin": "shēngshū",
+      "arti": "tidak akrab; kaku karena lama",
+      "contoh": {
+        "hanzi": "很久不见，我们有点儿生疏了。",
+        "pinyin": "Hěn jiǔ bú jiàn, wǒmen yǒudiǎnr shēngshū le.",
+        "arti": "Lama tidak bertemu, kami jadi agak kaku."
+      },
+      "audio": "kata/751f-758f"
+    },
+    {
+      "hanzi": "疏远",
+      "pinyin": "shūyuǎn",
+      "arti": "renggang; menjauhi",
+      "contoh": {
+        "hanzi": "他慢慢疏远了老朋友。",
+        "pinyin": "Tā mànmàn shūyuǎn le lǎo péngyou.",
+        "arti": "Dia perlahan menjauhi teman lamanya."
+      }
+    },
+    {
+      "hanzi": "探亲",
+      "pinyin": "tànqīn",
+      "arti": "mengunjungi keluarga",
+      "contoh": {
+        "hanzi": "他春节回国探亲。",
+        "pinyin": "Tā Chūnjié huí guó tànqīn.",
+        "arti": "Dia pulang ke negaranya mengunjungi keluarga saat Imlek."
+      },
+      "audio": "kata/63a2-4eb2"
+    },
+    {
+      "hanzi": "探望",
+      "pinyin": "tànwàng",
+      "arti": "menjenguk",
+      "contoh": {
+        "hanzi": "我们去医院探望老师。",
+        "pinyin": "Wǒmen qù yīyuàn tànwàng lǎoshī.",
+        "arti": "Kami menjenguk guru di rumah sakit."
+      },
+      "audio": "kata/63a2-671b"
+    },
+    {
+      "hanzi": "相伴",
+      "pinyin": "xiāngbàn",
+      "arti": "saling menemani",
+      "contoh": {
+        "hanzi": "他们相伴走过了五十年。",
+        "pinyin": "Tāmen xiāngbàn zǒu guò le wǔshí nián.",
+        "arti": "Mereka saling menemani selama lima puluh tahun."
+      }
+    },
+    {
+      "hanzi": "相遇",
+      "pinyin": "xiāngyù",
+      "arti": "berjumpa",
+      "contoh": {
+        "hanzi": "他们在火车上相遇。",
+        "pinyin": "Tāmen zài huǒchē shang xiāngyù.",
+        "arti": "Mereka berjumpa di kereta."
+      }
+    },
+    {
+      "hanzi": "要好",
+      "pinyin": "yàohǎo",
+      "arti": "karib",
+      "contoh": {
+        "hanzi": "她是我最要好的朋友。",
+        "pinyin": "Tā shì wǒ zuì yàohǎo de péngyou.",
+        "arti": "Dia teman karib saya."
+      },
+      "audio": "kata/8981-597d"
+    },
+    {
+      "hanzi": "朝夕相处",
+      "pinyin": "zhāoxī-xiāngchǔ",
+      "arti": "bersama siang malam",
+      "contoh": {
+        "hanzi": "他们朝夕相处，感情很深。",
+        "pinyin": "Tāmen zhāoxī-xiāngchǔ, gǎnqíng hěn shēn.",
+        "arti": "Mereka bersama siang malam, hubungannya dalam."
+      }
+    },
+    {
+      "hanzi": "包围",
+      "pinyin": "bāowéi",
+      "arti": "mengepung",
+      "contoh": {
+        "hanzi": "记者包围了那个演员。",
+        "pinyin": "Jìzhě bāowéi le nà gè yǎnyuán.",
+        "arti": "Wartawan mengepung aktor itu."
+      },
+      "audio": "kata/5305-56f4"
+    },
+    {
+      "hanzi": "博弈",
+      "pinyin": "bóyì",
+      "arti": "adu strategi",
+      "contoh": {
+        "hanzi": "这是两家公司的博弈。",
+        "pinyin": "Zhè shì liǎng jiā gōngsī de bóyì.",
+        "arti": "Ini adu strategi dua perusahaan."
+      }
+    },
+    {
+      "hanzi": "冲撞",
+      "pinyin": "chōngzhuàng",
+      "arti": "menabrak; menyinggung",
+      "contoh": {
+        "hanzi": "他说话冲撞了经理。",
+        "pinyin": "Tā shuōhuà chōngzhuàng le jīnglǐ.",
+        "arti": "Ucapannya menyinggung manajer."
+      }
+    },
+    {
+      "hanzi": "出局",
+      "pinyin": "chūjú",
+      "arti": "tersingkir",
+      "contoh": {
+        "hanzi": "他们队第一天就出局了。",
+        "pinyin": "Tāmen duì dìyī tiān jiù chūjú le.",
+        "arti": "Tim mereka tersingkir di hari pertama."
+      }
+    },
+    {
+      "hanzi": "刁难",
+      "pinyin": "diāonàn",
+      "arti": "mempersulit orang",
+      "contoh": {
+        "hanzi": "别故意刁难新同事。",
+        "pinyin": "Bié gùyì diāonàn xīn tóngshì.",
+        "arti": "Jangan sengaja mempersulit rekan baru."
+      }
+    },
+    {
+      "hanzi": "斗",
+      "pinyin": "dòu",
+      "arti": "bertarung",
+      "contoh": {
+        "hanzi": "两只公鸡在斗。",
+        "pinyin": "Liǎng zhī gōng jī zài dòu.",
+        "arti": "Dua ayam jantan sedang bertarung."
+      },
+      "audio": "suku/dou4"
+    },
+    {
+      "hanzi": "分歧",
+      "pinyin": "fēnqí",
+      "arti": "perbedaan pendapat",
+      "contoh": {
+        "hanzi": "我们在这个问题上有分歧。",
+        "pinyin": "Wǒmen zài zhè gè wèntí shang yǒu fēnqí.",
+        "arti": "Kami berbeda pendapat dalam masalah ini."
+      },
+      "audio": "kata/5206-6b67"
+    },
+    {
+      "hanzi": "干戈",
+      "pinyin": "gāngē",
+      "arti": "perang; permusuhan",
+      "contoh": {
+        "hanzi": "两国终于停止了干戈。",
+        "pinyin": "Liǎng guó zhōngyú tíngzhǐ le gāngē.",
+        "arti": "Kedua negara akhirnya menghentikan perang."
+      }
+    },
+    {
+      "hanzi": "官司",
+      "pinyin": "guānsi",
+      "arti": "perkara hukum",
+      "contoh": {
+        "hanzi": "他打赢了官司。",
+        "pinyin": "Tā dǎ yíng le guānsi.",
+        "arti": "Dia memenangkan perkara hukum."
+      }
+    },
+    {
+      "hanzi": "回合",
+      "pinyin": "huíhé",
+      "arti": "ronde",
+      "contoh": {
+        "hanzi": "第一回合我们赢了。",
+        "pinyin": "Dìyī huíhé wǒmen yíng le.",
+        "arti": "Kami menang di ronde pertama."
+      }
+    },
+    {
+      "hanzi": "交锋",
+      "pinyin": "jiāofēng",
+      "arti": "bentrok; berhadapan",
+      "contoh": {
+        "hanzi": "两支强队明天交锋。",
+        "pinyin": "Liǎng zhī qiáng duì míngtiān jiāofēng.",
+        "arti": "Dua tim kuat berhadapan besok."
+      }
+    },
+    {
+      "hanzi": "叫板",
+      "pinyin": "jiàobǎn",
+      "arti": "menantang terang-terangan",
+      "contoh": {
+        "hanzi": "小公司敢跟大公司叫板。",
+        "pinyin": "Xiǎo gōngsī gǎn gēn dà gōngsī jiàobǎn.",
+        "arti": "Perusahaan kecil berani menantang perusahaan besar."
+      }
+    },
+    {
+      "hanzi": "较劲",
+      "pinyin": "jiàojìn",
+      "arti": "adu kuat",
+      "contoh": {
+        "hanzi": "他们俩总在较劲。",
+        "pinyin": "Tāmen liǎ zǒng zài jiàojìn.",
+        "arti": "Mereka berdua selalu adu kuat."
+      }
+    },
+    {
+      "hanzi": "矛头",
+      "pinyin": "máotóu",
+      "arti": "ujung tombak; sasaran serangan",
+      "contoh": {
+        "hanzi": "大家把矛头指向了他。",
+        "pinyin": "Dàjiā bǎ máotóu zhǐ xiàng le tā.",
+        "arti": "Semua orang menjadikan dia sasaran."
+      }
+    },
+    {
+      "hanzi": "逆",
+      "pinyin": "nì",
+      "arti": "melawan arah",
+      "contoh": {
+        "hanzi": "骑车不能逆行。",
+        "pinyin": "Qí chē bù néng nì xíng.",
+        "arti": "Bersepeda tidak boleh melawan arah."
+      },
+      "audio": "suku/ni4"
+    },
+    {
+      "hanzi": "起哄",
+      "pinyin": "qǐhòng",
+      "arti": "bersorak mengolok",
+      "contoh": {
+        "hanzi": "同学们在旁边起哄。",
+        "pinyin": "Tóngxuémen zài pángbiān qǐhòng.",
+        "arti": "Para siswa bersorak mengolok di samping."
+      },
+      "audio": "kata/8d77-54c4"
+    },
+    {
+      "hanzi": "周旋",
+      "pinyin": "zhōuxuán",
+      "arti": "melayani dengan siasat; bergaul",
+      "contoh": {
+        "hanzi": "警察跟小偷周旋了三天。",
+        "pinyin": "Jǐngchá gēn xiǎotōu zhōuxuán le sān tiān.",
+        "arti": "Polisi bersiasat menghadapi pencuri itu tiga hari."
+      }
+    },
+    {
+      "hanzi": "自卫",
+      "pinyin": "zìwèi",
+      "arti": "membela diri",
+      "contoh": {
+        "hanzi": "他学功夫是为了自卫。",
+        "pinyin": "Tā xué gōngfu shì wèile zìwèi.",
+        "arti": "Dia belajar kungfu untuk membela diri."
+      },
+      "audio": "kata/81ea-536b"
+    },
+    {
+      "hanzi": "作对",
+      "pinyin": "zuòduì",
+      "arti": "sengaja menentang",
+      "contoh": {
+        "hanzi": "你为什么总跟我作对？",
+        "pinyin": "Nǐ wèishénme zǒng gēn wǒ zuòduì?",
+        "arti": "Mengapa kamu selalu menentang saya?"
+      }
+    }
+  ]
+}

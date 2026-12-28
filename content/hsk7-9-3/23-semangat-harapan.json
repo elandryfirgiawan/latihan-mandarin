@@ -1,0 +1,374 @@
+{
+  "id": "semangat-harapan",
+  "judul": "Semangat dan harapan",
+  "ringkasan": "Keberanian, cita-cita, dan keinginan.",
+  "tataBahasa": [
+    {
+      "judul": "Sangat ingin dengan 巴不得 dan 恨不得",
+      "pola": "巴不得 + hal yang mungkin; 恨不得 + hal yang sulit terjadi",
+      "isi": "巴不得 untuk keinginan yang bisa terwujud. 恨不得 melebih-lebihkan keinginan yang biasanya tidak mungkin.",
+      "contoh": [
+        {
+          "hanzi": "我巴不得你来我家。",
+          "pinyin": "Wǒ bābudé nǐ lái wǒ jiā.",
+          "arti": "Saya sangat ingin kamu datang ke rumah."
+        },
+        {
+          "hanzi": "我恨不得飞到你身边。",
+          "pinyin": "Wǒ hènbude fēi dào nǐ shēnbiān.",
+          "arti": "Rasanya saya ingin terbang ke sisimu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "出头",
+      "pinyin": "chūtóu",
+      "arti": "tampil membela; lebih sedikit",
+      "contoh": {
+        "hanzi": "他总是替别人出头。",
+        "pinyin": "Tā zǒngshì tì biérén chūtóu.",
+        "arti": "Dia selalu tampil membela orang lain."
+      }
+    },
+    {
+      "hanzi": "出征",
+      "pinyin": "chūzhēng",
+      "arti": "berangkat bertanding; berangkat perang",
+      "contoh": {
+        "hanzi": "运动员明天出征奥运会。",
+        "pinyin": "Yùndòngyuán míngtiān chūzhēng Àoyùnhuì.",
+        "arti": "Atlet besok berangkat ke Olimpiade."
+      }
+    },
+    {
+      "hanzi": "胆量",
+      "pinyin": "dǎnliàng",
+      "arti": "nyali",
+      "contoh": {
+        "hanzi": "他没有胆量说真话。",
+        "pinyin": "Tā méi yǒu dǎnliàng shuō zhēnhuà.",
+        "arti": "Dia tidak punya nyali berkata jujur."
+      },
+      "audio": "kata/80c6-91cf"
+    },
+    {
+      "hanzi": "奋勇",
+      "pinyin": "fènyǒng",
+      "arti": "gagah berani",
+      "contoh": {
+        "hanzi": "战士们奋勇前进。",
+        "pinyin": "Zhànshìmen fènyǒng qiánjìn.",
+        "arti": "Para prajurit maju dengan gagah berani."
+      },
+      "audio": "kata/594b-52c7"
+    },
+    {
+      "hanzi": "豪迈",
+      "pinyin": "háomài",
+      "arti": "gagah dan lapang dada",
+      "contoh": {
+        "hanzi": "他们唱起了豪迈的歌。",
+        "pinyin": "Tāmen chàng qǐ le háomài de gē.",
+        "arti": "Mereka menyanyikan lagu yang gagah."
+      }
+    },
+    {
+      "hanzi": "劲",
+      "pinyin": "jìn",
+      "arti": "tenaga; gairah",
+      "contoh": {
+        "hanzi": "他干活儿很有劲。",
+        "pinyin": "Tā gàn huór hěn yǒu jìn.",
+        "arti": "Dia bekerja penuh tenaga."
+      },
+      "audio": "suku/jin4"
+    },
+    {
+      "hanzi": "凯旋",
+      "pinyin": "kǎixuán",
+      "arti": "pulang dengan kemenangan",
+      "contoh": {
+        "hanzi": "大家欢迎球队凯旋。",
+        "pinyin": "Dàjiā huānyíng qiúduì kǎixuán.",
+        "arti": "Semua menyambut tim yang pulang dengan kemenangan."
+      },
+      "audio": "kata/51ef-65cb"
+    },
+    {
+      "hanzi": "魄力",
+      "pinyin": "pòlì",
+      "arti": "keberanian memutuskan",
+      "contoh": {
+        "hanzi": "她是个有魄力的领导。",
+        "pinyin": "Tā shì gè yǒu pòlì de lǐngdǎo.",
+        "arti": "Dia pemimpin yang berani memutuskan."
+      }
+    },
+    {
+      "hanzi": "士气",
+      "pinyin": "shìqì",
+      "arti": "moral pasukan",
+      "contoh": {
+        "hanzi": "这场胜利提高了士气。",
+        "pinyin": "Zhè chǎng shènglì tígāo le shìqì.",
+        "arti": "Kemenangan ini menaikkan moral pasukan."
+      }
+    },
+    {
+      "hanzi": "英勇",
+      "pinyin": "yīngyǒng",
+      "arti": "heroik",
+      "contoh": {
+        "hanzi": "他英勇地救出了孩子。",
+        "pinyin": "Tā yīngyǒng de jiù chū le háizi.",
+        "arti": "Dia dengan heroik menyelamatkan anak itu."
+      },
+      "audio": "kata/82f1-52c7"
+    },
+    {
+      "hanzi": "勇往直前",
+      "pinyin": "yǒngwǎng-zhíqián",
+      "arti": "maju pantang mundur",
+      "contoh": {
+        "hanzi": "不管多难，我们都要勇往直前。",
+        "pinyin": "Bùguǎn duō nán, wǒmen dōu yào yǒngwǎng-zhíqián.",
+        "arti": "Sesulit apa pun, kita harus maju pantang mundur."
+      }
+    },
+    {
+      "hanzi": "踊跃",
+      "pinyin": "yǒngyuè",
+      "arti": "berebut ikut serta",
+      "contoh": {
+        "hanzi": "同学们踊跃报名。",
+        "pinyin": "Tóngxuémen yǒngyuè bàomíng.",
+        "arti": "Para siswa berebut mendaftar."
+      },
+      "audio": "kata/8e0a-8dc3"
+    },
+    {
+      "hanzi": "振奋",
+      "pinyin": "zhènfèn",
+      "arti": "bersemangat; menggugah",
+      "contoh": {
+        "hanzi": "这是一个振奋人心的消息。",
+        "pinyin": "Zhè shì yí gè zhènfèn rén xīn de xiāoxi.",
+        "arti": "Ini berita yang menggugah hati."
+      },
+      "audio": "kata/632f-594b"
+    },
+    {
+      "hanzi": "振作",
+      "pinyin": "zhènzuò",
+      "arti": "bangkit kembali",
+      "contoh": {
+        "hanzi": "失败后，他很快振作了起来。",
+        "pinyin": "Shībài hòu, tā hěn kuài zhènzuò le qǐlái.",
+        "arti": "Setelah gagal, dia cepat bangkit kembali."
+      }
+    },
+    {
+      "hanzi": "征",
+      "pinyin": "zhēng",
+      "arti": "menghimpun; merekrut",
+      "contoh": {
+        "hanzi": "这家公司在征新员工。",
+        "pinyin": "Zhè jiā gōngsī zài zhēng xīn yuángōng.",
+        "arti": "Perusahaan ini sedang merekrut karyawan baru."
+      },
+      "audio": "suku/zheng1"
+    },
+    {
+      "hanzi": "正能量",
+      "pinyin": "zhèngnéngliàng",
+      "arti": "energi positif",
+      "contoh": {
+        "hanzi": "他的故事充满正能量。",
+        "pinyin": "Tā de gùshi chōngmǎn zhèngnéngliàng.",
+        "arti": "Ceritanya penuh energi positif."
+      }
+    },
+    {
+      "hanzi": "壮烈",
+      "pinyin": "zhuàngliè",
+      "arti": "gugur secara heroik; tragis dan mulia",
+      "contoh": {
+        "hanzi": "他在战场上壮烈牺牲。",
+        "pinyin": "Tā zài zhànchǎng shang zhuàngliè xīshēng.",
+        "arti": "Dia gugur secara mulia di medan perang."
+      },
+      "audio": "kata/58ee-70c8"
+    },
+    {
+      "hanzi": "巴不得",
+      "pinyin": "bābudé",
+      "arti": "sangat ingin",
+      "contoh": {
+        "hanzi": "他巴不得明天就放假。",
+        "pinyin": "Tā bābudé míngtiān jiù fàngjià.",
+        "arti": "Dia sangat ingin besok langsung libur."
+      }
+    },
+    {
+      "hanzi": "抱负",
+      "pinyin": "bàofù",
+      "arti": "cita-cita besar",
+      "contoh": {
+        "hanzi": "他是个有抱负的年轻人。",
+        "pinyin": "Tā shì gè yǒu bàofù de niánqīngrén.",
+        "arti": "Dia anak muda yang punya cita-cita besar."
+      },
+      "audio": "kata/62b1-8d1f"
+    },
+    {
+      "hanzi": "痴心",
+      "pinyin": "chīxīn",
+      "arti": "cinta buta; hati yang tergila-gila",
+      "contoh": {
+        "hanzi": "他对她一片痴心。",
+        "pinyin": "Tā duì tā yí piàn chīxīn.",
+        "arti": "Dia sangat tergila-gila padanya."
+      }
+    },
+    {
+      "hanzi": "憧憬",
+      "pinyin": "chōngjǐng",
+      "arti": "mendambakan",
+      "contoh": {
+        "hanzi": "孩子们憧憬着未来。",
+        "pinyin": "Háizimen chōngjǐng zhe wèilái.",
+        "arti": "Anak-anak mendambakan masa depan."
+      }
+    },
+    {
+      "hanzi": "但愿",
+      "pinyin": "dànyuàn",
+      "arti": "semoga",
+      "contoh": {
+        "hanzi": "但愿明天是晴天。",
+        "pinyin": "Dànyuàn míngtiān shì qíngtiān.",
+        "arti": "Semoga besok cerah."
+      }
+    },
+    {
+      "hanzi": "恨不得",
+      "pinyin": "hènbude",
+      "arti": "rasanya ingin sekali",
+      "contoh": {
+        "hanzi": "我恨不得马上回家。",
+        "pinyin": "Wǒ hènbude mǎshàng huí jiā.",
+        "arti": "Rasanya saya ingin sekali segera pulang."
+      },
+      "audio": "kata/6068-4e0d-5f97"
+    },
+    {
+      "hanzi": "空想",
+      "pinyin": "kōngxiǎng",
+      "arti": "angan-angan kosong",
+      "contoh": {
+        "hanzi": "光空想是没有用的。",
+        "pinyin": "Guāng kōngxiǎng shì méi yǒu yòng de.",
+        "arti": "Hanya berangan-angan itu tidak berguna."
+      },
+      "audio": "kata/7a7a-60f3"
+    },
+    {
+      "hanzi": "乞求",
+      "pinyin": "qǐqiú",
+      "arti": "mengemis; memohon-mohon",
+      "contoh": {
+        "hanzi": "他乞求她的原谅。",
+        "pinyin": "Tā qǐqiú tā de yuánliàng.",
+        "arti": "Dia memohon-mohon maaf kepadanya."
+      },
+      "audio": "kata/4e5e-6c42"
+    },
+    {
+      "hanzi": "企图",
+      "pinyin": "qǐtú",
+      "arti": "berusaha (berniat buruk)",
+      "contoh": {
+        "hanzi": "小偷企图逃跑。",
+        "pinyin": "Xiǎotōu qǐtú táopǎo.",
+        "arti": "Pencuri berusaha melarikan diri."
+      },
+      "audio": "kata/4f01-56fe"
+    },
+    {
+      "hanzi": "奢望",
+      "pinyin": "shēwàng",
+      "arti": "harapan muluk",
+      "contoh": {
+        "hanzi": "我不奢望得第一，只想完成比赛。",
+        "pinyin": "Wǒ bù shēwàng de dìyī, zhǐ xiǎng wánchéng bǐsài.",
+        "arti": "Saya tidak berharap muluk menjadi pertama, hanya ingin menyelesaikan lomba."
+      }
+    },
+    {
+      "hanzi": "讨",
+      "pinyin": "tǎo",
+      "arti": "meminta; mengundang",
+      "contoh": {
+        "hanzi": "他常常讨人喜欢。",
+        "pinyin": "Tā chángcháng tǎo rén xǐhuan.",
+        "arti": "Dia sering disukai orang."
+      },
+      "audio": "suku/tao3"
+    },
+    {
+      "hanzi": "意图",
+      "pinyin": "yìtú",
+      "arti": "maksud",
+      "contoh": {
+        "hanzi": "我不明白他的意图。",
+        "pinyin": "Wǒ bù míngbai tā de yìtú.",
+        "arti": "Saya tidak mengerti maksudnya."
+      },
+      "audio": "kata/610f-56fe"
+    },
+    {
+      "hanzi": "意向",
+      "pinyin": "yìxiàng",
+      "arti": "niat awal (kerja sama)",
+      "contoh": {
+        "hanzi": "双方都有合作的意向。",
+        "pinyin": "Shuāngfāng dōu yǒu hézuò de yìxiàng.",
+        "arti": "Kedua pihak punya niat bekerja sama."
+      },
+      "audio": "kata/610f-5411"
+    },
+    {
+      "hanzi": "意愿",
+      "pinyin": "yìyuàn",
+      "arti": "kehendak",
+      "contoh": {
+        "hanzi": "我们应该尊重孩子的意愿。",
+        "pinyin": "Wǒmen yīnggāi zūnzhòng háizi de yìyuàn.",
+        "arti": "Kita harus menghormati kehendak anak."
+      }
+    },
+    {
+      "hanzi": "指望",
+      "pinyin": "zhǐwàng",
+      "arti": "mengandalkan; berharap pada",
+      "contoh": {
+        "hanzi": "他指望儿子帮他。",
+        "pinyin": "Tā zhǐwàng érzi bāng tā.",
+        "arti": "Dia berharap anaknya membantunya."
+      },
+      "audio": "kata/6307-671b"
+    },
+    {
+      "hanzi": "志向",
+      "pinyin": "zhìxiàng",
+      "arti": "cita-cita hidup",
+      "contoh": {
+        "hanzi": "他从小就有远大的志向。",
+        "pinyin": "Tā cóngxiǎo jiù yǒu yuǎndà de zhìxiàng.",
+        "arti": "Sejak kecil dia punya cita-cita tinggi."
+      }
+    }
+  ]
+}

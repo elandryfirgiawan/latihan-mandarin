@@ -1,0 +1,366 @@
+{
+  "id": "perjalanan-alam",
+  "judul": "Perjalanan dan idiom alam",
+  "ringkasan": "Merantau, mengejar, dan tahan cuaca.",
+  "tataBahasa": [
+    {
+      "judul": "Menuju dengan 赴 dan 奔",
+      "pola": "赴 / 直奔 + tempat",
+      "isi": "赴 resmi, dipakai untuk tugas atau acara. 直奔 berarti langsung menuju tanpa singgah.",
+      "contoh": [
+        {
+          "hanzi": "他赴上海工作。",
+          "pinyin": "Tā fù Shànghǎi gōngzuò.",
+          "arti": "Dia berangkat ke Shanghai untuk bekerja."
+        },
+        {
+          "hanzi": "下课后他直奔食堂。",
+          "pinyin": "Xiàkè hòu tā zhíbèn shítáng.",
+          "arti": "Setelah kelas dia langsung menuju kantin."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "奔",
+      "pinyin": "bèn",
+      "arti": "menuju langsung",
+      "contoh": {
+        "hanzi": "他下了车，直奔医院。",
+        "pinyin": "Tā xià le chē, zhí bèn yīyuàn.",
+        "arti": "Begitu turun dari mobil, dia langsung menuju rumah sakit."
+      },
+      "audio": "suku/ben4"
+    },
+    {
+      "hanzi": "逼近",
+      "pinyin": "bījìn",
+      "arti": "mendekat (ancaman)",
+      "contoh": {
+        "hanzi": "台风正在逼近。",
+        "pinyin": "Táifēng zhèngzài bījìn.",
+        "arti": "Topan sedang mendekat."
+      },
+      "audio": "kata/903c-8fd1"
+    },
+    {
+      "hanzi": "步伐",
+      "pinyin": "bùfá",
+      "arti": "derap langkah",
+      "contoh": {
+        "hanzi": "战士们的步伐很整齐。",
+        "pinyin": "Zhànshìmen de bùfá hěn zhěngqí.",
+        "arti": "Derap langkah para prajurit serempak."
+      },
+      "audio": "kata/6b65-4f10"
+    },
+    {
+      "hanzi": "步入",
+      "pinyin": "bùrù",
+      "arti": "memasuki (tahap)",
+      "contoh": {
+        "hanzi": "他已经步入老年。",
+        "pinyin": "Tā yǐjīng bùrù lǎonián.",
+        "arti": "Dia sudah memasuki usia tua."
+      }
+    },
+    {
+      "hanzi": "穿梭",
+      "pinyin": "chuānsuō",
+      "arti": "hilir mudik",
+      "contoh": {
+        "hanzi": "服务员在客人中间穿梭。",
+        "pinyin": "Fúwùyuán zài kèrén zhōngjiān chuānsuō.",
+        "arti": "Pelayan hilir mudik di antara tamu."
+      }
+    },
+    {
+      "hanzi": "逗留",
+      "pinyin": "dòuliú",
+      "arti": "singgah sebentar",
+      "contoh": {
+        "hanzi": "我们在上海逗留了两天。",
+        "pinyin": "Wǒmen zài Shànghǎi dòuliú le liǎng tiān.",
+        "arti": "Kami singgah dua hari di Shanghai."
+      }
+    },
+    {
+      "hanzi": "赴",
+      "pinyin": "fù",
+      "arti": "berangkat ke",
+      "contoh": {
+        "hanzi": "他明天赴北京开会。",
+        "pinyin": "Tā míngtiān fù Běijīng kāihuì.",
+        "arti": "Besok dia berangkat ke Beijing untuk rapat."
+      },
+      "audio": "suku/fu4"
+    },
+    {
+      "hanzi": "光顾",
+      "pinyin": "guānggù",
+      "arti": "berkunjung (pelanggan)",
+      "contoh": {
+        "hanzi": "欢迎您再次光顾。",
+        "pinyin": "Huānyíng nín zài cì guānggù.",
+        "arti": "Silakan berkunjung kembali."
+      }
+    },
+    {
+      "hanzi": "回归",
+      "pinyin": "huíguī",
+      "arti": "kembali ke asal",
+      "contoh": {
+        "hanzi": "他想回归简单的生活。",
+        "pinyin": "Tā xiǎng huíguī jiǎndān de shēnghuó.",
+        "arti": "Dia ingin kembali ke hidup sederhana."
+      }
+    },
+    {
+      "hanzi": "跨越",
+      "pinyin": "kuàyuè",
+      "arti": "melompati; melintasi",
+      "contoh": {
+        "hanzi": "这座桥跨越了长江。",
+        "pinyin": "Zhè zuò qiáo kuàyuè le Cháng Jiāng.",
+        "arti": "Jembatan ini melintasi Sungai Yangtze."
+      }
+    },
+    {
+      "hanzi": "流浪",
+      "pinyin": "liúlàng",
+      "arti": "menggelandang",
+      "contoh": {
+        "hanzi": "这只猫在街上流浪。",
+        "pinyin": "Zhè zhī māo zài jiē shang liúlàng.",
+        "arti": "Kucing ini menggelandang di jalan."
+      },
+      "audio": "kata/6d41-6d6a"
+    },
+    {
+      "hanzi": "漂泊",
+      "pinyin": "piāobó",
+      "arti": "merantau tak menentu",
+      "contoh": {
+        "hanzi": "他在国外漂泊了十年。",
+        "pinyin": "Tā zài guówài piāobó le shí nián.",
+        "arti": "Dia merantau di luar negeri sepuluh tahun."
+      }
+    },
+    {
+      "hanzi": "投奔",
+      "pinyin": "tóubèn",
+      "arti": "pergi menumpang pada",
+      "contoh": {
+        "hanzi": "他去大城市投奔亲戚。",
+        "pinyin": "Tā qù dà chéngshì tóubèn qīnqi.",
+        "arti": "Dia pergi ke kota besar menumpang pada kerabatnya."
+      }
+    },
+    {
+      "hanzi": "涌",
+      "pinyin": "yǒng",
+      "arti": "membanjir (air, orang)",
+      "contoh": {
+        "hanzi": "人们涌进了商店。",
+        "pinyin": "Rénmen yǒng jìn le shāngdiàn.",
+        "arti": "Orang-orang membanjiri toko."
+      },
+      "audio": "suku/yong3"
+    },
+    {
+      "hanzi": "越过",
+      "pinyin": "yuèguò",
+      "arti": "melewati (batas)",
+      "contoh": {
+        "hanzi": "他越过了那座山。",
+        "pinyin": "Tā yuèguò le nà zuò shān.",
+        "arti": "Dia melewati gunung itu."
+      },
+      "audio": "kata/8d8a-8fc7"
+    },
+    {
+      "hanzi": "辗转",
+      "pinyin": "zhǎnzhuǎn",
+      "arti": "berpindah-pindah; berliku tiba",
+      "contoh": {
+        "hanzi": "他辗转几个城市才回到家。",
+        "pinyin": "Tā zhǎnzhuǎn jǐ gè chéngshì cái huídào jiā.",
+        "arti": "Dia berpindah-pindah beberapa kota baru sampai di rumah."
+      }
+    },
+    {
+      "hanzi": "追赶",
+      "pinyin": "zhuīgǎn",
+      "arti": "mengejar ketinggalan",
+      "contoh": {
+        "hanzi": "他跑着追赶公共汽车。",
+        "pinyin": "Tā pǎo zhe zhuīgǎn gōnggòngqìchē.",
+        "arti": "Dia berlari mengejar bus."
+      },
+      "audio": "kata/8ffd-8d76"
+    },
+    {
+      "hanzi": "追逐",
+      "pinyin": "zhuīzhú",
+      "arti": "berkejaran; memburu",
+      "contoh": {
+        "hanzi": "孩子们在草地上追逐。",
+        "pinyin": "Háizimen zài cǎodì shang zhuīzhú.",
+        "arti": "Anak-anak berkejaran di rumput."
+      }
+    },
+    {
+      "hanzi": "足迹",
+      "pinyin": "zújì",
+      "arti": "jejak langkah",
+      "contoh": {
+        "hanzi": "他的足迹走遍了世界。",
+        "pinyin": "Tā de zújì zǒu biàn le shìjiè.",
+        "arti": "Jejak langkahnya sudah ke seluruh dunia."
+      }
+    },
+    {
+      "hanzi": "冰山一角",
+      "pinyin": "bīngshān-yìjiǎo",
+      "arti": "puncak gunung es",
+      "contoh": {
+        "hanzi": "这些问题只是冰山一角。",
+        "pinyin": "Zhèxiē wèntí zhǐ shì bīngshān-yìjiǎo.",
+        "arti": "Masalah-masalah ini hanya puncak gunung es."
+      }
+    },
+    {
+      "hanzi": "风餐露宿",
+      "pinyin": "fēngcān-lùsù",
+      "arti": "makan tidur di alam terbuka",
+      "contoh": {
+        "hanzi": "他们一路上风餐露宿。",
+        "pinyin": "Tāmen yí lù shang fēngcān-lùsù.",
+        "arti": "Sepanjang jalan mereka makan dan tidur di alam terbuka."
+      }
+    },
+    {
+      "hanzi": "风吹雨打",
+      "pinyin": "fēngchuī-yǔdǎ",
+      "arti": "diterpa angin dan hujan",
+      "contoh": {
+        "hanzi": "这棵树不怕风吹雨打。",
+        "pinyin": "Zhè kē shù bú pà fēngchuī-yǔdǎ.",
+        "arti": "Pohon ini tahan diterpa angin dan hujan."
+      }
+    },
+    {
+      "hanzi": "峰回路转",
+      "pinyin": "fēnghuí-lùzhuǎn",
+      "arti": "keadaan berbalik membaik",
+      "contoh": {
+        "hanzi": "没想到事情峰回路转。",
+        "pinyin": "Méi xiǎng dào shìqing fēnghuí-lùzhuǎn.",
+        "arti": "Tak disangka keadaan berbalik membaik."
+      }
+    },
+    {
+      "hanzi": "风雨无阻",
+      "pinyin": "fēngyǔ-wúzǔ",
+      "arti": "tak terhalang hujan badai",
+      "contoh": {
+        "hanzi": "他每天跑步，风雨无阻。",
+        "pinyin": "Tā měitiān pǎobù, fēngyǔ-wúzǔ.",
+        "arti": "Dia lari setiap hari, tak terhalang hujan badai."
+      }
+    },
+    {
+      "hanzi": "惊天动地",
+      "pinyin": "jīngtiān-dòngdì",
+      "arti": "menggemparkan dunia",
+      "contoh": {
+        "hanzi": "他做了一件惊天动地的大事。",
+        "pinyin": "Tā zuò le yí jiàn jīngtiān-dòngdì de dà shì.",
+        "arti": "Dia melakukan hal besar yang menggemparkan dunia."
+      }
+    },
+    {
+      "hanzi": "鹏程万里",
+      "pinyin": "péngchéng-wànlǐ",
+      "arti": "semoga masa depan gemilang",
+      "contoh": {
+        "hanzi": "祝你鹏程万里！",
+        "pinyin": "Zhù nǐ péngchéng-wànlǐ!",
+        "arti": "Semoga masa depanmu gemilang!"
+      }
+    },
+    {
+      "hanzi": "萍水相逢",
+      "pinyin": "píngshuǐ-xiāngféng",
+      "arti": "bertemu secara kebetulan",
+      "contoh": {
+        "hanzi": "我们萍水相逢，他却帮了我。",
+        "pinyin": "Wǒmen píngshuǐ-xiāngféng, tā què bāng le wǒ.",
+        "arti": "Kami hanya bertemu kebetulan, tetapi dia menolong saya."
+      },
+      "audio": "kata/840d-6c34-76f8-9022"
+    },
+    {
+      "hanzi": "水涨船高",
+      "pinyin": "shuǐzhǎng-chuángāo",
+      "arti": "yang satu naik yang lain ikut naik",
+      "contoh": {
+        "hanzi": "房价高了，房租也水涨船高。",
+        "pinyin": "Fángjià gāo le, fángzū yě shuǐzhǎng-chuángāo.",
+        "arti": "Harga rumah naik, sewa pun ikut naik."
+      }
+    },
+    {
+      "hanzi": "天长地久",
+      "pinyin": "tiāncháng-dìjiǔ",
+      "arti": "abadi selamanya",
+      "contoh": {
+        "hanzi": "祝你们的爱情天长地久。",
+        "pinyin": "Zhù nǐmen de àiqíng tiāncháng-dìjiǔ.",
+        "arti": "Semoga cinta kalian abadi selamanya."
+      },
+      "audio": "kata/5929-957f-5730-4e45"
+    },
+    {
+      "hanzi": "天经地义",
+      "pinyin": "tiānjīng-dìyì",
+      "arti": "sudah hukum alam; mutlak benar",
+      "contoh": {
+        "hanzi": "欠钱还钱，天经地义。",
+        "pinyin": "Qiàn qián hái qián, tiānjīng-dìyì.",
+        "arti": "Berutang harus membayar, itu mutlak benar."
+      }
+    },
+    {
+      "hanzi": "天伦之乐",
+      "pinyin": "tiānlúnzhīlè",
+      "arti": "kebahagiaan berkumpul keluarga",
+      "contoh": {
+        "hanzi": "老人在家享受天伦之乐。",
+        "pinyin": "Lǎorén zài jiā xiǎngshòu tiānlúnzhīlè.",
+        "arti": "Orang tua itu menikmati kebahagiaan berkumpul dengan keluarga."
+      }
+    },
+    {
+      "hanzi": "五花八门",
+      "pinyin": "wǔhuā-bāmén",
+      "arti": "beraneka macam",
+      "contoh": {
+        "hanzi": "市场里的东西五花八门。",
+        "pinyin": "Shìchǎng li de dōngxi wǔhuā-bāmén.",
+        "arti": "Barang di pasar beraneka macam."
+      }
+    },
+    {
+      "hanzi": "五湖四海",
+      "pinyin": "wǔhú-sìhǎi",
+      "arti": "segala penjuru negeri",
+      "contoh": {
+        "hanzi": "我们来自五湖四海。",
+        "pinyin": "Wǒmen láizì wǔhú-sìhǎi.",
+        "arti": "Kami datang dari segala penjuru."
+      }
+    }
+  ]
+}

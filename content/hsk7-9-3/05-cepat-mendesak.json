@@ -1,0 +1,398 @@
+{
+  "id": "cepat-mendesak",
+  "judul": "Cepat, lambat, dan mendesak",
+  "ringkasan": "Segera, tertunda, dan tidak bisa menunggu.",
+  "tataBahasa": [
+    {
+      "judul": "Ingin cepat dengan 急于",
+      "pola": "急于 + kata kerja",
+      "isi": "急于 menyatakan keinginan melakukan sesuatu secepatnya. Bentuk ingkarnya 不急于 atau 不要急于.",
+      "contoh": [
+        {
+          "hanzi": "他急于找工作。",
+          "pinyin": "Tā jíyú zhǎo gōngzuò.",
+          "arti": "Dia ingin cepat-cepat mencari kerja."
+        },
+        {
+          "hanzi": "不要急于做决定。",
+          "pinyin": "Bú yào jíyú zuò juédìng.",
+          "arti": "Jangan terburu-buru mengambil keputusan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "趁早",
+      "pinyin": "chènzǎo",
+      "arti": "sedini mungkin",
+      "contoh": {
+        "hanzi": "有病要趁早看医生。",
+        "pinyin": "Yǒu bìng yào chènzǎo kàn yīshēng.",
+        "arti": "Kalau sakit, periksalah ke dokter sedini mungkin."
+      }
+    },
+    {
+      "hanzi": "迟迟",
+      "pinyin": "chíchí",
+      "arti": "tak kunjung",
+      "contoh": {
+        "hanzi": "他迟迟没有回答。",
+        "pinyin": "Tā chíchí méi yǒu huídá.",
+        "arti": "Dia tak kunjung menjawab."
+      }
+    },
+    {
+      "hanzi": "迟缓",
+      "pinyin": "chíhuǎn",
+      "arti": "lamban",
+      "contoh": {
+        "hanzi": "老人的动作有点儿迟缓。",
+        "pinyin": "Lǎorén de dòngzuò yǒudiǎnr chíhuǎn.",
+        "arti": "Gerakan orang tua itu agak lamban."
+      },
+      "audio": "kata/8fdf-7f13"
+    },
+    {
+      "hanzi": "耽搁",
+      "pinyin": "dānge",
+      "arti": "menunda; tertahan",
+      "contoh": {
+        "hanzi": "别耽搁了，快走吧。",
+        "pinyin": "Bié dānge le, kuài zǒu ba.",
+        "arti": "Jangan menunda lagi, ayo cepat pergi."
+      }
+    },
+    {
+      "hanzi": "当即",
+      "pinyin": "dāngjí",
+      "arti": "seketika itu juga",
+      "contoh": {
+        "hanzi": "他当即同意了我的要求。",
+        "pinyin": "Tā dāngjí tóngyì le wǒ de yāoqiú.",
+        "arti": "Dia seketika itu juga menyetujui permintaan saya."
+      }
+    },
+    {
+      "hanzi": "当机立断",
+      "pinyin": "dāngjī-lìduàn",
+      "arti": "mengambil keputusan cepat",
+      "contoh": {
+        "hanzi": "经理当机立断，取消了计划。",
+        "pinyin": "Jīnglǐ dāngjī-lìduàn, qǔxiāo le jìhuà.",
+        "arti": "Manajer mengambil keputusan cepat dan membatalkan rencana."
+      }
+    },
+    {
+      "hanzi": "断然",
+      "pinyin": "duànrán",
+      "arti": "dengan tegas",
+      "contoh": {
+        "hanzi": "他断然拒绝了对方的要求。",
+        "pinyin": "Tā duànrán jùjué le duìfāng de yāoqiú.",
+        "arti": "Dia dengan tegas menolak permintaan pihak lain."
+      }
+    },
+    {
+      "hanzi": "果断",
+      "pinyin": "guǒduàn",
+      "arti": "tegas; cepat mengambil keputusan",
+      "contoh": {
+        "hanzi": "她做事很果断。",
+        "pinyin": "Tā zuò shì hěn guǒduàn.",
+        "arti": "Dia tegas dalam bertindak."
+      },
+      "audio": "kata/679c-65ad"
+    },
+    {
+      "hanzi": "火速",
+      "pinyin": "huǒsù",
+      "arti": "secepat kilat",
+      "contoh": {
+        "hanzi": "警察火速赶到现场。",
+        "pinyin": "Jǐngchá huǒsù gǎn dào xiànchǎng.",
+        "arti": "Polisi secepat kilat tiba di tempat kejadian."
+      }
+    },
+    {
+      "hanzi": "就此",
+      "pinyin": "jiùcǐ",
+      "arti": "sampai di sini; mulai saat ini",
+      "contoh": {
+        "hanzi": "今天的会议就此结束。",
+        "pinyin": "Jīntiān de huìyì jiùcǐ jiéshù.",
+        "arti": "Rapat hari ini berakhir sampai di sini."
+      }
+    },
+    {
+      "hanzi": "猛然",
+      "pinyin": "měngrán",
+      "arti": "tiba-tiba (gerak kuat)",
+      "contoh": {
+        "hanzi": "他猛然站了起来。",
+        "pinyin": "Tā měngrán zhàn le qǐlái.",
+        "arti": "Dia tiba-tiba berdiri."
+      },
+      "audio": "kata/731b-7136"
+    },
+    {
+      "hanzi": "稍后",
+      "pinyin": "shāohòu",
+      "arti": "sebentar lagi",
+      "contoh": {
+        "hanzi": "经理稍后给您回电话。",
+        "pinyin": "Jīnglǐ shāohòu gěi nín huí diànhuà.",
+        "arti": "Manajer akan menelepon Anda kembali sebentar lagi."
+      }
+    },
+    {
+      "hanzi": "适时",
+      "pinyin": "shìshí",
+      "arti": "tepat waktunya",
+      "contoh": {
+        "hanzi": "老师适时地给了他帮助。",
+        "pinyin": "Lǎoshī shìshí de gěi le tā bāngzhù.",
+        "arti": "Guru membantunya pada waktu yang tepat."
+      }
+    },
+    {
+      "hanzi": "随即",
+      "pinyin": "suíjí",
+      "arti": "segera setelah itu",
+      "contoh": {
+        "hanzi": "他看了信，随即哭了。",
+        "pinyin": "Tā kàn le xìn, suíjí kū le.",
+        "arti": "Dia membaca surat itu, segera setelah itu menangis."
+      },
+      "audio": "kata/968f-5373"
+    },
+    {
+      "hanzi": "延缓",
+      "pinyin": "yánhuǎn",
+      "arti": "memperlambat",
+      "contoh": {
+        "hanzi": "运动能延缓衰老。",
+        "pinyin": "Yùndòng néng yánhuǎn shuāilǎo.",
+        "arti": "Olahraga bisa memperlambat penuaan."
+      },
+      "audio": "kata/5ef6-7f13"
+    },
+    {
+      "hanzi": "滞后",
+      "pinyin": "zhìhòu",
+      "arti": "tertinggal",
+      "contoh": {
+        "hanzi": "这里的经济发展比较滞后。",
+        "pinyin": "Zhèlǐ de jīngjì fāzhǎn bǐjiào zhìhòu.",
+        "arti": "Perkembangan ekonomi di sini agak tertinggal."
+      }
+    },
+    {
+      "hanzi": "滞留",
+      "pinyin": "zhìliú",
+      "arti": "tertahan (di suatu tempat)",
+      "contoh": {
+        "hanzi": "很多旅客滞留在机场。",
+        "pinyin": "Hěn duō lǚkè zhìliú zài jīchǎng.",
+        "arti": "Banyak penumpang tertahan di bandara."
+      }
+    },
+    {
+      "hanzi": "骤然",
+      "pinyin": "zhòurán",
+      "arti": "mendadak (tulis)",
+      "contoh": {
+        "hanzi": "天气骤然变冷了。",
+        "pinyin": "Tiānqì zhòurán biàn lěng le.",
+        "arti": "Cuaca mendadak menjadi dingin."
+      }
+    },
+    {
+      "hanzi": "转眼",
+      "pinyin": "zhuǎnyǎn",
+      "arti": "dalam sekejap",
+      "contoh": {
+        "hanzi": "转眼孩子都上大学了。",
+        "pinyin": "Zhuǎnyǎn háizi dōu shàng dàxué le.",
+        "arti": "Dalam sekejap anak-anak sudah kuliah."
+      }
+    },
+    {
+      "hanzi": "催促",
+      "pinyin": "cuīcù",
+      "arti": "menyuruh cepat-cepat",
+      "contoh": {
+        "hanzi": "妈妈催促我快点儿起床。",
+        "pinyin": "Māma cuīcù wǒ kuàidiǎnr qǐchuáng.",
+        "arti": "Ibu mendesak saya cepat bangun."
+      }
+    },
+    {
+      "hanzi": "措手不及",
+      "pinyin": "cuòshǒu-bùjí",
+      "arti": "tidak sempat bersiap",
+      "contoh": {
+        "hanzi": "突然的考试让学生措手不及。",
+        "pinyin": "Tūrán de kǎoshì ràng xuésheng cuòshǒu-bùjí.",
+        "arti": "Ujian mendadak membuat siswa tidak sempat bersiap."
+      }
+    },
+    {
+      "hanzi": "当务之急",
+      "pinyin": "dāngwùzhījí",
+      "arti": "hal paling mendesak",
+      "contoh": {
+        "hanzi": "当务之急是救人。",
+        "pinyin": "Dāngwùzhījí shì jiù rén.",
+        "arti": "Hal paling mendesak adalah menyelamatkan orang."
+      }
+    },
+    {
+      "hanzi": "倒计时",
+      "pinyin": "dàojìshí",
+      "arti": "hitung mundur",
+      "contoh": {
+        "hanzi": "新年倒计时开始了。",
+        "pinyin": "Xīnnián dàojìshí kāishǐ le.",
+        "arti": "Hitung mundur tahun baru sudah dimulai."
+      }
+    },
+    {
+      "hanzi": "关头",
+      "pinyin": "guāntóu",
+      "arti": "saat genting",
+      "contoh": {
+        "hanzi": "在关键的关头，他帮了我。",
+        "pinyin": "Zài guānjiàn de guāntóu, tā bāng le wǒ.",
+        "arti": "Pada saat genting, dia membantu saya."
+      },
+      "audio": "kata/5173-5934"
+    },
+    {
+      "hanzi": "急促",
+      "pinyin": "jícù",
+      "arti": "terburu-buru (napas, suara)",
+      "contoh": {
+        "hanzi": "门外传来急促的脚步声。",
+        "pinyin": "Ménwài chuánlái jícù de jiǎobùshēng.",
+        "arti": "Dari luar pintu terdengar langkah kaki yang terburu-buru."
+      }
+    },
+    {
+      "hanzi": "急迫",
+      "pinyin": "jípò",
+      "arti": "mendesak",
+      "contoh": {
+        "hanzi": "灾区急迫需要食物。",
+        "pinyin": "Zāiqū jípò xūyào shíwù.",
+        "arti": "Daerah bencana mendesak membutuhkan makanan."
+      }
+    },
+    {
+      "hanzi": "急于",
+      "pinyin": "jíyú",
+      "arti": "ingin cepat-cepat",
+      "contoh": {
+        "hanzi": "他急于知道考试的结果。",
+        "pinyin": "Tā jíyú zhīdào kǎoshì de jiéguǒ.",
+        "arti": "Dia ingin cepat-cepat tahu hasil ujian."
+      },
+      "audio": "kata/6025-4e8e"
+    },
+    {
+      "hanzi": "急于求成",
+      "pinyin": "jíyú-qiúchéng",
+      "arti": "ingin cepat berhasil",
+      "contoh": {
+        "hanzi": "学习不能急于求成。",
+        "pinyin": "Xuéxí bù néng jíyú-qiúchéng.",
+        "arti": "Belajar tidak bisa ingin cepat berhasil."
+      }
+    },
+    {
+      "hanzi": "加紧",
+      "pinyin": "jiājǐn",
+      "arti": "mempercepat; menggiatkan",
+      "contoh": {
+        "hanzi": "工人们加紧修路。",
+        "pinyin": "Gōngrénmen jiājǐn xiū lù.",
+        "arti": "Para pekerja mempercepat perbaikan jalan."
+      },
+      "audio": "kata/52a0-7d27"
+    },
+    {
+      "hanzi": "焦",
+      "pinyin": "jiāo",
+      "arti": "gosong; cemas",
+      "contoh": {
+        "hanzi": "饭烧焦了。",
+        "pinyin": "Fàn shāo jiāo le.",
+        "arti": "Nasinya gosong."
+      },
+      "audio": "suku/jiao1"
+    },
+    {
+      "hanzi": "紧迫",
+      "pinyin": "jǐnpò",
+      "arti": "sempit waktunya",
+      "contoh": {
+        "hanzi": "时间很紧迫，我们快走。",
+        "pinyin": "Shíjiān hěn jǐnpò, wǒmen kuài zǒu.",
+        "arti": "Waktunya sempit, ayo cepat pergi."
+      },
+      "audio": "kata/7d27-8feb"
+    },
+    {
+      "hanzi": "刻不容缓",
+      "pinyin": "kèbùrónghuǎn",
+      "arti": "tidak bisa ditunda sedikit pun",
+      "contoh": {
+        "hanzi": "保护环境刻不容缓。",
+        "pinyin": "Bǎohù huánjìng kèbùrónghuǎn.",
+        "arti": "Melindungi lingkungan tidak bisa ditunda sedikit pun."
+      }
+    },
+    {
+      "hanzi": "迫不及待",
+      "pinyin": "pòbùjídài",
+      "arti": "tidak sabar",
+      "contoh": {
+        "hanzi": "孩子迫不及待地打开礼物。",
+        "pinyin": "Háizi pòbùjídài de dǎkāi lǐwù.",
+        "arti": "Anak itu tidak sabar membuka hadiahnya."
+      }
+    },
+    {
+      "hanzi": "突如其来",
+      "pinyin": "tūrú-qílái",
+      "arti": "datang tiba-tiba",
+      "contoh": {
+        "hanzi": "突如其来的大雨让比赛停了。",
+        "pinyin": "Tūrú-qílái de dàyǔ ràng bǐsài tíng le.",
+        "arti": "Hujan deras yang datang tiba-tiba menghentikan pertandingan."
+      }
+    },
+    {
+      "hanzi": "严峻",
+      "pinyin": "yánjùn",
+      "arti": "gawat; berat",
+      "contoh": {
+        "hanzi": "目前的形势很严峻。",
+        "pinyin": "Mùqián de xíngshì hěn yánjùn.",
+        "arti": "Situasi saat ini gawat."
+      },
+      "audio": "kata/4e25-5cfb"
+    },
+    {
+      "hanzi": "要紧",
+      "pinyin": "yàojǐn",
+      "arti": "penting; serius",
+      "contoh": {
+        "hanzi": "身体要紧，工作可以等。",
+        "pinyin": "Shēntǐ yàojǐn, gōngzuò kěyǐ děng.",
+        "arti": "Kesehatan itu penting, pekerjaan bisa menunggu."
+      },
+      "audio": "kata/8981-7d27"
+    }
+  ]
+}

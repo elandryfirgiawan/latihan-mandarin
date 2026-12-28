@@ -1,0 +1,305 @@
+{
+  "id": "cara-bertindak",
+  "judul": "Cara bertindak",
+  "ringkasan": "Sengaja, langsung, dan dengan tangan sendiri.",
+  "tataBahasa": [
+    {
+      "judul": "Sendiri secara langsung dengan 亲",
+      "pola": "亲手 / 亲眼 / 亲身 + kata kerja",
+      "isi": "亲 ditambah bagian tubuh menekankan bahwa pelaku melakukannya sendiri: 亲手 dengan tangan, 亲眼 dengan mata, 亲身 dengan pengalaman.",
+      "contoh": [
+        {
+          "hanzi": "这是我亲手种的花。",
+          "pinyin": "Zhè shì wǒ qīnshǒu zhòng de huā.",
+          "arti": "Ini bunga yang saya tanam sendiri."
+        },
+        {
+          "hanzi": "他亲眼看到了事故。",
+          "pinyin": "Tā qīnyǎn kàndào le shìgù.",
+          "arti": "Dia melihat kecelakaan itu dengan mata sendiri."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "成心",
+      "pinyin": "chéngxīn",
+      "arti": "sengaja (berniat buruk)",
+      "contoh": {
+        "hanzi": "你成心让我生气吗？",
+        "pinyin": "Nǐ chéngxīn ràng wǒ shēngqì ma?",
+        "arti": "Kamu sengaja membuat saya marah?"
+      },
+      "audio": "kata/6210-5fc3"
+    },
+    {
+      "hanzi": "凑合",
+      "pinyin": "còuhe",
+      "arti": "seadanya saja",
+      "contoh": {
+        "hanzi": "我们先凑合吃一点儿吧。",
+        "pinyin": "Wǒmen xiān còuhe chī yìdiǎnr ba.",
+        "arti": "Kita makan seadanya dulu saja."
+      },
+      "audio": "kata/51d1-5408"
+    },
+    {
+      "hanzi": "存心",
+      "pinyin": "cúnxīn",
+      "arti": "punya maksud tersembunyi",
+      "contoh": {
+        "hanzi": "他不是存心骗你。",
+        "pinyin": "Tā bú shì cúnxīn piàn nǐ.",
+        "arti": "Dia tidak punya maksud menipumu."
+      }
+    },
+    {
+      "hanzi": "得当",
+      "pinyin": "dédàng",
+      "arti": "tepat (penanganan)",
+      "contoh": {
+        "hanzi": "这件事他处理得很得当。",
+        "pinyin": "Zhè jiàn shì tā chǔlǐ de hěn dédàng.",
+        "arti": "Dia menangani hal ini dengan tepat."
+      }
+    },
+    {
+      "hanzi": "径直",
+      "pinyin": "jìngzhí",
+      "arti": "langsung menuju",
+      "contoh": {
+        "hanzi": "他进门后径直走向厨房。",
+        "pinyin": "Tā jìnmén hòu jìngzhí zǒu xiàng chúfáng.",
+        "arti": "Setelah masuk, dia langsung menuju dapur."
+      }
+    },
+    {
+      "hanzi": "就地",
+      "pinyin": "jiùdì",
+      "arti": "di tempat itu juga",
+      "contoh": {
+        "hanzi": "伤员就地接受了治疗。",
+        "pinyin": "Shāngyuán jiùdì jiēshòu le zhìliáo.",
+        "arti": "Korban luka dirawat di tempat itu juga."
+      },
+      "audio": "kata/5c31-5730"
+    },
+    {
+      "hanzi": "就近",
+      "pinyin": "jiùjìn",
+      "arti": "di tempat terdekat",
+      "contoh": {
+        "hanzi": "你可以就近找一家医院。",
+        "pinyin": "Nǐ kěyǐ jiùjìn zhǎo yì jiā yīyuàn.",
+        "arti": "Kamu bisa mencari rumah sakit terdekat."
+      },
+      "audio": "kata/5c31-8fd1"
+    },
+    {
+      "hanzi": "刻意",
+      "pinyin": "kèyì",
+      "arti": "dengan sengaja diusahakan",
+      "contoh": {
+        "hanzi": "她没有刻意打扮。",
+        "pinyin": "Tā méi yǒu kèyì dǎban.",
+        "arti": "Dia tidak sengaja berdandan khusus."
+      }
+    },
+    {
+      "hanzi": "亲身",
+      "pinyin": "qīnshēn",
+      "arti": "secara langsung (mengalami)",
+      "contoh": {
+        "hanzi": "这是我的亲身经历。",
+        "pinyin": "Zhè shì wǒ de qīnshēn jīnglì.",
+        "arti": "Ini pengalaman yang saya alami secara langsung."
+      },
+      "audio": "kata/4eb2-8eab"
+    },
+    {
+      "hanzi": "亲手",
+      "pinyin": "qīnshǒu",
+      "arti": "dengan tangan sendiri",
+      "contoh": {
+        "hanzi": "这是妈妈亲手做的蛋糕。",
+        "pinyin": "Zhè shì māma qīnshǒu zuò de dàngāo.",
+        "arti": "Ini kue buatan tangan Ibu sendiri."
+      },
+      "audio": "kata/4eb2-624b"
+    },
+    {
+      "hanzi": "亲眼",
+      "pinyin": "qīnyǎn",
+      "arti": "dengan mata kepala sendiri",
+      "contoh": {
+        "hanzi": "我亲眼看见他进去了。",
+        "pinyin": "Wǒ qīnyǎn kànjiàn tā jìnqù le.",
+        "arti": "Saya melihat dengan mata kepala sendiri dia masuk."
+      },
+      "audio": "kata/4eb2-773c"
+    },
+    {
+      "hanzi": "任意",
+      "pinyin": "rènyì",
+      "arti": "sesuka hati",
+      "contoh": {
+        "hanzi": "你可以任意选一个。",
+        "pinyin": "Nǐ kěyǐ rènyì xuǎn yí gè.",
+        "arti": "Kamu boleh memilih satu sesuka hati."
+      },
+      "audio": "kata/4efb-610f"
+    },
+    {
+      "hanzi": "顺手",
+      "pinyin": "shùnshǒu",
+      "arti": "sekalian (dengan mudah)",
+      "contoh": {
+        "hanzi": "出门时请顺手关灯。",
+        "pinyin": "Chūmén shí qǐng shùnshǒu guān dēng.",
+        "arti": "Waktu keluar, tolong sekalian matikan lampu."
+      },
+      "audio": "kata/987a-624b"
+    },
+    {
+      "hanzi": "随机",
+      "pinyin": "suíjī",
+      "arti": "acak",
+      "contoh": {
+        "hanzi": "老师随机叫学生回答问题。",
+        "pinyin": "Lǎoshī suíjī jiào xuésheng huídá wèntí.",
+        "arti": "Guru memanggil siswa secara acak untuk menjawab."
+      }
+    },
+    {
+      "hanzi": "妥",
+      "pinyin": "tuǒ",
+      "arti": "beres; cocok",
+      "contoh": {
+        "hanzi": "事情已经办妥了。",
+        "pinyin": "Shìqing yǐjīng bàn tuǒ le.",
+        "arti": "Urusannya sudah beres."
+      },
+      "audio": "suku/tuo3"
+    },
+    {
+      "hanzi": "妥当",
+      "pinyin": "tuǒdàng",
+      "arti": "tertata baik",
+      "contoh": {
+        "hanzi": "东西都准备妥当了。",
+        "pinyin": "Dōngxi dōu zhǔnbèi tuǒdàng le.",
+        "arti": "Semua barang sudah disiapkan dengan baik."
+      },
+      "audio": "kata/59a5-5f53"
+    },
+    {
+      "hanzi": "妥善",
+      "pinyin": "tuǒshàn",
+      "arti": "secara layak dan rapi",
+      "contoh": {
+        "hanzi": "请妥善保管您的护照。",
+        "pinyin": "Qǐng tuǒshàn bǎoguǎn nín de hùzhào.",
+        "arti": "Simpanlah paspor Anda dengan layak."
+      },
+      "audio": "kata/59a5-5584"
+    },
+    {
+      "hanzi": "像样",
+      "pinyin": "xiàngyàng",
+      "arti": "lumayan pantas",
+      "contoh": {
+        "hanzi": "他没有一件像样的衣服。",
+        "pinyin": "Tā méi yǒu yí jiàn xiàngyàng de yīfu.",
+        "arti": "Dia tidak punya satu pun baju yang pantas."
+      },
+      "audio": "kata/50cf-6837"
+    },
+    {
+      "hanzi": "依次",
+      "pinyin": "yīcì",
+      "arti": "menurut urutan",
+      "contoh": {
+        "hanzi": "请大家依次上车。",
+        "pinyin": "Qǐng dàjiā yīcì shàng chē.",
+        "arti": "Silakan naik kendaraan menurut urutan."
+      },
+      "audio": "kata/4f9d-6b21"
+    },
+    {
+      "hanzi": "有意",
+      "pinyin": "yǒuyì",
+      "arti": "berniat; dengan maksud",
+      "contoh": {
+        "hanzi": "他有意跟你合作。",
+        "pinyin": "Tā yǒuyì gēn nǐ hézuò.",
+        "arti": "Dia berniat bekerja sama denganmu."
+      },
+      "audio": "kata/6709-610f"
+    },
+    {
+      "hanzi": "执意",
+      "pinyin": "zhíyì",
+      "arti": "bersikeras",
+      "contoh": {
+        "hanzi": "他执意要一个人去。",
+        "pinyin": "Tā zhíyì yào yí gè rén qù.",
+        "arti": "Dia bersikeras pergi sendirian."
+      }
+    },
+    {
+      "hanzi": "逐一",
+      "pinyin": "zhúyī",
+      "arti": "satu demi satu",
+      "contoh": {
+        "hanzi": "老师逐一检查作业。",
+        "pinyin": "Lǎoshī zhúyī jiǎnchá zuòyè.",
+        "arti": "Guru memeriksa PR satu demi satu."
+      }
+    },
+    {
+      "hanzi": "酌情",
+      "pinyin": "zhuóqíng",
+      "arti": "sesuai keadaan",
+      "contoh": {
+        "hanzi": "价钱可以酌情减少。",
+        "pinyin": "Jiàqián kěyǐ zhuóqíng jiǎnshǎo.",
+        "arti": "Harga bisa dikurangi sesuai keadaan."
+      },
+      "audio": "kata/914c-60c5"
+    },
+    {
+      "hanzi": "自发",
+      "pinyin": "zìfā",
+      "arti": "spontan; atas kemauan sendiri",
+      "contoh": {
+        "hanzi": "大家自发来帮忙。",
+        "pinyin": "Dàjiā zìfā lái bāngmáng.",
+        "arti": "Semua orang datang membantu secara spontan."
+      },
+      "audio": "kata/81ea-53d1"
+    },
+    {
+      "hanzi": "自行",
+      "pinyin": "zìxíng",
+      "arti": "sendiri (tanpa diurus)",
+      "contoh": {
+        "hanzi": "请自行解决午饭。",
+        "pinyin": "Qǐng zìxíng jiějué wǔfàn.",
+        "arti": "Silakan mengurus makan siang sendiri."
+      },
+      "audio": "kata/81ea-884c"
+    },
+    {
+      "hanzi": "自主",
+      "pinyin": "zìzhǔ",
+      "arti": "mandiri; berdaulat",
+      "contoh": {
+        "hanzi": "学生应该学会自主学习。",
+        "pinyin": "Xuésheng yīnggāi xuéhuì zìzhǔ xuéxí.",
+        "arti": "Siswa harus belajar secara mandiri."
+      },
+      "audio": "kata/81ea-4e3b"
+    }
+  ]
+}

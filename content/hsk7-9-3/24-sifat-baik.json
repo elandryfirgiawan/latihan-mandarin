@@ -1,0 +1,247 @@
+{
+  "id": "sifat-baik",
+  "judul": "Sifat dan watak",
+  "ringkasan": "Rendah hati, tenang, dan bijaksana.",
+  "tataBahasa": [
+    {
+      "judul": "Sifat seseorang dengan 性格",
+      "pola": "orang + 性格 / 性情 + sifat",
+      "isi": "Sifat diletakkan langsung setelah 性格, 性情, atau 为人. Bandingkan dengan pola 是个…的人.",
+      "contoh": [
+        {
+          "hanzi": "他性格外向。",
+          "pinyin": "Tā xìnggé wàixiàng.",
+          "arti": "Dia ekstrover."
+        },
+        {
+          "hanzi": "她是个稳重的人。",
+          "pinyin": "Tā shì gè wěnzhòng de rén.",
+          "arti": "Dia orang yang matang dan tenang."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "保守",
+      "pinyin": "bǎoshǒu",
+      "arti": "konservatif",
+      "contoh": {
+        "hanzi": "爷爷的想法比较保守。",
+        "pinyin": "Yéye de xiǎngfǎ bǐjiào bǎoshǒu.",
+        "arti": "Pemikiran Kakek agak konservatif."
+      },
+      "audio": "kata/4fdd-5b88"
+    },
+    {
+      "hanzi": "本性",
+      "pinyin": "běnxìng",
+      "arti": "watak asli",
+      "contoh": {
+        "hanzi": "他的本性不坏。",
+        "pinyin": "Tā de běnxìng bú huài.",
+        "arti": "Watak aslinya tidak buruk."
+      },
+      "audio": "kata/672c-6027"
+    },
+    {
+      "hanzi": "崇高",
+      "pinyin": "chónggāo",
+      "arti": "luhur",
+      "contoh": {
+        "hanzi": "老师是崇高的职业。",
+        "pinyin": "Lǎoshī shì chónggāo de zhíyè.",
+        "arti": "Guru adalah profesi yang luhur."
+      },
+      "audio": "kata/5d07-9ad8"
+    },
+    {
+      "hanzi": "纯洁",
+      "pinyin": "chúnjié",
+      "arti": "murni; polos",
+      "contoh": {
+        "hanzi": "孩子的心很纯洁。",
+        "pinyin": "Háizi de xīn hěn chúnjié.",
+        "arti": "Hati anak-anak itu murni."
+      },
+      "audio": "kata/7eaf-6d01"
+    },
+    {
+      "hanzi": "低调",
+      "pinyin": "dīdiào",
+      "arti": "tidak suka pamer",
+      "contoh": {
+        "hanzi": "他很有名，但是很低调。",
+        "pinyin": "Tā hěn yǒu míng, dànshì hěn dīdiào.",
+        "arti": "Dia terkenal, tetapi tidak suka pamer."
+      }
+    },
+    {
+      "hanzi": "懂事",
+      "pinyin": "dǒngshì",
+      "arti": "penuh pengertian (anak)",
+      "contoh": {
+        "hanzi": "这个孩子很懂事。",
+        "pinyin": "Zhè gè háizi hěn dǒngshì.",
+        "arti": "Anak ini penuh pengertian."
+      },
+      "audio": "kata/61c2-4e8b"
+    },
+    {
+      "hanzi": "端正",
+      "pinyin": "duānzhèng",
+      "arti": "lurus; sopan",
+      "contoh": {
+        "hanzi": "学习态度要端正。",
+        "pinyin": "Xuéxí tàidù yào duānzhèng.",
+        "arti": "Sikap belajar harus lurus."
+      },
+      "audio": "kata/7aef-6b63"
+    },
+    {
+      "hanzi": "风趣",
+      "pinyin": "fēngqù",
+      "arti": "jenaka",
+      "contoh": {
+        "hanzi": "他说话很风趣。",
+        "pinyin": "Tā shuōhuà hěn fēngqù.",
+        "arti": "Bicaranya jenaka."
+      },
+      "audio": "kata/98ce-8da3"
+    },
+    {
+      "hanzi": "顾全大局",
+      "pinyin": "gùquán-dàjú",
+      "arti": "mengutamakan kepentingan bersama",
+      "contoh": {
+        "hanzi": "他顾全大局，没有跟他们吵。",
+        "pinyin": "Tā gùquán-dàjú, méi yǒu gēn tāmen chǎo.",
+        "arti": "Dia mengutamakan kepentingan bersama dan tidak bertengkar dengan mereka."
+      },
+      "audio": "kata/987e-5168-5927-5c40"
+    },
+    {
+      "hanzi": "内向",
+      "pinyin": "nèixiàng",
+      "arti": "introver",
+      "contoh": {
+        "hanzi": "她性格内向，不爱说话。",
+        "pinyin": "Tā xìnggé nèixiàng, bú ài shuōhuà.",
+        "arti": "Dia introver, tidak suka bicara."
+      }
+    },
+    {
+      "hanzi": "平和",
+      "pinyin": "pínghé",
+      "arti": "kalem",
+      "contoh": {
+        "hanzi": "他说话的语气很平和。",
+        "pinyin": "Tā shuōhuà de yǔqì hěn pínghé.",
+        "arti": "Nada bicaranya kalem."
+      }
+    },
+    {
+      "hanzi": "深沉",
+      "pinyin": "shēnchén",
+      "arti": "pendiam dan dalam",
+      "contoh": {
+        "hanzi": "他是个深沉的人。",
+        "pinyin": "Tā shì gè shēnchén de rén.",
+        "arti": "Dia orang yang pendiam dan dalam."
+      },
+      "audio": "kata/6df1-6c89"
+    },
+    {
+      "hanzi": "天性",
+      "pinyin": "tiānxìng",
+      "arti": "naluri",
+      "contoh": {
+        "hanzi": "爱玩是孩子的天性。",
+        "pinyin": "Ài wán shì háizi de tiānxìng.",
+        "arti": "Suka bermain adalah naluri anak-anak."
+      }
+    },
+    {
+      "hanzi": "外向",
+      "pinyin": "wàixiàng",
+      "arti": "ekstrover",
+      "contoh": {
+        "hanzi": "弟弟很外向，朋友很多。",
+        "pinyin": "Dìdi hěn wàixiàng, péngyou hěn duō.",
+        "arti": "Adik ekstrover, temannya banyak."
+      }
+    },
+    {
+      "hanzi": "为人",
+      "pinyin": "wéirén",
+      "arti": "perilaku sebagai pribadi",
+      "contoh": {
+        "hanzi": "他为人很好。",
+        "pinyin": "Tā wéirén hěn hǎo.",
+        "arti": "Dia pribadi yang baik."
+      }
+    },
+    {
+      "hanzi": "稳重",
+      "pinyin": "wěnzhòng",
+      "arti": "matang dan tenang",
+      "contoh": {
+        "hanzi": "她年轻，但是很稳重。",
+        "pinyin": "Tā niánqīng, dànshì hěn wěnzhòng.",
+        "arti": "Dia muda, tetapi matang dan tenang."
+      }
+    },
+    {
+      "hanzi": "务实",
+      "pinyin": "wùshí",
+      "arti": "pragmatis",
+      "contoh": {
+        "hanzi": "他是个务实的经理。",
+        "pinyin": "Tā shì gè wùshí de jīnglǐ.",
+        "arti": "Dia manajer yang pragmatis."
+      }
+    },
+    {
+      "hanzi": "心肠",
+      "pinyin": "xīncháng",
+      "arti": "hati (watak)",
+      "contoh": {
+        "hanzi": "奶奶的心肠特别好。",
+        "pinyin": "Nǎinai de xīncháng tèbié hǎo.",
+        "arti": "Hati Nenek sangat baik."
+      }
+    },
+    {
+      "hanzi": "心眼儿",
+      "pinyin": "xīnyǎnr",
+      "arti": "isi hati; kecerdikan",
+      "contoh": {
+        "hanzi": "他心眼儿好，喜欢帮人。",
+        "pinyin": "Tā xīnyǎnr hǎo, xǐhuan bāng rén.",
+        "arti": "Hatinya baik, suka menolong orang."
+      },
+      "audio": "kata/5fc3-773c-513f"
+    },
+    {
+      "hanzi": "性情",
+      "pinyin": "xìngqíng",
+      "arti": "temperamen",
+      "contoh": {
+        "hanzi": "他性情温和。",
+        "pinyin": "Tā xìngqíng wēnhé.",
+        "arti": "Temperamennya lembut."
+      },
+      "audio": "kata/6027-60c5"
+    },
+    {
+      "hanzi": "殷勤",
+      "pinyin": "yīnqín",
+      "arti": "ramah dan penuh perhatian",
+      "contoh": {
+        "hanzi": "主人殷勤地招待客人。",
+        "pinyin": "Zhǔrén yīnqín de zhāodài kèrén.",
+        "arti": "Tuan rumah melayani tamu dengan ramah."
+      }
+    }
+  ]
+}

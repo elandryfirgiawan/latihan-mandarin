@@ -1,0 +1,288 @@
+{
+  "id": "berpikir-menimbang",
+  "judul": "Berpikir dan menimbang",
+  "ringkasan": "Ide, pilihan, dan keraguan.",
+  "tataBahasa": [
+    {
+      "judul": "Demi orang lain dengan 为…着想",
+      "pola": "为 wèi + orang + 着想",
+      "isi": "Pola ini berarti memikirkan kepentingan orang itu. 着想 selalu di akhir dan tidak diikuti objek.",
+      "contoh": [
+        {
+          "hanzi": "你要为大家着想。",
+          "pinyin": "Nǐ yào wèi dàjiā zhuóxiǎng.",
+          "arti": "Kamu harus memikirkan kepentingan semua orang."
+        },
+        {
+          "hanzi": "他从不为自己着想。",
+          "pinyin": "Tā cóng bú wèi zìjǐ zhuóxiǎng.",
+          "arti": "Dia tidak pernah memikirkan dirinya sendiri."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "迟疑",
+      "pinyin": "chíyí",
+      "arti": "ragu-ragu",
+      "contoh": {
+        "hanzi": "他迟疑了一下，还是去了。",
+        "pinyin": "Tā chíyí le yíxià, hái shì qù le.",
+        "arti": "Dia ragu-ragu sejenak, tetapi tetap pergi."
+      },
+      "audio": "kata/8fdf-7591"
+    },
+    {
+      "hanzi": "点子",
+      "pinyin": "diǎnzi",
+      "arti": "gagasan cerdik",
+      "contoh": {
+        "hanzi": "这真是个好点子！",
+        "pinyin": "Zhè zhēn shì gè hǎo diǎnzi!",
+        "arti": "Ini benar-benar gagasan bagus!"
+      },
+      "audio": "kata/70b9-5b50"
+    },
+    {
+      "hanzi": "构思",
+      "pinyin": "gòusī",
+      "arti": "merancang isi (karya)",
+      "contoh": {
+        "hanzi": "他正在构思一部小说。",
+        "pinyin": "Tā zhèngzài gòusī yí bù xiǎoshuō.",
+        "arti": "Dia sedang merancang isi sebuah novel."
+      },
+      "audio": "kata/6784-601d"
+    },
+    {
+      "hanzi": "构想",
+      "pinyin": "gòuxiǎng",
+      "arti": "konsep rancangan",
+      "contoh": {
+        "hanzi": "这只是一个初步的构想。",
+        "pinyin": "Zhè zhǐ shì yí gè chūbù de gòuxiǎng.",
+        "arti": "Ini hanya konsep awal."
+      },
+      "audio": "kata/6784-60f3"
+    },
+    {
+      "hanzi": "顾及",
+      "pinyin": "gùjí",
+      "arti": "memperhitungkan",
+      "contoh": {
+        "hanzi": "他没有顾及别人的感受。",
+        "pinyin": "Tā méi yǒu gùjí biérén de gǎnshòu.",
+        "arti": "Dia tidak memperhitungkan perasaan orang lain."
+      }
+    },
+    {
+      "hanzi": "顾虑",
+      "pinyin": "gùlǜ",
+      "arti": "kekhawatiran; beban pikiran",
+      "contoh": {
+        "hanzi": "你有什么顾虑就说吧。",
+        "pinyin": "Nǐ yǒu shénme gùlǜ jiù shuō ba.",
+        "arti": "Kalau ada kekhawatiran, katakan saja."
+      },
+      "audio": "kata/987e-8651"
+    },
+    {
+      "hanzi": "计较",
+      "pinyin": "jìjiào",
+      "arti": "perhitungan; mempersoalkan",
+      "contoh": {
+        "hanzi": "他从来不计较小事。",
+        "pinyin": "Tā cónglái bú jìjiào xiǎo shì.",
+        "arti": "Dia tidak pernah mempersoalkan hal kecil."
+      },
+      "audio": "kata/8ba1-8f83"
+    },
+    {
+      "hanzi": "兼顾",
+      "pinyin": "jiāngù",
+      "arti": "mengurus keduanya sekaligus",
+      "contoh": {
+        "hanzi": "她要兼顾工作和家庭。",
+        "pinyin": "Tā yào jiāngù gōngzuò hé jiātíng.",
+        "arti": "Dia harus mengurus pekerjaan dan keluarga sekaligus."
+      }
+    },
+    {
+      "hanzi": "抉择",
+      "pinyin": "juézé",
+      "arti": "pilihan sulit",
+      "contoh": {
+        "hanzi": "这是一个困难的抉择。",
+        "pinyin": "Zhè shì yí gè kùnnan de juézé.",
+        "arti": "Ini pilihan yang sulit."
+      }
+    },
+    {
+      "hanzi": "理智",
+      "pinyin": "lǐzhì",
+      "arti": "akal sehat",
+      "contoh": {
+        "hanzi": "生气时要保持理智。",
+        "pinyin": "Shēngqì shí yào bǎochí lǐzhì.",
+        "arti": "Waktu marah harus menjaga akal sehat."
+      }
+    },
+    {
+      "hanzi": "灵感",
+      "pinyin": "línggǎn",
+      "arti": "ilham",
+      "contoh": {
+        "hanzi": "他从大自然中得到灵感。",
+        "pinyin": "Tā cóng dàzìrán zhōng dédào línggǎn.",
+        "arti": "Dia mendapat ilham dari alam."
+      }
+    },
+    {
+      "hanzi": "盘算",
+      "pinyin": "pánsuan",
+      "arti": "menghitung-hitung dalam hati",
+      "contoh": {
+        "hanzi": "他心里盘算着怎么省钱。",
+        "pinyin": "Tā xīnli pánsuan zhe zěnme shěng qián.",
+        "arti": "Dalam hati dia menghitung-hitung cara berhemat."
+      }
+    },
+    {
+      "hanzi": "偏爱",
+      "pinyin": "piān'ài",
+      "arti": "lebih menyukai",
+      "contoh": {
+        "hanzi": "他偏爱甜的东西。",
+        "pinyin": "Tā piān'ài tián de dōngxi.",
+        "arti": "Dia lebih menyukai yang manis."
+      }
+    },
+    {
+      "hanzi": "权衡",
+      "pinyin": "quánhéng",
+      "arti": "menimbang untung rugi",
+      "contoh": {
+        "hanzi": "他权衡后决定留下来。",
+        "pinyin": "Tā quánhéng hòu juédìng liú xià lái.",
+        "arti": "Setelah menimbang, dia memutuskan tetap tinggal."
+      }
+    },
+    {
+      "hanzi": "视角",
+      "pinyin": "shìjiǎo",
+      "arti": "sudut pandang",
+      "contoh": {
+        "hanzi": "这本书从孩子的视角写故事。",
+        "pinyin": "Zhè běn shū cóng háizi de shìjiǎo xiě gùshi.",
+        "arti": "Buku ini bercerita dari sudut pandang anak."
+      }
+    },
+    {
+      "hanzi": "梳理",
+      "pinyin": "shūlǐ",
+      "arti": "merapikan (pikiran, rambut)",
+      "contoh": {
+        "hanzi": "写文章前要梳理一下想法。",
+        "pinyin": "Xiě wénzhāng qián yào shūlǐ yíxià xiǎngfǎ.",
+        "arti": "Sebelum menulis, rapikan dulu pikiran."
+      }
+    },
+    {
+      "hanzi": "算盘",
+      "pinyin": "suànpán",
+      "arti": "sempoa; perhitungan licik",
+      "contoh": {
+        "hanzi": "爷爷会用算盘。",
+        "pinyin": "Yéye huì yòng suànpán.",
+        "arti": "Kakek bisa memakai sempoa."
+      },
+      "audio": "kata/7b97-76d8"
+    },
+    {
+      "hanzi": "物色",
+      "pinyin": "wùsè",
+      "arti": "mencari yang cocok",
+      "contoh": {
+        "hanzi": "公司在物色新的经理。",
+        "pinyin": "Gōngsī zài wùsè xīn de jīnglǐ.",
+        "arti": "Perusahaan sedang mencari manajer baru yang cocok."
+      }
+    },
+    {
+      "hanzi": "心思",
+      "pinyin": "xīnsi",
+      "arti": "pikiran; minat",
+      "contoh": {
+        "hanzi": "他没有心思学习。",
+        "pinyin": "Tā méi yǒu xīnsi xuéxí.",
+        "arti": "Dia tidak punya minat belajar."
+      },
+      "audio": "kata/5fc3-601d"
+    },
+    {
+      "hanzi": "选用",
+      "pinyin": "xuǎnyòng",
+      "arti": "memilih untuk dipakai",
+      "contoh": {
+        "hanzi": "这道菜选用新鲜的鱼。",
+        "pinyin": "Zhè dào cài xuǎnyòng xīnxiān de yú.",
+        "arti": "Masakan ini memakai ikan segar pilihan."
+      },
+      "audio": "kata/9009-7528"
+    },
+    {
+      "hanzi": "疑虑",
+      "pinyin": "yílǜ",
+      "arti": "rasa curiga dan cemas",
+      "contoh": {
+        "hanzi": "他的解释消除了我的疑虑。",
+        "pinyin": "Tā de jiěshì xiāochú le wǒ de yílǜ.",
+        "arti": "Penjelasannya menghilangkan rasa curiga saya."
+      }
+    },
+    {
+      "hanzi": "意料",
+      "pinyin": "yìliào",
+      "arti": "perkiraan",
+      "contoh": {
+        "hanzi": "结果在我意料之中。",
+        "pinyin": "Jiéguǒ zài wǒ yìliào zhīzhōng.",
+        "arti": "Hasilnya sesuai perkiraan saya."
+      },
+      "audio": "kata/610f-6599"
+    },
+    {
+      "hanzi": "酝酿",
+      "pinyin": "yùnniàng",
+      "arti": "mematangkan (rencana)",
+      "contoh": {
+        "hanzi": "他们正在酝酿一个新计划。",
+        "pinyin": "Tāmen zhèngzài yùnniàng yí gè xīn jìhuà.",
+        "arti": "Mereka sedang mematangkan rencana baru."
+      },
+      "audio": "kata/915d-917f"
+    },
+    {
+      "hanzi": "着想",
+      "pinyin": "zhuóxiǎng",
+      "arti": "memikirkan kepentingan",
+      "contoh": {
+        "hanzi": "妈妈总是为孩子着想。",
+        "pinyin": "Māma zǒngshì wèi háizi zhuóxiǎng.",
+        "arti": "Ibu selalu memikirkan kepentingan anaknya."
+      },
+      "audio": "kata/7740-60f3"
+    },
+    {
+      "hanzi": "着眼",
+      "pinyin": "zhuóyǎn",
+      "arti": "bertolak dari sudut",
+      "contoh": {
+        "hanzi": "我们要着眼未来。",
+        "pinyin": "Wǒmen yào zhuóyǎn wèilái.",
+        "arti": "Kita harus memandang ke masa depan."
+      }
+    }
+  ]
+}

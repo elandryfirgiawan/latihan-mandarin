@@ -1,0 +1,365 @@
+{
+  "id": "hormat-nilai",
+  "judul": "Hormat dan penilaian",
+  "ringkasan": "Bersikap sopan, memuji, dan mengkritik.",
+  "tataBahasa": [
+    {
+      "judul": "Mendapat pujian dengan 受到",
+      "pola": "受到 + orang + 的 + 表扬 / 批评 / 青睐",
+      "isi": "受到 diikuti perlakuan yang diterima, baik atau buruk. Pelakunya diletakkan di antara 受到 dan 的.",
+      "contoh": [
+        {
+          "hanzi": "他受到老师的表扬。",
+          "pinyin": "Tā shòudào lǎoshī de biǎoyáng.",
+          "arti": "Dia dipuji guru."
+        },
+        {
+          "hanzi": "这本书受到学生的青睐。",
+          "pinyin": "Zhè běn shū shòudào xuésheng de qīnglài.",
+          "arti": "Buku ini disukai siswa."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "拜见",
+      "pinyin": "bàijiàn",
+      "arti": "menghadap (orang terhormat)",
+      "contoh": {
+        "hanzi": "他去拜见了自己的老师。",
+        "pinyin": "Tā qù bàijiàn le zìjǐ de lǎoshī.",
+        "arti": "Dia pergi menghadap gurunya."
+      }
+    },
+    {
+      "hanzi": "彬彬有礼",
+      "pinyin": "bīnbīn-yǒulǐ",
+      "arti": "sopan santun",
+      "contoh": {
+        "hanzi": "这个年轻人彬彬有礼。",
+        "pinyin": "Zhè gè niánqīngrén bīnbīn-yǒulǐ.",
+        "arti": "Anak muda ini sopan santun."
+      }
+    },
+    {
+      "hanzi": "崇敬",
+      "pinyin": "chóngjìng",
+      "arti": "memuliakan",
+      "contoh": {
+        "hanzi": "人们崇敬这位英雄。",
+        "pinyin": "Rénmen chóngjìng zhè wèi yīngxióng.",
+        "arti": "Orang-orang memuliakan pahlawan ini."
+      },
+      "audio": "kata/5d07-656c"
+    },
+    {
+      "hanzi": "崇尚",
+      "pinyin": "chóngshàng",
+      "arti": "menjunjung (gaya, nilai)",
+      "contoh": {
+        "hanzi": "他崇尚简单的生活。",
+        "pinyin": "Tā chóngshàng jiǎndān de shēnghuó.",
+        "arti": "Dia menjunjung hidup sederhana."
+      }
+    },
+    {
+      "hanzi": "赐教",
+      "pinyin": "cìjiào",
+      "arti": "mohon petunjuk Anda",
+      "contoh": {
+        "hanzi": "请您多多赐教。",
+        "pinyin": "Qǐng nín duō duō cìjiào.",
+        "arti": "Mohon petunjuk Anda."
+      }
+    },
+    {
+      "hanzi": "得体",
+      "pinyin": "détǐ",
+      "arti": "pantas dan tepat (ucapan, busana)",
+      "contoh": {
+        "hanzi": "她穿得很得体。",
+        "pinyin": "Tā chuān de hěn détǐ.",
+        "arti": "Dia berpakaian pantas."
+      }
+    },
+    {
+      "hanzi": "分寸",
+      "pinyin": "fēncun",
+      "arti": "batas kepatutan",
+      "contoh": {
+        "hanzi": "说话要有分寸。",
+        "pinyin": "Shuōhuà yào yǒu fēncun.",
+        "arti": "Berbicara harus tahu batas."
+      },
+      "audio": "kata/5206-5bf8"
+    },
+    {
+      "hanzi": "高见",
+      "pinyin": "gāojiàn",
+      "arti": "pendapat Anda (hormat)",
+      "contoh": {
+        "hanzi": "我想听听您的高见。",
+        "pinyin": "Wǒ xiǎng tīng tīng nín de gāojiàn.",
+        "arti": "Saya ingin mendengar pendapat Anda."
+      }
+    },
+    {
+      "hanzi": "恭敬",
+      "pinyin": "gōngjìng",
+      "arti": "takzim",
+      "contoh": {
+        "hanzi": "学生恭敬地站着。",
+        "pinyin": "Xuésheng gōngjìng de zhàn zhe.",
+        "arti": "Siswa berdiri dengan takzim."
+      },
+      "audio": "kata/606d-656c"
+    },
+    {
+      "hanzi": "供奉",
+      "pinyin": "gòngfèng",
+      "arti": "mempersembahkan sesaji",
+      "contoh": {
+        "hanzi": "这座庙供奉着三位神。",
+        "pinyin": "Zhè zuò miào gòngfèng zhe sān wèi shén.",
+        "arti": "Kuil ini memuja tiga dewa."
+      }
+    },
+    {
+      "hanzi": "敬",
+      "pinyin": "jìng",
+      "arti": "menghormati; menyuguhkan",
+      "contoh": {
+        "hanzi": "我敬您一杯！",
+        "pinyin": "Wǒ jìng nín yì bēi!",
+        "arti": "Saya bersulang untuk Anda!"
+      },
+      "audio": "suku/jing4"
+    },
+    {
+      "hanzi": "敬畏",
+      "pinyin": "jìngwèi",
+      "arti": "rasa takzim dan gentar",
+      "contoh": {
+        "hanzi": "人应该敬畏自然。",
+        "pinyin": "Rén yīnggāi jìngwèi zìrán.",
+        "arti": "Manusia harus takzim kepada alam."
+      }
+    },
+    {
+      "hanzi": "敬重",
+      "pinyin": "jìngzhòng",
+      "arti": "menaruh hormat",
+      "contoh": {
+        "hanzi": "大家都很敬重他。",
+        "pinyin": "Dàjiā dōu hěn jìngzhòng tā.",
+        "arti": "Semua orang menaruh hormat padanya."
+      }
+    },
+    {
+      "hanzi": "举止",
+      "pinyin": "jǔzhǐ",
+      "arti": "tingkah laku",
+      "contoh": {
+        "hanzi": "她的举止很大方。",
+        "pinyin": "Tā de jǔzhǐ hěn dàfang.",
+        "arti": "Tingkah lakunya anggun."
+      }
+    },
+    {
+      "hanzi": "冒昧",
+      "pinyin": "màomèi",
+      "arti": "lancang",
+      "contoh": {
+        "hanzi": "我冒昧地问一下，您是哪位？",
+        "pinyin": "Wǒ màomèi de wèn yíxià, nín shì nǎ wèi?",
+        "arti": "Maaf lancang bertanya, Anda siapa?"
+      }
+    },
+    {
+      "hanzi": "言行",
+      "pinyin": "yánxíng",
+      "arti": "perkataan dan perbuatan",
+      "contoh": {
+        "hanzi": "他的言行影响了很多人。",
+        "pinyin": "Tā de yánxíng yǐngxiǎng le hěn duō rén.",
+        "arti": "Perkataan dan perbuatannya memengaruhi banyak orang."
+      }
+    },
+    {
+      "hanzi": "瞻仰",
+      "pinyin": "zhānyǎng",
+      "arti": "berziarah dengan khidmat",
+      "contoh": {
+        "hanzi": "很多人来瞻仰英雄的墓。",
+        "pinyin": "Hěn duō rén lái zhānyǎng yīngxióng de mù.",
+        "arti": "Banyak orang berziarah ke makam pahlawan."
+      },
+      "audio": "kata/77bb-4ef0"
+    },
+    {
+      "hanzi": "指教",
+      "pinyin": "zhǐjiào",
+      "arti": "memberi bimbingan",
+      "contoh": {
+        "hanzi": "请多指教。",
+        "pinyin": "Qǐng duō zhǐjiào.",
+        "arti": "Mohon bimbingannya."
+      }
+    },
+    {
+      "hanzi": "褒贬",
+      "pinyin": "bāobiǎn",
+      "arti": "pujian dan celaan",
+      "contoh": {
+        "hanzi": "大家对这部电影褒贬不一。",
+        "pinyin": "Dàjiā duì zhè bù diànyǐng bāobiǎn bùyī.",
+        "arti": "Orang-orang memuji dan mencela film ini."
+      }
+    },
+    {
+      "hanzi": "贬低",
+      "pinyin": "biǎndī",
+      "arti": "merendahkan",
+      "contoh": {
+        "hanzi": "不要贬低别人的努力。",
+        "pinyin": "Bú yào biǎndī biérén de nǔlì.",
+        "arti": "Jangan merendahkan usaha orang lain."
+      },
+      "audio": "kata/8d2c-4f4e"
+    },
+    {
+      "hanzi": "点评",
+      "pinyin": "diǎnpíng",
+      "arti": "mengulas",
+      "contoh": {
+        "hanzi": "老师点评了每个学生的作文。",
+        "pinyin": "Lǎoshī diǎnpíng le měi gè xuésheng de zuòwén.",
+        "arti": "Guru mengulas karangan setiap siswa."
+      }
+    },
+    {
+      "hanzi": "歌颂",
+      "pinyin": "gēsòng",
+      "arti": "memuji lewat karya",
+      "contoh": {
+        "hanzi": "这首诗歌颂了母爱。",
+        "pinyin": "Zhè shǒu shī gēsòng le mǔ'ài.",
+        "arti": "Puisi ini memuji kasih ibu."
+      },
+      "audio": "kata/6b4c-9882"
+    },
+    {
+      "hanzi": "刮目相看",
+      "pinyin": "guāmù-xiāngkàn",
+      "arti": "memandang dengan kagum baru",
+      "contoh": {
+        "hanzi": "他的进步让人刮目相看。",
+        "pinyin": "Tā de jìnbù ràng rén guāmù-xiāngkàn.",
+        "arti": "Kemajuannya membuat orang memandangnya dengan kagum."
+      }
+    },
+    {
+      "hanzi": "尖锐",
+      "pinyin": "jiānruì",
+      "arti": "tajam (kritik)",
+      "contoh": {
+        "hanzi": "记者提了一个尖锐的问题。",
+        "pinyin": "Jìzhě tí le yí gè jiānruì de wèntí.",
+        "arti": "Wartawan mengajukan pertanyaan tajam."
+      },
+      "audio": "kata/5c16-9510"
+    },
+    {
+      "hanzi": "口碑",
+      "pinyin": "kǒubēi",
+      "arti": "reputasi dari mulut ke mulut",
+      "contoh": {
+        "hanzi": "这家饭馆的口碑很好。",
+        "pinyin": "Zhè jiā fànguǎn de kǒubēi hěn hǎo.",
+        "arti": "Reputasi rumah makan ini baik."
+      }
+    },
+    {
+      "hanzi": "抨击",
+      "pinyin": "pēngjī",
+      "arti": "mengecam",
+      "contoh": {
+        "hanzi": "报纸抨击了这种做法。",
+        "pinyin": "Bàozhǐ pēngjī le zhè zhǒng zuòfǎ.",
+        "arti": "Koran mengecam cara ini."
+      }
+    },
+    {
+      "hanzi": "批判",
+      "pinyin": "pīpàn",
+      "arti": "mengkritisi",
+      "contoh": {
+        "hanzi": "他写文章批判旧思想。",
+        "pinyin": "Tā xiě wénzhāng pīpàn jiù sīxiǎng.",
+        "arti": "Dia menulis artikel yang mengkritisi pemikiran lama."
+      },
+      "audio": "kata/6279-5224"
+    },
+    {
+      "hanzi": "青睐",
+      "pinyin": "qīnglài",
+      "arti": "perhatian khusus; disukai",
+      "contoh": {
+        "hanzi": "这种手机受到年轻人的青睐。",
+        "pinyin": "Zhè zhǒng shǒujī shòudào niánqīngrén de qīnglài.",
+        "arti": "Ponsel ini disukai anak muda."
+      }
+    },
+    {
+      "hanzi": "人气",
+      "pinyin": "rénqì",
+      "arti": "popularitas",
+      "contoh": {
+        "hanzi": "这个歌手的人气很高。",
+        "pinyin": "Zhè gè gēshǒu de rénqì hěn gāo.",
+        "arti": "Popularitas penyanyi ini tinggi."
+      }
+    },
+    {
+      "hanzi": "赏识",
+      "pinyin": "shǎngshí",
+      "arti": "mengakui bakat",
+      "contoh": {
+        "hanzi": "老板很赏识他。",
+        "pinyin": "Lǎobǎn hěn shǎngshí tā.",
+        "arti": "Bos mengakui bakatnya."
+      }
+    },
+    {
+      "hanzi": "推崇",
+      "pinyin": "tuīchóng",
+      "arti": "mengagungkan",
+      "contoh": {
+        "hanzi": "很多人推崇他的作品。",
+        "pinyin": "Hěn duō rén tuīchóng tā de zuòpǐn.",
+        "arti": "Banyak orang mengagungkan karyanya."
+      }
+    },
+    {
+      "hanzi": "犀利",
+      "pinyin": "xīlì",
+      "arti": "tajam menusuk",
+      "contoh": {
+        "hanzi": "她的语言很犀利。",
+        "pinyin": "Tā de yǔyán hěn xīlì.",
+        "arti": "Bahasanya tajam menusuk."
+      }
+    },
+    {
+      "hanzi": "赞不绝口",
+      "pinyin": "zànbùjuékǒu",
+      "arti": "tak henti memuji",
+      "contoh": {
+        "hanzi": "客人对这道菜赞不绝口。",
+        "pinyin": "Kèrén duì zhè dào cài zànbùjuékǒu.",
+        "arti": "Tamu tak henti memuji masakan ini."
+      }
+    }
+  ]
+}

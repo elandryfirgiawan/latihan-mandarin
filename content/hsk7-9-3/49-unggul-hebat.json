@@ -1,0 +1,379 @@
+{
+  "id": "unggul-hebat",
+  "judul": "Unggul dan hebat",
+  "ringkasan": "Puncak, tokoh utama, dan prestasi.",
+  "tataBahasa": [
+    {
+      "judul": "Patut disebut dengan 堪称",
+      "pola": "A + 堪称 + sebutan",
+      "isi": "堪称 memberi pujian tinggi dan langsung diikuti sebutan. Dalam percakapan dipakai 可以说是.",
+      "contoh": [
+        {
+          "hanzi": "他堪称天才。",
+          "pinyin": "Tā kānchēng tiāncái.",
+          "arti": "Dia patut disebut jenius."
+        },
+        {
+          "hanzi": "这道菜堪称完美。",
+          "pinyin": "Zhè dào cài kānchēng wánměi.",
+          "arti": "Masakan ini patut disebut sempurna."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "超前",
+      "pinyin": "chāoqián",
+      "arti": "mendahului zaman",
+      "contoh": {
+        "hanzi": "他的想法很超前。",
+        "pinyin": "Tā de xiǎngfǎ hěn chāoqián.",
+        "arti": "Gagasannya mendahului zaman."
+      }
+    },
+    {
+      "hanzi": "出息",
+      "pinyin": "chūxi",
+      "arti": "masa depan; kemajuan (orang)",
+      "contoh": {
+        "hanzi": "这个孩子将来一定有出息。",
+        "pinyin": "Zhè gè háizi jiānglái yídìng yǒu chūxi.",
+        "arti": "Anak ini kelak pasti menjadi orang."
+      },
+      "audio": "kata/51fa-606f"
+    },
+    {
+      "hanzi": "当之无愧",
+      "pinyin": "dāngzhīwúkuì",
+      "arti": "layak menyandangnya",
+      "contoh": {
+        "hanzi": "他是当之无愧的第一。",
+        "pinyin": "Tā shì dāngzhīwúkuì de dìyī.",
+        "arti": "Dia layak menyandang posisi pertama."
+      }
+    },
+    {
+      "hanzi": "德才兼备",
+      "pinyin": "décái-jiānbèi",
+      "arti": "berbudi dan berbakat",
+      "contoh": {
+        "hanzi": "学校需要德才兼备的老师。",
+        "pinyin": "Xuéxiào xūyào décái-jiānbèi de lǎoshī.",
+        "arti": "Sekolah membutuhkan guru yang berbudi dan berbakat."
+      }
+    },
+    {
+      "hanzi": "得力",
+      "pinyin": "délì",
+      "arti": "cakap dan bisa diandalkan",
+      "contoh": {
+        "hanzi": "她是经理得力的助手。",
+        "pinyin": "Tā shì jīnglǐ délì de zhùshǒu.",
+        "arti": "Dia asisten manajer yang cakap."
+      },
+      "audio": "kata/5f97-529b"
+    },
+    {
+      "hanzi": "得天独厚",
+      "pinyin": "détiāndúhòu",
+      "arti": "dianugerahi kelebihan alam",
+      "contoh": {
+        "hanzi": "这里有得天独厚的自然条件。",
+        "pinyin": "Zhèlǐ yǒu détiāndúhòu de zìrán tiáojiàn.",
+        "arti": "Tempat ini dianugerahi kondisi alam yang istimewa."
+      }
+    },
+    {
+      "hanzi": "得心应手",
+      "pinyin": "déxīn-yìngshǒu",
+      "arti": "mahir dan lancar",
+      "contoh": {
+        "hanzi": "他用电脑得心应手。",
+        "pinyin": "Tā yòng diànnǎo déxīn-yìngshǒu.",
+        "arti": "Dia mahir memakai komputer."
+      }
+    },
+    {
+      "hanzi": "巅峰",
+      "pinyin": "diānfēng",
+      "arti": "puncak kejayaan",
+      "contoh": {
+        "hanzi": "他正处在事业的巅峰。",
+        "pinyin": "Tā zhèng chǔ zài shìyè de diānfēng.",
+        "arti": "Dia sedang berada di puncak karier."
+      }
+    },
+    {
+      "hanzi": "栋梁",
+      "pinyin": "dòngliáng",
+      "arti": "tulang punggung (negara)",
+      "contoh": {
+        "hanzi": "年轻人是国家的栋梁。",
+        "pinyin": "Niánqīngrén shì guójiā de dòngliáng.",
+        "arti": "Anak muda adalah tulang punggung negara."
+      }
+    },
+    {
+      "hanzi": "非凡",
+      "pinyin": "fēifán",
+      "arti": "luar biasa",
+      "contoh": {
+        "hanzi": "她有非凡的才能。",
+        "pinyin": "Tā yǒu fēifán de cáinéng.",
+        "arti": "Dia punya bakat luar biasa."
+      }
+    },
+    {
+      "hanzi": "划时代",
+      "pinyin": "huàshídài",
+      "arti": "membuka zaman baru",
+      "contoh": {
+        "hanzi": "这是一个划时代的发明。",
+        "pinyin": "Zhè shì yí gè huàshídài de fāmíng.",
+        "arti": "Ini penemuan yang membuka zaman baru."
+      }
+    },
+    {
+      "hanzi": "建树",
+      "pinyin": "jiànshù",
+      "arti": "sumbangan berarti",
+      "contoh": {
+        "hanzi": "他在医学方面很有建树。",
+        "pinyin": "Tā zài yīxué fāngmiàn hěn yǒu jiànshù.",
+        "arti": "Dia punya sumbangan berarti di bidang kedokteran."
+      }
+    },
+    {
+      "hanzi": "精华",
+      "pinyin": "jīnghuá",
+      "arti": "sari terbaik",
+      "contoh": {
+        "hanzi": "这本书是他作品的精华。",
+        "pinyin": "Zhè běn shū shì tā zuòpǐn de jīnghuá.",
+        "arti": "Buku ini sari terbaik karyanya."
+      },
+      "audio": "kata/7cbe-534e"
+    },
+    {
+      "hanzi": "精髓",
+      "pinyin": "jīngsuǐ",
+      "arti": "intisari",
+      "contoh": {
+        "hanzi": "他学到了功夫的精髓。",
+        "pinyin": "Tā xué dào le gōngfu de jīngsuǐ.",
+        "arti": "Dia menguasai intisari kungfu."
+      }
+    },
+    {
+      "hanzi": "精英",
+      "pinyin": "jīngyīng",
+      "arti": "kaum elite",
+      "contoh": {
+        "hanzi": "公司里都是行业精英。",
+        "pinyin": "Gōngsī li dōu shì hángyè jīngyīng.",
+        "arti": "Di perusahaan ini semuanya orang terbaik di bidangnya."
+      }
+    },
+    {
+      "hanzi": "境界",
+      "pinyin": "jìngjiè",
+      "arti": "taraf (seni, batin)",
+      "contoh": {
+        "hanzi": "他的画达到了很高的境界。",
+        "pinyin": "Tā de huà dádào le hěn gāo de jìngjiè.",
+        "arti": "Lukisannya mencapai taraf yang tinggi."
+      },
+      "audio": "kata/5883-754c"
+    },
+    {
+      "hanzi": "举足轻重",
+      "pinyin": "jǔzú-qīngzhòng",
+      "arti": "sangat menentukan",
+      "contoh": {
+        "hanzi": "他在公司里举足轻重。",
+        "pinyin": "Tā zài gōngsī li jǔzú-qīngzhòng.",
+        "arti": "Perannya di perusahaan sangat menentukan."
+      }
+    },
+    {
+      "hanzi": "绝",
+      "pinyin": "jué",
+      "arti": "tiada duanya",
+      "contoh": {
+        "hanzi": "他的主意真绝！",
+        "pinyin": "Tā de zhǔyi zhēn jué!",
+        "arti": "Idenya sungguh tiada duanya!"
+      },
+      "audio": "suku/jue2"
+    },
+    {
+      "hanzi": "堪称",
+      "pinyin": "kānchēng",
+      "arti": "patut disebut",
+      "contoh": {
+        "hanzi": "这部小说堪称经典。",
+        "pinyin": "Zhè bù xiǎoshuō kānchēng jīngdiǎn.",
+        "arti": "Novel ini patut disebut karya klasik."
+      }
+    },
+    {
+      "hanzi": "可贵",
+      "pinyin": "kěguì",
+      "arti": "patut dihargai",
+      "contoh": {
+        "hanzi": "他的精神很可贵。",
+        "pinyin": "Tā de jīngshen hěn kěguì.",
+        "arti": "Semangatnya patut dihargai."
+      },
+      "audio": "kata/53ef-8d35"
+    },
+    {
+      "hanzi": "空前",
+      "pinyin": "kōngqián",
+      "arti": "belum pernah ada",
+      "contoh": {
+        "hanzi": "这次活动空前成功。",
+        "pinyin": "Zhè cì huódòng kōngqián chénggōng.",
+        "arti": "Kegiatan ini sukses yang belum pernah ada."
+      },
+      "audio": "kata/7a7a-524d"
+    },
+    {
+      "hanzi": "亮点",
+      "pinyin": "liàngdiǎn",
+      "arti": "sorotan utama",
+      "contoh": {
+        "hanzi": "他的表演是晚会的亮点。",
+        "pinyin": "Tā de biǎoyǎn shì wǎnhuì de liàngdiǎn.",
+        "arti": "Pertunjukannya menjadi sorotan utama malam itu."
+      }
+    },
+    {
+      "hanzi": "龙头",
+      "pinyin": "lóngtóu",
+      "arti": "pemimpin (industri); keran",
+      "contoh": {
+        "hanzi": "这家公司是行业龙头。",
+        "pinyin": "Zhè jiā gōngsī shì hángyè lóngtóu.",
+        "arti": "Perusahaan ini pemimpin industri."
+      },
+      "audio": "kata/9f99-5934"
+    },
+    {
+      "hanzi": "名副其实",
+      "pinyin": "míngfùqíshí",
+      "arti": "sesuai namanya",
+      "contoh": {
+        "hanzi": "他是名副其实的好老师。",
+        "pinyin": "Tā shì míngfùqíshí de hǎo lǎoshī.",
+        "arti": "Dia guru yang baik, sesuai namanya."
+      },
+      "audio": "kata/540d-526f-5176-5b9e"
+    },
+    {
+      "hanzi": "难能可贵",
+      "pinyin": "nánnéng-kěguì",
+      "arti": "langka dan patut dihargai",
+      "contoh": {
+        "hanzi": "孩子能这样想，难能可贵。",
+        "pinyin": "Háizi néng zhèyàng xiǎng, nánnéng-kěguì.",
+        "arti": "Anak kecil bisa berpikir begitu, langka dan patut dihargai."
+      }
+    },
+    {
+      "hanzi": "数一数二",
+      "pinyin": "shǔyī-shǔ'èr",
+      "arti": "termasuk yang terbaik",
+      "contoh": {
+        "hanzi": "他的成绩在班里数一数二。",
+        "pinyin": "Tā de chéngjì zài bān li shǔyī-shǔ'èr.",
+        "arti": "Nilainya termasuk yang terbaik di kelas."
+      }
+    },
+    {
+      "hanzi": "头号",
+      "pinyin": "tóuhào",
+      "arti": "nomor wahid",
+      "contoh": {
+        "hanzi": "他是我们的头号对手。",
+        "pinyin": "Tā shì wǒmen de tóuhào duìshǒu.",
+        "arti": "Dia lawan nomor wahid kami."
+      }
+    },
+    {
+      "hanzi": "完备",
+      "pinyin": "wánbèi",
+      "arti": "komplet",
+      "contoh": {
+        "hanzi": "这家医院设备完备。",
+        "pinyin": "Zhè jiā yīyuàn shèbèi wánbèi.",
+        "arti": "Peralatan rumah sakit ini komplet."
+      },
+      "audio": "kata/5b8c-5907"
+    },
+    {
+      "hanzi": "万能",
+      "pinyin": "wànnéng",
+      "arti": "serbabisa",
+      "contoh": {
+        "hanzi": "钱不是万能的。",
+        "pinyin": "Qián bú shì wànnéng de.",
+        "arti": "Uang bukan segalanya."
+      }
+    },
+    {
+      "hanzi": "先锋",
+      "pinyin": "xiānfēng",
+      "arti": "pelopor",
+      "contoh": {
+        "hanzi": "他是改革的先锋。",
+        "pinyin": "Tā shì gǎigé de xiānfēng.",
+        "arti": "Dia pelopor reformasi."
+      },
+      "audio": "kata/5148-950b"
+    },
+    {
+      "hanzi": "显赫",
+      "pinyin": "xiǎnhè",
+      "arti": "tersohor dan berkuasa",
+      "contoh": {
+        "hanzi": "他出生在一个显赫的家庭。",
+        "pinyin": "Tā chūshēng zài yí gè xiǎnhè de jiātíng.",
+        "arti": "Dia lahir di keluarga tersohor."
+      }
+    },
+    {
+      "hanzi": "支柱",
+      "pinyin": "zhīzhù",
+      "arti": "tiang penyangga",
+      "contoh": {
+        "hanzi": "父亲是家庭的支柱。",
+        "pinyin": "Fùqīn shì jiātíng de zhīzhù.",
+        "arti": "Ayah adalah tiang penyangga keluarga."
+      },
+      "audio": "kata/652f-67f1"
+    },
+    {
+      "hanzi": "重量级",
+      "pinyin": "zhòngliàngjí",
+      "arti": "kelas berat",
+      "contoh": {
+        "hanzi": "他是一位重量级的专家。",
+        "pinyin": "Tā shì yí wèi zhòngliàngjí de zhuānjiā.",
+        "arti": "Dia ahli kelas berat."
+      }
+    },
+    {
+      "hanzi": "卓越",
+      "pinyin": "zhuóyuè",
+      "arti": "unggul gemilang",
+      "contoh": {
+        "hanzi": "他为国家做出了卓越的贡献。",
+        "pinyin": "Tā wèi guójiā zuò chū le zhuóyuè de gòngxiàn.",
+        "arti": "Dia memberi sumbangan gemilang bagi negara."
+      },
+      "audio": "kata/5353-8d8a"
+    }
+  ]
+}

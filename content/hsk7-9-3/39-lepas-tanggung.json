@@ -1,0 +1,343 @@
+{
+  "id": "lepas-tanggung",
+  "judul": "Melepas dan menanggung",
+  "ringkasan": "Membuang, menolak, dan memikul tugas.",
+  "tataBahasa": [
+    {
+      "judul": "Tanggung jawab pelaku dengan 由…负责",
+      "pola": "由 + pelaku + 负 责任 / 负责",
+      "isi": "由 memperkenalkan siapa yang bertugas. Urusannya diletakkan di depan sebagai topik.",
+      "contoh": [
+        {
+          "hanzi": "这件事由他负责。",
+          "pinyin": "Zhè jiàn shì yóu tā fùzé.",
+          "arti": "Hal ini menjadi tanggung jawabnya."
+        },
+        {
+          "hanzi": "晚饭由我准备。",
+          "pinyin": "Wǎnfàn yóu wǒ zhǔnbèi.",
+          "arti": "Makan malam saya yang siapkan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "断绝",
+      "pinyin": "duànjué",
+      "arti": "memutuskan (hubungan)",
+      "contoh": {
+        "hanzi": "他跟家里断绝了关系。",
+        "pinyin": "Tā gēn jiāli duànjué le guānxì.",
+        "arti": "Dia memutuskan hubungan dengan keluarganya."
+      },
+      "audio": "kata/65ad-7edd"
+    },
+    {
+      "hanzi": "抛弃",
+      "pinyin": "pāoqì",
+      "arti": "mencampakkan",
+      "contoh": {
+        "hanzi": "别抛弃你的朋友。",
+        "pinyin": "Bié pāoqì nǐ de péngyou.",
+        "arti": "Jangan mencampakkan temanmu."
+      },
+      "audio": "kata/629b-5f03"
+    },
+    {
+      "hanzi": "破除",
+      "pinyin": "pòchú",
+      "arti": "mendobrak (takhayul, kebiasaan)",
+      "contoh": {
+        "hanzi": "我们要破除旧观念。",
+        "pinyin": "Wǒmen yào pòchú jiù guānniàn.",
+        "arti": "Kita harus mendobrak pandangan lama."
+      },
+      "audio": "kata/7834-9664"
+    },
+    {
+      "hanzi": "倾倒",
+      "pinyin": "qīngdǎo",
+      "arti": "menumpahkan; terpikat",
+      "contoh": {
+        "hanzi": "不要在河里倾倒垃圾。",
+        "pinyin": "Bú yào zài hé li qīngdǎo lājī.",
+        "arti": "Jangan menumpahkan sampah di sungai."
+      }
+    },
+    {
+      "hanzi": "驱逐",
+      "pinyin": "qūzhú",
+      "arti": "mengusir",
+      "contoh": {
+        "hanzi": "他被驱逐出了那个国家。",
+        "pinyin": "Tā bèi qūzhú chū le nà gè guójiā.",
+        "arti": "Dia diusir dari negara itu."
+      },
+      "audio": "kata/9a71-9010"
+    },
+    {
+      "hanzi": "疏散",
+      "pinyin": "shūsàn",
+      "arti": "mengungsikan",
+      "contoh": {
+        "hanzi": "警察疏散了楼里的人。",
+        "pinyin": "Jǐngchá shūsàn le lóu li de rén.",
+        "arti": "Polisi mengungsikan orang di gedung."
+      }
+    },
+    {
+      "hanzi": "淘",
+      "pinyin": "táo",
+      "arti": "menyaring; berburu barang",
+      "contoh": {
+        "hanzi": "她喜欢在网上淘便宜衣服。",
+        "pinyin": "Tā xǐhuan zài wǎng shang táo piányi yīfu.",
+        "arti": "Dia suka berburu baju murah di internet."
+      },
+      "audio": "suku/tao2"
+    },
+    {
+      "hanzi": "推辞",
+      "pinyin": "tuīcí",
+      "arti": "menampik halus",
+      "contoh": {
+        "hanzi": "他推辞不了，只好答应。",
+        "pinyin": "Tā tuīcí bù liǎo, zhǐhǎo dāying.",
+        "arti": "Dia tidak bisa menampik, terpaksa menyanggupi."
+      },
+      "audio": "kata/63a8-8f9e"
+    },
+    {
+      "hanzi": "推卸",
+      "pinyin": "tuīxiè",
+      "arti": "melempar tanggung jawab",
+      "contoh": {
+        "hanzi": "不要推卸责任。",
+        "pinyin": "Bú yào tuīxiè zérèn.",
+        "arti": "Jangan melempar tanggung jawab."
+      }
+    },
+    {
+      "hanzi": "退回",
+      "pinyin": "tuìhuí",
+      "arti": "mengembalikan ke pengirim",
+      "contoh": {
+        "hanzi": "信被退回来了。",
+        "pinyin": "Xìn bèi tuìhuí lái le.",
+        "arti": "Suratnya dikembalikan."
+      }
+    },
+    {
+      "hanzi": "销毁",
+      "pinyin": "xiāohuǐ",
+      "arti": "memusnahkan",
+      "contoh": {
+        "hanzi": "他们销毁了所有文件。",
+        "pinyin": "Tāmen xiāohuǐ le suǒyǒu wénjiàn.",
+        "arti": "Mereka memusnahkan semua dokumen."
+      },
+      "audio": "kata/9500-6bc1"
+    },
+    {
+      "hanzi": "卸",
+      "pinyin": "xiè",
+      "arti": "membongkar muatan",
+      "contoh": {
+        "hanzi": "工人们正在卸货。",
+        "pinyin": "Gōngrénmen zhèngzài xiè huò.",
+        "arti": "Para pekerja sedang membongkar muatan."
+      },
+      "audio": "suku/xie4"
+    },
+    {
+      "hanzi": "谢绝",
+      "pinyin": "xièjué",
+      "arti": "menolak dengan sopan",
+      "contoh": {
+        "hanzi": "他谢绝了我们的礼物。",
+        "pinyin": "Tā xièjué le wǒmen de lǐwù.",
+        "arti": "Dia menolak hadiah kami dengan sopan."
+      },
+      "audio": "kata/8c22-7edd"
+    },
+    {
+      "hanzi": "遗弃",
+      "pinyin": "yíqì",
+      "arti": "menelantarkan",
+      "contoh": {
+        "hanzi": "这只狗被主人遗弃了。",
+        "pinyin": "Zhè zhī gǒu bèi zhǔrén yíqì le.",
+        "arti": "Anjing ini ditelantarkan pemiliknya."
+      }
+    },
+    {
+      "hanzi": "遗失",
+      "pinyin": "yíshī",
+      "arti": "kehilangan (barang)",
+      "contoh": {
+        "hanzi": "他不小心遗失了护照。",
+        "pinyin": "Tā bù xiǎoxīn yíshī le hùzhào.",
+        "arti": "Dia tanpa sengaja kehilangan paspor."
+      },
+      "audio": "kata/9057-5931"
+    },
+    {
+      "hanzi": "注销",
+      "pinyin": "zhùxiāo",
+      "arti": "menghapus pendaftaran",
+      "contoh": {
+        "hanzi": "我想注销这个账户。",
+        "pinyin": "Wǒ xiǎng zhùxiāo zhè gè zhànghù.",
+        "arti": "Saya ingin menghapus akun ini."
+      }
+    },
+    {
+      "hanzi": "背负",
+      "pinyin": "bēifù",
+      "arti": "memikul di punggung",
+      "contoh": {
+        "hanzi": "他背负着全家的希望。",
+        "pinyin": "Tā bēifù zhe quán jiā de xīwàng.",
+        "arti": "Dia memikul harapan seluruh keluarga."
+      }
+    },
+    {
+      "hanzi": "备",
+      "pinyin": "bèi",
+      "arti": "menyiapkan",
+      "contoh": {
+        "hanzi": "家里要备一些常用的药。",
+        "pinyin": "Jiā li yào bèi yìxiē cháng yòng de yào.",
+        "arti": "Di rumah perlu disiapkan obat yang sering dipakai."
+      },
+      "audio": "suku/bei4"
+    },
+    {
+      "hanzi": "本分",
+      "pinyin": "běnfèn",
+      "arti": "kewajiban diri",
+      "contoh": {
+        "hanzi": "帮助学生是老师的本分。",
+        "pinyin": "Bāngzhù xuésheng shì lǎoshī de běnfèn.",
+        "arti": "Membantu siswa adalah kewajiban guru."
+      }
+    },
+    {
+      "hanzi": "承载",
+      "pinyin": "chéngzài",
+      "arti": "menopang (beban, makna)",
+      "contoh": {
+        "hanzi": "这座桥承载着很多回忆。",
+        "pinyin": "Zhè zuò qiáo chéngzài zhe hěn duō huíyì.",
+        "arti": "Jembatan ini menyimpan banyak kenangan."
+      }
+    },
+    {
+      "hanzi": "充当",
+      "pinyin": "chōngdāng",
+      "arti": "berperan sebagai",
+      "contoh": {
+        "hanzi": "他充当我们的翻译。",
+        "pinyin": "Tā chōngdāng wǒmen de fānyì.",
+        "arti": "Dia berperan sebagai penerjemah kami."
+      },
+      "audio": "kata/5145-5f53"
+    },
+    {
+      "hanzi": "担",
+      "pinyin": "dān",
+      "arti": "memanggul; menanggung",
+      "contoh": {
+        "hanzi": "他担着两桶水。",
+        "pinyin": "Tā dān zhe liǎng tǒng shuǐ.",
+        "arti": "Dia memanggul dua ember air."
+      },
+      "audio": "suku/dan1"
+    },
+    {
+      "hanzi": "负",
+      "pinyin": "fù",
+      "arti": "menanggung (tanggung jawab); kalah",
+      "contoh": {
+        "hanzi": "这件事由我负责任。",
+        "pinyin": "Zhè jiàn shì yóu wǒ fù zérèn.",
+        "arti": "Hal ini menjadi tanggung jawab saya."
+      },
+      "audio": "suku/fu4"
+    },
+    {
+      "hanzi": "负重",
+      "pinyin": "fùzhòng",
+      "arti": "membawa beban",
+      "contoh": {
+        "hanzi": "他们每天负重跑步。",
+        "pinyin": "Tāmen měitiān fùzhòng pǎobù.",
+        "arti": "Mereka lari membawa beban setiap hari."
+      }
+    },
+    {
+      "hanzi": "公关",
+      "pinyin": "gōngguān",
+      "arti": "hubungan masyarakat",
+      "contoh": {
+        "hanzi": "她在公司做公关。",
+        "pinyin": "Tā zài gōngsī zuò gōngguān.",
+        "arti": "Dia bekerja di bagian hubungan masyarakat."
+      },
+      "audio": "kata/516c-5173"
+    },
+    {
+      "hanzi": "公事",
+      "pinyin": "gōngshì",
+      "arti": "urusan dinas",
+      "contoh": {
+        "hanzi": "他出门办公事。",
+        "pinyin": "Tā chūmén bàn gōngshì.",
+        "arti": "Dia keluar untuk urusan dinas."
+      }
+    },
+    {
+      "hanzi": "后备",
+      "pinyin": "hòubèi",
+      "arti": "cadangan",
+      "contoh": {
+        "hanzi": "他是后备队员。",
+        "pinyin": "Tā shì hòubèi duìyuán.",
+        "arti": "Dia pemain cadangan."
+      }
+    },
+    {
+      "hanzi": "任",
+      "pinyin": "rèn",
+      "arti": "menjabat",
+      "contoh": {
+        "hanzi": "她任这所学校的校长。",
+        "pinyin": "Tā rèn zhè suǒ xuéxiào de xiàozhǎng.",
+        "arti": "Dia menjabat kepala sekolah ini."
+      },
+      "audio": "suku/ren4"
+    },
+    {
+      "hanzi": "事宜",
+      "pinyin": "shìyí",
+      "arti": "hal-hal yang perlu diurus",
+      "contoh": {
+        "hanzi": "会议讨论了合作事宜。",
+        "pinyin": "Huìyì tǎolùn le hézuò shìyí.",
+        "arti": "Rapat membahas hal-hal terkait kerja sama."
+      }
+    },
+    {
+      "hanzi": "置",
+      "pinyin": "zhì",
+      "arti": "menempatkan; membeli (barang rumah)",
+      "contoh": {
+        "hanzi": "他们新置了家具。",
+        "pinyin": "Tāmen xīn zhì le jiājù.",
+        "arti": "Mereka baru membeli perabot."
+      },
+      "audio": "suku/zhi4"
+    }
+  ]
+}

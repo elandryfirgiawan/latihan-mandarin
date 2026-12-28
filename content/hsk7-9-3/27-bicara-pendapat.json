@@ -1,0 +1,377 @@
+{
+  "id": "bicara-pendapat",
+  "judul": "Berbicara dan berpendapat",
+  "ringkasan": "Menyampaikan, membalas, dan berdebat.",
+  "tataBahasa": [
+    {
+      "judul": "Menyinggung dengan 及",
+      "pola": "谈及 / 提及 + topik",
+      "isi": "及 setelah kata kerja bicara berarti “sampai pada”. Dalam percakapan dipakai 谈到 atau 提到.",
+      "contoh": [
+        {
+          "hanzi": "他没有提及你。",
+          "pinyin": "Tā méi yǒu tíjí nǐ.",
+          "arti": "Dia tidak menyebutkan kamu."
+        },
+        {
+          "hanzi": "谈及家人，她笑了。",
+          "pinyin": "Tánjí jiārén, tā xiào le.",
+          "arti": "Ketika menyinggung keluarganya, dia tersenyum."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "敞开",
+      "pinyin": "chǎngkāi",
+      "arti": "membuka lebar-lebar",
+      "contoh": {
+        "hanzi": "他敞开心跟我说话。",
+        "pinyin": "Tā chǎngkāi xīn gēn wǒ shuōhuà.",
+        "arti": "Dia bicara dengan saya dengan hati terbuka."
+      },
+      "audio": "kata/655e-5f00"
+    },
+    {
+      "hanzi": "畅谈",
+      "pinyin": "chàngtán",
+      "arti": "mengobrol leluasa",
+      "contoh": {
+        "hanzi": "老朋友们畅谈了一个晚上。",
+        "pinyin": "Lǎo péngyoumen chàngtán le yí gè wǎnshang.",
+        "arti": "Teman-teman lama mengobrol leluasa semalaman."
+      },
+      "audio": "kata/7545-8c08"
+    },
+    {
+      "hanzi": "附和",
+      "pinyin": "fùhè",
+      "arti": "mengiyakan saja; membeo",
+      "contoh": {
+        "hanzi": "他没有主意，只会附和别人。",
+        "pinyin": "Tā méi yǒu zhǔyi, zhǐ huì fùhè biérén.",
+        "arti": "Dia tidak punya pendirian, hanya bisa membeo orang lain."
+      },
+      "audio": "kata/9644-548c"
+    },
+    {
+      "hanzi": "告",
+      "pinyin": "gào",
+      "arti": "memberi tahu; menggugat",
+      "contoh": {
+        "hanzi": "他把公司告了。",
+        "pinyin": "Tā bǎ gōngsī gào le.",
+        "arti": "Dia menggugat perusahaan itu."
+      },
+      "audio": "suku/gao4"
+    },
+    {
+      "hanzi": "呼唤",
+      "pinyin": "hūhuàn",
+      "arti": "memanggil-manggil",
+      "contoh": {
+        "hanzi": "妈妈呼唤着孩子的名字。",
+        "pinyin": "Māma hūhuàn zhe háizi de míngzi.",
+        "arti": "Ibu memanggil-manggil nama anaknya."
+      }
+    },
+    {
+      "hanzi": "回应",
+      "pinyin": "huíyìng",
+      "arti": "menanggapi",
+      "contoh": {
+        "hanzi": "他没有回应我的问题。",
+        "pinyin": "Tā méi yǒu huíyìng wǒ de wèntí.",
+        "arti": "Dia tidak menanggapi pertanyaan saya."
+      }
+    },
+    {
+      "hanzi": "交代",
+      "pinyin": "jiāodài",
+      "arti": "berpesan; menerangkan",
+      "contoh": {
+        "hanzi": "妈妈交代我早点儿回家。",
+        "pinyin": "Māma jiāodài wǒ zǎodiǎnr huí jiā.",
+        "arti": "Ibu berpesan agar saya pulang lebih awal."
+      },
+      "audio": "kata/4ea4-4ee3"
+    },
+    {
+      "hanzi": "来电",
+      "pinyin": "láidiàn",
+      "arti": "telepon masuk",
+      "contoh": {
+        "hanzi": "我有三个未接来电。",
+        "pinyin": "Wǒ yǒu sān gè wèi jiē láidiàn.",
+        "arti": "Saya punya tiga panggilan tak terjawab."
+      }
+    },
+    {
+      "hanzi": "试探",
+      "pinyin": "shìtan",
+      "arti": "menjajaki",
+      "contoh": {
+        "hanzi": "他用话试探我的想法。",
+        "pinyin": "Tā yòng huà shìtan wǒ de xiǎngfǎ.",
+        "arti": "Dia menjajaki pikiran saya dengan kata-kata."
+      }
+    },
+    {
+      "hanzi": "示意",
+      "pinyin": "shìyì",
+      "arti": "memberi isyarat",
+      "contoh": {
+        "hanzi": "老师示意他坐下。",
+        "pinyin": "Lǎoshī shìyì tā zuò xià.",
+        "arti": "Guru memberi isyarat agar dia duduk."
+      }
+    },
+    {
+      "hanzi": "谈及",
+      "pinyin": "tánjí",
+      "arti": "menyinggung (topik)",
+      "contoh": {
+        "hanzi": "他从来不谈及自己的家庭。",
+        "pinyin": "Tā cónglái bù tánjí zìjǐ de jiātíng.",
+        "arti": "Dia tidak pernah menyinggung soal keluarganya."
+      }
+    },
+    {
+      "hanzi": "坦言",
+      "pinyin": "tǎnyán",
+      "arti": "mengaku terus terang",
+      "contoh": {
+        "hanzi": "他坦言自己压力很大。",
+        "pinyin": "Tā tǎnyán zìjǐ yālì hěn dà.",
+        "arti": "Dia mengaku terus terang bahwa tekanannya besar."
+      }
+    },
+    {
+      "hanzi": "提及",
+      "pinyin": "tíjí",
+      "arti": "menyebutkan",
+      "contoh": {
+        "hanzi": "信中没有提及这件事。",
+        "pinyin": "Xìn zhōng méi yǒu tíjí zhè jiàn shì.",
+        "arti": "Surat itu tidak menyebutkan hal ini."
+      }
+    },
+    {
+      "hanzi": "演说",
+      "pinyin": "yǎnshuō",
+      "arti": "pidato",
+      "contoh": {
+        "hanzi": "他的演说很精彩。",
+        "pinyin": "Tā de yǎnshuō hěn jīngcǎi.",
+        "arti": "Pidatonya bagus sekali."
+      },
+      "audio": "kata/6f14-8bf4"
+    },
+    {
+      "hanzi": "议",
+      "pinyin": "yì",
+      "arti": "merundingkan",
+      "contoh": {
+        "hanzi": "这件事明天再议。",
+        "pinyin": "Zhè jiàn shì míngtiān zài yì.",
+        "arti": "Hal ini dirundingkan lagi besok."
+      },
+      "audio": "suku/yi4"
+    },
+    {
+      "hanzi": "异议",
+      "pinyin": "yìyì",
+      "arti": "keberatan",
+      "contoh": {
+        "hanzi": "对这个决定，大家没有异议。",
+        "pinyin": "Duì zhè gè juédìng, dàjiā méi yǒu yìyì.",
+        "arti": "Tidak ada yang keberatan dengan keputusan ini."
+      }
+    },
+    {
+      "hanzi": "应",
+      "pinyin": "yìng",
+      "arti": "menyahut; merespons",
+      "contoh": {
+        "hanzi": "我叫了他几声，他没应。",
+        "pinyin": "Wǒ jiào le tā jǐ shēng, tā méi yìng.",
+        "arti": "Saya memanggilnya beberapa kali, dia tidak menyahut."
+      },
+      "audio": "suku/ying4"
+    },
+    {
+      "hanzi": "转达",
+      "pinyin": "zhuǎndá",
+      "arti": "menyampaikan titipan pesan",
+      "contoh": {
+        "hanzi": "请转达我对他的感谢。",
+        "pinyin": "Qǐng zhuǎndá wǒ duì tā de gǎnxiè.",
+        "arti": "Tolong sampaikan terima kasih saya kepadanya."
+      },
+      "audio": "kata/8f6c-8fbe"
+    },
+    {
+      "hanzi": "出口成章",
+      "pinyin": "chūkǒu-chéngzhāng",
+      "arti": "fasih dan indah saat bicara",
+      "contoh": {
+        "hanzi": "他读书多，出口成章。",
+        "pinyin": "Tā dú shū duō, chūkǒu-chéngzhāng.",
+        "arti": "Dia banyak membaca, bicaranya fasih dan indah."
+      }
+    },
+    {
+      "hanzi": "沸沸扬扬",
+      "pinyin": "fèifèiyángyáng",
+      "arti": "ramai dibicarakan",
+      "contoh": {
+        "hanzi": "这件事闹得沸沸扬扬。",
+        "pinyin": "Zhè jiàn shì nào de fèifèiyángyáng.",
+        "arti": "Hal ini ramai dibicarakan."
+      }
+    },
+    {
+      "hanzi": "各抒己见",
+      "pinyin": "gèshū-jǐjiàn",
+      "arti": "masing-masing mengutarakan pendapat",
+      "contoh": {
+        "hanzi": "会上大家各抒己见。",
+        "pinyin": "Huì shang dàjiā gèshū-jǐjiàn.",
+        "arti": "Di rapat, semua mengutarakan pendapat masing-masing."
+      }
+    },
+    {
+      "hanzi": "见仁见智",
+      "pinyin": "jiànrén-jiànzhì",
+      "arti": "beda orang beda pandangan",
+      "contoh": {
+        "hanzi": "这个问题见仁见智。",
+        "pinyin": "Zhè gè wèntí jiànrén-jiànzhì.",
+        "arti": "Soal ini beda orang beda pandangan."
+      }
+    },
+    {
+      "hanzi": "夸夸其谈",
+      "pinyin": "kuākuā-qítán",
+      "arti": "omong besar",
+      "contoh": {
+        "hanzi": "他只会夸夸其谈。",
+        "pinyin": "Tā zhǐ huì kuākuā-qítán.",
+        "arti": "Dia hanya bisa omong besar."
+      }
+    },
+    {
+      "hanzi": "理直气壮",
+      "pinyin": "lǐzhí-qìzhuàng",
+      "arti": "yakin karena merasa benar",
+      "contoh": {
+        "hanzi": "他理直气壮地回答了老师。",
+        "pinyin": "Tā lǐzhí-qìzhuàng de huídá le lǎoshī.",
+        "arti": "Dia menjawab guru dengan yakin karena merasa benar."
+      },
+      "audio": "kata/7406-76f4-6c14-58ee"
+    },
+    {
+      "hanzi": "马后炮",
+      "pinyin": "mǎhòupào",
+      "arti": "komentar sesudah kejadian",
+      "contoh": {
+        "hanzi": "事情都结束了，你别放马后炮。",
+        "pinyin": "Shìqing dōu jiéshù le, nǐ bié fàng mǎhòupào.",
+        "arti": "Semua sudah selesai, jangan baru berkomentar sekarang."
+      }
+    },
+    {
+      "hanzi": "面红耳赤",
+      "pinyin": "miànhóng-ěrchì",
+      "arti": "merah padam mukanya",
+      "contoh": {
+        "hanzi": "两个人吵得面红耳赤。",
+        "pinyin": "Liǎng gè rén chǎo de miànhóng-ěrchì.",
+        "arti": "Keduanya bertengkar sampai merah padam mukanya."
+      }
+    },
+    {
+      "hanzi": "实话实说",
+      "pinyin": "shíhuà-shíshuō",
+      "arti": "bicara apa adanya",
+      "contoh": {
+        "hanzi": "你就实话实说吧。",
+        "pinyin": "Nǐ jiù shíhuà-shíshuō ba.",
+        "arti": "Bicaralah apa adanya."
+      }
+    },
+    {
+      "hanzi": "头头是道",
+      "pinyin": "tóutóu-shìdào",
+      "arti": "runtut dan masuk akal",
+      "contoh": {
+        "hanzi": "他说得头头是道。",
+        "pinyin": "Tā shuō de tóutóu-shìdào.",
+        "arti": "Dia bicara runtut dan masuk akal."
+      }
+    },
+    {
+      "hanzi": "脱口而出",
+      "pinyin": "tuōkǒu'érchū",
+      "arti": "terlontar begitu saja",
+      "contoh": {
+        "hanzi": "答案从他嘴里脱口而出。",
+        "pinyin": "Dá'àn cóng tā zuǐ li tuōkǒu'érchū.",
+        "arti": "Jawaban terlontar begitu saja dari mulutnya."
+      }
+    },
+    {
+      "hanzi": "异口同声",
+      "pinyin": "yìkǒu-tóngshēng",
+      "arti": "serempak berkata",
+      "contoh": {
+        "hanzi": "学生们异口同声地说：“好！”",
+        "pinyin": "Xuéshengmen yìkǒu-tóngshēng de shuō: “Hǎo!”",
+        "arti": "Para siswa serempak berkata, “Baik!”"
+      }
+    },
+    {
+      "hanzi": "抑扬顿挫",
+      "pinyin": "yìyáng-dùncuò",
+      "arti": "bernada naik turun (suara)",
+      "contoh": {
+        "hanzi": "她读诗抑扬顿挫。",
+        "pinyin": "Tā dú shī yìyáng-dùncuò.",
+        "arti": "Dia membaca puisi dengan nada naik turun."
+      }
+    },
+    {
+      "hanzi": "引经据典",
+      "pinyin": "yǐnjīng-jùdiǎn",
+      "arti": "mengutip kitab klasik",
+      "contoh": {
+        "hanzi": "他写文章喜欢引经据典。",
+        "pinyin": "Tā xiě wénzhāng xǐhuan yǐnjīng-jùdiǎn.",
+        "arti": "Dia suka mengutip kitab klasik dalam tulisannya."
+      }
+    },
+    {
+      "hanzi": "针锋相对",
+      "pinyin": "zhēnfēng-xiāngduì",
+      "arti": "saling membalas tajam",
+      "contoh": {
+        "hanzi": "两个队员针锋相对，谁也不让谁。",
+        "pinyin": "Liǎng gè duìyuán zhēnfēng-xiāngduì, shéi yě bú ràng shéi.",
+        "arti": "Kedua anggota tim saling membalas tajam, tidak ada yang mengalah."
+      }
+    },
+    {
+      "hanzi": "指手画脚",
+      "pinyin": "zhǐshǒu-huàjiǎo",
+      "arti": "asal menyuruh dan mengkritik",
+      "contoh": {
+        "hanzi": "他总对别人指手画脚。",
+        "pinyin": "Tā zǒng duì biérén zhǐshǒu-huàjiǎo.",
+        "arti": "Dia selalu menyuruh dan mengkritik orang lain."
+      },
+      "audio": "kata/6307-624b-753b-811a"
+    }
+  ]
+}

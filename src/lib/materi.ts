@@ -56,6 +56,11 @@ export const semuaTingkat: Tingkat[] = [
     nama: 'HSK 7–9 bagian 2',
     pengantar: '1.955 kata tentang hukum, pemerintahan, ekonomi, pekerjaan, ilmu pengetahuan, sejarah, media, dan sikap moral. Contoh kalimatnya hanya memakai huruf dari HSK 1 sampai HSK 6, bagian 1, dan bagian ini.',
   },
+  {
+    id: 'hsk7-9-3',
+    nama: 'HSK 7–9 bagian 3',
+    pengantar: '1.764 kata terakhir: kata hubung, kata abstrak, ungkapan percakapan, bahasa tulis, dan idiom empat huruf. Contoh kalimatnya memakai huruf dari seluruh silabus HSK.',
+  },
 ].map((t) => ({ ...t, pelajaran: baca(t.id) }));
 
 export const langkahTingkat = (t: Tingkat): Langkah[] =>

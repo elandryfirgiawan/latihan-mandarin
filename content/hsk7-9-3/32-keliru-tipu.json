@@ -1,0 +1,349 @@
+{
+  "id": "keliru-tipu",
+  "judul": "Keliru dan menipu",
+  "ringkasan": "Salah kaprah, dibesar-besarkan, dan dibohongi.",
+  "tataBahasa": [
+    {
+      "judul": "Mengira dengan 以为",
+      "pola": "以为 + dugaan yang salah",
+      "isi": "以为 dipakai saat dugaan ternyata keliru. Untuk pendapat yang diyakini, pakai 认为.",
+      "contoh": [
+        {
+          "hanzi": "我以为今天是周日。",
+          "pinyin": "Wǒ yǐwéi jīntiān shì zhōurì.",
+          "arti": "Saya kira hari ini Minggu."
+        },
+        {
+          "hanzi": "他以为我是老师。",
+          "pinyin": "Tā yǐwéi wǒ shì lǎoshī.",
+          "arti": "Dia mengira saya guru."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "错觉",
+      "pinyin": "cuòjué",
+      "arti": "ilusi",
+      "contoh": {
+        "hanzi": "这只是你的错觉。",
+        "pinyin": "Zhè zhǐ shì nǐ de cuòjué.",
+        "arti": "Ini hanya ilusimu."
+      }
+    },
+    {
+      "hanzi": "错位",
+      "pinyin": "cuòwèi",
+      "arti": "bergeser dari tempatnya",
+      "contoh": {
+        "hanzi": "他的骨头错位了。",
+        "pinyin": "Tā de gǔtou cuòwèi le.",
+        "arti": "Tulangnya bergeser."
+      }
+    },
+    {
+      "hanzi": "低估",
+      "pinyin": "dīgū",
+      "arti": "meremehkan (kemampuan)",
+      "contoh": {
+        "hanzi": "别低估了你的对手。",
+        "pinyin": "Bié dīgū le nǐ de duìshǒu.",
+        "arti": "Jangan meremehkan lawanmu."
+      }
+    },
+    {
+      "hanzi": "颠倒",
+      "pinyin": "diāndǎo",
+      "arti": "terbalik",
+      "contoh": {
+        "hanzi": "这两个字的顺序颠倒了。",
+        "pinyin": "Zhè liǎng gè zì de shùnxù diāndǎo le.",
+        "arti": "Urutan kedua huruf ini terbalik."
+      },
+      "audio": "kata/98a0-5012"
+    },
+    {
+      "hanzi": "颠倒黑白",
+      "pinyin": "diāndǎo-hēibái",
+      "arti": "memutarbalikkan fakta",
+      "contoh": {
+        "hanzi": "他这样说是颠倒黑白。",
+        "pinyin": "Tā zhèyàng shuō shì diāndǎo-hēibái.",
+        "arti": "Dia berkata begitu memutarbalikkan fakta."
+      }
+    },
+    {
+      "hanzi": "断章取义",
+      "pinyin": "duànzhāng-qǔyì",
+      "arti": "mengutip sepotong-sepotong",
+      "contoh": {
+        "hanzi": "记者不能断章取义。",
+        "pinyin": "Jìzhě bù néng duànzhāng-qǔyì.",
+        "arti": "Wartawan tidak boleh mengutip sepotong-sepotong."
+      }
+    },
+    {
+      "hanzi": "多心",
+      "pinyin": "duōxīn",
+      "arti": "terlalu curiga",
+      "contoh": {
+        "hanzi": "你别多心，我没有别的意思。",
+        "pinyin": "Nǐ bié duōxīn, wǒ méi yǒu bié de yìsi.",
+        "arti": "Jangan terlalu curiga, saya tidak punya maksud lain."
+      }
+    },
+    {
+      "hanzi": "荒谬",
+      "pinyin": "huāngmiù",
+      "arti": "tidak masuk nalar",
+      "contoh": {
+        "hanzi": "这种说法太荒谬了。",
+        "pinyin": "Zhè zhǒng shuōfǎ tài huāngmiù le.",
+        "arti": "Pernyataan ini sungguh tidak masuk nalar."
+      },
+      "audio": "kata/8352-8c2c"
+    },
+    {
+      "hanzi": "荒唐",
+      "pinyin": "huāngtáng",
+      "arti": "gila-gilaan; absurd",
+      "contoh": {
+        "hanzi": "他做了一件荒唐的事。",
+        "pinyin": "Tā zuò le yí jiàn huāngtáng de shì.",
+        "arti": "Dia melakukan hal yang absurd."
+      },
+      "audio": "kata/8352-5510"
+    },
+    {
+      "hanzi": "混淆",
+      "pinyin": "hùnxiáo",
+      "arti": "mencampuradukkan",
+      "contoh": {
+        "hanzi": "这两个字很容易混淆。",
+        "pinyin": "Zhè liǎng gè zì hěn róngyì hùnxiáo.",
+        "arti": "Kedua huruf ini mudah tertukar."
+      },
+      "audio": "kata/6df7-6dc6"
+    },
+    {
+      "hanzi": "矫正",
+      "pinyin": "jiǎozhèng",
+      "arti": "meluruskan (gigi, postur)",
+      "contoh": {
+        "hanzi": "她正在矫正牙齿。",
+        "pinyin": "Tā zhèngzài jiǎozhèng yáchǐ.",
+        "arti": "Dia sedang meluruskan giginya."
+      }
+    },
+    {
+      "hanzi": "夸大",
+      "pinyin": "kuādà",
+      "arti": "membesar-besarkan",
+      "contoh": {
+        "hanzi": "广告夸大了药的作用。",
+        "pinyin": "Guǎnggào kuādà le yào de zuòyòng.",
+        "arti": "Iklan membesar-besarkan khasiat obat."
+      }
+    },
+    {
+      "hanzi": "离谱儿",
+      "pinyin": "lípǔr",
+      "arti": "kelewat batas; ngawur",
+      "contoh": {
+        "hanzi": "这个价钱太离谱儿了。",
+        "pinyin": "Zhè gè jiàqián tài lípǔr le.",
+        "arti": "Harga ini kelewat batas."
+      }
+    },
+    {
+      "hanzi": "莫名其妙",
+      "pinyin": "mòmíngqímiào",
+      "arti": "tidak jelas sebabnya; aneh",
+      "contoh": {
+        "hanzi": "他莫名其妙地生气了。",
+        "pinyin": "Tā mòmíngqímiào de shēngqì le.",
+        "arti": "Dia marah tanpa sebab yang jelas."
+      },
+      "audio": "kata/83ab-540d-5176-5999"
+    },
+    {
+      "hanzi": "扭曲",
+      "pinyin": "niǔqū",
+      "arti": "memelintir; bengkok",
+      "contoh": {
+        "hanzi": "他扭曲了我的意思。",
+        "pinyin": "Tā niǔqū le wǒ de yìsi.",
+        "arti": "Dia memelintir maksud saya."
+      }
+    },
+    {
+      "hanzi": "偏离",
+      "pinyin": "piānlí",
+      "arti": "menyimpang dari jalur",
+      "contoh": {
+        "hanzi": "船偏离了方向。",
+        "pinyin": "Chuán piānlí le fāngxiàng.",
+        "arti": "Kapal menyimpang dari arahnya."
+      }
+    },
+    {
+      "hanzi": "是非",
+      "pinyin": "shìfēi",
+      "arti": "benar dan salah; gosip",
+      "contoh": {
+        "hanzi": "他不喜欢谈别人的是非。",
+        "pinyin": "Tā bù xǐhuan tán biérén de shìfēi.",
+        "arti": "Dia tidak suka membicarakan gosip orang."
+      },
+      "audio": "kata/662f-975e"
+    },
+    {
+      "hanzi": "歪曲",
+      "pinyin": "wāiqū",
+      "arti": "mendistorsi",
+      "contoh": {
+        "hanzi": "他们歪曲了历史。",
+        "pinyin": "Tāmen wāiqū le lìshǐ.",
+        "arti": "Mereka mendistorsi sejarah."
+      },
+      "audio": "kata/6b6a-66f2"
+    },
+    {
+      "hanzi": "修正",
+      "pinyin": "xiūzhèng",
+      "arti": "mengoreksi",
+      "contoh": {
+        "hanzi": "我们修正了报告里的错误。",
+        "pinyin": "Wǒmen xiūzhèng le bàogào li de cuòwù.",
+        "arti": "Kami mengoreksi kesalahan di laporan."
+      },
+      "audio": "kata/4fee-6b63"
+    },
+    {
+      "hanzi": "遗漏",
+      "pinyin": "yílòu",
+      "arti": "kelewatan; ada yang tertinggal",
+      "contoh": {
+        "hanzi": "名单上遗漏了他的名字。",
+        "pinyin": "Míngdān shang yílòu le tā de míngzi.",
+        "arti": "Namanya kelewatan di daftar."
+      }
+    },
+    {
+      "hanzi": "编造",
+      "pinyin": "biānzào",
+      "arti": "mengarang-ngarang",
+      "contoh": {
+        "hanzi": "他编造了一个故事骗我们。",
+        "pinyin": "Tā biānzào le yí gè gùshi piàn wǒmen.",
+        "arti": "Dia mengarang-ngarang cerita untuk menipu kami."
+      }
+    },
+    {
+      "hanzi": "标榜",
+      "pinyin": "biāobǎng",
+      "arti": "mengklaim diri",
+      "contoh": {
+        "hanzi": "他标榜自己是专家。",
+        "pinyin": "Tā biāobǎng zìjǐ shì zhuānjiā.",
+        "arti": "Dia mengklaim dirinya ahli."
+      }
+    },
+    {
+      "hanzi": "放水",
+      "pinyin": "fàngshuǐ",
+      "arti": "sengaja mengalah; mengalirkan air",
+      "contoh": {
+        "hanzi": "有人说他们比赛时放水。",
+        "pinyin": "Yǒurén shuō tāmen bǐsài shí fàngshuǐ.",
+        "arti": "Ada yang bilang mereka sengaja mengalah waktu bertanding."
+      }
+    },
+    {
+      "hanzi": "哄",
+      "pinyin": "hǒng",
+      "arti": "membujuk (anak); mengibuli",
+      "contoh": {
+        "hanzi": "妈妈在哄孩子睡觉。",
+        "pinyin": "Māma zài hǒng háizi shuìjiào.",
+        "arti": "Ibu sedang membujuk anaknya tidur."
+      },
+      "audio": "suku/hong3"
+    },
+    {
+      "hanzi": "可疑",
+      "pinyin": "kěyí",
+      "arti": "mencurigakan",
+      "contoh": {
+        "hanzi": "门口有一个可疑的人。",
+        "pinyin": "Ménkǒu yǒu yí gè kěyí de rén.",
+        "arti": "Di pintu ada orang yang mencurigakan."
+      }
+    },
+    {
+      "hanzi": "瞒",
+      "pinyin": "mán",
+      "arti": "menutup-nutupi",
+      "contoh": {
+        "hanzi": "你别瞒我，说真话吧。",
+        "pinyin": "Nǐ bié mán wǒ, shuō zhēnhuà ba.",
+        "arti": "Jangan menutup-nutupi dari saya, bicaralah jujur."
+      },
+      "audio": "suku/man2"
+    },
+    {
+      "hanzi": "蒙",
+      "pinyin": "mēng",
+      "arti": "menebak asal; menipu",
+      "contoh": {
+        "hanzi": "这道题我是蒙对的。",
+        "pinyin": "Zhè dào tí wǒ shì mēng duì de.",
+        "arti": "Soal ini saya jawab benar karena menebak asal."
+      },
+      "audio": "suku/meng1"
+    },
+    {
+      "hanzi": "耍",
+      "pinyin": "shuǎ",
+      "arti": "bermain; mempermainkan",
+      "contoh": {
+        "hanzi": "你别耍我了！",
+        "pinyin": "Nǐ bié shuǎ wǒ le!",
+        "arti": "Jangan mempermainkan saya!"
+      },
+      "audio": "suku/shua3"
+    },
+    {
+      "hanzi": "耍赖",
+      "pinyin": "shuǎlài",
+      "arti": "curang; tidak mau mengaku kalah",
+      "contoh": {
+        "hanzi": "输了就是输了，别耍赖。",
+        "pinyin": "Shū le jiù shì shū le, bié shuǎlài.",
+        "arti": "Kalah ya kalah, jangan curang."
+      }
+    },
+    {
+      "hanzi": "算计",
+      "pinyin": "suànjì",
+      "arti": "bersiasat menjatuhkan",
+      "contoh": {
+        "hanzi": "他总想算计别人。",
+        "pinyin": "Tā zǒng xiǎng suànjì biérén.",
+        "arti": "Dia selalu ingin bersiasat menjatuhkan orang."
+      }
+    },
+    {
+      "hanzi": "玩弄",
+      "pinyin": "wánnòng",
+      "arti": "memainkan perasaan",
+      "contoh": {
+        "hanzi": "不要玩弄别人的感情。",
+        "pinyin": "Bú yào wánnòng biérén de gǎnqíng.",
+        "arti": "Jangan memainkan perasaan orang."
+      },
+      "audio": "kata/73a9-5f04"
+    }
+  ]
+}

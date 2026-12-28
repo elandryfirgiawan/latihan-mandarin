@@ -1,0 +1,312 @@
+{
+  "id": "sebutan-orang",
+  "judul": "Sebutan untuk orang",
+  "ringkasan": "Usia, keluarga, dan peran.",
+  "tataBahasa": [
+    {
+      "judul": "Sebutan pihak dengan 方",
+      "pola": "男方 / 女方 / 对方 / 双方",
+      "isi": "方 berarti pihak dalam pernikahan, perundingan, atau pertandingan.",
+      "contoh": [
+        {
+          "hanzi": "双方都同意了。",
+          "pinyin": "Shuāngfāng dōu tóngyì le.",
+          "arti": "Kedua pihak sudah setuju."
+        },
+        {
+          "hanzi": "女方的家人很热情。",
+          "pinyin": "Nǚfāng de jiārén hěn rèqíng.",
+          "arti": "Keluarga pihak wanita sangat ramah."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "常人",
+      "pinyin": "chángrén",
+      "arti": "orang kebanyakan",
+      "contoh": {
+        "hanzi": "他的记忆力超过常人。",
+        "pinyin": "Tā de jìyìlì chāoguò chángrén.",
+        "arti": "Daya ingatnya melebihi orang kebanyakan."
+      }
+    },
+    {
+      "hanzi": "成家",
+      "pinyin": "chéngjiā",
+      "arti": "menikah dan berkeluarga",
+      "contoh": {
+        "hanzi": "他三十岁才成家。",
+        "pinyin": "Tā sānshí suì cái chéngjiā.",
+        "arti": "Dia baru berkeluarga pada umur tiga puluh."
+      }
+    },
+    {
+      "hanzi": "出身",
+      "pinyin": "chūshēn",
+      "arti": "latar belakang keluarga",
+      "contoh": {
+        "hanzi": "他出身于农民家庭。",
+        "pinyin": "Tā chūshēn yú nóngmín jiātíng.",
+        "arti": "Dia berasal dari keluarga petani."
+      },
+      "audio": "kata/51fa-8eab"
+    },
+    {
+      "hanzi": "绰号",
+      "pinyin": "chuòhào",
+      "arti": "nama julukan",
+      "contoh": {
+        "hanzi": "他的绰号是“小胖子”。",
+        "pinyin": "Tā de chuòhào shì “Xiǎo pàngzi”.",
+        "arti": "Nama julukannya “si gendut kecil”."
+      }
+    },
+    {
+      "hanzi": "单身",
+      "pinyin": "dānshēn",
+      "arti": "lajang",
+      "contoh": {
+        "hanzi": "他现在还是单身。",
+        "pinyin": "Tā xiànzài hái shì dānshēn.",
+        "arti": "Sekarang dia masih lajang."
+      }
+    },
+    {
+      "hanzi": "独",
+      "pinyin": "dú",
+      "arti": "sendirian; tunggal",
+      "contoh": {
+        "hanzi": "她是家里的独生女。",
+        "pinyin": "Tā shì jiāli de dú shēng nǚ.",
+        "arti": "Dia anak perempuan tunggal di keluarganya."
+      },
+      "audio": "suku/du2"
+    },
+    {
+      "hanzi": "独身",
+      "pinyin": "dúshēn",
+      "arti": "hidup membujang",
+      "contoh": {
+        "hanzi": "他决定一辈子独身。",
+        "pinyin": "Tā juédìng yíbèizi dúshēn.",
+        "arti": "Dia memutuskan membujang seumur hidup."
+      }
+    },
+    {
+      "hanzi": "疯子",
+      "pinyin": "fēngzi",
+      "arti": "orang gila",
+      "contoh": {
+        "hanzi": "他开车像个疯子。",
+        "pinyin": "Tā kāichē xiàng gè fēngzi.",
+        "arti": "Dia menyetir seperti orang gila."
+      },
+      "audio": "kata/75af-5b50"
+    },
+    {
+      "hanzi": "高龄",
+      "pinyin": "gāolíng",
+      "arti": "usia lanjut",
+      "contoh": {
+        "hanzi": "奶奶已经九十高龄了。",
+        "pinyin": "Nǎinai yǐjīng jiǔshí gāolíng le.",
+        "arti": "Nenek sudah berusia sembilan puluh tahun."
+      }
+    },
+    {
+      "hanzi": "管家",
+      "pinyin": "guǎnjiā",
+      "arti": "pengurus rumah tangga",
+      "contoh": {
+        "hanzi": "他家请了一位管家。",
+        "pinyin": "Tā jiā qǐng le yí wèi guǎnjiā.",
+        "arti": "Keluarganya mempekerjakan seorang pengurus rumah."
+      }
+    },
+    {
+      "hanzi": "家伙",
+      "pinyin": "jiāhuo",
+      "arti": "orang itu (kasar atau akrab); alat",
+      "contoh": {
+        "hanzi": "你这个家伙又迟到了！",
+        "pinyin": "Nǐ zhè gè jiāhuo yòu chídào le!",
+        "arti": "Kamu ini terlambat lagi!"
+      },
+      "audio": "kata/5bb6-4f19"
+    },
+    {
+      "hanzi": "间谍",
+      "pinyin": "jiàndié",
+      "arti": "mata-mata",
+      "contoh": {
+        "hanzi": "电影里的她是间谍。",
+        "pinyin": "Diànyǐng li de tā shì jiàndié.",
+        "arti": "Dalam film itu dia seorang mata-mata."
+      }
+    },
+    {
+      "hanzi": "君子",
+      "pinyin": "jūnzǐ",
+      "arti": "orang berbudi luhur",
+      "contoh": {
+        "hanzi": "君子说话算话。",
+        "pinyin": "Jūnzǐ shuōhuà suànhuà.",
+        "arti": "Orang berbudi menepati ucapannya."
+      }
+    },
+    {
+      "hanzi": "老大",
+      "pinyin": "lǎodà",
+      "arti": "anak sulung; bos",
+      "contoh": {
+        "hanzi": "他是家里的老大。",
+        "pinyin": "Tā shì jiāli de lǎodà.",
+        "arti": "Dia anak sulung di keluarganya."
+      }
+    },
+    {
+      "hanzi": "老人家",
+      "pinyin": "lǎorenjia",
+      "arti": "sebutan hormat untuk orang tua",
+      "contoh": {
+        "hanzi": "老人家，您请坐。",
+        "pinyin": "Lǎorenjia, nín qǐng zuò.",
+        "arti": "Silakan duduk, Bapak."
+      },
+      "audio": "kata/8001-4eba-5bb6"
+    },
+    {
+      "hanzi": "蜜月",
+      "pinyin": "mìyuè",
+      "arti": "bulan madu",
+      "contoh": {
+        "hanzi": "他们去海边度蜜月了。",
+        "pinyin": "Tāmen qù hǎibiān dù mìyuè le.",
+        "arti": "Mereka berbulan madu di pantai."
+      }
+    },
+    {
+      "hanzi": "男方",
+      "pinyin": "nánfāng",
+      "arti": "pihak pria",
+      "contoh": {
+        "hanzi": "男方的父母很喜欢她。",
+        "pinyin": "Nánfāng de fùmǔ hěn xǐhuan tā.",
+        "arti": "Orang tua pihak pria sangat menyukainya."
+      }
+    },
+    {
+      "hanzi": "年迈",
+      "pinyin": "niánmài",
+      "arti": "lanjut usia",
+      "contoh": {
+        "hanzi": "他要照顾年迈的父母。",
+        "pinyin": "Tā yào zhàogù niánmài de fùmǔ.",
+        "arti": "Dia harus merawat orang tuanya yang lanjut usia."
+      }
+    },
+    {
+      "hanzi": "女方",
+      "pinyin": "nǚfāng",
+      "arti": "pihak wanita",
+      "contoh": {
+        "hanzi": "婚礼在女方家举行。",
+        "pinyin": "Hūnlǐ zài nǚfāng jiā jǔxíng.",
+        "arti": "Pernikahan diadakan di rumah pihak wanita."
+      }
+    },
+    {
+      "hanzi": "旁人",
+      "pinyin": "pángrén",
+      "arti": "orang lain di sekitar",
+      "contoh": {
+        "hanzi": "他从不在乎旁人的看法。",
+        "pinyin": "Tā cóng bú zàihu pángrén de kànfǎ.",
+        "arti": "Dia tidak pernah peduli pandangan orang di sekitarnya."
+      }
+    },
+    {
+      "hanzi": "人选",
+      "pinyin": "rénxuǎn",
+      "arti": "calon yang dipilih",
+      "contoh": {
+        "hanzi": "经理的人选已经定了。",
+        "pinyin": "Jīnglǐ de rénxuǎn yǐjīng dìng le.",
+        "arti": "Calon manajer sudah ditentukan."
+      }
+    },
+    {
+      "hanzi": "世人",
+      "pinyin": "shìrén",
+      "arti": "orang sedunia",
+      "contoh": {
+        "hanzi": "他的发现让世人吃惊。",
+        "pinyin": "Tā de fāxiàn ràng shìrén chījīng.",
+        "arti": "Penemuannya mengejutkan orang sedunia."
+      }
+    },
+    {
+      "hanzi": "土生土长",
+      "pinyin": "tǔshēng-tǔzhǎng",
+      "arti": "asli lahir dan besar di sana",
+      "contoh": {
+        "hanzi": "他是土生土长的北京人。",
+        "pinyin": "Tā shì tǔshēng-tǔzhǎng de Běijīngrén.",
+        "arti": "Dia asli lahir dan besar di Beijing."
+      }
+    },
+    {
+      "hanzi": "外号",
+      "pinyin": "wàihào",
+      "arti": "panggilan olok-olok",
+      "contoh": {
+        "hanzi": "同学们给他起了个外号。",
+        "pinyin": "Tóngxuémen gěi tā qǐ le gè wàihào.",
+        "arti": "Teman-teman sekelas memberinya panggilan olok-olok."
+      }
+    },
+    {
+      "hanzi": "小人",
+      "pinyin": "xiǎorén",
+      "arti": "orang licik",
+      "contoh": {
+        "hanzi": "他是个小人，别相信他。",
+        "pinyin": "Tā shì gè xiǎorén, bié xiāngxìn tā.",
+        "arti": "Dia orang licik, jangan percaya padanya."
+      }
+    },
+    {
+      "hanzi": "新手",
+      "pinyin": "xīnshǒu",
+      "arti": "pemula",
+      "contoh": {
+        "hanzi": "我是开车的新手。",
+        "pinyin": "Wǒ shì kāichē de xīnshǒu.",
+        "arti": "Saya pemula dalam menyetir."
+      }
+    },
+    {
+      "hanzi": "异性",
+      "pinyin": "yìxìng",
+      "arti": "lawan jenis",
+      "contoh": {
+        "hanzi": "他跟异性说话会脸红。",
+        "pinyin": "Tā gēn yìxìng shuōhuà huì liǎn hóng.",
+        "arti": "Mukanya merah kalau bicara dengan lawan jenis."
+      }
+    },
+    {
+      "hanzi": "子弟",
+      "pinyin": "zǐdì",
+      "arti": "anak-anak muda (keluarga)",
+      "contoh": {
+        "hanzi": "这所学校为农民子弟服务。",
+        "pinyin": "Zhè suǒ xuéxiào wèi nóngmín zǐdì fúwù.",
+        "arti": "Sekolah ini melayani anak-anak petani."
+      },
+      "audio": "kata/5b50-5f1f"
+    }
+  ]
+}

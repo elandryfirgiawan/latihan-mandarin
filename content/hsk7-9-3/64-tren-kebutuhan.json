@@ -1,0 +1,354 @@
+{
+  "id": "tren-kebutuhan",
+  "judul": "Tren, kebiasaan, dan kebutuhan",
+  "ringkasan": "Selera, adat, serta urusan harian.",
+  "tataBahasa": [
+    {
+      "judul": "Terbiasa dengan 惯",
+      "pola": "kata kerja + 惯 + 了",
+      "isi": "惯 setelah kata kerja berarti sudah terbiasa. Bentuk ingkarnya memakai 不: 吃不惯, 住不惯.",
+      "contoh": [
+        {
+          "hanzi": "我住惯了这里。",
+          "pinyin": "Wǒ zhù guàn le zhèlǐ.",
+          "arti": "Saya sudah terbiasa tinggal di sini."
+        },
+        {
+          "hanzi": "他吃不惯辣的。",
+          "pinyin": "Tā chī bú guàn là de.",
+          "arti": "Dia tidak terbiasa makan pedas."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "风流",
+      "pinyin": "fēngliú",
+      "arti": "berbakat dan bebas; suka merayu",
+      "contoh": {
+        "hanzi": "他年轻时很风流。",
+        "pinyin": "Tā niánqīng shí hěn fēngliú.",
+        "arti": "Waktu muda dia suka merayu."
+      }
+    },
+    {
+      "hanzi": "风气",
+      "pinyin": "fēngqì",
+      "arti": "kebiasaan sosial",
+      "contoh": {
+        "hanzi": "学校的学习风气很好。",
+        "pinyin": "Xuéxiào de xuéxí fēngqì hěn hǎo.",
+        "arti": "Kebiasaan belajar di sekolah ini bagus."
+      },
+      "audio": "kata/98ce-6c14"
+    },
+    {
+      "hanzi": "风尚",
+      "pinyin": "fēngshàng",
+      "arti": "gaya yang sedang berlaku",
+      "contoh": {
+        "hanzi": "环保成了一种新风尚。",
+        "pinyin": "Huánbǎo chéng le yì zhǒng xīn fēngshàng.",
+        "arti": "Ramah lingkungan menjadi gaya baru."
+      },
+      "audio": "kata/98ce-5c1a"
+    },
+    {
+      "hanzi": "惯",
+      "pinyin": "guàn",
+      "arti": "terbiasa; memanjakan",
+      "contoh": {
+        "hanzi": "他吃惯了辣的菜。",
+        "pinyin": "Tā chī guàn le là de cài.",
+        "arti": "Dia sudah terbiasa makan pedas."
+      },
+      "audio": "suku/guan4"
+    },
+    {
+      "hanzi": "惯例",
+      "pinyin": "guànlì",
+      "arti": "kelaziman",
+      "contoh": {
+        "hanzi": "按照惯例，会议周一开。",
+        "pinyin": "Ànzhào guànlì, huìyì zhōuyī kāi.",
+        "arti": "Menurut kelaziman, rapat diadakan hari Senin."
+      },
+      "audio": "kata/60ef-4f8b"
+    },
+    {
+      "hanzi": "花样",
+      "pinyin": "huāyàng",
+      "arti": "corak; variasi",
+      "contoh": {
+        "hanzi": "妈妈每天变着花样做饭。",
+        "pinyin": "Māma měitiān biàn zhe huāyàng zuò fàn.",
+        "arti": "Setiap hari Ibu memasak dengan variasi baru."
+      },
+      "audio": "kata/82b1-6837"
+    },
+    {
+      "hanzi": "冷门",
+      "pinyin": "lěngmén",
+      "arti": "kurang diminati",
+      "contoh": {
+        "hanzi": "他学的是冷门专业。",
+        "pinyin": "Tā xué de shì lěngmén zhuānyè.",
+        "arti": "Dia mengambil jurusan yang kurang diminati."
+      }
+    },
+    {
+      "hanzi": "流派",
+      "pinyin": "liúpài",
+      "arti": "aliran (seni)",
+      "contoh": {
+        "hanzi": "京剧有很多流派。",
+        "pinyin": "Jīngjù yǒu hěn duō liúpài.",
+        "arti": "Opera Beijing punya banyak aliran."
+      }
+    },
+    {
+      "hanzi": "派别",
+      "pinyin": "pàibié",
+      "arti": "golongan; faksi",
+      "contoh": {
+        "hanzi": "这个组织里有不同派别。",
+        "pinyin": "Zhè gè zǔzhī li yǒu bùtóng pàibié.",
+        "arti": "Di organisasi ini ada berbagai golongan."
+      },
+      "audio": "kata/6d3e-522b"
+    },
+    {
+      "hanzi": "品位",
+      "pinyin": "pǐnwèi",
+      "arti": "cita rasa; selera",
+      "contoh": {
+        "hanzi": "她穿衣服很有品位。",
+        "pinyin": "Tā chuān yīfu hěn yǒu pǐnwèi.",
+        "arti": "Dia punya selera berpakaian yang bagus."
+      }
+    },
+    {
+      "hanzi": "品味",
+      "pinyin": "pǐnwèi",
+      "arti": "mencicipi dan menikmati",
+      "contoh": {
+        "hanzi": "他坐在那里品味咖啡。",
+        "pinyin": "Tā zuò zài nàlǐ pǐnwèi kāfēi.",
+        "arti": "Dia duduk di sana menikmati kopi."
+      }
+    },
+    {
+      "hanzi": "热潮",
+      "pinyin": "rècháo",
+      "arti": "demam (tren)",
+      "contoh": {
+        "hanzi": "全国出现了学中文的热潮。",
+        "pinyin": "Quánguó chūxiàn le xué Zhōngwén de rècháo.",
+        "arti": "Di seluruh negeri muncul demam belajar bahasa Mandarin."
+      },
+      "audio": "kata/70ed-6f6e"
+    },
+    {
+      "hanzi": "时髦",
+      "pinyin": "shímáo",
+      "arti": "modis",
+      "contoh": {
+        "hanzi": "她的发型很时髦。",
+        "pinyin": "Tā de fàxíng hěn shímáo.",
+        "arti": "Gaya rambutnya modis."
+      },
+      "audio": "kata/65f6-9ae6"
+    },
+    {
+      "hanzi": "俗",
+      "pinyin": "sú",
+      "arti": "norak; umum",
+      "contoh": {
+        "hanzi": "这件衣服的颜色有点儿俗。",
+        "pinyin": "Zhè jiàn yīfu de yánsè yǒudiǎnr sú.",
+        "arti": "Warna baju ini agak norak."
+      },
+      "audio": "suku/su2"
+    },
+    {
+      "hanzi": "沿用",
+      "pinyin": "yányòng",
+      "arti": "tetap memakai (yang lama)",
+      "contoh": {
+        "hanzi": "我们沿用了以前的办法。",
+        "pinyin": "Wǒmen yányòng le yǐqián de bànfǎ.",
+        "arti": "Kami tetap memakai cara yang dulu."
+      }
+    },
+    {
+      "hanzi": "约定俗成",
+      "pinyin": "yuēdìng-súchéng",
+      "arti": "berlaku karena kesepakatan umum",
+      "contoh": {
+        "hanzi": "这是大家约定俗成的规矩。",
+        "pinyin": "Zhè shì dàjiā yuēdìng-súchéng de guīju.",
+        "arti": "Ini aturan yang berlaku karena kesepakatan umum."
+      }
+    },
+    {
+      "hanzi": "正宗",
+      "pinyin": "zhèngzōng",
+      "arti": "autentik",
+      "contoh": {
+        "hanzi": "这家店的北京烤鸭很正宗。",
+        "pinyin": "Zhè jiā diàn de Běijīng kǎoyā hěn zhèngzōng.",
+        "arti": "Bebek panggang Beijing di sini autentik."
+      }
+    },
+    {
+      "hanzi": "主打",
+      "pinyin": "zhǔdǎ",
+      "arti": "andalan (produk)",
+      "contoh": {
+        "hanzi": "这是他们的主打产品。",
+        "pinyin": "Zhè shì tāmen de zhǔdǎ chǎnpǐn.",
+        "arti": "Ini produk andalan mereka."
+      }
+    },
+    {
+      "hanzi": "作风",
+      "pinyin": "zuòfēng",
+      "arti": "gaya kerja",
+      "contoh": {
+        "hanzi": "他的工作作风很严格。",
+        "pinyin": "Tā de gōngzuò zuòfēng hěn yángé.",
+        "arti": "Gaya kerjanya ketat."
+      },
+      "audio": "kata/4f5c-98ce"
+    },
+    {
+      "hanzi": "伙食",
+      "pinyin": "huǒshí",
+      "arti": "makanan kantin; santapan bersama",
+      "contoh": {
+        "hanzi": "学校的伙食不错。",
+        "pinyin": "Xuéxiào de huǒshí búcuò.",
+        "arti": "Makanan di sekolah ini lumayan."
+      },
+      "audio": "kata/4f19-98df"
+    },
+    {
+      "hanzi": "哨",
+      "pinyin": "shào",
+      "arti": "peluit",
+      "contoh": {
+        "hanzi": "老师一吹哨，学生就集合。",
+        "pinyin": "Lǎoshī yì chuī shào, xuésheng jiù jíhé.",
+        "arti": "Begitu guru meniup peluit, siswa berkumpul."
+      },
+      "audio": "suku/shao4"
+    },
+    {
+      "hanzi": "奢侈",
+      "pinyin": "shēchǐ",
+      "arti": "mewah berlebihan",
+      "contoh": {
+        "hanzi": "对我来说，出国旅行太奢侈了。",
+        "pinyin": "Duì wǒ láishuō, chūguó lǚxíng tài shēchǐ le.",
+        "arti": "Bagi saya, wisata ke luar negeri terlalu mewah."
+      },
+      "audio": "kata/5962-4f88"
+    },
+    {
+      "hanzi": "身价",
+      "pinyin": "shēnjià",
+      "arti": "nilai pasar seseorang",
+      "contoh": {
+        "hanzi": "这个球员的身价很高。",
+        "pinyin": "Zhè gè qiúyuán de shēnjià hěn gāo.",
+        "arti": "Nilai pasar pemain ini tinggi."
+      }
+    },
+    {
+      "hanzi": "摊",
+      "pinyin": "tān",
+      "arti": "lapak; menggelar",
+      "contoh": {
+        "hanzi": "他在路边摆了一个摊。",
+        "pinyin": "Tā zài lù biān bǎi le yí gè tān.",
+        "arti": "Dia membuka lapak di tepi jalan."
+      },
+      "audio": "suku/tan1"
+    },
+    {
+      "hanzi": "涂",
+      "pinyin": "tú",
+      "arti": "mengoleskan",
+      "contoh": {
+        "hanzi": "出门前她涂了口红。",
+        "pinyin": "Chūmén qián tā tú le kǒuhóng.",
+        "arti": "Sebelum keluar, dia mengoleskan lipstik."
+      },
+      "audio": "suku/tu2"
+    },
+    {
+      "hanzi": "邮编",
+      "pinyin": "yóubiān",
+      "arti": "kode pos",
+      "contoh": {
+        "hanzi": "请写上地址和邮编。",
+        "pinyin": "Qǐng xiě shàng dìzhǐ hé yóubiān.",
+        "arti": "Tulislah alamat dan kode pos."
+      }
+    },
+    {
+      "hanzi": "邮政",
+      "pinyin": "yóuzhèng",
+      "arti": "layanan pos",
+      "contoh": {
+        "hanzi": "这是国际邮政快递。",
+        "pinyin": "Zhè shì guójì yóuzhèng kuàidì.",
+        "arti": "Ini kiriman kilat layanan pos internasional."
+      },
+      "audio": "kata/90ae-653f"
+    },
+    {
+      "hanzi": "原装",
+      "pinyin": "yuánzhuāng",
+      "arti": "asli pabrik",
+      "contoh": {
+        "hanzi": "这个电池是原装的。",
+        "pinyin": "Zhè gè diànchí shì yuánzhuāng de.",
+        "arti": "Baterai ini asli pabrik."
+      }
+    },
+    {
+      "hanzi": "周转",
+      "pinyin": "zhōuzhuǎn",
+      "arti": "perputaran (uang, barang)",
+      "contoh": {
+        "hanzi": "公司的资金周转不开。",
+        "pinyin": "Gōngsī de zījīn zhōuzhuǎn bù kāi.",
+        "arti": "Perputaran dana perusahaan macet."
+      },
+      "audio": "kata/5468-8f6c"
+    },
+    {
+      "hanzi": "自费",
+      "pinyin": "zìfèi",
+      "arti": "biaya sendiri",
+      "contoh": {
+        "hanzi": "他自费去中国留学。",
+        "pinyin": "Tā zìfèi qù Zhōngguó liúxué.",
+        "arti": "Dia kuliah di Tiongkok dengan biaya sendiri."
+      },
+      "audio": "kata/81ea-8d39"
+    },
+    {
+      "hanzi": "作料",
+      "pinyin": "zuòliao",
+      "arti": "bumbu",
+      "contoh": {
+        "hanzi": "这碗面里放了很多作料。",
+        "pinyin": "Zhè wǎn miàn li fàng le hěn duō zuòliao.",
+        "arti": "Semangkuk mi ini diberi banyak bumbu."
+      }
+    }
+  ]
+}

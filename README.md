@@ -5,7 +5,7 @@ Website gratis dan open source untuk belajar bahasa Mandarin dari nol, dalam bah
 ## Isi
 
 - **Dasar:** pinyin, empat nada dengan latihan tebak nada, dan guratan Hanzi.
-- **HSK 1 sampai 6 serta HSK 7–9 bagian 1 dan 2:** 9.132 kata dalam 363 pelajaran, masing-masing dengan contoh kalimat, tata bahasa, kartu, latihan menulis, latihan menyimak dan menyusun kalimat, dan kuis.
+- **HSK 1 sampai 7–9 lengkap:** 10.896 kata dalam 427 pelajaran, masing-masing dengan contoh kalimat, tata bahasa, kartu, latihan menulis, latihan menyimak dan menyusun kalimat, dan kuis.
 - **Ulasan:** kartu diulang dengan jarak 1, 3, 7, 14, lalu 30 hari.
 
 Progres disimpan di browser. Tidak ada akun dan tidak ada database.
@@ -24,7 +24,7 @@ npm run build
 
 ## Struktur
 
-- `content/` materi pelajaran, satu folder per tingkat dan satu file JSON per pelajaran. HSK 7–9 dibagi menjadi beberapa bagian, yaitu `content/hsk7-9-1/` dan `content/hsk7-9-2/`
+- `content/` materi pelajaran, satu folder per tingkat dan satu file JSON per pelajaran. HSK 7–9 dibagi menjadi tiga bagian, yaitu `content/hsk7-9-1/`, `content/hsk7-9-2/`, dan `content/hsk7-9-3/`
 - `public/audio/` rekaman suara
 - `public/hanzi/` data guratan
 - `src/` halaman dan komponen Next.js

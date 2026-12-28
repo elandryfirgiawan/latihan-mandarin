@@ -1,0 +1,295 @@
+{
+  "id": "makna-gagasan",
+  "judul": "Makna dan gagasan",
+  "ringkasan": "Arti tersirat, konsep, dan rumus.",
+  "tataBahasa": [
+    {
+      "judul": "Berarti dengan 意味着",
+      "pola": "A + 意味 着 + B",
+      "isi": "意味着 menyatakan bahwa A mengandung arti atau akibat B. Bentuk ingkarnya 不意味着 atau 并不意味着.",
+      "contoh": [
+        {
+          "hanzi": "长大意味着责任。",
+          "pinyin": "Zhǎngdà yìwèi zhe zérèn.",
+          "arti": "Menjadi dewasa berarti memikul tanggung jawab."
+        },
+        {
+          "hanzi": "分手不意味着失败。",
+          "pinyin": "Fēnshǒu bú yìwèi zhe shībài.",
+          "arti": "Putus tidak berarti gagal."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "本意",
+      "pinyin": "běnyì",
+      "arti": "maksud sebenarnya",
+      "contoh": {
+        "hanzi": "我的本意是帮助你。",
+        "pinyin": "Wǒ de běnyì shì bāngzhù nǐ.",
+        "arti": "Maksud saya sebenarnya membantumu."
+      }
+    },
+    {
+      "hanzi": "广义",
+      "pinyin": "guǎngyì",
+      "arti": "arti luas",
+      "contoh": {
+        "hanzi": "从广义上说，这也是艺术。",
+        "pinyin": "Cóng guǎngyì shang shuō, zhè yě shì yìshù.",
+        "arti": "Dalam arti luas, ini juga seni."
+      }
+    },
+    {
+      "hanzi": "含蓄",
+      "pinyin": "hánxù",
+      "arti": "tersirat; tidak blak-blakan",
+      "contoh": {
+        "hanzi": "他的话说得很含蓄。",
+        "pinyin": "Tā de huà shuō de hěn hánxù.",
+        "arti": "Ucapannya tersirat."
+      }
+    },
+    {
+      "hanzi": "化身",
+      "pinyin": "huàshēn",
+      "arti": "jelmaan",
+      "contoh": {
+        "hanzi": "她是美的化身。",
+        "pinyin": "Tā shì měi de huàshēn.",
+        "arti": "Dia jelmaan keindahan."
+      }
+    },
+    {
+      "hanzi": "缩影",
+      "pinyin": "suōyǐng",
+      "arti": "gambaran kecil dari keseluruhan",
+      "contoh": {
+        "hanzi": "这条街是城市的缩影。",
+        "pinyin": "Zhè tiáo jiē shì chéngshì de suōyǐng.",
+        "arti": "Jalan ini gambaran kecil dari kota."
+      }
+    },
+    {
+      "hanzi": "狭义",
+      "pinyin": "xiáyì",
+      "arti": "arti sempit",
+      "contoh": {
+        "hanzi": "狭义的文学不包括新闻。",
+        "pinyin": "Xiáyì de wénxué bù bāokuò xīnwén.",
+        "arti": "Sastra dalam arti sempit tidak mencakup berita."
+      }
+    },
+    {
+      "hanzi": "用意",
+      "pinyin": "yòngyì",
+      "arti": "tujuan di balik tindakan",
+      "contoh": {
+        "hanzi": "老师这样做是有用意的。",
+        "pinyin": "Lǎoshī zhèyàng zuò shì yǒu yòngyì de.",
+        "arti": "Guru berbuat begini ada tujuannya."
+      },
+      "audio": "kata/7528-610f"
+    },
+    {
+      "hanzi": "寓意",
+      "pinyin": "yùyì",
+      "arti": "pesan simbolis",
+      "contoh": {
+        "hanzi": "这个故事的寓意很深。",
+        "pinyin": "Zhè gè gùshi de yùyì hěn shēn.",
+        "arti": "Pesan simbolis cerita ini dalam."
+      }
+    },
+    {
+      "hanzi": "意味",
+      "pinyin": "yìwèi",
+      "arti": "kesan makna; berarti",
+      "contoh": {
+        "hanzi": "沉默不意味着同意。",
+        "pinyin": "Chénmò bú yìwèi zhe tóngyì.",
+        "arti": "Diam tidak berarti setuju."
+      }
+    },
+    {
+      "hanzi": "辩证",
+      "pinyin": "biànzhèng",
+      "arti": "dialektis",
+      "contoh": {
+        "hanzi": "我们要辩证地看问题。",
+        "pinyin": "Wǒmen yào biànzhèng de kàn wèntí.",
+        "arti": "Kita harus melihat masalah dari berbagai sisi secara dialektis."
+      },
+      "audio": "kata/8fa9-8bc1"
+    },
+    {
+      "hanzi": "常理",
+      "pinyin": "chánglǐ",
+      "arti": "kelaziman umum",
+      "contoh": {
+        "hanzi": "他的做法不合常理。",
+        "pinyin": "Tā de zuòfǎ bù hé chánglǐ.",
+        "arti": "Caranya tidak sesuai kelaziman umum."
+      }
+    },
+    {
+      "hanzi": "纲领",
+      "pinyin": "gānglǐng",
+      "arti": "program pokok",
+      "contoh": {
+        "hanzi": "这是公司发展的纲领。",
+        "pinyin": "Zhè shì gōngsī fāzhǎn de gānglǐng.",
+        "arti": "Ini program pokok pengembangan perusahaan."
+      },
+      "audio": "kata/7eb2-9886"
+    },
+    {
+      "hanzi": "公式",
+      "pinyin": "gōngshì",
+      "arti": "rumus",
+      "contoh": {
+        "hanzi": "这道题要用数学公式。",
+        "pinyin": "Zhè dào tí yào yòng shùxué gōngshì.",
+        "arti": "Soal ini perlu memakai rumus matematika."
+      },
+      "audio": "kata/516c-5f0f"
+    },
+    {
+      "hanzi": "价值观",
+      "pinyin": "jiàzhíguān",
+      "arti": "sistem nilai",
+      "contoh": {
+        "hanzi": "每个人的价值观不同。",
+        "pinyin": "Měi gè rén de jiàzhíguān bù tóng.",
+        "arti": "Nilai yang dianut setiap orang berbeda."
+      }
+    },
+    {
+      "hanzi": "框架",
+      "pinyin": "kuàngjià",
+      "arti": "kerangka",
+      "contoh": {
+        "hanzi": "论文的框架已经有了。",
+        "pinyin": "Lùnwén de kuàngjià yǐjīng yǒu le.",
+        "arti": "Kerangka makalahnya sudah ada."
+      }
+    },
+    {
+      "hanzi": "量化",
+      "pinyin": "liànghuà",
+      "arti": "mengukur dengan angka",
+      "contoh": {
+        "hanzi": "学习效果很难量化。",
+        "pinyin": "Xuéxí xiàoguǒ hěn nán liànghuà.",
+        "arti": "Hasil belajar sulit diukur dengan angka."
+      }
+    },
+    {
+      "hanzi": "脉络",
+      "pinyin": "màiluò",
+      "arti": "alur (gagasan); urat",
+      "contoh": {
+        "hanzi": "这篇文章脉络清楚。",
+        "pinyin": "Zhè piān wénzhāng màiluò qīngchu.",
+        "arti": "Alur tulisan ini jelas."
+      }
+    },
+    {
+      "hanzi": "谱",
+      "pinyin": "pǔ",
+      "arti": "menggubah musik; partitur",
+      "contoh": {
+        "hanzi": "他为这首诗谱曲。",
+        "pinyin": "Tā wèi zhè shǒu shī pǔ qǔ.",
+        "arti": "Dia menggubah musik untuk puisi ini."
+      },
+      "audio": "suku/pu3"
+    },
+    {
+      "hanzi": "人文",
+      "pinyin": "rénwén",
+      "arti": "humaniora",
+      "contoh": {
+        "hanzi": "这座城市有丰富的人文历史。",
+        "pinyin": "Zhè zuò chéngshì yǒu fēngfù de rénwén lìshǐ.",
+        "arti": "Kota ini punya sejarah budaya yang kaya."
+      }
+    },
+    {
+      "hanzi": "软实力",
+      "pinyin": "ruǎnshílì",
+      "arti": "kekuatan lunak",
+      "contoh": {
+        "hanzi": "文化是国家的软实力。",
+        "pinyin": "Wénhuà shì guójiā de ruǎnshílì.",
+        "arti": "Budaya adalah kekuatan lunak sebuah negara."
+      }
+    },
+    {
+      "hanzi": "实体",
+      "pinyin": "shítǐ",
+      "arti": "wujud nyata; fisik",
+      "contoh": {
+        "hanzi": "他开了一家实体店。",
+        "pinyin": "Tā kāi le yì jiā shítǐ diàn.",
+        "arti": "Dia membuka toko fisik."
+      },
+      "audio": "kata/5b9e-4f53"
+    },
+    {
+      "hanzi": "体制",
+      "pinyin": "tǐzhì",
+      "arti": "struktur sistem",
+      "contoh": {
+        "hanzi": "学校正在改革教育体制。",
+        "pinyin": "Xuéxiào zhèngzài gǎigé jiàoyù tǐzhì.",
+        "arti": "Sekolah sedang mereformasi sistem pendidikan."
+      },
+      "audio": "kata/4f53-5236"
+    },
+    {
+      "hanzi": "载体",
+      "pinyin": "zàitǐ",
+      "arti": "media pembawa",
+      "contoh": {
+        "hanzi": "语言是文化的载体。",
+        "pinyin": "Yǔyán shì wénhuà de zàitǐ.",
+        "arti": "Bahasa adalah media pembawa budaya."
+      }
+    },
+    {
+      "hanzi": "中庸",
+      "pinyin": "zhōngyōng",
+      "arti": "jalan tengah (ajaran Konfusius)",
+      "contoh": {
+        "hanzi": "他相信中庸的道理。",
+        "pinyin": "Tā xiāngxìn zhōngyōng de dàolǐ.",
+        "arti": "Dia percaya pada ajaran jalan tengah."
+      }
+    },
+    {
+      "hanzi": "主义",
+      "pinyin": "zhǔyì",
+      "arti": "paham; isme",
+      "contoh": {
+        "hanzi": "他是一个完美主义者。",
+        "pinyin": "Tā shì yí gè wánměi zhǔyì zhě.",
+        "arti": "Dia seorang perfeksionis."
+      },
+      "audio": "kata/4e3b-4e49"
+    },
+    {
+      "hanzi": "宗旨",
+      "pinyin": "zōngzhǐ",
+      "arti": "tujuan pokok (lembaga)",
+      "contoh": {
+        "hanzi": "学校的宗旨是为学生服务。",
+        "pinyin": "Xuéxiào de zōngzhǐ shì wèi xuésheng fúwù.",
+        "arti": "Tujuan pokok sekolah adalah melayani siswa."
+      },
+      "audio": "kata/5b97-65e8"
+    }
+  ]
+}

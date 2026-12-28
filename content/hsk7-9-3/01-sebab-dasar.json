@@ -1,0 +1,323 @@
+{
+  "id": "sebab-dasar",
+  "judul": "Sebab dan dasar",
+  "ringkasan": "Alasan, asal-usul, dan akibat.",
+  "tataBahasa": [
+    {
+      "judul": "Akibat buruk dengan 以致",
+      "pola": "sebab，以致 + akibat buruk",
+      "isi": "以致 menyambung sebab dengan akibat yang tidak diinginkan. 以至于 lebih menekankan sejauh mana keadaannya, jadi artinya “sampai-sampai”.",
+      "contoh": [
+        {
+          "hanzi": "他没带伞，以致感冒了。",
+          "pinyin": "Tā méi dài sǎn, yǐzhì gǎnmào le.",
+          "arti": "Dia tidak membawa payung sehingga terkena flu."
+        },
+        {
+          "hanzi": "他忙得以至于忘了时间。",
+          "pinyin": "Tā máng de yǐzhìyú wàng le shíjiān.",
+          "arti": "Dia sibuk sampai-sampai lupa waktu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "本着",
+      "pinyin": "běnzhe",
+      "arti": "berdasarkan (semangat)",
+      "contoh": {
+        "hanzi": "我们本着合作的精神开始谈话。",
+        "pinyin": "Wǒmen běnzhe hézuò de jīngshen kāishǐ tánhuà.",
+        "arti": "Kami mulai berbicara dengan semangat kerja sama."
+      },
+      "audio": "kata/672c-7740"
+    },
+    {
+      "hanzi": "产物",
+      "pinyin": "chǎnwù",
+      "arti": "hasil; produk",
+      "contoh": {
+        "hanzi": "这种文化是历史的产物。",
+        "pinyin": "Zhè zhǒng wénhuà shì lìshǐ de chǎnwù.",
+        "arti": "Budaya ini adalah hasil sejarah."
+      },
+      "audio": "kata/4ea7-7269"
+    },
+    {
+      "hanzi": "出发点",
+      "pinyin": "chūfādiǎn",
+      "arti": "titik tolak",
+      "contoh": {
+        "hanzi": "他的出发点是好的。",
+        "pinyin": "Tā de chūfādiǎn shì hǎo de.",
+        "arti": "Titik tolaknya baik."
+      },
+      "audio": "kata/51fa-53d1-70b9"
+    },
+    {
+      "hanzi": "初衷",
+      "pinyin": "chūzhōng",
+      "arti": "niat awal",
+      "contoh": {
+        "hanzi": "别忘了你的初衷。",
+        "pinyin": "Bié wàng le nǐ de chūzhōng.",
+        "arti": "Jangan lupakan niat awalmu."
+      }
+    },
+    {
+      "hanzi": "导向",
+      "pinyin": "dǎoxiàng",
+      "arti": "arah; orientasi",
+      "contoh": {
+        "hanzi": "这家公司以顾客需要为导向。",
+        "pinyin": "Zhè jiā gōngsī yǐ gùkè xūyào wéi dǎoxiàng.",
+        "arti": "Perusahaan ini berorientasi pada kebutuhan pelanggan."
+      }
+    },
+    {
+      "hanzi": "根基",
+      "pinyin": "gēnjī",
+      "arti": "fondasi",
+      "contoh": {
+        "hanzi": "汉字是学中文的根基。",
+        "pinyin": "Hànzì shì xué Zhōngwén de gēnjī.",
+        "arti": "Aksara Han adalah fondasi belajar bahasa Mandarin."
+      }
+    },
+    {
+      "hanzi": "根源",
+      "pinyin": "gēnyuán",
+      "arti": "akar masalah",
+      "contoh": {
+        "hanzi": "我们要找到问题的根源。",
+        "pinyin": "Wǒmen yào zhǎodào wèntí de gēnyuán.",
+        "arti": "Kita harus menemukan akar masalahnya."
+      },
+      "audio": "kata/6839-6e90"
+    },
+    {
+      "hanzi": "故",
+      "pinyin": "gù",
+      "arti": "karena itu (tulis)",
+      "contoh": {
+        "hanzi": "今天下大雨，故比赛取消。",
+        "pinyin": "Jīntiān xià dàyǔ, gù bǐsài qǔxiāo.",
+        "arti": "Hari ini hujan deras, karena itu pertandingan dibatalkan."
+      },
+      "audio": "suku/gu4"
+    },
+    {
+      "hanzi": "怪不得",
+      "pinyin": "guàibude",
+      "arti": "pantas saja",
+      "contoh": {
+        "hanzi": "怪不得你这么累，你没睡觉。",
+        "pinyin": "Guàibude nǐ zhème lèi, nǐ méi shuìjiào.",
+        "arti": "Pantas saja kamu lelah, kamu tidak tidur."
+      },
+      "audio": "kata/602a-4e0d-5f97"
+    },
+    {
+      "hanzi": "归根到底",
+      "pinyin": "guīgēn-dàodǐ",
+      "arti": "pada akhirnya; intinya",
+      "contoh": {
+        "hanzi": "归根到底，健康最重要。",
+        "pinyin": "Guīgēn-dàodǐ, jiànkāng zuì zhòngyào.",
+        "arti": "Pada akhirnya, kesehatan yang terpenting."
+      },
+      "audio": "kata/5f52-6839-5230-5e95"
+    },
+    {
+      "hanzi": "归结",
+      "pinyin": "guījié",
+      "arti": "menyimpulkan menjadi",
+      "contoh": {
+        "hanzi": "他的话可以归结为两点。",
+        "pinyin": "Tā de huà kěyǐ guījié wéi liǎng diǎn.",
+        "arti": "Ucapannya bisa disimpulkan menjadi dua hal."
+      },
+      "audio": "kata/5f52-7ed3"
+    },
+    {
+      "hanzi": "归于",
+      "pinyin": "guīyú",
+      "arti": "berkat; menjadi milik",
+      "contoh": {
+        "hanzi": "成功归于大家的努力。",
+        "pinyin": "Chénggōng guīyú dàjiā de nǔlì.",
+        "arti": "Keberhasilan ini berkat usaha semua orang."
+      }
+    },
+    {
+      "hanzi": "基于",
+      "pinyin": "jīyú",
+      "arti": "atas dasar",
+      "contoh": {
+        "hanzi": "基于安全的考虑，学校今天关门。",
+        "pinyin": "Jīyú ānquán de kǎolǜ, xuéxiào jīntiān guānmén.",
+        "arti": "Atas pertimbangan keamanan, sekolah tutup hari ini."
+      }
+    },
+    {
+      "hanzi": "鉴于",
+      "pinyin": "jiànyú",
+      "arti": "mengingat (alasan)",
+      "contoh": {
+        "hanzi": "鉴于天气不好，我们决定不去了。",
+        "pinyin": "Jiànyú tiānqì bù hǎo, wǒmen juédìng bú qù le.",
+        "arti": "Mengingat cuaca buruk, kami memutuskan tidak pergi."
+      },
+      "audio": "kata/9274-4e8e"
+    },
+    {
+      "hanzi": "借口",
+      "pinyin": "jièkǒu",
+      "arti": "dalih",
+      "contoh": {
+        "hanzi": "迟到不要找借口。",
+        "pinyin": "Chídào búyào zhǎo jièkǒu.",
+        "arti": "Kalau terlambat jangan mencari dalih."
+      },
+      "audio": "kata/501f-53e3"
+    },
+    {
+      "hanzi": "来历",
+      "pinyin": "láilì",
+      "arti": "asal-usul",
+      "contoh": {
+        "hanzi": "你知道这个名字的来历吗？",
+        "pinyin": "Nǐ zhīdào zhè gè míngzi de láilì ma?",
+        "arti": "Apakah kamu tahu asal-usul nama ini?"
+      },
+      "audio": "kata/6765-5386"
+    },
+    {
+      "hanzi": "难怪",
+      "pinyin": "nánguài",
+      "arti": "tidak heran",
+      "contoh": {
+        "hanzi": "他病了，难怪没来上课。",
+        "pinyin": "Tā bìng le, nánguài méi lái shàngkè.",
+        "arti": "Dia sakit, tidak heran tidak masuk kelas."
+      },
+      "audio": "kata/96be-602a"
+    },
+    {
+      "hanzi": "驱动",
+      "pinyin": "qūdòng",
+      "arti": "menggerakkan; mendorong",
+      "contoh": {
+        "hanzi": "兴趣驱动他不断学习。",
+        "pinyin": "Xìngqù qūdòng tā búduàn xuéxí.",
+        "arti": "Minat mendorongnya untuk terus belajar."
+      }
+    },
+    {
+      "hanzi": "取决",
+      "pinyin": "qǔjué",
+      "arti": "bergantung pada",
+      "contoh": {
+        "hanzi": "成绩取决于你的努力。",
+        "pinyin": "Chéngjì qǔjué yú nǐ de nǔlì.",
+        "arti": "Nilai bergantung pada usahamu."
+      }
+    },
+    {
+      "hanzi": "衍生",
+      "pinyin": "yǎnshēng",
+      "arti": "menurunkan; berkembang dari",
+      "contoh": {
+        "hanzi": "这个故事衍生出很多电影。",
+        "pinyin": "Zhè gè gùshi yǎnshēng chū hěn duō diànyǐng.",
+        "arti": "Cerita ini melahirkan banyak film."
+      }
+    },
+    {
+      "hanzi": "旨在",
+      "pinyin": "zhǐzài",
+      "arti": "bertujuan untuk",
+      "contoh": {
+        "hanzi": "这个活动旨在帮助新学生。",
+        "pinyin": "Zhè gè huódòng zhǐzài bāngzhù xīn xuésheng.",
+        "arti": "Kegiatan ini bertujuan membantu siswa baru."
+      }
+    },
+    {
+      "hanzi": "缘故",
+      "pinyin": "yuángù",
+      "arti": "sebab",
+      "contoh": {
+        "hanzi": "因为下雨的缘故，路上很堵。",
+        "pinyin": "Yīnwèi xià yǔ de yuángù, lù shang hěn dǔ.",
+        "arti": "Karena hujan, jalanan sangat macet."
+      },
+      "audio": "kata/7f18-6545"
+    },
+    {
+      "hanzi": "源泉",
+      "pinyin": "yuánquán",
+      "arti": "sumber (kiasan)",
+      "contoh": {
+        "hanzi": "家庭是他力量的源泉。",
+        "pinyin": "Jiātíng shì tā lìliàng de yuánquán.",
+        "arti": "Keluarga adalah sumber kekuatannya."
+      },
+      "audio": "kata/6e90-6cc9"
+    },
+    {
+      "hanzi": "渊源",
+      "pinyin": "yuānyuán",
+      "arti": "akar hubungan",
+      "contoh": {
+        "hanzi": "这两种文化有很深的渊源。",
+        "pinyin": "Zhè liǎng zhǒng wénhuà yǒu hěn shēn de yuānyuán.",
+        "arti": "Kedua budaya ini punya akar hubungan yang dalam."
+      }
+    },
+    {
+      "hanzi": "症结",
+      "pinyin": "zhēngjié",
+      "arti": "pokok kesulitan",
+      "contoh": {
+        "hanzi": "没钱才是问题的症结。",
+        "pinyin": "Méi qián cái shì wèntí de zhēngjié.",
+        "arti": "Tidak ada uang itulah pokok masalahnya."
+      }
+    },
+    {
+      "hanzi": "致使",
+      "pinyin": "zhìshǐ",
+      "arti": "mengakibatkan",
+      "contoh": {
+        "hanzi": "大雪致使飞机不能起飞。",
+        "pinyin": "Dàxuě zhìshǐ fēijī bù néng qǐfēi.",
+        "arti": "Salju lebat mengakibatkan pesawat tidak bisa lepas landas."
+      },
+      "audio": "kata/81f4-4f7f"
+    },
+    {
+      "hanzi": "以致",
+      "pinyin": "yǐzhì",
+      "arti": "sehingga (akibat buruk)",
+      "contoh": {
+        "hanzi": "他天天熬夜，以致生病了。",
+        "pinyin": "Tā tiāntiān áoyè, yǐzhì shēngbìng le.",
+        "arti": "Dia begadang setiap hari sehingga jatuh sakit."
+      },
+      "audio": "kata/4ee5-81f4"
+    },
+    {
+      "hanzi": "以至于",
+      "pinyin": "yǐzhìyú",
+      "arti": "sampai-sampai",
+      "contoh": {
+        "hanzi": "他太高兴了，以至于忘了吃饭。",
+        "pinyin": "Tā tài gāoxìng le, yǐzhìyú wàng le chīfàn.",
+        "arti": "Dia terlalu senang sampai-sampai lupa makan."
+      },
+      "audio": "kata/4ee5-81f3-4e8e"
+    }
+  ]
+}

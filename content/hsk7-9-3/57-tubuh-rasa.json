@@ -1,0 +1,235 @@
+{
+  "id": "tubuh-rasa",
+  "judul": "Tubuh dan rasa badan",
+  "ringkasan": "Bagian tubuh, keluhan, dan kesadaran.",
+  "tataBahasa": [
+    {
+      "judul": "Akibat pada tubuh dengan 得",
+      "pola": "bagian tubuh + kata kerja + 得 + keadaan",
+      "isi": "Sebab diletakkan sebelum 得, akibat pada tubuh sesudahnya.",
+      "contoh": [
+        {
+          "hanzi": "我的手冻得发红。",
+          "pinyin": "Wǒ de shǒu dòng de fā hóng.",
+          "arti": "Tangan saya memerah karena kedinginan."
+        },
+        {
+          "hanzi": "他笑得肚子疼。",
+          "pinyin": "Tā xiào de dùzi téng.",
+          "arti": "Dia tertawa sampai sakit perut."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "关节",
+      "pinyin": "guānjié",
+      "arti": "sendi",
+      "contoh": {
+        "hanzi": "天冷了，奶奶的关节疼。",
+        "pinyin": "Tiān lěng le, nǎinai de guānjié téng.",
+        "arti": "Cuaca dingin, sendi Nenek sakit."
+      }
+    },
+    {
+      "hanzi": "忽冷忽热",
+      "pinyin": "hūlěng-hūrè",
+      "arti": "sebentar panas sebentar dingin",
+      "contoh": {
+        "hanzi": "最近天气忽冷忽热。",
+        "pinyin": "Zuìjìn tiānqì hūlěng-hūrè.",
+        "arti": "Belakangan ini cuaca sebentar panas sebentar dingin."
+      }
+    },
+    {
+      "hanzi": "浑身",
+      "pinyin": "húnshēn",
+      "arti": "sekujur tubuh",
+      "contoh": {
+        "hanzi": "他浑身都是汗。",
+        "pinyin": "Tā húnshēn dōu shì hàn.",
+        "arti": "Sekujur tubuhnya berkeringat."
+      },
+      "audio": "kata/6d51-8eab"
+    },
+    {
+      "hanzi": "火辣辣",
+      "pinyin": "huǒlàlà",
+      "arti": "panas perih",
+      "contoh": {
+        "hanzi": "我的脸火辣辣地疼。",
+        "pinyin": "Wǒ de liǎn huǒlàlà de téng.",
+        "arti": "Wajah saya terasa panas perih."
+      }
+    },
+    {
+      "hanzi": "脊梁",
+      "pinyin": "jǐliáng",
+      "arti": "punggung; tulang belakang",
+      "contoh": {
+        "hanzi": "他挺直了脊梁。",
+        "pinyin": "Tā tǐng zhí le jǐliáng.",
+        "arti": "Dia menegakkan punggungnya."
+      },
+      "audio": "kata/810a-6881"
+    },
+    {
+      "hanzi": "麻",
+      "pinyin": "má",
+      "arti": "kebas",
+      "contoh": {
+        "hanzi": "我的腿坐麻了。",
+        "pinyin": "Wǒ de tuǐ zuò má le.",
+        "arti": "Kaki saya kebas karena duduk lama."
+      },
+      "audio": "suku/ma2"
+    },
+    {
+      "hanzi": "美容",
+      "pinyin": "měiróng",
+      "arti": "perawatan kecantikan",
+      "contoh": {
+        "hanzi": "她每个月去美容一次。",
+        "pinyin": "Tā měi gè yuè qù měiróng yí cì.",
+        "arti": "Dia melakukan perawatan kecantikan sebulan sekali."
+      }
+    },
+    {
+      "hanzi": "人身",
+      "pinyin": "rénshēn",
+      "arti": "diri pribadi (keselamatan)",
+      "contoh": {
+        "hanzi": "酒店要保证客人的人身安全。",
+        "pinyin": "Jiǔdiàn yào bǎozhèng kèrén de rénshēn ānquán.",
+        "arti": "Hotel harus menjamin keselamatan diri tamu."
+      },
+      "audio": "kata/4eba-8eab"
+    },
+    {
+      "hanzi": "润",
+      "pinyin": "rùn",
+      "arti": "melembapkan; lembap",
+      "contoh": {
+        "hanzi": "喝点儿水润润嗓子。",
+        "pinyin": "Hē diǎnr shuǐ rùn rùn sǎngzi.",
+        "arti": "Minumlah sedikit air untuk melembapkan tenggorokan."
+      },
+      "audio": "suku/run4"
+    },
+    {
+      "hanzi": "上火",
+      "pinyin": "shànghuǒ",
+      "arti": "panas dalam",
+      "contoh": {
+        "hanzi": "吃太多辣的会上火。",
+        "pinyin": "Chī tài duō là de huì shànghuǒ.",
+        "arti": "Terlalu banyak makan pedas bisa panas dalam."
+      }
+    },
+    {
+      "hanzi": "身躯",
+      "pinyin": "shēnqū",
+      "arti": "postur badan",
+      "contoh": {
+        "hanzi": "他有高大的身躯。",
+        "pinyin": "Tā yǒu gāodà de shēnqū.",
+        "arti": "Badannya tinggi besar."
+      }
+    },
+    {
+      "hanzi": "身子",
+      "pinyin": "shēnzi",
+      "arti": "badan (lisan)",
+      "contoh": {
+        "hanzi": "她身子不好，常常生病。",
+        "pinyin": "Tā shēnzi bù hǎo, chángcháng shēngbìng.",
+        "arti": "Badannya kurang sehat, sering sakit."
+      },
+      "audio": "kata/8eab-5b50"
+    },
+    {
+      "hanzi": "失明",
+      "pinyin": "shīmíng",
+      "arti": "buta; kehilangan penglihatan",
+      "contoh": {
+        "hanzi": "他小时候因为生病失明了。",
+        "pinyin": "Tā xiǎoshíhou yīnwèi shēngbìng shīmíng le.",
+        "arti": "Dia kehilangan penglihatan karena sakit waktu kecil."
+      }
+    },
+    {
+      "hanzi": "手脚",
+      "pinyin": "shǒujiǎo",
+      "arti": "tangan dan kaki; gerakan",
+      "contoh": {
+        "hanzi": "他手脚很快。",
+        "pinyin": "Tā shǒujiǎo hěn kuài.",
+        "arti": "Gerakannya cepat."
+      }
+    },
+    {
+      "hanzi": "手掌",
+      "pinyin": "shǒuzhǎng",
+      "arti": "telapak tangan",
+      "contoh": {
+        "hanzi": "他的手掌很大。",
+        "pinyin": "Tā de shǒuzhǎng hěn dà.",
+        "arti": "Telapak tangannya besar."
+      }
+    },
+    {
+      "hanzi": "透气",
+      "pinyin": "tòuqì",
+      "arti": "menghirup udara; ada sirkulasi",
+      "contoh": {
+        "hanzi": "我想出去透气。",
+        "pinyin": "Wǒ xiǎng chūqù tòuqì.",
+        "arti": "Saya ingin keluar menghirup udara."
+      }
+    },
+    {
+      "hanzi": "泻",
+      "pinyin": "xiè",
+      "arti": "mencret; mengalir deras",
+      "contoh": {
+        "hanzi": "他吃坏了肚子，一直泻。",
+        "pinyin": "Tā chī huài le dùzi, yìzhí xiè.",
+        "arti": "Dia salah makan dan terus mencret."
+      },
+      "audio": "suku/xie4"
+    },
+    {
+      "hanzi": "要害",
+      "pinyin": "yàohài",
+      "arti": "bagian vital",
+      "contoh": {
+        "hanzi": "子弹没有打中要害。",
+        "pinyin": "Zǐdàn méi yǒu dǎ zhòng yàohài.",
+        "arti": "Peluru itu tidak mengenai bagian vital."
+      }
+    },
+    {
+      "hanzi": "枕",
+      "pinyin": "zhěn",
+      "arti": "berbantalkan",
+      "contoh": {
+        "hanzi": "他枕着书睡着了。",
+        "pinyin": "Tā zhěn zhe shū shuì zháo le.",
+        "arti": "Dia tertidur berbantalkan buku."
+      },
+      "audio": "suku/zhen3"
+    },
+    {
+      "hanzi": "知觉",
+      "pinyin": "zhījué",
+      "arti": "kesadaran indra",
+      "contoh": {
+        "hanzi": "他的手冻得没有知觉了。",
+        "pinyin": "Tā de shǒu dòng de méi yǒu zhījué le.",
+        "arti": "Tangannya kedinginan sampai mati rasa."
+      },
+      "audio": "kata/77e5-89c9"
+    }
+  ]
+}

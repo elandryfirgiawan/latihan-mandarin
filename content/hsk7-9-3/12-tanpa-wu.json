@@ -1,0 +1,382 @@
+{
+  "id": "tanpa-wu",
+  "judul": "Kata dan idiom dengan 无",
+  "ringkasan": "Tanpa, tidak ada, dan tidak berdaya.",
+  "tataBahasa": [
+    {
+      "judul": "Semuanya tanpa kecuali dengan 无不",
+      "pola": "subjek + 无不 + kata kerja atau sifat",
+      "isi": "无不 adalah dua ingkar yang menjadi penegasan: “tidak ada yang tidak”.",
+      "contoh": [
+        {
+          "hanzi": "看过的人无不喜欢。",
+          "pinyin": "Kàn guo de rén wúbù xǐhuan.",
+          "arti": "Semua yang pernah menonton menyukainya."
+        },
+        {
+          "hanzi": "大家无不高兴。",
+          "pinyin": "Dàjiā wúbù gāoxìng.",
+          "arti": "Semua orang gembira."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "无比",
+      "pinyin": "wúbǐ",
+      "arti": "tiada bandingnya",
+      "contoh": {
+        "hanzi": "看到家人，他感到无比幸福。",
+        "pinyin": "Kàndào jiārén, tā gǎndào wúbǐ xìngfú.",
+        "arti": "Melihat keluarganya, dia merasakan bahagia yang tiada bandingnya."
+      },
+      "audio": "kata/65e0-6bd4"
+    },
+    {
+      "hanzi": "无不",
+      "pinyin": "wúbù",
+      "arti": "tidak ada yang tidak; semua",
+      "contoh": {
+        "hanzi": "听了他的故事，大家无不感动。",
+        "pinyin": "Tīng le tā de gùshi, dàjiā wúbù gǎndòng.",
+        "arti": "Mendengar ceritanya, tidak ada yang tidak terharu."
+      }
+    },
+    {
+      "hanzi": "无偿",
+      "pinyin": "wúcháng",
+      "arti": "tanpa bayaran",
+      "contoh": {
+        "hanzi": "她无偿教孩子们画画。",
+        "pinyin": "Tā wúcháng jiāo háizimen huàhuà.",
+        "arti": "Dia mengajar anak-anak menggambar tanpa bayaran."
+      },
+      "audio": "kata/65e0-507f"
+    },
+    {
+      "hanzi": "无耻",
+      "pinyin": "wúchǐ",
+      "arti": "tidak tahu malu",
+      "contoh": {
+        "hanzi": "他真是个无耻的人！",
+        "pinyin": "Tā zhēn shì gè wúchǐ de rén!",
+        "arti": "Dia benar-benar orang yang tidak tahu malu!"
+      },
+      "audio": "kata/65e0-803b"
+    },
+    {
+      "hanzi": "无从",
+      "pinyin": "wúcóng",
+      "arti": "tidak tahu dari mana",
+      "contoh": {
+        "hanzi": "问题太多，我无从回答。",
+        "pinyin": "Wèntí tài duō, wǒ wúcóng huídá.",
+        "arti": "Pertanyaannya terlalu banyak, saya tidak tahu harus menjawab dari mana."
+      },
+      "audio": "kata/65e0-4ece"
+    },
+    {
+      "hanzi": "无敌",
+      "pinyin": "wúdí",
+      "arti": "tak terkalahkan",
+      "contoh": {
+        "hanzi": "这个球队天下无敌。",
+        "pinyin": "Zhè gè qiúduì tiānxià wúdí.",
+        "arti": "Tim ini tak terkalahkan di dunia."
+      }
+    },
+    {
+      "hanzi": "无非",
+      "pinyin": "wúfēi",
+      "arti": "tidak lain hanyalah",
+      "contoh": {
+        "hanzi": "他来找我，无非是想借钱。",
+        "pinyin": "Tā lái zhǎo wǒ, wúfēi shì xiǎng jiè qián.",
+        "arti": "Dia mencari saya tidak lain hanyalah ingin meminjam uang."
+      },
+      "audio": "kata/65e0-975e"
+    },
+    {
+      "hanzi": "无故",
+      "pinyin": "wúgù",
+      "arti": "tanpa alasan",
+      "contoh": {
+        "hanzi": "学生不能无故不来上课。",
+        "pinyin": "Xuésheng bù néng wúgù bù lái shàngkè.",
+        "arti": "Siswa tidak boleh absen tanpa alasan."
+      }
+    },
+    {
+      "hanzi": "无辜",
+      "pinyin": "wúgū",
+      "arti": "tidak bersalah",
+      "contoh": {
+        "hanzi": "孩子是无辜的。",
+        "pinyin": "Háizi shì wúgū de.",
+        "arti": "Anak-anak tidak bersalah."
+      }
+    },
+    {
+      "hanzi": "无力",
+      "pinyin": "wúlì",
+      "arti": "tidak bertenaga; tidak mampu",
+      "contoh": {
+        "hanzi": "他病得全身无力。",
+        "pinyin": "Tā bìng de quánshēn wúlì.",
+        "arti": "Dia sakit sampai seluruh tubuhnya tidak bertenaga."
+      }
+    },
+    {
+      "hanzi": "无理",
+      "pinyin": "wúlǐ",
+      "arti": "tidak masuk akal",
+      "contoh": {
+        "hanzi": "我们拒绝了他无理的要求。",
+        "pinyin": "Wǒmen jùjué le tā wúlǐ de yāoqiú.",
+        "arti": "Kami menolak permintaannya yang tidak masuk akal."
+      },
+      "audio": "kata/65e0-7406"
+    },
+    {
+      "hanzi": "无能",
+      "pinyin": "wúnéng",
+      "arti": "tidak becus",
+      "contoh": {
+        "hanzi": "他觉得自己很无能。",
+        "pinyin": "Tā juéde zìjǐ hěn wúnéng.",
+        "arti": "Dia merasa dirinya tidak becus."
+      }
+    },
+    {
+      "hanzi": "无情",
+      "pinyin": "wúqíng",
+      "arti": "tak berperasaan",
+      "contoh": {
+        "hanzi": "时间是无情的。",
+        "pinyin": "Shíjiān shì wúqíng de.",
+        "arti": "Waktu itu tak berperasaan."
+      },
+      "audio": "kata/65e0-60c5"
+    },
+    {
+      "hanzi": "无穷",
+      "pinyin": "wúqióng",
+      "arti": "tak terhingga",
+      "contoh": {
+        "hanzi": "知识的力量是无穷的。",
+        "pinyin": "Zhīshi de lìliàng shì wúqióng de.",
+        "arti": "Kekuatan pengetahuan tak terhingga."
+      },
+      "audio": "kata/65e0-7a77"
+    },
+    {
+      "hanzi": "无条件",
+      "pinyin": "wútiáojiàn",
+      "arti": "tanpa syarat",
+      "contoh": {
+        "hanzi": "父母的爱是无条件的。",
+        "pinyin": "Fùmǔ de ài shì wútiáojiàn de.",
+        "arti": "Kasih orang tua itu tanpa syarat."
+      }
+    },
+    {
+      "hanzi": "无形",
+      "pinyin": "wúxíng",
+      "arti": "tidak berwujud",
+      "contoh": {
+        "hanzi": "压力是一种无形的东西。",
+        "pinyin": "Yālì shì yì zhǒng wúxíng de dōngxi.",
+        "arti": "Tekanan adalah sesuatu yang tidak berwujud."
+      }
+    },
+    {
+      "hanzi": "无须",
+      "pinyin": "wúxū",
+      "arti": "tidak usah",
+      "contoh": {
+        "hanzi": "你无须担心这件事。",
+        "pinyin": "Nǐ wúxū dānxīn zhè jiàn shì.",
+        "arti": "Kamu tidak usah mengkhawatirkan hal ini."
+      }
+    },
+    {
+      "hanzi": "无意",
+      "pinyin": "wúyì",
+      "arti": "tidak berniat; tidak sengaja",
+      "contoh": {
+        "hanzi": "我无意打扰你休息。",
+        "pinyin": "Wǒ wúyì dǎrǎo nǐ xiūxi.",
+        "arti": "Saya tidak berniat mengganggu istirahatmu."
+      },
+      "audio": "kata/65e0-610f"
+    },
+    {
+      "hanzi": "无缘",
+      "pinyin": "wúyuán",
+      "arti": "tidak berjodoh; tidak berkesempatan",
+      "contoh": {
+        "hanzi": "他受伤了，无缘这次比赛。",
+        "pinyin": "Tā shòushāng le, wúyuán zhè cì bǐsài.",
+        "arti": "Dia cedera dan tidak berkesempatan ikut pertandingan ini."
+      }
+    },
+    {
+      "hanzi": "无知",
+      "pinyin": "wúzhī",
+      "arti": "bodoh karena tidak tahu",
+      "contoh": {
+        "hanzi": "他因为无知而做错了事。",
+        "pinyin": "Tā yīnwèi wúzhī ér zuò cuò le shì.",
+        "arti": "Dia berbuat salah karena ketidaktahuannya."
+      },
+      "audio": "kata/65e0-77e5"
+    },
+    {
+      "hanzi": "无边无际",
+      "pinyin": "wúbiān-wújì",
+      "arti": "tak bertepi",
+      "contoh": {
+        "hanzi": "大海无边无际。",
+        "pinyin": "Dàhǎi wúbiān-wújì.",
+        "arti": "Laut luas tak bertepi."
+      }
+    },
+    {
+      "hanzi": "无动于衷",
+      "pinyin": "wúdòngyúzhōng",
+      "arti": "tidak tergerak hatinya",
+      "contoh": {
+        "hanzi": "看到她哭，他无动于衷。",
+        "pinyin": "Kàndào tā kū, tā wúdòngyúzhōng.",
+        "arti": "Melihat dia menangis, hatinya tidak tergerak."
+      }
+    },
+    {
+      "hanzi": "无关紧要",
+      "pinyin": "wúguān-jǐnyào",
+      "arti": "tidak penting",
+      "contoh": {
+        "hanzi": "这是无关紧要的小事。",
+        "pinyin": "Zhè shì wúguān-jǐnyào de xiǎo shì.",
+        "arti": "Ini hal kecil yang tidak penting."
+      }
+    },
+    {
+      "hanzi": "无话可说",
+      "pinyin": "wúhuà-kěshuō",
+      "arti": "tidak bisa berkata-kata",
+      "contoh": {
+        "hanzi": "他错了，所以无话可说。",
+        "pinyin": "Tā cuò le, suǒyǐ wúhuà-kěshuō.",
+        "arti": "Dia salah, jadi tidak bisa berkata-kata."
+      },
+      "audio": "kata/65e0-8bdd-53ef-8bf4"
+    },
+    {
+      "hanzi": "无价之宝",
+      "pinyin": "wújiàzhībǎo",
+      "arti": "harta tak ternilai",
+      "contoh": {
+        "hanzi": "健康是无价之宝。",
+        "pinyin": "Jiànkāng shì wújiàzhībǎo.",
+        "arti": "Kesehatan adalah harta tak ternilai."
+      }
+    },
+    {
+      "hanzi": "无济于事",
+      "pinyin": "wújìyúshì",
+      "arti": "tidak menolong; sia-sia",
+      "contoh": {
+        "hanzi": "现在后悔也无济于事。",
+        "pinyin": "Xiànzài hòuhuǐ yě wújìyúshì.",
+        "arti": "Sekarang menyesal pun tidak menolong."
+      }
+    },
+    {
+      "hanzi": "无可厚非",
+      "pinyin": "wúkěhòufēi",
+      "arti": "tidak bisa disalahkan",
+      "contoh": {
+        "hanzi": "他想多赚点儿钱，无可厚非。",
+        "pinyin": "Tā xiǎng duō zhuàn diǎnr qián, wúkěhòufēi.",
+        "arti": "Dia ingin mendapat uang lebih, itu tidak bisa disalahkan."
+      }
+    },
+    {
+      "hanzi": "无可奈何",
+      "pinyin": "wúkěnàihé",
+      "arti": "tidak bisa berbuat apa-apa",
+      "contoh": {
+        "hanzi": "他无可奈何地摇了摇头。",
+        "pinyin": "Tā wúkěnàihé de yáo le yáo tóu.",
+        "arti": "Dia menggeleng tanpa bisa berbuat apa-apa."
+      },
+      "audio": "kata/65e0-53ef-5948-4f55"
+    },
+    {
+      "hanzi": "无论如何",
+      "pinyin": "wúlùn-rúhé",
+      "arti": "bagaimanapun caranya",
+      "contoh": {
+        "hanzi": "我无论如何都要去。",
+        "pinyin": "Wǒ wúlùn-rúhé dōu yào qù.",
+        "arti": "Bagaimanapun caranya saya harus pergi."
+      },
+      "audio": "kata/65e0-8bba-5982-4f55"
+    },
+    {
+      "hanzi": "无能为力",
+      "pinyin": "wúnéngwéilì",
+      "arti": "tidak berdaya membantu",
+      "contoh": {
+        "hanzi": "医生也无能为力了。",
+        "pinyin": "Yīshēng yě wúnéngwéilì le.",
+        "arti": "Dokter pun sudah tidak berdaya."
+      },
+      "audio": "kata/65e0-80fd-4e3a-529b"
+    },
+    {
+      "hanzi": "无所事事",
+      "pinyin": "wúsuǒshìshì",
+      "arti": "menganggur tanpa kegiatan",
+      "contoh": {
+        "hanzi": "他整天无所事事。",
+        "pinyin": "Tā zhěngtiān wúsuǒshìshì.",
+        "arti": "Dia menganggur tanpa kegiatan sepanjang hari."
+      }
+    },
+    {
+      "hanzi": "无所作为",
+      "pinyin": "wúsuǒzuòwéi",
+      "arti": "tidak menghasilkan apa-apa",
+      "contoh": {
+        "hanzi": "年轻人不能无所作为。",
+        "pinyin": "Niánqīngrén bù néng wúsuǒzuòwéi.",
+        "arti": "Anak muda tidak boleh tidak menghasilkan apa-apa."
+      },
+      "audio": "kata/65e0-6240-4f5c-4e3a"
+    },
+    {
+      "hanzi": "无微不至",
+      "pinyin": "wúwēi-búzhì",
+      "arti": "sangat teliti (perhatian)",
+      "contoh": {
+        "hanzi": "护士对病人的照顾无微不至。",
+        "pinyin": "Hùshi duì bìngrén de zhàogù wúwēi-búzhì.",
+        "arti": "Perawatan perawat terhadap pasien sangat teliti."
+      },
+      "audio": "kata/65e0-5fae-4e0d-81f3"
+    },
+    {
+      "hanzi": "无忧无虑",
+      "pinyin": "wúyōu-wúlǜ",
+      "arti": "bebas dari kekhawatiran",
+      "contoh": {
+        "hanzi": "孩子们过着无忧无虑的生活。",
+        "pinyin": "Háizimen guò zhe wúyōu-wúlǜ de shēnghuó.",
+        "arti": "Anak-anak menjalani hidup tanpa kekhawatiran."
+      }
+    }
+  ]
+}
