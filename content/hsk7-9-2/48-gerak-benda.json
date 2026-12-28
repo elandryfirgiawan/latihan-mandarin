@@ -1,0 +1,375 @@
+{
+  "id": "gerak-benda",
+  "judul": "Gerak benda",
+  "ringkasan": "Mengapung, bergoyang, dan tertahan.",
+  "tataBahasa": [
+    {
+      "judul": "Tanpa henti dengan 不停地",
+      "pola": "不停 + 地 + kata kerja",
+      "isi": "不停地 menerangkan tindakan yang terus berulang tanpa jeda.",
+      "contoh": [
+        {
+          "hanzi": "雨不停地下。",
+          "pinyin": "Yǔ bùtíng de xià.",
+          "arti": "Hujan turun tanpa henti."
+        },
+        {
+          "hanzi": "他不停地看手机。",
+          "pinyin": "Tā bùtíng de kàn shǒujī.",
+          "arti": "Dia terus-menerus melihat ponsel."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "熏",
+      "pinyin": "xūn",
+      "arti": "mengasapi; tersengat bau",
+      "contoh": {
+        "hanzi": "厨房的烟熏得我流眼泪。",
+        "pinyin": "Chúfáng de yān xūn de wǒ liú yǎnlèi.",
+        "arti": "Asap dapur membuat mata saya berair."
+      },
+      "audio": "suku/xun1"
+    },
+    {
+      "hanzi": "镶",
+      "pinyin": "xiāng",
+      "arti": "membingkai; menatahkan",
+      "contoh": {
+        "hanzi": "他镶了一颗金牙。",
+        "pinyin": "Tā xiāng le yì kē jīn yá.",
+        "arti": "Dia memasang sebuah gigi emas."
+      },
+      "audio": "suku/xiang1"
+    },
+    {
+      "hanzi": "镶嵌",
+      "pinyin": "xiāngqiàn",
+      "arti": "bertatahkan",
+      "contoh": {
+        "hanzi": "王冠上镶嵌着宝石。",
+        "pinyin": "Wángguān shang xiāngqiàn zhe bǎoshí.",
+        "arti": "Mahkota itu bertatahkan permata."
+      }
+    },
+    {
+      "hanzi": "陷",
+      "pinyin": "xiàn",
+      "arti": "terbenam; terperosok",
+      "contoh": {
+        "hanzi": "车轮陷在泥里了。",
+        "pinyin": "Chēlún xiàn zài ní li le.",
+        "arti": "Roda mobil terbenam di lumpur."
+      },
+      "audio": "suku/xian4"
+    },
+    {
+      "hanzi": "灌输",
+      "pinyin": "guànshū",
+      "arti": "menanamkan (gagasan)",
+      "contoh": {
+        "hanzi": "父母给孩子灌输正确的观念。",
+        "pinyin": "Fùmǔ gěi háizi guànshū zhèngquè de guānniàn.",
+        "arti": "Orang tua menanamkan gagasan yang benar kepada anak."
+      }
+    },
+    {
+      "hanzi": "凑",
+      "pinyin": "còu",
+      "arti": "mengumpulkan sampai cukup; mendekat",
+      "contoh": {
+        "hanzi": "我们凑钱买了一个蛋糕。",
+        "pinyin": "Wǒmen còu qián mǎi le yí gè dàngāo.",
+        "arti": "Kami patungan membeli kue."
+      },
+      "audio": "suku/cou4"
+    },
+    {
+      "hanzi": "垫底",
+      "pinyin": "diàndǐ",
+      "arti": "berada di urutan terbawah; mengalasi",
+      "contoh": {
+        "hanzi": "他的成绩在班里垫底。",
+        "pinyin": "Tā de chéngjì zài bān li diàndǐ.",
+        "arti": "Nilainya paling bawah di kelas."
+      }
+    },
+    {
+      "hanzi": "搁浅",
+      "pinyin": "gēqiǎn",
+      "arti": "kandas",
+      "contoh": {
+        "hanzi": "船在海滩上搁浅了。",
+        "pinyin": "Chuán zài hǎitān shang gēqiǎn le.",
+        "arti": "Kapal kandas di pantai."
+      }
+    },
+    {
+      "hanzi": "勾结",
+      "pinyin": "gōujié",
+      "arti": "bersekongkol",
+      "contoh": {
+        "hanzi": "他们勾结起来骗钱。",
+        "pinyin": "Tāmen gōujié qǐlái piàn qián.",
+        "arti": "Mereka bersekongkol menipu uang."
+      },
+      "audio": "kata/52fe-7ed3"
+    },
+    {
+      "hanzi": "堆砌",
+      "pinyin": "duīqì",
+      "arti": "menumpuk (batu, kata indah)",
+      "contoh": {
+        "hanzi": "文章不要堆砌词语。",
+        "pinyin": "Wénzhāng búyào duīqì cíyǔ.",
+        "arti": "Tulisan jangan menumpuk kata-kata indah."
+      }
+    },
+    {
+      "hanzi": "驮",
+      "pinyin": "tuó",
+      "arti": "mengangkut di punggung",
+      "contoh": {
+        "hanzi": "马驮着很重的东西。",
+        "pinyin": "Mǎ tuó zhe hěn zhòng de dōngxi.",
+        "arti": "Kuda itu mengangkut barang berat di punggungnya."
+      },
+      "audio": "suku/tuo2"
+    },
+    {
+      "hanzi": "截",
+      "pinyin": "jié",
+      "arti": "memutus; mencegat; ruas",
+      "contoh": {
+        "hanzi": "他在路上截住了出租车。",
+        "pinyin": "Tā zài lù shang jié zhù le chūzūchē.",
+        "arti": "Dia mencegat taksi di jalan."
+      },
+      "audio": "suku/jie2"
+    },
+    {
+      "hanzi": "榨",
+      "pinyin": "zhà",
+      "arti": "memeras (sari buah)",
+      "contoh": {
+        "hanzi": "妈妈在榨橙汁。",
+        "pinyin": "Māma zài zhà chéngzhī.",
+        "arti": "Ibu sedang memeras jus jeruk."
+      },
+      "audio": "suku/zha4"
+    },
+    {
+      "hanzi": "遮",
+      "pinyin": "zhē",
+      "arti": "menutupi",
+      "contoh": {
+        "hanzi": "云遮住了太阳。",
+        "pinyin": "Yún zhē zhù le tàiyáng.",
+        "arti": "Awan menutupi matahari."
+      },
+      "audio": "suku/zhe1"
+    },
+    {
+      "hanzi": "遮挡",
+      "pinyin": "zhēdǎng",
+      "arti": "menghalangi (pandangan, cahaya)",
+      "contoh": {
+        "hanzi": "大树遮挡了阳光。",
+        "pinyin": "Dà shù zhēdǎng le yángguāng.",
+        "arti": "Pohon besar menghalangi sinar matahari."
+      }
+    },
+    {
+      "hanzi": "遮盖",
+      "pinyin": "zhēgài",
+      "arti": "menudungi; menyelubungi",
+      "contoh": {
+        "hanzi": "雪遮盖了整条路。",
+        "pinyin": "Xuě zhēgài le zhěng tiáo lù.",
+        "arti": "Salju menyelubungi seluruh jalan."
+      }
+    },
+    {
+      "hanzi": "炼",
+      "pinyin": "liàn",
+      "arti": "memurnikan dengan panas; menempa",
+      "contoh": {
+        "hanzi": "这家工厂炼钢。",
+        "pinyin": "Zhè jiā gōngchǎng liàn gāng.",
+        "arti": "Pabrik ini melebur baja."
+      },
+      "audio": "suku/lian4"
+    },
+    {
+      "hanzi": "投掷",
+      "pinyin": "tóuzhì",
+      "arti": "melempar (lembing, bola)",
+      "contoh": {
+        "hanzi": "他把球投掷得很远。",
+        "pinyin": "Tā bǎ qiú tóuzhì de hěn yuǎn.",
+        "arti": "Dia melempar bola jauh sekali."
+      },
+      "audio": "kata/6295-63b7"
+    },
+    {
+      "hanzi": "投射",
+      "pinyin": "tóushè",
+      "arti": "memproyeksikan; menyorotkan",
+      "contoh": {
+        "hanzi": "灯光投射在墙上。",
+        "pinyin": "Dēngguāng tóushè zài qiáng shang.",
+        "arti": "Cahaya lampu menyorot ke dinding."
+      }
+    },
+    {
+      "hanzi": "竖立",
+      "pinyin": "shùlì",
+      "arti": "tegak berdiri; mendirikan",
+      "contoh": {
+        "hanzi": "门口竖立着一块牌子。",
+        "pinyin": "Ménkǒu shùlì zhe yí kuài páizi.",
+        "arti": "Di pintu tegak berdiri sebuah papan."
+      }
+    },
+    {
+      "hanzi": "颠簸",
+      "pinyin": "diānbǒ",
+      "arti": "terguncang-guncang",
+      "contoh": {
+        "hanzi": "车在山路上颠簸。",
+        "pinyin": "Chē zài shānlù shang diānbǒ.",
+        "arti": "Mobil terguncang-guncang di jalan gunung."
+      },
+      "audio": "kata/98a0-7c38"
+    },
+    {
+      "hanzi": "摇晃",
+      "pinyin": "yáohuàng",
+      "arti": "bergoyang",
+      "contoh": {
+        "hanzi": "船在海上摇晃。",
+        "pinyin": "Chuán zài hǎi shang yáohuàng.",
+        "arti": "Kapal bergoyang di laut."
+      },
+      "audio": "kata/6447-6643"
+    },
+    {
+      "hanzi": "摇摆",
+      "pinyin": "yáobǎi",
+      "arti": "berayun; bimbang",
+      "contoh": {
+        "hanzi": "花在风中摇摆。",
+        "pinyin": "Huā zài fēng zhōng yáobǎi.",
+        "arti": "Bunga berayun ditiup angin."
+      },
+      "audio": "kata/6447-6446"
+    },
+    {
+      "hanzi": "滚动",
+      "pinyin": "gǔndòng",
+      "arti": "berguling; bergulir",
+      "contoh": {
+        "hanzi": "球在地上滚动。",
+        "pinyin": "Qiú zài dì shang gǔndòng.",
+        "arti": "Bola berguling di lantai."
+      },
+      "audio": "kata/6eda-52a8"
+    },
+    {
+      "hanzi": "旋涡",
+      "pinyin": "xuánwō",
+      "arti": "pusaran air",
+      "contoh": {
+        "hanzi": "河里有旋涡，别下水。",
+        "pinyin": "Hé li yǒu xuánwō, bié xiàshuǐ.",
+        "arti": "Di sungai ada pusaran air, jangan masuk."
+      }
+    },
+    {
+      "hanzi": "下坠",
+      "pinyin": "xiàzhuì",
+      "arti": "jatuh ke bawah",
+      "contoh": {
+        "hanzi": "飞机突然下坠。",
+        "pinyin": "Fēijī tūrán xiàzhuì.",
+        "arti": "Pesawat tiba-tiba jatuh ke bawah."
+      }
+    },
+    {
+      "hanzi": "悬",
+      "pinyin": "xuán",
+      "arti": "menggantung; belum selesai",
+      "contoh": {
+        "hanzi": "灯悬在桌子上面。",
+        "pinyin": "Dēng xuán zài zhuōzi shàngmiàn.",
+        "arti": "Lampu menggantung di atas meja."
+      },
+      "audio": "suku/xuan2"
+    },
+    {
+      "hanzi": "悬挂",
+      "pinyin": "xuánguà",
+      "arti": "menggantungkan; terpasang",
+      "contoh": {
+        "hanzi": "墙上悬挂着国旗。",
+        "pinyin": "Qiáng shang xuánguà zhe guóqí.",
+        "arti": "Bendera negara terpasang di dinding."
+      },
+      "audio": "kata/60ac-6302"
+    },
+    {
+      "hanzi": "飘扬",
+      "pinyin": "piāoyáng",
+      "arti": "berkibar",
+      "contoh": {
+        "hanzi": "国旗在风中飘扬。",
+        "pinyin": "Guóqí zài fēng zhōng piāoyáng.",
+        "arti": "Bendera berkibar ditiup angin."
+      },
+      "audio": "kata/98d8-626c"
+    },
+    {
+      "hanzi": "漂浮",
+      "pinyin": "piāofú",
+      "arti": "terapung",
+      "contoh": {
+        "hanzi": "树叶漂浮在水上。",
+        "pinyin": "Shùyè piāofú zài shuǐ shang.",
+        "arti": "Daun terapung di air."
+      }
+    },
+    {
+      "hanzi": "飘浮",
+      "pinyin": "piāofú",
+      "arti": "melayang di udara",
+      "contoh": {
+        "hanzi": "白云在天上飘浮。",
+        "pinyin": "Báiyún zài tiān shang piāofú.",
+        "arti": "Awan putih melayang di langit."
+      }
+    },
+    {
+      "hanzi": "漂流",
+      "pinyin": "piāoliú",
+      "arti": "hanyut; arung jeram",
+      "contoh": {
+        "hanzi": "我们去河里漂流吧。",
+        "pinyin": "Wǒmen qù hé li piāoliú ba.",
+        "arti": "Ayo kita arung jeram di sungai."
+      }
+    },
+    {
+      "hanzi": "盘旋",
+      "pinyin": "pánxuán",
+      "arti": "berputar-putar di udara",
+      "contoh": {
+        "hanzi": "几只鸟在空中盘旋。",
+        "pinyin": "Jǐ zhī niǎo zài kōngzhōng pánxuán.",
+        "arti": "Beberapa burung berputar-putar di udara."
+      },
+      "audio": "kata/76d8-65cb"
+    }
+  ]
+}

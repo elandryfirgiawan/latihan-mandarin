@@ -1,0 +1,340 @@
+{
+  "id": "hati-tulus",
+  "judul": "Hati yang tulus",
+  "ringkasan": "Janji, kesetiaan, dan harapan.",
+  "tataBahasa": [
+    {
+      "judul": "Membawa perasaan dengan 带着",
+      "pola": "带 着 + perasaan + kata kerja",
+      "isi": "带着 tidak hanya untuk barang. Perasaan yang menyertai tindakan juga bisa “dibawa”.",
+      "contoh": [
+        {
+          "hanzi": "他带着希望来到北京。",
+          "pinyin": "Tā dài zhe xīwàng láidào Běijīng.",
+          "arti": "Dia datang ke Beijing dengan membawa harapan."
+        },
+        {
+          "hanzi": "她带着微笑说再见。",
+          "pinyin": "Tā dài zhe wēixiào shuō zàijiàn.",
+          "arti": "Dia mengucapkan selamat tinggal sambil tersenyum."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "诺言",
+      "pinyin": "nuòyán",
+      "arti": "janji",
+      "contoh": {
+        "hanzi": "他没有忘记自己的诺言。",
+        "pinyin": "Tā méi yǒu wàngjì zìjǐ de nuòyán.",
+        "arti": "Dia tidak melupakan janjinya."
+      }
+    },
+    {
+      "hanzi": "诚意",
+      "pinyin": "chéngyì",
+      "arti": "ketulusan; iktikad baik",
+      "contoh": {
+        "hanzi": "我们是带着诚意来的。",
+        "pinyin": "Wǒmen shì dài zhe chéngyì lái de.",
+        "arti": "Kami datang dengan iktikad baik."
+      },
+      "audio": "kata/8bda-610f"
+    },
+    {
+      "hanzi": "真情",
+      "pinyin": "zhēnqíng",
+      "arti": "perasaan sejati",
+      "contoh": {
+        "hanzi": "这封信充满了真情。",
+        "pinyin": "Zhè fēng xìn chōngmǎn le zhēnqíng.",
+        "arti": "Surat ini penuh perasaan sejati."
+      }
+    },
+    {
+      "hanzi": "真心",
+      "pinyin": "zhēnxīn",
+      "arti": "sungguh-sungguh dari hati",
+      "contoh": {
+        "hanzi": "我是真心喜欢你。",
+        "pinyin": "Wǒ shì zhēnxīn xǐhuan nǐ.",
+        "arti": "Saya sungguh menyukaimu."
+      },
+      "audio": "kata/771f-5fc3"
+    },
+    {
+      "hanzi": "忠心",
+      "pinyin": "zhōngxīn",
+      "arti": "kesetiaan (pengabdian)",
+      "contoh": {
+        "hanzi": "狗对主人很忠心。",
+        "pinyin": "Gǒu duì zhǔrén hěn zhōngxīn.",
+        "arti": "Anjing sangat setia kepada tuannya."
+      }
+    },
+    {
+      "hanzi": "忠于",
+      "pinyin": "zhōngyú",
+      "arti": "setia kepada",
+      "contoh": {
+        "hanzi": "他忠于自己的工作。",
+        "pinyin": "Tā zhōngyú zìjǐ de gōngzuò.",
+        "arti": "Dia setia pada pekerjaannya."
+      },
+      "audio": "kata/5fe0-4e8e"
+    },
+    {
+      "hanzi": "忠贞",
+      "pinyin": "zhōngzhēn",
+      "arti": "setia dan teguh (cinta, keyakinan)",
+      "contoh": {
+        "hanzi": "他们的爱情忠贞不变。",
+        "pinyin": "Tāmen de àiqíng zhōngzhēn bú biàn.",
+        "arti": "Cinta mereka setia dan tak berubah."
+      },
+      "audio": "kata/5fe0-8d1e"
+    },
+    {
+      "hanzi": "衷心",
+      "pinyin": "zhōngxīn",
+      "arti": "dari lubuk hati",
+      "contoh": {
+        "hanzi": "衷心祝福你们！",
+        "pinyin": "Zhōngxīn zhùfú nǐmen!",
+        "arti": "Selamat dari lubuk hati kami!"
+      },
+      "audio": "kata/8877-5fc3"
+    },
+    {
+      "hanzi": "由衷",
+      "pinyin": "yóuzhōng",
+      "arti": "tulus keluar dari hati",
+      "contoh": {
+        "hanzi": "我由衷地感谢您。",
+        "pinyin": "Wǒ yóuzhōng de gǎnxiè nín.",
+        "arti": "Saya berterima kasih dengan tulus kepada Anda."
+      }
+    },
+    {
+      "hanzi": "守信",
+      "pinyin": "shǒuxìn",
+      "arti": "menepati kata-kata",
+      "contoh": {
+        "hanzi": "做生意要守信。",
+        "pinyin": "Zuò shēngyi yào shǒuxìn.",
+        "arti": "Berbisnis harus menepati kata-kata."
+      }
+    },
+    {
+      "hanzi": "深情",
+      "pinyin": "shēnqíng",
+      "arti": "penuh kasih yang dalam",
+      "contoh": {
+        "hanzi": "她深情地看着他。",
+        "pinyin": "Tā shēnqíng de kàn zhe tā.",
+        "arti": "Dia menatapnya penuh kasih."
+      },
+      "audio": "kata/6df1-60c5"
+    },
+    {
+      "hanzi": "深情厚谊",
+      "pinyin": "shēnqíng-hòuyì",
+      "arti": "persahabatan yang dalam",
+      "contoh": {
+        "hanzi": "我忘不了你们的深情厚谊。",
+        "pinyin": "Wǒ wàng bù liǎo nǐmen de shēnqíng-hòuyì.",
+        "arti": "Saya tidak akan melupakan persahabatan kalian yang dalam."
+      }
+    },
+    {
+      "hanzi": "心声",
+      "pinyin": "xīnshēng",
+      "arti": "suara hati",
+      "contoh": {
+        "hanzi": "这首歌唱出了我的心声。",
+        "pinyin": "Zhè shǒu gē chàng chū le wǒ de xīnshēng.",
+        "arti": "Lagu ini menyuarakan isi hati saya."
+      }
+    },
+    {
+      "hanzi": "心意",
+      "pinyin": "xīnyì",
+      "arti": "niat baik; tanda kasih",
+      "contoh": {
+        "hanzi": "这是我的一点儿心意。",
+        "pinyin": "Zhè shì wǒ de yìdiǎnr xīnyì.",
+        "arti": "Ini sedikit tanda kasih dari saya."
+      },
+      "audio": "kata/5fc3-610f"
+    },
+    {
+      "hanzi": "好意",
+      "pinyin": "hǎoyì",
+      "arti": "maksud baik",
+      "contoh": {
+        "hanzi": "谢谢你的好意。",
+        "pinyin": "Xièxie nǐ de hǎoyì.",
+        "arti": "Terima kasih atas maksud baikmu."
+      }
+    },
+    {
+      "hanzi": "好心",
+      "pinyin": "hǎoxīn",
+      "arti": "baik hati",
+      "contoh": {
+        "hanzi": "好心的邻居帮了我。",
+        "pinyin": "Hǎoxīn de línjū bāng le wǒ.",
+        "arti": "Tetangga yang baik hati menolong saya."
+      }
+    },
+    {
+      "hanzi": "心血",
+      "pinyin": "xīnxuè",
+      "arti": "jerih payah",
+      "contoh": {
+        "hanzi": "这本书花了他很多心血。",
+        "pinyin": "Zhè běn shū huā le tā hěn duō xīnxuè.",
+        "arti": "Buku ini memakan banyak jerih payahnya."
+      },
+      "audio": "kata/5fc3-8840"
+    },
+    {
+      "hanzi": "苦心",
+      "pinyin": "kǔxīn",
+      "arti": "upaya keras penuh pertimbangan",
+      "contoh": {
+        "hanzi": "孩子不懂父母的苦心。",
+        "pinyin": "Háizi bù dǒng fùmǔ de kǔxīn.",
+        "arti": "Anak tidak paham upaya keras orang tuanya."
+      }
+    },
+    {
+      "hanzi": "心胸",
+      "pinyin": "xīnxiōng",
+      "arti": "kelapangan dada",
+      "contoh": {
+        "hanzi": "他是一个心胸宽广的人。",
+        "pinyin": "Tā shì yí gè xīnxiōng kuānguǎng de rén.",
+        "arti": "Dia orang yang lapang dada."
+      }
+    },
+    {
+      "hanzi": "胸怀",
+      "pinyin": "xiōnghuái",
+      "arti": "jiwa besar; menyimpan di dada",
+      "contoh": {
+        "hanzi": "他有科学家的胸怀。",
+        "pinyin": "Tā yǒu kēxuéjiā de xiōnghuái.",
+        "arti": "Dia berjiwa besar seorang ilmuwan."
+      },
+      "audio": "kata/80f8-6000"
+    },
+    {
+      "hanzi": "恳切",
+      "pinyin": "kěnqiè",
+      "arti": "sungguh-sungguh dan memohon",
+      "contoh": {
+        "hanzi": "他的态度很恳切。",
+        "pinyin": "Tā de tàidù hěn kěnqiè.",
+        "arti": "Sikapnya sungguh-sungguh."
+      },
+      "audio": "kata/6073-5207"
+    },
+    {
+      "hanzi": "亲和力",
+      "pinyin": "qīnhélì",
+      "arti": "kehangatan yang mudah didekati",
+      "contoh": {
+        "hanzi": "新老师很有亲和力。",
+        "pinyin": "Xīn lǎoshī hěn yǒu qīnhélì.",
+        "arti": "Guru baru itu hangat dan mudah didekati."
+      }
+    },
+    {
+      "hanzi": "寄托",
+      "pinyin": "jìtuō",
+      "arti": "menaruh (harapan, rindu)",
+      "contoh": {
+        "hanzi": "父母把希望寄托在孩子身上。",
+        "pinyin": "Fùmǔ bǎ xīwàng jìtuō zài háizi shēn shang.",
+        "arti": "Orang tua menaruh harapan pada anaknya."
+      },
+      "audio": "kata/5bc4-6258"
+    },
+    {
+      "hanzi": "期盼",
+      "pinyin": "qīpàn",
+      "arti": "menanti dengan penuh harap",
+      "contoh": {
+        "hanzi": "全家都期盼他回来。",
+        "pinyin": "Quán jiā dōu qīpàn tā huílái.",
+        "arti": "Seluruh keluarga menanti kepulangannya."
+      }
+    },
+    {
+      "hanzi": "盼",
+      "pinyin": "pàn",
+      "arti": "mengharapkan; menunggu",
+      "contoh": {
+        "hanzi": "孩子盼着过年。",
+        "pinyin": "Háizi pàn zhe guònián.",
+        "arti": "Anak-anak menunggu Imlek."
+      },
+      "audio": "suku/pan4"
+    },
+    {
+      "hanzi": "珍视",
+      "pinyin": "zhēnshì",
+      "arti": "menghargai sebagai hal berharga",
+      "contoh": {
+        "hanzi": "我珍视我们的友谊。",
+        "pinyin": "Wǒ zhēnshì wǒmen de yǒuyì.",
+        "arti": "Saya menghargai persahabatan kita."
+      }
+    },
+    {
+      "hanzi": "珍藏",
+      "pinyin": "zhēncáng",
+      "arti": "menyimpan sebagai koleksi berharga",
+      "contoh": {
+        "hanzi": "他珍藏了很多老照片。",
+        "pinyin": "Tā zhēncáng le hěn duō lǎo zhàopiàn.",
+        "arti": "Dia menyimpan banyak foto lama."
+      }
+    },
+    {
+      "hanzi": "郑重",
+      "pinyin": "zhèngzhòng",
+      "arti": "dengan sungguh-sungguh dan resmi",
+      "contoh": {
+        "hanzi": "他郑重地道歉了。",
+        "pinyin": "Tā zhèngzhòng de dàoqiàn le.",
+        "arti": "Dia meminta maaf dengan sungguh-sungguh."
+      },
+      "audio": "kata/90d1-91cd"
+    },
+    {
+      "hanzi": "情愿",
+      "pinyin": "qíngyuàn",
+      "arti": "rela; lebih suka",
+      "contoh": {
+        "hanzi": "我情愿自己做。",
+        "pinyin": "Wǒ qíngyuàn zìjǐ zuò.",
+        "arti": "Saya lebih suka mengerjakannya sendiri."
+      }
+    },
+    {
+      "hanzi": "乐意",
+      "pinyin": "lèyì",
+      "arti": "dengan senang hati",
+      "contoh": {
+        "hanzi": "我很乐意帮你。",
+        "pinyin": "Wǒ hěn lèyì bāng nǐ.",
+        "arti": "Dengan senang hati saya membantumu."
+      },
+      "audio": "kata/4e50-610f"
+    }
+  ]
+}

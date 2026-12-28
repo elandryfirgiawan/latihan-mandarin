@@ -1,0 +1,361 @@
+{
+  "id": "pabrik-tambang",
+  "judul": "Pabrik dan tambang",
+  "ringkasan": "Produksi, gudang, dan sumber energi.",
+  "tataBahasa": [
+    {
+      "judul": "Terletak di dengan 位于",
+      "pola": "tempat + 位于 + lokasi",
+      "isi": "位于 dipakai untuk letak bangunan, kota, atau negara dalam gaya tulis. Dalam percakapan cukup 在.",
+      "contoh": [
+        {
+          "hanzi": "工厂位于城市的北边。",
+          "pinyin": "Gōngchǎng wèiyú chéngshì de běibian.",
+          "arti": "Pabrik terletak di utara kota."
+        },
+        {
+          "hanzi": "我们学校位于河边。",
+          "pinyin": "Wǒmen xuéxiào wèiyú hé biān.",
+          "arti": "Sekolah kami terletak di tepi sungai."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "车间",
+      "pinyin": "chējiān",
+      "arti": "bengkel pabrik",
+      "contoh": {
+        "hanzi": "车间里声音很大。",
+        "pinyin": "Chējiān li shēngyīn hěn dà.",
+        "arti": "Suara di bengkel pabrik sangat keras."
+      },
+      "audio": "kata/8f66-95f4"
+    },
+    {
+      "hanzi": "生产线",
+      "pinyin": "shēngchǎnxiàn",
+      "arti": "lini produksi",
+      "contoh": {
+        "hanzi": "工厂买了一条新生产线。",
+        "pinyin": "Gōngchǎng mǎi le yì tiáo xīn shēngchǎnxiàn.",
+        "arti": "Pabrik membeli lini produksi baru."
+      }
+    },
+    {
+      "hanzi": "产业链",
+      "pinyin": "chǎnyèliàn",
+      "arti": "rantai industri",
+      "contoh": {
+        "hanzi": "这里有完整的产业链。",
+        "pinyin": "Zhèlǐ yǒu wánzhěng de chǎnyèliàn.",
+        "arti": "Di sini ada rantai industri yang lengkap."
+      }
+    },
+    {
+      "hanzi": "供应链",
+      "pinyin": "gōngyìngliàn",
+      "arti": "rantai pasok",
+      "contoh": {
+        "hanzi": "供应链出了问题。",
+        "pinyin": "Gōngyìngliàn chū le wèntí.",
+        "arti": "Rantai pasok bermasalah."
+      }
+    },
+    {
+      "hanzi": "物流",
+      "pinyin": "wùliú",
+      "arti": "logistik",
+      "contoh": {
+        "hanzi": "现在的物流非常快。",
+        "pinyin": "Xiànzài de wùliú fēicháng kuài.",
+        "arti": "Logistik sekarang sangat cepat."
+      }
+    },
+    {
+      "hanzi": "物资",
+      "pinyin": "wùzī",
+      "arti": "bahan kebutuhan; perbekalan",
+      "contoh": {
+        "hanzi": "救灾物资已经到了。",
+        "pinyin": "Jiùzāi wùzī yǐjīng dào le.",
+        "arti": "Bantuan bencana sudah tiba."
+      },
+      "audio": "kata/7269-8d44"
+    },
+    {
+      "hanzi": "货运",
+      "pinyin": "huòyùn",
+      "arti": "angkutan barang",
+      "contoh": {
+        "hanzi": "这是一列货运火车。",
+        "pinyin": "Zhè shì yí liè huòyùn huǒchē.",
+        "arti": "Ini kereta angkutan barang."
+      }
+    },
+    {
+      "hanzi": "海运",
+      "pinyin": "hǎiyùn",
+      "arti": "angkutan laut",
+      "contoh": {
+        "hanzi": "海运便宜，但是慢。",
+        "pinyin": "Hǎiyùn piányi, dànshì màn.",
+        "arti": "Angkutan laut murah, tetapi lambat."
+      }
+    },
+    {
+      "hanzi": "航运",
+      "pinyin": "hángyùn",
+      "arti": "pelayaran niaga",
+      "contoh": {
+        "hanzi": "这条河的航运很发达。",
+        "pinyin": "Zhè tiáo hé de hángyùn hěn fādá.",
+        "arti": "Pelayaran niaga di sungai ini maju."
+      },
+      "audio": "kata/822a-8fd0"
+    },
+    {
+      "hanzi": "集装箱",
+      "pinyin": "jízhuāngxiāng",
+      "arti": "peti kemas",
+      "contoh": {
+        "hanzi": "港口有很多集装箱。",
+        "pinyin": "Gǎngkǒu yǒu hěn duō jízhuāngxiāng.",
+        "arti": "Di pelabuhan ada banyak peti kemas."
+      }
+    },
+    {
+      "hanzi": "库存",
+      "pinyin": "kùcún",
+      "arti": "stok",
+      "contoh": {
+        "hanzi": "这款鞋没有库存了。",
+        "pinyin": "Zhè kuǎn xié méi yǒu kùcún le.",
+        "arti": "Stok sepatu ini sudah habis."
+      },
+      "audio": "kata/5e93-5b58"
+    },
+    {
+      "hanzi": "储备",
+      "pinyin": "chǔbèi",
+      "arti": "cadangan; menyimpan persediaan",
+      "contoh": {
+        "hanzi": "冬天前要储备粮食。",
+        "pinyin": "Dōngtiān qián yào chǔbèi liángshi.",
+        "arti": "Sebelum musim dingin harus menyimpan persediaan pangan."
+      },
+      "audio": "kata/50a8-5907"
+    },
+    {
+      "hanzi": "储量",
+      "pinyin": "chǔliàng",
+      "arti": "jumlah cadangan (tambang)",
+      "contoh": {
+        "hanzi": "这里的石油储量很大。",
+        "pinyin": "Zhèlǐ de shíyóu chǔliàng hěn dà.",
+        "arti": "Cadangan minyak di sini besar."
+      }
+    },
+    {
+      "hanzi": "工匠",
+      "pinyin": "gōngjiàng",
+      "arti": "perajin",
+      "contoh": {
+        "hanzi": "这位工匠做了四十年家具。",
+        "pinyin": "Zhè wèi gōngjiàng zuò le sìshí nián jiājù.",
+        "arti": "Perajin ini membuat perabot selama empat puluh tahun."
+      }
+    },
+    {
+      "hanzi": "木匠",
+      "pinyin": "mùjiàng",
+      "arti": "tukang kayu",
+      "contoh": {
+        "hanzi": "爷爷年轻时是木匠。",
+        "pinyin": "Yéye niánqīng shí shì mùjiàng.",
+        "arti": "Kakek dulu tukang kayu."
+      },
+      "audio": "kata/6728-5320"
+    },
+    {
+      "hanzi": "铸造",
+      "pinyin": "zhùzào",
+      "arti": "mengecor logam",
+      "contoh": {
+        "hanzi": "工人在铸造一口大钟。",
+        "pinyin": "Gōngrén zài zhùzào yì kǒu dà zhōng.",
+        "arti": "Pekerja sedang mengecor lonceng besar."
+      },
+      "audio": "kata/94f8-9020"
+    },
+    {
+      "hanzi": "钢铁",
+      "pinyin": "gāngtiě",
+      "arti": "baja",
+      "contoh": {
+        "hanzi": "这座城市生产钢铁。",
+        "pinyin": "Zhè zuò chéngshì shēngchǎn gāngtiě.",
+        "arti": "Kota ini menghasilkan baja."
+      }
+    },
+    {
+      "hanzi": "矿",
+      "pinyin": "kuàng",
+      "arti": "tambang; bijih",
+      "contoh": {
+        "hanzi": "山里有一个旧矿。",
+        "pinyin": "Shān li yǒu yí gè jiù kuàng.",
+        "arti": "Di gunung ada tambang lama."
+      },
+      "audio": "suku/kuang4"
+    },
+    {
+      "hanzi": "矿产",
+      "pinyin": "kuàngchǎn",
+      "arti": "hasil tambang",
+      "contoh": {
+        "hanzi": "这个省的矿产很丰富。",
+        "pinyin": "Zhège shěng de kuàngchǎn hěn fēngfù.",
+        "arti": "Hasil tambang provinsi ini melimpah."
+      },
+      "audio": "kata/77ff-4ea7"
+    },
+    {
+      "hanzi": "矿藏",
+      "pinyin": "kuàngcáng",
+      "arti": "kandungan mineral bumi",
+      "contoh": {
+        "hanzi": "地下有丰富的矿藏。",
+        "pinyin": "Dì xià yǒu fēngfù de kuàngcáng.",
+        "arti": "Di bawah tanah ada kandungan mineral yang kaya."
+      },
+      "audio": "kata/77ff-85cf"
+    },
+    {
+      "hanzi": "采矿",
+      "pinyin": "cǎikuàng",
+      "arti": "menambang",
+      "contoh": {
+        "hanzi": "他们在山里采矿。",
+        "pinyin": "Tāmen zài shān li cǎikuàng.",
+        "arti": "Mereka menambang di gunung."
+      }
+    },
+    {
+      "hanzi": "煤炭",
+      "pinyin": "méitàn",
+      "arti": "batu bara",
+      "contoh": {
+        "hanzi": "冬天用煤炭取暖。",
+        "pinyin": "Dōngtiān yòng méitàn qǔnuǎn.",
+        "arti": "Musim dingin memakai batu bara untuk pemanas."
+      }
+    },
+    {
+      "hanzi": "煤气",
+      "pinyin": "méiqì",
+      "arti": "gas dari batu bara; elpiji",
+      "contoh": {
+        "hanzi": "出门前要关好煤气。",
+        "pinyin": "Chūmén qián yào guān hǎo méiqì.",
+        "arti": "Sebelum keluar, tutup gasnya."
+      },
+      "audio": "kata/7164-6c14"
+    },
+    {
+      "hanzi": "燃气",
+      "pinyin": "ránqì",
+      "arti": "gas bakar",
+      "contoh": {
+        "hanzi": "新房子用燃气做饭。",
+        "pinyin": "Xīn fángzi yòng ránqì zuò fàn.",
+        "arti": "Rumah baru memakai gas untuk memasak."
+      }
+    },
+    {
+      "hanzi": "能耗",
+      "pinyin": "nénghào",
+      "arti": "konsumsi energi",
+      "contoh": {
+        "hanzi": "这台空调的能耗很低。",
+        "pinyin": "Zhè tái kōngtiáo de nénghào hěn dī.",
+        "arti": "Konsumsi energi AC ini rendah."
+      }
+    },
+    {
+      "hanzi": "引擎",
+      "pinyin": "yǐnqíng",
+      "arti": "mesin penggerak",
+      "contoh": {
+        "hanzi": "汽车的引擎坏了。",
+        "pinyin": "Qìchē de yǐnqíng huài le.",
+        "arti": "Mesin mobilnya rusak."
+      }
+    },
+    {
+      "hanzi": "马力",
+      "pinyin": "mǎlì",
+      "arti": "tenaga kuda",
+      "contoh": {
+        "hanzi": "这辆车有两百马力。",
+        "pinyin": "Zhè liàng chē yǒu liǎngbǎi mǎlì.",
+        "arti": "Mobil ini bertenaga dua ratus tenaga kuda."
+      },
+      "audio": "kata/9a6c-529b"
+    },
+    {
+      "hanzi": "功率",
+      "pinyin": "gōnglǜ",
+      "arti": "daya (watt)",
+      "contoh": {
+        "hanzi": "这个灯的功率很小。",
+        "pinyin": "Zhège dēng de gōnglǜ hěn xiǎo.",
+        "arti": "Daya lampu ini kecil."
+      }
+    },
+    {
+      "hanzi": "阀门",
+      "pinyin": "fámén",
+      "arti": "katup; keran pipa",
+      "contoh": {
+        "hanzi": "水管的阀门在门后面。",
+        "pinyin": "Shuǐguǎn de fámén zài mén hòumiàn.",
+        "arti": "Katup pipa air ada di belakang pintu."
+      }
+    },
+    {
+      "hanzi": "装置",
+      "pinyin": "zhuāngzhì",
+      "arti": "perangkat; alat terpasang",
+      "contoh": {
+        "hanzi": "车上有安全装置。",
+        "pinyin": "Chē shang yǒu ānquán zhuāngzhì.",
+        "arti": "Di mobil ada perangkat keselamatan."
+      },
+      "audio": "kata/88c5-7f6e"
+    },
+    {
+      "hanzi": "机动",
+      "pinyin": "jīdòng",
+      "arti": "bermesin; dapat dipindah sesuai kebutuhan",
+      "contoh": {
+        "hanzi": "机动车不能开进公园。",
+        "pinyin": "Jīdòng chē bùnéng kāi jìn gōngyuán.",
+        "arti": "Kendaraan bermesin tidak boleh masuk taman."
+      },
+      "audio": "kata/673a-52a8"
+    },
+    {
+      "hanzi": "运转",
+      "pinyin": "yùnzhuǎn",
+      "arti": "berputar; beroperasi",
+      "contoh": {
+        "hanzi": "机器运转得很正常。",
+        "pinyin": "Jīqì yùnzhuǎn de hěn zhèngcháng.",
+        "arti": "Mesinnya beroperasi normal."
+      },
+      "audio": "kata/8fd0-8f6c"
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "id": "acara-resmi",
+  "judul": "Acara resmi",
+  "ringkasan": "Upacara, tamu, dan sorak penonton.",
+  "tataBahasa": [
+    {
+      "judul": "Menyapa hadirin dengan 各位",
+      "pola": "各 位 + sebutan",
+      "isi": "各位 dipakai untuk menyapa sekelompok orang dengan sopan, misalnya di awal pidato atau pengumuman.",
+      "contoh": [
+        {
+          "hanzi": "各位朋友，大家好！",
+          "pinyin": "Gè wèi péngyou, dàjiā hǎo!",
+          "arti": "Teman-teman sekalian, halo semuanya!"
+        },
+        {
+          "hanzi": "各位旅客，火车要到站了。",
+          "pinyin": "Gè wèi lǚkè, huǒchē yào dào zhàn le.",
+          "arti": "Para penumpang, kereta akan segera tiba di stasiun."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "剪彩",
+      "pinyin": "jiǎncǎi",
+      "arti": "menggunting pita",
+      "contoh": {
+        "hanzi": "市长给新商店剪彩。",
+        "pinyin": "Shìzhǎng gěi xīn shāngdiàn jiǎncǎi.",
+        "arti": "Wali kota menggunting pita toko baru."
+      },
+      "audio": "kata/526a-5f69"
+    },
+    {
+      "hanzi": "盛会",
+      "pinyin": "shènghuì",
+      "arti": "perhelatan akbar",
+      "contoh": {
+        "hanzi": "这是一次体育的盛会。",
+        "pinyin": "Zhè shì yí cì tǐyù de shènghuì.",
+        "arti": "Ini perhelatan akbar olahraga."
+      }
+    },
+    {
+      "hanzi": "会场",
+      "pinyin": "huìchǎng",
+      "arti": "tempat rapat atau acara",
+      "contoh": {
+        "hanzi": "会场里坐满了人。",
+        "pinyin": "Huìchǎng li zuò mǎn le rén.",
+        "arti": "Tempat acara penuh orang."
+      },
+      "audio": "kata/4f1a-573a"
+    },
+    {
+      "hanzi": "盛情",
+      "pinyin": "shèngqíng",
+      "arti": "keramahan yang hangat",
+      "contoh": {
+        "hanzi": "谢谢你们的盛情款待。",
+        "pinyin": "Xièxie nǐmen de shèngqíng kuǎndài.",
+        "arti": "Terima kasih atas jamuan hangat kalian."
+      },
+      "audio": "kata/76db-60c5"
+    },
+    {
+      "hanzi": "东道主",
+      "pinyin": "dōngdàozhǔ",
+      "arti": "tuan rumah (acara)",
+      "contoh": {
+        "hanzi": "这次比赛的东道主是上海。",
+        "pinyin": "Zhè cì bǐsài de dōngdàozhǔ shì Shànghǎi.",
+        "arti": "Tuan rumah lomba kali ini Shanghai."
+      },
+      "audio": "kata/4e1c-9053-4e3b"
+    },
+    {
+      "hanzi": "佳节",
+      "pinyin": "jiājié",
+      "arti": "hari raya yang indah",
+      "contoh": {
+        "hanzi": "祝您佳节快乐！",
+        "pinyin": "Zhù nín jiājié kuàilè!",
+        "arti": "Selamat merayakan hari raya!"
+      }
+    },
+    {
+      "hanzi": "联欢",
+      "pinyin": "liánhuān",
+      "arti": "pesta ramah-tamah",
+      "contoh": {
+        "hanzi": "两个班一起联欢。",
+        "pinyin": "Liǎng gè bān yìqǐ liánhuān.",
+        "arti": "Kedua kelas mengadakan pesta ramah-tamah."
+      },
+      "audio": "kata/8054-6b22"
+    },
+    {
+      "hanzi": "精彩纷呈",
+      "pinyin": "jīngcǎi-fēnchéng",
+      "arti": "penuh suguhan menarik",
+      "contoh": {
+        "hanzi": "晚会的节目精彩纷呈。",
+        "pinyin": "Wǎnhuì de jiémù jīngcǎi-fēnchéng.",
+        "arti": "Acara malam itu penuh suguhan menarik."
+      }
+    },
+    {
+      "hanzi": "喝彩",
+      "pinyin": "hècǎi",
+      "arti": "sorak pujian",
+      "contoh": {
+        "hanzi": "观众为她喝彩。",
+        "pinyin": "Guānzhòng wèi tā hècǎi.",
+        "arti": "Penonton bersorak memujinya."
+      }
+    },
+    {
+      "hanzi": "叫好",
+      "pinyin": "jiàohǎo",
+      "arti": "berseru “bagus!”",
+      "contoh": {
+        "hanzi": "大家都拍手叫好。",
+        "pinyin": "Dàjiā dōu pāishǒu jiàohǎo.",
+        "arti": "Semua bertepuk tangan dan berseru “bagus!”."
+      }
+    },
+    {
+      "hanzi": "追捧",
+      "pinyin": "zhuīpěng",
+      "arti": "menggandrungi",
+      "contoh": {
+        "hanzi": "这位歌手受到年轻人的追捧。",
+        "pinyin": "Zhè wèi gēshǒu shòudào niánqīngrén de zhuīpěng.",
+        "arti": "Penyanyi ini digandrungi anak muda."
+      }
+    },
+    {
+      "hanzi": "莅临",
+      "pinyin": "lìlín",
+      "arti": "berkenan hadir",
+      "contoh": {
+        "hanzi": "欢迎各位领导莅临指导。",
+        "pinyin": "Huānyíng gè wèi lǐngdǎo lìlín zhǐdǎo.",
+        "arti": "Selamat datang para pimpinan yang berkenan hadir."
+      }
+    },
+    {
+      "hanzi": "亮相",
+      "pinyin": "liàngxiàng",
+      "arti": "tampil perdana",
+      "contoh": {
+        "hanzi": "新车在展览上亮相了。",
+        "pinyin": "Xīn chē zài zhǎnlǎn shang liàngxiàng le.",
+        "arti": "Mobil baru tampil perdana di pameran."
+      }
+    },
+    {
+      "hanzi": "露面",
+      "pinyin": "lòumiàn",
+      "arti": "menampakkan diri",
+      "contoh": {
+        "hanzi": "他已经很久没露面了。",
+        "pinyin": "Tā yǐjīng hěn jiǔ méi lòumiàn le.",
+        "arti": "Sudah lama dia tidak menampakkan diri."
+      },
+      "audio": "kata/9732-9762"
+    },
+    {
+      "hanzi": "缺席",
+      "pinyin": "quēxí",
+      "arti": "absen",
+      "contoh": {
+        "hanzi": "今天有两个学生缺席。",
+        "pinyin": "Jīntiān yǒu liǎng gè xuésheng quēxí.",
+        "arti": "Hari ini ada dua siswa absen."
+      },
+      "audio": "kata/7f3a-5e2d"
+    },
+    {
+      "hanzi": "就座",
+      "pinyin": "jiùzuò",
+      "arti": "mengambil tempat duduk",
+      "contoh": {
+        "hanzi": "请各位就座。",
+        "pinyin": "Qǐng gè wèi jiùzuò.",
+        "arti": "Silakan duduk, hadirin."
+      }
+    },
+    {
+      "hanzi": "席位",
+      "pinyin": "xíwèi",
+      "arti": "kursi (parlemen, sidang)",
+      "contoh": {
+        "hanzi": "这个党得到了十个席位。",
+        "pinyin": "Zhège dǎng dédào le shí gè xíwèi.",
+        "arti": "Partai ini mendapat sepuluh kursi."
+      },
+      "audio": "kata/5e2d-4f4d"
+    },
+    {
+      "hanzi": "首批",
+      "pinyin": "shǒupī",
+      "arti": "angkatan pertama",
+      "contoh": {
+        "hanzi": "首批游客已经到了。",
+        "pinyin": "Shǒupī yóukè yǐjīng dào le.",
+        "arti": "Rombongan turis pertama sudah tiba."
+      }
+    },
+    {
+      "hanzi": "首付",
+      "pinyin": "shǒufù",
+      "arti": "uang muka",
+      "contoh": {
+        "hanzi": "这套房子的首付是三十万。",
+        "pinyin": "Zhè tào fángzi de shǒufù shì sānshíwàn.",
+        "arti": "Uang muka rumah ini tiga ratus ribu."
+      }
+    },
+    {
+      "hanzi": "阵容",
+      "pinyin": "zhènróng",
+      "arti": "susunan pemain",
+      "contoh": {
+        "hanzi": "两队的阵容都很强。",
+        "pinyin": "Liǎng duì de zhènróng dōu hěn qiáng.",
+        "arti": "Susunan pemain kedua tim kuat."
+      },
+      "audio": "kata/9635-5bb9"
+    },
+    {
+      "hanzi": "阵营",
+      "pinyin": "zhènyíng",
+      "arti": "kubu",
+      "contoh": {
+        "hanzi": "他们不在同一个阵营。",
+        "pinyin": "Tāmen bú zài tóng yí gè zhènyíng.",
+        "arti": "Mereka tidak berada di kubu yang sama."
+      },
+      "audio": "kata/9635-8425"
+    },
+    {
+      "hanzi": "看台",
+      "pinyin": "kàntái",
+      "arti": "tribun penonton",
+      "contoh": {
+        "hanzi": "看台上坐着三千人。",
+        "pinyin": "Kàntái shang zuò zhe sānqiān rén.",
+        "arti": "Di tribun duduk tiga ribu orang."
+      }
+    },
+    {
+      "hanzi": "沙龙",
+      "pinyin": "shālóng",
+      "arti": "salon; pertemuan seni",
+      "contoh": {
+        "hanzi": "我参加了一个文学沙龙。",
+        "pinyin": "Wǒ cānjiā le yí gè wénxué shālóng.",
+        "arti": "Saya mengikuti pertemuan sastra."
+      }
+    },
+    {
+      "hanzi": "观摩",
+      "pinyin": "guānmó",
+      "arti": "menonton untuk belajar",
+      "contoh": {
+        "hanzi": "老师们来观摩他的课。",
+        "pinyin": "Lǎoshī men lái guānmó tā de kè.",
+        "arti": "Para guru datang mengamati kelasnya untuk belajar."
+      }
+    },
+    {
+      "hanzi": "观感",
+      "pinyin": "guāngǎn",
+      "arti": "kesan setelah melihat",
+      "contoh": {
+        "hanzi": "请谈谈你的观感。",
+        "pinyin": "Qǐng tántan nǐ de guāngǎn.",
+        "arti": "Ceritakan kesanmu setelah melihatnya."
+      }
+    },
+    {
+      "hanzi": "许愿",
+      "pinyin": "xǔyuàn",
+      "arti": "mengucap harapan; bernazar",
+      "contoh": {
+        "hanzi": "吹蜡烛前先许愿。",
+        "pinyin": "Chuī làzhú qián xiān xǔyuàn.",
+        "arti": "Sebelum meniup lilin, ucapkan harapan dulu."
+      }
+    },
+    {
+      "hanzi": "诸位",
+      "pinyin": "zhūwèi",
+      "arti": "saudara sekalian",
+      "contoh": {
+        "hanzi": "诸位请安静。",
+        "pinyin": "Zhūwèi qǐng ānjìng.",
+        "arti": "Saudara sekalian, mohon tenang."
+      },
+      "audio": "kata/8bf8-4f4d"
+    },
+    {
+      "hanzi": "献",
+      "pinyin": "xiàn",
+      "arti": "mempersembahkan",
+      "contoh": {
+        "hanzi": "孩子们给老师献花。",
+        "pinyin": "Háizi men gěi lǎoshī xiàn huā.",
+        "arti": "Anak-anak mempersembahkan bunga kepada guru."
+      },
+      "audio": "suku/xian4"
+    },
+    {
+      "hanzi": "洗礼",
+      "pinyin": "xǐlǐ",
+      "arti": "pembaptisan; tempaan",
+      "contoh": {
+        "hanzi": "他经受了战争的洗礼。",
+        "pinyin": "Tā jīngshòu le zhànzhēng de xǐlǐ.",
+        "arti": "Dia telah ditempa perang."
+      }
+    },
+    {
+      "hanzi": "前夕",
+      "pinyin": "qiánxī",
+      "arti": "malam menjelang",
+      "contoh": {
+        "hanzi": "春节前夕，大家都忙着买东西。",
+        "pinyin": "Chūnjié qiánxī, dàjiā dōu máng zhe mǎi dōngxi.",
+        "arti": "Menjelang Imlek semua sibuk berbelanja."
+      }
+    },
+    {
+      "hanzi": "轰动",
+      "pinyin": "hōngdòng",
+      "arti": "menggemparkan",
+      "contoh": {
+        "hanzi": "这部电影轰动了全国。",
+        "pinyin": "Zhè bù diànyǐng hōngdòng le quán guó.",
+        "arti": "Film ini menggemparkan seluruh negeri."
+      },
+      "audio": "kata/8f70-52a8"
+    },
+    {
+      "hanzi": "留念",
+      "pinyin": "liúniàn",
+      "arti": "sebagai kenang-kenangan",
+      "contoh": {
+        "hanzi": "我们一起照相留念吧。",
+        "pinyin": "Wǒmen yìqǐ zhàoxiàng liúniàn ba.",
+        "arti": "Ayo berfoto bersama sebagai kenang-kenangan."
+      },
+      "audio": "kata/7559-5ff5"
+    },
+    {
+      "hanzi": "狂欢",
+      "pinyin": "kuánghuān",
+      "arti": "berpesta pora",
+      "contoh": {
+        "hanzi": "年轻人狂欢到半夜。",
+        "pinyin": "Niánqīngrén kuánghuān dào bànyè.",
+        "arti": "Anak muda berpesta sampai tengah malam."
+      }
+    }
+  ]
+}

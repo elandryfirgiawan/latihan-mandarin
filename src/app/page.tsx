@@ -36,7 +36,7 @@ export default function Beranda() {
 
       <section>
         <h2>Bagian berikutnya</h2>
-        <p>HSK 7–9 dibagi menjadi tiga bagian. Bagian 2 tentang masyarakat, ekonomi, dan ilmu pengetahuan, serta bagian 3 tentang kata abstrak dan idiom, belum tersedia dan akan ditambahkan bertahap. Anda bisa <Link href="/tentang#kontribusi">ikut menulis materinya</Link>.</p>
+        <p>HSK 7–9 dibagi menjadi tiga bagian. Bagian 3 tentang kata abstrak, kata hubung, dan idiom belum tersedia dan akan ditambahkan nanti. Anda bisa <Link href="/tentang#kontribusi">ikut menulis materinya</Link>.</p>
       </section>
     </>
   );

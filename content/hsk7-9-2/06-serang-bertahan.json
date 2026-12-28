@@ -1,0 +1,381 @@
+{
+  "id": "serang-bertahan",
+  "judul": "Menyerang dan bertahan",
+  "ringkasan": "Merebut, menjaga, dan menyerah.",
+  "tataBahasa": [
+    {
+      "judul": "Menghadap ke dengan 朝",
+      "pola": "朝 + arah + kata kerja",
+      "isi": "朝 dibaca cháo dan berarti “menghadap ke, ke arah”. Berbeda dari 往, 朝 bisa dipakai untuk benda yang diam.",
+      "contoh": [
+        {
+          "hanzi": "他朝我笑了笑。",
+          "pinyin": "Tā cháo wǒ xiào le xiào.",
+          "arti": "Dia tersenyum ke arah saya."
+        },
+        {
+          "hanzi": "房间的窗户朝南。",
+          "pinyin": "Fángjiān de chuānghu cháo nán.",
+          "arti": "Jendela kamarnya menghadap selatan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "进攻",
+      "pinyin": "jìngōng",
+      "arti": "menyerang",
+      "contoh": {
+        "hanzi": "我们队开始进攻了。",
+        "pinyin": "Wǒmen duì kāishǐ jìngōng le.",
+        "arti": "Tim kami mulai menyerang."
+      },
+      "audio": "kata/8fdb-653b"
+    },
+    {
+      "hanzi": "攻",
+      "pinyin": "gōng",
+      "arti": "menggempur",
+      "contoh": {
+        "hanzi": "他们攻了三天才进城。",
+        "pinyin": "Tāmen gōng le sān tiān cái jìn chéng.",
+        "arti": "Mereka menggempur tiga hari baru masuk kota."
+      },
+      "audio": "suku/gong1"
+    },
+    {
+      "hanzi": "攻势",
+      "pinyin": "gōngshì",
+      "arti": "serbuan; ofensif",
+      "contoh": {
+        "hanzi": "对方的攻势很强。",
+        "pinyin": "Duìfāng de gōngshì hěn qiáng.",
+        "arti": "Serbuan lawan sangat kuat."
+      }
+    },
+    {
+      "hanzi": "进军",
+      "pinyin": "jìnjūn",
+      "arti": "bergerak maju; merambah",
+      "contoh": {
+        "hanzi": "这家公司准备进军海外市场。",
+        "pinyin": "Zhè jiā gōngsī zhǔnbèi jìnjūn hǎiwài shìchǎng.",
+        "arti": "Perusahaan ini bersiap merambah pasar luar negeri."
+      },
+      "audio": "kata/8fdb-519b"
+    },
+    {
+      "hanzi": "占领",
+      "pinyin": "zhànlǐng",
+      "arti": "menduduki",
+      "contoh": {
+        "hanzi": "敌人占领了这座城。",
+        "pinyin": "Dírén zhànlǐng le zhè zuò chéng.",
+        "arti": "Musuh menduduki kota ini."
+      },
+      "audio": "kata/5360-9886"
+    },
+    {
+      "hanzi": "侵略",
+      "pinyin": "qīnlüè",
+      "arti": "agresi; menginvasi",
+      "contoh": {
+        "hanzi": "他们反对侵略别的国家。",
+        "pinyin": "Tāmen fǎnduì qīnlüè bié de guójiā.",
+        "arti": "Mereka menentang agresi terhadap negara lain."
+      },
+      "audio": "kata/4fb5-7565"
+    },
+    {
+      "hanzi": "侵占",
+      "pinyin": "qīnzhàn",
+      "arti": "mengambil alih secara tidak sah",
+      "contoh": {
+        "hanzi": "他侵占了公司的钱。",
+        "pinyin": "Tā qīnzhàn le gōngsī de qián.",
+        "arti": "Dia mengambil uang perusahaan secara tidak sah."
+      },
+      "audio": "kata/4fb5-5360"
+    },
+    {
+      "hanzi": "霸占",
+      "pinyin": "bàzhàn",
+      "arti": "menguasai dengan paksa",
+      "contoh": {
+        "hanzi": "弟弟总霸占着电视。",
+        "pinyin": "Dìdi zǒng bàzhàn zhe diànshì.",
+        "arti": "Adik selalu menguasai televisi."
+      },
+      "audio": "kata/9738-5360"
+    },
+    {
+      "hanzi": "掠夺",
+      "pinyin": "lüèduó",
+      "arti": "menjarah",
+      "contoh": {
+        "hanzi": "他们掠夺了很多财富。",
+        "pinyin": "Tāmen lüèduó le hěn duō cáifù.",
+        "arti": "Mereka menjarah banyak kekayaan."
+      },
+      "audio": "kata/63a0-593a"
+    },
+    {
+      "hanzi": "征服",
+      "pinyin": "zhēngfú",
+      "arti": "menaklukkan",
+      "contoh": {
+        "hanzi": "他的歌声征服了观众。",
+        "pinyin": "Tā de gēshēng zhēngfú le guānzhòng.",
+        "arti": "Nyanyiannya menaklukkan penonton."
+      },
+      "audio": "kata/5f81-670d"
+    },
+    {
+      "hanzi": "屠杀",
+      "pinyin": "túshā",
+      "arti": "membantai",
+      "contoh": {
+        "hanzi": "历史上有过多次屠杀。",
+        "pinyin": "Lìshǐ shang yǒu guo duō cì túshā.",
+        "arti": "Dalam sejarah terjadi banyak pembantaian."
+      },
+      "audio": "kata/5c60-6740"
+    },
+    {
+      "hanzi": "歼灭",
+      "pinyin": "jiānmiè",
+      "arti": "membinasakan (pasukan)",
+      "contoh": {
+        "hanzi": "敌人被全部歼灭。",
+        "pinyin": "Dírén bèi quánbù jiānmiè.",
+        "arti": "Musuh dibinasakan seluruhnya."
+      },
+      "audio": "kata/6b7c-706d"
+    },
+    {
+      "hanzi": "防守",
+      "pinyin": "fángshǒu",
+      "arti": "bertahan (dalam laga atau perang)",
+      "contoh": {
+        "hanzi": "这个队员防守很好。",
+        "pinyin": "Zhè gè duìyuán fángshǒu hěn hǎo.",
+        "arti": "Pemain ini bertahan dengan baik."
+      },
+      "audio": "kata/9632-5b88"
+    },
+    {
+      "hanzi": "防卫",
+      "pinyin": "fángwèi",
+      "arti": "membela diri; pertahanan",
+      "contoh": {
+        "hanzi": "女生学习自我防卫。",
+        "pinyin": "Nǚshēng xuéxí zìwǒ fángwèi.",
+        "arti": "Para siswi belajar membela diri."
+      }
+    },
+    {
+      "hanzi": "防御",
+      "pinyin": "fángyù",
+      "arti": "menangkis serangan; bertahan",
+      "contoh": {
+        "hanzi": "城墙是用来防御敌人的。",
+        "pinyin": "Chéngqiáng shì yònglái fángyù dírén de.",
+        "arti": "Tembok kota dipakai untuk menangkis musuh."
+      },
+      "audio": "kata/9632-5fa1"
+    },
+    {
+      "hanzi": "抵御",
+      "pinyin": "dǐyù",
+      "arti": "menahan (cuaca, serangan)",
+      "contoh": {
+        "hanzi": "厚衣服可以抵御寒冷。",
+        "pinyin": "Hòu yīfu kěyǐ dǐyù hánlěng.",
+        "arti": "Baju tebal bisa menahan dingin."
+      }
+    },
+    {
+      "hanzi": "抵挡",
+      "pinyin": "dǐdǎng",
+      "arti": "menahan laju; membendung",
+      "contoh": {
+        "hanzi": "他抵挡不住美食的诱惑。",
+        "pinyin": "Tā dǐdǎng bú zhù měishí de yòuhuò.",
+        "arti": "Dia tidak bisa menahan godaan makanan enak."
+      }
+    },
+    {
+      "hanzi": "保卫",
+      "pinyin": "bǎowèi",
+      "arti": "membela; mempertahankan",
+      "contoh": {
+        "hanzi": "战士们保卫国家。",
+        "pinyin": "Zhànshì men bǎowèi guójiā.",
+        "arti": "Para prajurit membela negara."
+      },
+      "audio": "kata/4fdd-536b"
+    },
+    {
+      "hanzi": "捍卫",
+      "pinyin": "hànwèi",
+      "arti": "membela dengan gigih",
+      "contoh": {
+        "hanzi": "我们要捍卫自己的权利。",
+        "pinyin": "Wǒmen yào hànwèi zìjǐ de quánlì.",
+        "arti": "Kita harus gigih membela hak kita."
+      },
+      "audio": "kata/634d-536b"
+    },
+    {
+      "hanzi": "守候",
+      "pinyin": "shǒuhòu",
+      "arti": "menunggui",
+      "contoh": {
+        "hanzi": "她整夜守候在孩子身边。",
+        "pinyin": "Tā zhěng yè shǒuhòu zài háizi shēnbiān.",
+        "arti": "Dia menunggui anaknya semalaman."
+      }
+    },
+    {
+      "hanzi": "驻",
+      "pinyin": "zhù",
+      "arti": "bertugas menetap di",
+      "contoh": {
+        "hanzi": "他是驻外记者。",
+        "pinyin": "Tā shì zhù wài jìzhě.",
+        "arti": "Dia wartawan yang bertugas di luar negeri."
+      },
+      "audio": "suku/zhu4"
+    },
+    {
+      "hanzi": "驻扎",
+      "pinyin": "zhùzhā",
+      "arti": "berkemah; ditempatkan (pasukan)",
+      "contoh": {
+        "hanzi": "军队驻扎在河边。",
+        "pinyin": "Jūnduì zhùzhā zài hé biān.",
+        "arti": "Pasukan berkemah di tepi sungai."
+      },
+      "audio": "kata/9a7b-624e"
+    },
+    {
+      "hanzi": "阵地",
+      "pinyin": "zhèndì",
+      "arti": "posisi tempur",
+      "contoh": {
+        "hanzi": "他们守住了阵地。",
+        "pinyin": "Tāmen shǒu zhù le zhèndì.",
+        "arti": "Mereka mempertahankan posisi."
+      },
+      "audio": "kata/9635-5730"
+    },
+    {
+      "hanzi": "前线",
+      "pinyin": "qiánxiàn",
+      "arti": "garis depan",
+      "contoh": {
+        "hanzi": "医生也去了前线。",
+        "pinyin": "Yīshēng yě qù le qiánxiàn.",
+        "arti": "Dokter pun pergi ke garis depan."
+      },
+      "audio": "kata/524d-7ebf"
+    },
+    {
+      "hanzi": "投降",
+      "pinyin": "tóuxiáng",
+      "arti": "menyerah",
+      "contoh": {
+        "hanzi": "敌人终于投降了。",
+        "pinyin": "Dírén zhōngyú tóuxiáng le.",
+        "arti": "Musuh akhirnya menyerah."
+      },
+      "audio": "kata/6295-964d"
+    },
+    {
+      "hanzi": "俘虏",
+      "pinyin": "fúlǔ",
+      "arti": "tawanan; menawan",
+      "contoh": {
+        "hanzi": "他当过俘虏。",
+        "pinyin": "Tā dāng guo fúlǔ.",
+        "arti": "Dia pernah menjadi tawanan."
+      },
+      "audio": "kata/4fd8-864f"
+    },
+    {
+      "hanzi": "俘获",
+      "pinyin": "fúhuò",
+      "arti": "merebut; memikat hati",
+      "contoh": {
+        "hanzi": "她的笑俘获了大家的心。",
+        "pinyin": "Tā de xiào fúhuò le dàjiā de xīn.",
+        "arti": "Senyumnya memikat hati semua orang."
+      }
+    },
+    {
+      "hanzi": "撤",
+      "pinyin": "chè",
+      "arti": "menarik kembali",
+      "contoh": {
+        "hanzi": "请把这些盘子撤了。",
+        "pinyin": "Qǐng bǎ zhèxiē pánzi chè le.",
+        "arti": "Tolong angkat piring-piring ini."
+      },
+      "audio": "suku/che4"
+    },
+    {
+      "hanzi": "撤离",
+      "pinyin": "chèlí",
+      "arti": "meninggalkan tempat; evakuasi",
+      "contoh": {
+        "hanzi": "居民已经安全撤离。",
+        "pinyin": "Jūmín yǐjīng ānquán chèlí.",
+        "arti": "Penduduk sudah dievakuasi dengan selamat."
+      }
+    },
+    {
+      "hanzi": "撤退",
+      "pinyin": "chètuì",
+      "arti": "mundur (pasukan)",
+      "contoh": {
+        "hanzi": "军队晚上撤退了。",
+        "pinyin": "Jūnduì wǎnshang chètuì le.",
+        "arti": "Pasukan mundur pada malam hari."
+      },
+      "audio": "kata/64a4-9000"
+    },
+    {
+      "hanzi": "退却",
+      "pinyin": "tuìquè",
+      "arti": "surut; mundur karena gentar",
+      "contoh": {
+        "hanzi": "遇到困难不要退却。",
+        "pinyin": "Yùdào kùnnan búyào tuìquè.",
+        "arti": "Jangan mundur saat menghadapi kesulitan."
+      }
+    },
+    {
+      "hanzi": "堡垒",
+      "pinyin": "bǎolěi",
+      "arti": "benteng",
+      "contoh": {
+        "hanzi": "山上有一座古老的堡垒。",
+        "pinyin": "Shān shang yǒu yí zuò gǔlǎo de bǎolěi.",
+        "arti": "Di gunung ada sebuah benteng kuno."
+      },
+      "audio": "kata/5821-5792"
+    },
+    {
+      "hanzi": "封锁",
+      "pinyin": "fēngsuǒ",
+      "arti": "memblokade",
+      "contoh": {
+        "hanzi": "警察封锁了这条路。",
+        "pinyin": "Jǐngchá fēngsuǒ le zhè tiáo lù.",
+        "arti": "Polisi menutup jalan ini."
+      },
+      "audio": "kata/5c01-9501"
+    }
+  ]
+}

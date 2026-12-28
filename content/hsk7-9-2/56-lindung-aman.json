@@ -1,0 +1,351 @@
+{
+  "id": "lindung-aman",
+  "judul": "Terlindung dan aman",
+  "ringkasan": "Menenangkan, menolong, dan meredakan.",
+  "tataBahasa": [
+    {
+      "judul": "Supaya tidak dengan 以免",
+      "pola": "tindakan，以免 + akibat yang dihindari",
+      "isi": "以免 menyebut akibat buruk yang ingin dihindari, sehingga tidak perlu kata ingkar lagi.",
+      "contoh": [
+        {
+          "hanzi": "早点儿走，以免迟到。",
+          "pinyin": "Zǎodiǎnr zǒu, yǐmiǎn chídào.",
+          "arti": "Berangkatlah lebih awal supaya tidak terlambat."
+        },
+        {
+          "hanzi": "小声点儿，以免影响别人。",
+          "pinyin": "Xiǎoshēng diǎnr, yǐmiǎn yǐngxiǎng biérén.",
+          "arti": "Pelankan suara supaya tidak mengganggu orang lain."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "安定",
+      "pinyin": "āndìng",
+      "arti": "stabil; tenteram",
+      "contoh": {
+        "hanzi": "他想过安定的生活。",
+        "pinyin": "Tā xiǎng guò āndìng de shēnghuó.",
+        "arti": "Dia ingin hidup tenteram."
+      },
+      "audio": "kata/5b89-5b9a"
+    },
+    {
+      "hanzi": "安心",
+      "pinyin": "ānxīn",
+      "arti": "tenang hati",
+      "contoh": {
+        "hanzi": "你安心养病吧。",
+        "pinyin": "Nǐ ānxīn yǎng bìng ba.",
+        "arti": "Tenanglah dan pulihkan kesehatanmu."
+      },
+      "audio": "kata/5b89-5fc3"
+    },
+    {
+      "hanzi": "太平",
+      "pinyin": "tàipíng",
+      "arti": "damai sejahtera",
+      "contoh": {
+        "hanzi": "大家都希望天下太平。",
+        "pinyin": "Dàjiā dōu xīwàng tiānxià tàipíng.",
+        "arti": "Semua berharap dunia damai."
+      },
+      "audio": "kata/592a-5e73"
+    },
+    {
+      "hanzi": "屏障",
+      "pinyin": "píngzhàng",
+      "arti": "penghalang pelindung",
+      "contoh": {
+        "hanzi": "森林是城市的天然屏障。",
+        "pinyin": "Sēnlín shì chéngshì de tiānrán píngzhàng.",
+        "arti": "Hutan adalah pelindung alami kota."
+      },
+      "audio": "kata/5c4f-969c"
+    },
+    {
+      "hanzi": "后盾",
+      "pinyin": "hòudùn",
+      "arti": "penyokong di belakang",
+      "contoh": {
+        "hanzi": "家人是我最大的后盾。",
+        "pinyin": "Jiārén shì wǒ zuì dà de hòudùn.",
+        "arti": "Keluarga adalah penyokong terbesar saya."
+      }
+    },
+    {
+      "hanzi": "后顾之忧",
+      "pinyin": "hòugùzhīyōu",
+      "arti": "kekhawatiran akan urusan di belakang",
+      "contoh": {
+        "hanzi": "有了保险，他没有后顾之忧。",
+        "pinyin": "Yǒu le bǎoxiǎn, tā méi yǒu hòugùzhīyōu.",
+        "arti": "Dengan asuransi, dia tidak punya kekhawatiran."
+      }
+    },
+    {
+      "hanzi": "包庇",
+      "pinyin": "bāobì",
+      "arti": "melindungi orang bersalah",
+      "contoh": {
+        "hanzi": "你不能包庇他。",
+        "pinyin": "Nǐ bùnéng bāobì tā.",
+        "arti": "Kamu tidak boleh melindungi kesalahannya."
+      }
+    },
+    {
+      "hanzi": "把关",
+      "pinyin": "bǎguān",
+      "arti": "mengawasi mutu",
+      "contoh": {
+        "hanzi": "这份报告请你把关。",
+        "pinyin": "Zhè fèn bàogào qǐng nǐ bǎguān.",
+        "arti": "Tolong periksa mutu laporan ini."
+      },
+      "audio": "kata/628a-5173"
+    },
+    {
+      "hanzi": "避暑",
+      "pinyin": "bìshǔ",
+      "arti": "menghindari panas; berlibur ke tempat sejuk",
+      "contoh": {
+        "hanzi": "我们去山里避暑。",
+        "pinyin": "Wǒmen qù shān li bìshǔ.",
+        "arti": "Kami ke gunung menghindari panas."
+      }
+    },
+    {
+      "hanzi": "逃避",
+      "pinyin": "táobì",
+      "arti": "lari dari (kenyataan, tugas)",
+      "contoh": {
+        "hanzi": "你不能逃避责任。",
+        "pinyin": "Nǐ bùnéng táobì zérèn.",
+        "arti": "Kamu tidak bisa lari dari tanggung jawab."
+      },
+      "audio": "kata/9003-907f"
+    },
+    {
+      "hanzi": "回避",
+      "pinyin": "huíbì",
+      "arti": "menghindari (pertanyaan, orang)",
+      "contoh": {
+        "hanzi": "他回避了记者的问题。",
+        "pinyin": "Tā huíbì le jìzhě de wèntí.",
+        "arti": "Dia menghindari pertanyaan wartawan."
+      },
+      "audio": "kata/56de-907f"
+    },
+    {
+      "hanzi": "平息",
+      "pinyin": "píngxī",
+      "arti": "mereda",
+      "contoh": {
+        "hanzi": "妈妈的怒气平息了。",
+        "pinyin": "Māma de nùqì píngxī le.",
+        "arti": "Kemarahan Ibu mereda."
+      }
+    },
+    {
+      "hanzi": "缓和",
+      "pinyin": "huǎnhé",
+      "arti": "melunak; meredakan",
+      "contoh": {
+        "hanzi": "两国的关系缓和了。",
+        "pinyin": "Liǎng guó de guānxì huǎnhé le.",
+        "arti": "Hubungan kedua negara melunak."
+      },
+      "audio": "kata/7f13-548c"
+    },
+    {
+      "hanzi": "缓",
+      "pinyin": "huǎn",
+      "arti": "menunda; pelan",
+      "contoh": {
+        "hanzi": "这件事缓几天再说。",
+        "pinyin": "Zhè jiàn shì huǎn jǐ tiān zài shuō.",
+        "arti": "Urusan ini ditunda beberapa hari dulu."
+      },
+      "audio": "suku/huan3"
+    },
+    {
+      "hanzi": "解脱",
+      "pinyin": "jiětuō",
+      "arti": "terbebas dari derita",
+      "contoh": {
+        "hanzi": "他终于从痛苦中解脱了。",
+        "pinyin": "Tā zhōngyú cóng tòngkǔ zhōng jiětuō le.",
+        "arti": "Dia akhirnya terbebas dari penderitaan."
+      }
+    },
+    {
+      "hanzi": "解除",
+      "pinyin": "jiěchú",
+      "arti": "mencabut; mengakhiri (alarm, kontrak)",
+      "contoh": {
+        "hanzi": "台风警报解除了。",
+        "pinyin": "Táifēng jǐngbào jiěchú le.",
+        "arti": "Peringatan topan dicabut."
+      },
+      "audio": "kata/89e3-9664"
+    },
+    {
+      "hanzi": "脱离",
+      "pinyin": "tuōlí",
+      "arti": "lepas dari",
+      "contoh": {
+        "hanzi": "病人已经脱离危险。",
+        "pinyin": "Bìngrén yǐjīng tuōlí wēixiǎn.",
+        "arti": "Pasien sudah lepas dari bahaya."
+      },
+      "audio": "kata/8131-79bb"
+    },
+    {
+      "hanzi": "脱身",
+      "pinyin": "tuōshēn",
+      "arti": "meloloskan diri (dari kesibukan)",
+      "contoh": {
+        "hanzi": "我太忙，脱身不了。",
+        "pinyin": "Wǒ tài máng, tuōshēn bù liǎo.",
+        "arti": "Saya terlalu sibuk, tidak bisa meloloskan diri."
+      }
+    },
+    {
+      "hanzi": "挽回",
+      "pinyin": "wǎnhuí",
+      "arti": "memperbaiki keadaan yang hilang",
+      "contoh": {
+        "hanzi": "他想挽回这段感情。",
+        "pinyin": "Tā xiǎng wǎnhuí zhè duàn gǎnqíng.",
+        "arti": "Dia ingin memperbaiki hubungan ini."
+      }
+    },
+    {
+      "hanzi": "挽救",
+      "pinyin": "wǎnjiù",
+      "arti": "menyelamatkan dari bahaya",
+      "contoh": {
+        "hanzi": "医生挽救了他的生命。",
+        "pinyin": "Yīshēng wǎnjiù le tā de shēngmìng.",
+        "arti": "Dokter menyelamatkan nyawanya."
+      },
+      "audio": "kata/633d-6551"
+    },
+    {
+      "hanzi": "拯救",
+      "pinyin": "zhěngjiù",
+      "arti": "menyelamatkan (skala besar)",
+      "contoh": {
+        "hanzi": "我们要拯救地球。",
+        "pinyin": "Wǒmen yào zhěngjiù dìqiú.",
+        "arti": "Kita harus menyelamatkan bumi."
+      }
+    },
+    {
+      "hanzi": "营救",
+      "pinyin": "yíngjiù",
+      "arti": "menolong keluar (sandera, korban)",
+      "contoh": {
+        "hanzi": "警察成功营救了人质。",
+        "pinyin": "Jǐngchá chénggōng yíngjiù le rénzhì.",
+        "arti": "Polisi berhasil menyelamatkan sandera."
+      }
+    },
+    {
+      "hanzi": "补救",
+      "pinyin": "bǔjiù",
+      "arti": "menebus kekurangan; memulihkan kesalahan",
+      "contoh": {
+        "hanzi": "现在补救还来得及。",
+        "pinyin": "Xiànzài bǔjiù hái láidejí.",
+        "arti": "Sekarang masih sempat diperbaiki."
+      },
+      "audio": "kata/8865-6551"
+    },
+    {
+      "hanzi": "化解",
+      "pinyin": "huàjiě",
+      "arti": "melerai; mencairkan (konflik)",
+      "contoh": {
+        "hanzi": "他用一句话化解了矛盾。",
+        "pinyin": "Tā yòng yí jù huà huàjiě le máodùn.",
+        "arti": "Dia melerai pertentangan dengan satu kalimat."
+      }
+    },
+    {
+      "hanzi": "化险为夷",
+      "pinyin": "huàxiǎnwéiyí",
+      "arti": "mengubah bahaya menjadi selamat",
+      "contoh": {
+        "hanzi": "他冷静应对，最后化险为夷。",
+        "pinyin": "Tā lěngjìng yìngduì, zuìhòu huàxiǎnwéiyí.",
+        "arti": "Dia menghadapinya dengan tenang dan akhirnya selamat."
+      }
+    },
+    {
+      "hanzi": "打消",
+      "pinyin": "dǎxiāo",
+      "arti": "menghapus (keraguan, niat)",
+      "contoh": {
+        "hanzi": "他打消了辞职的想法。",
+        "pinyin": "Tā dǎxiāo le cízhí de xiǎngfǎ.",
+        "arti": "Dia menghapus niat mengundurkan diri."
+      }
+    },
+    {
+      "hanzi": "抵消",
+      "pinyin": "dǐxiāo",
+      "arti": "saling meniadakan",
+      "contoh": {
+        "hanzi": "优点和缺点抵消了。",
+        "pinyin": "Yōudiǎn hé quēdiǎn dǐxiāo le.",
+        "arti": "Kelebihan dan kekurangannya saling meniadakan."
+      }
+    },
+    {
+      "hanzi": "抵触",
+      "pinyin": "dǐchù",
+      "arti": "bertentangan; enggan",
+      "contoh": {
+        "hanzi": "孩子对上课有抵触情绪。",
+        "pinyin": "Háizi duì shàngkè yǒu dǐchù qíngxù.",
+        "arti": "Anak itu enggan ikut pelajaran."
+      }
+    },
+    {
+      "hanzi": "抵制",
+      "pinyin": "dǐzhì",
+      "arti": "memboikot",
+      "contoh": {
+        "hanzi": "他们抵制盗版产品。",
+        "pinyin": "Tāmen dǐzhì dàobǎn chǎnpǐn.",
+        "arti": "Mereka memboikot produk bajakan."
+      },
+      "audio": "kata/62b5-5236"
+    },
+    {
+      "hanzi": "清静",
+      "pinyin": "qīngjìng",
+      "arti": "sunyi dan tenang",
+      "contoh": {
+        "hanzi": "我想找个清静的地方看书。",
+        "pinyin": "Wǒ xiǎng zhǎo gè qīngjìng de dìfang kàn shū.",
+        "arti": "Saya ingin mencari tempat tenang untuk membaca."
+      }
+    },
+    {
+      "hanzi": "次序",
+      "pinyin": "cìxù",
+      "arti": "urutan",
+      "contoh": {
+        "hanzi": "请按次序上车。",
+        "pinyin": "Qǐng àn cìxù shàng chē.",
+        "arti": "Naiklah ke mobil sesuai urutan."
+      },
+      "audio": "kata/6b21-5e8f"
+    }
+  ]
+}

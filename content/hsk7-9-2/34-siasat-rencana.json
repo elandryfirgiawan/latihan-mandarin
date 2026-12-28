@@ -1,0 +1,361 @@
+{
+  "id": "siasat-rencana",
+  "judul": "Siasat dan rencana",
+  "ringkasan": "Merancang, memperkirakan, dan berjaga-jaga.",
+  "tataBahasa": [
+    {
+      "judul": "Untuk berjaga-jaga dengan 以防",
+      "pola": "tindakan，以防 + hal buruk",
+      "isi": "以防 menyebut hal yang ingin dicegah. Ungkapan tetapnya 以防万一 “untuk berjaga-jaga”.",
+      "contoh": [
+        {
+          "hanzi": "带着雨伞，以防下雨。",
+          "pinyin": "Dài zhe yǔsǎn, yǐfáng xià yǔ.",
+          "arti": "Bawalah payung, siapa tahu hujan."
+        },
+        {
+          "hanzi": "多带点儿钱，以防万一。",
+          "pinyin": "Duō dài diǎnr qián, yǐfáng wànyī.",
+          "arti": "Bawalah uang lebih untuk berjaga-jaga."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "谋划",
+      "pinyin": "móuhuà",
+      "arti": "merancang siasat",
+      "contoh": {
+        "hanzi": "他们在谋划新的项目。",
+        "pinyin": "Tāmen zài móuhuà xīn de xiàngmù.",
+        "arti": "Mereka merancang proyek baru."
+      }
+    },
+    {
+      "hanzi": "谋取",
+      "pinyin": "móuqǔ",
+      "arti": "mengejar keuntungan",
+      "contoh": {
+        "hanzi": "不能为自己谋取利益。",
+        "pinyin": "Bùnéng wèi zìjǐ móuqǔ lìyì.",
+        "arti": "Tidak boleh mengejar keuntungan pribadi."
+      }
+    },
+    {
+      "hanzi": "谋求",
+      "pinyin": "móuqiú",
+      "arti": "mengupayakan",
+      "contoh": {
+        "hanzi": "两国谋求合作。",
+        "pinyin": "Liǎng guó móuqiú hézuò.",
+        "arti": "Kedua negara mengupayakan kerja sama."
+      },
+      "audio": "kata/8c0b-6c42"
+    },
+    {
+      "hanzi": "计策",
+      "pinyin": "jìcè",
+      "arti": "muslihat; akal",
+      "contoh": {
+        "hanzi": "他想出了一个好计策。",
+        "pinyin": "Tā xiǎng chū le yí gè hǎo jìcè.",
+        "arti": "Dia menemukan akal yang bagus."
+      }
+    },
+    {
+      "hanzi": "双赢",
+      "pinyin": "shuāngyíng",
+      "arti": "sama-sama menang",
+      "contoh": {
+        "hanzi": "这是一个双赢的选择。",
+        "pinyin": "Zhè shì yí gè shuāngyíng de xuǎnzé.",
+        "arti": "Ini pilihan yang sama-sama menguntungkan."
+      }
+    },
+    {
+      "hanzi": "契约",
+      "pinyin": "qìyuē",
+      "arti": "akta perjanjian",
+      "contoh": {
+        "hanzi": "双方签了一份契约。",
+        "pinyin": "Shuāngfāng qiān le yí fèn qìyuē.",
+        "arti": "Kedua pihak menandatangani akta perjanjian."
+      }
+    },
+    {
+      "hanzi": "契机",
+      "pinyin": "qìjī",
+      "arti": "momentum; titik awal kesempatan",
+      "contoh": {
+        "hanzi": "这次展览是合作的契机。",
+        "pinyin": "Zhè cì zhǎnlǎn shì hézuò de qìjī.",
+        "arti": "Pameran ini momentum kerja sama."
+      }
+    },
+    {
+      "hanzi": "部署",
+      "pinyin": "bùshǔ",
+      "arti": "mengatur penempatan; menata tugas",
+      "contoh": {
+        "hanzi": "经理部署了下个月的工作。",
+        "pinyin": "Jīnglǐ bùshǔ le xià gè yuè de gōngzuò.",
+        "arti": "Manajer menata tugas bulan depan."
+      },
+      "audio": "kata/90e8-7f72"
+    },
+    {
+      "hanzi": "指标",
+      "pinyin": "zhǐbiāo",
+      "arti": "indikator; target angka",
+      "contoh": {
+        "hanzi": "这个月的销售指标完成了。",
+        "pinyin": "Zhège yuè de xiāoshòu zhǐbiāo wánchéng le.",
+        "arti": "Target penjualan bulan ini tercapai."
+      },
+      "audio": "kata/6307-6807"
+    },
+    {
+      "hanzi": "指数",
+      "pinyin": "zhǐshù",
+      "arti": "indeks",
+      "contoh": {
+        "hanzi": "今天的空气指数很好。",
+        "pinyin": "Jīntiān de kōngqì zhǐshù hěn hǎo.",
+        "arti": "Indeks udara hari ini bagus."
+      }
+    },
+    {
+      "hanzi": "指向",
+      "pinyin": "zhǐxiàng",
+      "arti": "menunjuk ke arah",
+      "contoh": {
+        "hanzi": "他用手指向远方。",
+        "pinyin": "Tā yòng shǒu zhǐxiàng yuǎnfāng.",
+        "arti": "Dia menunjuk ke kejauhan."
+      }
+    },
+    {
+      "hanzi": "指引",
+      "pinyin": "zhǐyǐn",
+      "arti": "menuntun; petunjuk",
+      "contoh": {
+        "hanzi": "星星指引我们前进。",
+        "pinyin": "Xīngxing zhǐyǐn wǒmen qiánjìn.",
+        "arti": "Bintang menuntun kami maju."
+      },
+      "audio": "kata/6307-5f15"
+    },
+    {
+      "hanzi": "指令",
+      "pinyin": "zhǐlìng",
+      "arti": "instruksi",
+      "contoh": {
+        "hanzi": "机器人听到指令就开始工作。",
+        "pinyin": "Jīqìrén tīng dào zhǐlìng jiù kāishǐ gōngzuò.",
+        "arti": "Robot mulai bekerja begitu menerima instruksi."
+      },
+      "audio": "kata/6307-4ee4"
+    },
+    {
+      "hanzi": "指点",
+      "pinyin": "zhǐdiǎn",
+      "arti": "memberi petunjuk; mengajari",
+      "contoh": {
+        "hanzi": "请您多指点。",
+        "pinyin": "Qǐng nín duō zhǐdiǎn.",
+        "arti": "Mohon banyak petunjuk dari Anda."
+      },
+      "audio": "kata/6307-70b9"
+    },
+    {
+      "hanzi": "预备",
+      "pinyin": "yùbèi",
+      "arti": "bersiap; persiapan",
+      "contoh": {
+        "hanzi": "大家预备，跑！",
+        "pinyin": "Dàjiā yùbèi, pǎo!",
+        "arti": "Semuanya bersiap, lari!"
+      },
+      "audio": "kata/9884-5907"
+    },
+    {
+      "hanzi": "预见",
+      "pinyin": "yùjiàn",
+      "arti": "dapat memperkirakan",
+      "contoh": {
+        "hanzi": "没有人能预见未来。",
+        "pinyin": "Méi yǒu rén néng yùjiàn wèilái.",
+        "arti": "Tidak ada yang bisa memperkirakan masa depan."
+      },
+      "audio": "kata/9884-89c1"
+    },
+    {
+      "hanzi": "预警",
+      "pinyin": "yùjǐng",
+      "arti": "peringatan dini",
+      "contoh": {
+        "hanzi": "手机收到了地震预警。",
+        "pinyin": "Shǒujī shōu dào le dìzhèn yùjǐng.",
+        "arti": "Ponsel menerima peringatan dini gempa."
+      }
+    },
+    {
+      "hanzi": "预示",
+      "pinyin": "yùshì",
+      "arti": "menandakan akan",
+      "contoh": {
+        "hanzi": "乌云预示着大雨要来。",
+        "pinyin": "Wūyún yùshì zhe dà yǔ yào lái.",
+        "arti": "Awan gelap menandakan hujan deras akan datang."
+      }
+    },
+    {
+      "hanzi": "预先",
+      "pinyin": "yùxiān",
+      "arti": "terlebih dahulu",
+      "contoh": {
+        "hanzi": "座位要预先订好。",
+        "pinyin": "Zuòwèi yào yùxiān dìng hǎo.",
+        "arti": "Tempat duduk harus dipesan terlebih dahulu."
+      },
+      "audio": "kata/9884-5148"
+    },
+    {
+      "hanzi": "预言",
+      "pinyin": "yùyán",
+      "arti": "ramalan; meramalkan",
+      "contoh": {
+        "hanzi": "他的预言成真了。",
+        "pinyin": "Tā de yùyán chéng zhēn le.",
+        "arti": "Ramalannya menjadi kenyataan."
+      },
+      "audio": "kata/9884-8a00"
+    },
+    {
+      "hanzi": "预感",
+      "pinyin": "yùgǎn",
+      "arti": "firasat",
+      "contoh": {
+        "hanzi": "我有一种不好的预感。",
+        "pinyin": "Wǒ yǒu yì zhǒng bù hǎo de yùgǎn.",
+        "arti": "Saya punya firasat buruk."
+      }
+    },
+    {
+      "hanzi": "预兆",
+      "pinyin": "yùzhào",
+      "arti": "pertanda",
+      "contoh": {
+        "hanzi": "动物不安可能是地震的预兆。",
+        "pinyin": "Dòngwù bù'ān kěnéng shì dìzhèn de yùzhào.",
+        "arti": "Hewan yang gelisah bisa jadi pertanda gempa."
+      }
+    },
+    {
+      "hanzi": "对付",
+      "pinyin": "duìfu",
+      "arti": "menghadapi; menangani",
+      "contoh": {
+        "hanzi": "这只狗很难对付。",
+        "pinyin": "Zhè zhī gǒu hěn nán duìfu.",
+        "arti": "Anjing ini sulit ditangani."
+      },
+      "audio": "kata/5bf9-4ed8"
+    },
+    {
+      "hanzi": "应付",
+      "pinyin": "yìngfu",
+      "arti": "mengatasi sekadarnya; meladeni",
+      "contoh": {
+        "hanzi": "他一个人应付不过来。",
+        "pinyin": "Tā yí gè rén yìngfu bú guòlái.",
+        "arti": "Dia sendirian tidak sanggup meladeni semuanya."
+      },
+      "audio": "kata/5e94-4ed8"
+    },
+    {
+      "hanzi": "应急",
+      "pinyin": "yìngjí",
+      "arti": "untuk keadaan darurat",
+      "contoh": {
+        "hanzi": "家里有一个应急箱。",
+        "pinyin": "Jiāli yǒu yí gè yìngjí xiāng.",
+        "arti": "Di rumah ada kotak darurat."
+      }
+    },
+    {
+      "hanzi": "防范",
+      "pinyin": "fángfàn",
+      "arti": "mewaspadai dan mencegah",
+      "contoh": {
+        "hanzi": "我们要防范诈骗。",
+        "pinyin": "Wǒmen yào fángfàn zhàpiàn.",
+        "arti": "Kita harus mewaspadai penipuan."
+      }
+    },
+    {
+      "hanzi": "防盗",
+      "pinyin": "fángdào",
+      "arti": "pencegah maling",
+      "contoh": {
+        "hanzi": "这是一扇防盗门。",
+        "pinyin": "Zhè shì yí shàn fángdào mén.",
+        "arti": "Ini pintu anti maling."
+      }
+    },
+    {
+      "hanzi": "防汛",
+      "pinyin": "fángxùn",
+      "arti": "penanggulangan banjir",
+      "contoh": {
+        "hanzi": "夏天要做好防汛工作。",
+        "pinyin": "Xiàtiān yào zuò hǎo fángxùn gōngzuò.",
+        "arti": "Musim panas harus siap menanggulangi banjir."
+      },
+      "audio": "kata/9632-6c5b"
+    },
+    {
+      "hanzi": "未知数",
+      "pinyin": "wèizhīshù",
+      "arti": "hal yang belum pasti; bilangan tak diketahui",
+      "contoh": {
+        "hanzi": "结果还是一个未知数。",
+        "pinyin": "Jiéguǒ háishi yí gè wèizhīshù.",
+        "arti": "Hasilnya masih belum pasti."
+      }
+    },
+    {
+      "hanzi": "展望",
+      "pinyin": "zhǎnwàng",
+      "arti": "menatap masa depan; prospek",
+      "contoh": {
+        "hanzi": "年底我们展望新的一年。",
+        "pinyin": "Niándǐ wǒmen zhǎnwàng xīn de yì nián.",
+        "arti": "Di akhir tahun kami menatap tahun baru."
+      },
+      "audio": "kata/5c55-671b"
+    },
+    {
+      "hanzi": "前沿",
+      "pinyin": "qiányán",
+      "arti": "garis terdepan (ilmu)",
+      "contoh": {
+        "hanzi": "他研究科学的前沿问题。",
+        "pinyin": "Tā yánjiū kēxué de qiányán wèntí.",
+        "arti": "Dia meneliti masalah garis terdepan ilmu."
+      }
+    },
+    {
+      "hanzi": "尖端",
+      "pinyin": "jiānduān",
+      "arti": "paling mutakhir",
+      "contoh": {
+        "hanzi": "这是尖端技术。",
+        "pinyin": "Zhè shì jiānduān jìshù.",
+        "arti": "Ini teknologi paling mutakhir."
+      },
+      "audio": "kata/5c16-7aef"
+    }
+  ]
+}

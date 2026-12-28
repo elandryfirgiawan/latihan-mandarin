@@ -1,0 +1,342 @@
+{
+  "id": "waspada-lalai",
+  "judul": "Waspada dan lalai",
+  "ringkasan": "Berhati-hati, keliru, dan menyadari.",
+  "tataBahasa": [
+    {
+      "judul": "Sungguh-sungguh jangan dengan 千万",
+      "pola": "千万 + 别 / 不 要 / 要",
+      "isi": "千万 memperkuat pesan atau larangan. Arti harfiahnya “sepuluh juta”.",
+      "contoh": [
+        {
+          "hanzi": "过马路千万要小心。",
+          "pinyin": "Guò mǎlù qiānwàn yào xiǎoxīn.",
+          "arti": "Berhati-hatilah benar saat menyeberang jalan."
+        },
+        {
+          "hanzi": "千万别忘了带护照。",
+          "pinyin": "Qiānwàn bié wàng le dài hùzhào.",
+          "arti": "Jangan sampai lupa membawa paspor."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "当心",
+      "pinyin": "dāngxīn",
+      "arti": "awas; hati-hati",
+      "contoh": {
+        "hanzi": "当心，地上很滑！",
+        "pinyin": "Dāngxīn, de shang hěn huá!",
+        "arti": "Awas, lantainya licin!"
+      },
+      "audio": "kata/5f53-5fc3"
+    },
+    {
+      "hanzi": "留神",
+      "pinyin": "liúshén",
+      "arti": "memasang perhatian",
+      "contoh": {
+        "hanzi": "过马路要留神。",
+        "pinyin": "Guo mǎlù yào liúshén.",
+        "arti": "Menyeberang jalan harus waspada."
+      },
+      "audio": "kata/7559-795e"
+    },
+    {
+      "hanzi": "留心",
+      "pinyin": "liúxīn",
+      "arti": "menaruh perhatian",
+      "contoh": {
+        "hanzi": "请留心这几个字。",
+        "pinyin": "Qǐng liúxīn zhè jǐ gè zì.",
+        "arti": "Perhatikan beberapa huruf ini."
+      },
+      "audio": "kata/7559-5fc3"
+    },
+    {
+      "hanzi": "留意",
+      "pinyin": "liúyì",
+      "arti": "mengamati bila ada",
+      "contoh": {
+        "hanzi": "你帮我留意一下有没有好房子。",
+        "pinyin": "Nǐ bāng wǒ liúyì yíxià yǒu méi yǒu hǎo fángzi.",
+        "arti": "Tolong amati kalau-kalau ada rumah yang bagus."
+      },
+      "audio": "kata/7559-610f"
+    },
+    {
+      "hanzi": "不慎",
+      "pinyin": "búshèn",
+      "arti": "karena kurang hati-hati",
+      "contoh": {
+        "hanzi": "他不慎摔下了楼梯。",
+        "pinyin": "Tā búshèn shuāi xià le lóutī.",
+        "arti": "Karena kurang hati-hati dia jatuh dari tangga."
+      }
+    },
+    {
+      "hanzi": "疏忽",
+      "pinyin": "shūhu",
+      "arti": "lalai",
+      "contoh": {
+        "hanzi": "这次事故是因为疏忽。",
+        "pinyin": "Zhè cì shìgù shì yīnwèi shūhu.",
+        "arti": "Kecelakaan ini karena kelalaian."
+      }
+    },
+    {
+      "hanzi": "忌",
+      "pinyin": "jì",
+      "arti": "pantang",
+      "contoh": {
+        "hanzi": "吃这种药要忌酒。",
+        "pinyin": "Chī zhè zhǒng yào yào jì jiǔ.",
+        "arti": "Minum obat ini pantang arak."
+      },
+      "audio": "suku/ji4"
+    },
+    {
+      "hanzi": "戒",
+      "pinyin": "jiè",
+      "arti": "berhenti dari kebiasaan buruk",
+      "contoh": {
+        "hanzi": "爸爸戒烟了。",
+        "pinyin": "Bàba jiè yān le.",
+        "arti": "Ayah berhenti merokok."
+      },
+      "audio": "suku/jie4"
+    },
+    {
+      "hanzi": "戒备",
+      "pinyin": "jièbèi",
+      "arti": "berjaga-jaga",
+      "contoh": {
+        "hanzi": "他对陌生人很戒备。",
+        "pinyin": "Tā duì mòshēngrén hěn jièbèi.",
+        "arti": "Dia berjaga-jaga terhadap orang asing."
+      }
+    },
+    {
+      "hanzi": "提防",
+      "pinyin": "dīfang",
+      "arti": "mewaspadai (orang jahat)",
+      "contoh": {
+        "hanzi": "在车站要提防小偷。",
+        "pinyin": "Zài chēzhàn yào dīfang xiǎotōu.",
+        "arti": "Di stasiun harus mewaspadai pencuri."
+      }
+    },
+    {
+      "hanzi": "警惕",
+      "pinyin": "jǐngtì",
+      "arti": "kewaspadaan; siaga",
+      "contoh": {
+        "hanzi": "对这种电话要警惕。",
+        "pinyin": "Duì zhè zhǒng diànhuà yào jǐngtì.",
+        "arti": "Harus waspada terhadap telepon semacam ini."
+      },
+      "audio": "kata/8b66-60d5"
+    },
+    {
+      "hanzi": "警示",
+      "pinyin": "jǐngshì",
+      "arti": "memberi peringatan",
+      "contoh": {
+        "hanzi": "路边有警示牌。",
+        "pinyin": "Lù biān yǒu jǐngshì pái.",
+        "arti": "Di tepi jalan ada papan peringatan."
+      }
+    },
+    {
+      "hanzi": "警戒",
+      "pinyin": "jǐngjiè",
+      "arti": "menjaga keamanan ketat",
+      "contoh": {
+        "hanzi": "警察在门口警戒。",
+        "pinyin": "Jǐngchá zài ménkǒu jǐngjiè.",
+        "arti": "Polisi berjaga ketat di pintu."
+      },
+      "audio": "kata/8b66-6212"
+    },
+    {
+      "hanzi": "警钟",
+      "pinyin": "jǐngzhōng",
+      "arti": "tanda bahaya; lonceng peringatan",
+      "contoh": {
+        "hanzi": "这次火灾给大家敲响了警钟。",
+        "pinyin": "Zhè cì huǒzāi gěi dàjiā qiāo xiǎng le jǐngzhōng.",
+        "arti": "Kebakaran ini menjadi tanda bahaya bagi semua."
+      }
+    },
+    {
+      "hanzi": "慎重",
+      "pinyin": "shènzhòng",
+      "arti": "penuh pertimbangan",
+      "contoh": {
+        "hanzi": "请慎重考虑。",
+        "pinyin": "Qǐng shènzhòng kǎolǜ.",
+        "arti": "Pertimbangkan dengan matang."
+      },
+      "audio": "kata/614e-91cd"
+    },
+    {
+      "hanzi": "严密",
+      "pinyin": "yánmì",
+      "arti": "rapat tanpa celah",
+      "contoh": {
+        "hanzi": "这里的保安很严密。",
+        "pinyin": "Zhèlǐ de bǎo'ān hěn yánmì.",
+        "arti": "Penjagaan di sini sangat rapat."
+      },
+      "audio": "kata/4e25-5bc6"
+    },
+    {
+      "hanzi": "严谨",
+      "pinyin": "yánjǐn",
+      "arti": "teliti dan ketat (ilmiah)",
+      "contoh": {
+        "hanzi": "他的研究方法很严谨。",
+        "pinyin": "Tā de yánjiū fāngfǎ hěn yánjǐn.",
+        "arti": "Metode penelitiannya teliti."
+      }
+    },
+    {
+      "hanzi": "差错",
+      "pinyin": "chācuò",
+      "arti": "kekeliruan",
+      "contoh": {
+        "hanzi": "工作中不能出差错。",
+        "pinyin": "Gōngzuò zhōng bùnéng chū chācuò.",
+        "arti": "Tidak boleh ada kekeliruan dalam pekerjaan."
+      },
+      "audio": "kata/5dee-9519"
+    },
+    {
+      "hanzi": "过错",
+      "pinyin": "guòcuò",
+      "arti": "kesalahan (tanggung jawab)",
+      "contoh": {
+        "hanzi": "这不是你的过错。",
+        "pinyin": "Zhè bú shì nǐ de guòcuò.",
+        "arti": "Ini bukan kesalahanmu."
+      }
+    },
+    {
+      "hanzi": "过失",
+      "pinyin": "guòshī",
+      "arti": "kealpaan",
+      "contoh": {
+        "hanzi": "医院承认了自己的过失。",
+        "pinyin": "Yīyuàn chéngrèn le zìjǐ de guòshī.",
+        "arti": "Rumah sakit mengakui kealpaannya."
+      },
+      "audio": "kata/8fc7-5931"
+    },
+    {
+      "hanzi": "大意",
+      "pinyin": "dàyi",
+      "arti": "lengah; ceroboh",
+      "contoh": {
+        "hanzi": "开车千万不能大意。",
+        "pinyin": "Kāichē qiānwàn bùnéng dàyi.",
+        "arti": "Mengemudi jangan sampai lengah."
+      },
+      "audio": "kata/5927-610f"
+    },
+    {
+      "hanzi": "草率",
+      "pinyin": "cǎoshuài",
+      "arti": "gegabah",
+      "contoh": {
+        "hanzi": "不要草率地做决定。",
+        "pinyin": "Búyào cǎoshuài de zuò juédìng.",
+        "arti": "Jangan mengambil keputusan dengan gegabah."
+      },
+      "audio": "kata/8349-7387"
+    },
+    {
+      "hanzi": "仓促",
+      "pinyin": "cāngcù",
+      "arti": "tergesa-gesa",
+      "contoh": {
+        "hanzi": "时间太仓促，没准备好。",
+        "pinyin": "Shíjiān tài cāngcù, méi zhǔnbèi hǎo.",
+        "arti": "Waktunya terlalu mepet, belum siap."
+      },
+      "audio": "kata/4ed3-4fc3"
+    },
+    {
+      "hanzi": "察觉",
+      "pinyin": "chájué",
+      "arti": "merasakan (perubahan halus)",
+      "contoh": {
+        "hanzi": "他察觉到她不高兴。",
+        "pinyin": "Tā chájué dào tā bù gāoxìng.",
+        "arti": "Dia merasakan bahwa perempuan itu tidak senang."
+      }
+    },
+    {
+      "hanzi": "发觉",
+      "pinyin": "fājué",
+      "arti": "mendapati; baru sadar",
+      "contoh": {
+        "hanzi": "我发觉钱包不见了。",
+        "pinyin": "Wǒ fājué qiánbāo bújiàn le.",
+        "arti": "Saya baru sadar dompet saya hilang."
+      },
+      "audio": "kata/53d1-89c9"
+    },
+    {
+      "hanzi": "切忌",
+      "pinyin": "qièjì",
+      "arti": "jangan sekali-kali",
+      "contoh": {
+        "hanzi": "吃饭切忌太快。",
+        "pinyin": "Chīfàn qièjì tài kuài.",
+        "arti": "Jangan sekali-kali makan terlalu cepat."
+      }
+    },
+    {
+      "hanzi": "切记",
+      "pinyin": "qièjì",
+      "arti": "ingat baik-baik",
+      "contoh": {
+        "hanzi": "切记要带护照。",
+        "pinyin": "Qièjì yào dài hùzhào.",
+        "arti": "Ingat baik-baik untuk membawa paspor."
+      }
+    },
+    {
+      "hanzi": "误区",
+      "pinyin": "wùqū",
+      "arti": "anggapan keliru",
+      "contoh": {
+        "hanzi": "减肥有很多误区。",
+        "pinyin": "Jiǎnféi yǒu hěn duō wùqū.",
+        "arti": "Banyak anggapan keliru tentang diet."
+      }
+    },
+    {
+      "hanzi": "误导",
+      "pinyin": "wùdǎo",
+      "arti": "menyesatkan",
+      "contoh": {
+        "hanzi": "这个标题会误导读者。",
+        "pinyin": "Zhège biāotí huì wùdǎo dúzhě.",
+        "arti": "Judul ini bisa menyesatkan pembaca."
+      }
+    },
+    {
+      "hanzi": "延误",
+      "pinyin": "yánwù",
+      "arti": "terlambat karena hambatan",
+      "contoh": {
+        "hanzi": "飞机因为大雾延误了。",
+        "pinyin": "Fēijī yīnwèi dàwù yánwù le.",
+        "arti": "Pesawat terlambat karena kabut tebal."
+      }
+    }
+  ]
+}

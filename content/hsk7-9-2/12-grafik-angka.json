@@ -1,0 +1,351 @@
+{
+  "id": "grafik-angka",
+  "judul": "Angka naik dan turun",
+  "ringkasan": "Pertumbuhan, selisih, dan batas angka.",
+  "tataBahasa": [
+    {
+      "judul": "Kelipatan dengan 倍",
+      "pola": "A 是 B 的 + angka + 倍, atau 增加 了 + angka + 倍",
+      "isi": "Dengan 是 yang dihitung hasil akhirnya. Dengan 增加了 yang dihitung tambahannya, jadi 增加了一倍 berarti menjadi dua kali lipat.",
+      "contoh": [
+        {
+          "hanzi": "今年的收入是去年的两倍。",
+          "pinyin": "Jīnnián de shōurù shì qùnián de liǎng bèi.",
+          "arti": "Pendapatan tahun ini dua kali lipat tahun lalu."
+        },
+        {
+          "hanzi": "学生人数增加了一倍。",
+          "pinyin": "Xuésheng rénshù zēngjiā le yí bèi.",
+          "arti": "Jumlah siswa bertambah menjadi dua kali lipat."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "飙升",
+      "pinyin": "biāoshēng",
+      "arti": "melonjak tajam",
+      "contoh": {
+        "hanzi": "油价一夜之间飙升。",
+        "pinyin": "Yóujià yí yè zhījiān biāoshēng.",
+        "arti": "Harga minyak melonjak tajam dalam semalam."
+      }
+    },
+    {
+      "hanzi": "攀升",
+      "pinyin": "pānshēng",
+      "arti": "terus menanjak",
+      "contoh": {
+        "hanzi": "气温不断攀升。",
+        "pinyin": "Qìwēn búduàn pānshēng.",
+        "arti": "Suhu terus menanjak."
+      }
+    },
+    {
+      "hanzi": "回升",
+      "pinyin": "huíshēng",
+      "arti": "naik kembali",
+      "contoh": {
+        "hanzi": "明天气温会回升。",
+        "pinyin": "Míngtiān qìwēn huì huíshēng.",
+        "arti": "Besok suhu naik kembali."
+      }
+    },
+    {
+      "hanzi": "回落",
+      "pinyin": "huíluò",
+      "arti": "turun kembali setelah naik",
+      "contoh": {
+        "hanzi": "菜价开始回落。",
+        "pinyin": "Càijià kāishǐ huíluò.",
+        "arti": "Harga sayur mulai turun kembali."
+      }
+    },
+    {
+      "hanzi": "下滑",
+      "pinyin": "xiàhuá",
+      "arti": "merosot",
+      "contoh": {
+        "hanzi": "他的成绩下滑了。",
+        "pinyin": "Tā de chéngjì xiàhuá le.",
+        "arti": "Nilainya merosot."
+      }
+    },
+    {
+      "hanzi": "下跌",
+      "pinyin": "xiàdiē",
+      "arti": "jatuh (harga)",
+      "contoh": {
+        "hanzi": "今天股票又下跌了。",
+        "pinyin": "Jīntiān gǔpiào yòu xiàdiē le.",
+        "arti": "Hari ini saham jatuh lagi."
+      }
+    },
+    {
+      "hanzi": "跌幅",
+      "pinyin": "diēfú",
+      "arti": "persentase penurunan",
+      "contoh": {
+        "hanzi": "这只股票的跌幅最大。",
+        "pinyin": "Zhè zhī gǔpiào de diēfú zuì dà.",
+        "arti": "Persentase penurunan saham ini paling besar."
+      }
+    },
+    {
+      "hanzi": "涨幅",
+      "pinyin": "zhǎngfú",
+      "arti": "persentase kenaikan",
+      "contoh": {
+        "hanzi": "今年工资的涨幅很小。",
+        "pinyin": "Jīnnián gōngzī de zhǎngfú hěn xiǎo.",
+        "arti": "Persentase kenaikan gaji tahun ini kecil."
+      }
+    },
+    {
+      "hanzi": "增速",
+      "pinyin": "zēngsù",
+      "arti": "laju pertumbuhan",
+      "contoh": {
+        "hanzi": "经济增速慢下来了。",
+        "pinyin": "Jīngjì zēngsù màn xiàlái le.",
+        "arti": "Laju pertumbuhan ekonomi melambat."
+      }
+    },
+    {
+      "hanzi": "增收",
+      "pinyin": "zēngshōu",
+      "arti": "menambah pendapatan",
+      "contoh": {
+        "hanzi": "种花让农民增收。",
+        "pinyin": "Zhòng huā ràng nóngmín zēngshōu.",
+        "arti": "Menanam bunga menambah pendapatan petani."
+      }
+    },
+    {
+      "hanzi": "增产",
+      "pinyin": "zēngchǎn",
+      "arti": "menambah hasil produksi",
+      "contoh": {
+        "hanzi": "今年水稻增产了。",
+        "pinyin": "Jīnnián shuǐdào zēngchǎn le.",
+        "arti": "Tahun ini hasil padi bertambah."
+      },
+      "audio": "kata/589e-4ea7"
+    },
+    {
+      "hanzi": "增添",
+      "pinyin": "zēngtiān",
+      "arti": "menambahkan (suasana)",
+      "contoh": {
+        "hanzi": "鲜花给房间增添了色彩。",
+        "pinyin": "Xiānhuā gěi fángjiān zēngtiān le sècǎi.",
+        "arti": "Bunga segar menambah warna di kamar."
+      },
+      "audio": "kata/589e-6dfb"
+    },
+    {
+      "hanzi": "递增",
+      "pinyin": "dìzēng",
+      "arti": "naik bertahap",
+      "contoh": {
+        "hanzi": "每年的学费都在递增。",
+        "pinyin": "Měinián de xuéfèi dōu zài dìzēng.",
+        "arti": "Biaya sekolah naik bertahap setiap tahun."
+      },
+      "audio": "kata/9012-589e"
+    },
+    {
+      "hanzi": "激增",
+      "pinyin": "jīzēng",
+      "arti": "bertambah pesat",
+      "contoh": {
+        "hanzi": "假期里游客激增。",
+        "pinyin": "Jiàqī li yóukè jīzēng.",
+        "arti": "Jumlah turis bertambah pesat saat liburan."
+      }
+    },
+    {
+      "hanzi": "翻番",
+      "pinyin": "fānfān",
+      "arti": "berlipat dua",
+      "contoh": {
+        "hanzi": "公司的收入翻番了。",
+        "pinyin": "Gōngsī de shōurù fānfān le.",
+        "arti": "Pendapatan perusahaan berlipat dua."
+      }
+    },
+    {
+      "hanzi": "上调",
+      "pinyin": "shàngtiáo",
+      "arti": "menaikkan (tarif)",
+      "contoh": {
+        "hanzi": "银行上调了利率。",
+        "pinyin": "Yínháng shàngtiáo le lìlǜ.",
+        "arti": "Bank menaikkan suku bunga."
+      }
+    },
+    {
+      "hanzi": "下调",
+      "pinyin": "xiàtiáo",
+      "arti": "menurunkan (tarif)",
+      "contoh": {
+        "hanzi": "机票价格下调了。",
+        "pinyin": "Jīpiào jiàgé xiàtiáo le.",
+        "arti": "Harga tiket pesawat diturunkan."
+      }
+    },
+    {
+      "hanzi": "下行",
+      "pinyin": "xiàxíng",
+      "arti": "bergerak turun",
+      "contoh": {
+        "hanzi": "经济有下行的压力。",
+        "pinyin": "Jīngjì yǒu xiàxíng de yālì.",
+        "arti": "Ekonomi mendapat tekanan untuk turun."
+      }
+    },
+    {
+      "hanzi": "上行",
+      "pinyin": "shàngxíng",
+      "arti": "bergerak naik; ke arah hulu",
+      "contoh": {
+        "hanzi": "这班电梯上行。",
+        "pinyin": "Zhè bān diàntī shàngxíng.",
+        "arti": "Lift ini naik."
+      }
+    },
+    {
+      "hanzi": "上限",
+      "pinyin": "shàngxiàn",
+      "arti": "batas atas",
+      "contoh": {
+        "hanzi": "报名人数有上限。",
+        "pinyin": "Bàomíng rénshù yǒu shàngxiàn.",
+        "arti": "Jumlah pendaftar ada batas atasnya."
+      }
+    },
+    {
+      "hanzi": "封顶",
+      "pinyin": "fēngdǐng",
+      "arti": "mencapai batas maksimum",
+      "contoh": {
+        "hanzi": "手机费一百块封顶。",
+        "pinyin": "Shǒujī fèi yìbǎi kuài fēngdǐng.",
+        "arti": "Biaya ponsel maksimum seratus yuan."
+      }
+    },
+    {
+      "hanzi": "超标",
+      "pinyin": "chāobiāo",
+      "arti": "melebihi standar",
+      "contoh": {
+        "hanzi": "这里的空气污染超标了。",
+        "pinyin": "Zhèlǐ de kōngqì wūrǎn chāobiāo le.",
+        "arti": "Polusi udara di sini melebihi standar."
+      }
+    },
+    {
+      "hanzi": "额度",
+      "pinyin": "édù",
+      "arti": "limit; plafon",
+      "contoh": {
+        "hanzi": "我的信用卡额度是一万。",
+        "pinyin": "Wǒ de xìnyòngkǎ édù shì yíwàn.",
+        "arti": "Limit kartu kredit saya sepuluh ribu."
+      }
+    },
+    {
+      "hanzi": "数额",
+      "pinyin": "shù'é",
+      "arti": "nominal",
+      "contoh": {
+        "hanzi": "这笔钱数额很大。",
+        "pinyin": "Zhè bǐ qián shù'é hěn dà.",
+        "arti": "Nominal uang ini besar."
+      },
+      "audio": "kata/6570-989d"
+    },
+    {
+      "hanzi": "差额",
+      "pinyin": "chā'é",
+      "arti": "selisih",
+      "contoh": {
+        "hanzi": "请把差额补上。",
+        "pinyin": "Qǐng bǎ chā'é bǔ shàng.",
+        "arti": "Tolong lunasi selisihnya."
+      }
+    },
+    {
+      "hanzi": "同比",
+      "pinyin": "tóngbǐ",
+      "arti": "dibanding periode sama tahun lalu",
+      "contoh": {
+        "hanzi": "销量同比增长了两倍。",
+        "pinyin": "Xiāoliàng tóngbǐ zēngzhǎng le liǎng bèi.",
+        "arti": "Penjualan naik dua kali lipat dibanding periode sama tahun lalu."
+      }
+    },
+    {
+      "hanzi": "环比",
+      "pinyin": "huánbǐ",
+      "arti": "dibanding periode sebelumnya",
+      "contoh": {
+        "hanzi": "七月的产量环比下降。",
+        "pinyin": "Qīyuè de chǎnliàng huánbǐ xiàjiàng.",
+        "arti": "Produksi Juli turun dibanding bulan sebelumnya."
+      }
+    },
+    {
+      "hanzi": "持平",
+      "pinyin": "chípíng",
+      "arti": "sama dengan sebelumnya; stabil",
+      "contoh": {
+        "hanzi": "今年的价格跟去年持平。",
+        "pinyin": "Jīnnián de jiàgé gēn qùnián chípíng.",
+        "arti": "Harga tahun ini sama dengan tahun lalu."
+      }
+    },
+    {
+      "hanzi": "低谷",
+      "pinyin": "dīgǔ",
+      "arti": "titik terendah",
+      "contoh": {
+        "hanzi": "他走出了人生的低谷。",
+        "pinyin": "Tā zǒu chū le rénshēng de dīgǔ.",
+        "arti": "Dia keluar dari titik terendah hidupnya."
+      }
+    },
+    {
+      "hanzi": "居高不下",
+      "pinyin": "jūgāo bú xià",
+      "arti": "bertahan tinggi",
+      "contoh": {
+        "hanzi": "房价一直居高不下。",
+        "pinyin": "Fángjià yìzhí jūgāo bú xià.",
+        "arti": "Harga rumah terus bertahan tinggi."
+      }
+    },
+    {
+      "hanzi": "总和",
+      "pinyin": "zǒnghé",
+      "arti": "jumlah keseluruhan",
+      "contoh": {
+        "hanzi": "两个数的总和是十。",
+        "pinyin": "Liǎng gè shù de zǒnghé shì shí.",
+        "arti": "Jumlah kedua angka itu sepuluh."
+      },
+      "audio": "kata/603b-548c"
+    },
+    {
+      "hanzi": "年均",
+      "pinyin": "niánjūn",
+      "arti": "rata-rata per tahun",
+      "contoh": {
+        "hanzi": "这里年均气温二十度。",
+        "pinyin": "Zhèlǐ niánjūn qìwēn èrshí dù.",
+        "arti": "Suhu rata-rata per tahun di sini dua puluh derajat."
+      }
+    }
+  ]
+}

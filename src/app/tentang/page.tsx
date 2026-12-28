@@ -16,7 +16,7 @@ export default function Tentang() {
       <p>Tombol suara pada kata dan suku kata memutar rekaman manusia jika tersedia. Contoh kalimat, dan kata yang belum punya rekaman, dibacakan oleh suara Mandarin di perangkat Anda. Jika perangkat belum punya suara Mandarin, latihan menyimak memakai rekaman kata.</p>
 
       <h2 id="kontribusi">Ikut berkontribusi</h2>
-      <p>Materi disimpan sebagai file JSON yang mudah diedit. Perbaikan arti, contoh kalimat, dan materi HSK 7–9 bagian berikutnya sangat diterima. Panduannya ada di <a href={`${REPO}/blob/main/CONTRIBUTING.md`}>CONTRIBUTING.md</a>.</p>
+      <p>Materi disimpan sebagai file JSON yang mudah diedit. Perbaikan arti, contoh kalimat, dan materi HSK 7–9 bagian 3 sangat diterima. Panduannya ada di <a href={`${REPO}/blob/main/CONTRIBUTING.md`}>CONTRIBUTING.md</a>.</p>
 
       <h2>Sumber dan lisensi</h2>
       <ul>

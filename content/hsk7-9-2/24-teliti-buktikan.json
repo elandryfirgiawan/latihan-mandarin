@@ -1,0 +1,376 @@
+{
+  "id": "teliti-buktikan",
+  "judul": "Meneliti dan membuktikan",
+  "ringkasan": "Pengamatan, teori, dan ketelitian.",
+  "tataBahasa": [
+    {
+      "judul": "Apakah … atau tidak dengan 是否",
+      "pola": "是否 + kata kerja atau sifat",
+      "isi": "是否 adalah bentuk tulis dari 是不是. Sering dipakai di dalam kalimat yang lebih panjang.",
+      "contoh": [
+        {
+          "hanzi": "请检查数据是否正确。",
+          "pinyin": "Qǐng jiǎnchá shùjù shìfǒu zhèngquè.",
+          "arti": "Periksa apakah datanya benar."
+        },
+        {
+          "hanzi": "他没说是否参加。",
+          "pinyin": "Tā méi shuō shìfǒu cānjiā.",
+          "arti": "Dia tidak bilang ikut atau tidak."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "探究",
+      "pinyin": "tànjiū",
+      "arti": "menyelidiki secara mendalam",
+      "contoh": {
+        "hanzi": "学生们在探究自然的秘密。",
+        "pinyin": "Xuésheng men zài tànjiū zìrán de mìmì.",
+        "arti": "Para siswa menyelidiki rahasia alam."
+      }
+    },
+    {
+      "hanzi": "探测",
+      "pinyin": "tàncè",
+      "arti": "mendeteksi; menjajaki",
+      "contoh": {
+        "hanzi": "这种机器能探测海底。",
+        "pinyin": "Zhè zhǒng jīqì néng tàncè hǎi dǐ.",
+        "arti": "Mesin ini bisa menjajaki dasar laut."
+      },
+      "audio": "kata/63a2-6d4b"
+    },
+    {
+      "hanzi": "探求",
+      "pinyin": "tànqiú",
+      "arti": "mencari (kebenaran)",
+      "contoh": {
+        "hanzi": "科学家一直在探求真理。",
+        "pinyin": "Kēxuéjiā yìzhí zài tànqiú zhēnlǐ.",
+        "arti": "Ilmuwan terus mencari kebenaran."
+      }
+    },
+    {
+      "hanzi": "探",
+      "pinyin": "tàn",
+      "arti": "menjulurkan; menjenguk",
+      "contoh": {
+        "hanzi": "他从窗户探出头来。",
+        "pinyin": "Tā cóng chuānghu tàn chū tóu lái.",
+        "arti": "Dia menjulurkan kepala dari jendela."
+      },
+      "audio": "suku/tan4"
+    },
+    {
+      "hanzi": "勘探",
+      "pinyin": "kāntàn",
+      "arti": "eksplorasi (tambang)",
+      "contoh": {
+        "hanzi": "他们在沙漠里勘探石油。",
+        "pinyin": "Tāmen zài shāmò li kāntàn shíyóu.",
+        "arti": "Mereka mengeksplorasi minyak di gurun."
+      },
+      "audio": "kata/52d8-63a2"
+    },
+    {
+      "hanzi": "实地",
+      "pinyin": "shídì",
+      "arti": "di lapangan",
+      "contoh": {
+        "hanzi": "记者去实地采访了。",
+        "pinyin": "Jìzhě qù shídì cǎifǎng le.",
+        "arti": "Wartawan meliput langsung di lapangan."
+      }
+    },
+    {
+      "hanzi": "测定",
+      "pinyin": "cèdìng",
+      "arti": "mengukur untuk menetapkan",
+      "contoh": {
+        "hanzi": "他们测定了石头的年代。",
+        "pinyin": "Tāmen cèdìng le shítou de niándài.",
+        "arti": "Mereka menetapkan usia batu itu."
+      },
+      "audio": "kata/6d4b-5b9a"
+    },
+    {
+      "hanzi": "观测",
+      "pinyin": "guāncè",
+      "arti": "mengamati dengan alat",
+      "contoh": {
+        "hanzi": "他每天晚上观测星星。",
+        "pinyin": "Tā měitiān wǎnshang guāncè xīngxing.",
+        "arti": "Dia mengamati bintang setiap malam."
+      },
+      "audio": "kata/89c2-6d4b"
+    },
+    {
+      "hanzi": "论证",
+      "pinyin": "lùnzhèng",
+      "arti": "membuktikan dengan argumen",
+      "contoh": {
+        "hanzi": "他用数据论证了自己的观点。",
+        "pinyin": "Tā yòng shùjù lùnzhèng le zìjǐ de guāndiǎn.",
+        "arti": "Dia membuktikan pandangannya dengan data."
+      },
+      "audio": "kata/8bba-8bc1"
+    },
+    {
+      "hanzi": "论述",
+      "pinyin": "lùnshù",
+      "arti": "menguraikan pendapat",
+      "contoh": {
+        "hanzi": "文章论述了环境问题。",
+        "pinyin": "Wénzhāng lùnshù le huánjìng wèntí.",
+        "arti": "Artikel itu menguraikan masalah lingkungan."
+      },
+      "audio": "kata/8bba-8ff0"
+    },
+    {
+      "hanzi": "推论",
+      "pinyin": "tuīlùn",
+      "arti": "simpulan; inferensi",
+      "contoh": {
+        "hanzi": "这只是我的推论。",
+        "pinyin": "Zhè zhǐshì wǒ de tuīlùn.",
+        "arti": "Ini hanya simpulan saya."
+      },
+      "audio": "kata/63a8-8bba"
+    },
+    {
+      "hanzi": "推理",
+      "pinyin": "tuīlǐ",
+      "arti": "penalaran",
+      "contoh": {
+        "hanzi": "他喜欢看推理小说。",
+        "pinyin": "Tā xǐhuan kàn tuīlǐ xiǎoshuō.",
+        "arti": "Dia suka membaca novel misteri penalaran."
+      },
+      "audio": "kata/63a8-7406"
+    },
+    {
+      "hanzi": "推敲",
+      "pinyin": "tuīqiāo",
+      "arti": "menimbang kata dengan cermat",
+      "contoh": {
+        "hanzi": "这句话还要推敲一下。",
+        "pinyin": "Zhè jù huà hái yào tuīqiāo yíxià.",
+        "arti": "Kalimat ini masih perlu ditimbang."
+      }
+    },
+    {
+      "hanzi": "归纳",
+      "pinyin": "guīnà",
+      "arti": "merangkum; menyimpulkan dari contoh",
+      "contoh": {
+        "hanzi": "老师归纳了三个要点。",
+        "pinyin": "Lǎoshī guīnà le sān gè yàodiǎn.",
+        "arti": "Guru merangkum tiga hal pokok."
+      },
+      "audio": "kata/5f52-7eb3"
+    },
+    {
+      "hanzi": "求证",
+      "pinyin": "qiúzhèng",
+      "arti": "mencari bukti",
+      "contoh": {
+        "hanzi": "他打电话向警察求证。",
+        "pinyin": "Tā dǎ diànhuà xiàng jǐngchá qiúzhèng.",
+        "arti": "Dia menelepon polisi untuk mencari kepastian."
+      }
+    },
+    {
+      "hanzi": "定律",
+      "pinyin": "dìnglǜ",
+      "arti": "hukum ilmiah",
+      "contoh": {
+        "hanzi": "这条定律是他发现的。",
+        "pinyin": "Zhè tiáo dìnglǜ shì tā fāxiàn de.",
+        "arti": "Hukum ilmiah ini ditemukan olehnya."
+      },
+      "audio": "kata/5b9a-5f8b"
+    },
+    {
+      "hanzi": "定论",
+      "pinyin": "dìnglùn",
+      "arti": "kesimpulan final",
+      "contoh": {
+        "hanzi": "这个问题还没有定论。",
+        "pinyin": "Zhège wèntí hái méi yǒu dìnglùn.",
+        "arti": "Masalah ini belum punya kesimpulan final."
+      }
+    },
+    {
+      "hanzi": "假定",
+      "pinyin": "jiǎdìng",
+      "arti": "mengandaikan; asumsi",
+      "contoh": {
+        "hanzi": "假定你是老板，你会怎么做？",
+        "pinyin": "Jiǎdìng nǐ shì lǎobǎn, nǐ huì zěnme zuò?",
+        "arti": "Andaikan kamu bos, apa yang kamu lakukan?"
+      },
+      "audio": "kata/5047-5b9a"
+    },
+    {
+      "hanzi": "院士",
+      "pinyin": "yuànshì",
+      "arti": "anggota akademi ilmu pengetahuan",
+      "contoh": {
+        "hanzi": "那位院士八十岁了还在工作。",
+        "pinyin": "Nà wèi yuànshì bāshí suì le hái zài gōngzuò.",
+        "arti": "Anggota akademi itu berusia delapan puluh dan masih bekerja."
+      }
+    },
+    {
+      "hanzi": "攻关",
+      "pinyin": "gōngguān",
+      "arti": "memecahkan persoalan sulit",
+      "contoh": {
+        "hanzi": "团队正在技术攻关。",
+        "pinyin": "Tuánduì zhèngzài jìshù gōngguān.",
+        "arti": "Tim sedang memecahkan masalah teknis."
+      },
+      "audio": "kata/653b-5173"
+    },
+    {
+      "hanzi": "攻克",
+      "pinyin": "gōngkè",
+      "arti": "menaklukkan (kesulitan)",
+      "contoh": {
+        "hanzi": "他们攻克了这个难题。",
+        "pinyin": "Tāmen gōngkè le zhège nántí.",
+        "arti": "Mereka menaklukkan masalah sulit ini."
+      },
+      "audio": "kata/653b-514b"
+    },
+    {
+      "hanzi": "钻研",
+      "pinyin": "zuānyán",
+      "arti": "mendalami",
+      "contoh": {
+        "hanzi": "他喜欢钻研数学。",
+        "pinyin": "Tā xǐhuan zuānyán shùxué.",
+        "arti": "Dia suka mendalami matematika."
+      },
+      "audio": "kata/94bb-7814"
+    },
+    {
+      "hanzi": "抽样",
+      "pinyin": "chōuyàng",
+      "arti": "mengambil sampel acak",
+      "contoh": {
+        "hanzi": "工厂每天抽样检查。",
+        "pinyin": "Gōngchǎng měitiān chōuyàng jiǎnchá.",
+        "arti": "Pabrik memeriksa sampel acak setiap hari."
+      }
+    },
+    {
+      "hanzi": "抽查",
+      "pinyin": "chōuchá",
+      "arti": "memeriksa secara acak",
+      "contoh": {
+        "hanzi": "老师抽查了几个学生的作业。",
+        "pinyin": "Lǎoshī chōuchá le jǐ gè xuésheng de zuòyè.",
+        "arti": "Guru memeriksa PR beberapa siswa secara acak."
+      }
+    },
+    {
+      "hanzi": "筛查",
+      "pinyin": "shāichá",
+      "arti": "penapisan; skrining",
+      "contoh": {
+        "hanzi": "医院为老人做癌症筛查。",
+        "pinyin": "Yīyuàn wèi lǎorén zuò áizhèng shāichá.",
+        "arti": "Rumah sakit melakukan skrining kanker untuk lansia."
+      }
+    },
+    {
+      "hanzi": "鉴别",
+      "pinyin": "jiànbié",
+      "arti": "menilai keasliannya",
+      "contoh": {
+        "hanzi": "他会鉴别古画。",
+        "pinyin": "Tā huì jiànbié gǔhuà.",
+        "arti": "Dia bisa menilai keaslian lukisan kuno."
+      },
+      "audio": "kata/9274-522b"
+    },
+    {
+      "hanzi": "辨别",
+      "pinyin": "biànbié",
+      "arti": "membedakan",
+      "contoh": {
+        "hanzi": "我辨别不出方向。",
+        "pinyin": "Wǒ biànbié bù chū fāngxiàng.",
+        "arti": "Saya tidak bisa membedakan arah."
+      }
+    },
+    {
+      "hanzi": "辨认",
+      "pinyin": "biànrèn",
+      "arti": "mengenali",
+      "contoh": {
+        "hanzi": "照片太旧，很难辨认。",
+        "pinyin": "Zhàopiàn tài jiù, hěn nán biànrèn.",
+        "arti": "Fotonya terlalu tua, sulit dikenali."
+      }
+    },
+    {
+      "hanzi": "分辨",
+      "pinyin": "fēnbiàn",
+      "arti": "memilah; membedakan dengan jelas",
+      "contoh": {
+        "hanzi": "孩子还不会分辨好坏。",
+        "pinyin": "Háizi hái bú huì fēnbiàn hǎohuài.",
+        "arti": "Anak belum bisa memilah baik dan buruk."
+      },
+      "audio": "kata/5206-8fa8"
+    },
+    {
+      "hanzi": "误差",
+      "pinyin": "wùchā",
+      "arti": "galat; selisih ukur",
+      "contoh": {
+        "hanzi": "误差不能超过一毫米。",
+        "pinyin": "Wùchā bù néng chāoguò yì háomǐ.",
+        "arti": "Galatnya tidak boleh lebih dari satu milimeter."
+      },
+      "audio": "kata/8bef-5dee"
+    },
+    {
+      "hanzi": "偏差",
+      "pinyin": "piānchā",
+      "arti": "penyimpangan",
+      "contoh": {
+        "hanzi": "计划出现了一点儿偏差。",
+        "pinyin": "Jìhuà chūxiàn le yìdiǎnr piānchā.",
+        "arti": "Rencananya sedikit menyimpang."
+      },
+      "audio": "kata/504f-5dee"
+    },
+    {
+      "hanzi": "精密",
+      "pinyin": "jīngmì",
+      "arti": "presisi",
+      "contoh": {
+        "hanzi": "这是一台精密的机器。",
+        "pinyin": "Zhè shì yì tái jīngmì de jīqì.",
+        "arti": "Ini mesin yang presisi."
+      },
+      "audio": "kata/7cbe-5bc6"
+    },
+    {
+      "hanzi": "精度",
+      "pinyin": "jīngdù",
+      "arti": "tingkat ketelitian",
+      "contoh": {
+        "hanzi": "测量的精度很高。",
+        "pinyin": "Cèliáng de jīngdù hěn gāo.",
+        "arti": "Tingkat ketelitian pengukurannya tinggi."
+      }
+    }
+  ]
+}

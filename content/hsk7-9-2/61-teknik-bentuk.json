@@ -1,0 +1,370 @@
+{
+  "id": "teknik-bentuk",
+  "judul": "Teknik dan bentuk",
+  "ringkasan": "Ukuran, garis, dan pengolahan bahan.",
+  "tataBahasa": [
+    {
+      "judul": "Akhiran 型, 式, dan 性",
+      "pola": "kata + 型 / 式 / 性",
+      "isi": "型 menyebut ukuran atau tipe, 式 menyebut gaya, dan 性 mengubah kata menjadi sifat atau kadar, seperti 重要性.",
+      "contoh": [
+        {
+          "hanzi": "这是一辆小型汽车。",
+          "pinyin": "Zhè shì yí liàng xiǎoxíng qìchē.",
+          "arti": "Ini mobil berukuran kecil."
+        },
+        {
+          "hanzi": "他喜欢中式家具。",
+          "pinyin": "Tā xǐhuan zhōngshì jiājù.",
+          "arti": "Dia suka perabot bergaya Tiongkok."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "微型",
+      "pinyin": "wēixíng",
+      "arti": "mini",
+      "contoh": {
+        "hanzi": "这是一台微型电脑。",
+        "pinyin": "Zhè shì yì tái wēixíng diànnǎo.",
+        "arti": "Ini komputer mini."
+      }
+    },
+    {
+      "hanzi": "重型",
+      "pinyin": "zhòngxíng",
+      "arti": "kelas berat (mesin)",
+      "contoh": {
+        "hanzi": "工地上有很多重型机器。",
+        "pinyin": "Gōngdì shang yǒu hěn duō zhòngxíng jīqì.",
+        "arti": "Di proyek ada banyak mesin berat."
+      },
+      "audio": "kata/91cd-578b"
+    },
+    {
+      "hanzi": "轻型",
+      "pinyin": "qīngxíng",
+      "arti": "kelas ringan",
+      "contoh": {
+        "hanzi": "他开的是轻型卡车。",
+        "pinyin": "Tā kāi de shì qīngxíng kǎchē.",
+        "arti": "Yang dia kemudikan truk ringan."
+      }
+    },
+    {
+      "hanzi": "立体",
+      "pinyin": "lìtǐ",
+      "arti": "berdimensi ruang",
+      "contoh": {
+        "hanzi": "这张画看起来很立体。",
+        "pinyin": "Zhè zhāng huà kàn qǐlái hěn lìtǐ.",
+        "arti": "Gambar ini tampak berdimensi."
+      },
+      "audio": "kata/7acb-4f53"
+    },
+    {
+      "hanzi": "平面",
+      "pinyin": "píngmiàn",
+      "arti": "bidang datar",
+      "contoh": {
+        "hanzi": "这是房子的平面图。",
+        "pinyin": "Zhè shì fángzi de píngmiàn tú.",
+        "arti": "Ini denah rumah."
+      },
+      "audio": "kata/5e73-9762"
+    },
+    {
+      "hanzi": "横向",
+      "pinyin": "héngxiàng",
+      "arti": "mendatar; horizontal",
+      "contoh": {
+        "hanzi": "请把桌子横向放。",
+        "pinyin": "Qǐng bǎ zhuōzi héngxiàng fàng.",
+        "arti": "Letakkan mejanya mendatar."
+      }
+    },
+    {
+      "hanzi": "直线",
+      "pinyin": "zhíxiàn",
+      "arti": "garis lurus",
+      "contoh": {
+        "hanzi": "两点之间直线最短。",
+        "pinyin": "Liǎng diǎn zhījiān zhíxiàn zuì duǎn.",
+        "arti": "Antara dua titik, garis lurus paling pendek."
+      },
+      "audio": "kata/76f4-7ebf"
+    },
+    {
+      "hanzi": "纵横",
+      "pinyin": "zònghéng",
+      "arti": "membujur dan melintang",
+      "contoh": {
+        "hanzi": "城市里道路纵横。",
+        "pinyin": "Chéngshì li dàolù zònghéng.",
+        "arti": "Di kota jalan membujur dan melintang."
+      },
+      "audio": "kata/7eb5-6a2a"
+    },
+    {
+      "hanzi": "平行",
+      "pinyin": "píngxíng",
+      "arti": "sejajar; paralel",
+      "contoh": {
+        "hanzi": "这两条路是平行的。",
+        "pinyin": "Zhè liǎng tiáo lù shì píngxíng de.",
+        "arti": "Kedua jalan ini sejajar."
+      },
+      "audio": "kata/5e73-884c"
+    },
+    {
+      "hanzi": "对流",
+      "pinyin": "duìliú",
+      "arti": "konveksi",
+      "contoh": {
+        "hanzi": "冷空气和热空气会对流。",
+        "pinyin": "Lěng kōngqì hé rè kōngqì huì duìliú.",
+        "arti": "Udara dingin dan panas mengalami konveksi."
+      }
+    },
+    {
+      "hanzi": "过滤",
+      "pinyin": "guòlǜ",
+      "arti": "menyaring",
+      "contoh": {
+        "hanzi": "水要过滤以后才能喝。",
+        "pinyin": "Shuǐ yào guòlǜ yǐhòu cái néng hē.",
+        "arti": "Air harus disaring baru bisa diminum."
+      },
+      "audio": "kata/8fc7-6ee4"
+    },
+    {
+      "hanzi": "净化",
+      "pinyin": "jìnghuà",
+      "arti": "memurnikan (udara, air)",
+      "contoh": {
+        "hanzi": "植物可以净化空气。",
+        "pinyin": "Zhíwù kěyǐ jìnghuà kōngqì.",
+        "arti": "Tumbuhan bisa memurnikan udara."
+      },
+      "audio": "kata/51c0-5316"
+    },
+    {
+      "hanzi": "提炼",
+      "pinyin": "tíliàn",
+      "arti": "mengekstrak; menyuling",
+      "contoh": {
+        "hanzi": "汽油是从石油中提炼的。",
+        "pinyin": "Qìyóu shì cóng shíyóu zhōng tíliàn de.",
+        "arti": "Bensin disuling dari minyak bumi."
+      },
+      "audio": "kata/63d0-70bc"
+    },
+    {
+      "hanzi": "影像",
+      "pinyin": "yǐngxiàng",
+      "arti": "citra (gambar, rekaman)",
+      "contoh": {
+        "hanzi": "这些影像非常珍贵。",
+        "pinyin": "Zhèxiē yǐngxiàng fēicháng zhēnguì.",
+        "arti": "Rekaman gambar ini sangat berharga."
+      }
+    },
+    {
+      "hanzi": "无线",
+      "pinyin": "wúxiàn",
+      "arti": "nirkabel",
+      "contoh": {
+        "hanzi": "我买了一个无线耳机。",
+        "pinyin": "Wǒ mǎi le yí gè wúxiàn ěrjī.",
+        "arti": "Saya membeli earphone nirkabel."
+      }
+    },
+    {
+      "hanzi": "手动",
+      "pinyin": "shǒudòng",
+      "arti": "manual",
+      "contoh": {
+        "hanzi": "这个门是手动的。",
+        "pinyin": "Zhè gè mén shì shǒudòng de.",
+        "arti": "Pintu ini manual."
+      }
+    },
+    {
+      "hanzi": "定向",
+      "pinyin": "dìngxiàng",
+      "arti": "terarah; berorientasi khusus",
+      "contoh": {
+        "hanzi": "他是定向培养的学生。",
+        "pinyin": "Tā shì dìngxiàng péiyǎng de xuésheng.",
+        "arti": "Dia siswa yang dibina khusus untuk tempat tertentu."
+      },
+      "audio": "kata/5b9a-5411"
+    },
+    {
+      "hanzi": "流转",
+      "pinyin": "liúzhuǎn",
+      "arti": "berpindah tangan; beredar",
+      "contoh": {
+        "hanzi": "这幅画流转过很多地方。",
+        "pinyin": "Zhè fú huà liúzhuǎn guo hěn duō dìfang.",
+        "arti": "Lukisan ini berpindah ke banyak tempat."
+      }
+    },
+    {
+      "hanzi": "支流",
+      "pinyin": "zhīliú",
+      "arti": "anak sungai",
+      "contoh": {
+        "hanzi": "这条河有五条支流。",
+        "pinyin": "Zhè tiáo hé yǒu wǔ tiáo zhīliú.",
+        "arti": "Sungai ini punya lima anak sungai."
+      }
+    },
+    {
+      "hanzi": "添加剂",
+      "pinyin": "tiānjiājì",
+      "arti": "bahan tambahan (makanan)",
+      "contoh": {
+        "hanzi": "这种饮料没有添加剂。",
+        "pinyin": "Zhè zhǒng yǐnliào méi yǒu tiānjiājì.",
+        "arti": "Minuman ini tanpa bahan tambahan."
+      }
+    },
+    {
+      "hanzi": "作物",
+      "pinyin": "zuòwù",
+      "arti": "tanaman pangan",
+      "contoh": {
+        "hanzi": "玉米是重要的作物。",
+        "pinyin": "Yùmǐ shì zhòngyào de zuòwù.",
+        "arti": "Jagung tanaman pangan penting."
+      },
+      "audio": "kata/4f5c-7269"
+    },
+    {
+      "hanzi": "采",
+      "pinyin": "cǎi",
+      "arti": "memetik",
+      "contoh": {
+        "hanzi": "姑娘们在山上采茶。",
+        "pinyin": "Gūniang men zài shān shang cǎi chá.",
+        "arti": "Para gadis memetik teh di gunung."
+      },
+      "audio": "suku/cai3"
+    },
+    {
+      "hanzi": "砍伐",
+      "pinyin": "kǎnfá",
+      "arti": "menebang (hutan)",
+      "contoh": {
+        "hanzi": "不要随便砍伐树木。",
+        "pinyin": "Búyào suíbiàn kǎnfá shùmù.",
+        "arti": "Jangan sembarangan menebang pohon."
+      }
+    },
+    {
+      "hanzi": "烘干",
+      "pinyin": "hōnggān",
+      "arti": "mengeringkan dengan panas",
+      "contoh": {
+        "hanzi": "衣服已经烘干了。",
+        "pinyin": "Yīfu yǐjīng hōnggān le.",
+        "arti": "Bajunya sudah dikeringkan."
+      }
+    },
+    {
+      "hanzi": "浸泡",
+      "pinyin": "jìnpào",
+      "arti": "merendam",
+      "contoh": {
+        "hanzi": "豆子要浸泡一个晚上。",
+        "pinyin": "Dòuzi yào jìnpào yí gè wǎnshang.",
+        "arti": "Kacang harus direndam semalam."
+      }
+    },
+    {
+      "hanzi": "年轮",
+      "pinyin": "niánlún",
+      "arti": "lingkaran tahun pohon",
+      "contoh": {
+        "hanzi": "从年轮可以知道树的年龄。",
+        "pinyin": "Cóng niánlún kěyǐ zhīdào shù de niánlíng.",
+        "arti": "Dari lingkaran tahun bisa diketahui umur pohon."
+      }
+    },
+    {
+      "hanzi": "两栖",
+      "pinyin": "liǎngqī",
+      "arti": "amfibi",
+      "contoh": {
+        "hanzi": "有些动物是两栖的。",
+        "pinyin": "Yǒuxiē dòngwù shì liǎngqī de.",
+        "arti": "Sebagian hewan bersifat amfibi."
+      }
+    },
+    {
+      "hanzi": "杂交",
+      "pinyin": "zájiāo",
+      "arti": "persilangan; hibrida",
+      "contoh": {
+        "hanzi": "这是杂交水稻。",
+        "pinyin": "Zhè shì zájiāo shuǐdào.",
+        "arti": "Ini padi hibrida."
+      },
+      "audio": "kata/6742-4ea4"
+    },
+    {
+      "hanzi": "质地",
+      "pinyin": "zhìdì",
+      "arti": "tekstur bahan",
+      "contoh": {
+        "hanzi": "这块布质地很软。",
+        "pinyin": "Zhè kuài bù zhìdì hěn ruǎn.",
+        "arti": "Tekstur kain ini lembut."
+      }
+    },
+    {
+      "hanzi": "属性",
+      "pinyin": "shǔxìng",
+      "arti": "sifat bawaan",
+      "contoh": {
+        "hanzi": "每种金属有不同的属性。",
+        "pinyin": "Měi zhǒng jīnshǔ yǒu bùtóng de shǔxìng.",
+        "arti": "Setiap logam punya sifat yang berbeda."
+      }
+    },
+    {
+      "hanzi": "基准",
+      "pinyin": "jīzhǔn",
+      "arti": "patokan",
+      "contoh": {
+        "hanzi": "我们以这个数字为基准。",
+        "pinyin": "Wǒmen yǐ zhège shùzì wéi jīzhǔn.",
+        "arti": "Kita memakai angka ini sebagai patokan."
+      }
+    },
+    {
+      "hanzi": "天平",
+      "pinyin": "tiānpíng",
+      "arti": "neraca",
+      "contoh": {
+        "hanzi": "他用天平称药。",
+        "pinyin": "Tā yòng tiānpíng chēng yào.",
+        "arti": "Dia menimbang obat dengan neraca."
+      }
+    },
+    {
+      "hanzi": "天线",
+      "pinyin": "tiānxiàn",
+      "arti": "antena",
+      "contoh": {
+        "hanzi": "屋顶上有一根天线。",
+        "pinyin": "Wūdǐng shang yǒu yì gēn tiānxiàn.",
+        "arti": "Di atap ada sebuah antena."
+      },
+      "audio": "kata/5929-7ebf"
+    }
+  ]
+}

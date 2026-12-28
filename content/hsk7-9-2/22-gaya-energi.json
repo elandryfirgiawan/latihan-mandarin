@@ -1,0 +1,369 @@
+{
+  "id": "gaya-energi",
+  "judul": "Gaya dan energi",
+  "ringkasan": "Nuklir, cahaya, tekanan, dan suhu.",
+  "tataBahasa": [
+    {
+      "judul": "Menjadi dengan 变 dan 变成",
+      "pola": "变 + sifat, 变成 + benda",
+      "isi": "变 diikuti sifat yang berubah. 变成 diikuti benda atau wujud baru.",
+      "contoh": [
+        {
+          "hanzi": "天气变冷了。",
+          "pinyin": "Tiānqì biàn lěng le.",
+          "arti": "Cuaca menjadi dingin."
+        },
+        {
+          "hanzi": "冰变成了水。",
+          "pinyin": "Bīng biànchéng le shuǐ.",
+          "arti": "Es berubah menjadi air."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "半导体",
+      "pinyin": "bàndǎotǐ",
+      "arti": "semikonduktor",
+      "contoh": {
+        "hanzi": "手机里有很多半导体。",
+        "pinyin": "Shǒujī li yǒu hěn duō bàndǎotǐ.",
+        "arti": "Di dalam ponsel ada banyak semikonduktor."
+      },
+      "audio": "kata/534a-5bfc-4f53"
+    },
+    {
+      "hanzi": "核",
+      "pinyin": "hé",
+      "arti": "inti; nuklir",
+      "contoh": {
+        "hanzi": "这个问题跟核安全有关。",
+        "pinyin": "Zhège wèntí gēn hé ānquán yǒuguān.",
+        "arti": "Masalah ini terkait keamanan nuklir."
+      },
+      "audio": "suku/he2"
+    },
+    {
+      "hanzi": "核电站",
+      "pinyin": "hédiànzhàn",
+      "arti": "pembangkit listrik tenaga nuklir",
+      "contoh": {
+        "hanzi": "海边有一座核电站。",
+        "pinyin": "Hǎi biān yǒu yí zuò hédiànzhàn.",
+        "arti": "Di tepi laut ada sebuah pembangkit listrik nuklir."
+      }
+    },
+    {
+      "hanzi": "核能",
+      "pinyin": "hénéng",
+      "arti": "energi nuklir",
+      "contoh": {
+        "hanzi": "核能可以用来发电。",
+        "pinyin": "Hénéng kěyǐ yònglái fādiàn.",
+        "arti": "Energi nuklir bisa dipakai untuk membangkitkan listrik."
+      }
+    },
+    {
+      "hanzi": "辐射",
+      "pinyin": "fúshè",
+      "arti": "radiasi",
+      "contoh": {
+        "hanzi": "手机的辐射很小。",
+        "pinyin": "Shǒujī de fúshè hěn xiǎo.",
+        "arti": "Radiasi ponsel kecil."
+      },
+      "audio": "kata/8f90-5c04"
+    },
+    {
+      "hanzi": "放射",
+      "pinyin": "fàngshè",
+      "arti": "memancarkan (sinar)",
+      "contoh": {
+        "hanzi": "这种石头会放射能量。",
+        "pinyin": "Zhè zhǒng shítou huì fàngshè néngliàng.",
+        "arti": "Batu ini memancarkan energi."
+      },
+      "audio": "kata/653e-5c04"
+    },
+    {
+      "hanzi": "反射",
+      "pinyin": "fǎnshè",
+      "arti": "memantulkan",
+      "contoh": {
+        "hanzi": "镜子能反射光。",
+        "pinyin": "Jìngzi néng fǎnshè guāng.",
+        "arti": "Cermin bisa memantulkan cahaya."
+      },
+      "audio": "kata/53cd-5c04"
+    },
+    {
+      "hanzi": "折射",
+      "pinyin": "zhéshè",
+      "arti": "membiaskan",
+      "contoh": {
+        "hanzi": "光在水里会折射。",
+        "pinyin": "Guāng zài shuǐ li huì zhéshè.",
+        "arti": "Cahaya membias di dalam air."
+      }
+    },
+    {
+      "hanzi": "激光",
+      "pinyin": "jīguāng",
+      "arti": "laser",
+      "contoh": {
+        "hanzi": "医生用激光治眼睛。",
+        "pinyin": "Yīshēng yòng jīguāng zhì yǎnjing.",
+        "arti": "Dokter mengobati mata dengan laser."
+      },
+      "audio": "kata/6fc0-5149"
+    },
+    {
+      "hanzi": "真空",
+      "pinyin": "zhēnkōng",
+      "arti": "hampa udara",
+      "contoh": {
+        "hanzi": "这种肉是真空包装的。",
+        "pinyin": "Zhè zhǒng ròu shì zhēnkōng bāozhuāng de.",
+        "arti": "Daging ini dikemas hampa udara."
+      }
+    },
+    {
+      "hanzi": "静止",
+      "pinyin": "jìngzhǐ",
+      "arti": "diam tak bergerak",
+      "contoh": {
+        "hanzi": "湖面看起来是静止的。",
+        "pinyin": "Húmiàn kàn qǐlái shì jìngzhǐ de.",
+        "arti": "Permukaan danau tampak diam."
+      }
+    },
+    {
+      "hanzi": "惯性",
+      "pinyin": "guànxìng",
+      "arti": "kelembaman; inersia",
+      "contoh": {
+        "hanzi": "车停了，人因为惯性往前倒。",
+        "pinyin": "Chē tíng le, rén yīnwèi guànxìng wǎng qián dǎo.",
+        "arti": "Mobil berhenti, orang terdorong ke depan karena inersia."
+      }
+    },
+    {
+      "hanzi": "摩擦",
+      "pinyin": "mócā",
+      "arti": "gesekan; bergesekan",
+      "contoh": {
+        "hanzi": "两只手摩擦会变热。",
+        "pinyin": "Liǎng zhī shǒu mócā huì biàn rè.",
+        "arti": "Kedua tangan yang digesekkan menjadi hangat."
+      },
+      "audio": "kata/6469-64e6"
+    },
+    {
+      "hanzi": "浮力",
+      "pinyin": "fúlì",
+      "arti": "daya apung",
+      "contoh": {
+        "hanzi": "海水的浮力比河水大。",
+        "pinyin": "Hǎishuǐ de fúlì bǐ héshuǐ dà.",
+        "arti": "Daya apung air laut lebih besar daripada air sungai."
+      }
+    },
+    {
+      "hanzi": "气压",
+      "pinyin": "qìyā",
+      "arti": "tekanan udara",
+      "contoh": {
+        "hanzi": "山上的气压比较低。",
+        "pinyin": "Shān shang de qìyā bǐjiào dī.",
+        "arti": "Tekanan udara di gunung agak rendah."
+      },
+      "audio": "kata/6c14-538b"
+    },
+    {
+      "hanzi": "高压",
+      "pinyin": "gāoyā",
+      "arti": "tekanan tinggi; tegangan tinggi",
+      "contoh": {
+        "hanzi": "这里有高压电，危险！",
+        "pinyin": "Zhèlǐ yǒu gāoyā diàn, wēixiǎn!",
+        "arti": "Di sini ada listrik tegangan tinggi, bahaya!"
+      },
+      "audio": "kata/9ad8-538b"
+    },
+    {
+      "hanzi": "震动",
+      "pinyin": "zhèndòng",
+      "arti": "bergetar kuat; mengguncang",
+      "contoh": {
+        "hanzi": "手机在桌子上震动。",
+        "pinyin": "Shǒujī zài zhuōzi shang zhèndòng.",
+        "arti": "Ponsel bergetar di atas meja."
+      },
+      "audio": "kata/9707-52a8"
+    },
+    {
+      "hanzi": "振动",
+      "pinyin": "zhèndòng",
+      "arti": "getaran; berosilasi",
+      "contoh": {
+        "hanzi": "声音是由振动产生的。",
+        "pinyin": "Shēngyīn shì yóu zhèndòng chǎnshēng de.",
+        "arti": "Suara dihasilkan oleh getaran."
+      },
+      "audio": "kata/632f-52a8"
+    },
+    {
+      "hanzi": "震荡",
+      "pinyin": "zhèndàng",
+      "arti": "bergolak naik turun",
+      "contoh": {
+        "hanzi": "股市最近一直在震荡。",
+        "pinyin": "Gǔshì zuìjìn yìzhí zài zhèndàng.",
+        "arti": "Pasar saham terus bergolak belakangan ini."
+      },
+      "audio": "kata/9707-8361"
+    },
+    {
+      "hanzi": "共鸣",
+      "pinyin": "gòngmíng",
+      "arti": "resonansi; perasaan senada",
+      "contoh": {
+        "hanzi": "这首歌引起了大家的共鸣。",
+        "pinyin": "Zhè shǒu gē yǐnqǐ le dàjiā de gòngmíng.",
+        "arti": "Lagu ini membangkitkan perasaan yang sama pada semua orang."
+      },
+      "audio": "kata/5171-9e23"
+    },
+    {
+      "hanzi": "沸腾",
+      "pinyin": "fèiténg",
+      "arti": "mendidih",
+      "contoh": {
+        "hanzi": "水到一百度就沸腾了。",
+        "pinyin": "Shuǐ dào yìbǎi dù jiù fèiténg le.",
+        "arti": "Air mendidih pada seratus derajat."
+      },
+      "audio": "kata/6cb8-817e"
+    },
+    {
+      "hanzi": "蒸发",
+      "pinyin": "zhēngfā",
+      "arti": "menguap",
+      "contoh": {
+        "hanzi": "太阳一晒，水就蒸发了。",
+        "pinyin": "Tàiyáng yí shài, shuǐ jiù zhēngfā le.",
+        "arti": "Begitu terkena matahari, airnya menguap."
+      },
+      "audio": "kata/84b8-53d1"
+    },
+    {
+      "hanzi": "凝固",
+      "pinyin": "nínggù",
+      "arti": "membeku; mengeras",
+      "contoh": {
+        "hanzi": "油冷了会凝固。",
+        "pinyin": "Yóu lěng le huì nínggù.",
+        "arti": "Minyak yang dingin akan mengeras."
+      },
+      "audio": "kata/51dd-56fa"
+    },
+    {
+      "hanzi": "凝结",
+      "pinyin": "níngjié",
+      "arti": "mengembun; memadat",
+      "contoh": {
+        "hanzi": "水汽在窗户上凝结成水。",
+        "pinyin": "Shuǐqì zài chuānghu shang níngjié chéng shuǐ.",
+        "arti": "Uap air mengembun menjadi air di jendela."
+      },
+      "audio": "kata/51dd-7ed3"
+    },
+    {
+      "hanzi": "冷却",
+      "pinyin": "lěngquè",
+      "arti": "mendingin",
+      "contoh": {
+        "hanzi": "等汤冷却以后再喝。",
+        "pinyin": "Děng tāng lěngquè yǐhòu zài hē.",
+        "arti": "Tunggu supnya mendingin baru diminum."
+      },
+      "audio": "kata/51b7-5374"
+    },
+    {
+      "hanzi": "冷冻",
+      "pinyin": "lěngdòng",
+      "arti": "membekukan (makanan)",
+      "contoh": {
+        "hanzi": "冷冻的肉可以放很久。",
+        "pinyin": "Lěngdòng de ròu kěyǐ fàng hěn jiǔ.",
+        "arti": "Daging beku bisa disimpan lama."
+      }
+    },
+    {
+      "hanzi": "绝缘",
+      "pinyin": "juéyuán",
+      "arti": "mengisolasi listrik",
+      "contoh": {
+        "hanzi": "塑料是绝缘材料。",
+        "pinyin": "Sùliào shì juéyuán cáiliào.",
+        "arti": "Plastik adalah bahan isolator."
+      },
+      "audio": "kata/7edd-7f18"
+    },
+    {
+      "hanzi": "杠杆",
+      "pinyin": "gànggǎn",
+      "arti": "tuas; pengungkit",
+      "contoh": {
+        "hanzi": "用杠杆可以抬起大石头。",
+        "pinyin": "Yòng gànggǎn kěyǐ tái qǐ dà shítou.",
+        "arti": "Dengan tuas bisa mengangkat batu besar."
+      },
+      "audio": "kata/6760-6746"
+    },
+    {
+      "hanzi": "曲线",
+      "pinyin": "qūxiàn",
+      "arti": "kurva; garis lengkung",
+      "contoh": {
+        "hanzi": "他在纸上画了一条曲线。",
+        "pinyin": "Tā zài zhǐ shang huà le yì tiáo qūxiàn.",
+        "arti": "Dia menggambar sebuah kurva di kertas."
+      },
+      "audio": "kata/66f2-7ebf"
+    },
+    {
+      "hanzi": "膨胀",
+      "pinyin": "péngzhàng",
+      "arti": "memuai; mengembang",
+      "contoh": {
+        "hanzi": "气球遇热会膨胀。",
+        "pinyin": "Qìqiú yù rè huì péngzhàng.",
+        "arti": "Balon mengembang saat terkena panas."
+      },
+      "audio": "kata/81a8-80c0"
+    },
+    {
+      "hanzi": "橡胶",
+      "pinyin": "xiàngjiāo",
+      "arti": "karet",
+      "contoh": {
+        "hanzi": "轮胎是用橡胶做的。",
+        "pinyin": "Lúntāi shì yòng xiàngjiāo zuò de.",
+        "arti": "Ban dibuat dari karet."
+      },
+      "audio": "kata/6a61-80f6"
+    },
+    {
+      "hanzi": "气泡",
+      "pinyin": "qìpào",
+      "arti": "gelembung udara",
+      "contoh": {
+        "hanzi": "水里有很多气泡。",
+        "pinyin": "Shuǐ li yǒu hěn duō qìpào.",
+        "arti": "Di dalam air ada banyak gelembung."
+      }
+    }
+  ]
+}

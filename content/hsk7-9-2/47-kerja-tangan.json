@@ -1,0 +1,350 @@
+{
+  "id": "kerja-tangan",
+  "judul": "Kerja tangan",
+  "ringkasan": "Menarik, menebas, dan membalut.",
+  "tataBahasa": [
+    {
+      "judul": "Melepas dari tempatnya dengan 下来",
+      "pola": "kata kerja + 下来",
+      "isi": "下来 setelah kata kerja menunjukkan benda yang terlepas atau turun dari tempat semula.",
+      "contoh": [
+        {
+          "hanzi": "请把帽子脱下来。",
+          "pinyin": "Qǐng bǎ màozi tuō xiàlái.",
+          "arti": "Tolong lepaskan topimu."
+        },
+        {
+          "hanzi": "他把画拿下来了。",
+          "pinyin": "Tā bǎ huà ná xiàlái le.",
+          "arti": "Dia menurunkan lukisan itu."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "扯",
+      "pinyin": "chě",
+      "arti": "menarik kuat; mengobrol ngawur",
+      "contoh": {
+        "hanzi": "孩子扯着妈妈的衣服。",
+        "pinyin": "Háizi chě zhe māma de yīfu.",
+        "arti": "Anak itu menarik baju ibunya."
+      },
+      "audio": "suku/che3"
+    },
+    {
+      "hanzi": "绞",
+      "pinyin": "jiǎo",
+      "arti": "memilin; menggiling",
+      "contoh": {
+        "hanzi": "他把湿毛巾绞干了。",
+        "pinyin": "Tā bǎ shī máojīn jiǎo gān le.",
+        "arti": "Dia memeras handuk basah sampai kering."
+      },
+      "audio": "suku/jiao3"
+    },
+    {
+      "hanzi": "磕",
+      "pinyin": "kē",
+      "arti": "terbentur",
+      "contoh": {
+        "hanzi": "他的头磕在门上了。",
+        "pinyin": "Tā de tóu kē zài mén shang le.",
+        "arti": "Kepalanya terbentur pintu."
+      },
+      "audio": "suku/ke1"
+    },
+    {
+      "hanzi": "撇",
+      "pinyin": "piě",
+      "arti": "mencibirkan (bibir)",
+      "contoh": {
+        "hanzi": "他撇了撇嘴，不说话。",
+        "pinyin": "Tā piě le piě zuǐ, bù shuōhuà.",
+        "arti": "Dia mencibirkan bibir dan tidak bicara."
+      },
+      "audio": "suku/pie3"
+    },
+    {
+      "hanzi": "捎",
+      "pinyin": "shāo",
+      "arti": "menitip bawakan",
+      "contoh": {
+        "hanzi": "请帮我捎一封信。",
+        "pinyin": "Qǐng bāng wǒ shāo yì fēng xìn.",
+        "arti": "Tolong titip bawakan surat saya."
+      },
+      "audio": "suku/shao1"
+    },
+    {
+      "hanzi": "翘",
+      "pinyin": "qiào",
+      "arti": "terangkat ujungnya; jungkit",
+      "contoh": {
+        "hanzi": "狗高兴得翘起尾巴。",
+        "pinyin": "Gǒu gāoxìng de qiào qǐ wěiba.",
+        "arti": "Anjing itu senang sampai ekornya terangkat."
+      },
+      "audio": "suku/qiao4"
+    },
+    {
+      "hanzi": "挽",
+      "pinyin": "wǎn",
+      "arti": "menggandeng (lengan); menggulung",
+      "contoh": {
+        "hanzi": "她挽着爷爷的手。",
+        "pinyin": "Tā wǎn zhe yéye de shǒu.",
+        "arti": "Dia menggandeng tangan kakek."
+      },
+      "audio": "suku/wan3"
+    },
+    {
+      "hanzi": "兜",
+      "pinyin": "dōu",
+      "arti": "kantong; membungkus dengan kain",
+      "contoh": {
+        "hanzi": "他从兜里拿出一块糖。",
+        "pinyin": "Tā cóng dōu li ná chū yí kuài táng.",
+        "arti": "Dia mengeluarkan sebuah permen dari kantong."
+      },
+      "audio": "suku/dou1"
+    },
+    {
+      "hanzi": "灌",
+      "pinyin": "guàn",
+      "arti": "menuangkan ke dalam (lubang, botol)",
+      "contoh": {
+        "hanzi": "请把热水灌进瓶子。",
+        "pinyin": "Qǐng bǎ rèshuǐ guàn jìn píngzi.",
+        "arti": "Tolong tuangkan air panas ke botol."
+      },
+      "audio": "suku/guan4"
+    },
+    {
+      "hanzi": "蘸",
+      "pinyin": "zhàn",
+      "arti": "mencelupkan (saus)",
+      "contoh": {
+        "hanzi": "饺子要蘸醋吃。",
+        "pinyin": "Jiǎozi yào zhàn cù chī.",
+        "arti": "Pangsit dimakan dengan dicelup cuka."
+      },
+      "audio": "suku/zhan4"
+    },
+    {
+      "hanzi": "斩",
+      "pinyin": "zhǎn",
+      "arti": "menebas",
+      "contoh": {
+        "hanzi": "他一刀斩断了绳子。",
+        "pinyin": "Tā yì dāo zhǎn duàn le shéngzi.",
+        "arti": "Dia menebas tali itu dengan sekali tebasan."
+      },
+      "audio": "suku/zhan3"
+    },
+    {
+      "hanzi": "剃",
+      "pinyin": "tì",
+      "arti": "mencukur",
+      "contoh": {
+        "hanzi": "爸爸每天早上剃胡子。",
+        "pinyin": "Bàba měitiān zǎoshang tì húzi.",
+        "arti": "Ayah mencukur kumis setiap pagi."
+      },
+      "audio": "suku/ti4"
+    },
+    {
+      "hanzi": "仿",
+      "pinyin": "fǎng",
+      "arti": "meniru",
+      "contoh": {
+        "hanzi": "这张桌子是仿古的。",
+        "pinyin": "Zhè zhāng zhuōzi shì fǎng gǔ de.",
+        "arti": "Meja ini tiruan gaya kuno."
+      },
+      "audio": "suku/fang3"
+    },
+    {
+      "hanzi": "仿制",
+      "pinyin": "fǎngzhì",
+      "arti": "membuat tiruan",
+      "contoh": {
+        "hanzi": "这件青铜器是仿制的。",
+        "pinyin": "Zhè jiàn qīngtóngqì shì fǎngzhì de.",
+        "arti": "Benda perunggu ini tiruan."
+      }
+    },
+    {
+      "hanzi": "编织",
+      "pinyin": "biānzhī",
+      "arti": "menganyam; merajut",
+      "contoh": {
+        "hanzi": "奶奶在编织毛衣。",
+        "pinyin": "Nǎinai zài biānzhī máoyī.",
+        "arti": "Nenek sedang merajut baju hangat."
+      }
+    },
+    {
+      "hanzi": "编制",
+      "pinyin": "biānzhì",
+      "arti": "menyusun (rencana, daftar); jatah pegawai",
+      "contoh": {
+        "hanzi": "他们在编制明年的计划。",
+        "pinyin": "Tāmen zài biānzhì míngnián de jìhuà.",
+        "arti": "Mereka sedang menyusun rencana tahun depan."
+      },
+      "audio": "kata/7f16-5236"
+    },
+    {
+      "hanzi": "捕捉",
+      "pinyin": "bǔzhuō",
+      "arti": "menangkap (momen, serangga)",
+      "contoh": {
+        "hanzi": "他用照相机捕捉美的瞬间。",
+        "pinyin": "Tā yòng zhàoxiàngjī bǔzhuō měi de shùnjiān.",
+        "arti": "Dia menangkap momen indah dengan kamera."
+      },
+      "audio": "kata/6355-6349"
+    },
+    {
+      "hanzi": "挤压",
+      "pinyin": "jǐyā",
+      "arti": "menekan; menghimpit",
+      "contoh": {
+        "hanzi": "箱子被挤压得变形了。",
+        "pinyin": "Xiāngzi bèi jǐyā de biànxíng le.",
+        "arti": "Kopernya terhimpit sampai berubah bentuk."
+      }
+    },
+    {
+      "hanzi": "敷",
+      "pinyin": "fū",
+      "arti": "membalurkan (obat, masker)",
+      "contoh": {
+        "hanzi": "她在脸上敷了面膜。",
+        "pinyin": "Tā zài liǎn shang fū le miànmó.",
+        "arti": "Dia mengenakan masker di wajah."
+      },
+      "audio": "suku/fu1"
+    },
+    {
+      "hanzi": "揣",
+      "pinyin": "chuāi",
+      "arti": "menyelipkan di saku",
+      "contoh": {
+        "hanzi": "他把手揣在兜里。",
+        "pinyin": "Tā bǎ shǒu chuāi zài dōu li.",
+        "arti": "Dia memasukkan tangan ke saku."
+      },
+      "audio": "suku/chuai1"
+    },
+    {
+      "hanzi": "绷",
+      "pinyin": "bēng",
+      "arti": "meregang kencang; menegang",
+      "contoh": {
+        "hanzi": "绳子绷得很紧。",
+        "pinyin": "Shéngzi bēng de hěn jǐn.",
+        "arti": "Talinya meregang kencang."
+      },
+      "audio": "suku/beng1"
+    },
+    {
+      "hanzi": "扮",
+      "pinyin": "bàn",
+      "arti": "berdandan sebagai",
+      "contoh": {
+        "hanzi": "他在晚会上扮老人。",
+        "pinyin": "Tā zài wǎnhuì shang bàn lǎorén.",
+        "arti": "Dia berdandan sebagai orang tua di pesta."
+      },
+      "audio": "suku/ban4"
+    },
+    {
+      "hanzi": "挥舞",
+      "pinyin": "huīwǔ",
+      "arti": "mengayun-ayunkan",
+      "contoh": {
+        "hanzi": "球迷挥舞着旗子。",
+        "pinyin": "Qiúmí huīwǔ zhe qízi.",
+        "arti": "Penggemar mengayun-ayunkan bendera."
+      }
+    },
+    {
+      "hanzi": "撵",
+      "pinyin": "niǎn",
+      "arti": "mengusir; mengejar",
+      "contoh": {
+        "hanzi": "他把狗撵出去了。",
+        "pinyin": "Tā bǎ gǒu niǎn chūqù le.",
+        "arti": "Dia mengusir anjing itu keluar."
+      },
+      "audio": "suku/nian3"
+    },
+    {
+      "hanzi": "揽",
+      "pinyin": "lǎn",
+      "arti": "merangkul; memborong tugas",
+      "contoh": {
+        "hanzi": "他把活儿都揽在自己身上。",
+        "pinyin": "Tā bǎ huór dōu lǎn zài zìjǐ shēn shang.",
+        "arti": "Dia memborong semua pekerjaan."
+      },
+      "audio": "suku/lan3"
+    },
+    {
+      "hanzi": "勾",
+      "pinyin": "gōu",
+      "arti": "mencentang; mengait",
+      "contoh": {
+        "hanzi": "请在正确的答案上打勾。",
+        "pinyin": "Qǐng zài zhèngquè de dá'àn shang dǎ gōu.",
+        "arti": "Beri tanda centang pada jawaban yang benar."
+      },
+      "audio": "suku/gou1"
+    },
+    {
+      "hanzi": "勾勒",
+      "pinyin": "gōulè",
+      "arti": "membuat sketsa garis",
+      "contoh": {
+        "hanzi": "他几笔就勾勒出一匹马。",
+        "pinyin": "Tā jǐ bǐ jiù gōulè chū yì pǐ mǎ.",
+        "arti": "Dengan beberapa goresan dia membuat sketsa kuda."
+      }
+    },
+    {
+      "hanzi": "糊",
+      "pinyin": "hú",
+      "arti": "menempelkan dengan lem; gosong",
+      "contoh": {
+        "hanzi": "妈妈，饭糊了！",
+        "pinyin": "Māma, fàn hú le!",
+        "arti": "Bu, nasinya gosong!"
+      },
+      "audio": "suku/hu2"
+    },
+    {
+      "hanzi": "宰",
+      "pinyin": "zǎi",
+      "arti": "menyembelih; mematok harga selangit",
+      "contoh": {
+        "hanzi": "过年时村里要宰猪。",
+        "pinyin": "Guònián shí cūn li yào zǎi zhū.",
+        "arti": "Saat Imlek desa menyembelih babi."
+      },
+      "audio": "suku/zai3"
+    },
+    {
+      "hanzi": "佩戴",
+      "pinyin": "pèidài",
+      "arti": "mengenakan (lencana, perhiasan)",
+      "contoh": {
+        "hanzi": "请佩戴好口罩。",
+        "pinyin": "Qǐng pèidài hǎo kǒuzhào.",
+        "arti": "Kenakan masker dengan benar."
+      }
+    }
+  ]
+}

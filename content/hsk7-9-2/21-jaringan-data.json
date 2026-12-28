@@ -1,0 +1,349 @@
+{
+  "id": "jaringan-data",
+  "judul": "Jaringan dan data",
+  "ringkasan": "Komputer, internet, dan keamanan data.",
+  "tataBahasa": [
+    {
+      "judul": "Tidak bisa dibuka dengan …不开",
+      "pola": "kata kerja + 得 / 不 + 开",
+      "isi": "不开 menunjukkan sesuatu gagal terbuka atau terpisah. Bentuk mampu memakai 得开.",
+      "contoh": [
+        {
+          "hanzi": "这个网页打不开。",
+          "pinyin": "Zhège wǎngyè dǎ bù kāi.",
+          "arti": "Laman ini tidak bisa dibuka."
+        },
+        {
+          "hanzi": "门太紧，我推不开。",
+          "pinyin": "Mén tài jǐn, wǒ tuī bù kāi.",
+          "arti": "Pintunya terlalu rapat, saya tidak bisa mendorongnya terbuka."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "数据库",
+      "pinyin": "shùjùkù",
+      "arti": "basis data",
+      "contoh": {
+        "hanzi": "公司的数据库很大。",
+        "pinyin": "Gōngsī de shùjùkù hěn dà.",
+        "arti": "Basis data perusahaan besar."
+      }
+    },
+    {
+      "hanzi": "大数据",
+      "pinyin": "dàshùjù",
+      "arti": "data besar",
+      "contoh": {
+        "hanzi": "大数据改变了我们的生活。",
+        "pinyin": "Dàshùjù gǎibiàn le wǒmen de shēnghuó.",
+        "arti": "Data besar mengubah hidup kita."
+      }
+    },
+    {
+      "hanzi": "服务器",
+      "pinyin": "fúwùqì",
+      "arti": "server",
+      "contoh": {
+        "hanzi": "服务器坏了，网站打不开。",
+        "pinyin": "Fúwùqì huài le, wǎngzhàn dǎ bù kāi.",
+        "arti": "Servernya rusak, situsnya tidak bisa dibuka."
+      }
+    },
+    {
+      "hanzi": "防火墙",
+      "pinyin": "fánghuǒqiáng",
+      "arti": "tembok api; firewall",
+      "contoh": {
+        "hanzi": "电脑要打开防火墙。",
+        "pinyin": "Diànnǎo yào dǎkāi fánghuǒqiáng.",
+        "arti": "Firewall komputer harus dinyalakan."
+      }
+    },
+    {
+      "hanzi": "黑客",
+      "pinyin": "hēikè",
+      "arti": "peretas",
+      "contoh": {
+        "hanzi": "黑客偷了用户的密码。",
+        "pinyin": "Hēikè tōu le yònghù de mìmǎ.",
+        "arti": "Peretas mencuri kata sandi pengguna."
+      }
+    },
+    {
+      "hanzi": "编程",
+      "pinyin": "biānchéng",
+      "arti": "memprogram",
+      "contoh": {
+        "hanzi": "他十岁就会编程。",
+        "pinyin": "Tā shí suì jiù huì biānchéng.",
+        "arti": "Umur sepuluh tahun dia sudah bisa memprogram."
+      }
+    },
+    {
+      "hanzi": "网点",
+      "pinyin": "wǎngdiǎn",
+      "arti": "cabang layanan",
+      "contoh": {
+        "hanzi": "这家银行有很多网点。",
+        "pinyin": "Zhè jiā yínháng yǒu hěn duō wǎngdiǎn.",
+        "arti": "Bank ini punya banyak cabang."
+      }
+    },
+    {
+      "hanzi": "网民",
+      "pinyin": "wǎngmín",
+      "arti": "warganet",
+      "contoh": {
+        "hanzi": "很多网民支持她。",
+        "pinyin": "Hěn duō wǎngmín zhīchí tā.",
+        "arti": "Banyak warganet mendukungnya."
+      }
+    },
+    {
+      "hanzi": "主页",
+      "pinyin": "zhǔyè",
+      "arti": "laman beranda; halaman profil",
+      "contoh": {
+        "hanzi": "请看我的主页。",
+        "pinyin": "Qǐng kàn wǒ de zhǔyè.",
+        "arti": "Lihat halaman profil saya."
+      }
+    },
+    {
+      "hanzi": "内存",
+      "pinyin": "nèicún",
+      "arti": "memori perangkat",
+      "contoh": {
+        "hanzi": "手机内存满了。",
+        "pinyin": "Shǒujī nèicún mǎn le.",
+        "arti": "Memori ponselnya penuh."
+      }
+    },
+    {
+      "hanzi": "卸载",
+      "pinyin": "xièzài",
+      "arti": "mencopot aplikasi",
+      "contoh": {
+        "hanzi": "我把这个游戏卸载了。",
+        "pinyin": "Wǒ bǎ zhège yóuxì xièzài le.",
+        "arti": "Saya mencopot permainan ini."
+      }
+    },
+    {
+      "hanzi": "屏蔽",
+      "pinyin": "píngbì",
+      "arti": "memblokir",
+      "contoh": {
+        "hanzi": "我屏蔽了他的消息。",
+        "pinyin": "Wǒ píngbì le tā de xiāoxi.",
+        "arti": "Saya memblokir pesannya."
+      }
+    },
+    {
+      "hanzi": "匿名",
+      "pinyin": "nìmíng",
+      "arti": "anonim",
+      "contoh": {
+        "hanzi": "她收到一封匿名信。",
+        "pinyin": "Tā shōu dào yì fēng nìmíng xìn.",
+        "arti": "Dia menerima surat anonim."
+      }
+    },
+    {
+      "hanzi": "帖子",
+      "pinyin": "tiězi",
+      "arti": "unggahan forum",
+      "contoh": {
+        "hanzi": "这个帖子有很多人看。",
+        "pinyin": "Zhège tiězi yǒu hěn duō rén kàn.",
+        "arti": "Unggahan ini dibaca banyak orang."
+      }
+    },
+    {
+      "hanzi": "粉丝",
+      "pinyin": "fěnsī",
+      "arti": "penggemar; pengikut",
+      "contoh": {
+        "hanzi": "这位歌手有一百万粉丝。",
+        "pinyin": "Zhè wèi gēshǒu yǒu yìbǎiwàn fěnsī.",
+        "arti": "Penyanyi ini punya sejuta penggemar."
+      }
+    },
+    {
+      "hanzi": "吐槽",
+      "pinyin": "tǔcáo",
+      "arti": "mengomel lucu; menyindir",
+      "contoh": {
+        "hanzi": "他总吐槽公司的饭。",
+        "pinyin": "Tā zǒng tǔcáo gōngsī de fàn.",
+        "arti": "Dia selalu mengomeli makanan kantornya."
+      }
+    },
+    {
+      "hanzi": "订阅",
+      "pinyin": "dìngyuè",
+      "arti": "berlangganan",
+      "contoh": {
+        "hanzi": "我订阅了这份杂志。",
+        "pinyin": "Wǒ dìngyuè le zhè fèn zázhì.",
+        "arti": "Saya berlangganan majalah ini."
+      },
+      "audio": "kata/8ba2-9605"
+    },
+    {
+      "hanzi": "切换",
+      "pinyin": "qiēhuàn",
+      "arti": "beralih mode",
+      "contoh": {
+        "hanzi": "按这里可以切换语言。",
+        "pinyin": "Àn zhèlǐ kěyǐ qiēhuàn yǔyán.",
+        "arti": "Tekan di sini untuk beralih bahasa."
+      }
+    },
+    {
+      "hanzi": "兼容",
+      "pinyin": "jiānróng",
+      "arti": "kompatibel",
+      "contoh": {
+        "hanzi": "这两个软件不兼容。",
+        "pinyin": "Zhè liǎng gè ruǎnjiàn bù jiānróng.",
+        "arti": "Kedua perangkat lunak ini tidak kompatibel."
+      }
+    },
+    {
+      "hanzi": "格式",
+      "pinyin": "géshi",
+      "arti": "format",
+      "contoh": {
+        "hanzi": "文件的格式不对。",
+        "pinyin": "Wénjiàn de géshi bú duì.",
+        "arti": "Format berkasnya salah."
+      },
+      "audio": "kata/683c-5f0f"
+    },
+    {
+      "hanzi": "虚拟",
+      "pinyin": "xūnǐ",
+      "arti": "virtual; maya",
+      "contoh": {
+        "hanzi": "孩子不应该只活在虚拟世界里。",
+        "pinyin": "Háizi bù yīnggāi zhǐ huó zài xūnǐ shìjiè li.",
+        "arti": "Anak tidak seharusnya hanya hidup di dunia maya."
+      }
+    },
+    {
+      "hanzi": "三维",
+      "pinyin": "sānwéi",
+      "arti": "tiga dimensi",
+      "contoh": {
+        "hanzi": "这是一张三维地图。",
+        "pinyin": "Zhè shì yì zhāng sānwéi dìtú.",
+        "arti": "Ini peta tiga dimensi."
+      }
+    },
+    {
+      "hanzi": "电讯",
+      "pinyin": "diànxùn",
+      "arti": "telekomunikasi",
+      "contoh": {
+        "hanzi": "他在电讯公司上班。",
+        "pinyin": "Tā zài diànxùn gōngsī shàngbān.",
+        "arti": "Dia bekerja di perusahaan telekomunikasi."
+      }
+    },
+    {
+      "hanzi": "电信",
+      "pinyin": "diànxìn",
+      "arti": "jaringan telekomunikasi umum",
+      "contoh": {
+        "hanzi": "电信服务越来越便宜。",
+        "pinyin": "Diànxìn fúwù yuèláiyuè piányi.",
+        "arti": "Layanan telekomunikasi umum makin murah."
+      }
+    },
+    {
+      "hanzi": "光缆",
+      "pinyin": "guānglǎn",
+      "arti": "kabel serat optik",
+      "contoh": {
+        "hanzi": "村里装了光缆。",
+        "pinyin": "Cūn li zhuāng le guānglǎn.",
+        "arti": "Desa sudah memasang kabel serat optik."
+      }
+    },
+    {
+      "hanzi": "标签",
+      "pinyin": "biāoqiān",
+      "arti": "label; tag",
+      "contoh": {
+        "hanzi": "瓶子上有一个标签。",
+        "pinyin": "Píngzi shang yǒu yí gè biāoqiān.",
+        "arti": "Di botol ada sebuah label."
+      }
+    },
+    {
+      "hanzi": "杀毒",
+      "pinyin": "shādú",
+      "arti": "membersihkan virus",
+      "contoh": {
+        "hanzi": "电脑需要杀毒了。",
+        "pinyin": "Diànnǎo xūyào shādú le.",
+        "arti": "Komputernya perlu dibersihkan dari virus."
+      }
+    },
+    {
+      "hanzi": "克隆",
+      "pinyin": "kèlóng",
+      "arti": "kloning",
+      "contoh": {
+        "hanzi": "他们克隆了一只羊。",
+        "pinyin": "Tāmen kèlóng le yì zhī yáng.",
+        "arti": "Mereka mengkloning seekor domba."
+      }
+    },
+    {
+      "hanzi": "终端",
+      "pinyin": "zhōngduān",
+      "arti": "terminal; perangkat akhir",
+      "contoh": {
+        "hanzi": "你可以用手机终端查数据。",
+        "pinyin": "Nǐ kěyǐ yòng shǒujī zhōngduān chá shùjù.",
+        "arti": "Kamu bisa memeriksa data lewat ponsel."
+      },
+      "audio": "kata/7ec8-7aef"
+    },
+    {
+      "hanzi": "刷新",
+      "pinyin": "shuāxīn",
+      "arti": "memuat ulang; memecahkan (rekor)",
+      "contoh": {
+        "hanzi": "请刷新一下网页。",
+        "pinyin": "Qǐng shuāxīn yíxià wǎngyè.",
+        "arti": "Silakan muat ulang laman web."
+      }
+    },
+    {
+      "hanzi": "资讯",
+      "pinyin": "zīxùn",
+      "arti": "informasi terkini",
+      "contoh": {
+        "hanzi": "这个网站提供旅游资讯。",
+        "pinyin": "Zhège wǎngzhàn tígōng lǚyóu zīxùn.",
+        "arti": "Situs ini menyediakan informasi wisata."
+      }
+    },
+    {
+      "hanzi": "选项",
+      "pinyin": "xuǎnxiàng",
+      "arti": "opsi",
+      "contoh": {
+        "hanzi": "第一题有四个选项。",
+        "pinyin": "Dìyī tí yǒu sì gè xuǎnxiàng.",
+        "arti": "Soal pertama punya empat opsi."
+      }
+    }
+  ]
+}

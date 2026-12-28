@@ -1,0 +1,360 @@
+{
+  "id": "perusahaan-saham",
+  "judul": "Perusahaan dan saham",
+  "ringkasan": "Pemilik, modal, dan keuntungan.",
+  "tataBahasa": [
+    {
+      "judul": "Merupakan sekian bagian dengan 占",
+      "pola": "占 + bagian",
+      "isi": "占 menyebut porsi dari keseluruhan. Sesudahnya bisa pecahan, persen, atau 一半.",
+      "contoh": [
+        {
+          "hanzi": "女员工占一半。",
+          "pinyin": "Nǚ yuángōng zhàn yíbàn.",
+          "arti": "Karyawan perempuan merupakan setengahnya."
+        },
+        {
+          "hanzi": "房租占他工资的三分之一。",
+          "pinyin": "Fángzū zhàn tā gōngzī de sānfēnzhīyī.",
+          "arti": "Sewa rumah memakan sepertiga gajinya."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "董事",
+      "pinyin": "dǒngshì",
+      "arti": "anggota direksi",
+      "contoh": {
+        "hanzi": "她是公司最年轻的董事。",
+        "pinyin": "Tā shì gōngsī zuì niánqīng de dǒngshì.",
+        "arti": "Dia anggota direksi termuda di perusahaan."
+      },
+      "audio": "kata/8463-4e8b"
+    },
+    {
+      "hanzi": "董事会",
+      "pinyin": "dǒngshìhuì",
+      "arti": "dewan direksi",
+      "contoh": {
+        "hanzi": "董事会下午开会。",
+        "pinyin": "Dǒngshìhuì xiàwǔ kāihuì.",
+        "arti": "Dewan direksi rapat sore ini."
+      }
+    },
+    {
+      "hanzi": "董事长",
+      "pinyin": "dǒngshìzhǎng",
+      "arti": "ketua dewan direksi",
+      "contoh": {
+        "hanzi": "董事长今天不在公司。",
+        "pinyin": "Dǒngshìzhǎng jīntiān bú zài gōngsī.",
+        "arti": "Ketua dewan direksi tidak di kantor hari ini."
+      }
+    },
+    {
+      "hanzi": "股东",
+      "pinyin": "gǔdōng",
+      "arti": "pemegang saham",
+      "contoh": {
+        "hanzi": "公司有五位大股东。",
+        "pinyin": "Gōngsī yǒu wǔ wèi dà gǔdōng.",
+        "arti": "Perusahaan punya lima pemegang saham besar."
+      },
+      "audio": "kata/80a1-4e1c"
+    },
+    {
+      "hanzi": "股份",
+      "pinyin": "gǔfèn",
+      "arti": "saham kepemilikan",
+      "contoh": {
+        "hanzi": "他有公司一半的股份。",
+        "pinyin": "Tā yǒu gōngsī yíbàn de gǔfèn.",
+        "arti": "Dia punya setengah saham perusahaan."
+      },
+      "audio": "kata/80a1-4efd"
+    },
+    {
+      "hanzi": "股民",
+      "pinyin": "gǔmín",
+      "arti": "investor saham perorangan",
+      "contoh": {
+        "hanzi": "股民们都很紧张。",
+        "pinyin": "Gǔmín men dōu hěn jǐnzhāng.",
+        "arti": "Para investor saham gelisah."
+      }
+    },
+    {
+      "hanzi": "创始人",
+      "pinyin": "chuàngshǐrén",
+      "arti": "pendiri",
+      "contoh": {
+        "hanzi": "他是这家公司的创始人。",
+        "pinyin": "Tā shì zhè jiā gōngsī de chuàngshǐrén.",
+        "arti": "Dia pendiri perusahaan ini."
+      }
+    },
+    {
+      "hanzi": "合伙",
+      "pinyin": "héhuǒ",
+      "arti": "berkongsi",
+      "contoh": {
+        "hanzi": "我们合伙开了一家饭店。",
+        "pinyin": "Wǒmen héhuǒ kāi le yì jiā fàndiàn.",
+        "arti": "Kami berkongsi membuka restoran."
+      },
+      "audio": "kata/5408-4f19"
+    },
+    {
+      "hanzi": "合资",
+      "pinyin": "hézī",
+      "arti": "patungan modal",
+      "contoh": {
+        "hanzi": "这是一家中外合资企业。",
+        "pinyin": "Zhè shì yì jiā zhōngwài hézī qǐyè.",
+        "arti": "Ini perusahaan patungan Tiongkok dan asing."
+      },
+      "audio": "kata/5408-8d44"
+    },
+    {
+      "hanzi": "外资",
+      "pinyin": "wàizī",
+      "arti": "modal asing",
+      "contoh": {
+        "hanzi": "很多外资进入了这个市场。",
+        "pinyin": "Hěn duō wàizī jìnrù le zhège shìchǎng.",
+        "arti": "Banyak modal asing masuk ke pasar ini."
+      },
+      "audio": "kata/5916-8d44"
+    },
+    {
+      "hanzi": "私营",
+      "pinyin": "sīyíng",
+      "arti": "dikelola swasta",
+      "contoh": {
+        "hanzi": "他在私营公司上班。",
+        "pinyin": "Tā zài sīyíng gōngsī shàngbān.",
+        "arti": "Dia bekerja di perusahaan swasta."
+      },
+      "audio": "kata/79c1-8425"
+    },
+    {
+      "hanzi": "民营",
+      "pinyin": "mínyíng",
+      "arti": "usaha rakyat; nonpemerintah",
+      "contoh": {
+        "hanzi": "民营企业发展很快。",
+        "pinyin": "Mínyíng qǐyè fāzhǎn hěn kuài.",
+        "arti": "Usaha nonpemerintah berkembang cepat."
+      }
+    },
+    {
+      "hanzi": "私有",
+      "pinyin": "sīyǒu",
+      "arti": "milik pribadi",
+      "contoh": {
+        "hanzi": "这块地是私有的。",
+        "pinyin": "Zhè kuài dì shì sīyǒu de.",
+        "arti": "Tanah ini milik pribadi."
+      },
+      "audio": "kata/79c1-6709"
+    },
+    {
+      "hanzi": "并购",
+      "pinyin": "bìnggòu",
+      "arti": "merger dan akuisisi",
+      "contoh": {
+        "hanzi": "两家公司正在谈并购。",
+        "pinyin": "Liǎng jiā gōngsī zhèngzài tán bìnggòu.",
+        "arti": "Kedua perusahaan merundingkan merger."
+      }
+    },
+    {
+      "hanzi": "重组",
+      "pinyin": "chóngzǔ",
+      "arti": "merestrukturisasi",
+      "contoh": {
+        "hanzi": "公司重组以后换了名字。",
+        "pinyin": "Gōngsī chóngzǔ yǐhòu huàn le míngzi.",
+        "arti": "Setelah direstrukturisasi, perusahaan berganti nama."
+      }
+    },
+    {
+      "hanzi": "连锁",
+      "pinyin": "liánsuǒ",
+      "arti": "berantai (toko)",
+      "contoh": {
+        "hanzi": "这是一家连锁超市。",
+        "pinyin": "Zhè shì yì jiā liánsuǒ chāoshì.",
+        "arti": "Ini supermarket berantai."
+      }
+    },
+    {
+      "hanzi": "老字号",
+      "pinyin": "lǎozìhao",
+      "arti": "merek lama ternama",
+      "contoh": {
+        "hanzi": "这家老字号已经开了一百年。",
+        "pinyin": "Zhè jiā lǎozìhao yǐjīng kāi le yìbǎi nián.",
+        "arti": "Merek lama ini sudah buka seratus tahun."
+      }
+    },
+    {
+      "hanzi": "集资",
+      "pinyin": "jízī",
+      "arti": "mengumpulkan modal",
+      "contoh": {
+        "hanzi": "村民集资修了一座桥。",
+        "pinyin": "Cūnmín jízī xiū le yí zuò qiáo.",
+        "arti": "Warga desa mengumpulkan uang untuk membangun jembatan."
+      },
+      "audio": "kata/96c6-8d44"
+    },
+    {
+      "hanzi": "融资",
+      "pinyin": "róngzī",
+      "arti": "pendanaan; mencari dana",
+      "contoh": {
+        "hanzi": "公司顺利完成了融资。",
+        "pinyin": "Gōngsī shùnlì wánchéng le róngzī.",
+        "arti": "Perusahaan lancar menyelesaikan pendanaan."
+      }
+    },
+    {
+      "hanzi": "出资",
+      "pinyin": "chūzī",
+      "arti": "menyetor modal",
+      "contoh": {
+        "hanzi": "这个项目由他出资。",
+        "pinyin": "Zhège xiàngmù yóu tā chūzī.",
+        "arti": "Proyek ini dimodali olehnya."
+      }
+    },
+    {
+      "hanzi": "筹集",
+      "pinyin": "chóují",
+      "arti": "menggalang (dana)",
+      "contoh": {
+        "hanzi": "他们筹集了十万块钱。",
+        "pinyin": "Tāmen chóují le shíwàn kuài qián.",
+        "arti": "Mereka menggalang seratus ribu yuan."
+      }
+    },
+    {
+      "hanzi": "分红",
+      "pinyin": "fēnhóng",
+      "arti": "membagi laba",
+      "contoh": {
+        "hanzi": "公司每年年底分红。",
+        "pinyin": "Gōngsī měinián niándǐ fēnhóng.",
+        "arti": "Perusahaan membagi laba setiap akhir tahun."
+      },
+      "audio": "kata/5206-7ea2"
+    },
+    {
+      "hanzi": "红利",
+      "pinyin": "hónglì",
+      "arti": "dividen; bonus",
+      "contoh": {
+        "hanzi": "股东拿到了红利。",
+        "pinyin": "Gǔdōng nádào le hónglì.",
+        "arti": "Pemegang saham menerima dividen."
+      }
+    },
+    {
+      "hanzi": "证券",
+      "pinyin": "zhèngquàn",
+      "arti": "surat berharga; efek",
+      "contoh": {
+        "hanzi": "他在证券公司工作。",
+        "pinyin": "Tā zài zhèngquàn gōngsī gōngzuò.",
+        "arti": "Dia bekerja di perusahaan efek."
+      }
+    },
+    {
+      "hanzi": "债券",
+      "pinyin": "zhàiquàn",
+      "arti": "obligasi",
+      "contoh": {
+        "hanzi": "爸爸买了国家债券。",
+        "pinyin": "Bàba mǎi le guójiā zhàiquàn.",
+        "arti": "Ayah membeli obligasi negara."
+      }
+    },
+    {
+      "hanzi": "信贷",
+      "pinyin": "xìndài",
+      "arti": "kredit bank",
+      "contoh": {
+        "hanzi": "银行给小企业提供信贷。",
+        "pinyin": "Yínháng gěi xiǎo qǐyè tígōng xìndài.",
+        "arti": "Bank memberi kredit untuk usaha kecil."
+      },
+      "audio": "kata/4fe1-8d37"
+    },
+    {
+      "hanzi": "法人",
+      "pinyin": "fǎrén",
+      "arti": "badan hukum",
+      "contoh": {
+        "hanzi": "这家公司的法人是她。",
+        "pinyin": "Zhè jiā gōngsī de fǎrén shì tā.",
+        "arti": "Badan hukum perusahaan ini atas namanya."
+      },
+      "audio": "kata/6cd5-4eba"
+    },
+    {
+      "hanzi": "跨国",
+      "pinyin": "kuàguó",
+      "arti": "multinasional; lintas negara",
+      "contoh": {
+        "hanzi": "她在跨国公司上班。",
+        "pinyin": "Tā zài kuàguó gōngsī shàngbān.",
+        "arti": "Dia bekerja di perusahaan multinasional."
+      }
+    },
+    {
+      "hanzi": "年报",
+      "pinyin": "niánbào",
+      "arti": "laporan tahunan",
+      "contoh": {
+        "hanzi": "公司的年报已经公布了。",
+        "pinyin": "Gōngsī de niánbào yǐjīng gōngbù le.",
+        "arti": "Laporan tahunan perusahaan sudah terbit."
+      }
+    },
+    {
+      "hanzi": "盈利",
+      "pinyin": "yínglì",
+      "arti": "untung; laba",
+      "contoh": {
+        "hanzi": "小店第一年就盈利了。",
+        "pinyin": "Xiǎodiàn dìyī nián jiù yínglì le.",
+        "arti": "Toko kecil itu untung sejak tahun pertama."
+      },
+      "audio": "kata/76c8-5229"
+    },
+    {
+      "hanzi": "营利",
+      "pinyin": "yínglì",
+      "arti": "mencari keuntungan",
+      "contoh": {
+        "hanzi": "这个组织不以营利为目的。",
+        "pinyin": "Zhège zǔzhī bù yǐ yínglì wéi mùdì.",
+        "arti": "Organisasi ini tidak bertujuan mencari untung."
+      }
+    },
+    {
+      "hanzi": "垄断",
+      "pinyin": "lǒngduàn",
+      "arti": "memonopoli",
+      "contoh": {
+        "hanzi": "一家公司垄断了市场。",
+        "pinyin": "Yì jiā gōngsī lǒngduàn le shìchǎng.",
+        "arti": "Satu perusahaan memonopoli pasar."
+      },
+      "audio": "kata/5784-65ad"
+    }
+  ]
+}

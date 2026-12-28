@@ -1,0 +1,363 @@
+{
+  "id": "pernyataan-resmi",
+  "judul": "Pernyataan resmi",
+  "ringkasan": "Mengumumkan, menjelaskan, dan menyerukan.",
+  "tataBahasa": [
+    {
+      "judul": "Menyampaikan kepada dengan 向…表示",
+      "pola": "向 + orang + 表示 + 感谢 / 祝贺 / 歉意",
+      "isi": "Pola resmi untuk menyampaikan terima kasih, selamat, atau maaf.",
+      "contoh": [
+        {
+          "hanzi": "我们向您表示感谢。",
+          "pinyin": "Wǒmen xiàng nín biǎoshì gǎnxiè.",
+          "arti": "Kami menyampaikan terima kasih kepada Anda."
+        },
+        {
+          "hanzi": "他向大家表示歉意。",
+          "pinyin": "Tā xiàng dàjiā biǎoshì qiànyì.",
+          "arti": "Dia menyampaikan permintaan maaf kepada semua orang."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "宣告",
+      "pinyin": "xuāngào",
+      "arti": "memproklamasikan",
+      "contoh": {
+        "hanzi": "他宣告会议结束。",
+        "pinyin": "Tā xuāngào huìyì jiéshù.",
+        "arti": "Dia menyatakan rapat selesai."
+      },
+      "audio": "kata/5ba3-544a"
+    },
+    {
+      "hanzi": "宣读",
+      "pinyin": "xuāndú",
+      "arti": "membacakan di depan umum",
+      "contoh": {
+        "hanzi": "老师宣读了比赛规则。",
+        "pinyin": "Lǎoshī xuāndú le bǐsài guīzé.",
+        "arti": "Guru membacakan aturan lomba."
+      },
+      "audio": "kata/5ba3-8bfb"
+    },
+    {
+      "hanzi": "宣誓",
+      "pinyin": "xuānshì",
+      "arti": "bersumpah",
+      "contoh": {
+        "hanzi": "新总统正在宣誓。",
+        "pinyin": "Xīn zǒngtǒng zhèngzài xuānshì.",
+        "arti": "Presiden baru sedang bersumpah."
+      },
+      "audio": "kata/5ba3-8a93"
+    },
+    {
+      "hanzi": "宣言",
+      "pinyin": "xuānyán",
+      "arti": "manifesto; deklarasi",
+      "contoh": {
+        "hanzi": "大会发表了宣言。",
+        "pinyin": "Dàhuì fābiǎo le xuānyán.",
+        "arti": "Kongres mengeluarkan deklarasi."
+      },
+      "audio": "kata/5ba3-8a00"
+    },
+    {
+      "hanzi": "宣扬",
+      "pinyin": "xuānyáng",
+      "arti": "menggembar-gemborkan",
+      "contoh": {
+        "hanzi": "他从不宣扬自己的成绩。",
+        "pinyin": "Tā cóng bù xuānyáng zìjǐ de chéngjì.",
+        "arti": "Dia tidak pernah menggembar-gemborkan prestasinya."
+      },
+      "audio": "kata/5ba3-626c"
+    },
+    {
+      "hanzi": "宣称",
+      "pinyin": "xuānchēng",
+      "arti": "menyatakan di depan umum",
+      "contoh": {
+        "hanzi": "他宣称自己没有错。",
+        "pinyin": "Tā xuānchēng zìjǐ méi yǒu cuò.",
+        "arti": "Dia menyatakan dirinya tidak bersalah."
+      },
+      "audio": "kata/5ba3-79f0"
+    },
+    {
+      "hanzi": "声称",
+      "pinyin": "shēngchēng",
+      "arti": "mengaku; mengklaim",
+      "contoh": {
+        "hanzi": "那个人声称认识市长。",
+        "pinyin": "Nà gè rén shēngchēng rènshi shìzhǎng.",
+        "arti": "Orang itu mengaku kenal wali kota."
+      }
+    },
+    {
+      "hanzi": "声明",
+      "pinyin": "shēngmíng",
+      "arti": "pernyataan pers; menegaskan",
+      "contoh": {
+        "hanzi": "公司发表了声明。",
+        "pinyin": "Gōngsī fābiǎo le shēngmíng.",
+        "arti": "Perusahaan mengeluarkan pernyataan."
+      },
+      "audio": "kata/58f0-660e"
+    },
+    {
+      "hanzi": "陈述",
+      "pinyin": "chénshù",
+      "arti": "menyampaikan keterangan",
+      "contoh": {
+        "hanzi": "请陈述你的理由。",
+        "pinyin": "Qǐng chénshù nǐ de lǐyóu.",
+        "arti": "Sampaikan alasanmu."
+      },
+      "audio": "kata/9648-8ff0"
+    },
+    {
+      "hanzi": "阐述",
+      "pinyin": "chǎnshù",
+      "arti": "memaparkan (teori)",
+      "contoh": {
+        "hanzi": "他阐述了自己的看法。",
+        "pinyin": "Tā chǎnshù le zìjǐ de kànfǎ.",
+        "arti": "Dia memaparkan pandangannya."
+      },
+      "audio": "kata/9610-8ff0"
+    },
+    {
+      "hanzi": "阐释",
+      "pinyin": "chǎnshì",
+      "arti": "menafsirkan dan menjelaskan",
+      "contoh": {
+        "hanzi": "专家阐释了这首诗的意思。",
+        "pinyin": "Zhuānjiā chǎnshì le zhè shǒu shī de yìsi.",
+        "arti": "Ahli menjelaskan arti puisi ini."
+      }
+    },
+    {
+      "hanzi": "表述",
+      "pinyin": "biǎoshù",
+      "arti": "mengungkapkan dengan kata-kata",
+      "contoh": {
+        "hanzi": "这个意思很难表述。",
+        "pinyin": "Zhège yìsi hěn nán biǎoshù.",
+        "arti": "Maksud ini sulit diungkapkan."
+      }
+    },
+    {
+      "hanzi": "表态",
+      "pinyin": "biǎotài",
+      "arti": "menyatakan sikap",
+      "contoh": {
+        "hanzi": "经理还没表态。",
+        "pinyin": "Jīnglǐ hái méi biǎotài.",
+        "arti": "Manajer belum menyatakan sikap."
+      }
+    },
+    {
+      "hanzi": "表彰",
+      "pinyin": "biǎozhāng",
+      "arti": "memberi penghargaan di depan umum",
+      "contoh": {
+        "hanzi": "学校表彰了优秀学生。",
+        "pinyin": "Xuéxiào biǎozhāng le yōuxiù xuésheng.",
+        "arti": "Sekolah memberi penghargaan kepada siswa berprestasi."
+      },
+      "audio": "kata/8868-5f70"
+    },
+    {
+      "hanzi": "表白",
+      "pinyin": "biǎobái",
+      "arti": "menyatakan cinta",
+      "contoh": {
+        "hanzi": "他今天向她表白了。",
+        "pinyin": "Tā jīntiān xiàng tā biǎobái le.",
+        "arti": "Hari ini dia menyatakan cinta kepadanya."
+      }
+    },
+    {
+      "hanzi": "辩论",
+      "pinyin": "biànlùn",
+      "arti": "berdebat; debat",
+      "contoh": {
+        "hanzi": "两个班正在辩论。",
+        "pinyin": "Liǎng gè bān zhèngzài biànlùn.",
+        "arti": "Kedua kelas sedang berdebat."
+      },
+      "audio": "kata/8fa9-8bba"
+    },
+    {
+      "hanzi": "言辞",
+      "pinyin": "yáncí",
+      "arti": "pilihan kata",
+      "contoh": {
+        "hanzi": "他的言辞很客气。",
+        "pinyin": "Tā de yáncí hěn kèqi.",
+        "arti": "Pilihan katanya sopan."
+      }
+    },
+    {
+      "hanzi": "致辞",
+      "pinyin": "zhìcí",
+      "arti": "berpidato sambutan",
+      "contoh": {
+        "hanzi": "校长在开学典礼上致辞。",
+        "pinyin": "Xiàozhǎng zài kāixué diǎnlǐ shang zhìcí.",
+        "arti": "Kepala sekolah berpidato pada upacara awal tahun ajaran."
+      }
+    },
+    {
+      "hanzi": "贺电",
+      "pinyin": "hèdiàn",
+      "arti": "telegram ucapan selamat",
+      "contoh": {
+        "hanzi": "总统给球队发来贺电。",
+        "pinyin": "Zǒngtǒng gěi qiúduì fā lái hèdiàn.",
+        "arti": "Presiden mengirim telegram ucapan selamat kepada tim."
+      }
+    },
+    {
+      "hanzi": "贺信",
+      "pinyin": "hèxìn",
+      "arti": "surat ucapan selamat",
+      "contoh": {
+        "hanzi": "我们收到了很多贺信。",
+        "pinyin": "Wǒmen shōu dào le hěn duō hèxìn.",
+        "arti": "Kami menerima banyak surat ucapan selamat."
+      }
+    },
+    {
+      "hanzi": "呼吁",
+      "pinyin": "hūyù",
+      "arti": "mengimbau",
+      "contoh": {
+        "hanzi": "医生呼吁大家少喝酒。",
+        "pinyin": "Yīshēng hūyù dàjiā shǎo hējiǔ.",
+        "arti": "Dokter mengimbau semua orang mengurangi minum arak."
+      },
+      "audio": "kata/547c-5401"
+    },
+    {
+      "hanzi": "倡导",
+      "pinyin": "chàngdǎo",
+      "arti": "menganjurkan (gaya hidup)",
+      "contoh": {
+        "hanzi": "学校倡导健康的生活。",
+        "pinyin": "Xuéxiào chàngdǎo jiànkāng de shēnghuó.",
+        "arti": "Sekolah menganjurkan hidup sehat."
+      }
+    },
+    {
+      "hanzi": "公然",
+      "pinyin": "gōngrán",
+      "arti": "terang-terangan",
+      "contoh": {
+        "hanzi": "他公然反对老板。",
+        "pinyin": "Tā gōngrán fǎnduì lǎobǎn.",
+        "arti": "Dia terang-terangan menentang bos."
+      },
+      "audio": "kata/516c-7136"
+    },
+    {
+      "hanzi": "重申",
+      "pinyin": "chóngshēn",
+      "arti": "menegaskan kembali",
+      "contoh": {
+        "hanzi": "他重申了自己的立场。",
+        "pinyin": "Tā chóngshēn le zìjǐ de lìchǎng.",
+        "arti": "Dia menegaskan kembali pendiriannya."
+      },
+      "audio": "kata/91cd-7533"
+    },
+    {
+      "hanzi": "澄清",
+      "pinyin": "chéngqīng",
+      "arti": "meluruskan (kabar)",
+      "contoh": {
+        "hanzi": "她出面澄清了事实。",
+        "pinyin": "Tā chūmiàn chéngqīng le shìshí.",
+        "arti": "Dia turun tangan meluruskan fakta."
+      },
+      "audio": "kata/6f84-6e05"
+    },
+    {
+      "hanzi": "告知",
+      "pinyin": "gàozhī",
+      "arti": "memberitahukan",
+      "contoh": {
+        "hanzi": "请告知您的地址。",
+        "pinyin": "Qǐng gàozhī nín de dìzhǐ.",
+        "arti": "Mohon beritahukan alamat Anda."
+      }
+    },
+    {
+      "hanzi": "告示",
+      "pinyin": "gàoshi",
+      "arti": "papan pengumuman; selebaran resmi",
+      "contoh": {
+        "hanzi": "墙上贴着一张告示。",
+        "pinyin": "Qiáng shang tiē zhe yì zhāng gàoshi.",
+        "arti": "Di dinding ditempel sebuah pengumuman."
+      }
+    },
+    {
+      "hanzi": "忠告",
+      "pinyin": "zhōnggào",
+      "arti": "nasihat tulus",
+      "contoh": {
+        "hanzi": "我会记住你的忠告。",
+        "pinyin": "Wǒ huì jìzhù nǐ de zhōnggào.",
+        "arti": "Saya akan mengingat nasihatmu."
+      }
+    },
+    {
+      "hanzi": "话语",
+      "pinyin": "huàyǔ",
+      "arti": "perkataan",
+      "contoh": {
+        "hanzi": "妈妈的话语很温柔。",
+        "pinyin": "Māma de huàyǔ hěn wēnróu.",
+        "arti": "Perkataan ibu lembut."
+      }
+    },
+    {
+      "hanzi": "口令",
+      "pinyin": "kǒulìng",
+      "arti": "aba-aba; kata sandi lisan",
+      "contoh": {
+        "hanzi": "学生们听口令做操。",
+        "pinyin": "Xuésheng men tīng kǒulìng zuò cāo.",
+        "arti": "Siswa bersenam mengikuti aba-aba."
+      }
+    },
+    {
+      "hanzi": "标语",
+      "pinyin": "biāoyǔ",
+      "arti": "slogan tertulis; spanduk",
+      "contoh": {
+        "hanzi": "街上挂着标语。",
+        "pinyin": "Jiē shang guà zhe biāoyǔ.",
+        "arti": "Di jalan tergantung spanduk slogan."
+      },
+      "audio": "kata/6807-8bed"
+    },
+    {
+      "hanzi": "号称",
+      "pinyin": "hàochēng",
+      "arti": "dijuluki; dikenal sebagai",
+      "contoh": {
+        "hanzi": "这里号称世界最大的市场。",
+        "pinyin": "Zhèlǐ hàochēng shìjiè zuì dà de shìchǎng.",
+        "arti": "Tempat ini dikenal sebagai pasar terbesar di dunia."
+      },
+      "audio": "kata/53f7-79f0"
+    }
+  ]
+}

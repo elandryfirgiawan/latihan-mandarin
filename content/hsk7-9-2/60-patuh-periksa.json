@@ -1,0 +1,353 @@
+{
+  "id": "patuh-periksa",
+  "judul": "Patuh dan diperiksa",
+  "ringkasan": "Mengikuti aturan, memeriksa, dan menilai.",
+  "tataBahasa": [
+    {
+      "judul": "Kecuali jika dengan 除非",
+      "pola": "除非 + syarat，否则 + akibat",
+      "isi": "除非 menyebut satu-satunya syarat yang mengubah keadaan. 否则 “kalau tidak” sering mengikutinya.",
+      "contoh": [
+        {
+          "hanzi": "除非你去，否则我不去。",
+          "pinyin": "Chúfēi nǐ qù, fǒuzé wǒ bú qù.",
+          "arti": "Kecuali kamu pergi, saya tidak pergi."
+        },
+        {
+          "hanzi": "除非下雨，他每天跑步。",
+          "pinyin": "Chúfēi xià yǔ, tā měitiān pǎobù.",
+          "arti": "Kecuali hujan, dia berlari setiap hari."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "遵循",
+      "pinyin": "zūnxún",
+      "arti": "mengikuti (prinsip)",
+      "contoh": {
+        "hanzi": "写作要遵循一定的规律。",
+        "pinyin": "Xiě zuò yào zūnxún yídìng de guīlǜ.",
+        "arti": "Menulis harus mengikuti kaidah tertentu."
+      },
+      "audio": "kata/9075-5faa"
+    },
+    {
+      "hanzi": "遵照",
+      "pinyin": "zūnzhào",
+      "arti": "menuruti (perintah)",
+      "contoh": {
+        "hanzi": "请遵照医生的话吃药。",
+        "pinyin": "Qǐng zūnzhào yīshēng de huà chīyào.",
+        "arti": "Minumlah obat menurut kata dokter."
+      },
+      "audio": "kata/9075-7167"
+    },
+    {
+      "hanzi": "依照",
+      "pinyin": "yīzhào",
+      "arti": "berdasarkan (hukum, aturan)",
+      "contoh": {
+        "hanzi": "依照法律，他要付罚款。",
+        "pinyin": "Yīzhào fǎlǜ, tā yào fù fákuǎn.",
+        "arti": "Berdasarkan hukum, dia harus membayar denda."
+      },
+      "audio": "kata/4f9d-7167"
+    },
+    {
+      "hanzi": "违背",
+      "pinyin": "wéibèi",
+      "arti": "mengingkari; bertentangan dengan",
+      "contoh": {
+        "hanzi": "他违背了自己的诺言。",
+        "pinyin": "Tā wéibèi le zìjǐ de nuòyán.",
+        "arti": "Dia mengingkari janjinya."
+      },
+      "audio": "kata/8fdd-80cc"
+    },
+    {
+      "hanzi": "触犯",
+      "pinyin": "chùfàn",
+      "arti": "melanggar (hukum); menyinggung",
+      "contoh": {
+        "hanzi": "他的行为触犯了法律。",
+        "pinyin": "Tā de xíngwéi chùfàn le fǎlǜ.",
+        "arti": "Perbuatannya melanggar hukum."
+      },
+      "audio": "kata/89e6-72af"
+    },
+    {
+      "hanzi": "准许",
+      "pinyin": "zhǔnxǔ",
+      "arti": "mengizinkan",
+      "contoh": {
+        "hanzi": "医生准许他出院了。",
+        "pinyin": "Yīshēng zhǔnxǔ tā chūyuàn le.",
+        "arti": "Dokter mengizinkannya pulang dari rumah sakit."
+      },
+      "audio": "kata/51c6-8bb8"
+    },
+    {
+      "hanzi": "容许",
+      "pinyin": "róngxǔ",
+      "arti": "membiarkan; menoleransi",
+      "contoh": {
+        "hanzi": "时间不容许我们再等了。",
+        "pinyin": "Shíjiān bù róngxǔ wǒmen zài děng le.",
+        "arti": "Waktu tidak membiarkan kita menunggu lagi."
+      },
+      "audio": "kata/5bb9-8bb8"
+    },
+    {
+      "hanzi": "不准",
+      "pinyin": "bù zhǔn",
+      "arti": "dilarang",
+      "contoh": {
+        "hanzi": "这里不准抽烟。",
+        "pinyin": "Zhèlǐ bù zhǔn chōuyān.",
+        "arti": "Di sini dilarang merokok."
+      }
+    },
+    {
+      "hanzi": "不予",
+      "pinyin": "bù yǔ",
+      "arti": "tidak diberi (resmi)",
+      "contoh": {
+        "hanzi": "没有票的人不予进入。",
+        "pinyin": "Méi yǒu piào de rén bù yǔ jìnrù.",
+        "arti": "Orang tanpa tiket tidak diizinkan masuk."
+      }
+    },
+    {
+      "hanzi": "不容",
+      "pinyin": "bùróng",
+      "arti": "tidak membolehkan",
+      "contoh": {
+        "hanzi": "这件事不容改变。",
+        "pinyin": "Zhè jiàn shì bùróng gǎibiàn.",
+        "arti": "Hal ini tidak boleh diubah."
+      },
+      "audio": "kata/4e0d-5bb9"
+    },
+    {
+      "hanzi": "禁区",
+      "pinyin": "jìnqū",
+      "arti": "daerah terlarang",
+      "contoh": {
+        "hanzi": "前面是军事禁区。",
+        "pinyin": "Qiánmiàn shì jūnshì jìnqū.",
+        "arti": "Di depan daerah terlarang militer."
+      },
+      "audio": "kata/7981-533a"
+    },
+    {
+      "hanzi": "认证",
+      "pinyin": "rènzhèng",
+      "arti": "sertifikasi",
+      "contoh": {
+        "hanzi": "产品通过了安全认证。",
+        "pinyin": "Chǎnpǐn tōngguò le ānquán rènzhèng.",
+        "arti": "Produk ini lulus sertifikasi keamanan."
+      }
+    },
+    {
+      "hanzi": "核对",
+      "pinyin": "héduì",
+      "arti": "mencocokkan (data)",
+      "contoh": {
+        "hanzi": "请核对一下您的名字。",
+        "pinyin": "Qǐng héduì yíxià nín de míngzi.",
+        "arti": "Mohon cocokkan nama Anda."
+      }
+    },
+    {
+      "hanzi": "核查",
+      "pinyin": "héchá",
+      "arti": "memeriksa kebenaran",
+      "contoh": {
+        "hanzi": "警察在核查他的身份。",
+        "pinyin": "Jǐngchá zài héchá tā de shēnfèn.",
+        "arti": "Polisi memeriksa kebenaran identitasnya."
+      }
+    },
+    {
+      "hanzi": "核实",
+      "pinyin": "héshí",
+      "arti": "memastikan kebenaran",
+      "contoh": {
+        "hanzi": "这个消息还没核实。",
+        "pinyin": "Zhège xiāoxi hái méi héshí.",
+        "arti": "Kabar ini belum dipastikan kebenarannya."
+      }
+    },
+    {
+      "hanzi": "排查",
+      "pinyin": "páichá",
+      "arti": "memeriksa satu per satu",
+      "contoh": {
+        "hanzi": "他们在排查安全问题。",
+        "pinyin": "Tāmen zài páichá ānquán wèntí.",
+        "arti": "Mereka memeriksa masalah keamanan satu per satu."
+      }
+    },
+    {
+      "hanzi": "复查",
+      "pinyin": "fùchá",
+      "arti": "memeriksa ulang",
+      "contoh": {
+        "hanzi": "一个月后要去医院复查。",
+        "pinyin": "Yí gè yuè hòu yào qù yīyuàn fùchá.",
+        "arti": "Sebulan lagi harus periksa ulang ke rumah sakit."
+      }
+    },
+    {
+      "hanzi": "验收",
+      "pinyin": "yànshōu",
+      "arti": "memeriksa sebelum menerima (barang)",
+      "contoh": {
+        "hanzi": "房子要验收以后才能住。",
+        "pinyin": "Fángzi yào yànshōu yǐhòu cái néng zhù.",
+        "arti": "Rumah harus diperiksa dulu baru boleh ditempati."
+      },
+      "audio": "kata/9a8c-6536"
+    },
+    {
+      "hanzi": "验",
+      "pinyin": "yàn",
+      "arti": "menguji; memeriksa",
+      "contoh": {
+        "hanzi": "我明天去医院验血。",
+        "pinyin": "Wǒ míngtiān qù yīyuàn yàn xiě.",
+        "arti": "Besok saya ke rumah sakit periksa darah."
+      },
+      "audio": "suku/yan4"
+    },
+    {
+      "hanzi": "评定",
+      "pinyin": "píngdìng",
+      "arti": "menetapkan nilai atau tingkat",
+      "contoh": {
+        "hanzi": "专家评定了酒店的星级。",
+        "pinyin": "Zhuānjiā píngdìng le jiǔdiàn de xīngjí.",
+        "arti": "Ahli menetapkan tingkat bintang hotel."
+      },
+      "audio": "kata/8bc4-5b9a"
+    },
+    {
+      "hanzi": "评判",
+      "pinyin": "píngpàn",
+      "arti": "menilai menang kalah atau baik buruk",
+      "contoh": {
+        "hanzi": "不要随便评判别人。",
+        "pinyin": "Búyào suíbiàn píngpàn biérén.",
+        "arti": "Jangan sembarangan menilai orang."
+      }
+    },
+    {
+      "hanzi": "评审",
+      "pinyin": "píngshěn",
+      "arti": "menilai dan meninjau (karya, proyek)",
+      "contoh": {
+        "hanzi": "专家正在评审这些作品。",
+        "pinyin": "Zhuānjiā zhèngzài píngshěn zhèxiē zuòpǐn.",
+        "arti": "Para ahli sedang menilai karya-karya ini."
+      },
+      "audio": "kata/8bc4-5ba1"
+    },
+    {
+      "hanzi": "评委",
+      "pinyin": "píngwěi",
+      "arti": "juri",
+      "contoh": {
+        "hanzi": "评委给了她九分。",
+        "pinyin": "Píngwěi gěi le tā jiǔ fēn.",
+        "arti": "Juri memberinya sembilan poin."
+      }
+    },
+    {
+      "hanzi": "界定",
+      "pinyin": "jièdìng",
+      "arti": "menetapkan batas pengertian",
+      "contoh": {
+        "hanzi": "很难界定什么是美。",
+        "pinyin": "Hěn nán jièdìng shénme shì měi.",
+        "arti": "Sulit menetapkan apa itu indah."
+      }
+    },
+    {
+      "hanzi": "订立",
+      "pinyin": "dìnglì",
+      "arti": "mengikat (perjanjian)",
+      "contoh": {
+        "hanzi": "两家公司订立了合同。",
+        "pinyin": "Liǎng jiā gōngsī dìnglì le hétóng.",
+        "arti": "Kedua perusahaan mengikat kontrak."
+      }
+    },
+    {
+      "hanzi": "拟定",
+      "pinyin": "nǐdìng",
+      "arti": "merumuskan (rencana)",
+      "contoh": {
+        "hanzi": "他们拟定了学习计划。",
+        "pinyin": "Tāmen nǐdìng le xuéxí jìhuà.",
+        "arti": "Mereka merumuskan rencana belajar."
+      },
+      "audio": "kata/62df-5b9a"
+    },
+    {
+      "hanzi": "拟",
+      "pinyin": "nǐ",
+      "arti": "berencana; menyusun naskah",
+      "contoh": {
+        "hanzi": "公司拟在上海开分店。",
+        "pinyin": "Gōngsī nǐ zài Shànghǎi kāi fēndiàn.",
+        "arti": "Perusahaan berencana membuka cabang di Shanghai."
+      },
+      "audio": "suku/ni3"
+    },
+    {
+      "hanzi": "立法",
+      "pinyin": "lìfǎ",
+      "arti": "membuat undang-undang",
+      "contoh": {
+        "hanzi": "国家为保护动物立法。",
+        "pinyin": "Guójiā wèi bǎohù dòngwù lìfǎ.",
+        "arti": "Negara membuat undang-undang perlindungan hewan."
+      }
+    },
+    {
+      "hanzi": "审视",
+      "pinyin": "shěnshì",
+      "arti": "mencermati",
+      "contoh": {
+        "hanzi": "他审视着自己的作品。",
+        "pinyin": "Tā shěnshì zhe zìjǐ de zuòpǐn.",
+        "arti": "Dia mencermati karyanya sendiri."
+      }
+    },
+    {
+      "hanzi": "视察",
+      "pinyin": "shìchá",
+      "arti": "meninjau (oleh pejabat)",
+      "contoh": {
+        "hanzi": "市长去学校视察。",
+        "pinyin": "Shìzhǎng qù xuéxiào shìchá.",
+        "arti": "Wali kota meninjau sekolah."
+      },
+      "audio": "kata/89c6-5bdf"
+    },
+    {
+      "hanzi": "递交",
+      "pinyin": "dìjiāo",
+      "arti": "menyerahkan (dokumen)",
+      "contoh": {
+        "hanzi": "我已经递交了申请。",
+        "pinyin": "Wǒ yǐjīng dìjiāo le shēnqǐng.",
+        "arti": "Saya sudah menyerahkan permohonan."
+      },
+      "audio": "kata/9012-4ea4"
+    }
+  ]
+}

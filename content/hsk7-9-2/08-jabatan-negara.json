@@ -1,0 +1,362 @@
+{
+  "id": "jabatan-negara",
+  "judul": "Jabatan dan pemilihan",
+  "ringkasan": "Pegawai negeri, pencalonan, dan masa tugas.",
+  "tataBahasa": [
+    {
+      "judul": "Menjabat dengan 任",
+      "pola": "任 + jabatan",
+      "isi": "任 dibaca rèn dan berarti “memegang jabatan”. Untuk jabatan lampau sering didahului 曾.",
+      "contoh": [
+        {
+          "hanzi": "他任校长十年了。",
+          "pinyin": "Tā rèn xiàozhǎng shí nián le.",
+          "arti": "Dia sudah sepuluh tahun menjabat kepala sekolah."
+        },
+        {
+          "hanzi": "她曾任公司经理。",
+          "pinyin": "Tā céng rèn gōngsī jīnglǐ.",
+          "arti": "Dia pernah menjabat manajer perusahaan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "官吏",
+      "pinyin": "guānlì",
+      "arti": "pejabat (zaman dulu)",
+      "contoh": {
+        "hanzi": "古代的官吏要通过考试。",
+        "pinyin": "Gǔdài de guānlì yào tōngguò kǎoshì.",
+        "arti": "Pejabat zaman kuno harus lulus ujian."
+      }
+    },
+    {
+      "hanzi": "官僚",
+      "pinyin": "guānliáo",
+      "arti": "birokrat",
+      "contoh": {
+        "hanzi": "大家不喜欢官僚作风。",
+        "pinyin": "Dàjiā bù xǐhuan guānliáo zuòfēng.",
+        "arti": "Orang tidak suka gaya birokrat."
+      },
+      "audio": "kata/5b98-50da"
+    },
+    {
+      "hanzi": "公仆",
+      "pinyin": "gōngpú",
+      "arti": "abdi masyarakat",
+      "contoh": {
+        "hanzi": "干部应该做人民的公仆。",
+        "pinyin": "Gànbù yīnggāi zuò rénmín de gōngpú.",
+        "arti": "Pejabat harus menjadi abdi rakyat."
+      }
+    },
+    {
+      "hanzi": "公务",
+      "pinyin": "gōngwù",
+      "arti": "urusan dinas",
+      "contoh": {
+        "hanzi": "他出国是为了公务。",
+        "pinyin": "Tā chūguó shì wèile gōngwù.",
+        "arti": "Dia ke luar negeri untuk urusan dinas."
+      },
+      "audio": "kata/516c-52a1"
+    },
+    {
+      "hanzi": "公职",
+      "pinyin": "gōngzhí",
+      "arti": "jabatan publik",
+      "contoh": {
+        "hanzi": "他失去了公职。",
+        "pinyin": "Tā shīqù le gōngzhí.",
+        "arti": "Dia kehilangan jabatan publiknya."
+      }
+    },
+    {
+      "hanzi": "公办",
+      "pinyin": "gōngbàn",
+      "arti": "dikelola pemerintah",
+      "contoh": {
+        "hanzi": "公办学校的学费很低。",
+        "pinyin": "Gōngbàn xuéxiào de xuéfèi hěn dī.",
+        "arti": "Biaya sekolah yang dikelola pemerintah rendah."
+      }
+    },
+    {
+      "hanzi": "公立",
+      "pinyin": "gōnglì",
+      "arti": "negeri (sekolah, rumah sakit)",
+      "contoh": {
+        "hanzi": "这是一家公立医院。",
+        "pinyin": "Zhè shì yì jiā gōnglì yīyuàn.",
+        "arti": "Ini rumah sakit negeri."
+      }
+    },
+    {
+      "hanzi": "公示",
+      "pinyin": "gōngshì",
+      "arti": "mengumumkan untuk ditanggapi umum",
+      "contoh": {
+        "hanzi": "结果会公示七天。",
+        "pinyin": "Jiéguǒ huì gōngshì qī tiān.",
+        "arti": "Hasilnya diumumkan selama tujuh hari."
+      }
+    },
+    {
+      "hanzi": "公费",
+      "pinyin": "gōngfèi",
+      "arti": "dibiayai negara",
+      "contoh": {
+        "hanzi": "他是公费留学生。",
+        "pinyin": "Tā shì gōngfèi liúxuéshēng.",
+        "arti": "Dia mahasiswa luar negeri yang dibiayai negara."
+      },
+      "audio": "kata/516c-8d39"
+    },
+    {
+      "hanzi": "公款",
+      "pinyin": "gōngkuǎn",
+      "arti": "uang negara",
+      "contoh": {
+        "hanzi": "不能用公款吃饭。",
+        "pinyin": "Bùnéng yòng gōngkuǎn chīfàn.",
+        "arti": "Uang negara tidak boleh dipakai untuk makan-makan."
+      }
+    },
+    {
+      "hanzi": "机关",
+      "pinyin": "jīguān",
+      "arti": "kantor pemerintah; instansi",
+      "contoh": {
+        "hanzi": "她在政府机关工作。",
+        "pinyin": "Tā zài zhèngfǔ jīguān gōngzuò.",
+        "arti": "Dia bekerja di instansi pemerintah."
+      },
+      "audio": "kata/673a-5173"
+    },
+    {
+      "hanzi": "罢免",
+      "pinyin": "bàmiǎn",
+      "arti": "memecat pejabat; memakzulkan",
+      "contoh": {
+        "hanzi": "代表们决定罢免他。",
+        "pinyin": "Dàibiǎomen juédìng bàmiǎn tā.",
+        "arti": "Para wakil memutuskan memakzulkannya."
+      }
+    },
+    {
+      "hanzi": "免职",
+      "pinyin": "miǎnzhí",
+      "arti": "membebaskan dari jabatan",
+      "contoh": {
+        "hanzi": "市长因为事故被免职。",
+        "pinyin": "Shìzhǎng yīnwèi shìgù bèi miǎnzhí.",
+        "arti": "Wali kota dicopot karena kecelakaan itu."
+      }
+    },
+    {
+      "hanzi": "委员",
+      "pinyin": "wěiyuán",
+      "arti": "anggota komite",
+      "contoh": {
+        "hanzi": "她当选了委员。",
+        "pinyin": "Tā dāngxuǎn le wěiyuán.",
+        "arti": "Dia terpilih menjadi anggota komite."
+      },
+      "audio": "kata/59d4-5458"
+    },
+    {
+      "hanzi": "委员会",
+      "pinyin": "wěiyuánhuì",
+      "arti": "komite; komisi",
+      "contoh": {
+        "hanzi": "委员会每个月开一次会。",
+        "pinyin": "Wěiyuánhuì měi gè yuè kāi yí cì huì.",
+        "arti": "Komite rapat sekali sebulan."
+      }
+    },
+    {
+      "hanzi": "理事",
+      "pinyin": "lǐshì",
+      "arti": "anggota dewan pengurus",
+      "contoh": {
+        "hanzi": "他是学会的理事。",
+        "pinyin": "Tā shì xuéhuì de lǐshì.",
+        "arti": "Dia anggota dewan pengurus perhimpunan."
+      },
+      "audio": "kata/7406-4e8b"
+    },
+    {
+      "hanzi": "选举",
+      "pinyin": "xuǎnjǔ",
+      "arti": "pemilihan umum; memilih",
+      "contoh": {
+        "hanzi": "明天是选举的日子。",
+        "pinyin": "Míngtiān shì xuǎnjǔ de rìzi.",
+        "arti": "Besok hari pemilihan."
+      },
+      "audio": "kata/9009-4e3e"
+    },
+    {
+      "hanzi": "竞选",
+      "pinyin": "jìngxuǎn",
+      "arti": "ikut mencalonkan diri",
+      "contoh": {
+        "hanzi": "她想竞选班长。",
+        "pinyin": "Tā xiǎng jìngxuǎn bānzhǎng.",
+        "arti": "Dia ingin mencalonkan diri jadi ketua kelas."
+      },
+      "audio": "kata/7ade-9009"
+    },
+    {
+      "hanzi": "选民",
+      "pinyin": "xuǎnmín",
+      "arti": "pemilih",
+      "contoh": {
+        "hanzi": "选民们在排队。",
+        "pinyin": "Xuǎnmín men zài páiduì.",
+        "arti": "Para pemilih sedang mengantre."
+      },
+      "audio": "kata/9009-6c11"
+    },
+    {
+      "hanzi": "候选人",
+      "pinyin": "hòuxuǎnrén",
+      "arti": "calon; kandidat",
+      "contoh": {
+        "hanzi": "一共有三个候选人。",
+        "pinyin": "Yígòng yǒu sān gè hòuxuǎnrén.",
+        "arti": "Ada tiga calon."
+      },
+      "audio": "kata/5019-9009-4eba"
+    },
+    {
+      "hanzi": "推选",
+      "pinyin": "tuīxuǎn",
+      "arti": "memilih bersama",
+      "contoh": {
+        "hanzi": "大家推选他当队长。",
+        "pinyin": "Dàjiā tuīxuǎn tā dāng duìzhǎng.",
+        "arti": "Semua memilihnya menjadi ketua tim."
+      },
+      "audio": "kata/63a8-9009"
+    },
+    {
+      "hanzi": "提名",
+      "pinyin": "tímíng",
+      "arti": "menominasikan",
+      "contoh": {
+        "hanzi": "这部电影得到了五个提名。",
+        "pinyin": "Zhè bù diànyǐng dédào le wǔ gè tímíng.",
+        "arti": "Film ini mendapat lima nominasi."
+      },
+      "audio": "kata/63d0-540d"
+    },
+    {
+      "hanzi": "提拔",
+      "pinyin": "tíbá",
+      "arti": "mempromosikan (bawahan)",
+      "contoh": {
+        "hanzi": "老板提拔了她。",
+        "pinyin": "Lǎobǎn tíbá le tā.",
+        "arti": "Bos mempromosikannya."
+      },
+      "audio": "kata/63d0-62d4"
+    },
+    {
+      "hanzi": "连任",
+      "pinyin": "liánrèn",
+      "arti": "menjabat lagi",
+      "contoh": {
+        "hanzi": "总统成功连任。",
+        "pinyin": "Zǒngtǒng chénggōng liánrèn.",
+        "arti": "Presiden berhasil menjabat lagi."
+      }
+    },
+    {
+      "hanzi": "兼任",
+      "pinyin": "jiānrèn",
+      "arti": "merangkap jabatan",
+      "contoh": {
+        "hanzi": "校长兼任数学老师。",
+        "pinyin": "Xiàozhǎng jiānrèn shùxué lǎoshī.",
+        "arti": "Kepala sekolah merangkap guru matematika."
+      },
+      "audio": "kata/517c-4efb"
+    },
+    {
+      "hanzi": "前任",
+      "pinyin": "qiánrèn",
+      "arti": "pejabat sebelumnya; mantan",
+      "contoh": {
+        "hanzi": "前任经理去了上海。",
+        "pinyin": "Qiánrèn jīnglǐ qù le Shànghǎi.",
+        "arti": "Manajer sebelumnya pindah ke Shanghai."
+      }
+    },
+    {
+      "hanzi": "现任",
+      "pinyin": "xiànrèn",
+      "arti": "yang sedang menjabat",
+      "contoh": {
+        "hanzi": "他是现任市长。",
+        "pinyin": "Tā shì xiànrèn shìzhǎng.",
+        "arti": "Dia wali kota yang sedang menjabat."
+      }
+    },
+    {
+      "hanzi": "出任",
+      "pinyin": "chūrèn",
+      "arti": "memangku jabatan",
+      "contoh": {
+        "hanzi": "她出任公司总裁。",
+        "pinyin": "Tā chūrèn gōngsī zǒngcái.",
+        "arti": "Dia memangku jabatan direktur utama."
+      }
+    },
+    {
+      "hanzi": "卸任",
+      "pinyin": "xièrèn",
+      "arti": "selesai masa jabatan",
+      "contoh": {
+        "hanzi": "他明年卸任。",
+        "pinyin": "Tā míngnián xièrèn.",
+        "arti": "Masa jabatannya selesai tahun depan."
+      }
+    },
+    {
+      "hanzi": "干部",
+      "pinyin": "gànbù",
+      "arti": "kader; pejabat",
+      "contoh": {
+        "hanzi": "村干部帮大家修路。",
+        "pinyin": "Cūn gànbù bāng dàjiā xiū lù.",
+        "arti": "Pejabat desa membantu warga memperbaiki jalan."
+      },
+      "audio": "kata/5e72-90e8"
+    },
+    {
+      "hanzi": "干事",
+      "pinyin": "gànshi",
+      "arti": "staf pengurus",
+      "contoh": {
+        "hanzi": "他是学生会的干事。",
+        "pinyin": "Tā shì xuéshēnghuì de gànshi.",
+        "arti": "Dia staf pengurus organisasi siswa."
+      }
+    },
+    {
+      "hanzi": "书记",
+      "pinyin": "shūjì",
+      "arti": "sekretaris partai",
+      "contoh": {
+        "hanzi": "村里来了一位新书记。",
+        "pinyin": "Cūn li lái le yí wèi xīn shūjì.",
+        "arti": "Desa kedatangan sekretaris partai baru."
+      },
+      "audio": "kata/4e66-8bb0"
+    }
+  ]
+}
