@@ -1,0 +1,389 @@
+{
+  "id": "hitung-uang",
+  "judul": "Menghitung uang",
+  "ringkasan": "Biaya, bantuan, dan pembayaran.",
+  "tataBahasa": [
+    {
+      "judul": "Memakai uang dan waktu untuk dengan 花在…上",
+      "pola": "把 + uang atau waktu + 花 在 + hal + 上",
+      "isi": "Pola ini menyebut ke mana uang, waktu, atau tenaga dipakai.",
+      "contoh": [
+        {
+          "hanzi": "他把钱都花在旅行上。",
+          "pinyin": "Tā bǎ qián dōu huā zài lǚxíng shang.",
+          "arti": "Dia memakai semua uangnya untuk bepergian."
+        },
+        {
+          "hanzi": "我把时间花在学习上。",
+          "pinyin": "Wǒ bǎ shíjiān huā zài xuéxí shang.",
+          "arti": "Saya memakai waktu untuk belajar."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "开支",
+      "pinyin": "kāizhī",
+      "arti": "pengeluaran",
+      "contoh": {
+        "hanzi": "我们家每个月的开支不大。",
+        "pinyin": "Wǒmen jiā měi gè yuè de kāizhī bú dà.",
+        "arti": "Pengeluaran bulanan keluarga kami tidak besar."
+      },
+      "audio": "kata/5f00-652f"
+    },
+    {
+      "hanzi": "支票",
+      "pinyin": "zhīpiào",
+      "arti": "cek (bank)",
+      "contoh": {
+        "hanzi": "他用支票付房租。",
+        "pinyin": "Tā yòng zhīpiào fù fángzū.",
+        "arti": "Dia membayar sewa dengan cek."
+      },
+      "audio": "kata/652f-7968"
+    },
+    {
+      "hanzi": "拨款",
+      "pinyin": "bōkuǎn",
+      "arti": "mengalokasikan dana",
+      "contoh": {
+        "hanzi": "政府拨款修学校。",
+        "pinyin": "Zhèngfǔ bōkuǎn xiū xuéxiào.",
+        "arti": "Pemerintah mengalokasikan dana untuk memperbaiki sekolah."
+      },
+      "audio": "kata/62e8-6b3e"
+    },
+    {
+      "hanzi": "经费",
+      "pinyin": "jīngfèi",
+      "arti": "biaya operasional; anggaran kegiatan",
+      "contoh": {
+        "hanzi": "研究经费不够。",
+        "pinyin": "Yánjiū jīngfèi bú gòu.",
+        "arti": "Biaya penelitiannya tidak cukup."
+      },
+      "audio": "kata/7ecf-8d39"
+    },
+    {
+      "hanzi": "预算",
+      "pinyin": "yùsuàn",
+      "arti": "anggaran",
+      "contoh": {
+        "hanzi": "这次旅行的预算是五千块。",
+        "pinyin": "Zhè cì lǚxíng de yùsuàn shì wǔqiān kuài.",
+        "arti": "Anggaran perjalanan ini lima ribu yuan."
+      },
+      "audio": "kata/9884-7b97"
+    },
+    {
+      "hanzi": "结算",
+      "pinyin": "jiésuàn",
+      "arti": "penyelesaian pembayaran",
+      "contoh": {
+        "hanzi": "工资每个月结算一次。",
+        "pinyin": "Gōngzī měi gè yuè jiésuàn yí cì.",
+        "arti": "Gaji diselesaikan sebulan sekali."
+      },
+      "audio": "kata/7ed3-7b97"
+    },
+    {
+      "hanzi": "估算",
+      "pinyin": "gūsuàn",
+      "arti": "menaksir",
+      "contoh": {
+        "hanzi": "他估算要花三天时间。",
+        "pinyin": "Tā gūsuàn yào huā sān tiān shíjiān.",
+        "arti": "Dia menaksir perlu tiga hari."
+      }
+    },
+    {
+      "hanzi": "测算",
+      "pinyin": "cèsuàn",
+      "arti": "mengukur dan menghitung",
+      "contoh": {
+        "hanzi": "工程师在测算费用。",
+        "pinyin": "Gōngchéngshī zài cèsuàn fèiyong.",
+        "arti": "Insinyur sedang menghitung biayanya."
+      },
+      "audio": "kata/6d4b-7b97"
+    },
+    {
+      "hanzi": "推算",
+      "pinyin": "tuīsuàn",
+      "arti": "memperhitungkan berdasarkan data",
+      "contoh": {
+        "hanzi": "根据年龄可以推算他的生日。",
+        "pinyin": "Gēnjù niánlíng kěyǐ tuīsuàn tā de shēngrì.",
+        "arti": "Dari umurnya bisa diperhitungkan tahun lahirnya."
+      },
+      "audio": "kata/63a8-7b97"
+    },
+    {
+      "hanzi": "运算",
+      "pinyin": "yùnsuàn",
+      "arti": "operasi hitung",
+      "contoh": {
+        "hanzi": "电脑的运算速度很快。",
+        "pinyin": "Diànnǎo de yùnsuàn sùdù hěn kuài.",
+        "arti": "Kecepatan hitung komputer tinggi."
+      },
+      "audio": "kata/8fd0-7b97"
+    },
+    {
+      "hanzi": "算账",
+      "pinyin": "suànzhàng",
+      "arti": "menghitung pembukuan; membuat perhitungan",
+      "contoh": {
+        "hanzi": "老板每天晚上算账。",
+        "pinyin": "Lǎobǎn měitiān wǎnshang suànzhàng.",
+        "arti": "Pemilik toko menghitung pembukuan setiap malam."
+      }
+    },
+    {
+      "hanzi": "计",
+      "pinyin": "jì",
+      "arti": "berjumlah; menghitung",
+      "contoh": {
+        "hanzi": "参加的人计三百名。",
+        "pinyin": "Cānjiā de rén jì sānbǎi míng.",
+        "arti": "Peserta berjumlah tiga ratus orang."
+      },
+      "audio": "suku/ji4"
+    },
+    {
+      "hanzi": "合计",
+      "pinyin": "héjì",
+      "arti": "total keseluruhan",
+      "contoh": {
+        "hanzi": "合计是八十块钱。",
+        "pinyin": "Héjì shì bāshí kuài qián.",
+        "arti": "Totalnya delapan puluh yuan."
+      }
+    },
+    {
+      "hanzi": "累计",
+      "pinyin": "lěijì",
+      "arti": "akumulasi; total terkumpul",
+      "contoh": {
+        "hanzi": "他累计跑了一千公里。",
+        "pinyin": "Tā lěijì pǎo le yìqiān gōnglǐ.",
+        "arti": "Total terkumpul dia berlari seribu kilometer."
+      }
+    },
+    {
+      "hanzi": "偿还",
+      "pinyin": "chánghuán",
+      "arti": "melunasi",
+      "contoh": {
+        "hanzi": "他用十年偿还了贷款。",
+        "pinyin": "Tā yòng shí nián chánghuán le dàikuǎn.",
+        "arti": "Dia melunasi pinjamannya dalam sepuluh tahun."
+      },
+      "audio": "kata/507f-8fd8"
+    },
+    {
+      "hanzi": "返还",
+      "pinyin": "fǎnhuán",
+      "arti": "mengembalikan (uang)",
+      "contoh": {
+        "hanzi": "商店返还了他的钱。",
+        "pinyin": "Shāngdiàn fǎnhuán le tā de qián.",
+        "arti": "Toko mengembalikan uangnya."
+      }
+    },
+    {
+      "hanzi": "拖欠",
+      "pinyin": "tuōqiàn",
+      "arti": "menunggak",
+      "contoh": {
+        "hanzi": "公司拖欠了两个月工资。",
+        "pinyin": "Gōngsī tuōqiàn le liǎng gè yuè gōngzī.",
+        "arti": "Perusahaan menunggak gaji dua bulan."
+      }
+    },
+    {
+      "hanzi": "兑换",
+      "pinyin": "duìhuàn",
+      "arti": "menukar (mata uang)",
+      "contoh": {
+        "hanzi": "在机场可以兑换人民币。",
+        "pinyin": "Zài jīchǎng kěyǐ duìhuàn rénmínbì.",
+        "arti": "Di bandara bisa menukar renminbi."
+      },
+      "audio": "kata/5151-6362"
+    },
+    {
+      "hanzi": "兑现",
+      "pinyin": "duìxiàn",
+      "arti": "mencairkan; menepati janji",
+      "contoh": {
+        "hanzi": "他兑现了自己的承诺。",
+        "pinyin": "Tā duìxiàn le zìjǐ de chéngnuò.",
+        "arti": "Dia menepati janjinya."
+      },
+      "audio": "kata/5151-73b0"
+    },
+    {
+      "hanzi": "兑",
+      "pinyin": "duì",
+      "arti": "menukar uang (singkat)",
+      "contoh": {
+        "hanzi": "我去银行兑点儿美元。",
+        "pinyin": "Wǒ qù yínháng duì diǎnr měiyuán.",
+        "arti": "Saya ke bank menukar sedikit dolar."
+      },
+      "audio": "suku/dui4"
+    },
+    {
+      "hanzi": "资助",
+      "pinyin": "zīzhù",
+      "arti": "membantu biaya",
+      "contoh": {
+        "hanzi": "他资助了两个学生。",
+        "pinyin": "Tā zīzhù le liǎng gè xuésheng.",
+        "arti": "Dia membantu biaya dua siswa."
+      },
+      "audio": "kata/8d44-52a9"
+    },
+    {
+      "hanzi": "赞助",
+      "pinyin": "zànzhù",
+      "arti": "mensponsori",
+      "contoh": {
+        "hanzi": "这场比赛由银行赞助。",
+        "pinyin": "Zhè chǎng bǐsài yóu yínháng zànzhù.",
+        "arti": "Pertandingan ini disponsori bank."
+      },
+      "audio": "kata/8d5e-52a9"
+    },
+    {
+      "hanzi": "援助",
+      "pinyin": "yuánzhù",
+      "arti": "bantuan; menolong",
+      "contoh": {
+        "hanzi": "他们需要国际援助。",
+        "pinyin": "Tāmen xūyào guójì yuánzhù.",
+        "arti": "Mereka membutuhkan bantuan internasional."
+      },
+      "audio": "kata/63f4-52a9"
+    },
+    {
+      "hanzi": "补助",
+      "pinyin": "bǔzhù",
+      "arti": "tunjangan",
+      "contoh": {
+        "hanzi": "学校每个月给他补助。",
+        "pinyin": "Xuéxiào měi gè yuè gěi tā bǔzhù.",
+        "arti": "Sekolah memberinya tunjangan setiap bulan."
+      },
+      "audio": "kata/8865-52a9"
+    },
+    {
+      "hanzi": "抚恤",
+      "pinyin": "fǔxù",
+      "arti": "santunan bagi keluarga korban",
+      "contoh": {
+        "hanzi": "政府发给家属抚恤金。",
+        "pinyin": "Zhèngfǔ fā gěi jiāshǔ fǔxù jīn.",
+        "arti": "Pemerintah memberi uang santunan kepada keluarga."
+      }
+    },
+    {
+      "hanzi": "捐献",
+      "pinyin": "juānxiàn",
+      "arti": "menyumbangkan",
+      "contoh": {
+        "hanzi": "他捐献了自己的书。",
+        "pinyin": "Tā juānxiàn le zìjǐ de shū.",
+        "arti": "Dia menyumbangkan bukunya."
+      },
+      "audio": "kata/6350-732e"
+    },
+    {
+      "hanzi": "募捐",
+      "pinyin": "mùjuān",
+      "arti": "menggalang sumbangan",
+      "contoh": {
+        "hanzi": "学生们在街上募捐。",
+        "pinyin": "Xuésheng men zài jiē shang mùjuān.",
+        "arti": "Para siswa menggalang sumbangan di jalan."
+      }
+    },
+    {
+      "hanzi": "缴",
+      "pinyin": "jiǎo",
+      "arti": "menyetorkan (iuran)",
+      "contoh": {
+        "hanzi": "每个月要缴水电费。",
+        "pinyin": "Měi gè yuè yào jiǎo shuǐdiàn fèi.",
+        "arti": "Setiap bulan harus menyetor biaya air dan listrik."
+      },
+      "audio": "suku/jiao3"
+    },
+    {
+      "hanzi": "缴纳",
+      "pinyin": "jiǎonà",
+      "arti": "membayar kepada negara",
+      "contoh": {
+        "hanzi": "公司按时缴纳税款。",
+        "pinyin": "Gōngsī ànshí jiǎonà shuìkuǎn.",
+        "arti": "Perusahaan membayar pajak tepat waktu."
+      },
+      "audio": "kata/7f34-7eb3"
+    },
+    {
+      "hanzi": "交纳",
+      "pinyin": "jiāonà",
+      "arti": "membayar iuran",
+      "contoh": {
+        "hanzi": "会员每年交纳会费。",
+        "pinyin": "Huìyuán měinián jiāonà huìfèi.",
+        "arti": "Anggota membayar iuran setiap tahun."
+      }
+    },
+    {
+      "hanzi": "交付",
+      "pinyin": "jiāofù",
+      "arti": "menyerahkan (barang jadi)",
+      "contoh": {
+        "hanzi": "房子明年交付使用。",
+        "pinyin": "Fángzi míngnián jiāofù shǐyòng.",
+        "arti": "Rumahnya diserahkan untuk dipakai tahun depan."
+      },
+      "audio": "kata/4ea4-4ed8"
+    },
+    {
+      "hanzi": "透支",
+      "pinyin": "tòuzhī",
+      "arti": "membelanjakan melebihi saldo",
+      "contoh": {
+        "hanzi": "他的信用卡透支了。",
+        "pinyin": "Tā de xìnyòngkǎ tòuzhī le.",
+        "arti": "Kartu kreditnya melebihi saldo."
+      }
+    },
+    {
+      "hanzi": "扣除",
+      "pinyin": "kòuchú",
+      "arti": "memotong (dari jumlah)",
+      "contoh": {
+        "hanzi": "扣除税以后还有八千块。",
+        "pinyin": "Kòuchú shuì yǐhòu hái yǒu bāqiān kuài.",
+        "arti": "Setelah dipotong pajak masih ada delapan ribu yuan."
+      }
+    },
+    {
+      "hanzi": "耗费",
+      "pinyin": "hàofèi",
+      "arti": "menghabiskan (tenaga, uang)",
+      "contoh": {
+        "hanzi": "做这道菜很耗费时间。",
+        "pinyin": "Zuò zhè dào cài hěn hàofèi shíjiān.",
+        "arti": "Membuat masakan ini menghabiskan banyak waktu."
+      },
+      "audio": "kata/8017-8d39"
+    }
+  ]
+}

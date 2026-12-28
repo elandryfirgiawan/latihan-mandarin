@@ -1,0 +1,375 @@
+{
+  "id": "licik-kejam",
+  "judul": "Licik dan kejam",
+  "ringkasan": "Menjilat, bertindak liar, dan berniat jahat.",
+  "tataBahasa": [
+    {
+      "judul": "Berani dan tidak berani dengan 敢",
+      "pola": "敢 / 不 敢 + kata kerja",
+      "isi": "敢 selalu diikuti kata kerja. 不敢 berarti tidak punya keberanian untuk melakukannya.",
+      "contoh": [
+        {
+          "hanzi": "他不敢说真话。",
+          "pinyin": "Tā bù gǎn shuō zhēnhuà.",
+          "arti": "Dia tidak berani berkata jujur."
+        },
+        {
+          "hanzi": "谁敢一个人去？",
+          "pinyin": "Shéi gǎn yí gè rén qù?",
+          "arti": "Siapa berani pergi sendirian?"
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "猖狂",
+      "pinyin": "chāngkuáng",
+      "arti": "merajalela; bertindak liar",
+      "contoh": {
+        "hanzi": "小偷越来越猖狂了。",
+        "pinyin": "Xiǎotōu yuèláiyuè chāngkuáng le.",
+        "arti": "Pencuri makin merajalela."
+      },
+      "audio": "kata/7316-72c2"
+    },
+    {
+      "hanzi": "巴结",
+      "pinyin": "bājie",
+      "arti": "menjilat (atasan)",
+      "contoh": {
+        "hanzi": "他总是巴结老板。",
+        "pinyin": "Tā zǒngshì bājie lǎobǎn.",
+        "arti": "Dia selalu menjilat bos."
+      },
+      "audio": "kata/5df4-7ed3"
+    },
+    {
+      "hanzi": "讨好",
+      "pinyin": "tǎohǎo",
+      "arti": "mengambil hati",
+      "contoh": {
+        "hanzi": "他买花讨好女朋友。",
+        "pinyin": "Tā mǎi huā tǎohǎo nǚ péngyou.",
+        "arti": "Dia membeli bunga untuk mengambil hati pacarnya."
+      }
+    },
+    {
+      "hanzi": "擅自",
+      "pinyin": "shànzì",
+      "arti": "tanpa izin",
+      "contoh": {
+        "hanzi": "不要擅自离开学校。",
+        "pinyin": "Búyào shànzì líkāi xuéxiào.",
+        "arti": "Jangan meninggalkan sekolah tanpa izin."
+      },
+      "audio": "kata/64c5-81ea"
+    },
+    {
+      "hanzi": "私自",
+      "pinyin": "sīzì",
+      "arti": "secara pribadi tanpa sepengetahuan",
+      "contoh": {
+        "hanzi": "他私自用了公司的车。",
+        "pinyin": "Tā sīzì yòng le gōngsī de chē.",
+        "arti": "Dia memakai mobil perusahaan diam-diam."
+      },
+      "audio": "kata/79c1-81ea"
+    },
+    {
+      "hanzi": "私事",
+      "pinyin": "sīshì",
+      "arti": "urusan pribadi",
+      "contoh": {
+        "hanzi": "这是我的私事。",
+        "pinyin": "Zhè shì wǒ de sīshì.",
+        "arti": "Ini urusan pribadi saya."
+      }
+    },
+    {
+      "hanzi": "私立",
+      "pinyin": "sīlì",
+      "arti": "swasta (sekolah)",
+      "contoh": {
+        "hanzi": "孩子上的是私立学校。",
+        "pinyin": "Háizi shàng de shì sīlì xuéxiào.",
+        "arti": "Anaknya bersekolah di sekolah swasta."
+      }
+    },
+    {
+      "hanzi": "叛逆",
+      "pinyin": "pànnì",
+      "arti": "memberontak (remaja)",
+      "contoh": {
+        "hanzi": "十五岁的孩子比较叛逆。",
+        "pinyin": "Shíwǔ suì de háizi bǐjiào pànnì.",
+        "arti": "Anak umur lima belas agak memberontak."
+      }
+    },
+    {
+      "hanzi": "不法",
+      "pinyin": "bùfǎ",
+      "arti": "melawan hukum",
+      "contoh": {
+        "hanzi": "不法分子会受到惩罚。",
+        "pinyin": "Bùfǎ fènzǐ huì shòudào chéngfá.",
+        "arti": "Pelanggar hukum akan dihukum."
+      },
+      "audio": "kata/4e0d-6cd5"
+    },
+    {
+      "hanzi": "卑鄙",
+      "pinyin": "bēibǐ",
+      "arti": "hina; keji",
+      "contoh": {
+        "hanzi": "这样做太卑鄙了。",
+        "pinyin": "Zhèyàng zuò tài bēibǐ le.",
+        "arti": "Berbuat begini sungguh hina."
+      },
+      "audio": "kata/5351-9119"
+    },
+    {
+      "hanzi": "丑恶",
+      "pinyin": "chǒu'è",
+      "arti": "buruk dan menjijikkan",
+      "contoh": {
+        "hanzi": "小说写了社会的丑恶现象。",
+        "pinyin": "Xiǎoshuō xiě le shèhuì de chǒu'è xiànxiàng.",
+        "arti": "Novel itu menulis gejala buruk masyarakat."
+      },
+      "audio": "kata/4e11-6076"
+    },
+    {
+      "hanzi": "丑陋",
+      "pinyin": "chǒulòu",
+      "arti": "buruk rupa",
+      "contoh": {
+        "hanzi": "这个怪物长得很丑陋。",
+        "pinyin": "Zhège guàiwu zhǎng de hěn chǒulòu.",
+        "arti": "Monster ini buruk rupa."
+      }
+    },
+    {
+      "hanzi": "邪恶",
+      "pinyin": "xié'è",
+      "arti": "jahat",
+      "contoh": {
+        "hanzi": "电影里有一个邪恶的国王。",
+        "pinyin": "Diànyǐng li yǒu yí gè xié'è de guówáng.",
+        "arti": "Di film itu ada raja yang jahat."
+      }
+    },
+    {
+      "hanzi": "邪",
+      "pinyin": "xié",
+      "arti": "menyimpang; aneh",
+      "contoh": {
+        "hanzi": "他不信邪。",
+        "pinyin": "Tā bú xìn xié.",
+        "arti": "Dia tidak percaya hal-hal aneh."
+      },
+      "audio": "suku/xie2"
+    },
+    {
+      "hanzi": "凶",
+      "pinyin": "xiōng",
+      "arti": "galak",
+      "contoh": {
+        "hanzi": "这只狗很凶。",
+        "pinyin": "Zhè zhī gǒu hěn xiōng.",
+        "arti": "Anjing ini galak."
+      },
+      "audio": "suku/xiong1"
+    },
+    {
+      "hanzi": "凶残",
+      "pinyin": "xiōngcán",
+      "arti": "buas dan kejam",
+      "contoh": {
+        "hanzi": "狼是凶残的动物。",
+        "pinyin": "Láng shì xiōngcán de dòngwù.",
+        "arti": "Serigala adalah hewan yang buas."
+      }
+    },
+    {
+      "hanzi": "凶恶",
+      "pinyin": "xiōng'è",
+      "arti": "bengis (rupa)",
+      "contoh": {
+        "hanzi": "他看起来凶恶，其实很善良。",
+        "pinyin": "Tā kàn qǐlái xiōng'è, qíshí hěn shànliáng.",
+        "arti": "Dia tampak bengis, padahal baik hati."
+      },
+      "audio": "kata/51f6-6076"
+    },
+    {
+      "hanzi": "凶狠",
+      "pinyin": "xiōnghěn",
+      "arti": "ganas; kejam (tatapan)",
+      "contoh": {
+        "hanzi": "他用凶狠的眼睛看着我。",
+        "pinyin": "Tā yòng xiōnghěn de yǎnjing kàn zhe wǒ.",
+        "arti": "Dia menatap saya dengan mata ganas."
+      },
+      "audio": "kata/51f6-72e0"
+    },
+    {
+      "hanzi": "凶猛",
+      "pinyin": "xiōngměng",
+      "arti": "buas dan kuat",
+      "contoh": {
+        "hanzi": "老虎是凶猛的动物。",
+        "pinyin": "Lǎohǔ shì xiōngměng de dòngwù.",
+        "arti": "Harimau hewan yang buas."
+      },
+      "audio": "kata/51f6-731b"
+    },
+    {
+      "hanzi": "恶意",
+      "pinyin": "èyì",
+      "arti": "niat jahat",
+      "contoh": {
+        "hanzi": "我没有恶意。",
+        "pinyin": "Wǒ méi yǒu èyì.",
+        "arti": "Saya tidak berniat jahat."
+      }
+    },
+    {
+      "hanzi": "恶",
+      "pinyin": "è",
+      "arti": "kejahatan; keburukan",
+      "contoh": {
+        "hanzi": "人有善有恶。",
+        "pinyin": "Rén yǒu shàn yǒu è.",
+        "arti": "Manusia ada yang baik dan ada yang jahat."
+      },
+      "audio": "suku/e4"
+    },
+    {
+      "hanzi": "堕落",
+      "pinyin": "duòluò",
+      "arti": "jatuh moralnya",
+      "contoh": {
+        "hanzi": "他天天喝酒，越来越堕落。",
+        "pinyin": "Tā tiāntiān hējiǔ, yuèláiyuè duòluò.",
+        "arti": "Setiap hari dia mabuk dan moralnya makin jatuh."
+      },
+      "audio": "kata/5815-843d"
+    },
+    {
+      "hanzi": "放纵",
+      "pinyin": "fàngzòng",
+      "arti": "mengumbar; terlalu membebaskan",
+      "contoh": {
+        "hanzi": "不要放纵自己。",
+        "pinyin": "Búyào fàngzòng zìjǐ.",
+        "arti": "Jangan mengumbar diri."
+      }
+    },
+    {
+      "hanzi": "放肆",
+      "pinyin": "fàngsì",
+      "arti": "kurang ajar",
+      "contoh": {
+        "hanzi": "在老师面前不要放肆。",
+        "pinyin": "Zài lǎoshī miànqián búyào fàngsì.",
+        "arti": "Jangan kurang ajar di depan guru."
+      }
+    },
+    {
+      "hanzi": "肆无忌惮",
+      "pinyin": "sìwú-jìdàn",
+      "arti": "tanpa takut dan segan",
+      "contoh": {
+        "hanzi": "他们肆无忌惮地乱扔垃圾。",
+        "pinyin": "Tāmen sìwú-jìdàn de luàn rēng lājī.",
+        "arti": "Mereka membuang sampah tanpa segan."
+      }
+    },
+    {
+      "hanzi": "流氓",
+      "pinyin": "liúmáng",
+      "arti": "berandal",
+      "contoh": {
+        "hanzi": "街上有几个流氓。",
+        "pinyin": "Jiē shang yǒu jǐ gè liúmáng.",
+        "arti": "Di jalan ada beberapa berandal."
+      },
+      "audio": "kata/6d41-6c13"
+    },
+    {
+      "hanzi": "无赖",
+      "pinyin": "wúlài",
+      "arti": "orang tak tahu malu",
+      "contoh": {
+        "hanzi": "他借钱不还，真是无赖。",
+        "pinyin": "Tā jiè qián bù huán, zhēn shì wúlài.",
+        "arti": "Dia meminjam uang tidak dikembalikan, sungguh tak tahu malu."
+      }
+    },
+    {
+      "hanzi": "虐待",
+      "pinyin": "nüèdài",
+      "arti": "menganiaya",
+      "contoh": {
+        "hanzi": "虐待动物是不对的。",
+        "pinyin": "Nüèdài dòngwù shì búduì de.",
+        "arti": "Menganiaya hewan itu salah."
+      }
+    },
+    {
+      "hanzi": "损人利己",
+      "pinyin": "sǔnrén-lìjǐ",
+      "arti": "merugikan orang demi diri sendiri",
+      "contoh": {
+        "hanzi": "我们不能做损人利己的事。",
+        "pinyin": "Wǒmen bùnéng zuò sǔnrén-lìjǐ de shì.",
+        "arti": "Kita tidak boleh merugikan orang demi diri sendiri."
+      },
+      "audio": "kata/635f-4eba-5229-5df1"
+    },
+    {
+      "hanzi": "见利忘义",
+      "pinyin": "jiànlì-wàngyì",
+      "arti": "lupa kebenaran karena untung",
+      "contoh": {
+        "hanzi": "他见利忘义，出卖了朋友。",
+        "pinyin": "Tā jiànlì-wàngyì, chūmài le péngyou.",
+        "arti": "Karena untung dia lupa kebenaran dan mengkhianati teman."
+      }
+    },
+    {
+      "hanzi": "野心",
+      "pinyin": "yěxīn",
+      "arti": "ambisi (berlebihan)",
+      "contoh": {
+        "hanzi": "他的野心很大。",
+        "pinyin": "Tā de yěxīn hěn dà.",
+        "arti": "Ambisinya besar."
+      },
+      "audio": "kata/91ce-5fc3"
+    },
+    {
+      "hanzi": "阴谋",
+      "pinyin": "yīnmóu",
+      "arti": "persekongkolan jahat",
+      "contoh": {
+        "hanzi": "这是一个阴谋。",
+        "pinyin": "Zhè shì yí gè yīnmóu.",
+        "arti": "Ini sebuah persekongkolan jahat."
+      },
+      "audio": "kata/9634-8c0b"
+    },
+    {
+      "hanzi": "狼狈",
+      "pinyin": "lángbèi",
+      "arti": "kocar-kacir; memalukan keadaannya",
+      "contoh": {
+        "hanzi": "他淋了雨，样子很狼狈。",
+        "pinyin": "Tā lín le yǔ, yàngzi hěn lángbèi.",
+        "arti": "Dia kehujanan, penampilannya kacau."
+      },
+      "audio": "kata/72fc-72c8"
+    }
+  ]
+}

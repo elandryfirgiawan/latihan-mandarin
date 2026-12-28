@@ -1,0 +1,341 @@
+{
+  "id": "tambah-luas",
+  "judul": "Bertambah luas",
+  "ringkasan": "Meluaskan, memperdalam, dan membuahkan hasil.",
+  "tataBahasa": [
+    {
+      "judul": "Lebih lagi dengan 更 dan 更加",
+      "pola": "更 / 更加 + sifat atau kata kerja",
+      "isi": "Keduanya menandai tingkat yang lebih tinggi dari sebelumnya. 更加 lebih resmi dan biasanya diikuti kata dua suku.",
+      "contoh": [
+        {
+          "hanzi": "明天会更好。",
+          "pinyin": "Míngtiān huì gèng hǎo.",
+          "arti": "Besok akan lebih baik."
+        },
+        {
+          "hanzi": "我们要更加努力。",
+          "pinyin": "Wǒmen yào gèngjiā nǔlì.",
+          "arti": "Kita harus berusaha lebih keras lagi."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "拓展",
+      "pinyin": "tuòzhǎn",
+      "arti": "meluaskan (usaha, pandangan)",
+      "contoh": {
+        "hanzi": "公司要拓展海外市场。",
+        "pinyin": "Gōngsī yào tuòzhǎn hǎiwài shìchǎng.",
+        "arti": "Perusahaan mau meluaskan pasar luar negeri."
+      }
+    },
+    {
+      "hanzi": "开拓",
+      "pinyin": "kāituò",
+      "arti": "merintis",
+      "contoh": {
+        "hanzi": "他们开拓了一条新路。",
+        "pinyin": "Tāmen kāituò le yì tiáo xīn lù.",
+        "arti": "Mereka merintis sebuah jalan baru."
+      },
+      "audio": "kata/5f00-62d3"
+    },
+    {
+      "hanzi": "开辟",
+      "pinyin": "kāipì",
+      "arti": "membuka (jalur, lahan) baru",
+      "contoh": {
+        "hanzi": "航空公司开辟了新航线。",
+        "pinyin": "Hángkōng gōngsī kāipì le xīn hángxiàn.",
+        "arti": "Maskapai membuka rute baru."
+      },
+      "audio": "kata/5f00-8f9f"
+    },
+    {
+      "hanzi": "开天辟地",
+      "pinyin": "kāitiān-pìdì",
+      "arti": "sejak penciptaan dunia; pertama dalam sejarah",
+      "contoh": {
+        "hanzi": "这是开天辟地的大事。",
+        "pinyin": "Zhè shì kāitiān-pìdì de dàshì.",
+        "arti": "Ini peristiwa besar yang pertama dalam sejarah."
+      },
+      "audio": "kata/5f00-5929-8f9f-5730"
+    },
+    {
+      "hanzi": "扩",
+      "pinyin": "kuò",
+      "arti": "melebarkan",
+      "contoh": {
+        "hanzi": "这条街要扩到四十米。",
+        "pinyin": "Zhè tiáo jiē yào kuò dào sìshí mǐ.",
+        "arti": "Jalan ini akan dilebarkan sampai empat puluh meter."
+      },
+      "audio": "suku/kuo4"
+    },
+    {
+      "hanzi": "扩充",
+      "pinyin": "kuòchōng",
+      "arti": "menambah (isi, anggota)",
+      "contoh": {
+        "hanzi": "图书馆扩充了藏书。",
+        "pinyin": "Túshūguǎn kuòchōng le cángshū.",
+        "arti": "Perpustakaan menambah koleksi bukunya."
+      },
+      "audio": "kata/6269-5145"
+    },
+    {
+      "hanzi": "扩散",
+      "pinyin": "kuòsàn",
+      "arti": "menyebar",
+      "contoh": {
+        "hanzi": "消息很快就扩散了。",
+        "pinyin": "Xiāoxi hěn kuài jiù kuòsàn le.",
+        "arti": "Kabarnya cepat menyebar."
+      },
+      "audio": "kata/6269-6563"
+    },
+    {
+      "hanzi": "扩张",
+      "pinyin": "kuòzhāng",
+      "arti": "melakukan ekspansi",
+      "contoh": {
+        "hanzi": "这个帝国不断向外扩张。",
+        "pinyin": "Zhège dìguó búduàn xiàng wài kuòzhāng.",
+        "arti": "Kekaisaran ini terus berekspansi ke luar."
+      },
+      "audio": "kata/6269-5f20"
+    },
+    {
+      "hanzi": "滋生",
+      "pinyin": "zīshēng",
+      "arti": "berkembang biak; menimbulkan",
+      "contoh": {
+        "hanzi": "脏水容易滋生细菌。",
+        "pinyin": "Zāng shuǐ róngyì zīshēng xìjūn.",
+        "arti": "Air kotor mudah menjadi tempat bakteri berkembang."
+      }
+    },
+    {
+      "hanzi": "滋润",
+      "pinyin": "zīrùn",
+      "arti": "lembap; melembapkan",
+      "contoh": {
+        "hanzi": "雨水滋润了土地。",
+        "pinyin": "Yǔshuǐ zīrùn le tǔdì.",
+        "arti": "Air hujan melembapkan tanah."
+      }
+    },
+    {
+      "hanzi": "促成",
+      "pinyin": "cùchéng",
+      "arti": "membantu terwujudnya",
+      "contoh": {
+        "hanzi": "他促成了这次合作。",
+        "pinyin": "Tā cùchéng le zhè cì hézuò.",
+        "arti": "Dia membantu terwujudnya kerja sama ini."
+      }
+    },
+    {
+      "hanzi": "激活",
+      "pinyin": "jīhuó",
+      "arti": "mengaktifkan",
+      "contoh": {
+        "hanzi": "请先激活你的银行卡。",
+        "pinyin": "Qǐng xiān jīhuó nǐ de yínhángkǎ.",
+        "arti": "Aktifkan dulu kartu bankmu."
+      }
+    },
+    {
+      "hanzi": "深化",
+      "pinyin": "shēnhuà",
+      "arti": "memperdalam",
+      "contoh": {
+        "hanzi": "两国要深化合作。",
+        "pinyin": "Liǎng guó yào shēnhuà hézuò.",
+        "arti": "Kedua negara mau memperdalam kerja sama."
+      },
+      "audio": "kata/6df1-5316"
+    },
+    {
+      "hanzi": "强劲",
+      "pinyin": "qiángjìng",
+      "arti": "bertenaga; kencang",
+      "contoh": {
+        "hanzi": "今天的风很强劲。",
+        "pinyin": "Jīntiān de fēng hěn qiángjìng.",
+        "arti": "Angin hari ini kencang."
+      }
+    },
+    {
+      "hanzi": "雄厚",
+      "pinyin": "xiónghòu",
+      "arti": "kuat dan melimpah (modal)",
+      "contoh": {
+        "hanzi": "这家公司资金雄厚。",
+        "pinyin": "Zhè jiā gōngsī zījīn xiónghòu.",
+        "arti": "Perusahaan ini bermodal kuat."
+      },
+      "audio": "kata/96c4-539a"
+    },
+    {
+      "hanzi": "丰硕",
+      "pinyin": "fēngshuò",
+      "arti": "berlimpah (hasil)",
+      "contoh": {
+        "hanzi": "研究取得了丰硕的成果。",
+        "pinyin": "Yánjiū qǔdé le fēngshuò de chéngguǒ.",
+        "arti": "Penelitian memperoleh hasil berlimpah."
+      }
+    },
+    {
+      "hanzi": "丰厚",
+      "pinyin": "fēnghòu",
+      "arti": "besar (imbalan)",
+      "contoh": {
+        "hanzi": "他得到了丰厚的奖金。",
+        "pinyin": "Tā dédào le fēnghòu de jiǎngjīn.",
+        "arti": "Dia mendapat bonus besar."
+      }
+    },
+    {
+      "hanzi": "充裕",
+      "pinyin": "chōngyù",
+      "arti": "berkecukupan (waktu, uang)",
+      "contoh": {
+        "hanzi": "我们的时间很充裕。",
+        "pinyin": "Wǒmen de shíjiān hěn chōngyù.",
+        "arti": "Waktu kita lebih dari cukup."
+      }
+    },
+    {
+      "hanzi": "充沛",
+      "pinyin": "chōngpèi",
+      "arti": "penuh (tenaga, curah hujan)",
+      "contoh": {
+        "hanzi": "这里雨水充沛。",
+        "pinyin": "Zhèlǐ yǔshuǐ chōngpèi.",
+        "arti": "Curah hujan di sini melimpah."
+      },
+      "audio": "kata/5145-6c9b"
+    },
+    {
+      "hanzi": "奏效",
+      "pinyin": "zòuxiào",
+      "arti": "manjur; berhasil",
+      "contoh": {
+        "hanzi": "这个办法终于奏效了。",
+        "pinyin": "Zhège bànfǎ zhōngyú zòuxiào le.",
+        "arti": "Cara ini akhirnya berhasil."
+      }
+    },
+    {
+      "hanzi": "见效",
+      "pinyin": "jiànxiào",
+      "arti": "terasa khasiatnya",
+      "contoh": {
+        "hanzi": "这种药见效很快。",
+        "pinyin": "Zhè zhǒng yào jiànxiào hěn kuài.",
+        "arti": "Khasiat obat ini cepat terasa."
+      },
+      "audio": "kata/89c1-6548"
+    },
+    {
+      "hanzi": "富含",
+      "pinyin": "fùhán",
+      "arti": "kaya akan (kandungan)",
+      "contoh": {
+        "hanzi": "橘子富含维生素。",
+        "pinyin": "Júzi fùhán wéishēngsù.",
+        "arti": "Jeruk kaya akan vitamin."
+      }
+    },
+    {
+      "hanzi": "提速",
+      "pinyin": "tísù",
+      "arti": "menambah kecepatan",
+      "contoh": {
+        "hanzi": "火车又提速了。",
+        "pinyin": "Huǒchē yòu tísù le.",
+        "arti": "Kereta menambah kecepatan lagi."
+      }
+    },
+    {
+      "hanzi": "新生",
+      "pinyin": "xīnshēng",
+      "arti": "siswa baru; kelahiran baru",
+      "contoh": {
+        "hanzi": "大学今天欢迎新生。",
+        "pinyin": "Dàxué jīntiān huānyíng xīnshēng.",
+        "arti": "Universitas menyambut mahasiswa baru hari ini."
+      },
+      "audio": "kata/65b0-751f"
+    },
+    {
+      "hanzi": "新式",
+      "pinyin": "xīnshì",
+      "arti": "bergaya baru; model baru",
+      "contoh": {
+        "hanzi": "这是一台新式洗衣机。",
+        "pinyin": "Zhè shì yì tái xīnshì xǐyījī.",
+        "arti": "Ini mesin cuci model baru."
+      },
+      "audio": "kata/65b0-5f0f"
+    },
+    {
+      "hanzi": "新潮",
+      "pinyin": "xīncháo",
+      "arti": "modis mengikuti tren",
+      "contoh": {
+        "hanzi": "她的衣服很新潮。",
+        "pinyin": "Tā de yīfu hěn xīncháo.",
+        "arti": "Bajunya mengikuti tren."
+      }
+    },
+    {
+      "hanzi": "转化",
+      "pinyin": "zhuǎnhuà",
+      "arti": "berubah menjadi bentuk lain",
+      "contoh": {
+        "hanzi": "水可以转化成冰。",
+        "pinyin": "Shuǐ kěyǐ zhuǎnhuà chéng bīng.",
+        "arti": "Air bisa berubah menjadi es."
+      },
+      "audio": "kata/8f6c-5316"
+    },
+    {
+      "hanzi": "扎根",
+      "pinyin": "zhāgēn",
+      "arti": "berakar; menetap",
+      "contoh": {
+        "hanzi": "他决定在农村扎根。",
+        "pinyin": "Tā juédìng zài nóngcūn zhāgēn.",
+        "arti": "Dia memutuskan menetap di desa."
+      }
+    },
+    {
+      "hanzi": "萌发",
+      "pinyin": "méngfā",
+      "arti": "bertunas; timbul (gagasan)",
+      "contoh": {
+        "hanzi": "春天，种子开始萌发。",
+        "pinyin": "Chūntiān, zhǒngzi kāishǐ méngfā.",
+        "arti": "Pada musim semi, benih mulai bertunas."
+      }
+    },
+    {
+      "hanzi": "稠密",
+      "pinyin": "chóumì",
+      "arti": "padat (penduduk)",
+      "contoh": {
+        "hanzi": "这座城市人口稠密。",
+        "pinyin": "Zhè zuò chéngshì rénkǒu chóumì.",
+        "arti": "Kota ini padat penduduknya."
+      },
+      "audio": "kata/7a20-5bc6"
+    }
+  ]
+}

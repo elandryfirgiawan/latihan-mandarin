@@ -1,0 +1,367 @@
+{
+  "id": "badan-pulih",
+  "judul": "Badan yang pulih",
+  "ringkasan": "Diagnosis, luka, dan tanda hidup.",
+  "tataBahasa": [
+    {
+      "judul": "Kembali normal dengan 过来",
+      "pola": "kata kerja + 过来",
+      "isi": "过来 berarti kembali ke keadaan semula yang normal, misalnya sadar, pulih, atau membetulkan kebiasaan.",
+      "contoh": [
+        {
+          "hanzi": "病人醒过来了。",
+          "pinyin": "Bìngrén xǐng guòlái le.",
+          "arti": "Pasien sudah sadar kembali."
+        },
+        {
+          "hanzi": "请把这个字改过来。",
+          "pinyin": "Qǐng bǎ zhège zì gǎi guòlái.",
+          "arti": "Tolong betulkan huruf ini."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "确诊",
+      "pinyin": "quèzhěn",
+      "arti": "didiagnosis pasti",
+      "contoh": {
+        "hanzi": "他昨天被确诊了。",
+        "pinyin": "Tā zuótiān bèi quèzhěn le.",
+        "arti": "Kemarin dia dipastikan terkena penyakit itu."
+      }
+    },
+    {
+      "hanzi": "医务",
+      "pinyin": "yīwù",
+      "arti": "urusan medis",
+      "contoh": {
+        "hanzi": "学校有一个医务室。",
+        "pinyin": "Xuéxiào yǒu yí gè yīwù shì.",
+        "arti": "Sekolah punya ruang kesehatan."
+      },
+      "audio": "kata/533b-52a1"
+    },
+    {
+      "hanzi": "护理",
+      "pinyin": "hùlǐ",
+      "arti": "merawat (pasien)",
+      "contoh": {
+        "hanzi": "她护理病人很细心。",
+        "pinyin": "Tā hùlǐ bìngrén hěn xìxīn.",
+        "arti": "Dia merawat pasien dengan teliti."
+      }
+    },
+    {
+      "hanzi": "穴位",
+      "pinyin": "xuéwèi",
+      "arti": "titik akupunktur",
+      "contoh": {
+        "hanzi": "按这个穴位可以止疼。",
+        "pinyin": "Àn zhège xuéwèi kěyǐ zhǐténg.",
+        "arti": "Menekan titik akupunktur ini bisa meredakan nyeri."
+      }
+    },
+    {
+      "hanzi": "血脉",
+      "pinyin": "xuèmài",
+      "arti": "garis darah; pembuluh darah",
+      "contoh": {
+        "hanzi": "他们有同样的血脉。",
+        "pinyin": "Tāmen yǒu tóngyàng de xuèmài.",
+        "arti": "Mereka punya garis darah yang sama."
+      }
+    },
+    {
+      "hanzi": "血缘",
+      "pinyin": "xuèyuán",
+      "arti": "hubungan darah",
+      "contoh": {
+        "hanzi": "他们没有血缘关系。",
+        "pinyin": "Tāmen méi yǒu xuèyuán guānxì.",
+        "arti": "Mereka tidak punya hubungan darah."
+      }
+    },
+    {
+      "hanzi": "隔离",
+      "pinyin": "gélí",
+      "arti": "isolasi; mengisolasi",
+      "contoh": {
+        "hanzi": "病人需要隔离七天。",
+        "pinyin": "Bìngrén xūyào gélí qī tiān.",
+        "arti": "Pasien perlu diisolasi tujuh hari."
+      },
+      "audio": "kata/9694-79bb"
+    },
+    {
+      "hanzi": "兴奋剂",
+      "pinyin": "xīngfènjì",
+      "arti": "doping; stimulan",
+      "contoh": {
+        "hanzi": "运动员不能用兴奋剂。",
+        "pinyin": "Yùndòngyuán bùnéng yòng xīngfènjì.",
+        "arti": "Atlet tidak boleh memakai doping."
+      }
+    },
+    {
+      "hanzi": "流血",
+      "pinyin": "liúxuè",
+      "arti": "berdarah",
+      "contoh": {
+        "hanzi": "你的手在流血。",
+        "pinyin": "Nǐ de shǒu zài liúxuè.",
+        "arti": "Tanganmu berdarah."
+      }
+    },
+    {
+      "hanzi": "鲜血",
+      "pinyin": "xiānxuè",
+      "arti": "darah segar",
+      "contoh": {
+        "hanzi": "他的衣服上都是鲜血。",
+        "pinyin": "Tā de yīfu shang dōu shì xiānxuè.",
+        "arti": "Bajunya penuh darah."
+      },
+      "audio": "kata/9c9c-8840"
+    },
+    {
+      "hanzi": "脉搏",
+      "pinyin": "màibó",
+      "arti": "denyut nadi",
+      "contoh": {
+        "hanzi": "医生在测他的脉搏。",
+        "pinyin": "Yīshēng zài cè tā de màibó.",
+        "arti": "Dokter sedang mengukur denyut nadinya."
+      },
+      "audio": "kata/8109-640f"
+    },
+    {
+      "hanzi": "触觉",
+      "pinyin": "chùjué",
+      "arti": "indra peraba",
+      "contoh": {
+        "hanzi": "盲人的触觉很灵敏。",
+        "pinyin": "Mángrén de chùjué hěn língmǐn.",
+        "arti": "Indra peraba orang buta sangat peka."
+      }
+    },
+    {
+      "hanzi": "嗅觉",
+      "pinyin": "xiùjué",
+      "arti": "indra penciuman",
+      "contoh": {
+        "hanzi": "狗的嗅觉特别好。",
+        "pinyin": "Gǒu de xiùjué tèbié hǎo.",
+        "arti": "Penciuman anjing sangat tajam."
+      }
+    },
+    {
+      "hanzi": "直觉",
+      "pinyin": "zhíjué",
+      "arti": "intuisi",
+      "contoh": {
+        "hanzi": "我相信自己的直觉。",
+        "pinyin": "Wǒ xiāngxìn zìjǐ de zhíjué.",
+        "arti": "Saya percaya intuisi saya."
+      }
+    },
+    {
+      "hanzi": "唾液",
+      "pinyin": "tuòyè",
+      "arti": "air liur",
+      "contoh": {
+        "hanzi": "唾液可以帮助消化。",
+        "pinyin": "Tuòyè kěyǐ bāngzhù xiāohuà.",
+        "arti": "Air liur membantu pencernaan."
+      }
+    },
+    {
+      "hanzi": "性命",
+      "pinyin": "xìngmìng",
+      "arti": "nyawa",
+      "contoh": {
+        "hanzi": "他救了我的性命。",
+        "pinyin": "Tā jiù le wǒ de xìngmìng.",
+        "arti": "Dia menyelamatkan nyawa saya."
+      },
+      "audio": "kata/6027-547d"
+    },
+    {
+      "hanzi": "生命线",
+      "pinyin": "shēngmìngxiàn",
+      "arti": "urat nadi kehidupan",
+      "contoh": {
+        "hanzi": "这条河是城市的生命线。",
+        "pinyin": "Zhè tiáo hé shì chéngshì de shēngmìngxiàn.",
+        "arti": "Sungai ini urat nadi kota."
+      }
+    },
+    {
+      "hanzi": "精神病",
+      "pinyin": "jīngshénbìng",
+      "arti": "penyakit jiwa",
+      "contoh": {
+        "hanzi": "精神病也可以治好。",
+        "pinyin": "Jīngshénbìng yě kěyǐ zhì hǎo.",
+        "arti": "Penyakit jiwa juga bisa disembuhkan."
+      }
+    },
+    {
+      "hanzi": "窒息",
+      "pinyin": "zhìxī",
+      "arti": "sesak tak bisa bernapas",
+      "contoh": {
+        "hanzi": "烟让他差点儿窒息。",
+        "pinyin": "Yān ràng tā chàdiǎnr zhìxī.",
+        "arti": "Asap hampir membuatnya tak bisa bernapas."
+      }
+    },
+    {
+      "hanzi": "致命",
+      "pinyin": "zhìmìng",
+      "arti": "mematikan",
+      "contoh": {
+        "hanzi": "这种毒是致命的。",
+        "pinyin": "Zhè zhǒng dú shì zhìmìng de.",
+        "arti": "Racun ini mematikan."
+      }
+    },
+    {
+      "hanzi": "慢性",
+      "pinyin": "mànxìng",
+      "arti": "kronis",
+      "contoh": {
+        "hanzi": "他有慢性胃病。",
+        "pinyin": "Tā yǒu mànxìng wèibìng.",
+        "arti": "Dia menderita sakit maag kronis."
+      },
+      "audio": "kata/6162-6027"
+    },
+    {
+      "hanzi": "急性",
+      "pinyin": "jíxìng",
+      "arti": "akut",
+      "contoh": {
+        "hanzi": "这是急性病，要马上治。",
+        "pinyin": "Zhè shì jíxìng bìng, yào mǎshàng zhì.",
+        "arti": "Ini penyakit akut, harus segera diobati."
+      }
+    },
+    {
+      "hanzi": "良性",
+      "pinyin": "liángxìng",
+      "arti": "jinak; bersifat baik",
+      "contoh": {
+        "hanzi": "检查结果是良性的。",
+        "pinyin": "Jiǎnchá jiéguǒ shì liángxìng de.",
+        "arti": "Hasil pemeriksaannya jinak."
+      }
+    },
+    {
+      "hanzi": "恶性",
+      "pinyin": "èxìng",
+      "arti": "ganas; bersifat buruk",
+      "contoh": {
+        "hanzi": "两家店在恶性竞争。",
+        "pinyin": "Liǎng jiā diàn zài èxìng jìngzhēng.",
+        "arti": "Kedua toko bersaing secara tidak sehat."
+      },
+      "audio": "kata/6076-6027"
+    },
+    {
+      "hanzi": "复发",
+      "pinyin": "fùfā",
+      "arti": "kambuh",
+      "contoh": {
+        "hanzi": "他的病又复发了。",
+        "pinyin": "Tā de bìng yòu fùfā le.",
+        "arti": "Penyakitnya kambuh lagi."
+      }
+    },
+    {
+      "hanzi": "复原",
+      "pinyin": "fùyuán",
+      "arti": "pulih seperti semula",
+      "contoh": {
+        "hanzi": "手术后他很快就复原了。",
+        "pinyin": "Shǒushù hòu tā hěn kuài jiù fùyuán le.",
+        "arti": "Setelah operasi dia cepat pulih."
+      }
+    },
+    {
+      "hanzi": "根治",
+      "pinyin": "gēnzhì",
+      "arti": "menyembuhkan sampai tuntas",
+      "contoh": {
+        "hanzi": "这种病很难根治。",
+        "pinyin": "Zhè zhǒng bìng hěn nán gēnzhì.",
+        "arti": "Penyakit ini sulit sembuh tuntas."
+      }
+    },
+    {
+      "hanzi": "苏醒",
+      "pinyin": "sūxǐng",
+      "arti": "siuman",
+      "contoh": {
+        "hanzi": "病人今天早上苏醒了。",
+        "pinyin": "Bìngrén jīntiān zǎoshang sūxǐng le.",
+        "arti": "Pasien siuman pagi ini."
+      },
+      "audio": "kata/82cf-9192"
+    },
+    {
+      "hanzi": "呻吟",
+      "pinyin": "shēnyín",
+      "arti": "merintih",
+      "contoh": {
+        "hanzi": "他疼得不停地呻吟。",
+        "pinyin": "Tā téng de bùtíng de shēnyín.",
+        "arti": "Dia terus merintih kesakitan."
+      },
+      "audio": "kata/547b-541f"
+    },
+    {
+      "hanzi": "气色",
+      "pinyin": "qìsè",
+      "arti": "rona wajah",
+      "contoh": {
+        "hanzi": "你今天气色很好。",
+        "pinyin": "Nǐ jīntiān qìsè hěn hǎo.",
+        "arti": "Wajahmu segar hari ini."
+      }
+    },
+    {
+      "hanzi": "保养",
+      "pinyin": "bǎoyǎng",
+      "arti": "perawatan (kulit, mesin)",
+      "contoh": {
+        "hanzi": "车要定期保养。",
+        "pinyin": "Chē yào dìngqī bǎoyǎng.",
+        "arti": "Mobil harus dirawat berkala."
+      },
+      "audio": "kata/4fdd-517b"
+    },
+    {
+      "hanzi": "瘟疫",
+      "pinyin": "wēnyì",
+      "arti": "wabah penyakit",
+      "contoh": {
+        "hanzi": "古代有很多人死于瘟疫。",
+        "pinyin": "Gǔdài yǒu hěn duō rén sǐ yú wēnyì.",
+        "arti": "Pada zaman kuno banyak orang mati karena wabah."
+      },
+      "audio": "kata/761f-75ab"
+    },
+    {
+      "hanzi": "创伤",
+      "pinyin": "chuāngshāng",
+      "arti": "luka; trauma",
+      "contoh": {
+        "hanzi": "战争给他留下了创伤。",
+        "pinyin": "Zhànzhēng gěi tā liú xià le chuāngshāng.",
+        "arti": "Perang meninggalkan luka padanya."
+      }
+    }
+  ]
+}

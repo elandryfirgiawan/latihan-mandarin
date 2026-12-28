@@ -1,0 +1,368 @@
+{
+  "id": "perubahan-kebijakan",
+  "judul": "Perubahan dan kebijakan",
+  "ringkasan": "Mengubah aturan, menjalankan, dan membatalkan.",
+  "tataBahasa": [
+    {
+      "judul": "Diubah menjadi dengan 改成 dan 改到",
+      "pola": "改 + 成 + bentuk baru, 改 + 到 + waktu baru",
+      "isi": "改成 menyebut hasil perubahan, sedangkan 改到 menyebut waktu atau tempat yang baru.",
+      "contoh": [
+        {
+          "hanzi": "会议改到明天了。",
+          "pinyin": "Huìyì gǎi dào míngtiān le.",
+          "arti": "Rapatnya diubah menjadi besok."
+        },
+        {
+          "hanzi": "他把房间改成了书房。",
+          "pinyin": "Tā bǎ fángjiān gǎi chéng le shūfáng.",
+          "arti": "Dia mengubah kamar menjadi ruang baca."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "变革",
+      "pinyin": "biàngé",
+      "arti": "perubahan besar; mereformasi",
+      "contoh": {
+        "hanzi": "科技带来了社会变革。",
+        "pinyin": "Kējì dàilái le shèhuì biàngé.",
+        "arti": "Teknologi membawa perubahan besar dalam masyarakat."
+      },
+      "audio": "kata/53d8-9769"
+    },
+    {
+      "hanzi": "革新",
+      "pinyin": "géxīn",
+      "arti": "pembaruan (teknik, cara)",
+      "contoh": {
+        "hanzi": "工厂进行了技术革新。",
+        "pinyin": "Gōngchǎng jìnxíng le jìshù géxīn.",
+        "arti": "Pabrik melakukan pembaruan teknologi."
+      },
+      "audio": "kata/9769-65b0"
+    },
+    {
+      "hanzi": "改良",
+      "pinyin": "gǎiliáng",
+      "arti": "memperbaiki mutu; menyempurnakan",
+      "contoh": {
+        "hanzi": "他们改良了水稻的品种。",
+        "pinyin": "Tāmen gǎiliáng le shuǐdào de pǐnzhǒng.",
+        "arti": "Mereka menyempurnakan varietas padi."
+      },
+      "audio": "kata/6539-826f"
+    },
+    {
+      "hanzi": "改动",
+      "pinyin": "gǎidòng",
+      "arti": "mengubah sebagian; suntingan",
+      "contoh": {
+        "hanzi": "这篇文章需要一些改动。",
+        "pinyin": "Zhè piān wénzhāng xūyào yìxiē gǎidòng.",
+        "arti": "Artikel ini perlu sedikit suntingan."
+      }
+    },
+    {
+      "hanzi": "改版",
+      "pinyin": "gǎibǎn",
+      "arti": "menerbitkan versi baru",
+      "contoh": {
+        "hanzi": "我们的网站改版了。",
+        "pinyin": "Wǒmen de wǎngzhàn gǎibǎn le.",
+        "arti": "Situs kami tampil dengan versi baru."
+      }
+    },
+    {
+      "hanzi": "改装",
+      "pinyin": "gǎizhuāng",
+      "arti": "memodifikasi",
+      "contoh": {
+        "hanzi": "他把旧车改装成了房车。",
+        "pinyin": "Tā bǎ jiù chē gǎizhuāng chéng le fángchē.",
+        "arti": "Dia memodifikasi mobil lama menjadi mobil rumah."
+      }
+    },
+    {
+      "hanzi": "变更",
+      "pinyin": "biàngēng",
+      "arti": "perubahan resmi (jadwal, alamat)",
+      "contoh": {
+        "hanzi": "地址变更要通知银行。",
+        "pinyin": "Dìzhǐ biàngēng yào tōngzhī yínháng.",
+        "arti": "Perubahan alamat harus diberitahukan ke bank."
+      },
+      "audio": "kata/53d8-66f4"
+    },
+    {
+      "hanzi": "更改",
+      "pinyin": "gēnggǎi",
+      "arti": "mengganti (jadwal, isi)",
+      "contoh": {
+        "hanzi": "会议时间已经更改。",
+        "pinyin": "Huìyì shíjiān yǐjīng gēnggǎi.",
+        "arti": "Waktu rapat sudah diganti."
+      },
+      "audio": "kata/66f4-6539"
+    },
+    {
+      "hanzi": "更正",
+      "pinyin": "gēngzhèng",
+      "arti": "meralat",
+      "contoh": {
+        "hanzi": "报纸更正了昨天的错误。",
+        "pinyin": "Bàozhǐ gēngzhèng le zuótiān de cuòwù.",
+        "arti": "Koran meralat kesalahan kemarin."
+      },
+      "audio": "kata/66f4-6b63"
+    },
+    {
+      "hanzi": "整顿",
+      "pinyin": "zhěngdùn",
+      "arti": "menertibkan",
+      "contoh": {
+        "hanzi": "学校要整顿纪律。",
+        "pinyin": "Xuéxiào yào zhěngdùn jìlǜ.",
+        "arti": "Sekolah hendak menertibkan disiplin."
+      },
+      "audio": "kata/6574-987f"
+    },
+    {
+      "hanzi": "整治",
+      "pinyin": "zhěngzhì",
+      "arti": "membenahi (lingkungan, masalah)",
+      "contoh": {
+        "hanzi": "城市整治了这条河。",
+        "pinyin": "Chéngshì zhěngzhì le zhè tiáo hé.",
+        "arti": "Kota membenahi sungai ini."
+      }
+    },
+    {
+      "hanzi": "整合",
+      "pinyin": "zhěnghé",
+      "arti": "menyatukan sumber daya",
+      "contoh": {
+        "hanzi": "公司整合了两个部门。",
+        "pinyin": "Gōngsī zhěnghé le liǎng gè bùmén.",
+        "arti": "Perusahaan menyatukan dua bagian."
+      }
+    },
+    {
+      "hanzi": "颁布",
+      "pinyin": "bānbù",
+      "arti": "mengundangkan",
+      "contoh": {
+        "hanzi": "国家颁布了新法律。",
+        "pinyin": "Guójiā bānbù le xīn fǎlǜ.",
+        "arti": "Negara mengundangkan undang-undang baru."
+      },
+      "audio": "kata/9881-5e03"
+    },
+    {
+      "hanzi": "出台",
+      "pinyin": "chūtái",
+      "arti": "dikeluarkan (kebijakan)",
+      "contoh": {
+        "hanzi": "新政策下个月出台。",
+        "pinyin": "Xīn zhèngcè xià gè yuè chūtái.",
+        "arti": "Kebijakan baru dikeluarkan bulan depan."
+      }
+    },
+    {
+      "hanzi": "施行",
+      "pinyin": "shīxíng",
+      "arti": "memberlakukan",
+      "contoh": {
+        "hanzi": "新规定从今天起施行。",
+        "pinyin": "Xīn guīdìng cóng jīntiān qǐ shīxíng.",
+        "arti": "Aturan baru diberlakukan mulai hari ini."
+      },
+      "audio": "kata/65bd-884c"
+    },
+    {
+      "hanzi": "试行",
+      "pinyin": "shìxíng",
+      "arti": "menjalankan sebagai percobaan",
+      "contoh": {
+        "hanzi": "这个办法先试行一年。",
+        "pinyin": "Zhège bànfǎ xiān shìxíng yì nián.",
+        "arti": "Cara ini dicoba dulu setahun."
+      },
+      "audio": "kata/8bd5-884c"
+    },
+    {
+      "hanzi": "试点",
+      "pinyin": "shìdiǎn",
+      "arti": "proyek percontohan",
+      "contoh": {
+        "hanzi": "我们学校是试点学校。",
+        "pinyin": "Wǒmen xuéxiào shì shìdiǎn xuéxiào.",
+        "arti": "Sekolah kami adalah sekolah percontohan."
+      }
+    },
+    {
+      "hanzi": "贯彻",
+      "pinyin": "guànchè",
+      "arti": "melaksanakan sepenuhnya",
+      "contoh": {
+        "hanzi": "大家要贯彻会议的精神。",
+        "pinyin": "Dàjiā yào guànchè huìyì de jīngshen.",
+        "arti": "Semua harus melaksanakan semangat rapat."
+      },
+      "audio": "kata/8d2f-5f7b"
+    },
+    {
+      "hanzi": "落实",
+      "pinyin": "luòshí",
+      "arti": "mewujudkan; memastikan terlaksana",
+      "contoh": {
+        "hanzi": "计划还没落实。",
+        "pinyin": "Jìhuà hái méi luòshí.",
+        "arti": "Rencananya belum terwujud."
+      },
+      "audio": "kata/843d-5b9e"
+    },
+    {
+      "hanzi": "现行",
+      "pinyin": "xiànxíng",
+      "arti": "yang berlaku sekarang",
+      "contoh": {
+        "hanzi": "这是现行的法律。",
+        "pinyin": "Zhè shì xiànxíng de fǎlǜ.",
+        "arti": "Ini hukum yang berlaku sekarang."
+      },
+      "audio": "kata/73b0-884c"
+    },
+    {
+      "hanzi": "废除",
+      "pinyin": "fèichú",
+      "arti": "menghapus (sistem, hukum)",
+      "contoh": {
+        "hanzi": "这条规定早就废除了。",
+        "pinyin": "Zhè tiáo guīdìng zǎojiù fèichú le.",
+        "arti": "Aturan ini sudah lama dihapus."
+      },
+      "audio": "kata/5e9f-9664"
+    },
+    {
+      "hanzi": "废",
+      "pinyin": "fèi",
+      "arti": "tidak terpakai; bekas",
+      "contoh": {
+        "hanzi": "废纸可以卖钱。",
+        "pinyin": "Fèi zhǐ kěyǐ mài qián.",
+        "arti": "Kertas bekas bisa dijual."
+      },
+      "audio": "suku/fei4"
+    },
+    {
+      "hanzi": "生效",
+      "pinyin": "shēngxiào",
+      "arti": "mulai berlaku",
+      "contoh": {
+        "hanzi": "合同签字后生效。",
+        "pinyin": "Hétóng qiānzì hòu shēngxiào.",
+        "arti": "Kontrak berlaku setelah ditandatangani."
+      },
+      "audio": "kata/751f-6548"
+    },
+    {
+      "hanzi": "失效",
+      "pinyin": "shīxiào",
+      "arti": "tidak berlaku lagi",
+      "contoh": {
+        "hanzi": "这张卡已经失效了。",
+        "pinyin": "Zhè zhāng kǎ yǐjīng shīxiào le.",
+        "arti": "Kartu ini sudah tidak berlaku."
+      },
+      "audio": "kata/5931-6548"
+    },
+    {
+      "hanzi": "方针",
+      "pinyin": "fāngzhēn",
+      "arti": "garis haluan",
+      "contoh": {
+        "hanzi": "公司的方针没有变。",
+        "pinyin": "Gōngsī de fāngzhēn méi yǒu biàn.",
+        "arti": "Garis haluan perusahaan tidak berubah."
+      },
+      "audio": "kata/65b9-9488"
+    },
+    {
+      "hanzi": "对策",
+      "pinyin": "duìcè",
+      "arti": "langkah penanggulangan",
+      "contoh": {
+        "hanzi": "我们要赶快想对策。",
+        "pinyin": "Wǒmen yào gǎnkuài xiǎng duìcè.",
+        "arti": "Kita harus segera memikirkan langkahnya."
+      },
+      "audio": "kata/5bf9-7b56"
+    },
+    {
+      "hanzi": "举措",
+      "pinyin": "jǔcuò",
+      "arti": "tindakan; langkah kebijakan",
+      "contoh": {
+        "hanzi": "这是一个重要的举措。",
+        "pinyin": "Zhè shì yí gè zhòngyào de jǔcuò.",
+        "arti": "Ini langkah yang penting."
+      }
+    },
+    {
+      "hanzi": "实况",
+      "pinyin": "shíkuàng",
+      "arti": "keadaan langsung; siaran langsung",
+      "contoh": {
+        "hanzi": "电视在播比赛实况。",
+        "pinyin": "Diànshì zài bō bǐsài shíkuàng.",
+        "arti": "Televisi menayangkan pertandingan secara langsung."
+      },
+      "audio": "kata/5b9e-51b5"
+    },
+    {
+      "hanzi": "推翻",
+      "pinyin": "tuīfān",
+      "arti": "menggulingkan",
+      "contoh": {
+        "hanzi": "他们推翻了旧政权。",
+        "pinyin": "Tāmen tuīfān le jiù zhèngquán.",
+        "arti": "Mereka menggulingkan rezim lama."
+      },
+      "audio": "kata/63a8-7ffb"
+    },
+    {
+      "hanzi": "转型",
+      "pinyin": "zhuǎnxíng",
+      "arti": "beralih corak (usaha, ekonomi)",
+      "contoh": {
+        "hanzi": "工厂正在转型。",
+        "pinyin": "Gōngchǎng zhèngzài zhuǎnxíng.",
+        "arti": "Pabrik sedang beralih corak usaha."
+      }
+    },
+    {
+      "hanzi": "转折",
+      "pinyin": "zhuǎnzhé",
+      "arti": "perubahan arah; belokan",
+      "contoh": {
+        "hanzi": "故事到这里有了转折。",
+        "pinyin": "Gùshi dào zhèlǐ yǒu le zhuǎnzhé.",
+        "arti": "Di sini cerita berubah arah."
+      },
+      "audio": "kata/8f6c-6298"
+    },
+    {
+      "hanzi": "转折点",
+      "pinyin": "zhuǎnzhédiǎn",
+      "arti": "titik balik",
+      "contoh": {
+        "hanzi": "那年是他人生的转折点。",
+        "pinyin": "Nà nián shì tā rénshēng de zhuǎnzhédiǎn.",
+        "arti": "Tahun itu titik balik hidupnya."
+      }
+    }
+  ]
+}

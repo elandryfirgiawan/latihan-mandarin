@@ -1,0 +1,358 @@
+{
+  "id": "kelola-usaha",
+  "judul": "Mengelola usaha",
+  "ringkasan": "Kontrak kerja, persediaan, dan tenaga.",
+  "tataBahasa": [
+    {
+      "judul": "Selain itu dengan 此外",
+      "pola": "kalimat，此外 (+ 还) + tambahan",
+      "isi": "此外 menambahkan keterangan dalam gaya tulis atau resmi. Dalam percakapan dipakai 另外.",
+      "contoh": [
+        {
+          "hanzi": "房租很贵，此外还要交水电费。",
+          "pinyin": "Fángzū hěn guì, cǐwài hái yào jiāo shuǐdiàn fèi.",
+          "arti": "Sewanya mahal, selain itu harus membayar air dan listrik."
+        },
+        {
+          "hanzi": "他会英语，此外还会日语。",
+          "pinyin": "Tā huì Yīngyǔ, cǐwài hái huì Rìyǔ.",
+          "arti": "Dia bisa bahasa Inggris, selain itu juga bahasa Jepang."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "承包",
+      "pinyin": "chéngbāo",
+      "arti": "memborong pekerjaan",
+      "contoh": {
+        "hanzi": "他承包了一块果园。",
+        "pinyin": "Tā chéngbāo le yí kuài guǒyuán.",
+        "arti": "Dia memborong pengelolaan sebuah kebun buah."
+      },
+      "audio": "kata/627f-5305"
+    },
+    {
+      "hanzi": "承接",
+      "pinyin": "chéngjiē",
+      "arti": "menerima pesanan kerja",
+      "contoh": {
+        "hanzi": "公司承接各种设计。",
+        "pinyin": "Gōngsī chéngjiē gè zhǒng shèjì.",
+        "arti": "Perusahaan menerima berbagai pekerjaan desain."
+      }
+    },
+    {
+      "hanzi": "出厂",
+      "pinyin": "chūchǎng",
+      "arti": "keluar dari pabrik",
+      "contoh": {
+        "hanzi": "这批车明天出厂。",
+        "pinyin": "Zhè pī chē míngtiān chūchǎng.",
+        "arti": "Mobil-mobil ini keluar dari pabrik besok."
+      }
+    },
+    {
+      "hanzi": "担保",
+      "pinyin": "dānbǎo",
+      "arti": "menjamin (utang, orang)",
+      "contoh": {
+        "hanzi": "银行要有人担保才借钱。",
+        "pinyin": "Yínháng yào yǒu rén dānbǎo cái jiè qián.",
+        "arti": "Bank baru meminjamkan uang kalau ada penjamin."
+      },
+      "audio": "kata/62c5-4fdd"
+    },
+    {
+      "hanzi": "审计",
+      "pinyin": "shěnjì",
+      "arti": "audit",
+      "contoh": {
+        "hanzi": "公司每年要做审计。",
+        "pinyin": "Gōngsī měinián yào zuò shěnjì.",
+        "arti": "Perusahaan harus diaudit setiap tahun."
+      }
+    },
+    {
+      "hanzi": "造价",
+      "pinyin": "zàojià",
+      "arti": "biaya pembuatan",
+      "contoh": {
+        "hanzi": "这座桥的造价是两亿。",
+        "pinyin": "Zhè zuò qiáo de zàojià shì liǎngyì.",
+        "arti": "Biaya pembangunan jembatan ini dua ratus juta."
+      },
+      "audio": "kata/9020-4ef7"
+    },
+    {
+      "hanzi": "价位",
+      "pinyin": "jiàwèi",
+      "arti": "kisaran harga",
+      "contoh": {
+        "hanzi": "你想买什么价位的手机？",
+        "pinyin": "Nǐ xiǎng mǎi shénme jiàwèi de shǒujī?",
+        "arti": "Kamu mau beli ponsel di kisaran harga berapa?"
+      }
+    },
+    {
+      "hanzi": "值钱",
+      "pinyin": "zhíqián",
+      "arti": "bernilai mahal",
+      "contoh": {
+        "hanzi": "这张旧邮票很值钱。",
+        "pinyin": "Zhè zhāng jiù yóupiào hěn zhíqián.",
+        "arti": "Prangko lama ini bernilai mahal."
+      }
+    },
+    {
+      "hanzi": "紧缺",
+      "pinyin": "jǐnquē",
+      "arti": "langka karena permintaan tinggi",
+      "contoh": {
+        "hanzi": "医院里药品紧缺。",
+        "pinyin": "Yīyuàn li yàopǐn jǐnquē.",
+        "arti": "Obat di rumah sakit langka."
+      }
+    },
+    {
+      "hanzi": "加盟",
+      "pinyin": "jiāméng",
+      "arti": "bergabung sebagai waralaba",
+      "contoh": {
+        "hanzi": "他加盟了一家咖啡店。",
+        "pinyin": "Tā jiāméng le yì jiā kāfēidiàn.",
+        "arti": "Dia membuka waralaba kedai kopi."
+      }
+    },
+    {
+      "hanzi": "运作",
+      "pinyin": "yùnzuò",
+      "arti": "menjalankan; berjalan (organisasi)",
+      "contoh": {
+        "hanzi": "公司运作得很正常。",
+        "pinyin": "Gōngsī yùnzuò de hěn zhèngcháng.",
+        "arti": "Perusahaan berjalan normal."
+      }
+    },
+    {
+      "hanzi": "活期",
+      "pinyin": "huóqī",
+      "arti": "bebas ditarik (tabungan)",
+      "contoh": {
+        "hanzi": "我有一个活期账户。",
+        "pinyin": "Wǒ yǒu yí gè huóqī zhànghù.",
+        "arti": "Saya punya rekening tabungan biasa."
+      }
+    },
+    {
+      "hanzi": "基金会",
+      "pinyin": "jījīnhuì",
+      "arti": "yayasan dana",
+      "contoh": {
+        "hanzi": "这个基金会帮助穷学生。",
+        "pinyin": "Zhège jījīnhuì bāngzhù qióng xuésheng.",
+        "arti": "Yayasan ini membantu siswa miskin."
+      }
+    },
+    {
+      "hanzi": "公用",
+      "pinyin": "gōngyòng",
+      "arti": "untuk pemakaian bersama",
+      "contoh": {
+        "hanzi": "这是公用的厨房。",
+        "pinyin": "Zhè shì gōngyòng de chúfáng.",
+        "arti": "Ini dapur bersama."
+      },
+      "audio": "kata/516c-7528"
+    },
+    {
+      "hanzi": "征收",
+      "pinyin": "zhēngshōu",
+      "arti": "memungut (pajak)",
+      "contoh": {
+        "hanzi": "政府开始征收新的税。",
+        "pinyin": "Zhèngfǔ kāishǐ zhēngshōu xīn de shuì.",
+        "arti": "Pemerintah mulai memungut pajak baru."
+      },
+      "audio": "kata/5f81-6536"
+    },
+    {
+      "hanzi": "没收",
+      "pinyin": "mòshōu",
+      "arti": "merampas; menyita sebagai hukuman",
+      "contoh": {
+        "hanzi": "老师没收了他的手机。",
+        "pinyin": "Lǎoshī mòshōu le tā de shǒujī.",
+        "arti": "Guru menyita ponselnya."
+      }
+    },
+    {
+      "hanzi": "贱",
+      "pinyin": "jiàn",
+      "arti": "murahan; rendah harganya",
+      "contoh": {
+        "hanzi": "东西卖得太贱了。",
+        "pinyin": "Dōngxi mài de tài jiàn le.",
+        "arti": "Barangnya dijual terlalu murah."
+      },
+      "audio": "suku/jian4"
+    },
+    {
+      "hanzi": "亏待",
+      "pinyin": "kuīdài",
+      "arti": "memperlakukan dengan tidak layak",
+      "contoh": {
+        "hanzi": "公司不会亏待你。",
+        "pinyin": "Gōngsī bú huì kuīdài nǐ.",
+        "arti": "Perusahaan tidak akan memperlakukanmu dengan tidak layak."
+      },
+      "audio": "kata/4e8f-5f85"
+    },
+    {
+      "hanzi": "效益",
+      "pinyin": "xiàoyì",
+      "arti": "manfaat ekonomi",
+      "contoh": {
+        "hanzi": "工厂的效益越来越好。",
+        "pinyin": "Gōngchǎng de xiàoyì yuèláiyuè hǎo.",
+        "arti": "Manfaat ekonomi pabrik makin baik."
+      },
+      "audio": "kata/6548-76ca"
+    },
+    {
+      "hanzi": "效力",
+      "pinyin": "xiàolì",
+      "arti": "kekuatan hukum; daya kerja",
+      "contoh": {
+        "hanzi": "这份合同没有法律效力。",
+        "pinyin": "Zhè fèn hétóng méi yǒu fǎlǜ xiàolì.",
+        "arti": "Kontrak ini tidak punya kekuatan hukum."
+      },
+      "audio": "kata/6548-529b"
+    },
+    {
+      "hanzi": "清单",
+      "pinyin": "qīngdān",
+      "arti": "daftar rincian",
+      "contoh": {
+        "hanzi": "我写了一张购物清单。",
+        "pinyin": "Wǒ xiě le yì zhāng gòuwù qīngdān.",
+        "arti": "Saya menulis daftar belanja."
+      }
+    },
+    {
+      "hanzi": "物力",
+      "pinyin": "wùlì",
+      "arti": "sumber daya materi",
+      "contoh": {
+        "hanzi": "这个项目需要很多人力和物力。",
+        "pinyin": "Zhège xiàngmù xūyào hěn duō rénlì hé wùlì.",
+        "arti": "Proyek ini butuh banyak tenaga dan materi."
+      },
+      "audio": "kata/7269-529b"
+    },
+    {
+      "hanzi": "人手",
+      "pinyin": "rénshǒu",
+      "arti": "tenaga kerja (jumlah orang)",
+      "contoh": {
+        "hanzi": "店里人手不够。",
+        "pinyin": "Diàn li rénshǒu bú gòu.",
+        "arti": "Tenaga kerja di toko kurang."
+      }
+    },
+    {
+      "hanzi": "务工",
+      "pinyin": "wùgōng",
+      "arti": "bekerja sebagai buruh",
+      "contoh": {
+        "hanzi": "他去大城市务工。",
+        "pinyin": "Tā qù dà chéngshì wùgōng.",
+        "arti": "Dia pergi ke kota besar menjadi buruh."
+      }
+    },
+    {
+      "hanzi": "头衔",
+      "pinyin": "tóuxián",
+      "arti": "gelar; titel jabatan",
+      "contoh": {
+        "hanzi": "他有很多头衔。",
+        "pinyin": "Tā yǒu hěn duō tóuxián.",
+        "arti": "Dia punya banyak gelar."
+      }
+    },
+    {
+      "hanzi": "事务所",
+      "pinyin": "shìwùsuǒ",
+      "arti": "kantor (pengacara, akuntan)",
+      "contoh": {
+        "hanzi": "她开了一家律师事务所。",
+        "pinyin": "Tā kāi le yì jiā lǜshī shìwùsuǒ.",
+        "arti": "Dia membuka kantor pengacara."
+      }
+    },
+    {
+      "hanzi": "星级",
+      "pinyin": "xīngjí",
+      "arti": "tingkat bintang (hotel)",
+      "contoh": {
+        "hanzi": "我们住的是五星级酒店。",
+        "pinyin": "Wǒmen zhù de shì wǔ xīngjí jiǔdiàn.",
+        "arti": "Kami menginap di hotel bintang lima."
+      }
+    },
+    {
+      "hanzi": "耗时",
+      "pinyin": "hàoshí",
+      "arti": "memakan waktu",
+      "contoh": {
+        "hanzi": "这个工作很耗时。",
+        "pinyin": "Zhège gōngzuò hěn hàoshí.",
+        "arti": "Pekerjaan ini memakan waktu."
+      }
+    },
+    {
+      "hanzi": "供养",
+      "pinyin": "gōngyǎng",
+      "arti": "menafkahi",
+      "contoh": {
+        "hanzi": "他要供养父母。",
+        "pinyin": "Tā yào gōngyǎng fùmǔ.",
+        "arti": "Dia harus menafkahi orang tuanya."
+      }
+    },
+    {
+      "hanzi": "供",
+      "pinyin": "gōng",
+      "arti": "menyediakan; membiayai",
+      "contoh": {
+        "hanzi": "妈妈供我上大学。",
+        "pinyin": "Māma gōng wǒ shàng dàxué.",
+        "arti": "Ibu membiayai kuliah saya."
+      },
+      "audio": "suku/gong1"
+    },
+    {
+      "hanzi": "配置",
+      "pinyin": "pèizhì",
+      "arti": "spesifikasi perangkat; menata sumber daya",
+      "contoh": {
+        "hanzi": "这台电脑的配置很高。",
+        "pinyin": "Zhè tái diànnǎo de pèizhì hěn gāo.",
+        "arti": "Spesifikasi komputer ini tinggi."
+      }
+    },
+    {
+      "hanzi": "部件",
+      "pinyin": "bùjiàn",
+      "arti": "komponen",
+      "contoh": {
+        "hanzi": "机器的一个部件坏了。",
+        "pinyin": "Jīqì de yí gè bùjiàn huài le.",
+        "arti": "Satu komponen mesinnya rusak."
+      },
+      "audio": "kata/90e8-4ef6"
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "id": "naskah-rapat",
+  "judul": "Naskah dan rapat",
+  "ringkasan": "Dokumen, usulan, dan keputusan.",
+  "tataBahasa": [
+    {
+      "judul": "Sebagai berikut dengan 如下",
+      "pola": "kata benda + 如下",
+      "isi": "如下 menutup kalimat pembuka, lalu rinciannya menyusul.",
+      "contoh": [
+        {
+          "hanzi": "会议的安排如下。",
+          "pinyin": "Huìyì de ānpái rúxià.",
+          "arti": "Susunan rapat sebagai berikut."
+        },
+        {
+          "hanzi": "他的理由如下：他太忙，也没有钱。",
+          "pinyin": "Tā de lǐyóu rúxià: tā tài máng, yě méi yǒu qián.",
+          "arti": "Alasannya sebagai berikut: dia terlalu sibuk dan tidak punya uang."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "备忘录",
+      "pinyin": "bèiwànglù",
+      "arti": "memorandum; catatan pengingat",
+      "contoh": {
+        "hanzi": "我把生日写在备忘录里。",
+        "pinyin": "Wǒ bǎ shēngrì xiě zài bèiwànglù li.",
+        "arti": "Saya menulis ulang tahunnya di catatan pengingat."
+      }
+    },
+    {
+      "hanzi": "纪要",
+      "pinyin": "jìyào",
+      "arti": "risalah; notulen",
+      "contoh": {
+        "hanzi": "她负责写会议纪要。",
+        "pinyin": "Tā fùzé xiě huìyì jìyào.",
+        "arti": "Dia bertugas menulis notulen rapat."
+      },
+      "audio": "kata/7eaa-8981"
+    },
+    {
+      "hanzi": "函",
+      "pinyin": "hán",
+      "arti": "surat resmi",
+      "contoh": {
+        "hanzi": "学校给家长发了一封函。",
+        "pinyin": "Xuéxiào gěi jiāzhǎng fā le yì fēng hán.",
+        "arti": "Sekolah mengirim surat resmi kepada orang tua."
+      },
+      "audio": "suku/han2"
+    },
+    {
+      "hanzi": "提纲",
+      "pinyin": "tígāng",
+      "arti": "kerangka (tulisan)",
+      "contoh": {
+        "hanzi": "写文章前先写提纲。",
+        "pinyin": "Xiě wénzhāng qián xiān xiě tígāng.",
+        "arti": "Sebelum menulis artikel, tulis kerangkanya dulu."
+      },
+      "audio": "kata/63d0-7eb2"
+    },
+    {
+      "hanzi": "大纲",
+      "pinyin": "dàgāng",
+      "arti": "garis besar; silabus",
+      "contoh": {
+        "hanzi": "这是考试大纲。",
+        "pinyin": "Zhè shì kǎoshì dàgāng.",
+        "arti": "Ini silabus ujian."
+      }
+    },
+    {
+      "hanzi": "草案",
+      "pinyin": "cǎo'àn",
+      "arti": "rancangan awal",
+      "contoh": {
+        "hanzi": "大家在讨论法律草案。",
+        "pinyin": "Dàjiā zài tǎolùn fǎlǜ cǎo'àn.",
+        "arti": "Semua sedang membahas rancangan undang-undang."
+      },
+      "audio": "kata/8349-6848"
+    },
+    {
+      "hanzi": "起草",
+      "pinyin": "qǐcǎo",
+      "arti": "menyusun konsep",
+      "contoh": {
+        "hanzi": "他起草了一份合同。",
+        "pinyin": "Tā qǐcǎo le yí fèn hétóng.",
+        "arti": "Dia menyusun konsep kontrak."
+      },
+      "audio": "kata/8d77-8349"
+    },
+    {
+      "hanzi": "纲要",
+      "pinyin": "gāngyào",
+      "arti": "ikhtisar pokok",
+      "contoh": {
+        "hanzi": "老师发了课程纲要。",
+        "pinyin": "Lǎoshī fā le kèchéng gāngyào.",
+        "arti": "Guru membagikan ikhtisar mata kuliah."
+      },
+      "audio": "kata/7eb2-8981"
+    },
+    {
+      "hanzi": "摘要",
+      "pinyin": "zhāiyào",
+      "arti": "abstrak; ringkasan",
+      "contoh": {
+        "hanzi": "请先读论文的摘要。",
+        "pinyin": "Qǐng xiān dú lùnwén de zhāiyào.",
+        "arti": "Bacalah dulu abstrak makalahnya."
+      },
+      "audio": "kata/6458-8981"
+    },
+    {
+      "hanzi": "附",
+      "pinyin": "fù",
+      "arti": "melampirkan",
+      "contoh": {
+        "hanzi": "信里附了两张照片。",
+        "pinyin": "Xìn li fù le liǎng zhāng zhàopiàn.",
+        "arti": "Dalam surat dilampirkan dua foto."
+      },
+      "audio": "suku/fu4"
+    },
+    {
+      "hanzi": "附带",
+      "pinyin": "fùdài",
+      "arti": "menyertakan; sekalian",
+      "contoh": {
+        "hanzi": "手机附带一个充电器。",
+        "pinyin": "Shǒujī fùdài yí gè chōngdiànqì.",
+        "arti": "Ponsel disertai sebuah pengisi daya."
+      },
+      "audio": "kata/9644-5e26"
+    },
+    {
+      "hanzi": "附加",
+      "pinyin": "fùjiā",
+      "arti": "tambahan; menambahkan",
+      "contoh": {
+        "hanzi": "这个价格没有附加费用。",
+        "pinyin": "Zhège jiàgé méi yǒu fùjiā fèiyong.",
+        "arti": "Harga ini tanpa biaya tambahan."
+      },
+      "audio": "kata/9644-52a0"
+    },
+    {
+      "hanzi": "副本",
+      "pinyin": "fùběn",
+      "arti": "salinan",
+      "contoh": {
+        "hanzi": "请给我一份副本。",
+        "pinyin": "Qǐng gěi wǒ yí fèn fùběn.",
+        "arti": "Tolong beri saya satu salinan."
+      }
+    },
+    {
+      "hanzi": "备份",
+      "pinyin": "bèifèn",
+      "arti": "cadangan data; membuat cadangan",
+      "contoh": {
+        "hanzi": "重要的文件要备份。",
+        "pinyin": "Zhòngyào de wénjiàn yào bèifèn.",
+        "arti": "Berkas penting harus dibuatkan cadangan."
+      }
+    },
+    {
+      "hanzi": "编号",
+      "pinyin": "biānhào",
+      "arti": "nomor urut; memberi nomor",
+      "contoh": {
+        "hanzi": "每本书都有编号。",
+        "pinyin": "Měi běn shū dōu yǒu biānhào.",
+        "arti": "Setiap buku punya nomor."
+      },
+      "audio": "kata/7f16-53f7"
+    },
+    {
+      "hanzi": "序言",
+      "pinyin": "xùyán",
+      "arti": "kata pengantar",
+      "contoh": {
+        "hanzi": "他给我的书写了序言。",
+        "pinyin": "Tā gěi wǒ de shū xiě le xùyán.",
+        "arti": "Dia menulis kata pengantar untuk buku saya."
+      },
+      "audio": "kata/5e8f-8a00"
+    },
+    {
+      "hanzi": "序",
+      "pinyin": "xù",
+      "arti": "prakata",
+      "contoh": {
+        "hanzi": "这本书的序很短。",
+        "pinyin": "Zhè běn shū de xù hěn duǎn.",
+        "arti": "Prakata buku ini pendek."
+      },
+      "audio": "suku/xu4"
+    },
+    {
+      "hanzi": "序列",
+      "pinyin": "xùliè",
+      "arti": "urutan; deretan",
+      "contoh": {
+        "hanzi": "这些数字是一个序列。",
+        "pinyin": "Zhèxiē shùzì shì yí gè xùliè.",
+        "arti": "Angka-angka ini membentuk sebuah deretan."
+      }
+    },
+    {
+      "hanzi": "序幕",
+      "pinyin": "xùmù",
+      "arti": "babak pembuka",
+      "contoh": {
+        "hanzi": "开幕式拉开了比赛的序幕。",
+        "pinyin": "Kāimùshì lā kāi le bǐsài de xùmù.",
+        "arti": "Upacara pembukaan mengawali perlombaan."
+      }
+    },
+    {
+      "hanzi": "概论",
+      "pinyin": "gàilùn",
+      "arti": "pengantar (ilmu)",
+      "contoh": {
+        "hanzi": "我选了“语言概论”这门课。",
+        "pinyin": "Wǒ xuǎn le “Yǔyán gàilùn” zhè mén kè.",
+        "arti": "Saya memilih mata kuliah “Pengantar Bahasa”."
+      }
+    },
+    {
+      "hanzi": "概况",
+      "pinyin": "gàikuàng",
+      "arti": "gambaran umum",
+      "contoh": {
+        "hanzi": "他介绍了学校的概况。",
+        "pinyin": "Tā jièshào le xuéxiào de gàikuàng.",
+        "arti": "Dia memperkenalkan gambaran umum sekolah."
+      },
+      "audio": "kata/6982-51b5"
+    },
+    {
+      "hanzi": "简称",
+      "pinyin": "jiǎnchēng",
+      "arti": "singkatan nama",
+      "contoh": {
+        "hanzi": "“北大”是北京大学的简称。",
+        "pinyin": "“Běidà” shì Běijīng dàxué de jiǎnchēng.",
+        "arti": "“Beida” adalah singkatan Universitas Beijing."
+      },
+      "audio": "kata/7b80-79f0"
+    },
+    {
+      "hanzi": "简要",
+      "pinyin": "jiǎnyào",
+      "arti": "singkat dan pokok",
+      "contoh": {
+        "hanzi": "请简要介绍一下自己。",
+        "pinyin": "Qǐng jiǎnyào jièshào yíxià zìjǐ.",
+        "arti": "Perkenalkan diri Anda secara singkat."
+      },
+      "audio": "kata/7b80-8981"
+    },
+    {
+      "hanzi": "简短",
+      "pinyin": "jiǎnduǎn",
+      "arti": "pendek",
+      "contoh": {
+        "hanzi": "他的发言很简短。",
+        "pinyin": "Tā de fāyán hěn jiǎnduǎn.",
+        "arti": "Pidatonya pendek."
+      },
+      "audio": "kata/7b80-77ed"
+    },
+    {
+      "hanzi": "条理",
+      "pinyin": "tiáolǐ",
+      "arti": "keteraturan alur",
+      "contoh": {
+        "hanzi": "她说话很有条理。",
+        "pinyin": "Tā shuōhuà hěn yǒu tiáolǐ.",
+        "arti": "Bicaranya runtut."
+      },
+      "audio": "kata/6761-7406"
+    },
+    {
+      "hanzi": "决议",
+      "pinyin": "juéyì",
+      "arti": "resolusi",
+      "contoh": {
+        "hanzi": "大会通过了三项决议。",
+        "pinyin": "Dàhuì tōngguò le sān xiàng juéyì.",
+        "arti": "Sidang mengesahkan tiga resolusi."
+      },
+      "audio": "kata/51b3-8bae"
+    },
+    {
+      "hanzi": "表决",
+      "pinyin": "biǎojué",
+      "arti": "memungut suara",
+      "contoh": {
+        "hanzi": "这件事要大家表决。",
+        "pinyin": "Zhè jiàn shì yào dàjiā biǎojué.",
+        "arti": "Hal ini harus diputuskan dengan pemungutan suara."
+      }
+    },
+    {
+      "hanzi": "倡议",
+      "pinyin": "chàngyì",
+      "arti": "prakarsa; menyerukan",
+      "contoh": {
+        "hanzi": "他倡议大家少用塑料袋。",
+        "pinyin": "Tā chàngyì dàjiā shǎo yòng sùliàodài.",
+        "arti": "Dia menyerukan agar semua mengurangi kantong plastik."
+      },
+      "audio": "kata/5021-8bae"
+    },
+    {
+      "hanzi": "提议",
+      "pinyin": "tíyì",
+      "arti": "mengusulkan; usul",
+      "contoh": {
+        "hanzi": "我提议今天早点儿下班。",
+        "pinyin": "Wǒ tíyì jīntiān zǎodiǎnr xiàbān.",
+        "arti": "Saya mengusulkan pulang lebih awal hari ini."
+      },
+      "audio": "kata/63d0-8bae"
+    },
+    {
+      "hanzi": "否决",
+      "pinyin": "fǒujué",
+      "arti": "menolak usul; memveto",
+      "contoh": {
+        "hanzi": "这个计划被否决了。",
+        "pinyin": "Zhège jìhuà bèi fǒujué le.",
+        "arti": "Rencana ini ditolak."
+      },
+      "audio": "kata/5426-51b3"
+    },
+    {
+      "hanzi": "议题",
+      "pinyin": "yìtí",
+      "arti": "topik bahasan",
+      "contoh": {
+        "hanzi": "今天的议题是环境。",
+        "pinyin": "Jīntiān de yìtí shì huánjìng.",
+        "arti": "Topik bahasan hari ini lingkungan."
+      }
+    },
+    {
+      "hanzi": "议程",
+      "pinyin": "yìchéng",
+      "arti": "agenda rapat",
+      "contoh": {
+        "hanzi": "会议的议程很满。",
+        "pinyin": "Huìyì de yìchéng hěn mǎn.",
+        "arti": "Agenda rapatnya padat."
+      },
+      "audio": "kata/8bae-7a0b"
+    },
+    {
+      "hanzi": "座谈",
+      "pinyin": "zuòtán",
+      "arti": "diskusi santai; temu wicara",
+      "contoh": {
+        "hanzi": "校长和学生座谈。",
+        "pinyin": "Xiàozhǎng hé xuésheng zuòtán.",
+        "arti": "Kepala sekolah berdiskusi dengan siswa."
+      },
+      "audio": "kata/5ea7-8c08"
+    }
+  ]
+}

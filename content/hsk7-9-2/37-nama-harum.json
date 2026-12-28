@@ -1,0 +1,374 @@
+{
+  "id": "nama-harum",
+  "judul": "Nama harum",
+  "ringkasan": "Penghargaan, pujian, dan teladan.",
+  "tataBahasa": [
+    {
+      "judul": "Salah satu yang paling dengan 之一",
+      "pola": "最 + sifat + 的 + benda + 之一",
+      "isi": "之一 berarti “salah satu dari” dan selalu berada di akhir.",
+      "contoh": [
+        {
+          "hanzi": "她是最有名的歌手之一。",
+          "pinyin": "Tā shì zuì yǒumíng de gēshǒu zhīyī.",
+          "arti": "Dia salah satu penyanyi paling terkenal."
+        },
+        {
+          "hanzi": "上海是世界上最大的城市之一。",
+          "pinyin": "Shànghǎi shì shìjiè shang zuì dà de chéngshì zhīyī.",
+          "arti": "Shanghai salah satu kota terbesar di dunia."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "荣获",
+      "pinyin": "rónghuò",
+      "arti": "meraih penghargaan",
+      "contoh": {
+        "hanzi": "她荣获了一等奖。",
+        "pinyin": "Tā rónghuò le yīděngjiǎng.",
+        "arti": "Dia meraih juara pertama."
+      }
+    },
+    {
+      "hanzi": "荣耀",
+      "pinyin": "róngyào",
+      "arti": "kemuliaan; kebanggaan besar",
+      "contoh": {
+        "hanzi": "这是我们全队的荣耀。",
+        "pinyin": "Zhè shì wǒmen quán duì de róngyào.",
+        "arti": "Ini kebanggaan seluruh tim kami."
+      }
+    },
+    {
+      "hanzi": "光荣",
+      "pinyin": "guāngróng",
+      "arti": "membanggakan; terhormat",
+      "contoh": {
+        "hanzi": "当志愿者很光荣。",
+        "pinyin": "Dāng zhìyuànzhě hěn guāngróng.",
+        "arti": "Menjadi sukarelawan itu terhormat."
+      },
+      "audio": "kata/5149-8363"
+    },
+    {
+      "hanzi": "授予",
+      "pinyin": "shòuyǔ",
+      "arti": "menganugerahkan",
+      "contoh": {
+        "hanzi": "大学授予他博士学位。",
+        "pinyin": "Dàxué shòuyǔ tā bóshì xuéwèi.",
+        "arti": "Universitas menganugerahkan gelar doktor kepadanya."
+      },
+      "audio": "kata/6388-4e88"
+    },
+    {
+      "hanzi": "奖赏",
+      "pinyin": "jiǎngshǎng",
+      "arti": "hadiah; mengganjar",
+      "contoh": {
+        "hanzi": "这是对你努力的奖赏。",
+        "pinyin": "Zhè shì duì nǐ nǔlì de jiǎngshǎng.",
+        "arti": "Ini hadiah atas usahamu."
+      }
+    },
+    {
+      "hanzi": "功劳",
+      "pinyin": "gōngláo",
+      "arti": "jasa",
+      "contoh": {
+        "hanzi": "这都是大家的功劳。",
+        "pinyin": "Zhè dōu shì dàjiā de gōngláo.",
+        "arti": "Ini semua jasa bersama."
+      },
+      "audio": "kata/529f-52b3"
+    },
+    {
+      "hanzi": "汗马功劳",
+      "pinyin": "hànmǎ-gōngláo",
+      "arti": "jasa besar berkat kerja keras",
+      "contoh": {
+        "hanzi": "他为公司立下了汗马功劳。",
+        "pinyin": "Tā wèi gōngsī lìxià le hànmǎ-gōngláo.",
+        "arti": "Dia berjasa besar bagi perusahaan."
+      }
+    },
+    {
+      "hanzi": "声誉",
+      "pinyin": "shēngyù",
+      "arti": "nama baik; reputasi",
+      "contoh": {
+        "hanzi": "这所大学有很好的声誉。",
+        "pinyin": "Zhè suǒ dàxué yǒu hěn hǎo de shēngyù.",
+        "arti": "Universitas ini punya reputasi baik."
+      },
+      "audio": "kata/58f0-8a89"
+    },
+    {
+      "hanzi": "声望",
+      "pinyin": "shēngwàng",
+      "arti": "pamor",
+      "contoh": {
+        "hanzi": "他在村里很有声望。",
+        "pinyin": "Tā zài cūn li hěn yǒu shēngwàng.",
+        "arti": "Dia berpamor di desa."
+      }
+    },
+    {
+      "hanzi": "名誉",
+      "pinyin": "míngyù",
+      "arti": "kehormatan; nama baik seseorang",
+      "contoh": {
+        "hanzi": "这件事影响了他的名誉。",
+        "pinyin": "Zhè jiàn shì yǐngxiǎng le tā de míngyù.",
+        "arti": "Hal ini memengaruhi kehormatannya."
+      },
+      "audio": "kata/540d-8a89"
+    },
+    {
+      "hanzi": "信誉",
+      "pinyin": "xìnyù",
+      "arti": "kredibilitas",
+      "contoh": {
+        "hanzi": "做生意要讲信誉。",
+        "pinyin": "Zuò shēngyi yào jiǎng xìnyù.",
+        "arti": "Berbisnis harus menjaga kredibilitas."
+      },
+      "audio": "kata/4fe1-8a89"
+    },
+    {
+      "hanzi": "美誉",
+      "pinyin": "měiyù",
+      "arti": "julukan terpuji",
+      "contoh": {
+        "hanzi": "这座城市有“花城”的美誉。",
+        "pinyin": "Zhè zuò chéngshì yǒu “Huāchéng” de měiyù.",
+        "arti": "Kota ini punya julukan “kota bunga”."
+      }
+    },
+    {
+      "hanzi": "名声",
+      "pinyin": "míngshēng",
+      "arti": "nama di mata orang",
+      "contoh": {
+        "hanzi": "这家饭店名声不好。",
+        "pinyin": "Zhè jiā fàndiàn míngshēng bù hǎo.",
+        "arti": "Restoran ini namanya tidak baik."
+      },
+      "audio": "kata/540d-58f0"
+    },
+    {
+      "hanzi": "威信",
+      "pinyin": "wēixìn",
+      "arti": "kewibawaan",
+      "contoh": {
+        "hanzi": "班长在班里很有威信。",
+        "pinyin": "Bānzhǎng zài bān li hěn yǒu wēixìn.",
+        "arti": "Ketua kelas berwibawa di kelas."
+      },
+      "audio": "kata/5a01-4fe1"
+    },
+    {
+      "hanzi": "威望",
+      "pinyin": "wēiwàng",
+      "arti": "wibawa tinggi",
+      "contoh": {
+        "hanzi": "老校长的威望很高。",
+        "pinyin": "Lǎo xiàozhǎng de wēiwàng hěn gāo.",
+        "arti": "Wibawa kepala sekolah lama sangat tinggi."
+      },
+      "audio": "kata/5a01-671b"
+    },
+    {
+      "hanzi": "权威",
+      "pinyin": "quánwēi",
+      "arti": "otoritas; pakar yang diakui",
+      "contoh": {
+        "hanzi": "他是这方面的权威。",
+        "pinyin": "Tā shì zhè fāngmiàn de quánwēi.",
+        "arti": "Dia pakar yang diakui di bidang ini."
+      },
+      "audio": "kata/6743-5a01"
+    },
+    {
+      "hanzi": "名义",
+      "pinyin": "míngyì",
+      "arti": "atas nama",
+      "contoh": {
+        "hanzi": "我以个人名义感谢你。",
+        "pinyin": "Wǒ yǐ gèrén míngyì gǎnxiè nǐ.",
+        "arti": "Atas nama pribadi, saya berterima kasih kepadamu."
+      },
+      "audio": "kata/540d-4e49"
+    },
+    {
+      "hanzi": "名言",
+      "pinyin": "míngyán",
+      "arti": "kata mutiara",
+      "contoh": {
+        "hanzi": "墙上写着一句名言。",
+        "pinyin": "Qiáng shang xiě zhe yí jù míngyán.",
+        "arti": "Di dinding tertulis sebuah kata mutiara."
+      }
+    },
+    {
+      "hanzi": "名利",
+      "pinyin": "mínglì",
+      "arti": "ketenaran dan kekayaan",
+      "contoh": {
+        "hanzi": "他不在乎名利。",
+        "pinyin": "Tā bú zàihu mínglì.",
+        "arti": "Dia tidak peduli ketenaran dan kekayaan."
+      }
+    },
+    {
+      "hanzi": "辉煌",
+      "pinyin": "huīhuáng",
+      "arti": "gemilang",
+      "contoh": {
+        "hanzi": "他有过辉煌的过去。",
+        "pinyin": "Tā yǒu guo huīhuáng de guòqù.",
+        "arti": "Dia pernah punya masa lalu yang gemilang."
+      },
+      "audio": "kata/8f89-714c"
+    },
+    {
+      "hanzi": "光辉",
+      "pinyin": "guānghuī",
+      "arti": "sinar cemerlang",
+      "contoh": {
+        "hanzi": "月亮的光辉照在湖上。",
+        "pinyin": "Yuèliang de guānghuī zhào zài hú shang.",
+        "arti": "Sinar bulan menerangi danau."
+      },
+      "audio": "kata/5149-8f89"
+    },
+    {
+      "hanzi": "驰名",
+      "pinyin": "chímíng",
+      "arti": "tersohor",
+      "contoh": {
+        "hanzi": "这里的茶驰名世界。",
+        "pinyin": "Zhèlǐ de chá chímíng shìjiè.",
+        "arti": "Teh dari sini tersohor di dunia."
+      }
+    },
+    {
+      "hanzi": "举世瞩目",
+      "pinyin": "jǔshì-zhǔmù",
+      "arti": "menjadi perhatian dunia",
+      "contoh": {
+        "hanzi": "中国的发展举世瞩目。",
+        "pinyin": "Zhōngguó de fāzhǎn jǔshì-zhǔmù.",
+        "arti": "Perkembangan Tiongkok menjadi perhatian dunia."
+      },
+      "audio": "kata/4e3e-4e16-77a9-76ee"
+    },
+    {
+      "hanzi": "家喻户晓",
+      "pinyin": "jiāyù-hùxiǎo",
+      "arti": "dikenal setiap rumah",
+      "contoh": {
+        "hanzi": "这个故事家喻户晓。",
+        "pinyin": "Zhège gùshi jiāyù-hùxiǎo.",
+        "arti": "Cerita ini dikenal di setiap rumah."
+      },
+      "audio": "kata/5bb6-55bb-6237-6653"
+    },
+    {
+      "hanzi": "大名鼎鼎",
+      "pinyin": "dàmíng-dǐngdǐng",
+      "arti": "kondang",
+      "contoh": {
+        "hanzi": "他就是大名鼎鼎的导演。",
+        "pinyin": "Tā jiùshì dàmíng-dǐngdǐng de dǎoyǎn.",
+        "arti": "Dialah sutradara yang kondang itu."
+      }
+    },
+    {
+      "hanzi": "赞扬",
+      "pinyin": "zànyáng",
+      "arti": "memuji",
+      "contoh": {
+        "hanzi": "老师赞扬了他的勇气。",
+        "pinyin": "Lǎoshī zànyáng le tā de yǒngqì.",
+        "arti": "Guru memuji keberaniannya."
+      },
+      "audio": "kata/8d5e-626c"
+    },
+    {
+      "hanzi": "赞许",
+      "pinyin": "zànxǔ",
+      "arti": "menyetujui dengan pujian",
+      "contoh": {
+        "hanzi": "爸爸赞许地点了点头。",
+        "pinyin": "Bàba zànxǔ de diǎn le diǎntóu.",
+        "arti": "Ayah mengangguk memuji."
+      }
+    },
+    {
+      "hanzi": "赞叹",
+      "pinyin": "zàntàn",
+      "arti": "berdecak kagum",
+      "contoh": {
+        "hanzi": "大家都赞叹这里的美景。",
+        "pinyin": "Dàjiā dōu zàntàn zhèlǐ de měijǐng.",
+        "arti": "Semua berdecak kagum akan keindahan tempat ini."
+      },
+      "audio": "kata/8d5e-53f9"
+    },
+    {
+      "hanzi": "表率",
+      "pinyin": "biǎoshuài",
+      "arti": "contoh yang patut ditiru",
+      "contoh": {
+        "hanzi": "父母应该给孩子做表率。",
+        "pinyin": "Fùmǔ yīnggāi gěi háizi zuò biǎoshuài.",
+        "arti": "Orang tua harus menjadi contoh bagi anak."
+      }
+    },
+    {
+      "hanzi": "楷模",
+      "pinyin": "kǎimó",
+      "arti": "panutan",
+      "contoh": {
+        "hanzi": "他是我们学习的楷模。",
+        "pinyin": "Tā shì wǒmen xuéxí de kǎimó.",
+        "arti": "Dia panutan belajar kami."
+      }
+    },
+    {
+      "hanzi": "模范",
+      "pinyin": "mófàn",
+      "arti": "teladan (gelar)",
+      "contoh": {
+        "hanzi": "她是一位模范教师。",
+        "pinyin": "Tā shì yí wèi mófàn jiàoshī.",
+        "arti": "Dia seorang guru teladan."
+      },
+      "audio": "kata/6a21-8303"
+    },
+    {
+      "hanzi": "典范",
+      "pinyin": "diǎnfàn",
+      "arti": "contoh sempurna",
+      "contoh": {
+        "hanzi": "这座桥是古代建筑的典范。",
+        "pinyin": "Zhè zuò qiáo shì gǔdài jiànzhù de diǎnfàn.",
+        "arti": "Jembatan ini contoh sempurna arsitektur kuno."
+      }
+    },
+    {
+      "hanzi": "泰斗",
+      "pinyin": "tàidǒu",
+      "arti": "tokoh paling disegani di bidangnya",
+      "contoh": {
+        "hanzi": "他是京剧界的泰斗。",
+        "pinyin": "Tā shì jīngjù jiè de tàidǒu.",
+        "arti": "Dia tokoh paling disegani di dunia opera Beijing."
+      }
+    }
+  ]
+}

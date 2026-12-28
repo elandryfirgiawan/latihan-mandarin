@@ -1,0 +1,405 @@
+{
+  "id": "benda-barang",
+  "judul": "Benda dan barang",
+  "ringkasan": "Wadah, bangunan kecil, dan hiasan.",
+  "tataBahasa": [
+    {
+      "judul": "Wadah sebagai kata penggolong",
+      "pola": "angka + wadah + benda",
+      "isi": "Nama wadah seperti 瓶, 箱, 袋, dan 盒 bisa menjadi satuan hitung.",
+      "contoh": [
+        {
+          "hanzi": "他买了两箱苹果。",
+          "pinyin": "Tā mǎi le liǎng xiāng píngguǒ.",
+          "arti": "Dia membeli dua dus apel."
+        },
+        {
+          "hanzi": "桌子上有一盒饼干。",
+          "pinyin": "Zhuōzi shang yǒu yì hé bǐnggān.",
+          "arti": "Di meja ada sekotak biskuit."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "梯子",
+      "pinyin": "tīzi",
+      "arti": "tangga (alat)",
+      "contoh": {
+        "hanzi": "他站在梯子上换灯。",
+        "pinyin": "Tā zhàn zài tīzi shang huàn dēng.",
+        "arti": "Dia berdiri di tangga mengganti lampu."
+      }
+    },
+    {
+      "hanzi": "漆",
+      "pinyin": "qī",
+      "arti": "cat; mengecat",
+      "contoh": {
+        "hanzi": "门上的漆还没干。",
+        "pinyin": "Mén shang de qī hái méi gān.",
+        "arti": "Cat di pintu belum kering."
+      },
+      "audio": "suku/qi1"
+    },
+    {
+      "hanzi": "油漆",
+      "pinyin": "yóuqī",
+      "arti": "cat minyak (bangunan)",
+      "contoh": {
+        "hanzi": "爸爸买了一桶油漆。",
+        "pinyin": "Bàba mǎi le yì tǒng yóuqī.",
+        "arti": "Ayah membeli seember cat minyak."
+      },
+      "audio": "kata/6cb9-6f06"
+    },
+    {
+      "hanzi": "易拉罐",
+      "pinyin": "yìlāguàn",
+      "arti": "kaleng minuman",
+      "contoh": {
+        "hanzi": "别乱扔易拉罐。",
+        "pinyin": "Bié luàn rēng yìlāguàn.",
+        "arti": "Jangan buang kaleng sembarangan."
+      }
+    },
+    {
+      "hanzi": "睡袋",
+      "pinyin": "shuìdài",
+      "arti": "kantong tidur",
+      "contoh": {
+        "hanzi": "露营要带睡袋。",
+        "pinyin": "Lùyíng yào dài shuìdài.",
+        "arti": "Berkemah harus membawa kantong tidur."
+      }
+    },
+    {
+      "hanzi": "仪表",
+      "pinyin": "yíbiǎo",
+      "arti": "alat pengukur; penampilan",
+      "contoh": {
+        "hanzi": "飞机上有很多仪表。",
+        "pinyin": "Fēijī shang yǒu hěn duō yíbiǎo.",
+        "arti": "Di pesawat ada banyak alat pengukur."
+      },
+      "audio": "kata/4eea-8868"
+    },
+    {
+      "hanzi": "棚",
+      "pinyin": "péng",
+      "arti": "gubuk; naungan",
+      "contoh": {
+        "hanzi": "他们在院子里搭了一个棚。",
+        "pinyin": "Tāmen zài yuànzi li dā le yí gè péng.",
+        "arti": "Mereka membuat naungan di halaman."
+      },
+      "audio": "suku/peng2"
+    },
+    {
+      "hanzi": "壳",
+      "pinyin": "ké",
+      "arti": "kulit keras; cangkang",
+      "contoh": {
+        "hanzi": "鸡蛋的壳很薄。",
+        "pinyin": "Jīdàn de ké hěn báo.",
+        "arti": "Cangkang telur tipis."
+      },
+      "audio": "suku/ke2"
+    },
+    {
+      "hanzi": "杆",
+      "pinyin": "gǎn",
+      "arti": "batang; gagang",
+      "contoh": {
+        "hanzi": "这支笔的杆很细。",
+        "pinyin": "Zhè zhī bǐ de gǎn hěn xì.",
+        "arti": "Batang pulpen ini tipis."
+      },
+      "audio": "suku/gan3"
+    },
+    {
+      "hanzi": "钟",
+      "pinyin": "zhōng",
+      "arti": "jam besar; lonceng",
+      "contoh": {
+        "hanzi": "墙上的钟停了。",
+        "pinyin": "Qiáng shang de zhōng tíng le.",
+        "arti": "Jam di dinding berhenti."
+      },
+      "audio": "suku/zhong1"
+    },
+    {
+      "hanzi": "亭子",
+      "pinyin": "tíngzi",
+      "arti": "gazebo",
+      "contoh": {
+        "hanzi": "我们在亭子里休息一下。",
+        "pinyin": "Wǒmen zài tíngzi li xiūxi yíxià.",
+        "arti": "Mari istirahat sebentar di gazebo."
+      },
+      "audio": "kata/4ead-5b50"
+    },
+    {
+      "hanzi": "喷泉",
+      "pinyin": "pēnquán",
+      "arti": "air mancur",
+      "contoh": {
+        "hanzi": "广场中间有一个喷泉。",
+        "pinyin": "Guǎngchǎng zhōngjiān yǒu yí gè pēnquán.",
+        "arti": "Di tengah alun-alun ada air mancur."
+      }
+    },
+    {
+      "hanzi": "膜",
+      "pinyin": "mó",
+      "arti": "selaput; lapisan tipis",
+      "contoh": {
+        "hanzi": "手机屏幕上贴了一层膜。",
+        "pinyin": "Shǒujī píngmù shang tiē le yì céng mó.",
+        "arti": "Layar ponsel dilapisi selaput tipis."
+      },
+      "audio": "suku/mo2"
+    },
+    {
+      "hanzi": "锦旗",
+      "pinyin": "jǐnqí",
+      "arti": "panji penghargaan",
+      "contoh": {
+        "hanzi": "病人送给医生一面锦旗。",
+        "pinyin": "Bìngrén sòng gěi yīshēng yí miàn jǐnqí.",
+        "arti": "Pasien memberi dokter sebuah panji penghargaan."
+      }
+    },
+    {
+      "hanzi": "冷气",
+      "pinyin": "lěngqì",
+      "arti": "udara dingin dari AC",
+      "contoh": {
+        "hanzi": "房间里开着冷气。",
+        "pinyin": "Fángjiān li kāi zhe lěngqì.",
+        "arti": "Di kamar AC menyala."
+      }
+    },
+    {
+      "hanzi": "礼服",
+      "pinyin": "lǐfú",
+      "arti": "gaun pesta; pakaian resmi",
+      "contoh": {
+        "hanzi": "她穿着红色的礼服。",
+        "pinyin": "Tā chuān zhe hóngsè de lǐfú.",
+        "arti": "Dia memakai gaun pesta merah."
+      }
+    },
+    {
+      "hanzi": "嫁妆",
+      "pinyin": "jiàzhuang",
+      "arti": "barang bawaan pengantin perempuan",
+      "contoh": {
+        "hanzi": "奶奶的嫁妆是一个箱子。",
+        "pinyin": "Nǎinai de jiàzhuang shì yí gè xiāngzi.",
+        "arti": "Barang bawaan nikah nenek adalah sebuah peti."
+      }
+    },
+    {
+      "hanzi": "印章",
+      "pinyin": "yìnzhāng",
+      "arti": "stempel",
+      "contoh": {
+        "hanzi": "文件上要有公司的印章。",
+        "pinyin": "Wénjiàn shang yào yǒu gōngsī de yìnzhāng.",
+        "arti": "Dokumen harus ada stempel perusahaan."
+      }
+    },
+    {
+      "hanzi": "席",
+      "pinyin": "xí",
+      "arti": "tikar; kursi (jabatan)",
+      "contoh": {
+        "hanzi": "夏天睡在席上很凉快。",
+        "pinyin": "Xiàtiān shuì zài xí shang hěn liángkuai.",
+        "arti": "Musim panas tidur di tikar terasa sejuk."
+      },
+      "audio": "suku/xi2"
+    },
+    {
+      "hanzi": "旗帜",
+      "pinyin": "qízhì",
+      "arti": "panji; bendera",
+      "contoh": {
+        "hanzi": "他们举着红色的旗帜。",
+        "pinyin": "Tāmen jǔ zhe hóngsè de qízhì.",
+        "arti": "Mereka mengangkat bendera merah."
+      },
+      "audio": "kata/65d7-5e1c"
+    },
+    {
+      "hanzi": "火炬",
+      "pinyin": "huǒjù",
+      "arti": "obor",
+      "contoh": {
+        "hanzi": "运动员举着火炬跑步。",
+        "pinyin": "Yùndòngyuán jǔ zhe huǒjù pǎobù.",
+        "arti": "Atlet berlari membawa obor."
+      }
+    },
+    {
+      "hanzi": "包袱",
+      "pinyin": "bāofu",
+      "arti": "buntelan; beban pikiran",
+      "contoh": {
+        "hanzi": "他背着一个大包袱。",
+        "pinyin": "Tā bēi zhe yí gè dà bāofu.",
+        "arti": "Dia memanggul buntelan besar."
+      },
+      "audio": "kata/5305-88b1"
+    },
+    {
+      "hanzi": "颗粒",
+      "pinyin": "kēlì",
+      "arti": "butiran",
+      "contoh": {
+        "hanzi": "这种药是颗粒的。",
+        "pinyin": "Zhè zhǒng yào shì kēlì de.",
+        "arti": "Obat ini berbentuk butiran."
+      },
+      "audio": "kata/9897-7c92"
+    },
+    {
+      "hanzi": "怪物",
+      "pinyin": "guàiwu",
+      "arti": "monster",
+      "contoh": {
+        "hanzi": "孩子梦见了一个怪物。",
+        "pinyin": "Háizi mèng jiàn le yí gè guàiwu.",
+        "arti": "Anak itu bermimpi melihat monster."
+      }
+    },
+    {
+      "hanzi": "靶子",
+      "pinyin": "bǎzi",
+      "arti": "sasaran tembak",
+      "contoh": {
+        "hanzi": "他没打中靶子。",
+        "pinyin": "Tā méi dǎ zhòng bǎzi.",
+        "arti": "Dia tidak mengenai sasaran."
+      }
+    },
+    {
+      "hanzi": "口子",
+      "pinyin": "kǒuzi",
+      "arti": "celah; luka sayat",
+      "contoh": {
+        "hanzi": "他手上有一道口子。",
+        "pinyin": "Tā shǒu shang yǒu yí dào kǒuzi.",
+        "arti": "Di tangannya ada luka sayat."
+      }
+    },
+    {
+      "hanzi": "轮廓",
+      "pinyin": "lúnkuò",
+      "arti": "garis bentuk; siluet",
+      "contoh": {
+        "hanzi": "远处能看到山的轮廓。",
+        "pinyin": "Yuǎnchù néng kàn dào shān de lúnkuò.",
+        "arti": "Dari jauh terlihat garis bentuk gunung."
+      },
+      "audio": "kata/8f6e-5ed3"
+    },
+    {
+      "hanzi": "凭证",
+      "pinyin": "píngzhèng",
+      "arti": "bukti transaksi",
+      "contoh": {
+        "hanzi": "请保存好付款凭证。",
+        "pinyin": "Qǐng bǎocún hǎo fùkuǎn píngzhèng.",
+        "arti": "Simpan baik-baik bukti pembayaran."
+      }
+    },
+    {
+      "hanzi": "信件",
+      "pinyin": "xìnjiàn",
+      "arti": "surat-menyurat",
+      "contoh": {
+        "hanzi": "他每天要回很多信件。",
+        "pinyin": "Tā měitiān yào huí hěn duō xìnjiàn.",
+        "arti": "Setiap hari dia harus membalas banyak surat."
+      },
+      "audio": "kata/4fe1-4ef6"
+    },
+    {
+      "hanzi": "图形",
+      "pinyin": "túxíng",
+      "arti": "bentuk gambar; bangun",
+      "contoh": {
+        "hanzi": "孩子在画简单的图形。",
+        "pinyin": "Háizi zài huà jiǎndān de túxíng.",
+        "arti": "Anak itu menggambar bangun sederhana."
+      },
+      "audio": "kata/56fe-5f62"
+    },
+    {
+      "hanzi": "诱饵",
+      "pinyin": "yòu'ěr",
+      "arti": "umpan",
+      "contoh": {
+        "hanzi": "他用虫子做诱饵钓鱼。",
+        "pinyin": "Tā yòng chóngzi zuò yòu'ěr diàoyú.",
+        "arti": "Dia memancing dengan umpan cacing."
+      }
+    },
+    {
+      "hanzi": "丸",
+      "pinyin": "wán",
+      "arti": "pil bulat; kata penggolong untuk pil",
+      "contoh": {
+        "hanzi": "这种药一次吃三丸。",
+        "pinyin": "Zhè zhǒng yào yí cì chī sān wán.",
+        "arti": "Obat ini diminum tiga pil sekali."
+      },
+      "audio": "suku/wan2"
+    },
+    {
+      "hanzi": "容器",
+      "pinyin": "róngqì",
+      "arti": "wadah",
+      "contoh": {
+        "hanzi": "这个容器可以装两升水。",
+        "pinyin": "Zhège róngqì kěyǐ zhuāng liǎng shēng shuǐ.",
+        "arti": "Wadah ini bisa memuat dua liter air."
+      },
+      "audio": "kata/5bb9-5668"
+    },
+    {
+      "hanzi": "口径",
+      "pinyin": "kǒujìng",
+      "arti": "diameter lubang; versi keterangan",
+      "contoh": {
+        "hanzi": "两个人的口径不一样。",
+        "pinyin": "Liǎng gè rén de kǒujìng bù yíyàng.",
+        "arti": "Keterangan kedua orang itu berbeda."
+      }
+    },
+    {
+      "hanzi": "卡通",
+      "pinyin": "kǎtōng",
+      "arti": "kartun",
+      "contoh": {
+        "hanzi": "孩子喜欢看卡通片。",
+        "pinyin": "Háizi xǐhuan kàn kǎtōng piàn.",
+        "arti": "Anak suka menonton kartun."
+      }
+    },
+    {
+      "hanzi": "弓",
+      "pinyin": "gōng",
+      "arti": "busur",
+      "contoh": {
+        "hanzi": "他会用弓射箭。",
+        "pinyin": "Tā huì yòng gōng shè jiàn.",
+        "arti": "Dia bisa memanah dengan busur."
+      },
+      "audio": "suku/gong1"
+    }
+  ]
+}

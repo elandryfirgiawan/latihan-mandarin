@@ -1,0 +1,377 @@
+{
+  "id": "bentang-bumi",
+  "judul": "Bentang bumi",
+  "ringkasan": "Garis bumi, sungai, dan permukaan tanah.",
+  "tataBahasa": [
+    {
+      "judul": "Mencapai angka besar dengan 达",
+      "pola": "sifat + 达 + angka",
+      "isi": "达 berarti “mencapai” dan menekankan bahwa ukurannya besar.",
+      "contoh": [
+        {
+          "hanzi": "这座山高达三千米。",
+          "pinyin": "Zhè zuò shān gāo dá sānqiān mǐ.",
+          "arti": "Gunung ini tingginya mencapai tiga ribu meter."
+        },
+        {
+          "hanzi": "这条河长达一百公里。",
+          "pinyin": "Zhè tiáo hé cháng dá yìbǎi gōnglǐ.",
+          "arti": "Sungai ini panjangnya mencapai seratus kilometer."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "赤道",
+      "pinyin": "chìdào",
+      "arti": "khatulistiwa",
+      "contoh": {
+        "hanzi": "这座城市就在赤道上。",
+        "pinyin": "Zhè zuò chéngshì jiù zài chìdào shang.",
+        "arti": "Kota ini tepat di khatulistiwa."
+      },
+      "audio": "kata/8d64-9053"
+    },
+    {
+      "hanzi": "经度",
+      "pinyin": "jīngdù",
+      "arti": "garis bujur",
+      "contoh": {
+        "hanzi": "两个城市的经度一样。",
+        "pinyin": "Liǎng gè chéngshì de jīngdù yíyàng.",
+        "arti": "Garis bujur kedua kota ini sama."
+      }
+    },
+    {
+      "hanzi": "纬度",
+      "pinyin": "wěidù",
+      "arti": "garis lintang",
+      "contoh": {
+        "hanzi": "纬度越高越冷。",
+        "pinyin": "Wěidù yuè gāo yuè lěng.",
+        "arti": "Makin tinggi lintangnya, makin dingin."
+      }
+    },
+    {
+      "hanzi": "半径",
+      "pinyin": "bànjìng",
+      "arti": "jari-jari",
+      "contoh": {
+        "hanzi": "这个圆的半径是三厘米。",
+        "pinyin": "Zhège yuán de bànjìng shì sān límǐ.",
+        "arti": "Jari-jari lingkaran ini tiga sentimeter."
+      },
+      "audio": "kata/534a-5f84"
+    },
+    {
+      "hanzi": "直径",
+      "pinyin": "zhíjìng",
+      "arti": "diameter",
+      "contoh": {
+        "hanzi": "盘子的直径是二十厘米。",
+        "pinyin": "Pánzi de zhíjìng shì èrshí límǐ.",
+        "arti": "Diameter piring ini dua puluh sentimeter."
+      },
+      "audio": "kata/76f4-5f84"
+    },
+    {
+      "hanzi": "方圆",
+      "pinyin": "fāngyuán",
+      "arti": "radius sekitar",
+      "contoh": {
+        "hanzi": "方圆十里都没有商店。",
+        "pinyin": "Fāngyuán shí li dōu méi yǒu shāngdiàn.",
+        "arti": "Dalam radius lima kilometer tidak ada toko."
+      }
+    },
+    {
+      "hanzi": "流域",
+      "pinyin": "liúyù",
+      "arti": "daerah aliran sungai",
+      "contoh": {
+        "hanzi": "这个流域住着很多人。",
+        "pinyin": "Zhège liúyù zhù zhe hěn duō rén.",
+        "arti": "Banyak orang tinggal di daerah aliran sungai ini."
+      },
+      "audio": "kata/6d41-57df"
+    },
+    {
+      "hanzi": "上游",
+      "pinyin": "shàngyóu",
+      "arti": "hulu",
+      "contoh": {
+        "hanzi": "河的上游水很清。",
+        "pinyin": "Hé de shàngyóu shuǐ hěn qīng.",
+        "arti": "Air di hulu sungai jernih."
+      },
+      "audio": "kata/4e0a-6e38"
+    },
+    {
+      "hanzi": "下游",
+      "pinyin": "xiàyóu",
+      "arti": "hilir",
+      "contoh": {
+        "hanzi": "他家住在河的下游。",
+        "pinyin": "Tā jiā zhù zài hé de xiàyóu.",
+        "arti": "Rumahnya di hilir sungai."
+      },
+      "audio": "kata/4e0b-6e38"
+    },
+    {
+      "hanzi": "沿岸",
+      "pinyin": "yán'àn",
+      "arti": "sepanjang pantai atau tepi sungai",
+      "contoh": {
+        "hanzi": "沿岸有很多工厂。",
+        "pinyin": "Yán'àn yǒu hěn duō gōngchǎng.",
+        "arti": "Di sepanjang tepian ada banyak pabrik."
+      },
+      "audio": "kata/6cbf-5cb8"
+    },
+    {
+      "hanzi": "对岸",
+      "pinyin": "duì'àn",
+      "arti": "seberang",
+      "contoh": {
+        "hanzi": "他从对岸游过来。",
+        "pinyin": "Tā cóng duì'àn yóu guòlái.",
+        "arti": "Dia berenang dari seberang."
+      },
+      "audio": "kata/5bf9-5cb8"
+    },
+    {
+      "hanzi": "水土",
+      "pinyin": "shuǐtǔ",
+      "arti": "tanah dan air",
+      "contoh": {
+        "hanzi": "种树可以保护水土。",
+        "pinyin": "Zhòng shù kěyǐ bǎohù shuǐtǔ.",
+        "arti": "Menanam pohon melindungi tanah dan air."
+      },
+      "audio": "kata/6c34-571f"
+    },
+    {
+      "hanzi": "淤泥",
+      "pinyin": "yūní",
+      "arti": "endapan lumpur",
+      "contoh": {
+        "hanzi": "河底有很厚的淤泥。",
+        "pinyin": "Hé dǐ yǒu hěn hòu de yūní.",
+        "arti": "Di dasar sungai ada endapan lumpur tebal."
+      }
+    },
+    {
+      "hanzi": "泥潭",
+      "pinyin": "nítán",
+      "arti": "kubangan lumpur",
+      "contoh": {
+        "hanzi": "车陷进了泥潭。",
+        "pinyin": "Chē xiàn jìn le nítán.",
+        "arti": "Mobil terperosok ke kubangan lumpur."
+      }
+    },
+    {
+      "hanzi": "泥泞",
+      "pinyin": "nínìng",
+      "arti": "becek berlumpur",
+      "contoh": {
+        "hanzi": "下雨后路上很泥泞。",
+        "pinyin": "Xià yǔ hòu lù shang hěn nínìng.",
+        "arti": "Setelah hujan jalannya becek berlumpur."
+      }
+    },
+    {
+      "hanzi": "地势",
+      "pinyin": "dìshì",
+      "arti": "tinggi rendah permukaan tanah",
+      "contoh": {
+        "hanzi": "这里地势很低，容易进水。",
+        "pinyin": "Zhèlǐ dìshì hěn dī, róngyì jìn shuǐ.",
+        "arti": "Permukaan tanah di sini rendah, mudah kebanjiran."
+      },
+      "audio": "kata/5730-52bf"
+    },
+    {
+      "hanzi": "地下水",
+      "pinyin": "dìxiàshuǐ",
+      "arti": "air tanah",
+      "contoh": {
+        "hanzi": "这个村子喝地下水。",
+        "pinyin": "Zhège cūnzi hē dìxiàshuǐ.",
+        "arti": "Desa ini minum air tanah."
+      }
+    },
+    {
+      "hanzi": "荒",
+      "pinyin": "huāng",
+      "arti": "tandus; terbengkalai",
+      "contoh": {
+        "hanzi": "这块地荒了很多年。",
+        "pinyin": "Zhè kuài dì huāng le hěn duō nián.",
+        "arti": "Tanah ini terbengkalai bertahun-tahun."
+      },
+      "audio": "suku/huang1"
+    },
+    {
+      "hanzi": "荒凉",
+      "pinyin": "huāngliáng",
+      "arti": "sepi dan gersang",
+      "contoh": {
+        "hanzi": "这里以前非常荒凉。",
+        "pinyin": "Zhèlǐ yǐqián fēicháng huāngliáng.",
+        "arti": "Dulu tempat ini sepi dan gersang."
+      },
+      "audio": "kata/8352-51c9"
+    },
+    {
+      "hanzi": "开垦",
+      "pinyin": "kāikěn",
+      "arti": "membuka lahan",
+      "contoh": {
+        "hanzi": "他们在山上开垦土地。",
+        "pinyin": "Tāmen zài shān shang kāikěn tǔdì.",
+        "arti": "Mereka membuka lahan di gunung."
+      },
+      "audio": "kata/5f00-57a6"
+    },
+    {
+      "hanzi": "崎岖",
+      "pinyin": "qíqū",
+      "arti": "terjal berkelok (jalan)",
+      "contoh": {
+        "hanzi": "山路很崎岖。",
+        "pinyin": "Shānlù hěn qíqū.",
+        "arti": "Jalan gunungnya terjal berkelok."
+      }
+    },
+    {
+      "hanzi": "平坦",
+      "pinyin": "píngtǎn",
+      "arti": "datar; rata",
+      "contoh": {
+        "hanzi": "这条路又宽又平坦。",
+        "pinyin": "Zhè tiáo lù yòu kuān yòu píngtǎn.",
+        "arti": "Jalan ini lebar dan rata."
+      },
+      "audio": "kata/5e73-5766"
+    },
+    {
+      "hanzi": "坑",
+      "pinyin": "kēng",
+      "arti": "lubang di tanah",
+      "contoh": {
+        "hanzi": "路上有一个大坑。",
+        "pinyin": "Lù shang yǒu yí gè dà kēng.",
+        "arti": "Di jalan ada lubang besar."
+      },
+      "audio": "suku/keng1"
+    },
+    {
+      "hanzi": "孔",
+      "pinyin": "kǒng",
+      "arti": "lubang kecil; pori",
+      "contoh": {
+        "hanzi": "竹子上有几个小孔。",
+        "pinyin": "Zhúzi shang yǒu jǐ gè xiǎo kǒng.",
+        "arti": "Di bambu ada beberapa lubang kecil."
+      },
+      "audio": "suku/kong3"
+    },
+    {
+      "hanzi": "窟窿",
+      "pinyin": "kūlong",
+      "arti": "bolong",
+      "contoh": {
+        "hanzi": "袜子上有个窟窿。",
+        "pinyin": "Wàzi shang yǒu gè kūlong.",
+        "arti": "Kaus kakinya bolong."
+      },
+      "audio": "kata/7a9f-7abf"
+    },
+    {
+      "hanzi": "流向",
+      "pinyin": "liúxiàng",
+      "arti": "arah aliran",
+      "contoh": {
+        "hanzi": "这条河的流向是从西到东。",
+        "pinyin": "Zhè tiáo hé de liúxiàng shì cóng xī dào dōng.",
+        "arti": "Arah aliran sungai ini dari barat ke timur."
+      }
+    },
+    {
+      "hanzi": "气流",
+      "pinyin": "qìliú",
+      "arti": "arus udara",
+      "contoh": {
+        "hanzi": "飞机遇到了强气流。",
+        "pinyin": "Fēijī yùdào le qiáng qìliú.",
+        "arti": "Pesawat menemui arus udara kuat."
+      },
+      "audio": "kata/6c14-6d41"
+    },
+    {
+      "hanzi": "高空",
+      "pinyin": "gāokōng",
+      "arti": "angkasa tinggi",
+      "contoh": {
+        "hanzi": "飞机在高空飞行。",
+        "pinyin": "Fēijī zài gāokōng fēixíng.",
+        "arti": "Pesawat terbang di angkasa tinggi."
+      },
+      "audio": "kata/9ad8-7a7a"
+    },
+    {
+      "hanzi": "沿线",
+      "pinyin": "yánxiàn",
+      "arti": "sepanjang jalur",
+      "contoh": {
+        "hanzi": "地铁沿线的房子很贵。",
+        "pinyin": "Dìtiě yánxiàn de fángzi hěn guì.",
+        "arti": "Rumah di sepanjang jalur kereta bawah tanah mahal."
+      }
+    },
+    {
+      "hanzi": "荆棘",
+      "pinyin": "jīngjí",
+      "arti": "semak berduri",
+      "contoh": {
+        "hanzi": "山路两边都是荆棘。",
+        "pinyin": "Shānlù liǎng biān dōu shì jīngjí.",
+        "arti": "Kedua sisi jalan gunung penuh semak berduri."
+      }
+    },
+    {
+      "hanzi": "边缘",
+      "pinyin": "biānyuán",
+      "arti": "tepi; pinggiran",
+      "contoh": {
+        "hanzi": "别站在屋顶的边缘。",
+        "pinyin": "Bié zhàn zài wūdǐng de biānyuán.",
+        "arti": "Jangan berdiri di tepi atap."
+      },
+      "audio": "kata/8fb9-7f18"
+    },
+    {
+      "hanzi": "气象",
+      "pinyin": "qìxiàng",
+      "arti": "cuaca (ilmu)",
+      "contoh": {
+        "hanzi": "他在气象部门工作。",
+        "pinyin": "Tā zài qìxiàng bùmén gōngzuò.",
+        "arti": "Dia bekerja di badan cuaca."
+      },
+      "audio": "kata/6c14-8c61"
+    },
+    {
+      "hanzi": "源头",
+      "pinyin": "yuántóu",
+      "arti": "hulu mata air; sumber",
+      "contoh": {
+        "hanzi": "他们找到了河的源头。",
+        "pinyin": "Tāmen zhǎodào le hé de yuántóu.",
+        "arti": "Mereka menemukan sumber sungai itu."
+      }
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "id": "tipu-daya",
+  "judul": "Tipu daya",
+  "ringkasan": "Jebakan, godaan, dan kepalsuan.",
+  "tataBahasa": [
+    {
+      "judul": "Padahal sebenarnya dengan 其实",
+      "pola": "pernyataan，其实 + kenyataan",
+      "isi": "其实 memperkenalkan kenyataan yang berbeda dari kesan awal.",
+      "contoh": [
+        {
+          "hanzi": "他说不累，其实很累。",
+          "pinyin": "Tā shuō bú lèi, qíshí hěn lèi.",
+          "arti": "Dia bilang tidak lelah, padahal lelah sekali."
+        },
+        {
+          "hanzi": "这个问题看起来难，其实很简单。",
+          "pinyin": "Zhège wèntí kànqǐlái nán, qíshí hěn jiǎndān.",
+          "arti": "Soal ini tampak sulit, sebenarnya mudah."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "诡计",
+      "pinyin": "guǐjì",
+      "arti": "akal busuk",
+      "contoh": {
+        "hanzi": "他的诡计没有成功。",
+        "pinyin": "Tā de guǐjì méi yǒu chénggōng.",
+        "arti": "Akal busuknya tidak berhasil."
+      }
+    },
+    {
+      "hanzi": "陷阱",
+      "pinyin": "xiànjǐng",
+      "arti": "perangkap; jebakan",
+      "contoh": {
+        "hanzi": "这个广告是一个陷阱。",
+        "pinyin": "Zhège guǎnggào shì yí gè xiànjǐng.",
+        "arti": "Iklan ini sebuah jebakan."
+      }
+    },
+    {
+      "hanzi": "陷害",
+      "pinyin": "xiànhài",
+      "arti": "menjebloskan dengan fitnah",
+      "contoh": {
+        "hanzi": "他是被人陷害的。",
+        "pinyin": "Tā shì bèi rén xiànhài de.",
+        "arti": "Dia dijebloskan orang dengan fitnah."
+      },
+      "audio": "kata/9677-5bb3"
+    },
+    {
+      "hanzi": "忽悠",
+      "pinyin": "hūyou",
+      "arti": "membohongi dengan omongan manis",
+      "contoh": {
+        "hanzi": "别忽悠我了！",
+        "pinyin": "Bié hūyou wǒ le!",
+        "arti": "Jangan membohongi saya!"
+      }
+    },
+    {
+      "hanzi": "圈套",
+      "pinyin": "quāntào",
+      "arti": "jerat",
+      "contoh": {
+        "hanzi": "他掉进了别人的圈套。",
+        "pinyin": "Tā diào jìn le biérén de quāntào.",
+        "arti": "Dia jatuh ke dalam jerat orang."
+      },
+      "audio": "kata/5708-5957"
+    },
+    {
+      "hanzi": "引诱",
+      "pinyin": "yǐnyòu",
+      "arti": "memikat agar berbuat salah",
+      "contoh": {
+        "hanzi": "他们用钱引诱年轻人。",
+        "pinyin": "Tāmen yòng qián yǐnyòu niánqīngrén.",
+        "arti": "Mereka memikat anak muda dengan uang."
+      },
+      "audio": "kata/5f15-8bf1"
+    },
+    {
+      "hanzi": "诱惑",
+      "pinyin": "yòuhuò",
+      "arti": "godaan",
+      "contoh": {
+        "hanzi": "甜的东西对我是很大的诱惑。",
+        "pinyin": "Tián de dōngxi duì wǒ shì hěn dà de yòuhuò.",
+        "arti": "Makanan manis adalah godaan besar bagi saya."
+      },
+      "audio": "kata/8bf1-60d1"
+    },
+    {
+      "hanzi": "诱发",
+      "pinyin": "yòufā",
+      "arti": "memicu (penyakit)",
+      "contoh": {
+        "hanzi": "压力会诱发很多疾病。",
+        "pinyin": "Yālì huì yòufā hěn duō jíbìng.",
+        "arti": "Tekanan bisa memicu banyak penyakit."
+      }
+    },
+    {
+      "hanzi": "诱人",
+      "pinyin": "yòurén",
+      "arti": "menggiurkan",
+      "contoh": {
+        "hanzi": "这个蛋糕看起来很诱人。",
+        "pinyin": "Zhège dàngāo kàn qǐlái hěn yòurén.",
+        "arti": "Kue ini tampak menggiurkan."
+      }
+    },
+    {
+      "hanzi": "受骗",
+      "pinyin": "shòupiàn",
+      "arti": "tertipu",
+      "contoh": {
+        "hanzi": "很多老人受骗了。",
+        "pinyin": "Hěn duō lǎorén shòupiàn le.",
+        "arti": "Banyak orang tua tertipu."
+      }
+    },
+    {
+      "hanzi": "挑拨",
+      "pinyin": "tiǎobō",
+      "arti": "mengadu domba",
+      "contoh": {
+        "hanzi": "不要挑拨我们的关系。",
+        "pinyin": "Búyào tiǎobō wǒmen de guānxì.",
+        "arti": "Jangan mengadu domba kami."
+      },
+      "audio": "kata/6311-62e8"
+    },
+    {
+      "hanzi": "挑衅",
+      "pinyin": "tiǎoxìn",
+      "arti": "menantang; memprovokasi",
+      "contoh": {
+        "hanzi": "他故意挑衅对手。",
+        "pinyin": "Tā gùyì tiǎoxìn duìshǒu.",
+        "arti": "Dia sengaja memprovokasi lawan."
+      },
+      "audio": "kata/6311-8845"
+    },
+    {
+      "hanzi": "煽动",
+      "pinyin": "shāndòng",
+      "arti": "menghasut (massa)",
+      "contoh": {
+        "hanzi": "有人煽动大家闹事。",
+        "pinyin": "Yǒu rén shāndòng dàjiā nàoshì.",
+        "arti": "Ada yang menghasut orang membuat keributan."
+      }
+    },
+    {
+      "hanzi": "怂恿",
+      "pinyin": "sǒngyǒng",
+      "arti": "membujuk berbuat nakal",
+      "contoh": {
+        "hanzi": "朋友怂恿他喝酒。",
+        "pinyin": "Péngyou sǒngyǒng tā hējiǔ.",
+        "arti": "Teman membujuknya minum arak."
+      }
+    },
+    {
+      "hanzi": "冤",
+      "pinyin": "yuān",
+      "arti": "tidak adil; dizalimi",
+      "contoh": {
+        "hanzi": "我没拿钱，我太冤了！",
+        "pinyin": "Wǒ méi ná qián, wǒ tài yuān le!",
+        "arti": "Saya tidak mengambil uang, ini sungguh tidak adil!"
+      },
+      "audio": "suku/yuan1"
+    },
+    {
+      "hanzi": "冤枉",
+      "pinyin": "yuānwang",
+      "arti": "menuduh orang tak bersalah",
+      "contoh": {
+        "hanzi": "你冤枉他了，不是他做的。",
+        "pinyin": "Nǐ yuānwang tā le, bú shì tā zuò de.",
+        "arti": "Kamu salah menuduhnya, bukan dia pelakunya."
+      },
+      "audio": "kata/51a4-6789"
+    },
+    {
+      "hanzi": "栽赃",
+      "pinyin": "zāizāng",
+      "arti": "menaruh barang bukti palsu",
+      "contoh": {
+        "hanzi": "有人想栽赃给他。",
+        "pinyin": "Yǒu rén xiǎng zāizāng gěi tā.",
+        "arti": "Ada yang ingin menjebaknya dengan bukti palsu."
+      }
+    },
+    {
+      "hanzi": "搞鬼",
+      "pinyin": "gǎoguǐ",
+      "arti": "berbuat curang diam-diam",
+      "contoh": {
+        "hanzi": "一定是他在搞鬼。",
+        "pinyin": "Yídìng shì tā zài gǎoguǐ.",
+        "arti": "Pasti dia yang berbuat curang."
+      },
+      "audio": "kata/641e-9b3c"
+    },
+    {
+      "hanzi": "把柄",
+      "pinyin": "bǎbǐng",
+      "arti": "kelemahan yang dapat dipakai lawan",
+      "contoh": {
+        "hanzi": "他有把柄在别人手里。",
+        "pinyin": "Tā yǒu bǎbǐng zài biérén shǒu li.",
+        "arti": "Kelemahannya ada di tangan orang lain."
+      },
+      "audio": "kata/628a-67c4"
+    },
+    {
+      "hanzi": "投机",
+      "pinyin": "tóujī",
+      "arti": "berspekulasi; cocok mengobrol",
+      "contoh": {
+        "hanzi": "他靠投机赚了很多钱。",
+        "pinyin": "Tā kào tóujī zhuàn le hěn duō qián.",
+        "arti": "Dia mendapat banyak uang dari spekulasi."
+      },
+      "audio": "kata/6295-673a"
+    },
+    {
+      "hanzi": "弄虚作假",
+      "pinyin": "nòngxū-zuòjiǎ",
+      "arti": "memalsukan dan mengelabui",
+      "contoh": {
+        "hanzi": "做研究不能弄虚作假。",
+        "pinyin": "Zuò yánjiū bùnéng nòngxū-zuòjiǎ.",
+        "arti": "Penelitian tidak boleh dipalsukan."
+      },
+      "audio": "kata/5f04-865a-4f5c-5047"
+    },
+    {
+      "hanzi": "虚假",
+      "pinyin": "xūjiǎ",
+      "arti": "palsu; tidak benar",
+      "contoh": {
+        "hanzi": "这是虚假的广告。",
+        "pinyin": "Zhè shì xūjiǎ de guǎnggào.",
+        "arti": "Ini iklan palsu."
+      },
+      "audio": "kata/865a-5047"
+    },
+    {
+      "hanzi": "虚构",
+      "pinyin": "xūgòu",
+      "arti": "rekaan",
+      "contoh": {
+        "hanzi": "小说里的人物是虚构的。",
+        "pinyin": "Xiǎoshuō li de rénwù shì xūgòu de.",
+        "arti": "Tokoh dalam novel itu rekaan."
+      }
+    },
+    {
+      "hanzi": "虚幻",
+      "pinyin": "xūhuàn",
+      "arti": "khayali; semu",
+      "contoh": {
+        "hanzi": "梦里的世界是虚幻的。",
+        "pinyin": "Mèng li de shìjiè shì xūhuàn de.",
+        "arti": "Dunia dalam mimpi itu semu."
+      }
+    },
+    {
+      "hanzi": "虚",
+      "pinyin": "xū",
+      "arti": "lemah; kosong; tidak nyata",
+      "contoh": {
+        "hanzi": "他病刚好，身体还很虚。",
+        "pinyin": "Tā bìng gāng hǎo, shēntǐ hái hěn xū.",
+        "arti": "Dia baru sembuh, badannya masih lemah."
+      },
+      "audio": "suku/xu1"
+    },
+    {
+      "hanzi": "假装",
+      "pinyin": "jiǎzhuāng",
+      "arti": "berpura-pura",
+      "contoh": {
+        "hanzi": "他假装没看见我。",
+        "pinyin": "Tā jiǎzhuāng méi kànjiàn wǒ.",
+        "arti": "Dia berpura-pura tidak melihat saya."
+      },
+      "audio": "kata/5047-88c5"
+    },
+    {
+      "hanzi": "暗中",
+      "pinyin": "ànzhōng",
+      "arti": "diam-diam; di belakang layar",
+      "contoh": {
+        "hanzi": "有人在暗中帮助他。",
+        "pinyin": "Yǒu rén zài ànzhōng bāngzhù tā.",
+        "arti": "Ada yang diam-diam membantunya."
+      },
+      "audio": "kata/6697-4e2d"
+    },
+    {
+      "hanzi": "暗地里",
+      "pinyin": "àndìlǐ",
+      "arti": "secara sembunyi-sembunyi",
+      "contoh": {
+        "hanzi": "他暗地里说别人坏话。",
+        "pinyin": "Tā àndìlǐ shuō biérén huàihuà.",
+        "arti": "Dia menjelekkan orang secara sembunyi-sembunyi."
+      }
+    },
+    {
+      "hanzi": "走过场",
+      "pinyin": "zǒu guòchǎng",
+      "arti": "sekadar formalitas",
+      "contoh": {
+        "hanzi": "这次检查只是走过场。",
+        "pinyin": "Zhè cì jiǎnchá zhǐshì zǒu guòchǎng.",
+        "arti": "Pemeriksaan ini hanya formalitas."
+      }
+    },
+    {
+      "hanzi": "钻空子",
+      "pinyin": "zuān kòngzi",
+      "arti": "memanfaatkan celah aturan",
+      "contoh": {
+        "hanzi": "他总想钻空子。",
+        "pinyin": "Tā zǒng xiǎng zuān kòngzi.",
+        "arti": "Dia selalu ingin memanfaatkan celah."
+      }
+    },
+    {
+      "hanzi": "可乘之机",
+      "pinyin": "kěchéngzhījī",
+      "arti": "celah yang bisa dimanfaatkan",
+      "contoh": {
+        "hanzi": "别给小偷可乘之机。",
+        "pinyin": "Bié gěi xiǎotōu kěchéngzhījī.",
+        "arti": "Jangan beri celah kepada pencuri."
+      }
+    },
+    {
+      "hanzi": "不正之风",
+      "pinyin": "búzhèngzhīfēng",
+      "arti": "kebiasaan buruk (dalam lembaga)",
+      "contoh": {
+        "hanzi": "我们要反对不正之风。",
+        "pinyin": "Wǒmen yào fǎnduì búzhèngzhīfēng.",
+        "arti": "Kita harus melawan kebiasaan buruk."
+      },
+      "audio": "kata/4e0d-6b63-4e4b-98ce"
+    }
+  ]
+}

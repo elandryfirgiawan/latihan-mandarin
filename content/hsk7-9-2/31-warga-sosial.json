@@ -1,0 +1,346 @@
+{
+  "id": "warga-sosial",
+  "judul": "Warga dan kehidupan sosial",
+  "ringkasan": "Kesejahteraan, bantuan, dan kebersamaan.",
+  "tataBahasa": [
+    {
+      "judul": "Baik untuk dengan 对…有好处",
+      "pola": "对 + orang atau hal + 有 / 没有 + 好处",
+      "isi": "Pola ini menyebut manfaat. Lawannya 对…有坏处.",
+      "contoh": [
+        {
+          "hanzi": "运动对身体有好处。",
+          "pinyin": "Yùndòng duì shēntǐ yǒu hǎochù.",
+          "arti": "Olahraga baik untuk badan."
+        },
+        {
+          "hanzi": "抽烟对健康没有好处。",
+          "pinyin": "Chōuyān duì jiànkāng méi yǒu hǎochù.",
+          "arti": "Merokok tidak ada baiknya untuk kesehatan."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "民办",
+      "pinyin": "mínbàn",
+      "arti": "dikelola swasta (sekolah)",
+      "contoh": {
+        "hanzi": "她在一所民办学校教书。",
+        "pinyin": "Tā zài yì suǒ mínbàn xuéxiào jiàoshū.",
+        "arti": "Dia mengajar di sekolah swasta."
+      }
+    },
+    {
+      "hanzi": "民生",
+      "pinyin": "mínshēng",
+      "arti": "penghidupan rakyat",
+      "contoh": {
+        "hanzi": "政府很关心民生。",
+        "pinyin": "Zhèngfǔ hěn guānxīn mínshēng.",
+        "arti": "Pemerintah memperhatikan penghidupan rakyat."
+      }
+    },
+    {
+      "hanzi": "民事",
+      "pinyin": "mínshì",
+      "arti": "perdata",
+      "contoh": {
+        "hanzi": "这是一起民事案件。",
+        "pinyin": "Zhè shì yì qǐ mínshì ànjiàn.",
+        "arti": "Ini kasus perdata."
+      },
+      "audio": "kata/6c11-4e8b"
+    },
+    {
+      "hanzi": "民意",
+      "pinyin": "mínyì",
+      "arti": "kehendak rakyat",
+      "contoh": {
+        "hanzi": "领导要听民意。",
+        "pinyin": "Lǐngdǎo yào tīng mínyì.",
+        "arti": "Pemimpin harus mendengar kehendak rakyat."
+      },
+      "audio": "kata/6c11-610f"
+    },
+    {
+      "hanzi": "民用",
+      "pinyin": "mínyòng",
+      "arti": "untuk keperluan sipil",
+      "contoh": {
+        "hanzi": "这是一个民用机场。",
+        "pinyin": "Zhè shì yí gè mínyòng jīchǎng.",
+        "arti": "Ini bandara sipil."
+      },
+      "audio": "kata/6c11-7528"
+    },
+    {
+      "hanzi": "社交",
+      "pinyin": "shèjiāo",
+      "arti": "pergaulan sosial",
+      "contoh": {
+        "hanzi": "他不喜欢社交。",
+        "pinyin": "Tā bù xǐhuan shèjiāo.",
+        "arti": "Dia tidak suka bergaul."
+      }
+    },
+    {
+      "hanzi": "社团",
+      "pinyin": "shètuán",
+      "arti": "perkumpulan; klub mahasiswa",
+      "contoh": {
+        "hanzi": "我参加了学校的音乐社团。",
+        "pinyin": "Wǒ cānjiā le xuéxiào de yīnyuè shètuán.",
+        "arti": "Saya ikut klub musik kampus."
+      }
+    },
+    {
+      "hanzi": "圈子",
+      "pinyin": "quānzi",
+      "arti": "lingkaran pergaulan",
+      "contoh": {
+        "hanzi": "他的朋友圈子很小。",
+        "pinyin": "Tā de péngyou quānzi hěn xiǎo.",
+        "arti": "Lingkaran pertemanannya kecil."
+      },
+      "audio": "kata/5708-5b50"
+    },
+    {
+      "hanzi": "家世",
+      "pinyin": "jiāshì",
+      "arti": "latar belakang keluarga",
+      "contoh": {
+        "hanzi": "她从来不谈自己的家世。",
+        "pinyin": "Tā cónglái bù tán zìjǐ de jiāshì.",
+        "arti": "Dia tidak pernah membicarakan latar keluarganya."
+      }
+    },
+    {
+      "hanzi": "门路",
+      "pinyin": "ménlu",
+      "arti": "jalan koneksi; cara mendapat",
+      "contoh": {
+        "hanzi": "他在找赚钱的门路。",
+        "pinyin": "Tā zài zhǎo zhuànqián de ménlu.",
+        "arti": "Dia sedang mencari jalan menghasilkan uang."
+      }
+    },
+    {
+      "hanzi": "义工",
+      "pinyin": "yìgōng",
+      "arti": "sukarelawan",
+      "contoh": {
+        "hanzi": "她周末去医院当义工。",
+        "pinyin": "Tā zhōumò qù yīyuàn dāng yìgōng.",
+        "arti": "Akhir pekan dia menjadi sukarelawan di rumah sakit."
+      }
+    },
+    {
+      "hanzi": "弱势",
+      "pinyin": "ruòshì",
+      "arti": "posisi lemah",
+      "contoh": {
+        "hanzi": "我们要帮助弱势群体。",
+        "pinyin": "Wǒmen yào bāngzhù ruòshì qúntǐ.",
+        "arti": "Kita harus membantu kelompok yang lemah."
+      }
+    },
+    {
+      "hanzi": "乞丐",
+      "pinyin": "qǐgài",
+      "arti": "pengemis",
+      "contoh": {
+        "hanzi": "他给了乞丐一些吃的。",
+        "pinyin": "Tā gěi le qǐgài yìxiē chī de.",
+        "arti": "Dia memberi pengemis makanan."
+      }
+    },
+    {
+      "hanzi": "乞讨",
+      "pinyin": "qǐtǎo",
+      "arti": "mengemis",
+      "contoh": {
+        "hanzi": "有人在地铁里乞讨。",
+        "pinyin": "Yǒu rén zài dìtiě li qǐtǎo.",
+        "arti": "Ada yang mengemis di kereta bawah tanah."
+      }
+    },
+    {
+      "hanzi": "无家可归",
+      "pinyin": "wújiā-kěguī",
+      "arti": "tunawisma; tak punya tempat pulang",
+      "contoh": {
+        "hanzi": "地震让很多人无家可归。",
+        "pinyin": "Dìzhèn ràng hěn duō rén wújiā-kěguī.",
+        "arti": "Gempa membuat banyak orang kehilangan rumah."
+      }
+    },
+    {
+      "hanzi": "苦难",
+      "pinyin": "kǔnàn",
+      "arti": "penderitaan",
+      "contoh": {
+        "hanzi": "他经历过很多苦难。",
+        "pinyin": "Tā jīnglì guo hěn duō kǔnàn.",
+        "arti": "Dia mengalami banyak penderitaan."
+      },
+      "audio": "kata/82e6-96be"
+    },
+    {
+      "hanzi": "救死扶伤",
+      "pinyin": "jiùsǐ-fúshāng",
+      "arti": "menyelamatkan nyawa dan merawat yang luka",
+      "contoh": {
+        "hanzi": "医生的工作是救死扶伤。",
+        "pinyin": "Yīshēng de gōngzuò shì jiùsǐ-fúshāng.",
+        "arti": "Tugas dokter menyelamatkan nyawa."
+      }
+    },
+    {
+      "hanzi": "接济",
+      "pinyin": "jiējì",
+      "arti": "memberi bantuan kebutuhan",
+      "contoh": {
+        "hanzi": "他经常接济穷人。",
+        "pinyin": "Tā jīngcháng jiējì qióng rén.",
+        "arti": "Dia sering membantu kebutuhan orang miskin."
+      }
+    },
+    {
+      "hanzi": "扶持",
+      "pinyin": "fúchí",
+      "arti": "menyokong; membina",
+      "contoh": {
+        "hanzi": "政府扶持小企业。",
+        "pinyin": "Zhèngfǔ fúchí xiǎo qǐyè.",
+        "arti": "Pemerintah menyokong usaha kecil."
+      }
+    },
+    {
+      "hanzi": "互补",
+      "pinyin": "hùbǔ",
+      "arti": "saling melengkapi",
+      "contoh": {
+        "hanzi": "他们俩的性格互补。",
+        "pinyin": "Tāmen liǎ de xìnggé hùbǔ.",
+        "arti": "Sifat mereka berdua saling melengkapi."
+      }
+    },
+    {
+      "hanzi": "志愿",
+      "pinyin": "zhìyuàn",
+      "arti": "kerelaan; pilihan jurusan",
+      "contoh": {
+        "hanzi": "她的第一志愿是医学。",
+        "pinyin": "Tā de dìyī zhìyuàn shì yīxué.",
+        "arti": "Pilihan jurusan pertamanya kedokteran."
+      },
+      "audio": "kata/5fd7-613f"
+    },
+    {
+      "hanzi": "同志",
+      "pinyin": "tóngzhì",
+      "arti": "kamerad; rekan seperjuangan",
+      "contoh": {
+        "hanzi": "同志，请问厕所在哪儿？",
+        "pinyin": "Tóngzhì, qǐngwèn cèsuǒ zài nǎr?",
+        "arti": "Kamerad, di mana toilet?"
+      },
+      "audio": "kata/540c-5fd7"
+    },
+    {
+      "hanzi": "造福",
+      "pinyin": "zàofú",
+      "arti": "membawa kesejahteraan bagi",
+      "contoh": {
+        "hanzi": "新桥造福了两岸的人。",
+        "pinyin": "Xīn qiáo zàofú le liǎng àn de rén.",
+        "arti": "Jembatan baru membawa manfaat bagi orang di kedua tepi."
+      }
+    },
+    {
+      "hanzi": "小康",
+      "pinyin": "xiǎokāng",
+      "arti": "cukup sejahtera",
+      "contoh": {
+        "hanzi": "他们过上了小康生活。",
+        "pinyin": "Tāmen guò shàng le xiǎokāng shēnghuó.",
+        "arti": "Mereka hidup cukup sejahtera."
+      }
+    },
+    {
+      "hanzi": "共同体",
+      "pinyin": "gòngtóngtǐ",
+      "arti": "komunitas bersama",
+      "contoh": {
+        "hanzi": "人类是一个共同体。",
+        "pinyin": "Rénlèi shì yí gè gòngtóngtǐ.",
+        "arti": "Umat manusia adalah satu komunitas."
+      }
+    },
+    {
+      "hanzi": "共性",
+      "pinyin": "gòngxìng",
+      "arti": "sifat bersama",
+      "contoh": {
+        "hanzi": "这些问题有共性。",
+        "pinyin": "Zhèxiē wèntí yǒu gòngxìng.",
+        "arti": "Masalah-masalah ini punya kesamaan."
+      },
+      "audio": "kata/5171-6027"
+    },
+    {
+      "hanzi": "共识",
+      "pinyin": "gòngshí",
+      "arti": "kesepahaman; konsensus",
+      "contoh": {
+        "hanzi": "大家达成了共识。",
+        "pinyin": "Dàjiā dáchéng le gòngshí.",
+        "arti": "Semua mencapai kesepahaman."
+      }
+    },
+    {
+      "hanzi": "同步",
+      "pinyin": "tóngbù",
+      "arti": "serempak",
+      "contoh": {
+        "hanzi": "两个队同步开始工作。",
+        "pinyin": "Liǎng gè duì tóngbù kāishǐ gōngzuò.",
+        "arti": "Kedua tim mulai bekerja serempak."
+      },
+      "audio": "kata/540c-6b65"
+    },
+    {
+      "hanzi": "同等",
+      "pinyin": "tóngděng",
+      "arti": "setara; sederajat",
+      "contoh": {
+        "hanzi": "男女应该有同等的机会。",
+        "pinyin": "Nánnǚ yīnggāi yǒu tóngděng de jīhuì.",
+        "arti": "Laki-laki dan perempuan harus punya kesempatan setara."
+      },
+      "audio": "kata/540c-7b49"
+    },
+    {
+      "hanzi": "同感",
+      "pinyin": "tónggǎn",
+      "arti": "perasaan yang sama",
+      "contoh": {
+        "hanzi": "对这件事，我也有同感。",
+        "pinyin": "Duì zhè jiàn shì, wǒ yě yǒu tónggǎn.",
+        "arti": "Soal ini saya juga merasakan yang sama."
+      }
+    },
+    {
+      "hanzi": "人道",
+      "pinyin": "réndào",
+      "arti": "perikemanusiaan",
+      "contoh": {
+        "hanzi": "这样做很不人道。",
+        "pinyin": "Zhèyàng zuò hěn bù réndào.",
+        "arti": "Berbuat begini tidak berperikemanusiaan."
+      }
+    }
+  ]
+}

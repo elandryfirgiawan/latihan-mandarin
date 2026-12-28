@@ -1,0 +1,343 @@
+{
+  "id": "batas-warga",
+  "judul": "Perbatasan dan warga",
+  "ringkasan": "Garis batas, asal-usul, dan pindah tempat.",
+  "tataBahasa": [
+    {
+      "judul": "Berasal dari dengan 来自 dan 生于",
+      "pola": "来自 + tempat, 生于 + tempat atau waktu",
+      "isi": "自 dan 于 setelah kata kerja menggantikan 从 dan 在 dalam gaya tulis.",
+      "contoh": [
+        {
+          "hanzi": "他来自一个小村子。",
+          "pinyin": "Tā láizì yí gè xiǎo cūnzi.",
+          "arti": "Dia berasal dari sebuah desa kecil."
+        },
+        {
+          "hanzi": "她生于北京。",
+          "pinyin": "Tā shēngyú Běijīng.",
+          "arti": "Dia lahir di Beijing."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "边疆",
+      "pinyin": "biānjiāng",
+      "arti": "daerah perbatasan yang jauh",
+      "contoh": {
+        "hanzi": "他在边疆当了十年老师。",
+        "pinyin": "Tā zài biānjiāng dāng le shí nián lǎoshī.",
+        "arti": "Dia menjadi guru di daerah perbatasan sepuluh tahun."
+      },
+      "audio": "kata/8fb9-7586"
+    },
+    {
+      "hanzi": "边界",
+      "pinyin": "biānjiè",
+      "arti": "garis batas wilayah",
+      "contoh": {
+        "hanzi": "这条河是两国的边界。",
+        "pinyin": "Zhè tiáo hé shì liǎng guó de biānjiè.",
+        "arti": "Sungai ini garis batas kedua negara."
+      },
+      "audio": "kata/8fb9-754c"
+    },
+    {
+      "hanzi": "边境",
+      "pinyin": "biānjìng",
+      "arti": "kawasan perbatasan",
+      "contoh": {
+        "hanzi": "边境上有一个小市场。",
+        "pinyin": "Biānjìng shang yǒu yí gè xiǎo shìchǎng.",
+        "arti": "Di kawasan perbatasan ada pasar kecil."
+      },
+      "audio": "kata/8fb9-5883"
+    },
+    {
+      "hanzi": "过境",
+      "pinyin": "guòjìng",
+      "arti": "transit; melintasi negara",
+      "contoh": {
+        "hanzi": "他在新加坡过境。",
+        "pinyin": "Tā zài Xīnjiāpō guòjìng.",
+        "arti": "Dia transit di Singapura."
+      }
+    },
+    {
+      "hanzi": "界限",
+      "pinyin": "jièxiàn",
+      "arti": "batas (abstrak)",
+      "contoh": {
+        "hanzi": "朋友之间也要有界限。",
+        "pinyin": "Péngyou zhījiān yě yào yǒu jièxiàn.",
+        "arti": "Antarteman pun harus ada batas."
+      },
+      "audio": "kata/754c-9650"
+    },
+    {
+      "hanzi": "界线",
+      "pinyin": "jièxiàn",
+      "arti": "garis pemisah",
+      "contoh": {
+        "hanzi": "地上画着一条界线。",
+        "pinyin": "Dì shang huà zhe yì tiáo jièxiàn.",
+        "arti": "Di lantai digambar sebuah garis pemisah."
+      },
+      "audio": "kata/754c-7ebf"
+    },
+    {
+      "hanzi": "界",
+      "pinyin": "jiè",
+      "arti": "dunia (bidang); batas",
+      "contoh": {
+        "hanzi": "他在音乐界很有名。",
+        "pinyin": "Tā zài yīnyuè jiè hěn yǒumíng.",
+        "arti": "Dia terkenal di dunia musik."
+      },
+      "audio": "suku/jie4"
+    },
+    {
+      "hanzi": "交界",
+      "pinyin": "jiāojiè",
+      "arti": "bertemu batas; berbatasan",
+      "contoh": {
+        "hanzi": "两个省在这里交界。",
+        "pinyin": "Liǎng gè shěng zài zhèlǐ jiāojiè.",
+        "arti": "Dua provinsi berbatasan di sini."
+      }
+    },
+    {
+      "hanzi": "口岸",
+      "pinyin": "kǒu'àn",
+      "arti": "pintu masuk negara; pelabuhan",
+      "contoh": {
+        "hanzi": "这个口岸每天有很多人过关。",
+        "pinyin": "Zhège kǒu'àn měitiān yǒu hěn duō rén guòguān.",
+        "arti": "Setiap hari banyak orang melintas di pintu perbatasan ini."
+      },
+      "audio": "kata/53e3-5cb8"
+    },
+    {
+      "hanzi": "大陆",
+      "pinyin": "dàlù",
+      "arti": "benua; daratan",
+      "contoh": {
+        "hanzi": "亚洲是最大的大陆。",
+        "pinyin": "Yàzhōu shì zuì dà de dàlù.",
+        "arti": "Asia adalah benua terbesar."
+      },
+      "audio": "kata/5927-9646"
+    },
+    {
+      "hanzi": "种族",
+      "pinyin": "zhǒngzú",
+      "arti": "ras",
+      "contoh": {
+        "hanzi": "不管什么种族，人都是平等的。",
+        "pinyin": "Bù guǎn shénme zhǒngzú, rén dōu shì píngděng de.",
+        "arti": "Apa pun rasnya, manusia setara."
+      },
+      "audio": "kata/79cd-65cf"
+    },
+    {
+      "hanzi": "华人",
+      "pinyin": "huárén",
+      "arti": "orang Tionghoa",
+      "contoh": {
+        "hanzi": "这个城市有很多华人。",
+        "pinyin": "Zhège chéngshì yǒu hěn duō huárén.",
+        "arti": "Kota ini punya banyak orang Tionghoa."
+      },
+      "audio": "kata/534e-4eba"
+    },
+    {
+      "hanzi": "华侨",
+      "pinyin": "huáqiáo",
+      "arti": "warga Tiongkok yang tinggal di luar negeri",
+      "contoh": {
+        "hanzi": "他的爷爷是华侨。",
+        "pinyin": "Tā de yéye shì huáqiáo.",
+        "arti": "Kakeknya warga Tiongkok yang tinggal di luar negeri."
+      },
+      "audio": "kata/534e-4fa8"
+    },
+    {
+      "hanzi": "华裔",
+      "pinyin": "huáyì",
+      "arti": "keturunan Tionghoa",
+      "contoh": {
+        "hanzi": "她是美国华裔。",
+        "pinyin": "Tā shì Měiguó huáyì.",
+        "arti": "Dia orang Amerika keturunan Tionghoa."
+      }
+    },
+    {
+      "hanzi": "同胞",
+      "pinyin": "tóngbāo",
+      "arti": "saudara sebangsa",
+      "contoh": {
+        "hanzi": "我们是同胞，应该互相帮助。",
+        "pinyin": "Wǒmen shì tóngbāo, yīnggāi hùxiāng bāngzhù.",
+        "arti": "Kita saudara sebangsa, harus saling membantu."
+      },
+      "audio": "kata/540c-80de"
+    },
+    {
+      "hanzi": "外籍",
+      "pinyin": "wàijí",
+      "arti": "berkewarganegaraan asing",
+      "contoh": {
+        "hanzi": "学校有三位外籍老师。",
+        "pinyin": "Xuéxiào yǒu sān wèi wàijí lǎoshī.",
+        "arti": "Sekolah punya tiga guru berkewarganegaraan asing."
+      }
+    },
+    {
+      "hanzi": "籍贯",
+      "pinyin": "jíguàn",
+      "arti": "daerah asal keluarga",
+      "contoh": {
+        "hanzi": "请在这里写你的籍贯。",
+        "pinyin": "Qǐng zài zhèlǐ xiě nǐ de jíguàn.",
+        "arti": "Tulis daerah asalmu di sini."
+      },
+      "audio": "kata/7c4d-8d2f"
+    },
+    {
+      "hanzi": "迁",
+      "pinyin": "qiān",
+      "arti": "berpindah",
+      "contoh": {
+        "hanzi": "公司迁到了南方。",
+        "pinyin": "Gōngsī qiān dào le nánfāng.",
+        "arti": "Perusahaan pindah ke selatan."
+      },
+      "audio": "suku/qian1"
+    },
+    {
+      "hanzi": "迁移",
+      "pinyin": "qiānyí",
+      "arti": "bermigrasi; memindahkan",
+      "contoh": {
+        "hanzi": "很多鸟秋天往南迁移。",
+        "pinyin": "Hěn duō niǎo qiūtiān wǎng nán qiānyí.",
+        "arti": "Banyak burung bermigrasi ke selatan pada musim gugur."
+      }
+    },
+    {
+      "hanzi": "迁徙",
+      "pinyin": "qiānxǐ",
+      "arti": "perpindahan besar-besaran",
+      "contoh": {
+        "hanzi": "动物的迁徙非常壮观。",
+        "pinyin": "Dòngwù de qiānxǐ fēicháng zhuàngguān.",
+        "arti": "Perpindahan besar hewan sangat megah."
+      }
+    },
+    {
+      "hanzi": "落户",
+      "pinyin": "luòhù",
+      "arti": "menetap dan terdaftar",
+      "contoh": {
+        "hanzi": "他想在上海落户。",
+        "pinyin": "Tā xiǎng zài Shànghǎi luòhù.",
+        "arti": "Dia ingin menetap di Shanghai."
+      }
+    },
+    {
+      "hanzi": "拆迁",
+      "pinyin": "chāiqiān",
+      "arti": "penggusuran; dibongkar dan dipindah",
+      "contoh": {
+        "hanzi": "老房子要拆迁了。",
+        "pinyin": "Lǎo fángzi yào chāiqiān le.",
+        "arti": "Rumah-rumah lama akan digusur."
+      }
+    },
+    {
+      "hanzi": "宜居",
+      "pinyin": "yíjū",
+      "arti": "layak huni",
+      "contoh": {
+        "hanzi": "这是一个宜居的城市。",
+        "pinyin": "Zhè shì yí gè yíjū de chéngshì.",
+        "arti": "Ini kota yang layak huni."
+      }
+    },
+    {
+      "hanzi": "住户",
+      "pinyin": "zhùhù",
+      "arti": "penghuni",
+      "contoh": {
+        "hanzi": "楼里的住户都很友好。",
+        "pinyin": "Lóu li de zhùhù dōu hěn yǒuhǎo.",
+        "arti": "Penghuni gedung ini ramah."
+      }
+    },
+    {
+      "hanzi": "辖区",
+      "pinyin": "xiáqū",
+      "arti": "wilayah hukum; wilayah kerja",
+      "contoh": {
+        "hanzi": "这条街是他的辖区。",
+        "pinyin": "Zhè tiáo jiē shì tā de xiáqū.",
+        "arti": "Jalan ini wilayah kerjanya."
+      }
+    },
+    {
+      "hanzi": "老乡",
+      "pinyin": "lǎoxiāng",
+      "arti": "orang sekampung",
+      "contoh": {
+        "hanzi": "在北京我遇到了一个老乡。",
+        "pinyin": "Zài Běijīng wǒ yùdào le yí gè lǎoxiāng.",
+        "arti": "Di Beijing saya bertemu orang sekampung."
+      },
+      "audio": "kata/8001-4e61"
+    },
+    {
+      "hanzi": "乡亲",
+      "pinyin": "xiāngqīn",
+      "arti": "warga kampung halaman",
+      "contoh": {
+        "hanzi": "乡亲们都来送他。",
+        "pinyin": "Xiāngqīn men dōu lái sòng tā.",
+        "arti": "Warga kampung semua datang mengantarnya."
+      },
+      "audio": "kata/4e61-4eb2"
+    },
+    {
+      "hanzi": "边远",
+      "pinyin": "biānyuǎn",
+      "arti": "terpencil di pinggiran",
+      "contoh": {
+        "hanzi": "边远地区需要医生。",
+        "pinyin": "Biānyuǎn dìqū xūyào yīshēng.",
+        "arti": "Daerah pinggiran membutuhkan dokter."
+      }
+    },
+    {
+      "hanzi": "偏远",
+      "pinyin": "piānyuǎn",
+      "arti": "jauh dari pusat",
+      "contoh": {
+        "hanzi": "他家在偏远的山村。",
+        "pinyin": "Tā jiā zài piānyuǎn de shāncūn.",
+        "arti": "Rumahnya di desa pegunungan yang jauh."
+      }
+    },
+    {
+      "hanzi": "偏僻",
+      "pinyin": "piānpì",
+      "arti": "terpencil dan sepi",
+      "contoh": {
+        "hanzi": "这个地方很偏僻，没有公交车。",
+        "pinyin": "Zhège dìfang hěn piānpì, méi yǒu gōngjiāochē.",
+        "arti": "Tempat ini terpencil, tidak ada bus."
+      },
+      "audio": "kata/504f-50fb"
+    }
+  ]
+}

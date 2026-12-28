@@ -1,0 +1,354 @@
+{
+  "id": "rusak-hancur",
+  "judul": "Rusak dan hancur",
+  "ringkasan": "Pecah, merosot, dan membuang.",
+  "tataBahasa": [
+    {
+      "judul": "Sampai rusak dengan 坏",
+      "pola": "kata kerja + 坏",
+      "isi": "坏 menyebut hasil yang rusak. Setelah kata seperti 累 dan 饿, artinya “sangat”.",
+      "contoh": [
+        {
+          "hanzi": "孩子把玩具摔坏了。",
+          "pinyin": "Háizi bǎ wánjù shuāi huài le.",
+          "arti": "Anak itu membanting mainannya sampai rusak."
+        },
+        {
+          "hanzi": "今天我累坏了。",
+          "pinyin": "Jīntiān wǒ lèi huài le.",
+          "arti": "Hari ini saya lelah sekali."
+        }
+      ]
+    }
+  ],
+  "kata": [
+    {
+      "hanzi": "崩溃",
+      "pinyin": "bēngkuì",
+      "arti": "runtuh; ambruk mental",
+      "contoh": {
+        "hanzi": "压力太大，他快崩溃了。",
+        "pinyin": "Yālì tài dà, tā kuài bēngkuì le.",
+        "arti": "Tekanannya terlalu besar, dia hampir ambruk."
+      },
+      "audio": "kata/5d29-6e83"
+    },
+    {
+      "hanzi": "瓦解",
+      "pinyin": "wǎjiě",
+      "arti": "tercerai-berai",
+      "contoh": {
+        "hanzi": "那个帝国很快就瓦解了。",
+        "pinyin": "Nà gè dìguó hěn kuài jiù wǎjiě le.",
+        "arti": "Kekaisaran itu cepat tercerai-berai."
+      },
+      "audio": "kata/74e6-89e3"
+    },
+    {
+      "hanzi": "摧毁",
+      "pinyin": "cuīhuǐ",
+      "arti": "menghancurkan",
+      "contoh": {
+        "hanzi": "大火摧毁了整座楼。",
+        "pinyin": "Dàhuǒ cuīhuǐ le zhěng zuò lóu.",
+        "arti": "Kebakaran besar menghancurkan seluruh gedung."
+      },
+      "audio": "kata/6467-6bc1"
+    },
+    {
+      "hanzi": "摧残",
+      "pinyin": "cuīcán",
+      "arti": "merusak dengan kejam",
+      "contoh": {
+        "hanzi": "疾病摧残了他的身体。",
+        "pinyin": "Jíbìng cuīcán le tā de shēntǐ.",
+        "arti": "Penyakit merusak tubuhnya."
+      },
+      "audio": "kata/6467-6b8b"
+    },
+    {
+      "hanzi": "毁",
+      "pinyin": "huǐ",
+      "arti": "merusak; menghancurkan masa depan",
+      "contoh": {
+        "hanzi": "酒毁了他的一生。",
+        "pinyin": "Jiǔ huǐ le tā de yì shēng.",
+        "arti": "Arak merusak hidupnya."
+      },
+      "audio": "suku/hui3"
+    },
+    {
+      "hanzi": "毁坏",
+      "pinyin": "huǐhuài",
+      "arti": "merusakkan (benda)",
+      "contoh": {
+        "hanzi": "不要毁坏公园的椅子。",
+        "pinyin": "Búyào huǐhuài gōngyuán de yǐzi.",
+        "arti": "Jangan merusakkan bangku taman."
+      },
+      "audio": "kata/6bc1-574f"
+    },
+    {
+      "hanzi": "毁灭",
+      "pinyin": "huǐmiè",
+      "arti": "memusnahkan",
+      "contoh": {
+        "hanzi": "战争毁灭了这座城市。",
+        "pinyin": "Zhànzhēng huǐmiè le zhè zuò chéngshì.",
+        "arti": "Perang memusnahkan kota ini."
+      },
+      "audio": "kata/6bc1-706d"
+    },
+    {
+      "hanzi": "破碎",
+      "pinyin": "pòsuì",
+      "arti": "pecah berkeping-keping",
+      "contoh": {
+        "hanzi": "地上都是破碎的玻璃。",
+        "pinyin": "Dì shang dōu shì pòsuì de bōli.",
+        "arti": "Lantai penuh pecahan kaca."
+      },
+      "audio": "kata/7834-788e"
+    },
+    {
+      "hanzi": "破裂",
+      "pinyin": "pòliè",
+      "arti": "pecah; retak (hubungan)",
+      "contoh": {
+        "hanzi": "他们的婚姻破裂了。",
+        "pinyin": "Tāmen de hūnyīn pòliè le.",
+        "arti": "Pernikahan mereka retak."
+      },
+      "audio": "kata/7834-88c2"
+    },
+    {
+      "hanzi": "破灭",
+      "pinyin": "pòmiè",
+      "arti": "pupus",
+      "contoh": {
+        "hanzi": "他的希望破灭了。",
+        "pinyin": "Tā de xīwàng pòmiè le.",
+        "arti": "Harapannya pupus."
+      }
+    },
+    {
+      "hanzi": "断裂",
+      "pinyin": "duànliè",
+      "arti": "patah; putus",
+      "contoh": {
+        "hanzi": "大风让树枝断裂了。",
+        "pinyin": "Dàfēng ràng shùzhī duànliè le.",
+        "arti": "Angin kencang membuat dahan patah."
+      }
+    },
+    {
+      "hanzi": "裂痕",
+      "pinyin": "lièhén",
+      "arti": "keretakan",
+      "contoh": {
+        "hanzi": "杯子上有一道裂痕。",
+        "pinyin": "Bēizi shang yǒu yí dào lièhén.",
+        "arti": "Di gelas ada sebuah retakan."
+      }
+    },
+    {
+      "hanzi": "磨损",
+      "pinyin": "mósǔn",
+      "arti": "aus",
+      "contoh": {
+        "hanzi": "鞋底已经磨损了。",
+        "pinyin": "Xiédǐ yǐjīng mósǔn le.",
+        "arti": "Sol sepatunya sudah aus."
+      }
+    },
+    {
+      "hanzi": "报废",
+      "pinyin": "bàofèi",
+      "arti": "dibuang karena rusak",
+      "contoh": {
+        "hanzi": "这辆旧车该报废了。",
+        "pinyin": "Zhè liàng jiù chē gāi bàofèi le.",
+        "arti": "Mobil tua ini sudah harus dibuang."
+      }
+    },
+    {
+      "hanzi": "颠覆",
+      "pinyin": "diānfù",
+      "arti": "menjungkirbalikkan",
+      "contoh": {
+        "hanzi": "这个发现颠覆了传统的看法。",
+        "pinyin": "Zhège fāxiàn diānfù le chuántǒng de kànfǎ.",
+        "arti": "Penemuan ini menjungkirbalikkan pandangan lama."
+      },
+      "audio": "kata/98a0-8986"
+    },
+    {
+      "hanzi": "解体",
+      "pinyin": "jiětǐ",
+      "arti": "bubar menjadi bagian-bagian",
+      "contoh": {
+        "hanzi": "飞机在空中解体了。",
+        "pinyin": "Fēijī zài kōngzhōng jiětǐ le.",
+        "arti": "Pesawat itu pecah di udara."
+      }
+    },
+    {
+      "hanzi": "败坏",
+      "pinyin": "bàihuài",
+      "arti": "mencemari (moral, nama)",
+      "contoh": {
+        "hanzi": "他的行为败坏了学校的名声。",
+        "pinyin": "Tā de xíngwéi bàihuài le xuéxiào de míngshēng.",
+        "arti": "Perbuatannya mencemari nama sekolah."
+      },
+      "audio": "kata/8d25-574f"
+    },
+    {
+      "hanzi": "衰减",
+      "pinyin": "shuāijiǎn",
+      "arti": "melemah (sinyal, tenaga)",
+      "contoh": {
+        "hanzi": "信号越远越衰减。",
+        "pinyin": "Xìnhào yuè yuǎn yuè shuāijiǎn.",
+        "arti": "Makin jauh, sinyalnya makin melemah."
+      }
+    },
+    {
+      "hanzi": "衰落",
+      "pinyin": "shuāiluò",
+      "arti": "menurun; pudar kejayaannya",
+      "contoh": {
+        "hanzi": "这个行业慢慢衰落了。",
+        "pinyin": "Zhège hángyè mànmàn shuāiluò le.",
+        "arti": "Industri ini perlahan menurun."
+      }
+    },
+    {
+      "hanzi": "没落",
+      "pinyin": "mòluò",
+      "arti": "jatuh miskin (keluarga, kelas)",
+      "contoh": {
+        "hanzi": "他出生在一个没落的贵族家庭。",
+        "pinyin": "Tā chūshēng zài yí gè mòluò de guìzú jiātíng.",
+        "arti": "Dia lahir di keluarga bangsawan yang jatuh miskin."
+      }
+    },
+    {
+      "hanzi": "腐朽",
+      "pinyin": "fǔxiǔ",
+      "arti": "lapuk",
+      "contoh": {
+        "hanzi": "木头已经腐朽了。",
+        "pinyin": "Mùtou yǐjīng fǔxiǔ le.",
+        "arti": "Kayunya sudah lapuk."
+      },
+      "audio": "kata/8150-673d"
+    },
+    {
+      "hanzi": "糟蹋",
+      "pinyin": "zāotà",
+      "arti": "menyia-nyiakan; merusak",
+      "contoh": {
+        "hanzi": "别糟蹋粮食。",
+        "pinyin": "Bié zāotà liángshi.",
+        "arti": "Jangan menyia-nyiakan makanan."
+      },
+      "audio": "kata/7cdf-8e4b"
+    },
+    {
+      "hanzi": "作废",
+      "pinyin": "zuòfèi",
+      "arti": "tidak sah lagi",
+      "contoh": {
+        "hanzi": "过期的票作废。",
+        "pinyin": "Guòqī de piào zuòfèi.",
+        "arti": "Tiket yang kedaluwarsa tidak sah lagi."
+      },
+      "audio": "kata/4f5c-5e9f"
+    },
+    {
+      "hanzi": "恶化",
+      "pinyin": "èhuà",
+      "arti": "memburuk",
+      "contoh": {
+        "hanzi": "他的病情恶化了。",
+        "pinyin": "Tā de bìngqíng èhuà le.",
+        "arti": "Kondisi penyakitnya memburuk."
+      },
+      "audio": "kata/6076-5316"
+    },
+    {
+      "hanzi": "灭亡",
+      "pinyin": "mièwáng",
+      "arti": "binasa; tumbang",
+      "contoh": {
+        "hanzi": "那个王朝早已灭亡。",
+        "pinyin": "Nà gè wángcháo zǎo yǐ mièwáng.",
+        "arti": "Dinasti itu sudah lama tumbang."
+      },
+      "audio": "kata/706d-4ea1"
+    },
+    {
+      "hanzi": "垮",
+      "pinyin": "kuǎ",
+      "arti": "roboh; ambruk",
+      "contoh": {
+        "hanzi": "雨太大，墙垮了。",
+        "pinyin": "Yǔ tài dà, qiáng kuǎ le.",
+        "arti": "Hujan terlalu deras, temboknya roboh."
+      },
+      "audio": "suku/kua3"
+    },
+    {
+      "hanzi": "倒退",
+      "pinyin": "dàotuì",
+      "arti": "mundur ke belakang",
+      "contoh": {
+        "hanzi": "经济倒退了十年。",
+        "pinyin": "Jīngjì dàotuì le shí nián.",
+        "arti": "Ekonomi mundur sepuluh tahun."
+      },
+      "audio": "kata/5012-9000"
+    },
+    {
+      "hanzi": "退化",
+      "pinyin": "tuìhuà",
+      "arti": "mengalami kemunduran fungsi",
+      "contoh": {
+        "hanzi": "人老了，视力会退化。",
+        "pinyin": "Rén lǎo le, shìlì huì tuìhuà.",
+        "arti": "Saat menua, penglihatan mengalami kemunduran."
+      }
+    },
+    {
+      "hanzi": "切除",
+      "pinyin": "qiēchú",
+      "arti": "mengangkat lewat operasi",
+      "contoh": {
+        "hanzi": "医生切除了他的胃的一部分。",
+        "pinyin": "Yīshēng qiēchú le tā de wèi de yí bùfen.",
+        "arti": "Dokter mengangkat sebagian lambungnya."
+      }
+    },
+    {
+      "hanzi": "切割",
+      "pinyin": "qiēgē",
+      "arti": "memotong dengan alat",
+      "contoh": {
+        "hanzi": "工人在切割钢管。",
+        "pinyin": "Gōngrén zài qiēgē gāng guǎn.",
+        "arti": "Pekerja sedang memotong pipa baja."
+      }
+    },
+    {
+      "hanzi": "吊销",
+      "pinyin": "diàoxiāo",
+      "arti": "mencabut (izin)",
+      "contoh": {
+        "hanzi": "他的驾照被吊销了。",
+        "pinyin": "Tā de jiàzhào bèi diàoxiāo le.",
+        "arti": "SIM-nya dicabut."
+      }
+    }
+  ]
+}
